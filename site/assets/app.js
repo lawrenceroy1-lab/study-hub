@@ -2243,7 +2243,7 @@
       h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' }),
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '1';
+  var IMGV = '2';
   ACT.lesson = function (a, ctx, area) {
     var slides = a.slides || [];
     var st = keep('lesson', function () { return { i: 0 }; });
