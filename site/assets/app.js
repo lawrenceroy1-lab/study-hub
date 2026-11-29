@@ -2236,6 +2236,14 @@
       h('div', { class: 'small muted' }, L('Tap 💾 Save when you finish. Your drawings stay in 🎨 My drawings.', '画完点 💾 保存。你的画会留在“🎨 我的画”里。')),
       ex ? h('div', { class: 'row center' }, h('button', { class: 'btn blue', onclick: function () { ex.classList.toggle('hidden'); } }, '👀 ' + L('Compare with the book picture', '和课本图比一比'))) : null, ex);
   }
+  /* A picture on a Main Book page: s.img = { src: "file.svg", alt: {en, zh}, caption: {en, zh} } (files live in assets/img/). */
+  function slideImg(im) {
+    if (!im || !im.src) return null;
+    return h('figure', { class: 'slide-img' },
+      h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' }),
+      im.caption ? h('figcaption', null, bi(im.caption)) : null);
+  }
+  var IMGV = '1';
   ACT.lesson = function (a, ctx, area) {
     var slides = a.slides || [];
     var st = keep('lesson', function () { return { i: 0 }; });
@@ -2270,6 +2278,7 @@
         h('h2', { class: 'slide-title' }, s.icon ? s.icon + ' ' : '', bi(s.title)),
         checkPage,
         vis,
+        slideImg(s.img),
         s.points && s.points.length ? h('ul', { class: 'slide-points' }, s.points.map(function (p) { return h('li', null, bi(p, true)); })) : null,
         s.remember ? h('div', { class: 'box hint' }, h('b', null, '⭐ ' + L('Remember: ', '记住：')), bi(s.remember, true)) : null,
         pad,
@@ -2750,6 +2759,7 @@
           add(root, h('div', { class: 'book-slide' },
             h('h3', null, (n + 1) + '. ' + (sl.icon ? sl.icon + ' ' : '') + enText(sl.title)), printZh(sl.title),
             vis,
+            slideImg(sl.img),
             h('ul', null, (sl.points || []).map(function (pt) { return h('li', null, rich(enText(pt)), printZh(pt)); })),
             sl.remember ? h('div', { class: 'pbox' }, h('b', null, '⭐ Remember: '), rich(enText(sl.remember)), printZh(sl.remember)) : null));
         });
