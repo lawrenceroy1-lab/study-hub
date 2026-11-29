@@ -2184,6 +2184,15 @@
             } }, '🗑️ ' + L('Delete', '删除'))));
       })) : h('div', { class: 'card empty-today' }, E('No saved drawings yet. Find a "✏️ Draw it" page in the Main Book, draw, then tap 💾 Save.', '还没有保存的画。在主课本里找“✏️ 画一画”页，画完点 💾 保存。')));
   }
+  /* d.sample = "student/file.svg": a finished example drawing, hidden until the child taps "See a sample". */
+  function sampleBox(src) {
+    if (!src) return null;
+    var fig = h('figure', { class: 'slide-img draw-sample hidden' }, h('img', { src: '../assets/img/' + src + '?v=' + IMGV, alt: 'sample drawing', loading: 'lazy' }),
+      h('figcaption', null, L('A sample. Now draw your own, in your own way!', '这是一个例子。现在用你自己的方式画吧！')));
+    var btn = h('button', { class: 'btn blue', onclick: function () { var hid = fig.classList.toggle('hidden'); btn.textContent = hid ? '👀 ' + L('See a sample drawing', '看一个画的例子') : '🙈 ' + L('Hide the sample', '收起例子'); } },
+      '👀 ' + L('See a sample drawing', '看一个画的例子'));
+    return h('div', null, h('div', { class: 'row center' }, btn), fig);
+  }
   function drawPad(store, d, example, title) {
     var W = 1000, Hh = 680, strokes = lsGet(store, null), color = '#212529', size = 6, erasing = false, cur = null;
     if (!Array.isArray(strokes)) strokes = [];
@@ -2223,6 +2232,7 @@
       h('div', { class: 'quick-head' }, '✏️ ' + L('Your turn to draw!', '轮到你画了！')),
       h('div', { class: 'box q' }, bi(d.prompt, true)),
       d.labels ? h('div', { class: 'box hint' }, h('b', null, '🏷️ ' + L('Labels to write: ', '要写的标签：')), d.labels.join('  ·  ')) : null,
+      sampleBox(d.sample),
       swatches, cv,
       h('div', { class: 'row center draw-actions' },
         h('button', { class: 'btn green', onclick: function () {
@@ -2243,7 +2253,20 @@
       h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' }),
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '3';
+  var IMGV = '4';
+  /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
+  function slideExample(ex) {
+    if (!ex) return null;
+    return h('div', { class: 'box example' },
+      h('div', { class: 'ex-head' }, '🌟 ' + L('Example', '例子')),
+      ex.explain ? h('div', { class: 'ex-explain' }, bi(ex.explain, true)) : null,
+      ex.more && ex.more.length ? h('div', { class: 'ex-more' }, h('b', null, L('More examples: ', '更多例子：')),
+        h('ul', null, ex.more.map(function (m) { return h('li', null, bi(m, true)); }))) : null);
+  }
+  function slideFun(f) {
+    if (!f) return null;
+    return h('div', { class: 'box fun' }, h('b', null, '😄 ' + L('On the funny side: ', '轻松一下：')), bi(f, true));
+  }
   ACT.lesson = function (a, ctx, area) {
     var slides = a.slides || [];
     var st = keep('lesson', function () { return { i: 0 }; });
@@ -2281,6 +2304,8 @@
         slideImg(s.img),
         s.points && s.points.length ? h('ul', { class: 'slide-points' }, s.points.map(function (p) { return h('li', null, bi(p, true)); })) : null,
         s.remember ? h('div', { class: 'box hint' }, h('b', null, '⭐ ' + L('Remember: ', '记住：')), bi(s.remember, true)) : null,
+        slideExample(s.example),
+        slideFun(s.fun),
         pad,
         s.quick ? quickBox(s.quick) : null,
         h('div', { class: 'row', style: 'justify-content:space-between;margin-top:18px' },
@@ -2761,6 +2786,9 @@
             vis,
             slideImg(sl.img),
             h('ul', null, (sl.points || []).map(function (pt) { return h('li', null, rich(enText(pt)), printZh(pt)); })),
+            sl.example ? h('div', { class: 'pbox' }, h('b', null, '🌟 Example: '), rich(enText(sl.example.explain)), printZh(sl.example.explain),
+              (sl.example.more || []).length ? h('div', null, 'More: ' + sl.example.more.map(enText).join(' · ')) : null) : null,
+            sl.fun ? h('div', { class: 'pbox' }, h('b', null, '😄 On the funny side: '), rich(enText(sl.fun)), printZh(sl.fun)) : null,
             sl.remember ? h('div', { class: 'pbox' }, h('b', null, '⭐ Remember: '), rich(enText(sl.remember)), printZh(sl.remember)) : null));
         });
       });
