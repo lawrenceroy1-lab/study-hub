@@ -44,7 +44,7 @@ def text_rules(where, s):
             bad(where, f'banned name or private word "{n}"')
     if re.search(r"\^\d", s):
         bad(where, "use superscript (2³), not ^")
-    if re.search(r"\b(mm|cm|m|km)[23]\b", s):
+    if not re.search(r"\.(svg|png|jpe?g|pdf)$", s) and re.search(r"\b(mm|cm|m|km)[23]\b", s):
         bad(where, "use cm² / cm³, not cm2 / cm3")
 
 # ---------- maths ----------
