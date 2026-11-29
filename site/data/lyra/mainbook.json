@@ -5466,6 +5466,174 @@
    },
    "slides": [
     {
+     "icon": "🌞",
+     "teach8": true,
+     "title": {
+      "en": "What is an electromagnetic wave?",
+      "zh": "什么是电磁波？"
+     },
+     "points": [
+      {
+       "en": "Light is one kind of electromagnetic (EM) wave. There are 7 kinds: a whole family.",
+       "zh": "光是一种电磁波。电磁波一共有 7 种，是一个大家族。"
+      },
+      {
+       "en": "EM waves are TRANSVERSE waves that do NOT need a medium. They can cross empty space (a vacuum). That is how sunlight reaches Earth.",
+       "zh": "电磁波是横波，不需要介质，能穿过真空。阳光就是这样照到地球的。"
+      },
+      {
+       "en": "They all travel at the speed of light: about 300,000 km every second. Sound cannot cross space, because it needs particles.",
+       "zh": "它们都以光速传播：每秒约 30 万公里。声音需要粒子，所以穿不过太空。"
+      }
+     ],
+     "img": {
+      "src": "lyra/b8-emwave.svg",
+      "alt": {
+       "en": "EM wave",
+       "zh": "电磁波"
+      },
+      "caption": {
+       "en": "Sunlight crosses empty space. No medium is needed.",
+       "zh": "阳光穿过真空，不需要介质。"
+      }
+     },
+     "quick": {
+      "q": "Which can travel through a vacuum (empty space)?",
+      "qzh": "哪个能在真空（空的太空）中传播？",
+      "options": [
+       "sound",
+       "light"
+      ],
+      "answer": 1,
+      "ozh": {
+       "sound": "声音",
+       "light": "光"
+      },
+      "why": {
+       "en": "Light is an EM wave. EM waves need no particles, so they cross empty space. That is how sunlight reaches Earth.",
+       "zh": "光是电磁波。电磁波不需要粒子，所以能穿过真空。阳光就是这样照到地球的。"
+      },
+      "wrong": {
+       "sound": {
+        "en": "Sound is a vibration passed from particle to particle. Space has no particles, so sound cannot travel there.",
+        "zh": "声音是粒子一个传一个的振动。太空没有粒子，所以声音传不过去。"
+       }
+      }
+     }
+    },
+    {
+     "icon": "🌈",
+     "teach8": true,
+     "title": {
+      "en": "The EM family: 7 waves",
+      "zh": "电磁波家族：7 种波"
+     },
+     "points": [
+      {
+       "en": "From low to high frequency: radio, microwave, infrared, visible light, ultraviolet, X-ray, gamma.",
+       "zh": "从低频到高频：无线电波、微波、红外线、可见光、紫外线、X 射线、伽马射线。"
+      },
+      {
+       "en": "They are all the SAME kind of wave. The only difference is the wavelength (and so the frequency).",
+       "zh": "它们都是同一种波，唯一的不同是波长（所以频率也不同）。"
+      },
+      {
+       "en": "Long wavelength = low frequency = low energy. Short wavelength = high frequency = high energy.",
+       "zh": "波长长 = 频率低 = 能量低。波长短 = 频率高 = 能量高。"
+      }
+     ],
+     "img": {
+      "src": "lyra/b8-spectrum.svg",
+      "alt": {
+       "en": "EM spectrum",
+       "zh": "电磁波谱"
+      },
+      "caption": {
+       "en": "The wave gets tighter from radio to gamma: higher frequency, more energy.",
+       "zh": "从无线电波到伽马射线，波越来越密：频率更高，能量更大。"
+      }
+     },
+     "quick": {
+      "q": "Which has the HIGHER frequency (and more energy)?",
+      "qzh": "哪个的频率更高（能量更大）？",
+      "options": [
+       "gamma ray",
+       "radio wave"
+      ],
+      "answer": 0,
+      "ozh": {
+       "gamma ray": "伽马射线",
+       "radio wave": "无线电波"
+      },
+      "why": {
+       "en": "Gamma rays are at the HIGH end of the spectrum: shortest wavelength, highest frequency, most energy.",
+       "zh": "伽马射线在波谱的高端：波长最短、频率最高、能量最大。"
+      },
+      "wrong": {
+       "radio wave": {
+        "en": "Radio waves are at the LOW end: longest wavelength, lowest frequency, least energy.",
+        "zh": "无线电波在低端：波长最长、频率最低、能量最小。"
+       }
+      }
+     }
+    },
+    {
+     "icon": "⚠️",
+     "teach8": true,
+     "title": {
+      "en": "Which ones are dangerous?",
+      "zh": "哪些是危险的？"
+     },
+     "points": [
+      {
+       "en": "Radio waves, microwaves, infrared and visible light do not have enough energy to knock electrons out of atoms.",
+       "zh": "无线电波、微波、红外线和可见光的能量不足以把电子从原子里打出来。"
+      },
+      {
+       "en": "UV, X-rays and gamma rays DO: they are ionising radiation. They can damage cells and DNA.",
+       "zh": "紫外线、X 射线和伽马射线能做到：它们是电离辐射，会伤害细胞和 DNA。"
+      },
+      {
+       "en": "So we wear sunscreen (UV), and X-ray staff stand behind a screen.",
+       "zh": "所以我们要涂防晒霜（紫外线），拍 X 光的工作人员要站在屏障后面。"
+      }
+     ],
+     "img": {
+      "src": "lyra/b8-ionising.svg",
+      "alt": {
+       "en": "ionising radiation",
+       "zh": "电离辐射"
+      },
+      "caption": {
+       "en": "High-energy waves knock electrons out of atoms.",
+       "zh": "高能量的波把电子从原子里打出来。"
+      }
+     },
+     "quick": {
+      "q": "Which EM waves are ionising (can damage cells)?",
+      "qzh": "哪些电磁波是电离辐射（会伤害细胞）？",
+      "options": [
+       "UV, X-rays and gamma rays",
+       "radio waves and microwaves"
+      ],
+      "answer": 0,
+      "ozh": {
+       "UV, X-rays and gamma rays": "紫外线、X 射线和伽马射线",
+       "radio waves and microwaves": "无线电波和微波"
+      },
+      "why": {
+       "en": "UV, X-rays and gamma rays have so much energy they can knock electrons out of atoms. That is ionising radiation.",
+       "zh": "紫外线、X 射线和伽马射线能量很大，能把电子从原子里打出来。这就是电离辐射。"
+      },
+      "wrong": {
+       "radio waves and microwaves": {
+        "en": "Radio waves and microwaves are at the LOW-energy end. They are not ionising.",
+        "zh": "无线电波和微波在能量低的一端，不是电离辐射。"
+       }
+      }
+     }
+    },
+    {
      "icon": "📡",
      "title": {
       "en": "electromagnetic wave  电磁波",
@@ -5483,7 +5651,18 @@
        "en": "This is your school's definition. Learn it word for word.",
        "zh": "这是学校的定义，要一字不差地记住。"
       }
-     ]
+     ],
+     "img": {
+      "src": "lyra/b8-emwave.svg",
+      "alt": {
+       "en": "electromagnetic wave  电磁波",
+       "zh": "电磁波  electromagnetic wave"
+      },
+      "caption": {
+       "en": "A transverse wave that crosses empty space.",
+       "zh": "能穿过真空的横波。"
+      }
+     }
     },
     {
      "icon": "🌈",
@@ -5503,7 +5682,18 @@
        "en": "This is your school's definition. Learn it word for word.",
        "zh": "这是学校的定义，要一字不差地记住。"
       }
-     ]
+     ],
+     "img": {
+      "src": "lyra/b8-spectrum.svg",
+      "alt": {
+       "en": "electromagnetic spectrum  电磁波谱",
+       "zh": "电磁波谱  electromagnetic spectrum"
+      },
+      "caption": {
+       "en": "All 7 EM waves in order of frequency.",
+       "zh": "按频率排列的 7 种电磁波。"
+      }
+     }
     },
     {
      "icon": "📻",
@@ -5546,6 +5736,17 @@
        "radio waves": "无线电波",
        "gamma rays": "伽马射线"
       }
+     },
+     "img": {
+      "src": "lyra/b8-radio.svg",
+      "alt": {
+       "en": "radio wave  无线电波",
+       "zh": "无线电波  radio wave"
+      },
+      "caption": {
+       "en": "Radio, TV, phones and Wi-Fi.",
+       "zh": "广播、电视、手机和 Wi-Fi。"
+      }
      }
     },
     {
@@ -5566,7 +5767,18 @@
        "en": "This is your school's definition. Learn it word for word.",
        "zh": "这是学校的定义，要一字不差地记住。"
       }
-     ]
+     ],
+     "img": {
+      "src": "lyra/b8-microwave.svg",
+      "alt": {
+       "en": "microwave  微波",
+       "zh": "微波  microwave"
+      },
+      "caption": {
+       "en": "Cooking, radar and satellites.",
+       "zh": "加热食物、雷达和卫星。"
+      }
+     }
     },
     {
      "icon": "🌡️",
@@ -5586,7 +5798,18 @@
        "en": "This is your school's definition. Learn it word for word.",
        "zh": "这是学校的定义，要一字不差地记住。"
       }
-     ]
+     ],
+     "img": {
+      "src": "lyra/b8-infrared.svg",
+      "alt": {
+       "en": "infrared  红外线",
+       "zh": "红外线  infrared"
+      },
+      "caption": {
+       "en": "Heat, thermal cameras and TV remotes.",
+       "zh": "热、热成像相机和遥控器。"
+      }
+     }
     },
     {
      "icon": "👁️",
@@ -5606,7 +5829,18 @@
        "en": "This is your school's definition. Learn it word for word.",
        "zh": "这是学校的定义，要一字不差地记住。"
       }
-     ]
+     ],
+     "img": {
+      "src": "lyra/b8-visible.svg",
+      "alt": {
+       "en": "visible light  可见光",
+       "zh": "可见光  visible light"
+      },
+      "caption": {
+       "en": "The only part our eyes can see.",
+       "zh": "我们眼睛唯一能看到的部分。"
+      }
+     }
     },
     {
      "icon": "🔑",
@@ -5649,6 +5883,17 @@
        "sunburn": "晒伤",
        "echoes": "回声"
       }
+     },
+     "img": {
+      "src": "lyra/b8-uv.svg",
+      "alt": {
+       "en": "ultraviolet (UV)  紫外线",
+       "zh": "紫外线  ultraviolet (UV)"
+      },
+      "caption": {
+       "en": "From the Sun: causes sunburn, so use sunscreen.",
+       "zh": "来自太阳：会晒伤，要涂防晒霜。"
+      }
      }
     },
     {
@@ -5669,7 +5914,18 @@
        "en": "This is your school's definition. Learn it word for word.",
        "zh": "这是学校的定义，要一字不差地记住。"
       }
-     ]
+     ],
+     "img": {
+      "src": "lyra/b8-xray-hand.svg",
+      "alt": {
+       "en": "X-ray  X射线",
+       "zh": "X射线  X-ray"
+      },
+      "caption": {
+       "en": "X-rays pass through skin but not bone.",
+       "zh": "X 射线能穿过皮肤，但穿不过骨头。"
+      }
+     }
     },
     {
      "icon": "☢️",
@@ -5689,7 +5945,18 @@
        "en": "This is your school's definition. Learn it word for word.",
        "zh": "这是学校的定义，要一字不差地记住。"
       }
-     ]
+     ],
+     "img": {
+      "src": "lyra/b8-gamma.svg",
+      "alt": {
+       "en": "gamma ray  伽马射线",
+       "zh": "伽马射线  gamma ray"
+      },
+      "caption": {
+       "en": "Highest energy: from radioactive materials, used against cancer.",
+       "zh": "能量最高：来自放射性物质，用来治疗癌症。"
+      }
+     }
     },
     {
      "icon": "⚠️",
@@ -5709,7 +5976,18 @@
        "en": "This is your school's definition. Learn it word for word.",
        "zh": "这是学校的定义，要一字不差地记住。"
       }
-     ]
+     ],
+     "img": {
+      "src": "lyra/b8-ionising.svg",
+      "alt": {
+       "en": "ionising radiation  电离辐射",
+       "zh": "电离辐射  ionising radiation"
+      },
+      "caption": {
+       "en": "It knocks electrons out of atoms.",
+       "zh": "它把电子从原子里打出来。"
+      }
+     }
     },
     {
      "icon": "📏",
@@ -5797,6 +6075,56 @@
        "infrared": "红外线",
        "ultraviolet": "紫外线"
       }
+     },
+     "img": {
+      "src": "lyra/b8-order.svg",
+      "alt": {
+       "en": "The order of the EM spectrum",
+       "zh": "电磁波谱的顺序"
+      },
+      "caption": {
+       "en": "Rabbits Mate In Very Unusual eXpensive Gardens.",
+       "zh": "R M I V U X G 记顺序。"
+      }
+     }
+    },
+    {
+     "icon": "✏️",
+     "teach8": true,
+     "title": {
+      "en": "Draw it: the EM spectrum",
+      "zh": "画一画：电磁波谱"
+     },
+     "points": [
+      {
+       "en": "Draw 7 boxes in a row. Write the 7 waves in order: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
+       "zh": "画一排 7 个格子，按顺序写上 7 种波：无线电波、微波、红外线、可见光、紫外线、X 射线、伽马射线。"
+      },
+      {
+       "en": "Under each box, draw one thing it is used for (a radio, a microwave oven, a TV remote, an eye, the Sun, a bone, a hospital).",
+       "zh": "在每个格子下面画一样它的用途（收音机、微波炉、遥控器、眼睛、太阳、骨头、医院）。"
+      },
+      {
+       "en": "Draw an arrow underneath: low frequency → high frequency. Circle the 3 ionising ones in red.",
+       "zh": "在下面画箭头：低频 → 高频。用红笔圈出 3 种电离辐射。"
+      }
+     ],
+     "draw": {
+      "prompt": {
+       "en": "Draw the 7 EM waves in order, with a use for each.",
+       "zh": "按顺序画出 7 种电磁波，每种画一个用途。"
+      },
+      "labels": [
+       "radio",
+       "microwave",
+       "infrared",
+       "visible",
+       "ultraviolet",
+       "X-ray",
+       "gamma",
+       "low → high frequency",
+       "ionising"
+      ]
      }
     }
    ],
