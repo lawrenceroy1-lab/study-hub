@@ -1,0 +1,6950 @@
+{
+ "title": {
+  "en": "Maths Midterm: Chapters 7 to 9",
+  "zh": "数学期中：第 7 到 9 章"
+ },
+ "note": {
+  "en": "Original practice aligned to the school overview (GO MATH! Grade 6, Volume 2, Chapters 7 to 9). Not official or predicted exam questions.",
+  "zh": "根据学校考试大纲编写的原创练习（GO MATH! 六年级第二册第 7 到 9 章），不是官方或预测的考题。"
+ },
+ "examDates": "8, 9 and 11 December 2026 (maths day not given)",
+ "mastery": {
+  "needCorrect": 3,
+  "ofLast": 4,
+  "note": "A topic is mastered when at least 3 of its last 4 INDEPENDENT answers (no hint) are correct. Hinted answers are saved but do not count."
+ },
+ "supporting": [
+  {
+   "lesson": "7.4",
+   "title": "Identify Parts of Expressions",
+   "page": 375
+  },
+  {
+   "lesson": "7.6",
+   "title": "Use Algebraic Expressions",
+   "page": 389
+  },
+  {
+   "lesson": "8.2",
+   "title": "Write Equations",
+   "page": 427
+  },
+  {
+   "lesson": "8.3",
+   "title": "Investigate • Model and Solve Addition Equations",
+   "page": 433
+  }
+ ],
+ "chapters": [
+  {
+   "n": 7,
+   "title": "Algebra: Expressions",
+   "page": 355,
+   "review": 413
+  },
+  {
+   "n": 8,
+   "title": "Algebra: Equations and Inequalities",
+   "page": 419,
+   "review": 483
+  },
+  {
+   "n": 9,
+   "title": "Algebra: Relationships between Variables",
+   "page": 489,
+   "review": 523
+  }
+ ],
+ "topics": [
+  {
+   "id": "t7_1",
+   "lesson": "7.1",
+   "chapter": 7,
+   "school": "Exponents",
+   "title": "Exponents",
+   "page": 357,
+   "prereq": [],
+   "revisit": null,
+   "goal": {
+    "en": "Write and find the value of powers like 3⁴.",
+    "zh": "会写和计算像 3⁴ 这样的乘方。"
+   },
+   "vocab": [
+    {
+     "w": "base",
+     "en": "the number being multiplied",
+     "zh": "底数"
+    },
+    {
+     "w": "exponent",
+     "en": "how many times the base is multiplied",
+     "zh": "指数"
+    },
+    {
+     "w": "power",
+     "en": "a base with an exponent, like 3⁴",
+     "zh": "乘方"
+    }
+   ],
+   "img": "issie/m3-exponent.svg",
+   "example": {
+    "q": "Find 3⁴.",
+    "qzh": "求 3⁴。",
+    "steps": [
+     {
+      "en": "The base is 3, the exponent is 4.",
+      "zh": "底数 3，指数 4。",
+      "why": {
+       "en": "The exponent tells how many 3s to multiply.",
+       "zh": "指数告诉我们乘几个 3。"
+      }
+     },
+     {
+      "en": "Write 3 × 3 × 3 × 3.",
+      "zh": "写成 3 × 3 × 3 × 3。",
+      "why": {
+       "en": "Four 3s, multiplied.",
+       "zh": "4 个 3 相乘。"
+      }
+     },
+     {
+      "en": "3 × 3 = 9, 9 × 3 = 27, 27 × 3 = 81.",
+      "zh": "3 × 3 = 9，9 × 3 = 27，27 × 3 = 81。",
+      "why": {
+       "en": "Multiply one step at a time.",
+       "zh": "一步一步乘。"
+      }
+     }
+    ],
+    "answer": "81"
+   },
+   "guided": {
+    "id": "7.1-v0",
+    "level": "basic",
+    "q": "What is the value of 3⁴?",
+    "qzh": "3⁴ 的值是多少？",
+    "options": [
+     "81",
+     "7",
+     "27",
+     "12"
+    ],
+    "ozh": {
+     "81": "",
+     "7": "",
+     "27": "",
+     "12": ""
+    },
+    "answer": 0,
+    "why": {
+     "en": "3⁴ = 3 × 3 × 3 × 3 = 81.",
+     "zh": "3⁴ = 3 × 3 × 3 × 3 = 81。"
+    },
+    "wrong": {
+     "12": {
+      "en": "12 is 3 × 4. The exponent is NOT a multiplier.",
+      "zh": "12 是 3 × 4，指数不是乘数。"
+     },
+     "7": {
+      "en": "7 is 3 + 4. An exponent means repeated multiplication.",
+      "zh": "7 是 3 + 4，指数表示重复相乘。"
+     },
+     "27": {
+      "en": "27 is 3³: one 3 too few.",
+      "zh": "27 是 3³，少乘了一个 3。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Write the base as many times as the exponent says.",
+      "zh": "把底数按指数写那么多次。"
+     },
+     {
+      "en": "3 × 3 × 3 × 3: multiply two at a time.",
+      "zh": "3 × 3 × 3 × 3：两个两个乘。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "7.1-v0",
+     "level": "basic",
+     "q": "What is the value of 3⁴?",
+     "qzh": "3⁴ 的值是多少？",
+     "options": [
+      "81",
+      "7",
+      "27",
+      "12"
+     ],
+     "ozh": {
+      "81": "",
+      "7": "",
+      "27": "",
+      "12": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "3⁴ = 3 × 3 × 3 × 3 = 81.",
+      "zh": "3⁴ = 3 × 3 × 3 × 3 = 81。"
+     },
+     "wrong": {
+      "12": {
+       "en": "12 is 3 × 4. The exponent is NOT a multiplier.",
+       "zh": "12 是 3 × 4，指数不是乘数。"
+      },
+      "7": {
+       "en": "7 is 3 + 4. An exponent means repeated multiplication.",
+       "zh": "7 是 3 + 4，指数表示重复相乘。"
+      },
+      "27": {
+       "en": "27 is 3³: one 3 too few.",
+       "zh": "27 是 3³，少乘了一个 3。"
+      }
+     }
+    },
+    {
+     "id": "7.1-v1",
+     "level": "basic",
+     "q": "What is the value of 2⁵?",
+     "qzh": "2⁵ 的值是多少？",
+     "options": [
+      "32",
+      "10",
+      "7",
+      "16"
+     ],
+     "ozh": {
+      "32": "",
+      "10": "",
+      "7": "",
+      "16": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32.",
+      "zh": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32。"
+     },
+     "wrong": {
+      "10": {
+       "en": "10 is 2 × 5. The exponent is NOT a multiplier.",
+       "zh": "10 是 2 × 5，指数不是乘数。"
+      },
+      "7": {
+       "en": "7 is 2 + 5. An exponent means repeated multiplication.",
+       "zh": "7 是 2 + 5，指数表示重复相乘。"
+      },
+      "16": {
+       "en": "16 is 2⁴: one 2 too few.",
+       "zh": "16 是 2⁴，少乘了一个 2。"
+      }
+     }
+    },
+    {
+     "id": "7.1-v2",
+     "level": "basic",
+     "q": "What is the value of 5³?",
+     "qzh": "5³ 的值是多少？",
+     "options": [
+      "25",
+      "125",
+      "15",
+      "8"
+     ],
+     "ozh": {
+      "25": "",
+      "125": "",
+      "15": "",
+      "8": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "5³ = 5 × 5 × 5 = 125.",
+      "zh": "5³ = 5 × 5 × 5 = 125。"
+     },
+     "wrong": {
+      "15": {
+       "en": "15 is 5 × 3. The exponent is NOT a multiplier.",
+       "zh": "15 是 5 × 3，指数不是乘数。"
+      },
+      "8": {
+       "en": "8 is 5 + 3. An exponent means repeated multiplication.",
+       "zh": "8 是 5 + 3，指数表示重复相乘。"
+      },
+      "25": {
+       "en": "25 is 5²: one 5 too few.",
+       "zh": "25 是 5²，少乘了一个 5。"
+      }
+     }
+    },
+    {
+     "id": "7.1-v3",
+     "level": "basic",
+     "q": "What is the value of 10³?",
+     "qzh": "10³ 的值是多少？",
+     "options": [
+      "13",
+      "30",
+      "100",
+      "1000"
+     ],
+     "ozh": {
+      "13": "",
+      "30": "",
+      "100": "",
+      "1000": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "10³ = 10 × 10 × 10 = 1000.",
+      "zh": "10³ = 10 × 10 × 10 = 1000。"
+     },
+     "wrong": {
+      "30": {
+       "en": "30 is 10 × 3. The exponent is NOT a multiplier.",
+       "zh": "30 是 10 × 3，指数不是乘数。"
+      },
+      "13": {
+       "en": "13 is 10 + 3. An exponent means repeated multiplication.",
+       "zh": "13 是 10 + 3，指数表示重复相乘。"
+      },
+      "100": {
+       "en": "100 is 10²: one 10 too few.",
+       "zh": "100 是 10²，少乘了一个 10。"
+      }
+     }
+    },
+    {
+     "id": "7.1-v4",
+     "level": "basic",
+     "q": "What is the value of 6²?",
+     "qzh": "6² 的值是多少？",
+     "options": [
+      "6",
+      "12",
+      "8",
+      "36"
+     ],
+     "ozh": {
+      "6": "",
+      "12": "",
+      "8": "",
+      "36": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "6² = 6 × 6 = 36.",
+      "zh": "6² = 6 × 6 = 36。"
+     },
+     "wrong": {
+      "12": {
+       "en": "12 is 6 × 2. The exponent is NOT a multiplier.",
+       "zh": "12 是 6 × 2，指数不是乘数。"
+      },
+      "8": {
+       "en": "8 is 6 + 2. An exponent means repeated multiplication.",
+       "zh": "8 是 6 + 2，指数表示重复相乘。"
+      },
+      "6": {
+       "en": "6 is 6¹: one 6 too few.",
+       "zh": "6 是 6¹，少乘了一个 6。"
+      }
+     }
+    },
+    {
+     "id": "7.1-w",
+     "level": "basic",
+     "q": "Write 7 × 7 × 7 × 7 with an exponent.",
+     "qzh": "用指数写出 7 × 7 × 7 × 7。",
+     "options": [
+      "7 × 4",
+      "7³",
+      "7⁴",
+      "4⁷"
+     ],
+     "ozh": {
+      "7 × 4": "",
+      "7³": "",
+      "7⁴": "",
+      "4⁷": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "Four 7s are multiplied, so the base is 7 and the exponent is 4: 7⁴.",
+      "zh": "4 个 7 相乘，底数 7，指数 4：7⁴。"
+     },
+     "wrong": {
+      "7 × 4": {
+       "en": "7 × 4 means 7 added 4 times (28), not 7 multiplied by itself.",
+       "zh": "7 × 4 是 4 个 7 相加（28），不是 7 自乘。"
+      },
+      "4⁷": {
+       "en": "The base is the number being multiplied: 7. The exponent counts how many: 4.",
+       "zh": "底数是被乘的数 7，指数是个数 4。"
+      },
+      "7³": {
+       "en": "Count the 7s: there are 4, so the exponent is 4.",
+       "zh": "数一数有 4 个 7，所以指数是 4。"
+      }
+     }
+    },
+    {
+     "id": "7.1-z",
+     "level": "misconception",
+     "q": "What is 9⁰? (Any non-zero number to the power 0)",
+     "qzh": "9⁰ 等于多少？（非零数的 0 次方）",
+     "options": [
+      "0",
+      "90",
+      "1",
+      "9"
+     ],
+     "ozh": {
+      "0": "",
+      "90": "",
+      "1": "",
+      "9": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "9⁰ = 1. Pattern: 9² = 81, 9¹ = 9, 9⁰ = 1 (divide by 9 each time).",
+      "zh": "9⁰ = 1。规律：9² = 81，9¹ = 9，9⁰ = 1（每次除以 9）。"
+     },
+     "wrong": {
+      "0": {
+       "en": "Any non-zero number to the power 0 is 1, not 0.",
+       "zh": "非零数的 0 次方是 1，不是 0。"
+      },
+      "9": {
+       "en": "9 is 9¹. The power 0 gives 1.",
+       "zh": "9 是 9¹，0 次方得 1。"
+      },
+      "90": {
+       "en": "The 0 is not written after the 9. It is an exponent.",
+       "zh": "0 不是写在 9 后面，它是指数。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "7 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t7_2",
+   "lesson": "7.2",
+   "chapter": 7,
+   "school": "Evaluate Expressions Involving Exponents",
+   "title": "Evaluate Expressions Involving Exponents",
+   "page": 363,
+   "prereq": [
+    "t7_1"
+   ],
+   "revisit": "t7_1",
+   "goal": {
+    "en": "Use the order of operations with powers.",
+    "zh": "用运算顺序计算含乘方的式子。"
+   },
+   "vocab": [
+    {
+     "w": "order of operations",
+     "en": "brackets, powers, × and ÷, then + and −",
+     "zh": "运算顺序"
+    },
+    {
+     "w": "evaluate",
+     "en": "find the value",
+     "zh": "求值"
+    }
+   ],
+   "img": "issie/m3-order.svg",
+   "example": {
+    "q": "Find 2 + 3² and (2 + 3)².",
+    "qzh": "求 2 + 3² 和 (2 + 3)²。",
+    "steps": [
+     {
+      "en": "2 + 3²: no brackets, so do the power first: 3² = 9.",
+      "zh": "2 + 3²：没有括号，先算乘方 3² = 9。",
+      "why": {
+       "en": "Powers come before adding.",
+       "zh": "乘方在加法前。"
+      }
+     },
+     {
+      "en": "Then add: 2 + 9 = 11.",
+      "zh": "再加：2 + 9 = 11。",
+      "why": {
+       "en": "Only + is left.",
+       "zh": "只剩加法。"
+      }
+     },
+     {
+      "en": "(2 + 3)²: brackets first: 2 + 3 = 5, then 5² = 25.",
+      "zh": "(2 + 3)²：先算括号 5，再 5² = 25。",
+      "why": {
+       "en": "Brackets change the order.",
+       "zh": "括号改变顺序。"
+      }
+     }
+    ],
+    "answer": "11 and 25"
+   },
+   "guided": {
+    "id": "7.2-2",
+    "level": "apply",
+    "q": "20 − 2³ ÷ 4 = ?",
+    "qzh": "20 − 2³ ÷ 4 = ?",
+    "options": [
+     "3",
+     "16",
+     "8",
+     "18"
+    ],
+    "ozh": {
+     "3": "",
+     "16": "",
+     "8": "",
+     "18": ""
+    },
+    "answer": 3,
+    "why": {
+     "en": "Order: brackets, powers, × and ÷ left to right, + and − left to right. 20 − 2³ ÷ 4 = 18.",
+     "zh": "顺序：括号、乘方、乘除从左到右、加减从左到右。20 − 2³ ÷ 4 = 18。"
+    },
+    "wrong": {
+     "3": {
+      "en": "3 subtracts first. Do the power, then ÷, then −: 20 − 8 ÷ 4 = 20 − 2 = 18.",
+      "zh": "3 是先减了。先乘方，再除，再减：20 − 8 ÷ 4 = 20 − 2 = 18。"
+     },
+     "16": {
+      "en": "16 forgets the ÷ 4 step: 2³ ÷ 4 = 8 ÷ 4 = 2, so 20 − 2 = 18.",
+      "zh": "16 忘了 ÷ 4：2³ ÷ 4 = 8 ÷ 4 = 2，所以 20 − 2 = 18。"
+     },
+     "8": {
+      "en": "8 is just 2³. Finish: 8 ÷ 4 = 2, then 20 − 2 = 18.",
+      "zh": "8 只是 2³。继续：8 ÷ 4 = 2，再 20 − 2 = 18。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Do the power first.",
+      "zh": "先算乘方。"
+     },
+     {
+      "en": "2³ = 8. Then 8 ÷ 4, then subtract from 20.",
+      "zh": "2³ = 8，再 8 ÷ 4，最后用 20 减。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "7.2-0",
+     "level": "misconception",
+     "q": "2 + 3² = ?",
+     "qzh": "2 + 3² = ?",
+     "options": [
+      "11",
+      "13",
+      "10",
+      "25"
+     ],
+     "ozh": {
+      "11": "",
+      "13": "",
+      "10": "",
+      "25": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Order: brackets, powers, × and ÷ left to right, + and − left to right. 2 + 3² = 11.",
+      "zh": "顺序：括号、乘方、乘除从左到右、加减从左到右。2 + 3² = 11。"
+     },
+     "wrong": {
+      "25": {
+       "en": "25 is (2 + 3)². With no brackets, square the 3 first.",
+       "zh": "25 是 (2 + 3)²。没有括号时先算 3 的平方。"
+      },
+      "10": {
+       "en": "3² means 3 × 3 = 9, not 3 × 2 = 6. So 2 + 9 = 11.",
+       "zh": "3² 是 3 × 3 = 9，不是 3 × 2 = 6。所以 2 + 9 = 11。"
+      },
+      "13": {
+       "en": "Square first: 3² = 9, then 2 + 9 = 11, not 13.",
+       "zh": "先平方：3² = 9，再 2 + 9 = 11，不是 13。"
+      }
+     }
+    },
+    {
+     "id": "7.2-1",
+     "level": "misconception",
+     "q": "(2 + 3)² = ?",
+     "qzh": "(2 + 3)² = ?",
+     "options": [
+      "13",
+      "11",
+      "10",
+      "25"
+     ],
+     "ozh": {
+      "13": "",
+      "11": "",
+      "10": "",
+      "25": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "Order: brackets, powers, × and ÷ left to right, + and − left to right. (2 + 3)² = 25.",
+      "zh": "顺序：括号、乘方、乘除从左到右、加减从左到右。(2 + 3)² = 25。"
+     },
+     "wrong": {
+      "11": {
+       "en": "11 squares only the 3. Brackets come first: 2 + 3 = 5, then 5² = 25.",
+       "zh": "11 只算了 3 的平方。括号先算：2 + 3 = 5，再 5² = 25。"
+      },
+      "10": {
+       "en": "10 is 5 × 2. Squaring means 5 × 5 = 25.",
+       "zh": "10 是 5 × 2。平方是 5 × 5 = 25。"
+      },
+      "13": {
+       "en": "Brackets first: 2 + 3 = 5, then 5² = 25, not 13.",
+       "zh": "括号先算：2 + 3 = 5，再 5² = 25，不是 13。"
+      }
+     }
+    },
+    {
+     "id": "7.2-2",
+     "level": "apply",
+     "q": "20 − 2³ ÷ 4 = ?",
+     "qzh": "20 − 2³ ÷ 4 = ?",
+     "options": [
+      "3",
+      "16",
+      "8",
+      "18"
+     ],
+     "ozh": {
+      "3": "",
+      "16": "",
+      "8": "",
+      "18": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "Order: brackets, powers, × and ÷ left to right, + and − left to right. 20 − 2³ ÷ 4 = 18.",
+      "zh": "顺序：括号、乘方、乘除从左到右、加减从左到右。20 − 2³ ÷ 4 = 18。"
+     },
+     "wrong": {
+      "3": {
+       "en": "3 subtracts first. Do the power, then ÷, then −: 20 − 8 ÷ 4 = 20 − 2 = 18.",
+       "zh": "3 是先减了。先乘方，再除，再减：20 − 8 ÷ 4 = 20 − 2 = 18。"
+      },
+      "16": {
+       "en": "16 forgets the ÷ 4 step: 2³ ÷ 4 = 8 ÷ 4 = 2, so 20 − 2 = 18.",
+       "zh": "16 忘了 ÷ 4：2³ ÷ 4 = 8 ÷ 4 = 2，所以 20 − 2 = 18。"
+      },
+      "8": {
+       "en": "8 is just 2³. Finish: 8 ÷ 4 = 2, then 20 − 2 = 18.",
+       "zh": "8 只是 2³。继续：8 ÷ 4 = 2，再 20 − 2 = 18。"
+      }
+     }
+    },
+    {
+     "id": "7.2-3",
+     "level": "apply",
+     "q": "4 × 5² − 10 = ?",
+     "qzh": "4 × 5² − 10 = ?",
+     "options": [
+      "90",
+      "100",
+      "390",
+      "30"
+     ],
+     "ozh": {
+      "90": "",
+      "100": "",
+      "390": "",
+      "30": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Order: brackets, powers, × and ÷ left to right, + and − left to right. 4 × 5² − 10 = 90.",
+      "zh": "顺序：括号、乘方、乘除从左到右、加减从左到右。4 × 5² − 10 = 90。"
+     },
+     "wrong": {
+      "390": {
+       "en": "390 squares 4 × 5 first (20² = 400). Power first: 5² = 25, 4 × 25 = 100, 100 − 10 = 90.",
+       "zh": "390 是先算 4 × 5 再平方（20² = 400）。要先乘方：5² = 25，4 × 25 = 100，100 − 10 = 90。"
+      },
+      "30": {
+       "en": "30 uses 5 × 2 = 10 for 5². 5² = 25, so 4 × 25 − 10 = 90.",
+       "zh": "30 把 5² 算成 5 × 2 = 10。5² = 25，所以 4 × 25 − 10 = 90。"
+      },
+      "100": {
+       "en": "100 forgets to subtract 10: 100 − 10 = 90.",
+       "zh": "100 忘了减 10：100 − 10 = 90。"
+      }
+     }
+    },
+    {
+     "id": "7.2-4",
+     "level": "apply",
+     "q": "6 + 12 ÷ 2² = ?",
+     "qzh": "6 + 12 ÷ 2² = ?",
+     "options": [
+      "12",
+      "36",
+      "9",
+      "4.5"
+     ],
+     "ozh": {
+      "12": "",
+      "36": "",
+      "9": "",
+      "4.5": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "Order: brackets, powers, × and ÷ left to right, + and − left to right. 6 + 12 ÷ 2² = 9.",
+      "zh": "顺序：括号、乘方、乘除从左到右、加减从左到右。6 + 12 ÷ 2² = 9。"
+     },
+     "wrong": {
+      "4.5": {
+       "en": "4.5 adds first: 18 ÷ 4. Power, then ÷, then +: 12 ÷ 4 = 3, 6 + 3 = 9.",
+       "zh": "4.5 是先加了：18 ÷ 4。先乘方，再除，再加：12 ÷ 4 = 3，6 + 3 = 9。"
+      },
+      "36": {
+       "en": "36 does 6 + 12 = 18 then 18 × 2. Follow the order: 6 + 3 = 9.",
+       "zh": "36 是先算 6 + 12 = 18 再 18 × 2。按顺序：6 + 3 = 9。"
+      },
+      "12": {
+       "en": "12 uses 2² = 2: 12 ÷ 2 = 6, 6 + 6 = 12. But 2² = 4, so 12 ÷ 4 = 3, 6 + 3 = 9.",
+       "zh": "12 把 2² 当成 2：12 ÷ 2 = 6，6 + 6 = 12。其实 2² = 4，12 ÷ 4 = 3，6 + 3 = 9。"
+      }
+     }
+    },
+    {
+     "id": "7.2-5",
+     "level": "apply",
+     "q": "(10 − 4)² ÷ 3 = ?",
+     "qzh": "(10 − 4)² ÷ 3 = ?",
+     "options": [
+      "12",
+      "2",
+      "4",
+      "36"
+     ],
+     "ozh": {
+      "12": "",
+      "2": "",
+      "4": "",
+      "36": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Order: brackets, powers, × and ÷ left to right, + and − left to right. (10 − 4)² ÷ 3 = 12.",
+      "zh": "顺序：括号、乘方、乘除从左到右、加减从左到右。(10 − 4)² ÷ 3 = 12。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 forgets the square: (10 − 4) ÷ 3 = 6 ÷ 3 = 2. Square first: 6² = 36, then 36 ÷ 3 = 12.",
+       "zh": "2 忘了平方：(10 − 4) ÷ 3 = 6 ÷ 3 = 2。要先平方：6² = 36，再 36 ÷ 3 = 12。"
+      },
+      "4": {
+       "en": "4 is 12 ÷ 3: 6² is 36, not 12. So 36 ÷ 3 = 12.",
+       "zh": "4 是 12 ÷ 3。6² 是 36，不是 12，所以 36 ÷ 3 = 12。"
+      },
+      "36": {
+       "en": "36 forgets ÷ 3: 36 ÷ 3 = 12.",
+       "zh": "36 忘了 ÷ 3：36 ÷ 3 = 12。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t7_3",
+   "lesson": "7.3",
+   "chapter": 7,
+   "school": "Write Algebraic Expressions",
+   "title": "Write Algebraic Expressions",
+   "page": 369,
+   "prereq": [],
+   "revisit": null,
+   "goal": {
+    "en": "Turn words into algebraic expressions.",
+    "zh": "把文字变成代数式。"
+   },
+   "vocab": [
+    {
+     "w": "variable",
+     "en": "a letter that stands for a number",
+     "zh": "变量"
+    },
+    {
+     "w": "expression",
+     "en": "numbers, letters and signs with NO equals sign",
+     "zh": "代数式"
+    },
+    {
+     "w": "equation",
+     "en": "two sides joined by =",
+     "zh": "方程"
+    }
+   ],
+   "img": "issie/m3-word-expr.svg",
+   "example": {
+    "q": "Write: 7 less than a number n.",
+    "qzh": "写出：比 n 少 7。",
+    "steps": [
+     {
+      "en": "Find the start: the number n.",
+      "zh": "找起点：n。",
+      "why": {
+       "en": "'Less than' means we start with n.",
+       "zh": "less than 表示从 n 开始。"
+      }
+     },
+     {
+      "en": "Take 7 away: n − 7.",
+      "zh": "减去 7：n − 7。",
+      "why": {
+       "en": "'Less than' flips the order, so 7 comes second.",
+       "zh": "less than 反转顺序，7 在后面。"
+      }
+     }
+    ],
+    "answer": "n − 7"
+   },
+   "guided": {
+    "id": "7.3-0",
+    "level": "misconception",
+    "q": "Write: 8 less than n",
+    "qzh": "写出：比 n 少 8",
+    "options": [
+     "8n",
+     "8 − n",
+     "n − 8",
+     "n + 8"
+    ],
+    "ozh": {
+     "8n": "",
+     "8 − n": "",
+     "n − 8": "",
+     "n + 8": ""
+    },
+    "answer": 2,
+    "why": {
+     "en": "8 less than n means start with n and take away 8: n − 8.",
+     "zh": "比 n 少 8：从 n 开始减 8：n − 8。"
+    },
+    "wrong": {
+     "8 − n": {
+      "en": "'Less than' flips the order: take 8 away FROM n.",
+      "zh": "less than 会反转顺序：从 n 里减去 8。"
+     },
+     "8n": {
+      "en": "8n means 8 × n.",
+      "zh": "8n 是 8 × n。"
+     },
+     "n + 8": {
+      "en": "Less means subtract, not add.",
+      "zh": "少是减，不是加。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Which number do we start with?",
+      "zh": "从哪个数开始？"
+     },
+     {
+      "en": "Start with n, then subtract 8.",
+      "zh": "从 n 开始，再减 8。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "7.3-0",
+     "level": "misconception",
+     "q": "Write: 8 less than n",
+     "qzh": "写出：比 n 少 8",
+     "options": [
+      "8n",
+      "8 − n",
+      "n − 8",
+      "n + 8"
+     ],
+     "ozh": {
+      "8n": "",
+      "8 − n": "",
+      "n − 8": "",
+      "n + 8": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "8 less than n means start with n and take away 8: n − 8.",
+      "zh": "比 n 少 8：从 n 开始减 8：n − 8。"
+     },
+     "wrong": {
+      "8 − n": {
+       "en": "'Less than' flips the order: take 8 away FROM n.",
+       "zh": "less than 会反转顺序：从 n 里减去 8。"
+      },
+      "8n": {
+       "en": "8n means 8 × n.",
+       "zh": "8n 是 8 × n。"
+      },
+      "n + 8": {
+       "en": "Less means subtract, not add.",
+       "zh": "少是减，不是加。"
+      }
+     }
+    },
+    {
+     "id": "7.3-1",
+     "level": "basic",
+     "q": "Write: the quotient of x and 4",
+     "qzh": "写出：x 除以 4 的商",
+     "options": [
+      "x − 4",
+      "x ÷ 4",
+      "4x",
+      "4 ÷ x"
+     ],
+     "ozh": {
+      "x − 4": "",
+      "x ÷ 4": "",
+      "4x": "",
+      "4 ÷ x": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "Quotient means divide, in the order named: x ÷ 4.",
+      "zh": "商表示除，按说的顺序：x ÷ 4。"
+     },
+     "wrong": {
+      "4 ÷ x": {
+       "en": "The first number named (x) is divided by the second (4).",
+       "zh": "先说的 x 被后说的 4 除。"
+      },
+      "4x": {
+       "en": "4x means multiply.",
+       "zh": "4x 是乘法。"
+      },
+      "x − 4": {
+       "en": "Quotient means divide.",
+       "zh": "商是除法。"
+      }
+     }
+    },
+    {
+     "id": "7.3-2",
+     "level": "apply",
+     "q": "Write: 5 more than twice y",
+     "qzh": "写出：y 的两倍再加 5",
+     "options": [
+      "2(y + 5)",
+      "2y + 5",
+      "y + 7",
+      "5y + 2"
+     ],
+     "ozh": {
+      "2(y + 5)": "",
+      "2y + 5": "",
+      "y + 7": "",
+      "5y + 2": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "Twice y = 2y. 5 more = + 5. So 2y + 5.",
+      "zh": "y 的两倍 = 2y，再多 5 = + 5，所以 2y + 5。"
+     },
+     "wrong": {
+      "2(y + 5)": {
+       "en": "Twice y is 2y, then add 5. No brackets.",
+       "zh": "先 2y 再加 5，不用括号。"
+      },
+      "5y + 2": {
+       "en": "Twice means × 2, and 5 more means + 5.",
+       "zh": "两倍是 × 2，多 5 是 + 5。"
+      },
+      "y + 7": {
+       "en": "Twice y is 2y, not y + 2.",
+       "zh": "y 的两倍是 2y。"
+      }
+     }
+    },
+    {
+     "id": "7.3-3",
+     "level": "basic",
+     "q": "Which is an expression (not an equation)?",
+     "qzh": "哪个是代数式（不是方程）？",
+     "options": [
+      "3k + 2",
+      "k = 3",
+      "3k + 2 = 11",
+      "11 = 2 + 9"
+     ],
+     "ozh": {
+      "3k + 2": "",
+      "k = 3": "",
+      "3k + 2 = 11": "",
+      "11 = 2 + 9": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "An expression has no equals sign: 3k + 2.",
+      "zh": "代数式没有等号：3k + 2。"
+     },
+     "wrong": {
+      "3k + 2 = 11": {
+       "en": "It has an equals sign, so it is an equation.",
+       "zh": "有等号，是方程。"
+      },
+      "k = 3": {
+       "en": "It has an equals sign, so it is an equation.",
+       "zh": "有等号，是方程。"
+      },
+      "11 = 2 + 9": {
+       "en": "It has an equals sign, so it is an equation.",
+       "zh": "有等号，是方程。"
+      }
+     }
+    },
+    {
+     "id": "7.3-4",
+     "level": "apply",
+     "q": "Tickets cost $6 each. Write the cost of t tickets.",
+     "qzh": "每张票 6 美元，写出 t 张票的总价。",
+     "options": [
+      "t ÷ 6",
+      "6 + t",
+      "t + 6",
+      "6t"
+     ],
+     "ozh": {
+      "t ÷ 6": "",
+      "6 + t": "",
+      "t + 6": "",
+      "6t": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "t groups of $6: 6 × t = 6t.",
+      "zh": "t 个 6 美元：6 × t = 6t。"
+     },
+     "wrong": {
+      "t + 6": {
+       "en": "Each ticket adds $6 again and again: multiply.",
+       "zh": "每张都加 6：要用乘法。"
+      },
+      "t ÷ 6": {
+       "en": "More tickets cost more, so multiply, not divide.",
+       "zh": "票越多越贵，所以乘。"
+      },
+      "6 + t": {
+       "en": "That only adds one 6. Use 6 × t.",
+       "zh": "只加了一个 6，要 6 × t。"
+      }
+     }
+    },
+    {
+     "id": "7.3-5",
+     "level": "misconception",
+     "q": "Write: 10 minus the product of 3 and m",
+     "qzh": "写出：10 减去 3 和 m 的积",
+     "options": [
+      "(10 − 3)m",
+      "3m − 10",
+      "10 − 3 + m",
+      "10 − 3m"
+     ],
+     "ozh": {
+      "(10 − 3)m": "",
+      "3m − 10": "",
+      "10 − 3 + m": "",
+      "10 − 3m": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "The product of 3 and m is 3m. 10 minus it: 10 − 3m.",
+      "zh": "3 和 m 的积是 3m，10 减去它：10 − 3m。"
+     },
+     "wrong": {
+      "3m − 10": {
+       "en": "'10 minus ...' starts with 10.",
+       "zh": "10 minus 从 10 开始。"
+      },
+      "(10 − 3)m": {
+       "en": "The product 3m is found first, then taken from 10.",
+       "zh": "先算积 3m，再从 10 里减。"
+      },
+      "10 − 3 + m": {
+       "en": "Product means multiply 3 and m.",
+       "zh": "积表示 3 乘 m。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t7_5",
+   "lesson": "7.5",
+   "chapter": 7,
+   "school": "Evaluate Algebraic Expressions and Formulas",
+   "title": "Evaluate Algebraic Expressions and Formulas",
+   "page": 381,
+   "prereq": [
+    "t7_2",
+    "t7_3"
+   ],
+   "revisit": "t7_2",
+   "goal": {
+    "en": "Put a number in for a letter and calculate.",
+    "zh": "把数代入字母并计算。"
+   },
+   "vocab": [
+    {
+     "w": "substitute",
+     "en": "put a number in place of a letter",
+     "zh": "代入"
+    },
+    {
+     "w": "formula",
+     "en": "a rule written with letters, like A = l × w",
+     "zh": "公式"
+    }
+   ],
+   "img": "issie/m3-evaluate.svg",
+   "example": {
+    "q": "Evaluate 3x + 4 when x = 5.",
+    "qzh": "x = 5 时求 3x + 4。",
+    "steps": [
+     {
+      "en": "Replace x with (5): 3(5) + 4.",
+      "zh": "用 (5) 代替 x：3(5) + 4。",
+      "why": {
+       "en": "Brackets keep the number safe.",
+       "zh": "括号让代入更清楚。"
+      }
+     },
+     {
+      "en": "Multiply: 3 × 5 = 15.",
+      "zh": "先乘：3 × 5 = 15。",
+      "why": {
+       "en": "× comes before +.",
+       "zh": "乘在加前。"
+      }
+     },
+     {
+      "en": "Add: 15 + 4 = 19.",
+      "zh": "再加：15 + 4 = 19。",
+      "why": {
+       "en": "Finish with +.",
+       "zh": "最后加。"
+      }
+     }
+    ],
+    "answer": "19"
+   },
+   "guided": {
+    "id": "7.5-0",
+    "level": "basic",
+    "q": "Evaluate 3x + 4 when x = 5.",
+    "qzh": "x = 5 时，求 3x + 4。",
+    "options": [
+     "39",
+     "27",
+     "19",
+     "12"
+    ],
+    "ozh": {
+     "39": "",
+     "27": "",
+     "19": "",
+     "12": ""
+    },
+    "answer": 2,
+    "why": {
+     "en": "Put 5 in place of x: 3(5) + 4. Then follow the order of operations: 19.",
+     "zh": "用 5 代替 x：3(5) + 4，再按运算顺序算：19。"
+    },
+    "wrong": {
+     "39": {
+      "en": "3x means 3 × 5, not 35.",
+      "zh": "3x 是 3 × 5，不是 35。"
+     },
+     "12": {
+      "en": "12 is 3 + 5 + 4. 3x means multiply.",
+      "zh": "3x 是乘法（12；3 + 5 + 4. 3x）。"
+     },
+     "27": {
+      "en": "Multiply first: 3 × 5 = 15, then + 4.",
+      "zh": "先乘 15，再加 4（3 × 5 = 15）。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Put 5 where x is: 3 × 5 + 4.",
+      "zh": "把 5 放在 x 的位置：3 × 5 + 4。"
+     },
+     {
+      "en": "Multiply first.",
+      "zh": "先乘。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "7.5-0",
+     "level": "basic",
+     "q": "Evaluate 3x + 4 when x = 5.",
+     "qzh": "x = 5 时，求 3x + 4。",
+     "options": [
+      "39",
+      "27",
+      "19",
+      "12"
+     ],
+     "ozh": {
+      "39": "",
+      "27": "",
+      "19": "",
+      "12": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "Put 5 in place of x: 3(5) + 4. Then follow the order of operations: 19.",
+      "zh": "用 5 代替 x：3(5) + 4，再按运算顺序算：19。"
+     },
+     "wrong": {
+      "39": {
+       "en": "3x means 3 × 5, not 35.",
+       "zh": "3x 是 3 × 5，不是 35。"
+      },
+      "12": {
+       "en": "12 is 3 + 5 + 4. 3x means multiply.",
+       "zh": "3x 是乘法（12；3 + 5 + 4. 3x）。"
+      },
+      "27": {
+       "en": "Multiply first: 3 × 5 = 15, then + 4.",
+       "zh": "先乘 15，再加 4（3 × 5 = 15）。"
+      }
+     }
+    },
+    {
+     "id": "7.5-1",
+     "level": "basic",
+     "q": "Evaluate 2x² − 1 when x = 3.",
+     "qzh": "x = 3 时，求 2x² − 1。",
+     "options": [
+      "11",
+      "17",
+      "18",
+      "35"
+     ],
+     "ozh": {
+      "11": "",
+      "17": "",
+      "18": "",
+      "35": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "Put 3 in place of x: 2(3)² − 1. Then follow the order of operations: 17.",
+      "zh": "用 3 代替 x：2(3)² − 1，再按运算顺序算：17。"
+     },
+     "wrong": {
+      "35": {
+       "en": "Square first: 3² = 9, then × 2 = 18, − 1 = 17.",
+       "zh": "先平方 9，再 × 2，再 − 1（3² = 9；2 = 18, − 1 = 17）。"
+      },
+      "11": {
+       "en": "3² is 9, not 6.",
+       "zh": "3² 是 9，不是 6。"
+      },
+      "18": {
+       "en": "Do not forget − 1.",
+       "zh": "别忘了 − 1。"
+      }
+     }
+    },
+    {
+     "id": "7.5-2",
+     "level": "basic",
+     "q": "Evaluate (x + 6) ÷ 2 when x = 8.",
+     "qzh": "x = 8 时，求 (x + 6) ÷ 2。",
+     "options": [
+      "14",
+      "11",
+      "7",
+      "10"
+     ],
+     "ozh": {
+      "14": "",
+      "11": "",
+      "7": "",
+      "10": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "Put 8 in place of x: ((8) + 6) ÷ 2. Then follow the order of operations: 7.",
+      "zh": "用 8 代替 x：((8) + 6) ÷ 2，再按运算顺序算：7。"
+     },
+     "wrong": {
+      "11": {
+       "en": "Brackets first: 8 + 6 = 14, then ÷ 2.",
+       "zh": "先括号 14，再 ÷ 2（8 + 6 = 14）。"
+      },
+      "10": {
+       "en": "14 ÷ 2 = 7, not 10.",
+       "zh": "14 ÷ 2 = 7（10）。"
+      },
+      "14": {
+       "en": "Do not forget ÷ 2.",
+       "zh": "别忘了 ÷ 2。"
+      }
+     }
+    },
+    {
+     "id": "7.5-3",
+     "level": "basic",
+     "q": "Evaluate 20 − 4x when x = 3.",
+     "qzh": "x = 3 时，求 20 − 4x。",
+     "options": [
+      "8",
+      "32",
+      "17",
+      "48"
+     ],
+     "ozh": {
+      "8": "",
+      "32": "",
+      "17": "",
+      "48": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Put 3 in place of x: 20 − 4(3). Then follow the order of operations: 8.",
+      "zh": "用 3 代替 x：20 − 4(3)，再按运算顺序算：8。"
+     },
+     "wrong": {
+      "48": {
+       "en": "Multiply first: 4 × 3 = 12, then 20 − 12.",
+       "zh": "先乘 12，再 20 − 12（4 × 3 = 12）。"
+      },
+      "32": {
+       "en": "Subtract, do not add: 20 − 12 = 8.",
+       "zh": "要减：20 − 12 = 8。"
+      },
+      "17": {
+       "en": "4x is 4 × 3 = 12, not 4 − 1.",
+       "zh": "4x 是 12（4 × 3 = 12；4 − 1）。"
+      }
+     }
+    },
+    {
+     "id": "7.5-A",
+     "level": "apply",
+     "q": "A = l × w. Find the area when l = 9 cm and w = 4 cm.",
+     "qzh": "A = l × w，长 9 厘米、宽 4 厘米，面积是多少？",
+     "options": [
+      "13 cm²",
+      "36 cm²",
+      "26 cm",
+      "36 cm"
+     ],
+     "ozh": {
+      "13 cm²": "",
+      "36 cm²": "",
+      "26 cm": "",
+      "36 cm": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "A = 9 × 4 = 36 cm².",
+      "zh": "A = 9 × 4 = 36 cm²。"
+     },
+     "wrong": {
+      "13 cm²": {
+       "en": "13 is 9 + 4. Area multiplies.",
+       "zh": "13 是 9 + 4，面积要乘。"
+      },
+      "26 cm": {
+       "en": "26 is the perimeter (2 × 9 + 2 × 4). Area uses cm².",
+       "zh": "26 是周长，面积用 cm²（(2 × 9 + 2 × 4)）。"
+      },
+      "36 cm": {
+       "en": "Area is in square units: cm².",
+       "zh": "面积单位是平方厘米 cm²。"
+      }
+     }
+    },
+    {
+     "id": "7.5-d",
+     "level": "apply",
+     "q": "d = r × t. A bike goes r = 12 km per hour for t = 3 hours. Find d.",
+     "qzh": "d = r × t，自行车每小时 12 千米，骑 3 小时，路程 d 是多少？",
+     "options": [
+      "36 hours",
+      "36 km",
+      "15 km",
+      "4 km"
+     ],
+     "ozh": {
+      "36 hours": "",
+      "36 km": "",
+      "15 km": "",
+      "4 km": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "d = 12 × 3 = 36 km.",
+      "zh": "d = 12 × 3 = 36 千米。"
+     },
+     "wrong": {
+      "15 km": {
+       "en": "15 is 12 + 3. Distance = rate × time.",
+       "zh": "15 是 12 + 3，路程 = 速度 × 时间。"
+      },
+      "4 km": {
+       "en": "4 is 12 ÷ 3. Multiply instead.",
+       "zh": "4 是 12 ÷ 3，应该乘。"
+      },
+      "36 hours": {
+       "en": "d is a distance, so the unit is km.",
+       "zh": "d 是路程，单位是千米。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t7_7",
+   "lesson": "7.7",
+   "chapter": 7,
+   "school": "Combine Like Terms",
+   "title": "Problem Solving • Combine Like Terms",
+   "page": 395,
+   "prereq": [
+    "t7_3"
+   ],
+   "revisit": null,
+   "goal": {
+    "en": "Add and subtract like terms to make an expression simpler.",
+    "zh": "合并同类项化简代数式。"
+   },
+   "vocab": [
+    {
+     "w": "term",
+     "en": "a part of an expression joined by + or −",
+     "zh": "项"
+    },
+    {
+     "w": "coefficient",
+     "en": "the number in front of a variable",
+     "zh": "系数"
+    },
+    {
+     "w": "like terms",
+     "en": "terms with the same variable part",
+     "zh": "同类项"
+    }
+   ],
+   "img": "issie/m3-like-terms.svg",
+   "example": {
+    "q": "Simplify 4a + 3 + 2a.",
+    "qzh": "化简 4a + 3 + 2a。",
+    "steps": [
+     {
+      "en": "Find the like terms: 4a and 2a.",
+      "zh": "找同类项：4a 和 2a。",
+      "why": {
+       "en": "Same letter, same power.",
+       "zh": "字母相同，次数相同。"
+      }
+     },
+     {
+      "en": "Add their coefficients: 4 + 2 = 6, so 6a.",
+      "zh": "系数相加：4 + 2 = 6，得 6a。",
+      "why": {
+       "en": "4 a's and 2 a's make 6 a's.",
+       "zh": "4 个 a 加 2 个 a 是 6 个 a。"
+      }
+     },
+     {
+      "en": "The 3 has no a, so it stays: 6a + 3.",
+      "zh": "3 没有 a，保留：6a + 3。",
+      "why": {
+       "en": "Unlike terms cannot be added.",
+       "zh": "不同类项不能加。"
+      }
+     }
+    ],
+    "answer": "6a + 3"
+   },
+   "guided": {
+    "id": "7.7-2",
+    "level": "apply",
+    "q": "5a + 3 − 2a + 6 = ?",
+    "qzh": "5a + 3 − 2a + 6 = ?",
+    "options": [
+     "3a + 3",
+     "3a + 9",
+     "12a",
+     "7a + 9"
+    ],
+    "ozh": {
+     "3a + 3": "",
+     "3a + 9": "",
+     "12a": "",
+     "7a + 9": ""
+    },
+    "answer": 1,
+    "why": {
+     "en": "a-terms: 5a − 2a = 3a. Numbers: 3 + 6 = 9. Answer 3a + 9.",
+     "zh": "a 项：5a − 2a = 3a；数字：3 + 6 = 9。答案 3a + 9。"
+    },
+    "wrong": {
+     "7a + 9": {
+      "en": "It is − 2a, so 5a − 2a = 3a.",
+      "zh": "是 − 2a，所以 5a − 2a = 3a。"
+     },
+     "12a": {
+      "en": "Numbers and a-terms do not combine.",
+      "zh": "数字和 a 项不能合并。"
+     },
+     "3a + 3": {
+      "en": "3 + 6 = 9.",
+      "zh": "3 + 6 = 9。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Group the a-terms and the numbers.",
+      "zh": "把 a 项和数字分别放一起。"
+     },
+     {
+      "en": "5a − 2a and 3 + 6.",
+      "zh": "5a − 2a 和 3 + 6。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "7.7-0",
+     "level": "basic",
+     "q": "3x + 2x = ?",
+     "qzh": "3x + 2x = ?",
+     "options": [
+      "6x",
+      "5x²",
+      "5",
+      "5x"
+     ],
+     "ozh": {
+      "6x": "",
+      "5x²": "",
+      "5": "",
+      "5x": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "3 x's plus 2 x's is 5 x's: 5x.",
+      "zh": "3 个 x 加 2 个 x 是 5 个 x：5x。"
+     },
+     "wrong": {
+      "5x²": {
+       "en": "Adding x-terms does not change the power. 3 + 2 = 5 x's.",
+       "zh": "合并 x 项不改变次数（3 + 2 = 5 x）。"
+      },
+      "6x": {
+       "en": "Add the coefficients: 3 + 2 = 5, not 3 × 2.",
+       "zh": "系数相加 3 + 2 = 5。"
+      },
+      "5": {
+       "en": "The x stays: 5x.",
+       "zh": "x 要保留：5x。"
+      }
+     }
+    },
+    {
+     "id": "7.7-1",
+     "level": "misconception",
+     "q": "3x + 2 = ?",
+     "qzh": "3x + 2 = ?",
+     "options": [
+      "5x",
+      "3x + 2 (it cannot be combined)",
+      "5",
+      "6x"
+     ],
+     "ozh": {
+      "5x": "",
+      "3x + 2 (it cannot be combined)": "3x + 2（不能合并）",
+      "5": "",
+      "6x": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "Only like terms (same variable part) combine. 3x and 2 are unlike, so it stays 3x + 2.",
+      "zh": "只有同类项能合并。3x 和 2 不同类，所以保持 3x + 2。"
+     },
+     "wrong": {
+      "5x": {
+       "en": "2 has no x, so it is not a like term. You cannot add them.",
+       "zh": "2 没有 x，不是同类项，不能加。"
+      },
+      "5": {
+       "en": "3x and 2 are different kinds of terms.",
+       "zh": "3x 和 2 是不同的项。"
+      },
+      "6x": {
+       "en": "Never multiply 3 and 2 here.",
+       "zh": "这里不能把 3 和 2 相乘。"
+      }
+     }
+    },
+    {
+     "id": "7.7-2",
+     "level": "apply",
+     "q": "5a + 3 − 2a + 6 = ?",
+     "qzh": "5a + 3 − 2a + 6 = ?",
+     "options": [
+      "3a + 3",
+      "3a + 9",
+      "12a",
+      "7a + 9"
+     ],
+     "ozh": {
+      "3a + 3": "",
+      "3a + 9": "",
+      "12a": "",
+      "7a + 9": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "a-terms: 5a − 2a = 3a. Numbers: 3 + 6 = 9. Answer 3a + 9.",
+      "zh": "a 项：5a − 2a = 3a；数字：3 + 6 = 9。答案 3a + 9。"
+     },
+     "wrong": {
+      "7a + 9": {
+       "en": "It is − 2a, so 5a − 2a = 3a.",
+       "zh": "是 − 2a，所以 5a − 2a = 3a。"
+      },
+      "12a": {
+       "en": "Numbers and a-terms do not combine.",
+       "zh": "数字和 a 项不能合并。"
+      },
+      "3a + 3": {
+       "en": "3 + 6 = 9.",
+       "zh": "3 + 6 = 9。"
+      }
+     }
+    },
+    {
+     "id": "7.7-3",
+     "level": "basic",
+     "q": "4y + y = ?",
+     "qzh": "4y + y = ?",
+     "options": [
+      "5y²",
+      "5y",
+      "4y",
+      "4y²"
+     ],
+     "ozh": {
+      "5y²": "",
+      "5y": "",
+      "4y": "",
+      "4y²": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "y = 1y, so 4y + 1y = 5y.",
+      "zh": "y = 1y，所以 4y + 1y = 5y。"
+     },
+     "wrong": {
+      "4y": {
+       "en": "y means 1y, so add 1.",
+       "zh": "y 就是 1y，要加 1。"
+      },
+      "4y²": {
+       "en": "Adding does not make a square.",
+       "zh": "相加不会变成平方。"
+      },
+      "5y²": {
+       "en": "The power stays 1: 5y.",
+       "zh": "次数不变：5y（1）。"
+      }
+     }
+    },
+    {
+     "id": "7.7-4",
+     "level": "basic",
+     "q": "Which pair are like terms?",
+     "qzh": "哪一对是同类项？",
+     "options": [
+      "m and m²",
+      "6m and 6",
+      "2m and 2n",
+      "6m and 2m"
+     ],
+     "ozh": {
+      "m and m²": "",
+      "6m and 6": "",
+      "2m and 2n": "",
+      "6m and 2m": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "Like terms have the same variable part: 6m and 2m.",
+      "zh": "同类项变量部分相同：6m 和 2m。"
+     },
+     "wrong": {
+      "6m and 6": {
+       "en": "6 has no m.",
+       "zh": "6 没有 m。"
+      },
+      "m and m²": {
+       "en": "m and m² have different powers.",
+       "zh": "m 和 m² 次数不同。"
+      },
+      "2m and 2n": {
+       "en": "m and n are different variables.",
+       "zh": "m 和 n 是不同变量。"
+      }
+     }
+    },
+    {
+     "id": "7.7-5",
+     "level": "apply",
+     "q": "Pens cost p each. Lily buys 4 pens, then 3 more. Total cost?",
+     "qzh": "每支笔 p 元，Lily 先买 4 支，又买 3 支，总价？",
+     "options": [
+      "12p",
+      "7 + p",
+      "7p",
+      "p⁷"
+     ],
+     "ozh": {
+      "12p": "",
+      "7 + p": "",
+      "7p": "",
+      "p⁷": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "4p + 3p = 7p.",
+      "zh": "4p + 3p = 7p。"
+     },
+     "wrong": {
+      "12p": {
+       "en": "4 pens and 3 pens make 7 pens, not 4 × 3.",
+       "zh": "4 支加 3 支是 7 支。"
+      },
+      "7 + p": {
+       "en": "Each pen costs p: 7 × p.",
+       "zh": "每支 p 元：7 × p。"
+      },
+      "p⁷": {
+       "en": "Adding pens is not a power.",
+       "zh": "加笔数不是乘方。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t7_8",
+   "lesson": "7.8",
+   "chapter": 7,
+   "school": "Generate Equivalent Expressions",
+   "title": "Generate Equivalent Expressions",
+   "page": 401,
+   "prereq": [
+    "t7_7"
+   ],
+   "revisit": "t7_7",
+   "goal": {
+    "en": "Write equivalent expressions using the distributive property and like terms.",
+    "zh": "用分配律和合并同类项写等价式。"
+   },
+   "vocab": [
+    {
+     "w": "equivalent expressions",
+     "en": "always have the same value, whatever the variable is",
+     "zh": "等价式"
+    },
+    {
+     "w": "distributive property",
+     "en": "a(b + c) = ab + ac",
+     "zh": "分配律"
+    },
+    {
+     "w": "factor",
+     "en": "write as a product, like 3(2x + 3)",
+     "zh": "因式分解"
+    }
+   ],
+   "img": "issie/m3-distribute.svg",
+   "example": {
+    "q": "Write 3(x + 4) without brackets.",
+    "qzh": "去掉 3(x + 4) 的括号。",
+    "steps": [
+     {
+      "en": "Multiply 3 by x: 3x.",
+      "zh": "3 乘 x：3x。",
+      "why": {
+       "en": "The 3 multiplies every term inside.",
+       "zh": "3 乘括号里每一项。"
+      }
+     },
+     {
+      "en": "Multiply 3 by 4: 12.",
+      "zh": "3 乘 4：12。",
+      "why": {
+       "en": "Do not forget the second term.",
+       "zh": "别忘了第二项。"
+      }
+     },
+     {
+      "en": "Join them: 3x + 12.",
+      "zh": "合起来：3x + 12。",
+      "why": {
+       "en": "Same value for every x.",
+       "zh": "对每个 x 值都相等。"
+      }
+     }
+    ],
+    "answer": "3x + 12"
+   },
+   "guided": {
+    "id": "7.8-0",
+    "level": "basic",
+    "q": "3(x + 4) = ?",
+    "qzh": "3(x + 4) = ?",
+    "options": [
+     "3x + 7",
+     "x + 12",
+     "3x + 12",
+     "3x + 4"
+    ],
+    "ozh": {
+     "3x + 7": "",
+     "x + 12": "",
+     "3x + 12": "",
+     "3x + 4": ""
+    },
+    "answer": 2,
+    "why": {
+     "en": "Distributive property: 3 × x + 3 × 4 = 3x + 12.",
+     "zh": "分配律：3 × x + 3 × 4 = 3x + 12。"
+    },
+    "wrong": {
+     "3x + 4": {
+      "en": "Multiply 3 by EVERY term: 3 × 4 = 12.",
+      "zh": "3 要乘每一项：3 × 4 = 12。"
+     },
+     "x + 12": {
+      "en": "x must be multiplied by 3 too.",
+      "zh": "x 也要乘 3。"
+     },
+     "3x + 7": {
+      "en": "3 × 4 = 12, not 3 + 4.",
+      "zh": "3 × 4 = 12。"
+     }
+    },
+    "hints": [
+     {
+      "en": "The 3 multiplies x AND 4.",
+      "zh": "3 要乘 x 和 4。"
+     },
+     {
+      "en": "3 × x = 3x, 3 × 4 = ?",
+      "zh": "3 × x = 3x，3 × 4 = ?"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "7.8-0",
+     "level": "basic",
+     "q": "3(x + 4) = ?",
+     "qzh": "3(x + 4) = ?",
+     "options": [
+      "3x + 7",
+      "x + 12",
+      "3x + 12",
+      "3x + 4"
+     ],
+     "ozh": {
+      "3x + 7": "",
+      "x + 12": "",
+      "3x + 12": "",
+      "3x + 4": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "Distributive property: 3 × x + 3 × 4 = 3x + 12.",
+      "zh": "分配律：3 × x + 3 × 4 = 3x + 12。"
+     },
+     "wrong": {
+      "3x + 4": {
+       "en": "Multiply 3 by EVERY term: 3 × 4 = 12.",
+       "zh": "3 要乘每一项：3 × 4 = 12。"
+      },
+      "x + 12": {
+       "en": "x must be multiplied by 3 too.",
+       "zh": "x 也要乘 3。"
+      },
+      "3x + 7": {
+       "en": "3 × 4 = 12, not 3 + 4.",
+       "zh": "3 × 4 = 12。"
+      }
+     }
+    },
+    {
+     "id": "7.8-1",
+     "level": "apply",
+     "q": "Factor: 6x + 9",
+     "qzh": "因式分解：6x + 9",
+     "options": [
+      "9(6x + 1)",
+      "6(x + 9)",
+      "3(2x + 9)",
+      "3(2x + 3)"
+     ],
+     "ozh": {
+      "9(6x + 1)": "",
+      "6(x + 9)": "",
+      "3(2x + 9)": "",
+      "3(2x + 3)": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "3 divides both 6 and 9: 3(2x + 3). Check: 3 × 2x + 3 × 3 = 6x + 9.",
+      "zh": "3 同时整除 6 和 9：3(2x + 3)。检查：6x + 9。"
+     },
+     "wrong": {
+      "6(x + 9)": {
+       "en": "6 × 9 = 54, not 9. Check by multiplying back.",
+       "zh": "6 × 9 = 54，乘回去检查。"
+      },
+      "3(2x + 9)": {
+       "en": "3 × 9 = 27, not 9.",
+       "zh": "3 × 9 = 27。"
+      },
+      "9(6x + 1)": {
+       "en": "9 does not divide 6x evenly.",
+       "zh": "9 不能整除 6x。"
+      }
+     }
+    },
+    {
+     "id": "7.8-2",
+     "level": "apply",
+     "q": "2(a + 5) + 3a = ?",
+     "qzh": "2(a + 5) + 3a = ?",
+     "options": [
+      "5a + 5",
+      "2a + 10",
+      "15a",
+      "5a + 10"
+     ],
+     "ozh": {
+      "5a + 5": "",
+      "2a + 10": "",
+      "15a": "",
+      "5a + 10": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "2a + 10 + 3a = 5a + 10.",
+      "zh": "2a + 10 + 3a = 5a + 10。"
+     },
+     "wrong": {
+      "5a + 5": {
+       "en": "2 × 5 = 10.",
+       "zh": "2 × 5 = 10。"
+      },
+      "2a + 10": {
+       "en": "Then add 3a: 2a + 3a = 5a.",
+       "zh": "还要加 3a：5a（2a + 3a = 5a）。"
+      },
+      "15a": {
+       "en": "10 has no a, so it stays separate.",
+       "zh": "10 没有 a，单独保留。"
+      }
+     }
+    },
+    {
+     "id": "7.8-3",
+     "level": "basic",
+     "q": "4(2y − 1) = ?",
+     "qzh": "4(2y − 1) = ?",
+     "options": [
+      "8y − 1",
+      "8y − 4",
+      "8y + 4",
+      "6y − 4"
+     ],
+     "ozh": {
+      "8y − 1": "",
+      "8y − 4": "",
+      "8y + 4": "",
+      "6y − 4": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "4 × 2y − 4 × 1 = 8y − 4.",
+      "zh": "4 × 2y − 4 × 1 = 8y − 4。"
+     },
+     "wrong": {
+      "8y − 1": {
+       "en": "4 × 1 = 4: multiply every term.",
+       "zh": "4 × 1 = 4，每项都乘。"
+      },
+      "6y − 4": {
+       "en": "4 × 2y = 8y, not 6y.",
+       "zh": "4 × 2y = 8y（6y）。"
+      },
+      "8y + 4": {
+       "en": "Keep the minus sign: − 4.",
+       "zh": "保留减号：− 4。"
+      }
+     }
+    },
+    {
+     "id": "7.8-4",
+     "level": "misconception",
+     "q": "Which is NOT equivalent to 5(x + 2)?",
+     "qzh": "哪个不等于 5(x + 2)？",
+     "options": [
+      "5x + 2",
+      "5(2 + x)",
+      "5x + 10",
+      "x + x + x + x + x + 10"
+     ],
+     "ozh": {
+      "5x + 2": "",
+      "5(2 + x)": "",
+      "5x + 10": "",
+      "x + x + x + x + x + 10": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "5x + 2 forgets to multiply the 2 by 5. It is not equivalent.",
+      "zh": "5x + 2 忘了 2 乘 5，所以不等价。"
+     },
+     "wrong": {
+      "5x + 10": {
+       "en": "5x + 10 IS equivalent: 5 × x + 5 × 2.",
+       "zh": "5x + 10 是等价的（5 × x + 5 × 2）。"
+      },
+      "x + x + x + x + x + 10": {
+       "en": "That is 5x + 10, which IS equivalent.",
+       "zh": "这是 5x + 10，等价。"
+      },
+      "5(2 + x)": {
+       "en": "Order inside brackets does not matter: equivalent.",
+       "zh": "括号里顺序不影响，等价。"
+      }
+     }
+    },
+    {
+     "id": "7.8-5",
+     "level": "apply",
+     "q": "Factor: 12m + 8",
+     "qzh": "因式分解：12m + 8",
+     "options": [
+      "12(m + 8)",
+      "4(3m + 2)",
+      "2(6m + 8)",
+      "4(3m + 8)"
+     ],
+     "ozh": {
+      "12(m + 8)": "",
+      "4(3m + 2)": "",
+      "2(6m + 8)": "",
+      "4(3m + 8)": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "The biggest common factor is 4: 4(3m + 2). Check: 12m + 8.",
+      "zh": "最大公因数是 4：4(3m + 2)。检查：12m + 8。"
+     },
+     "wrong": {
+      "4(3m + 8)": {
+       "en": "4 × 8 = 32, not 8.",
+       "zh": "4 × 8 = 32。"
+      },
+      "2(6m + 8)": {
+       "en": "2 × 8 = 16, not 8. Use 2(6m + 4) or better 4(3m + 2).",
+       "zh": "2 × 8 = 16（2(6m + 4)；4(3m + 2)）。"
+      },
+      "12(m + 8)": {
+       "en": "12 × 8 = 96.",
+       "zh": "12 × 8 = 96。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t7_9",
+   "lesson": "7.9",
+   "chapter": 7,
+   "school": "Identify Equivalent Expressions",
+   "title": "Identify Equivalent Expressions",
+   "page": 407,
+   "prereq": [
+    "t7_8"
+   ],
+   "revisit": "t7_8",
+   "goal": {
+    "en": "Decide if two expressions are equivalent by simplifying.",
+    "zh": "通过化简判断两个式子是否等价。"
+   },
+   "vocab": [
+    {
+     "w": "equivalent",
+     "en": "equal for EVERY value of the variable",
+     "zh": "等价的"
+    },
+    {
+     "w": "simplify",
+     "en": "write in the shortest form",
+     "zh": "化简"
+    }
+   ],
+   "img": "issie/m3-distribute.svg",
+   "example": {
+    "q": "Are 4(x + 2) and 4x + 8 equivalent?",
+    "qzh": "4(x + 2) 和 4x + 8 等价吗？",
+    "steps": [
+     {
+      "en": "Simplify the first: 4 × x + 4 × 2 = 4x + 8.",
+      "zh": "化简第一个：4x + 8（4 × x + 4 × 2 = 4x + 8）。",
+      "why": {
+       "en": "Use the distributive property.",
+       "zh": "用分配律。"
+      }
+     },
+     {
+      "en": "Compare: 4x + 8 and 4x + 8 are the same.",
+      "zh": "比较：一样（4x + 8）。",
+      "why": {
+       "en": "Same simplest form means equivalent.",
+       "zh": "最简式相同就等价。"
+      }
+     },
+     {
+      "en": "Testing one value is not proof; simplifying is.",
+      "zh": "代一个值不算证明，化简才算。",
+      "why": {
+       "en": "Two expressions can match at one value by chance.",
+       "zh": "可能碰巧在一个值相等。"
+      }
+     }
+    ],
+    "answer": "Yes"
+   },
+   "guided": {
+    "id": "7.9-0",
+    "level": "basic",
+    "q": "Which is equivalent to 4(x + 2)?",
+    "qzh": "哪个等于 4(x + 2)？",
+    "options": [
+     "4x + 2",
+     "8x",
+     "x + 8",
+     "4x + 8"
+    ],
+    "ozh": {
+     "4x + 2": "",
+     "8x": "",
+     "x + 8": "",
+     "4x + 8": ""
+    },
+    "answer": 3,
+    "why": {
+     "en": "4(x + 2) = 4x + 8.",
+     "zh": "4(x + 2) = 4x + 8。"
+    },
+    "wrong": {
+     "4x + 2": {
+      "en": "4 × 2 = 8.",
+      "zh": "4 × 2 = 8。"
+     },
+     "x + 8": {
+      "en": "x must be × 4.",
+      "zh": "x 要乘 4。"
+     },
+     "8x": {
+      "en": "4x and 8 are unlike terms.",
+      "zh": "4x 和 8 不能合并。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Multiply 4 by both terms.",
+      "zh": "4 乘两项。"
+     },
+     {
+      "en": "4 × x and 4 × 2.",
+      "zh": "4 × x 和 4 × 2。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "7.9-0",
+     "level": "basic",
+     "q": "Which is equivalent to 4(x + 2)?",
+     "qzh": "哪个等于 4(x + 2)？",
+     "options": [
+      "4x + 2",
+      "8x",
+      "x + 8",
+      "4x + 8"
+     ],
+     "ozh": {
+      "4x + 2": "",
+      "8x": "",
+      "x + 8": "",
+      "4x + 8": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "4(x + 2) = 4x + 8.",
+      "zh": "4(x + 2) = 4x + 8。"
+     },
+     "wrong": {
+      "4x + 2": {
+       "en": "4 × 2 = 8.",
+       "zh": "4 × 2 = 8。"
+      },
+      "x + 8": {
+       "en": "x must be × 4.",
+       "zh": "x 要乘 4。"
+      },
+      "8x": {
+       "en": "4x and 8 are unlike terms.",
+       "zh": "4x 和 8 不能合并。"
+      }
+     }
+    },
+    {
+     "id": "7.9-1",
+     "level": "misconception",
+     "q": "x + x and x² both equal 4 when x = 2. Are they equivalent?",
+     "qzh": "x = 2 时 x + x 和 x² 都等于 4，它们等价吗？",
+     "options": [
+      "Yes, they match at x = 2.",
+      "We cannot tell.",
+      "Yes, both have x in them.",
+      "No: try x = 3. 6 and 9 are different."
+     ],
+     "ozh": {
+      "Yes, they match at x = 2.": "等价，x = 2 时相等。",
+      "We cannot tell.": "无法判断。",
+      "Yes, both have x in them.": "等价，都有 x。",
+      "No: try x = 3. 6 and 9 are different.": "不等价：x = 3 时是 6 和 9。"
+     },
+     "answer": 3,
+     "why": {
+      "en": "x + x = 2x. At x = 3: 2 × 3 = 6 but 3² = 9. Not equivalent.",
+      "zh": "x + x = 2x。x = 3 时 6 和 9 不同，不等价。"
+     },
+     "wrong": {
+      "Yes, they match at x = 2.": {
+       "en": "Matching at one value does not prove it. Equivalent means equal for EVERY value.",
+       "zh": "一个值相等不能证明，等价要对所有值都相等。"
+      },
+      "Yes, both have x in them.": {
+       "en": "Having x is not enough. x + x = 2x, not x².",
+       "zh": "x + x = 2x，不是 x²。"
+      },
+      "We cannot tell.": {
+       "en": "Simplify: x + x = 2x, which is not x². So no.",
+       "zh": "化简后 2x 不是 x²。"
+      }
+     }
+    },
+    {
+     "id": "7.9-2",
+     "level": "apply",
+     "q": "Are 2x + 3x and 5x equivalent?",
+     "qzh": "2x + 3x 和 5x 等价吗？",
+     "options": [
+      "No: one has two terms.",
+      "No: 2 + 3 = 6.",
+      "Only when x = 1.",
+      "Yes: 2x + 3x simplifies to 5x."
+     ],
+     "ozh": {
+      "No: one has two terms.": "不等价：一个有两项。",
+      "No: 2 + 3 = 6.": "不等价：2 + 3 = 6。",
+      "Only when x = 1.": "只有 x = 1 时。",
+      "Yes: 2x + 3x simplifies to 5x.": "等价：2x + 3x 化简为 5x。"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Simplify: 2x + 3x = 5x, so they are equivalent.",
+      "zh": "化简：2x + 3x = 5x，所以等价。"
+     },
+     "wrong": {
+      "No: one has two terms.": {
+       "en": "Combine like terms first: 2x + 3x = 5x.",
+       "zh": "先合并同类项（2x + 3x = 5x）。"
+      },
+      "Only when x = 1.": {
+       "en": "It works for every x after simplifying.",
+       "zh": "化简后对所有 x 成立。"
+      },
+      "No: 2 + 3 = 6.": {
+       "en": "2 + 3 = 5.",
+       "zh": "2 + 3 = 5。"
+      }
+     }
+    },
+    {
+     "id": "7.9-3",
+     "level": "apply",
+     "q": "Which is equivalent to 6a + 4a − 3?",
+     "qzh": "哪个等于 6a + 4a − 3？",
+     "options": [
+      "10a − 3",
+      "10a + 3",
+      "7a",
+      "24a − 3"
+     ],
+     "ozh": {
+      "10a − 3": "",
+      "10a + 3": "",
+      "7a": "",
+      "24a − 3": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "6a + 4a = 10a, so 10a − 3.",
+      "zh": "6a + 4a = 10a，所以 10a − 3。"
+     },
+     "wrong": {
+      "7a": {
+       "en": "− 3 has no a and stays separate.",
+       "zh": "− 3 没有 a，单独保留。"
+      },
+      "10a + 3": {
+       "en": "Keep the minus: − 3.",
+       "zh": "保留减号（3）。"
+      },
+      "24a − 3": {
+       "en": "6 + 4 = 10, not 6 × 4.",
+       "zh": "6 + 4 = 10。"
+      }
+     }
+    },
+    {
+     "id": "7.9-4",
+     "level": "apply",
+     "q": "Which pair is equivalent?",
+     "qzh": "哪一对等价？",
+     "options": [
+      "y + y and y²",
+      "3(y + 1) and 3y + 3",
+      "2(y + 4) and 2y + 4",
+      "3(y + 1) and 3y + 1"
+     ],
+     "ozh": {
+      "y + y and y²": "y + y 和 y²",
+      "3(y + 1) and 3y + 3": "3(y + 1) 和 3y + 3",
+      "2(y + 4) and 2y + 4": "2(y + 4) 和 2y + 4",
+      "3(y + 1) and 3y + 1": "3(y + 1) 和 3y + 1"
+     },
+     "answer": 1,
+     "why": {
+      "en": "3(y + 1) = 3y + 3 by the distributive property.",
+      "zh": "分配律：3(y + 1) = 3y + 3。"
+     },
+     "wrong": {
+      "3(y + 1) and 3y + 1": {
+       "en": "3 × 1 = 3, so 3y + 3.",
+       "zh": "3 × 1 = 3。"
+      },
+      "y + y and y²": {
+       "en": "y + y = 2y, not y².",
+       "zh": "y + y = 2y。"
+      },
+      "2(y + 4) and 2y + 4": {
+       "en": "2 × 4 = 8.",
+       "zh": "2 × 4 = 8。"
+      }
+     }
+    },
+    {
+     "id": "7.9-5",
+     "level": "misconception",
+     "q": "Emma says 5 + 2n is equivalent to 7n. Is she right?",
+     "qzh": "Emma 说 5 + 2n 等于 7n，对吗？",
+     "options": [
+      "Yes: order does not matter.",
+      "Yes: 5 + 2 = 7.",
+      "No: 5 and 2n are unlike terms.",
+      "Yes, when n = 1."
+     ],
+     "ozh": {
+      "Yes: order does not matter.": "对：顺序不重要。",
+      "Yes: 5 + 2 = 7.": "对：5 + 2 = 7。",
+      "No: 5 and 2n are unlike terms.": "不对：5 和 2n 不是同类项。",
+      "Yes, when n = 1.": "对，当 n = 1。"
+     },
+     "answer": 2,
+     "why": {
+      "en": "5 + 2n stays 5 + 2n. Test n = 2: 9 is not 14.",
+      "zh": "5 + 2n 不能化简。n = 2 时 9 不等于 14。"
+     },
+     "wrong": {
+      "Yes: 5 + 2 = 7.": {
+       "en": "5 has no n, so it cannot join 2n.",
+       "zh": "5 没有 n，不能和 2n 合并。"
+      },
+      "Yes, when n = 1.": {
+       "en": "At n = 1 both are 7, but at n = 2: 9 and 14. Not equivalent.",
+       "zh": "n = 2 时是 9 和 14，不等价（1；7）。"
+      },
+      "Yes: order does not matter.": {
+       "en": "Order is fine, but unlike terms cannot be added.",
+       "zh": "顺序没关系，但不同类项不能加。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t8_1",
+   "lesson": "8.1",
+   "chapter": 8,
+   "school": "Solutions of Equations",
+   "title": "Solutions of Equations",
+   "page": 421,
+   "prereq": [
+    "t7_5"
+   ],
+   "revisit": null,
+   "goal": {
+    "en": "Check if a number makes an equation true.",
+    "zh": "检查一个数能否让方程成立。"
+   },
+   "vocab": [
+    {
+     "w": "equation",
+     "en": "a statement that two things are equal",
+     "zh": "方程"
+    },
+    {
+     "w": "solution",
+     "en": "a value that makes the equation true",
+     "zh": "解"
+    }
+   ],
+   "img": "issie/m4-solution.svg",
+   "example": {
+    "q": "Is 7 a solution of x + 5 = 12?",
+    "qzh": "7 是 x + 5 = 12 的解吗？",
+    "steps": [
+     {
+      "en": "Put 7 in place of x: 7 + 5.",
+      "zh": "用 7 代替 x：7 + 5。",
+      "why": {
+       "en": "Substituting tests the value.",
+       "zh": "代入来检验。"
+      }
+     },
+     {
+      "en": "Work it out: 7 + 5 = 12.",
+      "zh": "算：7 + 5 = 12。",
+      "why": {
+       "en": "Find the left side's value.",
+       "zh": "算出左边。"
+      }
+     },
+     {
+      "en": "12 = 12: true, so 7 is a solution.",
+      "zh": "12 = 12，成立，7 是解。",
+      "why": {
+       "en": "Both sides match.",
+       "zh": "两边相等。"
+      }
+     }
+    ],
+    "answer": "Yes"
+   },
+   "guided": {
+    "id": "8.1-1",
+    "level": "basic",
+    "q": "Which value is a solution of 3x = 18?",
+    "qzh": "哪个是 3x = 18 的解？",
+    "options": [
+     "6",
+     "54",
+     "21",
+     "15"
+    ],
+    "ozh": {
+     "6": "",
+     "54": "",
+     "21": "",
+     "15": ""
+    },
+    "answer": 0,
+    "why": {
+     "en": "3 × 6 = 18. True.",
+     "zh": "3 × 6 = 18，成立。"
+    },
+    "wrong": {
+     "15": {
+      "en": "3 × 15 = 45, not 18.",
+      "zh": "3 × 15 = 45（18）。"
+     },
+     "21": {
+      "en": "3 × 21 = 63.",
+      "zh": "3 × 21 = 63。"
+     },
+     "54": {
+      "en": "3 × 54 = 162.",
+      "zh": "3 × 54 = 162。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Try each value: 3 × ? = 18.",
+      "zh": "逐个试：3 × ? = 18。"
+     },
+     {
+      "en": "Which number times 3 is 18?",
+      "zh": "哪个数乘 3 得 18？"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "8.1-0",
+     "level": "basic",
+     "q": "Is x = 7 a solution of x + 5 = 12?",
+     "qzh": "x = 7 是 x + 5 = 12 的解吗？",
+     "options": [
+      "Yes: 7 + 5 = 12",
+      "No: x must be 12",
+      "No: 7 + 5 = 13",
+      "Only if x = 5"
+     ],
+     "ozh": {
+      "Yes: 7 + 5 = 12": "是：7 + 5 = 12",
+      "No: x must be 12": "不是：x 必须是 12",
+      "No: 7 + 5 = 13": "不是：7 + 5 = 13",
+      "Only if x = 5": "只有 x = 5 时"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Substitute 7: 7 + 5 = 12. Both sides equal, so yes.",
+      "zh": "代入 7：7 + 5 = 12，两边相等，是解。"
+     },
+     "wrong": {
+      "No: 7 + 5 = 13": {
+       "en": "7 + 5 = 12, so it IS true.",
+       "zh": "7 + 5 = 12，成立。"
+      },
+      "No: x must be 12": {
+       "en": "Put 7 in: 7 + 5 = 12. True.",
+       "zh": "代入 7 成立（7 + 5 = 12）。"
+      },
+      "Only if x = 5": {
+       "en": "5 + 5 = 10, not 12.",
+       "zh": "5 + 5 = 10（12）。"
+      }
+     }
+    },
+    {
+     "id": "8.1-1",
+     "level": "basic",
+     "q": "Which value is a solution of 3x = 18?",
+     "qzh": "哪个是 3x = 18 的解？",
+     "options": [
+      "6",
+      "54",
+      "21",
+      "15"
+     ],
+     "ozh": {
+      "6": "",
+      "54": "",
+      "21": "",
+      "15": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "3 × 6 = 18. True.",
+      "zh": "3 × 6 = 18，成立。"
+     },
+     "wrong": {
+      "15": {
+       "en": "3 × 15 = 45, not 18.",
+       "zh": "3 × 15 = 45（18）。"
+      },
+      "21": {
+       "en": "3 × 21 = 63.",
+       "zh": "3 × 21 = 63。"
+      },
+      "54": {
+       "en": "3 × 54 = 162.",
+       "zh": "3 × 54 = 162。"
+      }
+     }
+    },
+    {
+     "id": "8.1-2",
+     "level": "misconception",
+     "q": "Is y = 4 a solution of y − 9 = 5?",
+     "qzh": "y = 4 是 y − 9 = 5 的解吗？",
+     "options": [
+      "Yes: 4 + 9 = 13",
+      "No: 4 − 9 is not 5",
+      "Yes, any y works",
+      "Yes: 9 − 4 = 5"
+     ],
+     "ozh": {
+      "Yes: 4 + 9 = 13": "是：4 + 9 = 13",
+      "No: 4 − 9 is not 5": "不是：4 − 9 不等于 5",
+      "Yes, any y works": "是，任何 y 都行",
+      "Yes: 9 − 4 = 5": "是：9 − 4 = 5"
+     },
+     "answer": 1,
+     "why": {
+      "en": "Substitute 4: 4 − 9 is not 5. The solution is 14 (14 − 9 = 5).",
+      "zh": "代入 4 不成立。解是 14（14 − 9 = 5）。"
+     },
+     "wrong": {
+      "Yes: 9 − 4 = 5": {
+       "en": "The equation is y − 9, not 9 − y. 4 − 9 is not 5.",
+       "zh": "是 y − 9，不是 9 − y（9 − y. 4 − 9；5）。"
+      },
+      "Yes: 4 + 9 = 13": {
+       "en": "13 is not 5, and it is − 9.",
+       "zh": "13 不等于 5（9）。"
+      },
+      "Yes, any y works": {
+       "en": "Only y = 14 works.",
+       "zh": "只有 y = 14 成立。"
+      }
+     }
+    },
+    {
+     "id": "8.1-3",
+     "level": "apply",
+     "q": "Which value is a solution of n ÷ 4 = 3?",
+     "qzh": "哪个是 n ÷ 4 = 3 的解？",
+     "options": [
+      "12",
+      "1",
+      "7",
+      "43"
+     ],
+     "ozh": {
+      "12": "",
+      "1": "",
+      "7": "",
+      "43": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "12 ÷ 4 = 3. True.",
+      "zh": "12 ÷ 4 = 3，成立。"
+     },
+     "wrong": {
+      "7": {
+       "en": "7 ÷ 4 is not 3.",
+       "zh": "7 ÷ 4 不等于 3。"
+      },
+      "1": {
+       "en": "1 ÷ 4 is not 3.",
+       "zh": "1 ÷ 4 不等于 3。"
+      },
+      "43": {
+       "en": "43 ÷ 4 is not 3.",
+       "zh": "43 ÷ 4 不等于 3。"
+      }
+     }
+    },
+    {
+     "id": "8.1-4",
+     "level": "apply",
+     "q": "Is a = 2.5 a solution of 2a = 5?",
+     "qzh": "a = 2.5 是 2a = 5 的解吗？",
+     "options": [
+      "No: decimals cannot be solutions",
+      "Yes: 2 × 2.5 = 5",
+      "No: 2 + 2.5 = 4.5",
+      "No: a must be 3"
+     ],
+     "ozh": {
+      "No: decimals cannot be solutions": "不是：小数不能是解",
+      "Yes: 2 × 2.5 = 5": "是：2 × 2.5 = 5",
+      "No: 2 + 2.5 = 4.5": "不是：2 + 2.5 = 4.5",
+      "No: a must be 3": "不是：a 必须是 3"
+     },
+     "answer": 1,
+     "why": {
+      "en": "2 × 2.5 = 5. True.",
+      "zh": "2 × 2.5 = 5，成立。"
+     },
+     "wrong": {
+      "No: decimals cannot be solutions": {
+       "en": "Decimals can be solutions. 2 × 2.5 = 5.",
+       "zh": "小数也可以是解（2 × 2.5 = 5）。"
+      },
+      "No: 2 + 2.5 = 4.5": {
+       "en": "2a means 2 × a.",
+       "zh": "2a 是乘法。"
+      },
+      "No: a must be 3": {
+       "en": "2 × 3 = 6, not 5.",
+       "zh": "2 × 3 = 6（5）。"
+      }
+     }
+    },
+    {
+     "id": "8.1-5",
+     "level": "basic",
+     "q": "Which value is a solution of 20 = k + 8?",
+     "qzh": "哪个是 20 = k + 8 的解？",
+     "options": [
+      "2.5",
+      "28",
+      "160",
+      "12"
+     ],
+     "ozh": {
+      "2.5": "",
+      "28": "",
+      "160": "",
+      "12": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "12 + 8 = 20. True.",
+      "zh": "12 + 8 = 20，成立。"
+     },
+     "wrong": {
+      "28": {
+       "en": "28 + 8 = 36, not 20.",
+       "zh": "28 + 8 = 36（20）。"
+      },
+      "160": {
+       "en": "160 + 8 = 168.",
+       "zh": "160 + 8 = 168。"
+      },
+      "2.5": {
+       "en": "2.5 + 8 = 10.5.",
+       "zh": "2.5 + 8 = 10.5。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t8_4",
+   "lesson": "8.4",
+   "chapter": 8,
+   "school": "Solve Addition and Subtraction Equations",
+   "title": "Solve Addition and Subtraction Equations",
+   "page": 439,
+   "prereq": [
+    "t8_1"
+   ],
+   "revisit": "t8_1",
+   "goal": {
+    "en": "Solve x + a = b and x − a = b with inverse operations.",
+    "zh": "用逆运算解加减方程。"
+   },
+   "vocab": [
+    {
+     "w": "inverse operation",
+     "en": "the opposite operation that undoes it (+ and −)",
+     "zh": "逆运算"
+    },
+    {
+     "w": "balance",
+     "en": "do the same to both sides",
+     "zh": "保持平衡"
+    }
+   ],
+   "img": "issie/m4-undo-plus.svg",
+   "example": {
+    "q": "Solve x + 9 = 15.",
+    "qzh": "解 x + 9 = 15。",
+    "steps": [
+     {
+      "en": "9 is added to x.",
+      "zh": "x 加了 9。",
+      "why": {
+       "en": "Find what is done to x.",
+       "zh": "看 x 做了什么运算。"
+      }
+     },
+     {
+      "en": "Subtract 9 from BOTH sides: x = 15 − 9.",
+      "zh": "两边都减 9：x = 15 − 9。",
+      "why": {
+       "en": "Subtracting undoes adding and keeps the balance.",
+       "zh": "减法抵消加法，保持平衡。"
+      }
+     },
+     {
+      "en": "x = 6. Check: 6 + 9 = 15.",
+      "zh": "x = 6。检查：6 + 9 = 15。",
+      "why": {
+       "en": "Always check in the original equation.",
+       "zh": "一定要代回原方程检查。"
+      }
+     }
+    ],
+    "answer": "6"
+   },
+   "guided": {
+    "id": "8.4-1",
+    "level": "basic",
+    "q": "y − 4 = 10. y = ?",
+    "qzh": "y − 4 = 10，y = ?",
+    "options": [
+     "14",
+     "4",
+     "40",
+     "6"
+    ],
+    "ozh": {
+     "14": "",
+     "4": "",
+     "40": "",
+     "6": ""
+    },
+    "answer": 0,
+    "why": {
+     "en": "Add 4 to both sides: y = 14. Check: 14 − 4 = 10.",
+     "zh": "两边加 4：y = 14。检查：14 − 4 = 10。"
+    },
+    "wrong": {
+     "6": {
+      "en": "To undo − 4, ADD 4: 10 + 4 = 14.",
+      "zh": "要抵消 − 4，加 4（10 + 4 = 14）。"
+     },
+     "4": {
+      "en": "4 is the number taken away.",
+      "zh": "4 是减去的数。"
+     },
+     "40": {
+      "en": "Do not multiply.",
+      "zh": "不要乘。"
+     }
+    },
+    "hints": [
+     {
+      "en": "What is done to y? It is − 4.",
+      "zh": "y 做了什么？− 4。"
+     },
+     {
+      "en": "Undo it: add 4 to both sides.",
+      "zh": "抵消：两边加 4。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "8.4-0",
+     "level": "basic",
+     "q": "x + 9 = 15. x = ?",
+     "qzh": "x + 9 = 15，x = ?",
+     "options": [
+      "9",
+      "24",
+      "6",
+      "15"
+     ],
+     "ozh": {
+      "9": "",
+      "24": "",
+      "6": "",
+      "15": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "Subtract 9 from both sides: x = 6. Check: 6 + 9 = 15.",
+      "zh": "两边减 9：x = 6。检查：6 + 9 = 15。"
+     },
+     "wrong": {
+      "24": {
+       "en": "24 adds 9. To undo + 9, subtract 9.",
+       "zh": "要抵消 + 9，应减 9（24）。"
+      },
+      "9": {
+       "en": "Subtract: 15 − 9 = 6.",
+       "zh": "15 − 9 = 6。"
+      },
+      "15": {
+       "en": "15 is the total, not x.",
+       "zh": "15 是总数。"
+      }
+     }
+    },
+    {
+     "id": "8.4-1",
+     "level": "basic",
+     "q": "y − 4 = 10. y = ?",
+     "qzh": "y − 4 = 10，y = ?",
+     "options": [
+      "14",
+      "4",
+      "40",
+      "6"
+     ],
+     "ozh": {
+      "14": "",
+      "4": "",
+      "40": "",
+      "6": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Add 4 to both sides: y = 14. Check: 14 − 4 = 10.",
+      "zh": "两边加 4：y = 14。检查：14 − 4 = 10。"
+     },
+     "wrong": {
+      "6": {
+       "en": "To undo − 4, ADD 4: 10 + 4 = 14.",
+       "zh": "要抵消 − 4，加 4（10 + 4 = 14）。"
+      },
+      "4": {
+       "en": "4 is the number taken away.",
+       "zh": "4 是减去的数。"
+      },
+      "40": {
+       "en": "Do not multiply.",
+       "zh": "不要乘。"
+      }
+     }
+    },
+    {
+     "id": "8.4-2",
+     "level": "misconception",
+     "q": "12 = a + 5. a = ?",
+     "qzh": "12 = a + 5，a = ?",
+     "options": [
+      "60",
+      "7",
+      "17",
+      "5"
+     ],
+     "ozh": {
+      "60": "",
+      "7": "",
+      "17": "",
+      "5": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "Subtract 5 from both sides: 7 = a. Check: 7 + 5 = 12.",
+      "zh": "两边减 5：a = 7（7 + 5 = 12）。"
+     },
+     "wrong": {
+      "17": {
+       "en": "a + 5 = 12, so subtract 5: a = 7.",
+       "zh": "要减 5（5 = 12；7）。"
+      },
+      "5": {
+       "en": "5 is added to a.",
+       "zh": "5 是加的数。"
+      },
+      "60": {
+       "en": "Do not multiply.",
+       "zh": "不要乘。"
+      }
+     }
+    },
+    {
+     "id": "8.4-3",
+     "level": "apply",
+     "q": "n − 2.5 = 4. n = ?",
+     "qzh": "n − 2.5 = 4，n = ?",
+     "options": [
+      "1.5",
+      "6.5",
+      "10",
+      "4"
+     ],
+     "ozh": {
+      "1.5": "",
+      "6.5": "",
+      "10": "",
+      "4": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "n = 4 + 2.5 = 6.5. Check: 6.5 − 2.5 = 4.",
+      "zh": "n = 4 + 2.5 = 6.5。"
+     },
+     "wrong": {
+      "1.5": {
+       "en": "Undo − 2.5 by adding 2.5.",
+       "zh": "加 2.5 抵消。"
+      },
+      "10": {
+       "en": "Add, do not multiply.",
+       "zh": "加，不是乘。"
+      },
+      "4": {
+       "en": "4 is the answer after subtracting.",
+       "zh": "4 是减后的结果。"
+      }
+     }
+    },
+    {
+     "id": "8.4-4",
+     "level": "apply",
+     "q": "Tom had some stickers and got 8 more. Now he has 23. How many at first? (s + 8 = 23)",
+     "qzh": "Tom 有一些贴纸，又得到 8 张，现在 23 张，原来几张？(s + 8 = 23)",
+     "options": [
+      "8",
+      "31",
+      "23",
+      "15"
+     ],
+     "ozh": {
+      "8": "",
+      "31": "",
+      "23": "",
+      "15": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "s = 23 − 8 = 15. Check: 15 + 8 = 23.",
+      "zh": "s = 23 − 8 = 15。"
+     },
+     "wrong": {
+      "31": {
+       "en": "He got MORE, so he had fewer at first: 23 − 8.",
+       "zh": "后来多了，原来更少（23 − 8）。"
+      },
+      "8": {
+       "en": "8 is how many he got.",
+       "zh": "8 是后来得的。"
+      },
+      "23": {
+       "en": "23 is the total now.",
+       "zh": "23 是现在的总数。"
+      }
+     }
+    },
+    {
+     "id": "8.4-5",
+     "level": "apply",
+     "q": "k + 3/4 = 2. k = ?",
+     "qzh": "k + 3/4 = 2，k = ?",
+     "options": [
+      "3/4",
+      "1 1/4",
+      "2 3/4",
+      "1 3/4"
+     ],
+     "ozh": {
+      "3/4": "",
+      "1 1/4": "",
+      "2 3/4": "",
+      "1 3/4": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "k = 2 − 3/4 = 1 1/4. Check: 1 1/4 + 3/4 = 2.",
+      "zh": "k = 2 − 3/4 = 1 1/4。"
+     },
+     "wrong": {
+      "2 3/4": {
+       "en": "Subtract 3/4, do not add.",
+       "zh": "要减 3/4。"
+      },
+      "3/4": {
+       "en": "3/4 is the number added.",
+       "zh": "3/4 是加的数。"
+      },
+      "1 3/4": {
+       "en": "2 − 3/4 = 1 1/4.",
+       "zh": "2 − 3/4 = 1 1/4。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t8_5",
+   "lesson": "8.5",
+   "chapter": 8,
+   "school": "Model and Solve Multiplication Equations",
+   "title": "Investigate • Model and Solve Multiplication Equations",
+   "page": 445,
+   "prereq": [
+    "t8_1"
+   ],
+   "revisit": "t8_1",
+   "goal": {
+    "en": "Use equal groups and a balance to solve 4x = 20.",
+    "zh": "用等分和天平模型解 4x = 20。"
+   },
+   "vocab": [
+    {
+     "w": "equal groups",
+     "en": "groups that each have the same amount",
+     "zh": "等分的组"
+    },
+    {
+     "w": "model",
+     "en": "a picture or object that shows the maths",
+     "zh": "模型"
+    }
+   ],
+   "img": "issie/m1-balance.svg",
+   "example": {
+    "q": "Solve 4x = 20 with a model.",
+    "qzh": "用模型解 4x = 20。",
+    "steps": [
+     {
+      "en": "Draw 4 equal boxes, each holding x.",
+      "zh": "画 4 个一样的盒子，每个装 x。",
+      "why": {
+       "en": "4x means 4 groups of x.",
+       "zh": "4x 表示 4 组 x。"
+      }
+     },
+     {
+      "en": "Share 20 into the 4 boxes.",
+      "zh": "把 20 平分到 4 个盒子。",
+      "why": {
+       "en": "Equal sharing is dividing.",
+       "zh": "平分就是除。"
+      }
+     },
+     {
+      "en": "Each box gets 5, so x = 5. Check: 4 × 5 = 20.",
+      "zh": "每个 5，x = 5。检查：4 × 5 = 20。",
+      "why": {
+       "en": "Check in the original equation.",
+       "zh": "代回检查。"
+      }
+     }
+    ],
+    "answer": "5"
+   },
+   "guided": {
+    "id": "8.5-0",
+    "level": "basic",
+    "q": "4 equal groups of x make 20. (4x = 20) x = ?",
+    "qzh": "4 组 x 共 20。(4x = 20) x = ?",
+    "options": [
+     "80",
+     "5",
+     "16",
+     "24"
+    ],
+    "ozh": {
+     "80": "",
+     "5": "",
+     "16": "",
+     "24": ""
+    },
+    "answer": 1,
+    "why": {
+     "en": "20 shared into 4 equal groups: 20 ÷ 4 = 5.",
+     "zh": "20 平分成 4 组：5。"
+    },
+    "wrong": {
+     "16": {
+      "en": "Subtracting 4 does not split into groups. Divide: 20 ÷ 4.",
+      "zh": "要平分，用除法（4；20 ÷ 4）。"
+     },
+     "80": {
+      "en": "Multiplying makes it bigger. Divide.",
+      "zh": "要除，不是乘。"
+     },
+     "24": {
+      "en": "Do not add.",
+      "zh": "不要加。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Share 20 into 4 equal groups.",
+      "zh": "把 20 平分成 4 组。"
+     },
+     {
+      "en": "20 ÷ 4 = ?",
+      "zh": "20 ÷ 4 = ?"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "8.5-0",
+     "level": "basic",
+     "q": "4 equal groups of x make 20. (4x = 20) x = ?",
+     "qzh": "4 组 x 共 20。(4x = 20) x = ?",
+     "options": [
+      "80",
+      "5",
+      "16",
+      "24"
+     ],
+     "ozh": {
+      "80": "",
+      "5": "",
+      "16": "",
+      "24": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "20 shared into 4 equal groups: 20 ÷ 4 = 5.",
+      "zh": "20 平分成 4 组：5。"
+     },
+     "wrong": {
+      "16": {
+       "en": "Subtracting 4 does not split into groups. Divide: 20 ÷ 4.",
+       "zh": "要平分，用除法（4；20 ÷ 4）。"
+      },
+      "80": {
+       "en": "Multiplying makes it bigger. Divide.",
+       "zh": "要除，不是乘。"
+      },
+      "24": {
+       "en": "Do not add.",
+       "zh": "不要加。"
+      }
+     }
+    },
+    {
+     "id": "8.5-1",
+     "level": "apply",
+     "q": "3 bags hold 21 marbles in all, each bag the same (3b = 21). b = ?",
+     "qzh": "3 袋共 21 颗弹珠，每袋一样 (3b = 21)，b = ?",
+     "options": [
+      "18",
+      "63",
+      "7",
+      "24"
+     ],
+     "ozh": {
+      "18": "",
+      "63": "",
+      "7": "",
+      "24": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "21 ÷ 3 = 7 marbles in each bag.",
+      "zh": "21 ÷ 3 = 7。"
+     },
+     "wrong": {
+      "18": {
+       "en": "18 is 21 − 3. Share 21 into 3 bags: divide.",
+       "zh": "要平分 21（18；21 − 3；3）。"
+      },
+      "63": {
+       "en": "That multiplies.",
+       "zh": "那是乘。"
+      },
+      "24": {
+       "en": "That adds.",
+       "zh": "那是加。"
+      }
+     }
+    },
+    {
+     "id": "8.5-2",
+     "level": "basic",
+     "q": "A balance: 5 equal blocks on the left, 30 g on the right (5w = 30). w = ?",
+     "qzh": "天平：左边 5 个一样的块，右边 30 克 (5w = 30)，w = ?",
+     "options": [
+      "35",
+      "6",
+      "25",
+      "150"
+     ],
+     "ozh": {
+      "35": "",
+      "6": "",
+      "25": "",
+      "150": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "Divide both sides by 5: w = 6 g.",
+      "zh": "两边除以 5：w = 6 克。"
+     },
+     "wrong": {
+      "25": {
+       "en": "25 is 30 − 5. Split 30 into 5 equal parts.",
+       "zh": "要分成 5 份（25；30 − 5；30）。"
+      },
+      "150": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除。"
+      },
+      "35": {
+       "en": "Do not add.",
+       "zh": "不要加。"
+      }
+     }
+    },
+    {
+     "id": "8.5-3",
+     "level": "misconception",
+     "q": "6x = 42. Which step solves it?",
+     "qzh": "6x = 42，用哪一步解？",
+     "options": [
+      "multiply both sides by 6",
+      "subtract 6 from both sides",
+      "add 6 to both sides",
+      "divide both sides by 6"
+     ],
+     "ozh": {
+      "multiply both sides by 6": "",
+      "subtract 6 from both sides": "",
+      "add 6 to both sides": "",
+      "divide both sides by 6": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "× 6 is undone by ÷ 6: x = 7.",
+      "zh": "÷ 6 抵消 × 6：x = 7。"
+     },
+     "wrong": {
+      "subtract 6 from both sides": {
+       "en": "6x means 6 × x, so undo × with ÷.",
+       "zh": "6x 是乘，用除抵消。"
+      },
+      "multiply both sides by 6": {
+       "en": "That makes it 36x.",
+       "zh": "那会变成 36x。"
+      },
+      "add 6 to both sides": {
+       "en": "Adding does not undo ×.",
+       "zh": "加法不能抵消乘法。"
+      }
+     }
+    },
+    {
+     "id": "8.5-4",
+     "level": "apply",
+     "q": "8 friends share the bill equally. Each pays $9. (b ÷ 8 = 9) What was the bill?",
+     "qzh": "8 个朋友平分账单，每人 9 美元 (b ÷ 8 = 9)，账单多少？",
+     "options": [
+      "$17",
+      "$72",
+      "$9",
+      "$1"
+     ],
+     "ozh": {
+      "$17": "",
+      "$72": "",
+      "$9": "",
+      "$1": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "b = 9 × 8 = 72.",
+      "zh": "b = 9 × 8 = 72。"
+     },
+     "wrong": {
+      "$17": {
+       "en": "Multiply, not add: 8 groups of $9.",
+       "zh": "8 组 9 美元，要乘。"
+      },
+      "$1": {
+       "en": "Undo ÷ 8 by × 8.",
+       "zh": "用 × 8 抵消 ÷ 8。"
+      },
+      "$9": {
+       "en": "$9 is one share.",
+       "zh": "9 是一份。"
+      }
+     }
+    },
+    {
+     "id": "8.5-5",
+     "level": "basic",
+     "q": "2 equal rows of chairs make 18 chairs (2r = 18). r = ?",
+     "qzh": "2 排一样多的椅子共 18 把 (2r = 18)，r = ?",
+     "options": [
+      "16",
+      "20",
+      "9",
+      "36"
+     ],
+     "ozh": {
+      "16": "",
+      "20": "",
+      "9": "",
+      "36": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "18 ÷ 2 = 9 chairs in each row.",
+      "zh": "18 ÷ 2 = 9。"
+     },
+     "wrong": {
+      "16": {
+       "en": "Divide 18 into 2 rows.",
+       "zh": "18 分成 2 排。"
+      },
+      "36": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除。"
+      },
+      "20": {
+       "en": "Do not add.",
+       "zh": "不要加。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t8_6",
+   "lesson": "8.6",
+   "chapter": 8,
+   "school": "Solve Multiplication and Division Equations",
+   "title": "Solve Multiplication and Division Equations",
+   "page": 451,
+   "prereq": [
+    "t8_5"
+   ],
+   "revisit": "t8_5",
+   "goal": {
+    "en": "Solve ax = b and x ÷ a = b, then check.",
+    "zh": "解乘除方程并检查。"
+   },
+   "vocab": [
+    {
+     "w": "inverse operation",
+     "en": "× and ÷ undo each other",
+     "zh": "逆运算"
+    },
+    {
+     "w": "check",
+     "en": "put the answer back into the equation",
+     "zh": "检查"
+    }
+   ],
+   "img": "issie/m1-balance.svg",
+   "example": {
+    "q": "Solve x ÷ 4 = 6.",
+    "qzh": "解 x ÷ 4 = 6。",
+    "steps": [
+     {
+      "en": "x is divided by 4.",
+      "zh": "x 被 4 除。",
+      "why": {
+       "en": "Find what is done to x.",
+       "zh": "看 x 做了什么。"
+      }
+     },
+     {
+      "en": "Multiply both sides by 4: x = 6 × 4.",
+      "zh": "两边乘 4：x = 6 × 4。",
+      "why": {
+       "en": "× undoes ÷.",
+       "zh": "乘抵消除。"
+      }
+     },
+     {
+      "en": "x = 24. Check: 24 ÷ 4 = 6.",
+      "zh": "x = 24。检查：24 ÷ 4 = 6。",
+      "why": {
+       "en": "Always check.",
+       "zh": "一定检查。"
+      }
+     }
+    ],
+    "answer": "24"
+   },
+   "guided": {
+    "id": "8.6-0",
+    "level": "basic",
+    "q": "5x = 35. x = ?",
+    "qzh": "5x = 35，x = ?",
+    "options": [
+     "7",
+     "30",
+     "175",
+     "40"
+    ],
+    "ozh": {
+     "7": "",
+     "30": "",
+     "175": "",
+     "40": ""
+    },
+    "answer": 0,
+    "why": {
+     "en": "Divide both sides by 5: x = 7. Check: 5 × 7 = 35.",
+     "zh": "两边除以 5：x = 7（5 × 7 = 35）。"
+    },
+    "wrong": {
+     "30": {
+      "en": "Undo × 5 by dividing.",
+      "zh": "用除法抵消（5）。"
+     },
+     "175": {
+      "en": "Divide, do not multiply.",
+      "zh": "要除。"
+     },
+     "40": {
+      "en": "Do not add.",
+      "zh": "不要加。"
+     }
+    },
+    "hints": [
+     {
+      "en": "x is multiplied by 5. What undoes that?",
+      "zh": "x 乘了 5，用什么抵消？"
+     },
+     {
+      "en": "Divide 35 by 5.",
+      "zh": "35 除以 5。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "8.6-0",
+     "level": "basic",
+     "q": "5x = 35. x = ?",
+     "qzh": "5x = 35，x = ?",
+     "options": [
+      "7",
+      "30",
+      "175",
+      "40"
+     ],
+     "ozh": {
+      "7": "",
+      "30": "",
+      "175": "",
+      "40": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Divide both sides by 5: x = 7. Check: 5 × 7 = 35.",
+      "zh": "两边除以 5：x = 7（5 × 7 = 35）。"
+     },
+     "wrong": {
+      "30": {
+       "en": "Undo × 5 by dividing.",
+       "zh": "用除法抵消（5）。"
+      },
+      "175": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除。"
+      },
+      "40": {
+       "en": "Do not add.",
+       "zh": "不要加。"
+      }
+     }
+    },
+    {
+     "id": "8.6-1",
+     "level": "basic",
+     "q": "x ÷ 4 = 6. x = ?",
+     "qzh": "x ÷ 4 = 6，x = ?",
+     "options": [
+      "1.5",
+      "2",
+      "24",
+      "10"
+     ],
+     "ozh": {
+      "1.5": "",
+      "2": "",
+      "24": "",
+      "10": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "Multiply both sides by 4: x = 24. Check: 24 ÷ 4 = 6.",
+      "zh": "两边乘 4：x = 24（24 ÷ 4 = 6）。"
+     },
+     "wrong": {
+      "1.5": {
+       "en": "Undo ÷ 4 by multiplying by 4.",
+       "zh": "用 × 4 抵消 ÷ 4。"
+      },
+      "10": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘。"
+      },
+      "2": {
+       "en": "Multiply, do not subtract.",
+       "zh": "要乘。"
+      }
+     }
+    },
+    {
+     "id": "8.6-2",
+     "level": "apply",
+     "q": "0.5m = 8. m = ?",
+     "qzh": "0.5m = 8，m = ?",
+     "options": [
+      "16",
+      "8.5",
+      "7.5",
+      "4"
+     ],
+     "ozh": {
+      "16": "",
+      "8.5": "",
+      "7.5": "",
+      "4": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "m = 8 ÷ 0.5 = 16. Check: half of 16 is 8.",
+      "zh": "m = 8 ÷ 0.5 = 16。"
+     },
+     "wrong": {
+      "4": {
+       "en": "8 ÷ 0.5 = 16 (half of what is 8?).",
+       "zh": "8 ÷ 0.5 = 16。"
+      },
+      "7.5": {
+       "en": "Divide, do not subtract.",
+       "zh": "要除。"
+      },
+      "8.5": {
+       "en": "Divide, do not add.",
+       "zh": "要除。"
+      }
+     }
+    },
+    {
+     "id": "8.6-3",
+     "level": "misconception",
+     "q": "y ÷ 3 = 9. Mia says y = 3. Is she right?",
+     "qzh": "y ÷ 3 = 9，Mia 说 y = 3，对吗？",
+     "options": [
+      "No, y = 12",
+      "No, y = 6",
+      "No, y = 27",
+      "Yes, 9 ÷ 3 = 3"
+     ],
+     "ozh": {
+      "No, y = 12": "",
+      "No, y = 6": "",
+      "No, y = 27": "",
+      "Yes, 9 ÷ 3 = 3": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "y = 9 × 3 = 27. Check: 27 ÷ 3 = 9.",
+      "zh": "y = 9 × 3 = 27。"
+     },
+     "wrong": {
+      "Yes, 9 ÷ 3 = 3": {
+       "en": "She divided again. Undo ÷ 3 by × 3: 27.",
+       "zh": "要用 × 3 抵消：27。"
+      },
+      "No, y = 12": {
+       "en": "12 ÷ 3 = 4, not 9.",
+       "zh": "12 ÷ 3 = 4（9）。"
+      },
+      "No, y = 6": {
+       "en": "6 ÷ 3 = 2, not 9.",
+       "zh": "6 ÷ 3 = 2（9）。"
+      }
+     }
+    },
+    {
+     "id": "8.6-4",
+     "level": "apply",
+     "q": "A pack of 6 juice boxes costs $9. Find the cost c of one box. (6c = 9)",
+     "qzh": "6 盒果汁 9 美元，每盒多少钱？(6c = 9)",
+     "options": [
+      "$0.67",
+      "$54",
+      "$3",
+      "$1.50"
+     ],
+     "ozh": {
+      "$0.67": "",
+      "$54": "",
+      "$3": "",
+      "$1.50": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "c = 9 ÷ 6 = 1.5, so $1.50.",
+      "zh": "c = 9 ÷ 6 = 1.5，即 1.50 美元。"
+     },
+     "wrong": {
+      "$54": {
+       "en": "Divide the total by 6.",
+       "zh": "总价除以 6。"
+      },
+      "$3": {
+       "en": "9 − 6 = 3 is wrong. Divide.",
+       "zh": "要除（9 − 6 = 3）。"
+      },
+      "$0.67": {
+       "en": "6 ÷ 9 is upside down. Use 9 ÷ 6.",
+       "zh": "要用 9 ÷ 6。"
+      }
+     }
+    },
+    {
+     "id": "8.6-5",
+     "level": "basic",
+     "q": "12 = 4n. n = ?",
+     "qzh": "12 = 4n，n = ?",
+     "options": [
+      "16",
+      "3",
+      "48",
+      "8"
+     ],
+     "ozh": {
+      "16": "",
+      "3": "",
+      "48": "",
+      "8": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "n = 12 ÷ 4 = 3. Check: 4 × 3 = 12.",
+      "zh": "n = 12 ÷ 4 = 3。"
+     },
+     "wrong": {
+      "48": {
+       "en": "Divide 12 by 4.",
+       "zh": "12 除以 4。"
+      },
+      "8": {
+       "en": "Do not subtract.",
+       "zh": "不要减。"
+      },
+      "16": {
+       "en": "Do not add.",
+       "zh": "不要加。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t8_7",
+   "lesson": "8.7",
+   "chapter": 8,
+   "school": "Equations with Fractions",
+   "title": "Problem Solving • Equations with Fractions",
+   "page": 457,
+   "prereq": [
+    "t8_4",
+    "t8_6"
+   ],
+   "revisit": "t8_6",
+   "goal": {
+    "en": "Solve equations that have fractions.",
+    "zh": "解含分数的方程。"
+   },
+   "vocab": [
+    {
+     "w": "reciprocal",
+     "en": "a fraction flipped, like 3/2 for 2/3",
+     "zh": "倒数"
+    },
+    {
+     "w": "common denominator",
+     "en": "the same bottom number, to add or subtract",
+     "zh": "公分母"
+    }
+   ],
+   "img": "issie/m4-bar.svg",
+   "example": {
+    "q": "Solve (2/3)x = 8.",
+    "qzh": "解 (2/3)x = 8。",
+    "steps": [
+     {
+      "en": "2/3 of x is 8: draw x as 3 equal parts, 2 of them are 8.",
+      "zh": "把 x 画成 3 份，其中 2 份是 8。",
+      "why": {
+       "en": "A bar model shows the fraction.",
+       "zh": "条形图表示分数。"
+      }
+     },
+     {
+      "en": "1 part = 8 ÷ 2 = 4.",
+      "zh": "1 份 = 8 ÷ 2 = 4。",
+      "why": {
+       "en": "Find one part first.",
+       "zh": "先求一份。"
+      }
+     },
+     {
+      "en": "x = 3 parts = 3 × 4 = 12. (Same as 8 × 3/2.)",
+      "zh": "x = 3 份 = 12（也就是 8 × 3/2）（3 × 4 = 12. (）。",
+      "why": {
+       "en": "Dividing by 2/3 is multiplying by 3/2.",
+       "zh": "除以 2/3 等于乘 3/2。"
+      }
+     }
+    ],
+    "answer": "12"
+   },
+   "guided": {
+    "id": "8.7-3",
+    "level": "basic",
+    "q": "(1/2)y = 5. y = ?",
+    "qzh": "(1/2)y = 5，y = ?",
+    "options": [
+     "2 1/2",
+     "5 1/2",
+     "4 1/2",
+     "10"
+    ],
+    "ozh": {
+     "2 1/2": "",
+     "5 1/2": "",
+     "4 1/2": "",
+     "10": ""
+    },
+    "answer": 3,
+    "why": {
+     "en": "y = 5 ÷ 1/2 = 5 × 2 = 10.",
+     "zh": "y = 5 × 2 = 10（5 ÷ 1/2 = 5 × 2 = 10）。"
+    },
+    "wrong": {
+     "2 1/2": {
+      "en": "Half of y is 5, so y is double: 10.",
+      "zh": "y 的一半是 5，y 是 10。"
+     },
+     "5 1/2": {
+      "en": "Do not add 1/2.",
+      "zh": "不要加（1/2）。"
+     },
+     "4 1/2": {
+      "en": "Do not subtract.",
+      "zh": "不要减。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Half of y is 5.",
+      "zh": "y 的一半是 5。"
+     },
+     {
+      "en": "So y is double 5.",
+      "zh": "所以 y 是 5 的两倍。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "8.7-0",
+     "level": "apply",
+     "q": "x ÷ 3 = 2/5. x = ?",
+     "qzh": "x ÷ 3 = 2/5，x = ?",
+     "options": [
+      "5/6",
+      "2/5",
+      "2/15",
+      "1 1/5"
+     ],
+     "ozh": {
+      "5/6": "",
+      "2/5": "",
+      "2/15": "",
+      "1 1/5": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "x = 2/5 × 3 = 6/5 = 1 1/5.",
+      "zh": "x = 2/5 × 3 = 6/5 = 1 1/5。"
+     },
+     "wrong": {
+      "2/15": {
+       "en": "That divides again. Undo ÷ 3 by × 3: 2/5 × 3.",
+       "zh": "要乘 3（2/5 × 3）。"
+      },
+      "5/6": {
+       "en": "That flips the answer.",
+       "zh": "把答案倒过来了。"
+      },
+      "2/5": {
+       "en": "2/5 is the result after ÷ 3, not x.",
+       "zh": "2/5 是除后的结果（3）。"
+      }
+     }
+    },
+    {
+     "id": "8.7-1",
+     "level": "apply",
+     "q": "(2/3)x = 8. x = ?",
+     "qzh": "(2/3)x = 8，x = ?",
+     "options": [
+      "5 1/3",
+      "12",
+      "4",
+      "2 2/3"
+     ],
+     "ozh": {
+      "5 1/3": "",
+      "12": "",
+      "4": "",
+      "2 2/3": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "x = 8 ÷ 2/3 = 8 × 3/2 = 12. Check: 2/3 of 12 is 8.",
+      "zh": "x = 8 × 3/2 = 12。"
+     },
+     "wrong": {
+      "5 1/3": {
+       "en": "That multiplies by 2/3. Divide by 2/3 (× 3/2).",
+       "zh": "要除以 2/3。"
+      },
+      "2 2/3": {
+       "en": "8 ÷ 3 forgets the 2. 2/3 of x is 8, so x is 12.",
+       "zh": "x 的 2/3 是 8，x 是 12。"
+      },
+      "4": {
+       "en": "4 is 1/3 of x. x is 3 × 4.",
+       "zh": "4 是 x 的 1/3。"
+      }
+     }
+    },
+    {
+     "id": "8.7-2",
+     "level": "basic",
+     "q": "x + 1/4 = 3/4. x = ?",
+     "qzh": "x + 1/4 = 3/4，x = ?",
+     "options": [
+      "1/4",
+      "1",
+      "1/2",
+      "3/16"
+     ],
+     "ozh": {
+      "1/4": "",
+      "1": "",
+      "1/2": "",
+      "3/16": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "x = 3/4 − 1/4 = 2/4 = 1/2.",
+      "zh": "x = 3/4 − 1/4 = 1/2。"
+     },
+     "wrong": {
+      "1": {
+       "en": "Subtract 1/4, do not add.",
+       "zh": "要减 1/4。"
+      },
+      "3/16": {
+       "en": "Do not multiply.",
+       "zh": "不要乘。"
+      },
+      "1/4": {
+       "en": "Subtract the tops: 3/4 − 1/4 = 2/4 = 1/2. 2/8 is too small.",
+       "zh": "3/4 − 1/4 = 2/4 = 1/2（3/4 − 1/4 = 2/4 = 1/2. 2/8）。"
+      }
+     }
+    },
+    {
+     "id": "8.7-3",
+     "level": "basic",
+     "q": "(1/2)y = 5. y = ?",
+     "qzh": "(1/2)y = 5，y = ?",
+     "options": [
+      "2 1/2",
+      "5 1/2",
+      "4 1/2",
+      "10"
+     ],
+     "ozh": {
+      "2 1/2": "",
+      "5 1/2": "",
+      "4 1/2": "",
+      "10": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "y = 5 ÷ 1/2 = 5 × 2 = 10.",
+      "zh": "y = 5 × 2 = 10（5 ÷ 1/2 = 5 × 2 = 10）。"
+     },
+     "wrong": {
+      "2 1/2": {
+       "en": "Half of y is 5, so y is double: 10.",
+       "zh": "y 的一半是 5，y 是 10。"
+      },
+      "5 1/2": {
+       "en": "Do not add 1/2.",
+       "zh": "不要加（1/2）。"
+      },
+      "4 1/2": {
+       "en": "Do not subtract.",
+       "zh": "不要减。"
+      }
+     }
+    },
+    {
+     "id": "8.7-4",
+     "level": "apply",
+     "q": "Sophie read 3/5 of her book. That is 24 pages. ((3/5)p = 24) How many pages in the book?",
+     "qzh": "Sophie 读了 3/5，共 24 页 ((3/5)p = 24)，书有几页？",
+     "options": [
+      "40",
+      "8",
+      "14 2/5",
+      "120"
+     ],
+     "ozh": {
+      "40": "",
+      "8": "",
+      "14 2/5": "",
+      "120": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "1/5 of the book = 24 ÷ 3 = 8. Whole = 5 × 8 = 40 pages.",
+      "zh": "1/5 = 8，全部 = 40 页（24 ÷ 3 = 8）。"
+     },
+     "wrong": {
+      "14 2/5": {
+       "en": "That multiplies by 3/5. Divide by 3/5.",
+       "zh": "要除以 3/5。"
+      },
+      "8": {
+       "en": "8 is 1/5 of the book. 5 × 8 = 40.",
+       "zh": "8 是 1/5（5 × 8 = 40）。"
+      },
+      "120": {
+       "en": "120 multiplies by 5 but forgets ÷ 3.",
+       "zh": "忘了除以 3（120；5）。"
+      }
+     }
+    },
+    {
+     "id": "8.7-5",
+     "level": "apply",
+     "q": "m − 2/3 = 1/6. m = ?",
+     "qzh": "m − 2/3 = 1/6，m = ?",
+     "options": [
+      "1/9",
+      "-1/2",
+      "5/6",
+      "1/3"
+     ],
+     "ozh": {
+      "1/9": "",
+      "-1/2": "",
+      "5/6": "",
+      "1/3": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "m = 1/6 + 2/3 = 1/6 + 4/6 = 5/6.",
+      "zh": "m = 1/6 + 4/6 = 5/6（1/6 + 2/3 = 1/6 + 4/6 = 5/6）。"
+     },
+     "wrong": {
+      "-1/2": {
+       "en": "Add 2/3 to undo − 2/3.",
+       "zh": "要加 2/3。"
+      },
+      "1/9": {
+       "en": "Do not multiply.",
+       "zh": "不要乘。"
+      },
+      "1/3": {
+       "en": "Use a common denominator: 2/3 = 4/6, so 1/6 + 4/6 = 5/6.",
+       "zh": "通分：4/6 + 1/6 = 5/6（2/3 = 4/6）。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t8_8",
+   "lesson": "8.8",
+   "chapter": 8,
+   "school": "Solutions of Inequalities",
+   "title": "Solutions of Inequalities",
+   "page": 465,
+   "prereq": [
+    "t8_1"
+   ],
+   "revisit": null,
+   "goal": {
+    "en": "Test values to find solutions of an inequality.",
+    "zh": "代入数值找不等式的解。"
+   },
+   "vocab": [
+    {
+     "w": "inequality",
+     "en": "a statement with >, <, ≥ or ≤",
+     "zh": "不等式"
+    },
+    {
+     "w": "solution",
+     "en": "any value that makes it true",
+     "zh": "解"
+    }
+   ],
+   "img": "issie/m5-solutions.svg",
+   "example": {
+    "q": "Is 5 a solution of x > 5? Is 6?",
+    "qzh": "5 是 x > 5 的解吗？6 呢？",
+    "steps": [
+     {
+      "en": "Test 5: is 5 > 5? No, 5 equals 5.",
+      "zh": "试 5：5 > 5？不，相等。",
+      "why": {
+       "en": "> means strictly more.",
+       "zh": "> 表示严格大于。"
+      }
+     },
+     {
+      "en": "Test 6: is 6 > 5? Yes.",
+      "zh": "试 6：6 > 5？是。",
+      "why": {
+       "en": "6 is more than 5.",
+       "zh": "6 大于 5。"
+      }
+     },
+     {
+      "en": "Many more work: 5.1, 7, 100...",
+      "zh": "还有很多：5.1、7、100……",
+      "why": {
+       "en": "Inequalities have many solutions.",
+       "zh": "不等式有很多解。"
+      }
+     }
+    ],
+    "answer": "5 no, 6 yes"
+   },
+   "guided": {
+    "id": "8.8-0",
+    "level": "basic",
+    "q": "Which value is a solution of x > 5?",
+    "qzh": "哪个是 x > 5 的解？",
+    "options": [
+     "0",
+     "4",
+     "6",
+     "5"
+    ],
+    "ozh": {
+     "0": "",
+     "4": "",
+     "6": "",
+     "5": ""
+    },
+    "answer": 2,
+    "why": {
+     "en": "6 is more than 5, so it is a solution.",
+     "zh": "6 大于 5，是解。"
+    },
+    "wrong": {
+     "5": {
+      "en": "5 is not MORE than 5.",
+      "zh": "5 不大于 5。"
+     },
+     "4": {
+      "en": "4 is less than 5.",
+      "zh": "4 小于 5。"
+     },
+     "0": {
+      "en": "0 is less than 5.",
+      "zh": "0 小于 5。"
+     }
+    },
+    "hints": [
+     {
+      "en": "> means MORE than.",
+      "zh": "> 表示大于。"
+     },
+     {
+      "en": "Is 5 more than 5?",
+      "zh": "5 大于 5 吗？"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "8.8-0",
+     "level": "basic",
+     "q": "Which value is a solution of x > 5?",
+     "qzh": "哪个是 x > 5 的解？",
+     "options": [
+      "0",
+      "4",
+      "6",
+      "5"
+     ],
+     "ozh": {
+      "0": "",
+      "4": "",
+      "6": "",
+      "5": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "6 is more than 5, so it is a solution.",
+      "zh": "6 大于 5，是解。"
+     },
+     "wrong": {
+      "5": {
+       "en": "5 is not MORE than 5.",
+       "zh": "5 不大于 5。"
+      },
+      "4": {
+       "en": "4 is less than 5.",
+       "zh": "4 小于 5。"
+      },
+      "0": {
+       "en": "0 is less than 5.",
+       "zh": "0 小于 5。"
+      }
+     }
+    },
+    {
+     "id": "8.8-1",
+     "level": "misconception",
+     "q": "Is 3 a solution of x ≤ 3?",
+     "qzh": "3 是 x ≤ 3 的解吗？",
+     "options": [
+      "Yes: ≤ includes 3",
+      "Only if x is a whole number",
+      "No: only 2, 1, 0",
+      "No: 3 is not less than 3"
+     ],
+     "ozh": {
+      "Yes: ≤ includes 3": "是：≤ 包括 3",
+      "Only if x is a whole number": "只有整数时",
+      "No: only 2, 1, 0": "不是：只有 2、1、0",
+      "No: 3 is not less than 3": "不是：3 不小于 3"
+     },
+     "answer": 0,
+     "why": {
+      "en": "x ≤ 3 means 3 or less. 3 is included.",
+      "zh": "x ≤ 3 表示 3 或更小，包括 3。"
+     },
+     "wrong": {
+      "No: 3 is not less than 3": {
+       "en": "≤ means less than OR equal to, so 3 is included.",
+       "zh": "≤ 包括等于（3）。"
+      },
+      "No: only 2, 1, 0": {
+       "en": "Equal counts: 3 is included.",
+       "zh": "等于也算（3）。"
+      },
+      "Only if x is a whole number": {
+       "en": "3 works because 3 = 3.",
+       "zh": "3 = 3 成立。"
+      }
+     }
+    },
+    {
+     "id": "8.8-2",
+     "level": "apply",
+     "q": "How many solutions does y < 10 have?",
+     "qzh": "y < 10 有几个解？",
+     "options": [
+      "None",
+      "Ten",
+      "Many: every number less than 10",
+      "One: 9"
+     ],
+     "ozh": {
+      "None": "没有",
+      "Ten": "十个",
+      "Many: every number less than 10": "很多：所有小于 10 的数",
+      "One: 9": "一个：9"
+     },
+     "answer": 2,
+     "why": {
+      "en": "An inequality can have many solutions: 9, 9.5, 2, 0, −3...",
+      "zh": "不等式可以有很多解（9, 9.5, 2, 0, −3）。"
+     },
+     "wrong": {
+      "One: 9": {
+       "en": "9.5, 8, 0 and many more also work.",
+       "zh": "9.5、8、0 等也都行。"
+      },
+      "None": {
+       "en": "Any number less than 10 works.",
+       "zh": "小于 10 的都行。"
+      },
+      "Ten": {
+       "en": "Decimals and negatives count too: there are endlessly many.",
+       "zh": "小数和负数也算，有无数个。"
+      }
+     }
+    },
+    {
+     "id": "8.8-3",
+     "level": "basic",
+     "q": "Which value is NOT a solution of n ≥ 7?",
+     "qzh": "哪个不是 n ≥ 7 的解？",
+     "options": [
+      "7",
+      "7.5",
+      "6.9",
+      "100"
+     ],
+     "ozh": {
+      "7": "",
+      "7.5": "",
+      "6.9": "",
+      "100": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "6.9 is less than 7, so it is not a solution.",
+      "zh": "6.9 小于 7，不是解。"
+     },
+     "wrong": {
+      "7": {
+       "en": "7 is equal, and ≥ includes it.",
+       "zh": "7 相等，包括在内。"
+      },
+      "7.5": {
+       "en": "7.5 is more than 7.",
+       "zh": "7.5 大于 7。"
+      },
+      "100": {
+       "en": "100 is more than 7.",
+       "zh": "100 大于 7。"
+      }
+     }
+    },
+    {
+     "id": "8.8-4",
+     "level": "apply",
+     "q": "A ride needs riders taller than 120 cm (h > 120). Which height can ride?",
+     "qzh": "身高要超过 120 厘米 (h > 120)，谁能坐？",
+     "options": [
+      "100 cm",
+      "120 cm",
+      "119 cm",
+      "121 cm"
+     ],
+     "ozh": {
+      "100 cm": "",
+      "120 cm": "",
+      "119 cm": "",
+      "121 cm": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "121 > 120, so 121 cm can ride.",
+      "zh": "121 > 120，可以坐。"
+     },
+     "wrong": {
+      "120 cm": {
+       "en": "120 is not taller than 120.",
+       "zh": "120 不超过 120。"
+      },
+      "119 cm": {
+       "en": "119 is shorter.",
+       "zh": "119 更矮。"
+      },
+      "100 cm": {
+       "en": "100 is shorter.",
+       "zh": "100 更矮。"
+      }
+     }
+    },
+    {
+     "id": "8.8-5",
+     "level": "basic",
+     "q": "Which value is a solution of x < 2?",
+     "qzh": "哪个是 x < 2 的解？",
+     "options": [
+      "2",
+      "1.5",
+      "3",
+      "2.1"
+     ],
+     "ozh": {
+      "2": "",
+      "1.5": "",
+      "3": "",
+      "2.1": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "1.5 is less than 2.",
+      "zh": "1.5 小于 2。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 is not less than 2.",
+       "zh": "2 不小于 2。"
+      },
+      "3": {
+       "en": "3 is greater than 2.",
+       "zh": "3 大于 2。"
+      },
+      "2.1": {
+       "en": "2.1 is greater than 2.",
+       "zh": "2.1 大于 2。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t8_9",
+   "lesson": "8.9",
+   "chapter": 8,
+   "school": "Write Inequalities",
+   "title": "Write Inequalities",
+   "page": 471,
+   "prereq": [
+    "t8_8"
+   ],
+   "revisit": "t8_8",
+   "goal": {
+    "en": "Turn words into inequalities.",
+    "zh": "把文字变成不等式。"
+   },
+   "vocab": [
+    {
+     "w": "at least",
+     "en": "that number or more: ≥",
+     "zh": "至少"
+    },
+    {
+     "w": "at most",
+     "en": "that number or less: ≤",
+     "zh": "最多"
+    },
+    {
+     "w": "more than / less than",
+     "en": "> or <, the number itself not included",
+     "zh": "大于 / 小于"
+    }
+   ],
+   "img": "issie/m5-signs.svg",
+   "example": {
+    "q": "Write: you need at least 120 points (p).",
+    "qzh": "写出：至少要 120 分 (p)。",
+    "steps": [
+     {
+      "en": "'At least' means 120 or more.",
+      "zh": "至少 = 120 或更多。",
+      "why": {
+       "en": "120 itself is allowed.",
+       "zh": "120 本身可以。"
+      }
+     },
+     {
+      "en": "120 included, so use ≥.",
+      "zh": "包括 120，用 ≥。",
+      "why": {
+       "en": "≥ has a line for 'equal'.",
+       "zh": "≥ 下面的线表示等于。"
+      }
+     },
+     {
+      "en": "p ≥ 120.",
+      "zh": "p ≥ 120。",
+      "why": {
+       "en": "",
+       "zh": ""
+      }
+     }
+    ],
+    "answer": "p ≥ 120"
+   },
+   "guided": {
+    "id": "8.9-0",
+    "level": "basic",
+    "q": "Write: x is at least 12",
+    "qzh": "写出：x 至少是 12",
+    "options": [
+     "x < 12",
+     "x ≤ 12",
+     "x ≥ 12",
+     "x > 12"
+    ],
+    "ozh": {
+     "x < 12": "",
+     "x ≤ 12": "",
+     "x ≥ 12": "",
+     "x > 12": ""
+    },
+    "answer": 2,
+    "why": {
+     "en": "At least 12 = 12 or more: x ≥ 12.",
+     "zh": "至少 12 = 12 或更多：x ≥ 12。"
+    },
+    "wrong": {
+     "x > 12": {
+      "en": "At least includes 12 itself, so use ≥.",
+      "zh": "至少包括 12，用 ≥。"
+     },
+     "x ≤ 12": {
+      "en": "At least means 12 or MORE.",
+      "zh": "至少是 12 或更多。"
+     },
+     "x < 12": {
+      "en": "Less is the opposite.",
+      "zh": "小于是相反的。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Does 'at least 12' include 12?",
+      "zh": "至少 12 包括 12 吗？"
+     },
+     {
+      "en": "Yes, so use the symbol with a line under it.",
+      "zh": "包括，所以用下面有线的符号。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "8.9-0",
+     "level": "basic",
+     "q": "Write: x is at least 12",
+     "qzh": "写出：x 至少是 12",
+     "options": [
+      "x < 12",
+      "x ≤ 12",
+      "x ≥ 12",
+      "x > 12"
+     ],
+     "ozh": {
+      "x < 12": "",
+      "x ≤ 12": "",
+      "x ≥ 12": "",
+      "x > 12": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "At least 12 = 12 or more: x ≥ 12.",
+      "zh": "至少 12 = 12 或更多：x ≥ 12。"
+     },
+     "wrong": {
+      "x > 12": {
+       "en": "At least includes 12 itself, so use ≥.",
+       "zh": "至少包括 12，用 ≥。"
+      },
+      "x ≤ 12": {
+       "en": "At least means 12 or MORE.",
+       "zh": "至少是 12 或更多。"
+      },
+      "x < 12": {
+       "en": "Less is the opposite.",
+       "zh": "小于是相反的。"
+      }
+     }
+    },
+    {
+     "id": "8.9-1",
+     "level": "basic",
+     "q": "Write: y is at most 30",
+     "qzh": "写出：y 最多是 30",
+     "options": [
+      "y ≥ 30",
+      "y > 30",
+      "y < 30",
+      "y ≤ 30"
+     ],
+     "ozh": {
+      "y ≥ 30": "",
+      "y > 30": "",
+      "y < 30": "",
+      "y ≤ 30": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "At most 30 = 30 or less: y ≤ 30.",
+      "zh": "最多 30 = 30 或更少：y ≤ 30。"
+     },
+     "wrong": {
+      "y < 30": {
+       "en": "At most includes 30, so use ≤.",
+       "zh": "最多包括 30，用 ≤。"
+      },
+      "y ≥ 30": {
+       "en": "At most means 30 or LESS.",
+       "zh": "最多是 30 或更少。"
+      },
+      "y > 30": {
+       "en": "More is the opposite.",
+       "zh": "大于是相反的。"
+      }
+     }
+    },
+    {
+     "id": "8.9-2",
+     "level": "misconception",
+     "q": "Write: n is more than 5",
+     "qzh": "写出：n 大于 5",
+     "options": [
+      "n < 5",
+      "5 > n",
+      "n ≥ 5",
+      "n > 5"
+     ],
+     "ozh": {
+      "n < 5": "",
+      "5 > n": "",
+      "n ≥ 5": "",
+      "n > 5": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "More than 5 (not 5 itself): n > 5.",
+      "zh": "大于 5（不含 5）：n > 5。"
+     },
+     "wrong": {
+      "n ≥ 5": {
+       "en": "More than does NOT include 5.",
+       "zh": "大于不包括 5。"
+      },
+      "n < 5": {
+       "en": "The open mouth faces the bigger side: n > 5.",
+       "zh": "开口朝大的一边（5）。"
+      },
+      "5 > n": {
+       "en": "5 > n means n is LESS than 5.",
+       "zh": "5 > n 表示 n 小于 5。"
+      }
+     }
+    },
+    {
+     "id": "8.9-3",
+     "level": "apply",
+     "q": "You must be under 13 to join (age a).",
+     "qzh": "未满 13 岁才能参加（年龄 a）。",
+     "options": [
+      "a < 13",
+      "a ≤ 13",
+      "a > 13",
+      "a ≥ 13"
+     ],
+     "ozh": {
+      "a < 13": "",
+      "a ≤ 13": "",
+      "a > 13": "",
+      "a ≥ 13": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Under 13 = less than 13: a < 13.",
+      "zh": "未满 13 = 小于 13：a < 13。"
+     },
+     "wrong": {
+      "a ≤ 13": {
+       "en": "Under 13 does not include 13.",
+       "zh": "未满 13 不包括 13。"
+      },
+      "a > 13": {
+       "en": "Under means less.",
+       "zh": "未满表示小于。"
+      },
+      "a ≥ 13": {
+       "en": "That means 13 or older.",
+       "zh": "那是 13 岁或以上。"
+      }
+     }
+    },
+    {
+     "id": "8.9-4",
+     "level": "apply",
+     "q": "A bag can hold no more than 8 kg (w).",
+     "qzh": "包最多装 8 千克 (w)。",
+     "options": [
+      "w < 8",
+      "w > 8",
+      "w ≥ 8",
+      "w ≤ 8"
+     ],
+     "ozh": {
+      "w < 8": "",
+      "w > 8": "",
+      "w ≥ 8": "",
+      "w ≤ 8": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "No more than 8 = 8 or less: w ≤ 8.",
+      "zh": "不超过 8：w ≤ 8。"
+     },
+     "wrong": {
+      "w < 8": {
+       "en": "No more than 8 allows exactly 8.",
+       "zh": "不超过 8 可以等于 8。"
+      },
+      "w ≥ 8": {
+       "en": "No more than means 8 or less.",
+       "zh": "不超过表示 8 或更少。"
+      },
+      "w > 8": {
+       "en": "That means heavier than 8.",
+       "zh": "那是超过 8。"
+      }
+     }
+    },
+    {
+     "id": "8.9-5",
+     "level": "basic",
+     "q": "Write: k is fewer than 20",
+     "qzh": "写出：k 少于 20",
+     "options": [
+      "k ≥ 20",
+      "k < 20",
+      "k ≤ 20",
+      "k > 20"
+     ],
+     "ozh": {
+      "k ≥ 20": "",
+      "k < 20": "",
+      "k ≤ 20": "",
+      "k > 20": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "Fewer than 20: k < 20.",
+      "zh": "少于 20：k < 20。"
+     },
+     "wrong": {
+      "k ≤ 20": {
+       "en": "Fewer than does not include 20.",
+       "zh": "少于不包括 20。"
+      },
+      "k > 20": {
+       "en": "Fewer means less.",
+       "zh": "少于是小于。"
+      },
+      "k ≥ 20": {
+       "en": "That means 20 or more.",
+       "zh": "那是 20 或更多。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t8_10",
+   "lesson": "8.10",
+   "chapter": 8,
+   "school": "Graph Inequalities",
+   "title": "Graph Inequalities",
+   "page": 477,
+   "prereq": [
+    "t8_9"
+   ],
+   "revisit": "t8_9",
+   "goal": {
+    "en": "Graph inequalities on a number line.",
+    "zh": "在数轴上画不等式。"
+   },
+   "vocab": [
+    {
+     "w": "open circle",
+     "en": "the number is NOT included (> or <)",
+     "zh": "空心圆"
+    },
+    {
+     "w": "closed circle",
+     "en": "the number IS included (≥ or ≤)",
+     "zh": "实心圆"
+    },
+    {
+     "w": "shade",
+     "en": "colour the line on the side of the solutions",
+     "zh": "涂色"
+    }
+   ],
+   "img": "issie/m5-solutions.svg",
+   "example": {
+    "q": "Graph x ≥ 2.",
+    "qzh": "画 x ≥ 2。",
+    "steps": [
+     {
+      "en": "Find 2 on the number line.",
+      "zh": "在数轴上找到 2。",
+      "why": {
+       "en": "The boundary number.",
+       "zh": "边界数。"
+      }
+     },
+     {
+      "en": "≥ includes 2, so draw a CLOSED circle.",
+      "zh": "≥ 包括 2，画实心圆。",
+      "why": {
+       "en": "Closed = included.",
+       "zh": "实心 = 包括。"
+      }
+     },
+     {
+      "en": "≥ means bigger numbers, so shade to the RIGHT.",
+      "zh": "≥ 表示更大，向右涂。",
+      "why": {
+       "en": "Check: 5 is shaded and 5 ≥ 2 is true.",
+       "zh": "检查：5 被涂，5 ≥ 2 成立。"
+      }
+     }
+    ],
+    "answer": "closed circle on 2, shade right"
+   },
+   "guided": {
+    "id": "8.10-0",
+    "level": "basic",
+    "q": "How do you graph x > 3?",
+    "qzh": "怎样画 x > 3？",
+    "options": [
+     "open circle on 3, shade left",
+     "closed circle on 3, shade left",
+     "closed circle on 3, shade right",
+     "open circle on 3, shade right"
+    ],
+    "ozh": {
+     "open circle on 3, shade left": "3 上空心圆，向左",
+     "closed circle on 3, shade left": "3 上实心圆，向左",
+     "closed circle on 3, shade right": "3 上实心圆，向右",
+     "open circle on 3, shade right": "3 上画空心圆，向右涂"
+    },
+    "answer": 3,
+    "why": {
+     "en": "> means not including 3 (open) and bigger (right).",
+     "zh": "> 不含 3（空心），更大（向右）。"
+    },
+    "wrong": {
+     "closed circle on 3, shade right": {
+      "en": "> does not include 3: open circle.",
+      "zh": "> 不包括 3：空心圆。"
+     },
+     "open circle on 3, shade left": {
+      "en": "Greater numbers are to the right.",
+      "zh": "更大的数在右边。"
+     },
+     "closed circle on 3, shade left": {
+      "en": "Both wrong: open, and to the right.",
+      "zh": "两个都错。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Is 3 included in x > 3?",
+      "zh": "x > 3 包括 3 吗？"
+     },
+     {
+      "en": "Not included = open circle. Bigger = right.",
+      "zh": "不包括 = 空心，更大 = 右。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "8.10-0",
+     "level": "basic",
+     "q": "How do you graph x > 3?",
+     "qzh": "怎样画 x > 3？",
+     "options": [
+      "open circle on 3, shade left",
+      "closed circle on 3, shade left",
+      "closed circle on 3, shade right",
+      "open circle on 3, shade right"
+     ],
+     "ozh": {
+      "open circle on 3, shade left": "3 上空心圆，向左",
+      "closed circle on 3, shade left": "3 上实心圆，向左",
+      "closed circle on 3, shade right": "3 上实心圆，向右",
+      "open circle on 3, shade right": "3 上画空心圆，向右涂"
+     },
+     "answer": 3,
+     "why": {
+      "en": "> means not including 3 (open) and bigger (right).",
+      "zh": "> 不含 3（空心），更大（向右）。"
+     },
+     "wrong": {
+      "closed circle on 3, shade right": {
+       "en": "> does not include 3: open circle.",
+       "zh": "> 不包括 3：空心圆。"
+      },
+      "open circle on 3, shade left": {
+       "en": "Greater numbers are to the right.",
+       "zh": "更大的数在右边。"
+      },
+      "closed circle on 3, shade left": {
+       "en": "Both wrong: open, and to the right.",
+       "zh": "两个都错。"
+      }
+     }
+    },
+    {
+     "id": "8.10-1",
+     "level": "basic",
+     "q": "How do you graph x ≤ −1?",
+     "qzh": "怎样画 x ≤ −1？",
+     "options": [
+      "open circle on −1, shade right",
+      "closed circle on −1, shade right",
+      "closed circle on −1, shade left",
+      "open circle on −1, shade left"
+     ],
+     "ozh": {
+      "open circle on −1, shade right": "−1 上空心圆，向右",
+      "closed circle on −1, shade right": "−1 上实心圆，向右",
+      "closed circle on −1, shade left": "−1 上实心圆，向左涂",
+      "open circle on −1, shade left": "−1 上空心圆，向左"
+     },
+     "answer": 2,
+     "why": {
+      "en": "≤ includes −1 (closed) and smaller (left).",
+      "zh": "≤ 包括 −1（实心），更小（向左）。"
+     },
+     "wrong": {
+      "open circle on −1, shade left": {
+       "en": "≤ includes −1: closed circle.",
+       "zh": "≤ 包括 −1：实心圆。"
+      },
+      "closed circle on −1, shade right": {
+       "en": "Smaller numbers are to the left.",
+       "zh": "更小的数在左边。"
+      },
+      "open circle on −1, shade right": {
+       "en": "Both wrong: closed, and to the left.",
+       "zh": "两个都错。"
+      }
+     }
+    },
+    {
+     "id": "8.10-2",
+     "level": "apply",
+     "q": "Which inequality does this graph show?",
+     "qzh": "这个图表示哪个不等式？",
+     "options": [
+      "x ≤ 2",
+      "x > 2",
+      "x ≥ 2",
+      "x < 2"
+     ],
+     "ozh": {
+      "x ≤ 2": "",
+      "x > 2": "",
+      "x ≥ 2": "",
+      "x < 2": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "Closed circle on 2, shaded right: x ≥ 2.",
+      "zh": "2 上实心圆向右：x ≥ 2。"
+     },
+     "wrong": {
+      "x > 2": {
+       "en": "The circle is filled, so 2 is included: ≥.",
+       "zh": "实心圆，包括 2：≥。"
+      },
+      "x ≤ 2": {
+       "en": "It is shaded to the right: bigger numbers.",
+       "zh": "向右涂：更大的数。"
+      },
+      "x < 2": {
+       "en": "Filled circle and right: x ≥ 2.",
+       "zh": "实心向右：x ≥ 2。"
+      }
+     },
+     "fig": {
+      "type": "numline",
+      "min": -3,
+      "max": 7,
+      "at": 2,
+      "closed": true,
+      "dir": "right"
+     }
+    },
+    {
+     "id": "8.10-3",
+     "level": "apply",
+     "q": "Which inequality does this graph show?",
+     "qzh": "这个图表示哪个不等式？",
+     "options": [
+      "x ≤ 4",
+      "x < 4",
+      "x > 4",
+      "x ≥ 4"
+     ],
+     "ozh": {
+      "x ≤ 4": "",
+      "x < 4": "",
+      "x > 4": "",
+      "x ≥ 4": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "Open circle on 4, shaded left: x < 4.",
+      "zh": "4 上空心圆向左：x < 4。"
+     },
+     "wrong": {
+      "x ≤ 4": {
+       "en": "The circle is empty, so 4 is not included: <.",
+       "zh": "空心圆，不含 4：<。"
+      },
+      "x > 4": {
+       "en": "Shaded left: smaller numbers.",
+       "zh": "向左：更小的数。"
+      },
+      "x ≥ 4": {
+       "en": "Empty circle and left: x < 4.",
+       "zh": "空心向左：x < 4。"
+      }
+     },
+     "fig": {
+      "type": "numline",
+      "min": -1,
+      "max": 9,
+      "at": 4,
+      "closed": false,
+      "dir": "left"
+     }
+    },
+    {
+     "id": "8.10-4",
+     "level": "misconception",
+     "q": "On the graph of x > 0, is 0 shaded?",
+     "qzh": "在 x > 0 的图上，0 被涂上了吗？",
+     "options": [
+      "No: open circle, 0 is not a solution",
+      "Only half of it",
+      "Yes: closed circle",
+      "Yes: it is the start"
+     ],
+     "ozh": {
+      "No: open circle, 0 is not a solution": "没有：空心圆，0 不是解",
+      "Only half of it": "只涂一半",
+      "Yes: closed circle": "是：实心圆",
+      "Yes: it is the start": "是：它是起点"
+     },
+     "answer": 0,
+     "why": {
+      "en": "x > 0: open circle on 0, shade right. 0 itself is not a solution.",
+      "zh": "x > 0：0 上空心圆向右，0 不是解。"
+     },
+     "wrong": {
+      "Yes: it is the start": {
+       "en": "> does not include 0, so the circle is open.",
+       "zh": "> 不含 0，用空心圆。"
+      },
+      "Yes: closed circle": {
+       "en": "Closed is for ≥ or ≤.",
+       "zh": "实心用于 ≥ 或 ≤。"
+      },
+      "Only half of it": {
+       "en": "A point is either a solution or not: 0 is not.",
+       "zh": "0 不是解。"
+      }
+     }
+    },
+    {
+     "id": "8.10-5",
+     "level": "apply",
+     "q": "Which inequality does this graph show?",
+     "qzh": "这个图表示哪个不等式？",
+     "options": [
+      "x ≤ −2",
+      "x ≥ −2",
+      "x < −2",
+      "x > −2"
+     ],
+     "ozh": {
+      "x ≤ −2": "",
+      "x ≥ −2": "",
+      "x < −2": "",
+      "x > −2": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Closed circle on −2, shaded left: x ≤ −2.",
+      "zh": "−2 上实心圆向左：x ≤ −2。"
+     },
+     "wrong": {
+      "x < −2": {
+       "en": "Filled circle means −2 is included: ≤.",
+       "zh": "实心：包括 −2。"
+      },
+      "x ≥ −2": {
+       "en": "Shaded left means smaller.",
+       "zh": "向左：更小。"
+      },
+      "x > −2": {
+       "en": "Filled and left: x ≤ −2.",
+       "zh": "实心向左：x ≤ −2。"
+      }
+     },
+     "fig": {
+      "type": "numline",
+      "min": -7,
+      "max": 3,
+      "at": -2,
+      "closed": true,
+      "dir": "left"
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t9_1",
+   "lesson": "9.1",
+   "chapter": 9,
+   "school": "Independent and Dependent Variables",
+   "title": "Independent and Dependent Variables",
+   "page": 491,
+   "prereq": [],
+   "revisit": null,
+   "goal": {
+    "en": "Tell which quantity is chosen and which depends on it.",
+    "zh": "分辨哪个量是自己变的，哪个依赖它。"
+   },
+   "vocab": [
+    {
+     "w": "independent variable",
+     "en": "the one you choose or change (input)",
+     "zh": "自变量"
+    },
+    {
+     "w": "dependent variable",
+     "en": "the one that depends on it (output)",
+     "zh": "因变量"
+    }
+   ],
+   "img": "issie/m6-machine.svg",
+   "example": {
+    "q": "Pens cost $3 each. Which is which?",
+    "qzh": "每支笔 3 美元，哪个是自变量？",
+    "steps": [
+     {
+      "en": "You choose how many pens: that is the independent variable.",
+      "zh": "你决定买几支：自变量。",
+      "why": {
+       "en": "It changes on its own.",
+       "zh": "它自己变化。"
+      }
+     },
+     {
+      "en": "The cost changes because of the pens: dependent.",
+      "zh": "价格因笔数而变：因变量。",
+      "why": {
+       "en": "Cost = 3 × pens.",
+       "zh": "价格 = 3 × 笔数。"
+      }
+     }
+    ],
+    "answer": "pens independent, cost dependent"
+   },
+   "guided": {
+    "id": "9.1-0",
+    "level": "basic",
+    "q": "Cost depends on how many pens you buy. The INDEPENDENT variable is...",
+    "qzh": "价格取决于买几支笔。自变量是……",
+    "options": [
+     "the shop",
+     "both",
+     "cost",
+     "number of pens"
+    ],
+    "ozh": {
+     "the shop": "商店",
+     "both": "两个都是",
+     "cost": "价格",
+     "number of pens": "笔的数量"
+    },
+    "answer": 3,
+    "why": {
+     "en": "You choose the number of pens; the cost depends on it.",
+     "zh": "你决定买几支，价格随之变化。"
+    },
+    "wrong": {
+     "cost": {
+      "en": "Cost depends on pens, so cost is dependent.",
+      "zh": "价格依赖笔数，是因变量。"
+     },
+     "the shop": {
+      "en": "The shop is not a changing quantity here.",
+      "zh": "商店不是变量。"
+     },
+     "both": {
+      "en": "Only one is independent.",
+      "zh": "只有一个是自变量。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Which do you decide?",
+      "zh": "哪个是你决定的？"
+     },
+     {
+      "en": "You decide how many pens.",
+      "zh": "你决定买几支笔。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "9.1-0",
+     "level": "basic",
+     "q": "Cost depends on how many pens you buy. The INDEPENDENT variable is...",
+     "qzh": "价格取决于买几支笔。自变量是……",
+     "options": [
+      "the shop",
+      "both",
+      "cost",
+      "number of pens"
+     ],
+     "ozh": {
+      "the shop": "商店",
+      "both": "两个都是",
+      "cost": "价格",
+      "number of pens": "笔的数量"
+     },
+     "answer": 3,
+     "why": {
+      "en": "You choose the number of pens; the cost depends on it.",
+      "zh": "你决定买几支，价格随之变化。"
+     },
+     "wrong": {
+      "cost": {
+       "en": "Cost depends on pens, so cost is dependent.",
+       "zh": "价格依赖笔数，是因变量。"
+      },
+      "the shop": {
+       "en": "The shop is not a changing quantity here.",
+       "zh": "商店不是变量。"
+      },
+      "both": {
+       "en": "Only one is independent.",
+       "zh": "只有一个是自变量。"
+      }
+     }
+    },
+    {
+     "id": "9.1-1",
+     "level": "basic",
+     "q": "A plant grows taller each week. The DEPENDENT variable is...",
+     "qzh": "植物每周长高。因变量是……",
+     "options": [
+      "weeks",
+      "height",
+      "the sun",
+      "the pot"
+     ],
+     "ozh": {
+      "weeks": "周数",
+      "height": "高度",
+      "the sun": "太阳",
+      "the pot": "花盆"
+     },
+     "answer": 1,
+     "why": {
+      "en": "Height depends on how many weeks have passed.",
+      "zh": "高度取决于过了几周。"
+     },
+     "wrong": {
+      "weeks": {
+       "en": "Weeks pass on their own: independent.",
+       "zh": "周数是自变量。"
+      },
+      "the pot": {
+       "en": "The pot does not change.",
+       "zh": "花盆不变。"
+      },
+      "the sun": {
+       "en": "Not one of the two quantities.",
+       "zh": "不是这两个量之一。"
+      }
+     }
+    },
+    {
+     "id": "9.1-2",
+     "level": "apply",
+     "q": "Hours worked (h) and money earned (m): m = 50h. Which depends on which?",
+     "qzh": "工作小时 h 和收入 m：m = 50h，谁依赖谁？",
+     "options": [
+      "h depends on m",
+      "m depends on h",
+      "they do not change",
+      "neither"
+     ],
+     "ozh": {
+      "h depends on m": "h 依赖 m",
+      "m depends on h": "m 依赖 h",
+      "they do not change": "它们不变",
+      "neither": "都不"
+     },
+     "answer": 1,
+     "why": {
+      "en": "m is calculated from h, so m is dependent.",
+      "zh": "m 由 h 算出，是因变量。"
+     },
+     "wrong": {
+      "h depends on m": {
+       "en": "You choose the hours; the money is worked out from them.",
+       "zh": "小时是你定的，钱由它算出。"
+      },
+      "neither": {
+       "en": "m changes when h changes.",
+       "zh": "h 变 m 就变。"
+      },
+      "they do not change": {
+       "en": "Both change together.",
+       "zh": "它们一起变。"
+      }
+     }
+    },
+    {
+     "id": "9.1-3",
+     "level": "misconception",
+     "q": "y = 4x. If x changes, what happens to y?",
+     "qzh": "y = 4x，x 变了，y 会怎样？",
+     "options": [
+      "y changes too",
+      "x depends on y",
+      "y stays the same",
+      "y becomes 4"
+     ],
+     "ozh": {
+      "y changes too": "y 也变",
+      "x depends on y": "x 依赖 y",
+      "y stays the same": "y 不变",
+      "y becomes 4": "y 变成 4"
+     },
+     "answer": 0,
+     "why": {
+      "en": "y = 4x: y is the dependent variable.",
+      "zh": "y 是因变量（4x）。"
+     },
+     "wrong": {
+      "y stays the same": {
+       "en": "y depends on x, so y changes.",
+       "zh": "y 依赖 x，会变。"
+      },
+      "x depends on y": {
+       "en": "In y = 4x, we choose x and work out y.",
+       "zh": "选 x 算 y（4x）。"
+      },
+      "y becomes 4": {
+       "en": "y is 4 times x, not always 4.",
+       "zh": "y 是 x 的 4 倍。"
+      }
+     }
+    },
+    {
+     "id": "9.1-4",
+     "level": "apply",
+     "q": "Distance driven and gas used. The independent variable is usually...",
+     "qzh": "开车距离和用油量，自变量通常是……",
+     "options": [
+      "the road",
+      "gas used",
+      "distance driven",
+      "the car colour"
+     ],
+     "ozh": {
+      "the road": "路",
+      "gas used": "用油量",
+      "distance driven": "距离",
+      "the car colour": "车的颜色"
+     },
+     "answer": 2,
+     "why": {
+      "en": "You drive a distance; the gas used depends on it.",
+      "zh": "开的距离决定用油量。"
+     },
+     "wrong": {
+      "gas used": {
+       "en": "Gas used depends on the distance.",
+       "zh": "用油量取决于距离。"
+      },
+      "the car colour": {
+       "en": "Colour does not change the maths.",
+       "zh": "颜色无关。"
+      },
+      "the road": {
+       "en": "Not a quantity here.",
+       "zh": "不是变量。"
+      }
+     }
+    },
+    {
+     "id": "9.1-5",
+     "level": "basic",
+     "q": "On a graph, the independent variable usually goes on the...",
+     "qzh": "在图上，自变量通常放在……",
+     "options": [
+      "title",
+      "x-axis (across)",
+      "legend",
+      "y-axis (up)"
+     ],
+     "ozh": {
+      "title": "标题",
+      "x-axis (across)": "x 轴（横）",
+      "legend": "图例",
+      "y-axis (up)": "y 轴（竖）"
+     },
+     "answer": 1,
+     "why": {
+      "en": "Independent on x (across), dependent on y (up).",
+      "zh": "自变量横轴，因变量竖轴。"
+     },
+     "wrong": {
+      "y-axis (up)": {
+       "en": "The y-axis is for the dependent variable.",
+       "zh": "y 轴放因变量。"
+      },
+      "title": {
+       "en": "Both variables go on the axes.",
+       "zh": "变量放在轴上。"
+      },
+      "legend": {
+       "en": "Variables go on the axes.",
+       "zh": "变量放在轴上。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t9_2",
+   "lesson": "9.2",
+   "chapter": 9,
+   "school": "Equations and Tables",
+   "title": "Equations and Tables",
+   "page": 497,
+   "prereq": [
+    "t9_1"
+   ],
+   "revisit": "t9_1",
+   "goal": {
+    "en": "Make a table from a rule, and find a rule from a table.",
+    "zh": "由规律做表格，由表格找规律。"
+   },
+   "vocab": [
+    {
+     "w": "rule",
+     "en": "how to get y from x",
+     "zh": "规律"
+    },
+    {
+     "w": "table",
+     "en": "rows of matching x and y values",
+     "zh": "表格"
+    }
+   ],
+   "img": "issie/m6-table.svg",
+   "example": {
+    "q": "x: 1, 2, 3 and y: 4, 8, 12. Find the rule.",
+    "qzh": "x：1, 2, 3；y：4, 8, 12，找规律。",
+    "steps": [
+     {
+      "en": "Look at the first row: 1 → 4.",
+      "zh": "第一行：1 → 4。",
+      "why": {
+       "en": "Is it + 3 or × 4?",
+       "zh": "是加 3 还是乘 4？"
+      }
+     },
+     {
+      "en": "Test × 4 on the next row: 2 × 4 = 8. Yes.",
+      "zh": "第二行试 × 4：2 × 4 = 8，对。",
+      "why": {
+       "en": "+ 3 would give 5, so not + 3.",
+       "zh": "+ 3 会得 5，不对。"
+      }
+     },
+     {
+      "en": "Check the last row: 3 × 4 = 12. Rule: y = 4x.",
+      "zh": "最后一行：12，规律 y = 4x（3 × 4 = 12）。",
+      "why": {
+       "en": "A rule must work for every row.",
+       "zh": "规律要对每行成立。"
+      }
+     }
+    ],
+    "answer": "y = 4x"
+   },
+   "guided": {
+    "id": "9.2-0",
+    "level": "basic",
+    "q": "x: 1, 2, 3, 4 and y: 5, 10, 15, 20. The rule is...",
+    "qzh": "x：1, 2, 3, 4；y：5, 10, 15, 20，规律是……",
+    "options": [
+     "y = x + 4",
+     "x = 5y",
+     "y = x + 5",
+     "y = 5x"
+    ],
+    "ozh": {
+     "y = x + 4": "",
+     "x = 5y": "",
+     "y = x + 5": "",
+     "y = 5x": ""
+    },
+    "answer": 3,
+    "why": {
+     "en": "Each y is 5 times x: 5 × 4 = 20. y = 5x.",
+     "zh": "每个 y 是 x 的 5 倍（5 × 4 = 20. y = 5x）。"
+    },
+    "wrong": {
+     "y = x + 4": {
+      "en": "Works for x = 1 only (5); x = 2 would give 6, not 10.",
+      "zh": "只对 x = 1 成立（(5)；2；6；10）。"
+     },
+     "y = x + 5": {
+      "en": "1 + 5 = 6, not 5.",
+      "zh": "1 + 5 = 6。"
+     },
+     "x = 5y": {
+      "en": "y is bigger than x, so y = 5x.",
+      "zh": "y 比 x 大（5x）。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Compare x and y in each row.",
+      "zh": "比较每行的 x 和 y。"
+     },
+     {
+      "en": "1 → 5, 2 → 10: is it × or +?",
+      "zh": "1 → 5，2 → 10：乘还是加？"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "9.2-0",
+     "level": "basic",
+     "q": "x: 1, 2, 3, 4 and y: 5, 10, 15, 20. The rule is...",
+     "qzh": "x：1, 2, 3, 4；y：5, 10, 15, 20，规律是……",
+     "options": [
+      "y = x + 4",
+      "x = 5y",
+      "y = x + 5",
+      "y = 5x"
+     ],
+     "ozh": {
+      "y = x + 4": "",
+      "x = 5y": "",
+      "y = x + 5": "",
+      "y = 5x": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "Each y is 5 times x: 5 × 4 = 20. y = 5x.",
+      "zh": "每个 y 是 x 的 5 倍（5 × 4 = 20. y = 5x）。"
+     },
+     "wrong": {
+      "y = x + 4": {
+       "en": "Works for x = 1 only (5); x = 2 would give 6, not 10.",
+       "zh": "只对 x = 1 成立（(5)；2；6；10）。"
+      },
+      "y = x + 5": {
+       "en": "1 + 5 = 6, not 5.",
+       "zh": "1 + 5 = 6。"
+      },
+      "x = 5y": {
+       "en": "y is bigger than x, so y = 5x.",
+       "zh": "y 比 x 大（5x）。"
+      }
+     }
+    },
+    {
+     "id": "9.2-1",
+     "level": "basic",
+     "q": "y = x + 3. If x = 7, y = ?",
+     "qzh": "y = x + 3，x = 7 时 y = ?",
+     "options": [
+      "73",
+      "21",
+      "10",
+      "4"
+     ],
+     "ozh": {
+      "73": "",
+      "21": "",
+      "10": "",
+      "4": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "y = 7 + 3 = 10.",
+      "zh": "y = 7 + 3 = 10。"
+     },
+     "wrong": {
+      "21": {
+       "en": "+ 3, not × 3.",
+       "zh": "是加 3。"
+      },
+      "4": {
+       "en": "Add 3, do not subtract.",
+       "zh": "要加（3）。"
+      },
+      "73": {
+       "en": "Do not join the digits.",
+       "zh": "不要把数字拼在一起。"
+      }
+     }
+    },
+    {
+     "id": "9.2-2",
+     "level": "apply",
+     "q": "Tickets t: 1, 2, 3. Cost c: 4, 8, 12 dollars. Find c for t = 9.",
+     "qzh": "票数 t：1, 2, 3；价格 c：4, 8, 12 美元。t = 9 时 c = ?",
+     "options": [
+      "$36",
+      "$16",
+      "$12",
+      "$13"
+     ],
+     "ozh": {
+      "$36": "",
+      "$16": "",
+      "$12": "",
+      "$13": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Rule c = 4t, so c = 4 × 9 = 36.",
+      "zh": "c = 4t，所以 36（4 × 9 = 36）。"
+     },
+     "wrong": {
+      "$13": {
+       "en": "c = 4t, so 4 × 9.",
+       "zh": "c = 4t（4 × 9）。"
+      },
+      "$16": {
+       "en": "Not the next row: use the rule 4 × 9.",
+       "zh": "用规律 4 × 9。"
+      },
+      "$12": {
+       "en": "12 is for 3 tickets.",
+       "zh": "12 是 3 张。"
+      }
+     }
+    },
+    {
+     "id": "9.2-3",
+     "level": "misconception",
+     "q": "x: 2, 4, 6 and y: 4, 6, 8. The rule is...",
+     "qzh": "x：2, 4, 6；y：4, 6, 8，规律是……",
+     "options": [
+      "y = 2x",
+      "y = x + 4",
+      "y = 2x + 2",
+      "y = x + 2"
+     ],
+     "ozh": {
+      "y = 2x": "",
+      "y = x + 4": "",
+      "y = 2x + 2": "",
+      "y = x + 2": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "Each y is 2 more than x: y = x + 2. Check all rows.",
+      "zh": "y 比 x 多 2，检查每一行。"
+     },
+     "wrong": {
+      "y = 2x": {
+       "en": "2 × 4 = 8, not 6. Check every row.",
+       "zh": "要检查每一行（2 × 4 = 8；6）。"
+      },
+      "y = x + 4": {
+       "en": "2 + 4 = 6, not 4.",
+       "zh": "2 + 4 = 6。"
+      },
+      "y = 2x + 2": {
+       "en": "2 × 2 + 2 = 6, not 4.",
+       "zh": "2 × 2 + 2 = 6（4）。"
+      }
+     }
+    },
+    {
+     "id": "9.2-4",
+     "level": "apply",
+     "q": "y = 3x − 1. Complete the table: x = 4, y = ?",
+     "qzh": "y = 3x − 1，x = 4 时 y = ?",
+     "options": [
+      "8",
+      "6",
+      "12",
+      "11"
+     ],
+     "ozh": {
+      "8": "",
+      "6": "",
+      "12": "",
+      "11": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "y = 3 × 4 − 1 = 11.",
+      "zh": "y = 3 × 4 − 1 = 11。"
+     },
+     "wrong": {
+      "12": {
+       "en": "Do not forget − 1.",
+       "zh": "别忘了 − 1。"
+      },
+      "8": {
+       "en": "3x is 12, not 9.",
+       "zh": "3x = 12（9）。"
+      },
+      "6": {
+       "en": "3x means 3 × 4.",
+       "zh": "3x 是 3 × 4。"
+      }
+     }
+    },
+    {
+     "id": "9.2-5",
+     "level": "basic",
+     "q": "Pages read p in m minutes: p = m ÷ 2. For m = 30, p = ?",
+     "qzh": "m 分钟读 p 页：p = m ÷ 2，m = 30 时 p = ?",
+     "options": [
+      "15",
+      "28",
+      "60",
+      "32"
+     ],
+     "ozh": {
+      "15": "",
+      "28": "",
+      "60": "",
+      "32": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "p = 30 ÷ 2 = 15.",
+      "zh": "p = 30 ÷ 2 = 15。"
+     },
+     "wrong": {
+      "60": {
+       "en": "÷ 2, not × 2.",
+       "zh": "是除以 2。"
+      },
+      "28": {
+       "en": "÷ 2, not − 2.",
+       "zh": "是除以 2。"
+      },
+      "32": {
+       "en": "÷ 2, not + 2.",
+       "zh": "是除以 2。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t9_3",
+   "lesson": "9.3",
+   "chapter": 9,
+   "school": "Analyze Relationships",
+   "title": "Problem Solving • Analyze Relationships",
+   "page": 503,
+   "prereq": [
+    "t9_2"
+   ],
+   "revisit": "t9_2",
+   "goal": {
+    "en": "Describe how two quantities change together.",
+    "zh": "描述两个量怎样一起变化。"
+   },
+   "vocab": [
+    {
+     "w": "relationship",
+     "en": "how one quantity changes when the other changes",
+     "zh": "关系"
+    },
+    {
+     "w": "rate",
+     "en": "how much for each one, like $4 each",
+     "zh": "比率"
+    }
+   ],
+   "img": "issie/m6-table.svg",
+   "example": {
+    "q": "Hours 1, 2, 3 and km 6, 12, 18. Describe it.",
+    "qzh": "小时 1, 2, 3；千米 6, 12, 18，描述关系。",
+    "steps": [
+     {
+      "en": "Each extra hour adds 6 km.",
+      "zh": "每多 1 小时多 6 千米。",
+      "why": {
+       "en": "Look at how y changes.",
+       "zh": "看 y 怎么变。"
+      }
+     },
+     {
+      "en": "So km = 6 × hours: km = 6h.",
+      "zh": "所以 km = 6h。",
+      "why": {
+       "en": "Same amount each step means ×.",
+       "zh": "每步加一样多，用乘法。"
+      }
+     },
+     {
+      "en": "After 10 hours: 60 km.",
+      "zh": "10 小时：60 千米。",
+      "why": {
+       "en": "Use the rule to predict.",
+       "zh": "用规律预测。"
+      }
+     }
+    ],
+    "answer": "km = 6h"
+   },
+   "guided": {
+    "id": "9.3-0",
+    "level": "basic",
+    "q": "Each ticket costs $4. When you buy 1 more ticket, the cost...",
+    "qzh": "每张票 4 美元，多买 1 张，总价……",
+    "options": [
+     "doubles",
+     "goes up by $1",
+     "goes up by $4",
+     "stays the same"
+    ],
+    "ozh": {
+     "doubles": "翻倍",
+     "goes up by $1": "增加 1 美元",
+     "goes up by $4": "增加 4 美元",
+     "stays the same": "不变"
+    },
+    "answer": 2,
+    "why": {
+     "en": "Cost = 4t: each extra ticket adds $4.",
+     "zh": "每多一张加 4 美元。"
+    },
+    "wrong": {
+     "goes up by $1": {
+      "en": "Each ticket adds $4.",
+      "zh": "每张加 4。"
+     },
+     "doubles": {
+      "en": "It adds $4 each time, not doubles.",
+      "zh": "每次加 4，不是翻倍。"
+     },
+     "stays the same": {
+      "en": "More tickets cost more.",
+      "zh": "票多就更贵。"
+     }
+    },
+    "hints": [
+     {
+      "en": "What does 1 ticket cost?",
+      "zh": "1 张票多少钱？"
+     },
+     {
+      "en": "Each extra ticket adds that much.",
+      "zh": "每多一张就加这么多。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "9.3-0",
+     "level": "basic",
+     "q": "Each ticket costs $4. When you buy 1 more ticket, the cost...",
+     "qzh": "每张票 4 美元，多买 1 张，总价……",
+     "options": [
+      "doubles",
+      "goes up by $1",
+      "goes up by $4",
+      "stays the same"
+     ],
+     "ozh": {
+      "doubles": "翻倍",
+      "goes up by $1": "增加 1 美元",
+      "goes up by $4": "增加 4 美元",
+      "stays the same": "不变"
+     },
+     "answer": 2,
+     "why": {
+      "en": "Cost = 4t: each extra ticket adds $4.",
+      "zh": "每多一张加 4 美元。"
+     },
+     "wrong": {
+      "goes up by $1": {
+       "en": "Each ticket adds $4.",
+       "zh": "每张加 4。"
+      },
+      "doubles": {
+       "en": "It adds $4 each time, not doubles.",
+       "zh": "每次加 4，不是翻倍。"
+      },
+      "stays the same": {
+       "en": "More tickets cost more.",
+       "zh": "票多就更贵。"
+      }
+     }
+    },
+    {
+     "id": "9.3-1",
+     "level": "apply",
+     "q": "A pool drains 50 litres each minute. After 3 minutes, how much has drained?",
+     "qzh": "泳池每分钟排水 50 升，3 分钟后排了多少？",
+     "options": [
+      "50 litres",
+      "53 litres",
+      "17 litres",
+      "150 litres"
+     ],
+     "ozh": {
+      "50 litres": "50 升",
+      "53 litres": "53 升",
+      "17 litres": "17 升",
+      "150 litres": "150 升"
+     },
+     "answer": 3,
+     "why": {
+      "en": "50 × 3 = 150 litres.",
+      "zh": "50 × 3 = 150 升。"
+     },
+     "wrong": {
+      "53 litres": {
+       "en": "50 each minute for 3 minutes: 50 × 3.",
+       "zh": "每分钟 50，3 分钟：50 × 3。"
+      },
+      "50 litres": {
+       "en": "That is only 1 minute.",
+       "zh": "那只是 1 分钟。"
+      },
+      "17 litres": {
+       "en": "Multiply, do not divide.",
+       "zh": "要乘。"
+      }
+     }
+    },
+    {
+     "id": "9.3-2",
+     "level": "misconception",
+     "q": "Table: hours 1, 2, 3 and km 6, 12, 18. Emma says km = h + 5. Right?",
+     "qzh": "表：小时 1, 2, 3；千米 6, 12, 18。Emma 说 km = h + 5，对吗？",
+     "options": [
+      "No: it works only for 1 hour. km = 6h",
+      "Yes: it always adds",
+      "No: km = h − 5",
+      "Yes: 1 + 5 = 6"
+     ],
+     "ozh": {
+      "No: it works only for 1 hour. km = 6h": "不对：只对 1 小时成立，km = 6h",
+      "Yes: it always adds": "对：总是加",
+      "No: km = h − 5": "不对：km = h − 5",
+      "Yes: 1 + 5 = 6": "对：1 + 5 = 6"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Check every row: 6 × 2 = 12, 6 × 3 = 18. km = 6h.",
+      "zh": "每行都要检查：km = 6h（6 × 2 = 12, 6 × 3 = 18）。"
+     },
+     "wrong": {
+      "Yes: 1 + 5 = 6": {
+       "en": "Check 2 hours: 2 + 5 = 7, not 12.",
+       "zh": "2 + 5 = 7，不是 12。"
+      },
+      "Yes: it always adds": {
+       "en": "It goes up by 6 each hour: × 6.",
+       "zh": "每小时多 6：乘 6。"
+      },
+      "No: km = h − 5": {
+       "en": "1 − 5 is not 6.",
+       "zh": "1 − 5 不是 6。"
+      }
+     }
+    },
+    {
+     "id": "9.3-3",
+     "level": "apply",
+     "q": "Lily saves $5 a week. She has $35. How many weeks has she saved?",
+     "qzh": "Lily 每周存 5 美元，现在有 35 美元，存了几周？",
+     "options": [
+      "7 weeks",
+      "30 weeks",
+      "175 weeks",
+      "40 weeks"
+     ],
+     "ozh": {
+      "7 weeks": "7 周",
+      "30 weeks": "30 周",
+      "175 weeks": "175 周",
+      "40 weeks": "40 周"
+     },
+     "answer": 0,
+     "why": {
+      "en": "$5 each week: 35 ÷ 5 = 7 weeks.",
+      "zh": "35 ÷ 5 = 7 周。"
+     },
+     "wrong": {
+      "30 weeks": {
+       "en": "35 − 5 is not the weeks. Divide: 35 ÷ 5.",
+       "zh": "要除：35 ÷ 5。"
+      },
+      "175 weeks": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除。"
+      },
+      "40 weeks": {
+       "en": "Do not add.",
+       "zh": "不要加。"
+      }
+     }
+    },
+    {
+     "id": "9.3-4",
+     "level": "basic",
+     "q": "Shirts s and cost c: c = 12s. What does the 12 mean?",
+     "qzh": "衬衫 s 和价格 c：c = 12s，12 是什么意思？",
+     "options": [
+      "the total cost",
+      "each shirt costs $12",
+      "12 shops",
+      "12 shirts"
+     ],
+     "ozh": {
+      "the total cost": "总价",
+      "each shirt costs $12": "每件衬衫 12 美元",
+      "12 shops": "12 家店",
+      "12 shirts": "12 件衬衫"
+     },
+     "answer": 1,
+     "why": {
+      "en": "12 is the price of one shirt.",
+      "zh": "12 是一件的价格。"
+     },
+     "wrong": {
+      "12 shirts": {
+       "en": "s is the number of shirts.",
+       "zh": "s 才是件数。"
+      },
+      "the total cost": {
+       "en": "c is the total.",
+       "zh": "c 是总价。"
+      },
+      "12 shops": {
+       "en": "12 multiplies the number of shirts: a price each.",
+       "zh": "12 是单价。"
+      }
+     }
+    },
+    {
+     "id": "9.3-5",
+     "level": "apply",
+     "q": "A candle is 20 cm and burns 2 cm each hour. How tall after 4 hours?",
+     "qzh": "蜡烛 20 厘米，每小时烧 2 厘米，4 小时后多高？",
+     "options": [
+      "28 cm",
+      "18 cm",
+      "12 cm",
+      "8 cm"
+     ],
+     "ozh": {
+      "28 cm": "28 厘米",
+      "18 cm": "18 厘米",
+      "12 cm": "12 厘米",
+      "8 cm": "8 厘米"
+     },
+     "answer": 2,
+     "why": {
+      "en": "2 × 4 = 8 cm burned. 20 − 8 = 12 cm.",
+      "zh": "烧 2 × 4 = 8 厘米，剩 20 − 8 = 12 厘米。"
+     },
+     "wrong": {
+      "8 cm": {
+       "en": "8 cm burned, so 20 − 8 = 12 cm left.",
+       "zh": "烧了 8 厘米，剩 12（20 − 8 = 12）。"
+      },
+      "28 cm": {
+       "en": "Burning makes it shorter.",
+       "zh": "燃烧会变短。"
+      },
+      "18 cm": {
+       "en": "That is only 1 hour.",
+       "zh": "那只是 1 小时。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t9_4",
+   "lesson": "9.4",
+   "chapter": 9,
+   "school": "Graph Relations",
+   "title": "Graph Relationships",
+   "page": 511,
+   "prereq": [
+    "t9_2"
+   ],
+   "revisit": "t9_2",
+   "goal": {
+    "en": "Plot ordered pairs from a table and label the axes.",
+    "zh": "根据表格画点并标注坐标轴。"
+   },
+   "vocab": [
+    {
+     "w": "ordered pair",
+     "en": "(x, y): across first, then up",
+     "zh": "有序数对"
+    },
+    {
+     "w": "x-axis / y-axis",
+     "en": "the across line / the up line",
+     "zh": "x 轴 / y 轴"
+    }
+   ],
+   "img": "issie/m6-graph.svg",
+   "example": {
+    "q": "Plot (3, 5).",
+    "qzh": "画点 (3, 5)。",
+    "steps": [
+     {
+      "en": "Start at (0, 0).",
+      "zh": "从 (0, 0) 开始。",
+      "why": {
+       "en": "The origin.",
+       "zh": "原点。"
+      }
+     },
+     {
+      "en": "Go 3 across (x).",
+      "zh": "往右 3（x）。",
+      "why": {
+       "en": "x always first.",
+       "zh": "x 总是在前。"
+      }
+     },
+     {
+      "en": "Then 5 up (y) and make a dot.",
+      "zh": "再往上 5（y），点一个点。",
+      "why": {
+       "en": "Across the corridor, then up the stairs.",
+       "zh": "先走走廊，再上楼梯。"
+      }
+     }
+    ],
+    "answer": "3 across, 5 up"
+   },
+   "guided": {
+    "id": "9.4-0",
+    "level": "basic",
+    "q": "Which point is at (3, 5)?",
+    "qzh": "哪个点在 (3, 5)？",
+    "options": [
+     "D",
+     "A",
+     "B",
+     "C"
+    ],
+    "ozh": {
+     "D": "",
+     "A": "",
+     "B": "",
+     "C": ""
+    },
+    "answer": 1,
+    "why": {
+     "en": "(3, 5): 3 across, then 5 up: point A.",
+     "zh": "(3, 5)：先右 3 再上 5：A。"
+    },
+    "wrong": {
+     "B": {
+      "en": "B is at (5, 3): across 5, up 3. Across comes first.",
+      "zh": "B 是 (5, 3)，先横后竖。"
+     },
+     "C": {
+      "en": "C is at (3, 2). Go up 5, not 2.",
+      "zh": "C 是 (3, 2)（5）。"
+     },
+     "D": {
+      "en": "D is at (1, 5). Go across 3, not 1.",
+      "zh": "D 是 (1, 5)（3）。"
+     }
+    },
+    "fig": {
+     "type": "grid",
+     "max": 8,
+     "points": [
+      {
+       "x": 3,
+       "y": 5,
+       "label": "A"
+      },
+      {
+       "x": 5,
+       "y": 3,
+       "label": "B"
+      },
+      {
+       "x": 3,
+       "y": 2,
+       "label": "C"
+      },
+      {
+       "x": 1,
+       "y": 5,
+       "label": "D"
+      }
+     ]
+    },
+    "hints": [
+     {
+      "en": "The first number is across.",
+      "zh": "第一个数是横向。"
+     },
+     {
+      "en": "Go across 3, then up 5.",
+      "zh": "右 3，上 5。"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "9.4-0",
+     "level": "basic",
+     "q": "Which point is at (3, 5)?",
+     "qzh": "哪个点在 (3, 5)？",
+     "options": [
+      "D",
+      "A",
+      "B",
+      "C"
+     ],
+     "ozh": {
+      "D": "",
+      "A": "",
+      "B": "",
+      "C": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "(3, 5): 3 across, then 5 up: point A.",
+      "zh": "(3, 5)：先右 3 再上 5：A。"
+     },
+     "wrong": {
+      "B": {
+       "en": "B is at (5, 3): across 5, up 3. Across comes first.",
+       "zh": "B 是 (5, 3)，先横后竖。"
+      },
+      "C": {
+       "en": "C is at (3, 2). Go up 5, not 2.",
+       "zh": "C 是 (3, 2)（5）。"
+      },
+      "D": {
+       "en": "D is at (1, 5). Go across 3, not 1.",
+       "zh": "D 是 (1, 5)（3）。"
+      }
+     },
+     "fig": {
+      "type": "grid",
+      "max": 8,
+      "points": [
+       {
+        "x": 3,
+        "y": 5,
+        "label": "A"
+       },
+       {
+        "x": 5,
+        "y": 3,
+        "label": "B"
+       },
+       {
+        "x": 3,
+        "y": 2,
+        "label": "C"
+       },
+       {
+        "x": 1,
+        "y": 5,
+        "label": "D"
+       }
+      ]
+     }
+    },
+    {
+     "id": "9.4-1",
+     "level": "misconception",
+     "q": "What are the coordinates of point B?",
+     "qzh": "B 点的坐标是多少？",
+     "options": [
+      "(2, 6)",
+      "(2, 2)",
+      "(6, 2)",
+      "(6, 6)"
+     ],
+     "ozh": {
+      "(2, 6)": "",
+      "(2, 2)": "",
+      "(6, 2)": "",
+      "(6, 6)": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "6 across, 2 up: (6, 2).",
+      "zh": "右 6 上 2：(6, 2)。"
+     },
+     "wrong": {
+      "(2, 6)": {
+       "en": "Across first (6), then up (2): (6, 2).",
+       "zh": "先横 6 后竖 2。"
+      },
+      "(6, 6)": {
+       "en": "B is only 2 up.",
+       "zh": "B 只往上 2。"
+      },
+      "(2, 2)": {
+       "en": "B is 6 across.",
+       "zh": "B 往右 6。"
+      }
+     },
+     "fig": {
+      "type": "grid",
+      "max": 8,
+      "points": [
+       {
+        "x": 1,
+        "y": 4,
+        "label": "A"
+       },
+       {
+        "x": 6,
+        "y": 2,
+        "label": "B"
+       },
+       {
+        "x": 4,
+        "y": 7,
+        "label": "C"
+       }
+      ]
+     }
+    },
+    {
+     "id": "9.4-2",
+     "level": "apply",
+     "q": "Table x: 1, 2, 3 and y: 2, 4, 6. Which ordered pair belongs on the graph?",
+     "qzh": "表 x：1, 2, 3；y：2, 4, 6。哪个点在图上？",
+     "options": [
+      "(2, 3)",
+      "(2, 4)",
+      "(4, 2)",
+      "(3, 4)"
+     ],
+     "ozh": {
+      "(2, 3)": "",
+      "(2, 4)": "",
+      "(4, 2)": "",
+      "(3, 4)": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "Each row is a point (x, y): (1, 2), (2, 4), (3, 6).",
+      "zh": "每行是一个点（(1, 2), (2, 4), (3, 6)）。"
+     },
+     "wrong": {
+      "(4, 2)": {
+       "en": "x first: x = 2 gives y = 4: (2, 4).",
+       "zh": "x 在前（2；4；(2, 4)）。"
+      },
+      "(2, 3)": {
+       "en": "When x = 2, y = 4.",
+       "zh": "x = 2 时 y = 4。"
+      },
+      "(3, 4)": {
+       "en": "When x = 3, y = 6.",
+       "zh": "x = 3 时 y = 6。"
+      }
+     }
+    },
+    {
+     "id": "9.4-3",
+     "level": "basic",
+     "q": "To plot (0, 4), you...",
+     "qzh": "画 (0, 4)，你要……",
+     "options": [
+      "stay at 0 across, go up 4",
+      "go across 4, up 4",
+      "go down 4",
+      "go across 4, up 0"
+     ],
+     "ozh": {
+      "stay at 0 across, go up 4": "横向不动，往上 4",
+      "go across 4, up 4": "往右 4，往上 4",
+      "go down 4": "往下 4",
+      "go across 4, up 0": "往右 4，不上"
+     },
+     "answer": 0,
+     "why": {
+      "en": "x = 0 means on the y-axis; then up 4.",
+      "zh": "x = 0 在 y 轴上，再上 4。"
+     },
+     "wrong": {
+      "go across 4, up 0": {
+       "en": "That is (4, 0).",
+       "zh": "那是 (4, 0)。"
+      },
+      "go across 4, up 4": {
+       "en": "That is (4, 4).",
+       "zh": "那是 (4, 4)。"
+      },
+      "go down 4": {
+       "en": "4 is positive: up.",
+       "zh": "4 是正数：往上。"
+      }
+     }
+    },
+    {
+     "id": "9.4-4",
+     "level": "apply",
+     "q": "Which point is NOT on a straight line with the others?",
+     "qzh": "哪个点和其他点不在一条直线上？",
+     "options": [
+      "D",
+      "B",
+      "A",
+      "C"
+     ],
+     "ozh": {
+      "D": "",
+      "B": "",
+      "A": "",
+      "C": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "A, B, D follow y = x. C is at (3, 5), off the line.",
+      "zh": "A、B、D 在 y = x 上，C 不在（(3, 5)）。"
+     },
+     "wrong": {
+      "A": {
+       "en": "A (1, 1) fits the pattern y = x.",
+       "zh": "A 符合 y = x（(1, 1)）。"
+      },
+      "B": {
+       "en": "B (2, 2) fits y = x.",
+       "zh": "B 符合 y = x（(2, 2)）。"
+      },
+      "D": {
+       "en": "D (4, 4) fits y = x.",
+       "zh": "D 符合 y = x（(4, 4)）。"
+      }
+     },
+     "fig": {
+      "type": "grid",
+      "max": 8,
+      "points": [
+       {
+        "x": 1,
+        "y": 1,
+        "label": "A"
+       },
+       {
+        "x": 2,
+        "y": 2,
+        "label": "B"
+       },
+       {
+        "x": 3,
+        "y": 5,
+        "label": "C"
+       },
+       {
+        "x": 4,
+        "y": 4,
+        "label": "D"
+       }
+      ]
+     }
+    },
+    {
+     "id": "9.4-5",
+     "level": "basic",
+     "q": "On a graph of hours (x) and pages read (y), what should the y-axis label say?",
+     "qzh": "小时 (x) 和读的页数 (y) 的图，y 轴应标……",
+     "options": [
+      "Hours",
+      "Nothing",
+      "y",
+      "Pages read"
+     ],
+     "ozh": {
+      "Hours": "小时",
+      "Nothing": "不用写",
+      "y": "y",
+      "Pages read": "读的页数"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Label each axis with its quantity (and unit).",
+      "zh": "每条轴都要标数量和单位。"
+     },
+     "wrong": {
+      "Hours": {
+       "en": "Hours go on the x-axis.",
+       "zh": "小时在 x 轴。"
+      },
+      "y": {
+       "en": "Use a clear name with what it means.",
+       "zh": "要写清楚名称。"
+      },
+      "Nothing": {
+       "en": "Always label both axes.",
+       "zh": "两条轴都要标。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  },
+  {
+   "id": "t9_5",
+   "lesson": "9.5",
+   "chapter": 9,
+   "school": "Equations and Graphs",
+   "title": "Equations and Graphs",
+   "page": 517,
+   "prereq": [
+    "t9_4"
+   ],
+   "revisit": "t9_4",
+   "goal": {
+    "en": "Connect a situation, an equation, a table and a graph.",
+    "zh": "把情境、方程、表格和图联系起来。"
+   },
+   "vocab": [
+    {
+     "w": "linear graph",
+     "en": "points in a straight line",
+     "zh": "直线图"
+    },
+    {
+     "w": "on the graph",
+     "en": "the point makes the equation true",
+     "zh": "在图上"
+    }
+   ],
+   "img": "issie/m6-graph.svg",
+   "example": {
+    "q": "Is (3, 7) on y = 2x + 1?",
+    "qzh": "(3, 7) 在 y = 2x + 1 上吗？",
+    "steps": [
+     {
+      "en": "Take x = 3 from the point.",
+      "zh": "从点中取 x = 3。",
+      "why": {
+       "en": "x is the first number.",
+       "zh": "x 是第一个数。"
+      }
+     },
+     {
+      "en": "Work out y: 2 × 3 + 1 = 7.",
+      "zh": "算 y：2 × 3 + 1 = 7。",
+      "why": {
+       "en": "Use the equation.",
+       "zh": "用方程。"
+      }
+     },
+     {
+      "en": "The point's y is 7 too, so yes.",
+      "zh": "点的 y 也是 7，所以在。",
+      "why": {
+       "en": "Matching y means on the graph.",
+       "zh": "y 相同就在图上。"
+      }
+     }
+    ],
+    "answer": "Yes"
+   },
+   "guided": {
+    "id": "9.5-0",
+    "level": "basic",
+    "q": "Which point is on the graph of y = 2x + 1?",
+    "qzh": "哪个点在 y = 2x + 1 的图上？",
+    "options": [
+     "(2, 4)",
+     "(3, 6)",
+     "(7, 3)",
+     "(3, 7)"
+    ],
+    "ozh": {
+     "(2, 4)": "",
+     "(3, 6)": "",
+     "(7, 3)": "",
+     "(3, 7)": ""
+    },
+    "answer": 3,
+    "why": {
+     "en": "Check: 2 × 3 + 1 = 7, so (3, 7) is on it.",
+     "zh": "检查：2 × 3 + 1 = 7。"
+    },
+    "wrong": {
+     "(3, 6)": {
+      "en": "2 × 3 + 1 = 7, not 6.",
+      "zh": "2 × 3 + 1 = 7（6）。"
+     },
+     "(7, 3)": {
+      "en": "x comes first: (3, 7).",
+      "zh": "x 在前（(3, 7)）。"
+     },
+     "(2, 4)": {
+      "en": "2 × 2 + 1 = 5, not 4.",
+      "zh": "2 × 2 + 1 = 5（4）。"
+     }
+    },
+    "hints": [
+     {
+      "en": "Put each x into 2x + 1.",
+      "zh": "把 x 代入 2x + 1。"
+     },
+     {
+      "en": "For x = 3: 2 × 3 + 1 = ?",
+      "zh": "x = 3：2 × 3 + 1 = ?"
+     }
+    ]
+   },
+   "bank": [
+    {
+     "id": "9.5-0",
+     "level": "basic",
+     "q": "Which point is on the graph of y = 2x + 1?",
+     "qzh": "哪个点在 y = 2x + 1 的图上？",
+     "options": [
+      "(2, 4)",
+      "(3, 6)",
+      "(7, 3)",
+      "(3, 7)"
+     ],
+     "ozh": {
+      "(2, 4)": "",
+      "(3, 6)": "",
+      "(7, 3)": "",
+      "(3, 7)": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "Check: 2 × 3 + 1 = 7, so (3, 7) is on it.",
+      "zh": "检查：2 × 3 + 1 = 7。"
+     },
+     "wrong": {
+      "(3, 6)": {
+       "en": "2 × 3 + 1 = 7, not 6.",
+       "zh": "2 × 3 + 1 = 7（6）。"
+      },
+      "(7, 3)": {
+       "en": "x comes first: (3, 7).",
+       "zh": "x 在前（(3, 7)）。"
+      },
+      "(2, 4)": {
+       "en": "2 × 2 + 1 = 5, not 4.",
+       "zh": "2 × 2 + 1 = 5（4）。"
+      }
+     }
+    },
+    {
+     "id": "9.5-1",
+     "level": "apply",
+     "q": "Each notebook costs $3. Which equation matches (n notebooks, c cost)?",
+     "qzh": "每本 3 美元（n 本，总价 c），哪个方程对？",
+     "options": [
+      "n = 3c",
+      "c = 3n",
+      "c = n + 3",
+      "c = 3"
+     ],
+     "ozh": {
+      "n = 3c": "",
+      "c = 3n": "",
+      "c = n + 3": "",
+      "c = 3": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "$3 for each: c = 3 × n.",
+      "zh": "每本 3：c = 3n。"
+     },
+     "wrong": {
+      "n = 3c": {
+       "en": "Cost depends on notebooks: c = 3n.",
+       "zh": "价格取决于本数（3n）。"
+      },
+      "c = n + 3": {
+       "en": "1 notebook = $3 but 2 = $6, not $5.",
+       "zh": "2 本是 6 美元（1；$3；$5）。"
+      },
+      "c = 3": {
+       "en": "Cost changes with n.",
+       "zh": "价格随 n 变。"
+      }
+     }
+    },
+    {
+     "id": "9.5-2",
+     "level": "misconception",
+     "q": "Is (4, 10) on the graph of y = x + 5?",
+     "qzh": "(4, 10) 在 y = x + 5 的图上吗？",
+     "options": [
+      "Yes: 10 − 4 = 6",
+      "No: 4 + 5 = 9, not 10",
+      "Yes: 4 and 10 are both even",
+      "Yes: 5 is in the equation"
+     ],
+     "ozh": {
+      "Yes: 10 − 4 = 6": "在：10 − 4 = 6",
+      "No: 4 + 5 = 9, not 10": "不在：4 + 5 = 9",
+      "Yes: 4 and 10 are both even": "在：都是偶数",
+      "Yes: 5 is in the equation": "在：方程里有 5"
+     },
+     "answer": 1,
+     "why": {
+      "en": "y = 4 + 5 = 9, not 10. Not on the graph.",
+      "zh": "y = 9，不是 10，不在图上（4 + 5 = 9）。"
+     },
+     "wrong": {
+      "Yes: 4 and 10 are both even": {
+       "en": "Even numbers do not matter. Put x = 4 in.",
+       "zh": "要代入 x = 4。"
+      },
+      "Yes: 10 − 4 = 6": {
+       "en": "The rule is + 5, so y should be 9.",
+       "zh": "规律是 + 5（9）。"
+      },
+      "Yes: 5 is in the equation": {
+       "en": "Check by substituting.",
+       "zh": "要代入检查。"
+      }
+     }
+    },
+    {
+     "id": "9.5-3",
+     "level": "apply",
+     "q": "The graph of y = 4x goes through (0, 0), (1, 4), (2, 8). What is y when x = 5?",
+     "qzh": "y = 4x 过 (0, 0)、(1, 4)、(2, 8)，x = 5 时 y = ?",
+     "options": [
+      "20",
+      "9",
+      "12",
+      "5"
+     ],
+     "ozh": {
+      "20": "",
+      "9": "",
+      "12": "",
+      "5": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "y = 4 × 5 = 20.",
+      "zh": "y = 4 × 5 = 20。"
+     },
+     "wrong": {
+      "9": {
+       "en": "4 × 5, not 4 + 5.",
+       "zh": "是乘（4 × 5；4 + 5）。"
+      },
+      "12": {
+       "en": "That is x = 3.",
+       "zh": "那是 x = 3。"
+      },
+      "5": {
+       "en": "y = 4 times x.",
+       "zh": "y 是 x 的 4 倍。"
+      }
+     }
+    },
+    {
+     "id": "9.5-4",
+     "level": "basic",
+     "q": "Which point is on the graph of y = x − 2?",
+     "qzh": "哪个点在 y = x − 2 的图上？",
+     "options": [
+      "(5, 7)",
+      "(2, 2)",
+      "(3, 5)",
+      "(5, 3)"
+     ],
+     "ozh": {
+      "(5, 7)": "",
+      "(2, 2)": "",
+      "(3, 5)": "",
+      "(5, 3)": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "5 − 2 = 3, so (5, 3).",
+      "zh": "5 − 2 = 3。"
+     },
+     "wrong": {
+      "(3, 5)": {
+       "en": "x first: x = 5 gives y = 3.",
+       "zh": "x 在前（5；3）。"
+      },
+      "(5, 7)": {
+       "en": "− 2, not + 2.",
+       "zh": "是减 2。"
+      },
+      "(2, 2)": {
+       "en": "2 − 2 = 0, not 2.",
+       "zh": "2 − 2 = 0。"
+      }
+     }
+    },
+    {
+     "id": "9.5-5",
+     "level": "apply",
+     "q": "A taxi charges $2 plus $1 per km. Which equation? (k km, c cost)",
+     "qzh": "出租车起步 2 美元，每千米 1 美元，方程是？",
+     "options": [
+      "c = 3k",
+      "c = 2k + 1",
+      "c = k + 2",
+      "c = 2k"
+     ],
+     "ozh": {
+      "c = 3k": "",
+      "c = 2k + 1": "",
+      "c = k + 2": "",
+      "c = 2k": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "$1 × k + $2: c = k + 2. Check 1 km: $3.",
+      "zh": "c = k + 2，1 千米：3 美元。"
+     },
+     "wrong": {
+      "c = 2k": {
+       "en": "1 km would cost $2, but it is $2 + $1 = $3.",
+       "zh": "1 千米应是 3 美元（$2；$2 + $1 = $3）。"
+      },
+      "c = 3k": {
+       "en": "The $2 is paid once, not per km.",
+       "zh": "2 美元只付一次。"
+      },
+      "c = 2k + 1": {
+       "en": "The $2 is fixed and $1 is per km: k + 2.",
+       "zh": "2 固定，每千米 1。"
+      }
+     }
+    }
+   ],
+   "status": {
+    "content": "complete",
+    "bank": "6 questions",
+    "qa": "script-checked"
+   }
+  }
+ ]
+}

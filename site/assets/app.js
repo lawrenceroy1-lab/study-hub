@@ -386,6 +386,7 @@
     if (parts[0] === 'results' || parts[0] === 'log') return renderResults();
     if (parts[0] === 'practice') return renderPractice();
     if (parts[0] === 'words') return renderWords();
+    if (parts[0] === 'mm' && S.student.mathsMidterm) return renderMM(parts);
     if (parts[0] === 'w' && parts[1]) {
       return loadWeek(parts[1]).then(function (w) {
         if (parts[2] === 'reviews') renderResults();
@@ -1005,8 +1006,266 @@
     fn(a, ctx, area);
   }
 
+
+  /* ================= MATHS MIDTERM (Issie, Grade 6, GO MATH! Vol 2 Ch 7 to 9) =================
+     Data: data/<student>/midterm-maths.json (built and answer-checked by a script). Progress: this device only
+     (localStorage key 'mm'), plus a copy of each finished practice / exit / diagnostic in the score sheet. */
+  var MM = null;
+  function mmLoad() { return MM ? Promise.resolve(MM) : getJSON(DATA + S.student.mathsMidterm + '.json').then(function (d) { MM = d; return d; }); }
+  function mmStore() { var v = lsGet(key('mm'), null); return v && v.ans ? v : { ans: [], diag: null }; }
+  function mmSave(v) { lsSet(key('mm'), v); }
+  function mmLog(tid, qid, ok, hint, mode) { var v = mmStore(); v.ans.push({ t: tid, q: qid, ok: ok, h: !!hint, m: mode, ts: localTime() }); v.ans = v.ans.slice(-3000); mmSave(v); }
+  function mmTopic(id) { return MM.topics.filter(function (t) { return t.id === id; })[0]; }
+  function mmQ(qid) { for (var i = 0; i < MM.topics.length; i++) { var q = MM.topics[i].bank.filter(function (x) { return x.id === qid; })[0]; if (q) return { t: MM.topics[i], q: q }; } return null; }
+  /* mastery: at least needCorrect of the last ofLast INDEPENDENT (no hint) answers correct */
+  function mmState(tid) {
+    var cfg = MM.mastery || { needCorrect: 3, ofLast: 4 };
+    var all = mmStore().ans.filter(function (a) { return a.t === tid; });
+    var ind = all.filter(function (a) { return !a.h; }), last = ind.slice(-cfg.ofLast), right = last.filter(function (a) { return a.ok; }).length;
+    var st = !all.length ? 'new' : (last.length >= cfg.ofLast && right >= cfg.needCorrect ? 'mastered' : 'learning');
+    return { st: st, n: all.length, ind: ind.length, indOk: ind.filter(function (a) { return a.ok; }).length, hinted: all.length - ind.length, lastRight: right, lastN: last.length };
+  }
+  function mmChip(tid) {
+    var s = mmState(tid);
+    return h('span', { class: 'mm-chip ' + s.st }, s.st === 'mastered' ? '✅ ' + L('Mastered', '已掌握') : s.st === 'learning' ? '🟡 ' + L('Learning', '学习中') + ' ' + s.lastRight + '/' + (MM.mastery || {}).ofLast : '⚪ ' + L('Not started', '未开始'));
+  }
+  /* number line and coordinate grid pictures for questions */
+  function mmFig(f) {
+    if (!f) return null;
+    var NS = 'http://www.w3.org/2000/svg';
+    function el(tag, at, txt) { var e = document.createElementNS(NS, tag); for (var k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; return e; }
+    var svg;
+    if (f.type === 'numline') {
+      svg = el('svg', { viewBox: '0 0 520 90', class: 'mm-fig', role: 'img', 'aria-label': 'number line' });
+      var n = f.max - f.min, X = function (v) { return 30 + (v - f.min) * 460 / n; };
+      svg.appendChild(el('line', { x1: 15, y1: 45, x2: 505, y2: 45, stroke: '#1f2a44', 'stroke-width': 2 }));
+      for (var v = f.min; v <= f.max; v++) { svg.appendChild(el('line', { x1: X(v), y1: 38, x2: X(v), y2: 52, stroke: '#1f2a44', 'stroke-width': 2 })); svg.appendChild(el('text', { x: X(v), y: 75, 'text-anchor': 'middle', 'font-size': 15, fill: '#1f2a44' }, v < 0 ? '−' + (-v) : String(v))); }
+      var x0 = X(f.at), x1 = f.dir === 'right' ? 505 : 15;
+      svg.appendChild(el('line', { x1: x0, y1: 45, x2: x1, y2: 45, stroke: '#2d6cdf', 'stroke-width': 7, 'stroke-linecap': 'round' }));
+      svg.appendChild(el('circle', { cx: x0, cy: 45, r: 9, fill: f.closed ? '#2d6cdf' : '#fff', stroke: '#2d6cdf', 'stroke-width': 3 }));
+    } else if (f.type === 'grid') {
+      var m = f.max || 8, u = 34, o = 40;
+      svg = el('svg', { viewBox: '0 0 ' + (o + m * u + 20) + ' ' + (o + m * u + 20), class: 'mm-fig grid', role: 'img', 'aria-label': 'coordinate grid' });
+      for (var i = 0; i <= m; i++) {
+        svg.appendChild(el('line', { x1: o + i * u, y1: 10, x2: o + i * u, y2: 10 + m * u, stroke: '#d5d9e6' }));
+        svg.appendChild(el('line', { x1: o, y1: 10 + i * u, x2: o + m * u, y2: 10 + i * u, stroke: '#d5d9e6' }));
+        svg.appendChild(el('text', { x: o + i * u, y: 30 + m * u, 'text-anchor': 'middle', 'font-size': 13 }, String(i)));
+        svg.appendChild(el('text', { x: o - 12, y: 14 + (m - i) * u, 'text-anchor': 'end', 'font-size': 13 }, String(i)));
+      }
+      svg.appendChild(el('line', { x1: o, y1: 10 + m * u, x2: o + m * u, y2: 10 + m * u, stroke: '#1f2a44', 'stroke-width': 2 }));
+      svg.appendChild(el('line', { x1: o, y1: 10, x2: o, y2: 10 + m * u, stroke: '#1f2a44', 'stroke-width': 2 }));
+      (f.points || []).forEach(function (p) {
+        svg.appendChild(el('circle', { cx: o + p.x * u, cy: 10 + (m - p.y) * u, r: 6, fill: '#d23a5a' }));
+        svg.appendChild(el('text', { x: o + p.x * u + 9, y: 10 + (m - p.y) * u - 8, 'font-size': 16, 'font-weight': 700, fill: '#d23a5a' }, p.label));
+      });
+    }
+    return h('div', { class: 'mm-figbox' }, svg);
+  }
+  /* one question: options in a fresh order each time, optional graduated hints, colours and reasons only AFTER answering */
+  function mmAsk(q, opt, done) {
+    opt = opt || {};
+    var order = shuffle(q.options.map(function (_, k) { return k; })), hintsUsed = 0, answered = false, fb = h('div');
+    var hints = opt.hints || q.hints || [], hintBox = h('div');
+    var btns = order.map(function (k, n) {
+      return h('button', { class: 'ansbtn c' + (n % 4), onclick: function () {
+        if (answered) return; answered = true;
+        var ok = k === q.answer;
+        allColour(btns, ok);
+        if (hintBtn) hintBtn.disabled = true;
+        add(fb, h('div', { class: 'box ' + (ok ? 'ans pop' : 'bad') }, h('div', { class: ok ? 'praise' : 'oops' }, ok ? '✅ ' + praise() : '❌ ' + T('notQuite')),
+          !ok ? h('div', { class: 'q-text' }, '✅ ', OT(q, q.options[q.answer])) : null, whyBox(q, q.options[k], 'why-box')));
+        if (done) done(ok, hintsUsed > 0, fb);
+      } }, h('span', { class: 'shape' }, SHAPES[n % 4]), h('span', null, OT(q, q.options[k])));
+    });
+    var hintBtn = hints.length ? h('button', { class: 'btn ghost', onclick: function () {
+      if (hintsUsed >= hints.length) return;
+      add(hintBox, h('div', { class: 'box hint' }, h('b', null, '💡 ' + L('Hint ', '提示 ') + (hintsUsed + 1) + ': '), bi(hints[hintsUsed], true)));
+      hintsUsed++; if (hintsUsed >= hints.length) hintBtn.disabled = true;
+    } }, '💡 ' + L('Hint', '提示')) : null;
+    return h('div', { class: 'mm-q' }, h('div', { class: 'box q' }, QT(q)), mmFig(q.fig), hintBtn ? h('div', { class: 'row' }, hintBtn) : null, hintBox,
+      h('div', { class: 'answers two' }, btns), fb);
+  }
+  /* a run of questions with Next; at the end calls finish(results) */
+  function mmRun(area, list, mode, finish, title) {
+    var i = 0, res = [];
+    function one() {
+      clear(area);
+      var it = list[i];
+      var nextBtn = h('button', { class: 'btn big', disabled: true, onclick: function () { i++; if (i < list.length) one(); else finish(res); } }, i < list.length - 1 ? T('next') : '🏁 ' + L('Finish', '完成'));
+      add(area, h('div', { class: 'card' }, h('div', { class: 'stats' }, (title ? title + '   ' : '') + (i + 1) + ' / ' + list.length + '   ✅ ' + res.filter(function (r) { return r.ok; }).length,
+        it.t ? h('span', { class: 'small muted' }, '   ' + it.t.lesson + ' ' + it.t.school) : null),
+        mmAsk(it.q, { hints: mode === 'practice' ? it.hints : [] }, function (ok, hinted) {
+          res.push({ t: it.t, q: it.q, ok: ok, h: hinted }); mmLog(it.t.id, it.q.id, ok, hinted, mode); nextBtn.disabled = false; nextBtn.focus();
+        }), h('div', { class: 'row center' }, nextBtn)));
+      window.scrollTo(0, 0);
+    }
+    one();
+  }
+  function mmResultTable(res) {
+    return h('div', { class: 'card list' }, res.map(function (r) {
+      return h('a', { class: 'day-row', href: '#/mm/t/' + r.t.id }, h('span', null, r.ok ? '✅' : '❌'), h('span', null, ' ' + r.t.lesson + ' ' + r.t.school), h('span', { class: 'small muted' }, r.h ? '  (' + L('with hint', '用了提示') + ')' : ''));
+    }));
+  }
+  function mmBack() { return MMT ? null : h('a', { class: 'back', href: '#/mm' }, '← ' + L('Maths Midterm', '数学期中')); }
+  var MMT = null; /* when set, pages render inside a day activity instead of the whole screen */
+  function mmShow() { var a = [].slice.call(arguments); if (MMT) { clear(MMT); add(MMT, a); } else show.apply(null, a); }
+  /* ----- home ----- */
+  function renderMM(parts) {
+    show(h('p', { class: 'muted' }, '…'));
+    mmLoad().then(function () {
+      if (parts[1] === 't') return mmLesson(mmTopic(parts[2]));
+      if (parts[1] === 'diag') return mmDiag();
+      if (parts[1] === 'ch') return mmChapter(+parts[2]);
+      if (parts[1] === 'mix') return mmMix();
+      if (parts[1] === 'cover') return mmCover();
+      var v = mmStore(), d = v.diag;
+      var weak = MM.topics.filter(function (t) { return mmState(t.id).st !== 'mastered'; });
+      var diagWeak = d && d.done ? d.res.filter(function (r) { return !r.ok; }).map(function (r) { return r.t; }) : [];
+      var nextT = diagWeak.map(mmTopic).filter(function (t) { return t && mmState(t.id).st !== 'mastered'; })[0] || weak[0];
+      show(h('div', { class: 'page-head' }, h('h1', null, '🎯 ' + tx(MM.title)), h('p', { class: 'muted' }, L('Midterm: ', '期中考试：') + MM.examDates)),
+        h('div', { class: 'box teach' }, bi(MM.note)),
+        h('div', { class: 'card mm-next' }, h('h2', null, '👉 ' + L('Your next step', '下一步')),
+          !d || !d.done ? h('p', null, d && !d.done ? L('You have a diagnostic in progress. Carry on from question ' + (d.i + 1) + '.', '诊断测试还没做完，从第 ' + (d.i + 1) + ' 题继续。') : L('Start with the diagnostic: 20 questions, one from each topic. It shows what to practise.', '先做诊断测试：20 道题，每个主题一题，看看要练什么。')) :
+            nextT ? h('p', null, L('Practise: ', '练习：') + nextT.lesson + ' ' + nextT.school) : h('p', null, '🌟 ' + L('All 20 topics mastered! Keep fresh with Mixed revision.', '20 个主题全部掌握！用混合复习保持状态。')),
+          h('div', { class: 'row wrap' },
+            h('a', { class: 'btn big', href: '#/mm/diag' }, '🩺 ' + (d && !d.done ? L('Continue diagnostic', '继续诊断') : d && d.done ? L('Diagnostic again', '再做诊断') : L('Diagnostic', '诊断测试'))),
+            nextT ? h('a', { class: 'btn big green', href: '#/mm/t/' + nextT.id }, '📘 ' + nextT.lesson + ' ' + nextT.school) : null,
+            h('a', { class: 'btn big blue', href: '#/mm/mix' }, '🔀 ' + L('Mixed revision', '混合复习')))),
+        MM.chapters.map(function (c) {
+          var ts = MM.topics.filter(function (t) { return t.chapter === c.n; }), m = ts.filter(function (t) { return mmState(t.id).st === 'mastered'; }).length;
+          return h('div', { class: 'card' }, h('div', { class: 'tw-head' }, h('h2', null, L('Chapter ' + c.n + ': ' + c.title, '第 ' + c.n + ' 章：' + c.title)), h('span', { class: 'tw-streak' }, m + ' / ' + ts.length + ' ' + L('mastered', '已掌握'))),
+            h('div', { class: 'list' }, ts.map(function (t) { return h('a', { class: 'day-row', href: '#/mm/t/' + t.id }, h('b', null, t.lesson + ' '), h('span', { style: 'flex:1' }, t.school), mmChip(t.id)); })),
+            h('div', { class: 'row' }, h('a', { class: 'btn', href: '#/mm/ch/' + c.n }, '📝 ' + L('Chapter ' + c.n + ' practice (10 questions)', '第 ' + c.n + ' 章练习（10 题）'))));
+        }),
+        h('p', { class: 'small muted' }, L('Progress is saved on this device. Finished practice, exit checks and the diagnostic are also sent to Roy.', '进度保存在这台设备上。完成的练习、小测和诊断成绩也会发给 Roy 老师。')),
+        S.who === 'roy' ? h('div', { class: 'row' }, h('a', { class: 'btn ghost', href: '#/mm/cover' }, '👨‍🏫 ' + L('Teacher: coverage of the 20 topics', '老师：20 个主题覆盖情况'))) : null);
+    }).catch(renderError);
+  }
+  /* ----- one topic: goal, quick check, words, picture, worked example step by step, guided question, practice, exit check ----- */
+  function mmLesson(t) {
+    if (!t) return renderError();
+    var steps = t.example.steps, k = 0, exBox = h('div'), area = h('div');
+    function paintEx() {
+      clear(exBox);
+      add(exBox, [h('div', { class: 'box q' }, bi({ en: t.example.q, zh: t.example.qzh }, true)),
+        h('ol', { class: 'mm-steps' }, steps.slice(0, k).map(function (s) { return h('li', null, bi(s, true), s.why && s.why.en ? h('div', { class: 'small muted' }, '✅ ' + L('Why: ', '为什么：'), bi(s.why, true)) : null); })),
+        k < steps.length ? h('button', { class: 'btn', onclick: function () { k++; paintEx(); } }, k ? L('Show the next step', '显示下一步') + ' ▶' : L('Show step 1', '显示第 1 步') + ' ▶')
+          : h('div', { class: 'box ans' }, h('b', null, L('Answer: ', '答案：') + t.example.answer))]);
+    }
+    paintEx();
+    var pre = t.prereq && t.prereq.length ? mmTopic(t.prereq[0]) : null;
+    var preQ = pre ? shuffle(pre.bank.slice())[0] : null;
+    var guidedFb = h('div');
+    function practice() {
+      var list = shuffle(t.bank.slice()).map(function (q) { return { t: t, q: q }; });
+      mmRun(area, list, 'practice', function (res) {
+        var r = res.filter(function (x) { return x.ok; }).length;
+        record('Maths Midterm practice ' + t.lesson, 'midterm', r, res.length, 0, res.filter(function (x) { return !x.ok; }).map(function (x) { return x.q.id; }));
+        clear(area);
+        add(area, h('div', { class: 'card center' }, h('h2', null, '🎉 ' + r + ' / ' + res.length), h('p', null, L('Now try the exit check, or practise again in a new order.', '现在做小测，或者换个顺序再练一次。')),
+          h('div', { class: 'row center' }, h('button', { class: 'btn big green', onclick: exit }, '🚪 ' + L('Exit check (3 questions)', '小测（3 题）')),
+            h('button', { class: 'btn big ghost', onclick: practice }, '🔁 ' + L('Practise again (new order)', '再练（新顺序）')))));
+      }, L('Practice', '练习'));
+    }
+    function exit() {
+      var list = shuffle(t.bank.slice()).slice(0, 3).map(function (q) { return { t: t, q: q }; });
+      mmRun(area, list, 'exit', function (res) {
+        var r = res.filter(function (x) { return x.ok; }).length;
+        record('Maths Midterm exit check ' + t.lesson, 'midterm', r, 3, 0, res.filter(function (x) { return !x.ok; }).map(function (x) { return x.q.id; }));
+        var rev = t.revisit ? mmTopic(t.revisit) : null, idx = MM.topics.indexOf(t), nxt = MM.topics[idx + 1];
+        clear(area);
+        add(area, h('div', { class: 'card center' }, h('h2', null, (r === 3 ? '🌟 ' : r === 2 ? '👍 ' : '💪 ') + r + ' / 3'),
+          h('p', { class: 'praise' }, r === 3 ? L('Great! Move on to the next topic.', '太棒了！进入下一个主题。') : r === 2 ? L('Nearly there. Practise a little more, then try again.', '快了！再练一点，然后再试。') : L('Let us go back a step first. Revisit the worked example and the topic before this one.', '先退一步：再看一遍例题和前一个主题。')),
+          h('div', { class: 'row center wrap' },
+            r === 3 && nxt ? h('a', { class: 'btn big green', href: '#/mm/t/' + nxt.id }, '➡️ ' + nxt.lesson + ' ' + nxt.school) : null,
+            r < 3 ? h('button', { class: 'btn big', onclick: practice }, '🔁 ' + L('Practise more', '多练习')) : null,
+            r <= 1 && rev ? h('a', { class: 'btn big ghost', href: '#/mm/t/' + rev.id }, '⏪ ' + L('Revisit ', '复习 ') + rev.lesson + ' ' + rev.school) : null,
+            h('a', { class: 'btn big ghost', href: '#/mm' }, '🎯 ' + L('All topics', '全部主题')))));
+      }, L('Exit check', '小测'));
+    }
+    mmShow(mmBack(),
+      h('div', { class: 'page-head' }, h('h1', null, t.lesson + ' ' + t.school), h('p', { class: 'muted' }, L('Chapter ' + t.chapter + ' · GO MATH! ' + t.lesson + ' ' + t.title + ', page ' + t.page, '第 ' + t.chapter + ' 章 · GO MATH! ' + t.lesson + ' ' + t.title + '，第 ' + t.page + ' 页')), mmChip(t.id)),
+      h('div', { class: 'box teach' }, h('b', null, '🎯 ' + L('Goal: ', '目标：')), bi(t.goal, true)),
+      preQ ? h('div', { class: 'card' }, h('h3', null, '🧩 ' + L('Quick check before we start (from ' + pre.lesson + ')', '开始前快速检查（来自 ' + pre.lesson + '）')),
+        mmAsk(preQ, {}, function (ok, hinted, fb) { mmLog(pre.id, preQ.id, ok, hinted, 'precheck'); if (!ok) add(fb, h('a', { class: 'btn ghost', href: '#/mm/t/' + pre.id }, '⏪ ' + L('Review ', '复习 ') + pre.lesson + ' ' + pre.school + L(' first', ' 先'))); })) : null,
+      h('div', { class: 'card' }, h('h3', null, '📖 ' + L('Words to know', '要知道的词')), h('ul', null, t.vocab.map(function (v) { return h('li', null, h('b', null, v.w), ': ', bi({ en: v.en, zh: v.zh })); }))),
+      t.img ? slideImg({ src: t.img, caption: t.goal }) : null,
+      h('div', { class: 'card' }, h('h3', null, '👣 ' + L('Worked example, one step at a time', '例题，一步一步来')), exBox),
+      h('div', { class: 'card' }, h('h3', null, '🤝 ' + L('Your turn, with hints if you need them', '轮到你了，需要可以看提示')),
+        mmAsk(t.guided, {}, function (ok, hinted) { mmLog(t.id, t.guided.id + '-g', ok, hinted, 'guided'); add(guidedFb, h('div', { class: 'row' }, h('button', { class: 'btn big', onclick: function () { practice(); area.scrollIntoView(); } }, '✏️ ' + L('Start practice (' + t.bank.length + ' questions)', '开始练习（' + t.bank.length + ' 题）')))); }), guidedFb),
+      area,
+      h('div', { class: 'row' }, h('button', { class: 'btn ghost', onclick: function () { practice(); area.scrollIntoView(); } }, '✏️ ' + L('Practice', '练习')),
+        h('button', { class: 'btn ghost', onclick: function () { exit(); area.scrollIntoView(); } }, '🚪 ' + L('Exit check', '小测'))));
+  }
+  /* ----- diagnostic: one question from every topic; pause and resume on this device ----- */
+  function mmDiag() {
+    var v = mmStore(), d = v.diag;
+    if (!d || d.done) { d = { qs: MM.topics.map(function (t) { return shuffle(t.bank.slice())[0].id; }), i: 0, res: [], done: false }; v.diag = d; mmSave(v); }
+    var area = h('div');
+    mmShow(mmBack(), h('h1', null, '🩺 ' + L('Diagnostic: all 20 topics', '诊断测试：20 个主题')),
+      h('div', { class: 'box teach' }, L('One question from each topic. No hints. You can stop and carry on later on this device.', '每个主题一道题，没有提示。可以中途停下，以后在这台设备上继续。')), area);
+    function one() {
+      clear(area);
+      if (d.i >= d.qs.length) return end();
+      var x = mmQ(d.qs[d.i]);
+      var nb = h('button', { class: 'btn big', disabled: true, onclick: function () { d.i++; var vv = mmStore(); vv.diag = d; mmSave(vv); one(); } }, T('next'));
+      add(area, h('div', { class: 'card' }, h('div', { class: 'stats' }, (d.i + 1) + ' / ' + d.qs.length), mmAsk(x.q, { hints: [] }, function (ok) {
+        d.res.push({ t: x.t.id, q: x.q.id, ok: ok }); mmLog(x.t.id, x.q.id, ok, false, 'diagnostic'); var vv = mmStore(); vv.diag = d; mmSave(vv); nb.disabled = false;
+      }), h('div', { class: 'row center' }, nb)));
+    }
+    function end() {
+      d.done = true; var vv = mmStore(); vv.diag = d; mmSave(vv);
+      var r = d.res.filter(function (x) { return x.ok; }).length;
+      record('Maths Midterm diagnostic', 'midterm', r, d.qs.length, 0, d.res.filter(function (x) { return !x.ok; }).map(function (x) { return mmTopic(x.t).lesson; }));
+      var rows = d.res.map(function (x) { return { t: mmTopic(x.t), ok: x.ok, h: false }; });
+      var weak = rows.filter(function (x) { return !x.ok; });
+      add(area, [h('div', { class: 'card center' }, h('h2', null, '🩺 ' + r + ' / ' + d.qs.length),
+        h('p', null, weak.length ? L('Practise these topics first (one question is not proof, so practise to make sure):', '先练这些主题（一道题不能说明全部，多练才确定）：') : L('Great start! Now practise each topic to make sure.', '开局很好！再练每个主题确认一下。'))),
+        mmResultTable(weak.length ? weak : rows),
+        weak.length ? h('div', { class: 'row center' }, h('a', { class: 'btn big green', href: '#/mm/t/' + weak[0].t.id }, '📘 ' + L('Start with ', '从这里开始：') + weak[0].t.lesson + ' ' + weak[0].t.school)) : null]);
+    }
+    one();
+  }
+  function mmPick(topics, n, weighted) {
+    var pool = [];
+    topics.forEach(function (t) { var w = weighted && mmState(t.id).st !== 'mastered' ? 2 : 1; t.bank.forEach(function (q) { for (var i = 0; i < w; i++) pool.push({ t: t, q: q }); }); });
+    pool = shuffle(pool); var out = [], seen = {};
+    for (var i = 0; i < pool.length && out.length < n; i++) if (!seen[pool[i].q.id]) { seen[pool[i].q.id] = 1; out.push(pool[i]); }
+    return out;
+  }
+  function mmSet(title, list, name) {
+    var area = h('div');
+    mmShow(mmBack(), h('h1', null, title), h('div', { class: 'box teach' }, bi(MM.note)), area);
+    mmRun(area, list, 'revision', function (res) {
+      var r = res.filter(function (x) { return x.ok; }).length;
+      record(name, 'midterm', r, res.length, 0, res.filter(function (x) { return !x.ok; }).map(function (x) { return x.t.lesson; }));
+      clear(area);
+      var wrong = res.filter(function (x) { return !x.ok; });
+      add(area, [h('div', { class: 'card center' }, h('h2', null, '🏁 ' + r + ' / ' + res.length), h('p', null, wrong.length ? L('Practise the topics you missed:', '练习做错的主题：') : praise())),
+        wrong.length ? mmResultTable(wrong) : null, h('div', { class: 'row center' }, h('a', { class: 'btn big ghost', href: '#/mm' }, '🎯 ' + L('All topics', '全部主题')))]);
+    });
+  }
+  function mmChapter(n) { mmSet('📝 ' + L('Chapter ' + n + ' practice', '第 ' + n + ' 章练习'), mmPick(MM.topics.filter(function (t) { return t.chapter === n; }), 10, true), 'Maths Midterm Chapter ' + n + ' practice'); }
+  function mmMix() { mmSet('🔀 ' + L('Mixed revision: 20 questions', '混合复习：20 题'), mmPick(MM.topics, 20, true), 'Maths Midterm mixed revision'); }
+  /* ----- teacher coverage (Roy's login only; numbers are from THIS device) ----- */
+  function mmCover() {
+    if (S.who !== 'roy') return renderMM(['mm']);
+    var tot = MM.topics.reduce(function (s, t) { return s + t.bank.length; }, 0);
+    mmShow(mmBack(), h('h1', null, '👨‍🏫 ' + L('Coverage: 20 topics', '覆盖情况：20 个主题')),
+      h('div', { class: 'box hint' }, L('Questions: ' + tot + '. Student numbers here are from THIS device only. Her real results (practice, exit checks, diagnostic) are in your score sheet.', '共 ' + tot + ' 题。这里的学生数据只来自这台设备，她的真实成绩在你的成绩表里。')),
+      h('div', { class: 'card', style: 'overflow-x:auto' }, h('table', { class: 'mm-table' },
+        h('tr', null, ['Lesson', 'School topic', 'Page', 'Lesson ready', 'Questions', 'QA', 'Answers (no hint right / total)', 'Status'].map(function (x) { return h('th', null, x); })),
+        MM.topics.map(function (t) { var s = mmState(t.id); return h('tr', null, h('td', null, t.lesson), h('td', null, t.school), h('td', null, String(t.page)), h('td', null, t.status.content), h('td', null, String(t.bank.length)), h('td', null, t.status.qa), h('td', null, s.indOk + ' / ' + s.ind + (s.hinted ? ' (+' + s.hinted + ' hinted)' : '')), h('td', null, mmChip(t.id))); }))),
+      h('p', { class: 'small muted' }, L('Mastery rule: ', '掌握规则：') + MM.mastery.note));
+  }
   /* ================= ACTIVITIES ================= */
   var ACT = {};
+
+  /* Maths midterm topics as everyday activities in a week's day plan */
+  function mmAct(fn) { return function (a, ctx, area) { MMT = area; mmLoad().then(function () { fn(a); }).catch(function () { add(area, h('p', null, T('loadError'))); }); S.cleanup = function () { MMT = null; }; }; }
+  ACT.mmtopic = mmAct(function (a) { mmLesson(mmTopic(a.topic)); });
+  ACT.mmdiag = mmAct(function () { mmDiag(); });
+  ACT.mmmix = mmAct(function () { mmMix(); });
 
   /* ---------- Words of the Week: every word with meaning, sound, picture and example; printable sheet; links to typing + sentences ---------- */
   ACT.wordweek = function (a, ctx, area) {

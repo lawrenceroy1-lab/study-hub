@@ -5,8 +5,8 @@
   "zh": "天气、方程和用法"
  },
  "message": {
-  "en": "Midterm on 8, 9 and 11 December. Every day until then has a step. Picture cards, spelling, reading and three big reviews. One day at a time, in date order.",
-  "zh": "12 月 8、9、11 日期中考试。每天都有一步：图卡、拼写、阅读和三个大复习。按日期一天一天做。"
+  "en": "Midterm on 8, 9 and 11 December. Every day has science, maths and English steps: Words of the Week first, then the day's maths topics (all 20 maths midterm topics are taught by Monday 7), then the rest. One day at a time, in date order.",
+  "zh": "12 月 8、9、11 日期中考试。每天都有科学、数学和英语：先做本周单词，再做当天的数学主题（20 个数学期中主题在 12 月 7 日前全部学完），然后做其他。按日期一天一天做。"
  },
  "days": [
   {
@@ -22,6 +22,7 @@
    },
    "activities": [
     "words",
+    "mm-diag",
     "hw-tue1d"
    ],
    "book": [
@@ -42,12 +43,16 @@
    },
    "activities": [
     "words",
+    "mm-7-1",
+    "mm-7-2",
+    "mm-7-3",
     "spelling-mid",
     "hw-wed2d"
    ],
    "book": [
     "W11",
-    "E4"
+    "E4",
+    "M3"
    ]
   },
   {
@@ -63,13 +68,17 @@
    },
    "activities": [
     "words",
+    "mm-7-5",
+    "mm-7-7",
+    "mm-7-8",
     "reading-mid",
     "spelling-mid",
     "hw-thu3d"
    ],
    "book": [
     "W12",
-    "E5"
+    "E5",
+    "M3"
    ]
   },
   {
@@ -84,14 +93,18 @@
    },
    "activities": [
     "words",
+    "mm-7-9",
+    "mm-8-1",
+    "mm-8-4",
     "sci-cards",
-    "x-quiz",
     "mid-sci"
    ],
    "book": [
     "W13",
     "W14",
-    "E6"
+    "E6",
+    "M3",
+    "M4"
    ]
   },
   {
@@ -107,6 +120,10 @@
    },
    "activities": [
     "words",
+    "mm-8-5",
+    "mm-8-6",
+    "mm-8-7",
+    "mm-8-8",
     "math-cards",
     "mid-math",
     "hw-sat5d"
@@ -114,10 +131,10 @@
    "book": [
     "W15",
     "W9",
-    "M3",
     "M4",
     "M5",
-    "M6"
+    "M1",
+    "M2"
    ]
   },
   {
@@ -133,6 +150,10 @@
    },
    "activities": [
     "words",
+    "mm-8-9",
+    "mm-8-10",
+    "mm-9-1",
+    "mm-9-2",
     "mid-eng",
     "spelling-mid",
     "hw-sun6d"
@@ -140,9 +161,8 @@
    "book": [
     "M3",
     "E7",
-    "E4",
-    "E5",
-    "E6"
+    "M5",
+    "M6"
    ]
   },
   {
@@ -157,27 +177,20 @@
    },
    "activities": [
     "words",
+    "mm-9-3",
+    "mm-9-4",
+    "mm-9-5",
     "sci-cards",
     "math-cards",
-    "mid-mix",
     "spelling-mid"
    ],
    "book": [
     "W10",
     "W11",
     "W12",
-    "W13",
     "W14",
     "W15",
-    "W9",
-    "M3",
-    "M4",
-    "M5",
-    "M6",
-    "E4",
-    "E5",
-    "E6",
-    "E7"
+    "M6"
    ]
   },
   {
@@ -190,6 +203,7 @@
    "book": [],
    "activities": [
     "words",
+    "mm-mix",
     "sci-cards",
     "math-cards",
     "warm8"
@@ -209,6 +223,7 @@
    "book": [],
    "activities": [
     "words",
+    "mm-mix",
     "sci-cards",
     "math-cards",
     "warm9"
@@ -228,6 +243,7 @@
    "book": [],
    "activities": [
     "words",
+    "mm-mix",
     "sci-cards",
     "math-cards",
     "warm10"
@@ -10184,6 +10200,422 @@
    "canNow": {
     "en": "I can write simple sentences with my words.",
     "zh": "我会用本周单词写简单的句子。"
+   }
+  },
+  {
+   "id": "mm-7-1",
+   "type": "mmtopic",
+   "topic": "t7_1",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 7.1: Exponents",
+    "zh": "数学 7.1：会写和计算像 3⁴ 这样的乘方。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Write and find the value of powers like 3⁴.",
+    "zh": "会写和计算像 3⁴ 这样的乘方。"
+   }
+  },
+  {
+   "id": "mm-7-2",
+   "type": "mmtopic",
+   "topic": "t7_2",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 7.2: Evaluate Expressions Involving Exponents",
+    "zh": "数学 7.2：用运算顺序计算含乘方的式子。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Use the order of operations with powers.",
+    "zh": "用运算顺序计算含乘方的式子。"
+   }
+  },
+  {
+   "id": "mm-7-3",
+   "type": "mmtopic",
+   "topic": "t7_3",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 7.3: Write Algebraic Expressions",
+    "zh": "数学 7.3：把文字变成代数式。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Turn words into algebraic expressions.",
+    "zh": "把文字变成代数式。"
+   }
+  },
+  {
+   "id": "mm-7-5",
+   "type": "mmtopic",
+   "topic": "t7_5",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 7.5: Evaluate Algebraic Expressions and Formulas",
+    "zh": "数学 7.5：把数代入字母并计算。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Put a number in for a letter and calculate.",
+    "zh": "把数代入字母并计算。"
+   }
+  },
+  {
+   "id": "mm-7-7",
+   "type": "mmtopic",
+   "topic": "t7_7",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 7.7: Combine Like Terms",
+    "zh": "数学 7.7：合并同类项化简代数式。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Add and subtract like terms to make an expression simpler.",
+    "zh": "合并同类项化简代数式。"
+   }
+  },
+  {
+   "id": "mm-7-8",
+   "type": "mmtopic",
+   "topic": "t7_8",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 7.8: Generate Equivalent Expressions",
+    "zh": "数学 7.8：用分配律和合并同类项写等价式。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Write equivalent expressions using the distributive property and like terms.",
+    "zh": "用分配律和合并同类项写等价式。"
+   }
+  },
+  {
+   "id": "mm-7-9",
+   "type": "mmtopic",
+   "topic": "t7_9",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 7.9: Identify Equivalent Expressions",
+    "zh": "数学 7.9：通过化简判断两个式子是否等价。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Decide if two expressions are equivalent by simplifying.",
+    "zh": "通过化简判断两个式子是否等价。"
+   }
+  },
+  {
+   "id": "mm-8-1",
+   "type": "mmtopic",
+   "topic": "t8_1",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 8.1: Solutions of Equations",
+    "zh": "数学 8.1：检查一个数能否让方程成立。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Check if a number makes an equation true.",
+    "zh": "检查一个数能否让方程成立。"
+   }
+  },
+  {
+   "id": "mm-8-4",
+   "type": "mmtopic",
+   "topic": "t8_4",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 8.4: Solve Addition and Subtraction Equations",
+    "zh": "数学 8.4：用逆运算解加减方程。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Solve x + a = b and x − a = b with inverse operations.",
+    "zh": "用逆运算解加减方程。"
+   }
+  },
+  {
+   "id": "mm-8-5",
+   "type": "mmtopic",
+   "topic": "t8_5",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 8.5: Model and Solve Multiplication Equations",
+    "zh": "数学 8.5：用等分和天平模型解 4x = 20。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Use equal groups and a balance to solve 4x = 20.",
+    "zh": "用等分和天平模型解 4x = 20。"
+   }
+  },
+  {
+   "id": "mm-8-6",
+   "type": "mmtopic",
+   "topic": "t8_6",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 8.6: Solve Multiplication and Division Equations",
+    "zh": "数学 8.6：解乘除方程并检查。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Solve ax = b and x ÷ a = b, then check.",
+    "zh": "解乘除方程并检查。"
+   }
+  },
+  {
+   "id": "mm-8-7",
+   "type": "mmtopic",
+   "topic": "t8_7",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 8.7: Equations with Fractions",
+    "zh": "数学 8.7：解含分数的方程。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Solve equations that have fractions.",
+    "zh": "解含分数的方程。"
+   }
+  },
+  {
+   "id": "mm-8-8",
+   "type": "mmtopic",
+   "topic": "t8_8",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 8.8: Solutions of Inequalities",
+    "zh": "数学 8.8：代入数值找不等式的解。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Test values to find solutions of an inequality.",
+    "zh": "代入数值找不等式的解。"
+   }
+  },
+  {
+   "id": "mm-8-9",
+   "type": "mmtopic",
+   "topic": "t8_9",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 8.9: Write Inequalities",
+    "zh": "数学 8.9：把文字变成不等式。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Turn words into inequalities.",
+    "zh": "把文字变成不等式。"
+   }
+  },
+  {
+   "id": "mm-8-10",
+   "type": "mmtopic",
+   "topic": "t8_10",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 8.10: Graph Inequalities",
+    "zh": "数学 8.10：在数轴上画不等式。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Graph inequalities on a number line.",
+    "zh": "在数轴上画不等式。"
+   }
+  },
+  {
+   "id": "mm-9-1",
+   "type": "mmtopic",
+   "topic": "t9_1",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 9.1: Independent and Dependent Variables",
+    "zh": "数学 9.1：分辨哪个量是自己变的，哪个依赖它。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Tell which quantity is chosen and which depends on it.",
+    "zh": "分辨哪个量是自己变的，哪个依赖它。"
+   }
+  },
+  {
+   "id": "mm-9-2",
+   "type": "mmtopic",
+   "topic": "t9_2",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 9.2: Equations and Tables",
+    "zh": "数学 9.2：由规律做表格，由表格找规律。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Make a table from a rule, and find a rule from a table.",
+    "zh": "由规律做表格，由表格找规律。"
+   }
+  },
+  {
+   "id": "mm-9-3",
+   "type": "mmtopic",
+   "topic": "t9_3",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 9.3: Analyze Relationships",
+    "zh": "数学 9.3：描述两个量怎样一起变化。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Describe how two quantities change together.",
+    "zh": "描述两个量怎样一起变化。"
+   }
+  },
+  {
+   "id": "mm-9-4",
+   "type": "mmtopic",
+   "topic": "t9_4",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 9.4: Graph Relations",
+    "zh": "数学 9.4：根据表格画点并标注坐标轴。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Plot ordered pairs from a table and label the axes.",
+    "zh": "根据表格画点并标注坐标轴。"
+   }
+  },
+  {
+   "id": "mm-9-5",
+   "type": "mmtopic",
+   "topic": "t9_5",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths 9.5: Equations and Graphs",
+    "zh": "数学 9.5：把情境、方程、表格和图联系起来。"
+   },
+   "intro": {
+    "en": "Goal, words, a worked example step by step, your turn with hints, practice, then a 3-question exit check.",
+    "zh": "目标、词汇、一步一步的例题、带提示的练习题、练习，最后 3 题小测。"
+   },
+   "canNow": {
+    "en": "Connect a situation, an equation, a table and a graph.",
+    "zh": "把情境、方程、表格和图联系起来。"
+   }
+  },
+  {
+   "id": "mm-diag",
+   "type": "mmdiag",
+   "part": "M",
+   "icon": "🩺",
+   "title": {
+    "en": "Maths Check: one question from each of the 20 midterm topics",
+    "zh": "数学诊断：期中 20 个主题各一题"
+   },
+   "intro": {
+    "en": "No hints. It shows which maths topics to practise most. You can stop and carry on later.",
+    "zh": "没有提示。看看哪些数学主题最需要练。可以中途停下以后继续。"
+   },
+   "canNow": {
+    "en": "I know which maths topics to practise.",
+    "zh": "我知道该练哪些数学主题了。"
+   }
+  },
+  {
+   "id": "mm-mix",
+   "type": "mmmix",
+   "part": "M",
+   "icon": "🔀",
+   "title": {
+    "en": "Maths Mixed Revision (20 questions, Chapters 7 to 9)",
+    "zh": "数学混合复习（20 题，第 7 到 9 章）"
+   },
+   "intro": {
+    "en": "Original practice aligned to the school overview. A new mix every time, with more questions from topics you have not mastered yet.",
+    "zh": "根据学校大纲的原创练习。每次题目不同，没掌握的主题题目更多。"
+   },
+   "canNow": {
+    "en": "I can answer mixed maths midterm questions.",
+    "zh": "我会做期中数学混合题了。"
    }
   }
  ]

@@ -176,6 +176,8 @@ def check_mcq(where, qs, need_why=True):
                 for m in SUM_RE.finditer(txt):
                     seg = m.group(0).strip(" .,")
                     if re.match(r"\s*(remainder|r\b|余)", txt[m.end():]): continue
+                    if re.match(r"[A-Za-z²³]", txt[m.end():m.end() + 1]) or (m.start() and re.match(r"[A-Za-z]", txt[m.start() - 1])): continue
+                    if seg.count("(") != seg.count(")"): continue
                     try:
                         vals = [evaluate(x) for x in seg.split("=")]
                     except Exception:
@@ -246,6 +248,22 @@ for student_dir in sorted(p for p in DATA.iterdir() if p.is_dir()):
             continue
         if f.name == "library.json":
             continue   # checked further down (files exist, dated, bilingual titles)
+        if f.name == "midterm-maths.json":
+            w0 = str(f.relative_to(ROOT))
+            if st.get("bilingual"): check_zh(w0, d)
+            tps = d.get("topics", [])
+            chs = [t.get("chapter") for t in tps]
+            if (chs.count(7), chs.count(8), chs.count(9)) != (7, 8, 5): bad(w0, f"needs 7/8/5 topics in Ch 7/8/9, has {chs.count(7)}/{chs.count(8)}/{chs.count(9)}")
+            if len({t["id"] for t in tps}) != len(tps) or len({t["lesson"] for t in tps}) != len(tps): bad(w0, "duplicate topic id or lesson")
+            for t in tps:
+                for k in ("lesson", "school", "title", "page", "goal", "example", "guided", "bank"):
+                    if not t.get(k): bad(f"{w0} [{t.get('id')}]", f"missing {k}")
+                if len(t.get("bank", [])) < 6: bad(f"{w0} [{t['id']}]", "fewer than 6 questions")
+                if t.get("img") and not (ROOT / "site" / "assets" / "img" / t["img"]).exists(): bad(f"{w0} [{t['id']}]", "picture missing")
+                check_mcq(f"{w0} [{t['id']}]", t.get("bank", []) + [t["guided"]])
+                for qq in t.get("bank", []):
+                    for s_ in [qq["q"]] + qq["options"]: text_rules(f"{w0} [{qq['id']}]", s_)
+            continue
         if f.name == "student.json":
             for wk in d.get("weeks", []):
                 if not (student_dir / f"{wk}.json").exists():
