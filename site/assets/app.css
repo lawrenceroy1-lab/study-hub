@@ -707,3 +707,7 @@ span.chip { min-height: 0; min-width: 0; border: 0; cursor: default; }   /* stat
 
 .pic-small img { max-width: 420px; }
 .flash .pic-small { margin: 0 0 8px; }
+.draw-steps { margin: 12px 0; }
+.step-nums { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 8px 0; }
+.step-nums .chip.done { opacity: .6; }
+.step-now { font-size: 1.05em; font-weight: 600; }

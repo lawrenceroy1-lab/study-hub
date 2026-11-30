@@ -158,6 +158,38 @@ def check_mcq(where, qs, need_why=True):
         if len(set(opts)) != len(opts): bad(w, "two options are the same")
         if not isinstance(q.get("answer"), int) or not (0 <= q["answer"] < len(opts)): bad(w, "answer index is wrong")
         if need_why and not q.get("why"): bad(w, "missing WHY explanation")
+        ww = q.get("wrong")
+        if ww and isinstance(q.get("answer"), int) and 0 <= q["answer"] < len(opts):
+            right = opts[q["answer"]]
+            if right in ww: bad(w, "the RIGHT answer has a 'wrong' reason")
+            for o in opts:
+                if o != right and o not in ww: bad(w, f"wrong option '{o}' has no reason")
+            for k in ww:
+                if k not in opts: bad(w, f"reason given for '{k}', which is not an option")
+        elif need_why and len(opts) > 1:
+            bad(w, "no 'wrong' reasons: every wrong option needs a reason")
+        # sums written inside reasons must be right, e.g. "180 − 70 − 40 = 70"
+        texts = [q.get("why")] + list((ww or {}).values())
+        for t in texts:
+            for lang in ("en", "zh"):
+                txt = t.get(lang, "") if isinstance(t, dict) else (t or "") if lang == "en" else ""
+                for m in SUM_RE.finditer(txt):
+                    seg = m.group(0).strip(" .,")
+                    if re.match(r"\s*(remainder|r\b|余)", txt[m.end():]): continue
+                    try:
+                        vals = [evaluate(x) for x in seg.split("=")]
+                    except Exception:
+                        continue
+                    if len(set(vals)) > 1: bad(w, f"sum in the reason is wrong: {seg}")
+            # Chinese must keep the same numbers as the English
+            if isinstance(t, dict) and t.get("zh") and t.get("en"):
+                ne = sorted(re.findall(r"\d+(?:\.\d+)?", t["en"].replace(",", "")))
+                zh_n = re.sub(r"第([一二三四五])幕", lambda m: "第" + str("一二三四五".index(m.group(1)) + 1) + "幕", t["zh"])
+                nz = sorted(re.findall(r"\d+(?:\.\d+)?", zh_n.replace(",", "")))
+                if set(ne) - set(nz): NUMWARN.append(f"{w}: Chinese is missing number(s) {sorted(set(ne) - set(nz))}")
+
+SUM_RE = re.compile(r"(?<![\w/])\d[\d\s/×÷+\-−().,]*[×÷+\-−][\d\s/×÷+\-−().,]*=\s*[\d\s/×÷+\-−().,]*\d(?:\s*=\s*[\d\s/×÷+\-−().,]*\d)*")
+NUMWARN = []
 
 # ---------- spelling ----------
 def check_spelling(where, student, week, a):
@@ -299,6 +331,9 @@ for lib in DATA.glob("*/library.json"):
         if not e.get("date") or not (e.get("title") or {}).get("zh"):
             bad(where, "every library file needs a date and an English and Chinese title")
 
+if NUMWARN:
+    print(f"NOTE: {len(NUMWARN)} reason(s) where the Chinese lacks a number from the English (please look):")
+    for x in NUMWARN[:40]: print("  -", x)
 if problems:
     print(f"FAIL: {len(problems)} problem(s)")
     for p in problems:

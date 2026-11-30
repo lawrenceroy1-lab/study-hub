@@ -2188,15 +2188,36 @@
       })) : h('div', { class: 'card empty-today' }, E('No saved drawings yet. Find a "✏️ Draw it" page in the Main Book, draw, then tap 💾 Save.', '还没有保存的画。在主课本里找“✏️ 画一画”页，画完点 💾 保存。')));
   }
   /* d.sample = "student/file.svg": a finished example drawing, hidden until the child taps "See a sample". */
-  function sampleBox(src) {
-    if (!src) return null;
-    var fig = h('figure', { class: 'slide-img draw-sample hidden' }, h('img', { src: '../assets/img/' + src + '?v=' + IMGV, alt: 'sample drawing', loading: 'lazy' }),
-      h('figcaption', null, L('A sample. Now draw your own, in your own way!', '这是一个例子。现在用你自己的方式画吧！')));
-    var btn = h('button', { class: 'btn blue', onclick: function () { var hid = fig.classList.toggle('hidden'); btn.textContent = hid ? '👀 ' + L('See a sample drawing', '看一个画的例子') : '🙈 ' + L('Hide the sample', '收起例子'); } },
-      '👀 ' + L('See a sample drawing', '看一个画的例子'));
-    return h('div', null, h('div', { class: 'row center' }, btn), fig);
+  /* Draw it step by step: one instruction at a time; the finished sample only after the last step */
+  function drawSteps(steps, src) {
+    steps = steps || [];
+    var k = 0, box = h('div', { class: 'draw-steps' });
+    var fig = src ? h('figure', { class: 'slide-img draw-sample hidden' }, h('img', { src: '../assets/img/' + src + '?v=' + IMGV, alt: 'sample drawing', loading: 'lazy' }),
+      h('figcaption', null, L('A sample. Yours can look different. Draw it in your own way!', '这是一个例子。你的可以不一样，用自己的方式画吧！'))) : null;
+    function sampleBtn() {
+      if (!fig) return null;
+      var b = h('button', { class: 'btn blue', onclick: function () { var hid = fig.classList.toggle('hidden'); b.textContent = hid ? '👀 ' + L('Show the finished sample', '看画好的例子') : '🙈 ' + L('Hide the sample', '收起例子'); } },
+        fig.classList.contains('hidden') ? '👀 ' + L('Show the finished sample', '看画好的例子') : '🙈 ' + L('Hide the sample', '收起例子'));
+      return h('div', { class: 'row center' }, b);
+    }
+    function paint() {
+      clear(box);
+      if (!steps.length) { add(box, [h('p', { class: 'muted small center' }, L('Finished your drawing? Then compare with a sample.', '画完了吗？再和例子比一比。')), sampleBtn()]); return; }
+      var last = k === steps.length - 1;
+      add(box, [
+        h('div', { class: 'quick-head' }, '🪜 ' + L('Step ' + (k + 1) + ' of ' + steps.length, '第 ' + (k + 1) + ' 步，共 ' + steps.length + ' 步')),
+        h('div', { class: 'step-nums' }, steps.map(function (_, n) { return h('button', { class: 'chip' + (n === k ? ' on' : n < k ? ' done' : ''), 'aria-label': 'Go to step ' + (n + 1), onclick: function () { k = n; paint(); } }, String(n + 1)); })),
+        h('div', { class: 'box teach step-now' }, bi(steps[k], true)),
+        h('div', { class: 'row center' },
+          h('button', { class: 'btn ghost', disabled: k === 0, onclick: function () { k--; paint(); } }, '◀ ' + L('Step back', '上一步')),
+          last ? null : h('button', { class: 'btn', onclick: function () { k++; paint(); } }, L('Next step', '下一步') + ' ▶')),
+        last ? h('p', { class: 'muted small center' }, L('Last step done? Then compare with a sample.', '最后一步画完了吗？再和例子比一比。')) : null,
+        last ? sampleBtn() : null]);
+    }
+    paint();
+    return h('div', null, box, fig);
   }
-  function drawPad(store, d, example, title) {
+  function drawPad(store, d, example, title, steps) {
     var W = 1000, Hh = 680, strokes = lsGet(store, null), color = '#212529', size = 6, erasing = false, cur = null;
     if (!Array.isArray(strokes)) strokes = [];
     var cv = h('canvas', { class: 'drawpad', width: W, height: Hh, 'aria-label': 'drawing area' });
@@ -2235,7 +2256,7 @@
       h('div', { class: 'quick-head' }, '✏️ ' + L('Your turn to draw!', '轮到你画了！')),
       h('div', { class: 'box q' }, bi(d.prompt, true)),
       d.labels ? h('div', { class: 'box hint' }, h('b', null, '🏷️ ' + L('Labels to write: ', '要写的标签：')), d.labels.join('  ·  ')) : null,
-      sampleBox(d.sample),
+      drawSteps(steps, d.sample),
       swatches, cv,
       h('div', { class: 'row center draw-actions' },
         h('button', { class: 'btn green', onclick: function () {
@@ -2282,7 +2303,7 @@
       var i = st.i, s = slides[i];
       var dots = h('div', { class: 'dots' }, slides.map(function (_, k) { return h('button', { class: 'dot' + (k === i ? ' on' : k < i ? ' done' : ''), 'aria-label': 'Page ' + (k + 1), onclick: function () { go(k); } }); }));
       var vis = s.visual && VIS[s.visual.type] ? h('div', { class: 'vis' }, VIS[s.visual.type](s.visual)) : null;
-      var pad = s.draw ? drawPad(key('draw_' + (ctx.en || ctx.week) + '_' + i), s.draw, vis, (ctx.en ? ctx.en.replace(/^Main Book /, '') + ': ' : '') + tx(s.title)) : null;
+      var pad = s.draw ? drawPad(key('draw_' + (ctx.en || ctx.week) + '_' + i), s.draw, vis, (ctx.en ? ctx.en.replace(/^Main Book /, '') + ': ' : '') + tx(s.title), s.draw && s.draw.steps || s.points) : null;
       if (pad) vis = null;
       var sayText = [tx({ en: s.title.en || s.title })].concat((s.points || []).map(function (p) { return p.en || p; })).join('. ');
       /* the page list: on the right on big screens, a slide-out panel on iPad and phone */
@@ -2305,7 +2326,7 @@
         checkPage,
         vis,
         slideImg(s.img),
-        s.points && s.points.length ? h('ul', { class: 'slide-points' }, s.points.map(function (p) { return h('li', null, bi(p, true)); })) : null,
+        !s.draw && s.points && s.points.length ? h('ul', { class: 'slide-points' }, s.points.map(function (p) { return h('li', null, bi(p, true)); })) : null,
         s.remember ? h('div', { class: 'box hint' }, h('b', null, '⭐ ' + L('Remember: ', '记住：')), bi(s.remember, true)) : null,
         slideExample(s.example),
         slideFun(s.fun),
