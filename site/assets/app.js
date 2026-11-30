@@ -492,6 +492,48 @@
           whyBox(x, x.your));
       }));
   }
+
+  /* Today's words: a daily must-do card on Today (sheet + typing + sentences), with a day streak */
+  function wordsToday(all, today) {
+    var seen = {}, wks = [];
+    all.forEach(function (x) { if (!seen[x.w.week]) { seen[x.w.week] = 1; wks.push(x.w); } });
+    wks.sort(function (a, b) { return a.week < b.week ? 1 : -1; });
+    var w = null, ww = null;
+    for (var k = 0; k < wks.length; k++) { var a0 = (wks[k].activities || []).filter(function (x) { return x.type === 'wordweek'; })[0]; if (a0 && wks[k].week <= today) { w = wks[k]; ww = a0; break; } }
+    if (!ww) return null;
+    var title = function (id) { var a = actById(w, id); return a ? (typeof a.title === 'string' ? a.title : a.title.en) : '\u0000'; };
+    var spT = title(ww.spelling), seT = title(ww.sentences);
+    var log = lsGet(key('results'), []), wrote = lsGet(key('ww_wrote'), []);
+    function didOn(date) {
+      var r = log.filter(function (x) { return (x.time || '').slice(0, 10) === date; });
+      return { t: r.some(function (x) { return x.activity.indexOf(spT) === 0; }), s: r.some(function (x) { return x.activity === seT; }), w: wrote.indexOf(date) >= 0 };
+    }
+    var d0 = didOn(today), streak = 0, dt = new Date();
+    for (var n = 0; n < 60; n++) {
+      var iso = dt.getFullYear() + '-' + pad(dt.getMonth() + 1) + '-' + pad(dt.getDate()), dd = didOn(iso);
+      if (dd.t || dd.s || dd.w) streak++; else if (n > 0) break;
+      dt.setDate(dt.getDate() - 1);
+    }
+    var row = function (ok, label, action) { return h('div', { class: 'tw-row' + (ok ? ' ok' : '') }, h('span', { class: 'tw-tick' }, ok ? '✅' : '⬜'), h('span', { class: 'tw-label' }, label), action); };
+    var go = function (id, txt) { return h('a', { class: 'btn small', href: '#/w/' + w.week + '/' + id }, txt); };
+    var allDone = d0.t && d0.s && d0.w;
+    return h('div', { class: 'card tw-card' + (allDone ? ' done' : '') },
+      h('div', { class: 'tw-head' }, h('h2', null, '🔤 ' + L("Today's words", '今天的单词')),
+        streak ? h('span', { class: 'tw-streak' }, '🔥 ' + streak + L(streak === 1 ? ' day' : ' days in a row', ' 天连续')) : null),
+      h('p', { class: 'small muted' }, L('Every day, 10 to 15 minutes. Mistakes are OK, just try!', '每天 10 到 15 分钟。错了没关系，试一试！'),
+        ww.dictation ? h('span', null, ' 📝 ' + L('Dictation: ', '听写：'), bi(ww.dictation)) : null),
+      row(d0.w, E('Write on my sheet: each word 3 times, cover, write once', '在练习纸上写：每个词写 3 遍，盖住写 1 遍'),
+        d0.w ? h('span', { class: 'small muted' }, L('Done today', '今天完成了')) : h('button', { class: 'btn small green', onclick: function () {
+          wrote.push(today); lsSet(key('ww_wrote'), wrote);
+          record('Words sheet written (Words of the Week)', w.week, 1, 1, 0, []);
+          route();
+        } }, '✍️ ' + L('I wrote it today', '我今天写了'))),
+      row(d0.t, E('Type the words', '打字练单词'), go(ww.spelling, '⌨️ ' + L('Go', '去练'))),
+      row(d0.s, E('Sentence practice', '句子练习'), go(ww.sentences, '💬 ' + L('Go', '去练'))),
+      h('div', { class: 'row' }, h('a', { class: 'btn small ghost', href: '#/w/' + w.week + '/' + ww.id }, '📖 ' + L('My words, meanings and pictures', '我的单词、意思和图片')),
+        ww.pdf ? h('a', { class: 'btn small ghost', href: '../' + ww.pdf, target: '_blank', rel: 'noopener', download: '' }, '🖨️ ' + L('Worksheet (PDF)', '练习纸（PDF）')) : null),
+      allDone ? h('div', { class: 'praise center' }, '🌟 ' + L('All 3 done today. Amazing!', '今天 3 项全部完成，太棒了！')) : null);
+  }
   function allDays() {
     return Promise.all(weekIds().map(function (id) { return loadWeek(id).catch(function () { return null; }); })).then(function (weeks) {
       var all = [];
@@ -644,6 +686,8 @@
   function dayPlan(x, big) {
     var w = x.w, d = x.d, s = x.s, hw = d.kind === 'homework';
     var acts = (d.activities || []).map(function (id) { return actById(w, id); }).filter(Boolean);
+    var wwA = acts.filter(function (a) { return a.type === 'wordweek'; })[0];
+    acts = acts.filter(function (a) { return a.type !== 'wordweek'; });
     var quizzes = acts.filter(function (a) { return a.type === 'hwquiz'; });
     var practice = acts.filter(function (a) { return a.type !== 'hwquiz'; });
     var link = function (href, label, cls) { return h('a', { class: 'step-link ' + (cls || ''), href: href }, label); };
@@ -653,6 +697,8 @@
     };
     var book = (d.book || []).map(function (c) { return link('#/book/' + c, '📖 ' + c); });
     var steps = [];
+    if (wwA) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Every day: Words of the Week (sheet, typing, sentences)', '每天：本周单词（练习纸、打字、句子）')),
+      h('div', { class: 'step-links' }, link('#/w/' + w.week + '/' + wwA.id, '🔤 ' + L('My words', '我的单词'), 'go'))));
     if (hw) {
       if (book.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Read the Main Book', '读主课本')), h('div', { class: 'step-links' }, book)));
       if (practice.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Practise (optional)', '练习（自选）')),
@@ -728,7 +774,7 @@
       var late = all.filter(function (x) { return x.d.date < today && x.s && !x.s.done; });
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
-      var out = [midtermPrep(all, today)];
+      var out = [wordsToday(all, today), midtermPrep(all, today)];
       var monday = mondayOf(today);
       var wkHw = all.filter(function (x) { return mondayOf(x.d.date) === monday && x.s && x.d.kind === 'homework'; });
       var wkDone = wkHw.filter(function (x) { return x.s.done; }).length;
@@ -1182,6 +1228,7 @@
           if (wrong.length) add(area, h('div', { class: 'card' }, h('h3', null, T('missedWords')),
             wrong.map(function (r) { return h('div', { class: 'box bad' }, h('b', null, r.word), h('span', { class: 'small' }, '  (' + r.typed + ')')); })));
         } else {
+          record(ctx.en + ' (practice)', ctx.week, total, total, secs, missed);
           add(area, h('div', { class: 'card center' }, h('h2', null, '🏆 ' + T('allCorrect')), h('p', { class: 'praise' }, praise()),
             missed.length ? h('div', { class: 'box hint' }, h('b', null, T('missedWords') + ': '), missed.join(', ')) : null, canNow(a)));
         }
