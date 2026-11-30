@@ -467,13 +467,16 @@
     var rl = optLabel(right), bl = optLabel(bad);
     return h('div', { class: cls || 'wwhy' },
       q.why ? h('div', { class: 'why-right' }, h('b', null, '\u2705 ' + (rl ? L('Why ' + rl + ' is right: ', '\u4e3a\u4ec0\u4e48 ' + rl + ' \u662f\u5bf9\u7684\uff1a') : L('Why the right answer is right: ', '\u4e3a\u4ec0\u4e48\u6b63\u786e\u7b54\u6848\u662f\u5bf9\u7684\uff1a'))), bi(q.why, true)) : null,
-      ww ? h('div', { class: 'why-wrong' }, h('b', null, '\u274c ' + (bl ? L('Why ' + bl + ' is wrong: ', '\u4e3a\u4ec0\u4e48 ' + bl + ' \u662f\u9519\u7684\uff1a') : L('Why your answer is wrong: ', '\u4e3a\u4ec0\u4e48\u4f60\u7684\u7b54\u6848\u662f\u9519\u7684\uff1a'))), bi(ww, true)) : null);
+      ww ? h('div', { class: 'why-wrong' }, h('b', null, '\u274c ' + (bl ? L('Why ' + bl + ' is wrong: ', '\u4e3a\u4ec0\u4e48 ' + bl + ' \u662f\u9519\u7684\uff1a') : L('Why your answer is wrong: ', '\u4e3a\u4ec0\u4e48\u4f60\u7684\u7b54\u6848\u662f\u9519\u7684\uff1a'))), bi(ww, true)) : null,
+      q.img ? picFig(q.img) : null);
   }
+  /* a picture that explains (only ever shown AFTER the answer: card backs and why boxes) */
+  function picFig(src) { return h('figure', { class: 'slide-img pic-small' }, h('img', { src: '../assets/img/' + src + '?v=' + IMGV, alt: '', loading: 'lazy' })); }
   function hwWrong(a, st) {
     var out = [];
     (a.questions || []).forEach(function (q, n) {
       var p = st.ans[n];
-      if (p !== q.answer) out.push({ q: q.q, qzh: q.qzh, ozh: q.ozh, your: p == null ? null : q.options[p], right: q.options[q.answer], why: q.why, wrongWhy: p == null || !q.wrong ? undefined : q.wrong[q.options[p]] });
+      if (p !== q.answer) out.push({ q: q.q, img: q.img, qzh: q.qzh, ozh: q.ozh, your: p == null ? null : q.options[p], right: q.options[q.answer], why: q.why, wrongWhy: p == null || !q.wrong ? undefined : q.wrong[q.options[p]] });
     });
     return out;
   }
@@ -1076,7 +1079,7 @@
           h('button', { class: 'btn ghost', style: 'margin-top:14px', onclick: function (e) { e.stopPropagation(); say(c.front); } }, T('hear')),
           h('div', { class: 'tap' }, T('tapFlip'))]);
       } else {
-        add(card, [h('div', { class: 'meaning' }, c.back),
+        add(card, [c.img ? picFig(c.img) : null, h('div', { class: 'meaning' }, c.back),
           bilingual() && (c.zh || c.zhBack) ? h('div', { class: 'zh', lang: 'zh' }, [c.zh, c.zhBack].filter(Boolean).join('：')) : null,
           h('div', { class: 'tap' }, T('tapFlip'))]);
       }
@@ -1262,7 +1265,7 @@
         var wrongItems = [];
         qs.forEach(function (q, k) {
           var picked = st.ans[k], oi = picked == null || picked < 0 ? null : st.order[k][picked];
-          if (oi !== q.answer) wrongItems.push({ q: q.q, qzh: q.qzh, ozh: q.ozh, your: oi == null ? null : q.options[oi], right: q.options[q.answer], why: q.why, wrongWhy: oi == null || !q.wrong ? undefined : q.wrong[q.options[oi]] });
+          if (oi !== q.answer) wrongItems.push({ q: q.q, img: q.img, qzh: q.qzh, ozh: q.ozh, your: oi == null ? null : q.options[oi], right: q.options[q.answer], why: q.why, wrongWhy: oi == null || !q.wrong ? undefined : q.wrong[q.options[oi]] });
         });
         record(ctx.en, ctx.week, st.correct, qs.length, (Date.now() - st.t0) / 1000, missed, wrongItems);
       }

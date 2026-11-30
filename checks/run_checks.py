@@ -240,8 +240,9 @@ for student_dir in sorted(p for p in DATA.iterdir() if p.is_dir()):
             shown = len(a.get("questions") or a.get("items") or [])
             if t == "quiz" and a.get("count"):
                 shown = min(shown, a["count"])
-            if shown > (25 if t == "hwquiz" else 10):
-                bad(where, f"{shown} questions shown. Keep it to 10 or fewer (split it, or set count).")
+            cap = 25 if (t == "hwquiz" or (t == "quiz" and a.get("timed") is False)) else 10
+            if shown > cap:
+                bad(where, f"{shown} questions shown. Keep it to {cap} or fewer (split it, or set count). Untimed quizzes may have 25.")
             if t == "spelling": check_spelling(where, sid, f.stem, a)
             elif t == "quiz": check_mcq(where, a["questions"])
             elif t == "reading": check_mcq(where, a["questions"])

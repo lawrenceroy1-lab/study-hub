@@ -5,8 +5,8 @@
   "zh": "天气、方程和用法"
  },
  "message": {
-  "en": "Midterm on 8, 9 and 11 December, and a maths Unit 8 and 9 test on Tuesday 1 December. One day at a time, in date order. Science first!",
-  "zh": "12 月 8、9、11 日期中考试，12 月 1 日星期二有数学第 8、9 单元测验。按日期顺序一天一天做。科学优先！"
+  "en": "Midterm on 8, 9 and 11 December. Every day until then has a step. Picture cards, spelling, reading and three big reviews. One day at a time, in date order.",
+  "zh": "12 月 8、9、11 日期中考试。每天都有一步：图卡、拼写、阅读和三个大复习。按日期一天一天做。"
  },
  "days": [
   {
@@ -40,6 +40,7 @@
     "zh": "大约 30 分钟。先看主课本 W11 和 E4，再做小测。"
    },
    "activities": [
+    "spelling-mid",
     "hw-wed2d"
    ],
    "book": [
@@ -59,6 +60,8 @@
     "zh": "大约 30 分钟。先看主课本 W12 和 E5，再做小测。"
    },
    "activities": [
+    "reading-mid",
+    "spelling-mid",
     "hw-thu3d"
    ],
    "book": [
@@ -78,7 +81,8 @@
    },
    "activities": [
     "sci-cards",
-    "x-quiz"
+    "x-quiz",
+    "mid-sci"
    ],
    "book": [
     "W13",
@@ -98,11 +102,17 @@
     "zh": "大约 30 分钟。先看主课本 W15 和 W9（画你的地球仪），再做小测。"
    },
    "activities": [
+    "math-cards",
+    "mid-math",
     "hw-sat5d"
    ],
    "book": [
     "W15",
-    "W9"
+    "W9",
+    "M3",
+    "M4",
+    "M5",
+    "M6"
    ]
   },
   {
@@ -117,11 +127,16 @@
     "zh": "大约 30 分钟。先看主课本 M3 和 E7（画你的故事山），再做小测。"
    },
    "activities": [
+    "mid-eng",
+    "spelling-mid",
     "hw-sun6d"
    ],
    "book": [
     "M3",
-    "E7"
+    "E7",
+    "E4",
+    "E5",
+    "E6"
    ]
   },
   {
@@ -131,21 +146,86 @@
     "zh": "期中复习：科学、数学、英语"
    },
    "message": {
-    "en": "Class with Roy, the day before the midterm. Science first, then maths and English. Ask about anything still difficult.",
-    "zh": "和 Roy 老师上课，期中考试前一天。先复习科学，再复习数学和英语。还有不懂的地方就问。"
+    "en": "Class with Roy, the day before the midterm. Picture cards first (science, then maths), then the Big Midterm Mix, then spelling. Ask about anything still difficult.",
+    "zh": "和 Roy 老师上课，期中考试前一天。先看图卡（科学、数学），再做期中大混合，最后拼写。还有不懂的就问。"
    },
    "activities": [
-    "mid-sci",
-    "mid-math",
-    "mid-eng"
+    "sci-cards",
+    "math-cards",
+    "mid-mix",
+    "spelling-mid"
    ],
    "book": [
     "W10",
     "W11",
     "W12",
+    "W13",
     "W14",
-    "W15"
+    "W15",
+    "W9",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "homework",
+   "title": {
+    "en": "Midterm day 1: short warm-up",
+    "zh": "期中考试第 1 天：小热身"
+   },
+   "book": [],
+   "activities": [
+    "sci-cards",
+    "math-cards",
+    "warm8"
+   ],
+   "message": {
+    "en": "About 15 minutes. Flip the picture cards, then the warm-up. Sleep early. You are ready!",
+    "zh": "大约 15 分钟。翻翻图卡，再做热身。早点睡，你准备好了！"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "homework",
+   "title": {
+    "en": "Midterm day 2: short warm-up",
+    "zh": "期中考试第 2 天：小热身"
+   },
+   "book": [],
+   "activities": [
+    "sci-cards",
+    "math-cards",
+    "warm9"
+   ],
+   "message": {
+    "en": "About 15 minutes. Flip the picture cards, then the warm-up. Sleep early. You are ready!",
+    "zh": "大约 15 分钟。翻翻图卡，再做热身。早点睡，你准备好了！"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "homework",
+   "title": {
+    "en": "Before midterm day 3: short warm-up",
+    "zh": "期中考试第 3 天前：小热身"
+   },
+   "book": [],
+   "activities": [
+    "sci-cards",
+    "math-cards",
+    "warm10"
+   ],
+   "message": {
+    "en": "About 15 minutes. Flip the picture cards, then the warm-up. Sleep early. You are ready!",
+    "zh": "大约 15 分钟。翻翻图卡，再做热身。早点睡，你准备好了！"
+   }
   }
  ],
  "activities": [
@@ -1703,8 +1783,8 @@
     "zh": "科学期中词汇"
    },
    "subtitle": {
-    "en": "14 cards",
-    "zh": "14 张"
+    "en": "34 cards with pictures",
+    "zh": "34 张带图卡片"
    },
    "intro": {
     "en": "Read the word, say what it means, then tap to check.",
@@ -1712,88 +1792,242 @@
    },
    "cards": [
     {
+     "front": "weather",
+     "back": "What the air is like TODAY: hot, cold, wet, windy.",
+     "zh": "天气",
+     "zhBack": "今天空气的样子。",
+     "img": "issie/w1-weather-climate.svg"
+    },
+    {
+     "front": "climate",
+     "back": "The usual weather of a place over MANY years.",
+     "zh": "气候",
+     "zhBack": "一个地方很多年的平常天气。",
+     "img": "issie/w1-weather-climate.svg"
+    },
+    {
+     "front": "atmosphere",
+     "back": "The blanket of air around Earth, held by gravity.",
+     "zh": "大气层",
+     "zhBack": "包围地球的空气层。",
+     "img": "issie/w10-atmosphere.svg"
+    },
+    {
      "front": "troposphere",
-     "back": "The lowest layer of the atmosphere, where all weather happens.",
+     "back": "The lowest layer (0 to 12 km). ALL weather happens here.",
      "zh": "对流层",
-     "zhBack": "大气层最低的一层，所有天气都在这里。"
+     "zhBack": "最低层，所有天气都在这里。",
+     "img": "issie/w10-layers.svg"
     },
     {
      "front": "stratosphere",
-     "back": "The layer above the troposphere, with the ozone layer.",
+     "back": "The layer above (12 to 50 km). It has the ozone layer.",
      "zh": "平流层",
-     "zhBack": "对流层上面的一层，有臭氧层。"
+     "zhBack": "有臭氧层的一层。",
+     "img": "issie/w10-layers.svg"
+    },
+    {
+     "front": "ozone layer",
+     "back": "Gas in the stratosphere that blocks harmful UV rays.",
+     "zh": "臭氧层",
+     "zhBack": "挡住有害紫外线。",
+     "img": "issie/w10-ozone.svg"
+    },
+    {
+     "front": "gases in air",
+     "back": "Nitrogen about 78%, oxygen about 21%, others about 1%.",
+     "zh": "空气中的气体",
+     "zhBack": "氮 78%，氧 21%，其他 1%。",
+     "img": "issie/w10-gases.svg"
+    },
+    {
+     "front": "thermometer",
+     "back": "Measures temperature in °C or °F.",
+     "zh": "温度计",
+     "zhBack": "测温度。",
+     "img": "issie/w11-temperature.svg"
     },
     {
      "front": "barometer",
-     "back": "A tool that measures air pressure (mb).",
+     "back": "Measures air pressure in millibars (mb) or hPa.",
      "zh": "气压计",
-     "zhBack": "测量气压的仪器（毫巴）。"
+     "zhBack": "测气压。",
+     "img": "issie/w11-pressure.svg"
     },
     {
      "front": "anemometer",
-     "back": "A tool that measures wind speed (km/h).",
+     "back": "Spinning cups that measure wind speed (km/h).",
      "zh": "风速计",
-     "zhBack": "测量风速的仪器（千米每小时）。"
+     "zhBack": "测风速。",
+     "img": "issie/w11-anemometer.svg"
     },
     {
      "front": "wind vane",
-     "back": "A tool that shows wind direction.",
+     "back": "Points INTO the wind: shows where the wind comes FROM.",
      "zh": "风向标",
-     "zhBack": "显示风向的仪器。"
+     "zhBack": "指向风的来向。",
+     "img": "issie/w11-windvane.svg"
     },
     {
      "front": "hygrometer",
-     "back": "A tool that measures humidity (%).",
+     "back": "Measures humidity as a percent (%).",
      "zh": "湿度计",
-     "zhBack": "测量湿度的仪器（%）。"
+     "zhBack": "测湿度（%）。",
+     "img": "issie/w11-humidity.svg"
     },
     {
      "front": "conduction",
-     "back": "Heat moving by touching.",
+     "back": "Heat moving by TOUCHING. A spoon in hot soup.",
      "zh": "传导",
-     "zhBack": "通过接触传热。"
+     "zhBack": "接触传热。",
+     "img": "issie/w12-conduction.svg"
     },
     {
      "front": "convection",
-     "back": "Heat moving as warm air or water rises and cool sinks.",
+     "back": "Warm liquid or gas rises, cool sinks: a loop.",
      "zh": "对流",
-     "zhBack": "热空气或水上升、冷的下沉，热随之移动。"
+     "zhBack": "热的上升，冷的下沉。",
+     "img": "issie/w12-convection.svg"
     },
     {
      "front": "radiation",
-     "back": "Heat moving as rays, even through empty space.",
+     "back": "Heat as rays through empty space. The Sun.",
      "zh": "辐射",
-     "zhBack": "热以光线的形式传递，可以穿过太空。"
+     "zhBack": "热以射线传播，像太阳。",
+     "img": "issie/w12-radiation.svg"
+    },
+    {
+     "front": "Coriolis effect",
+     "back": "Earth spins, so winds curve: right in the north, left in the south.",
+     "zh": "科里奥利效应",
+     "zhBack": "北半球向右弯，南半球向左弯。",
+     "img": "issie/w13-coriolis.svg"
     },
     {
      "front": "trade winds",
-     "back": "Winds between 0° and 30°, blowing from the east towards the equator.",
+     "back": "0° to 30°, blowing from the east towards the equator.",
      "zh": "信风",
-     "zhBack": "0° 到 30° 之间从东边吹向赤道的风。"
+     "zhBack": "0° 到 30°，从东吹向赤道。",
+     "img": "issie/w13-belts.svg"
     },
     {
      "front": "westerlies",
-     "back": "Winds between 30° and 60°, blowing from the west.",
+     "back": "30° to 60°, blowing from the west.",
      "zh": "西风带",
-     "zhBack": "30° 到 60° 之间从西边吹来的风。"
+     "zhBack": "30° 到 60°，从西边吹来。",
+     "img": "issie/w13-belts.svg"
+    },
+    {
+     "front": "polar easterlies",
+     "back": "60° to 90°, cold winds from the east.",
+     "zh": "极地东风",
+     "zhBack": "60° 到 90°，从东边吹来的冷风。",
+     "img": "issie/w13-belts.svg"
+    },
+    {
+     "front": "jet stream",
+     "back": "Very fast wind high up, blowing west to east.",
+     "zh": "急流",
+     "zhBack": "高空很快的风，从西往东。",
+     "img": "issie/w13-jetstream.svg"
+    },
+    {
+     "front": "sea breeze",
+     "back": "Day: cool air moves from the sea to the hot land.",
+     "zh": "海风",
+     "zhBack": "白天从海吹向陆地。",
+     "img": "issie/w13-breeze.svg"
+    },
+    {
+     "front": "lightning and thunder",
+     "back": "Lightning is a giant spark. Thunder is its sound.",
+     "zh": "闪电和雷",
+     "zhBack": "闪电是巨大的电火花，雷是它的声音。",
+     "img": "issie/w14-lightning.svg"
+    },
+    {
+     "front": "tropical cyclone",
+     "back": "A huge spinning storm over WARM ocean. Also typhoon, hurricane.",
+     "zh": "热带气旋",
+     "zhBack": "温暖海洋上的巨大旋转风暴。",
+     "img": "issie/w14-names.svg"
     },
     {
      "front": "hurricane",
-     "back": "A strong tropical cyclone that forms over warm ocean water, with a calm eye.",
+     "back": "Strong cyclone, winds 119 km/h or more. Calm eye in the middle.",
      "zh": "飓风",
-     "zhBack": "在温暖海上形成的强热带气旋，中间有平静的风眼。"
+     "zhBack": "风速至少 119 km/h，中间是风眼。",
+     "img": "issie/w14-hurricane.svg"
     },
     {
      "front": "tornado",
-     "back": "A narrow spinning column of air from a thunderstorm cloud to the ground, over land.",
+     "back": "Narrow spinning column from a thunderstorm to the ground, over LAND.",
      "zh": "龙卷风",
-     "zhBack": "从雷雨云伸到地面的细长旋转空气柱，在陆地上。"
+     "zhBack": "陆地上从雷雨云伸到地面的旋转气柱。",
+     "img": "issie/w14-tornado.svg"
     },
     {
-     "front": "thunder",
-     "back": "The sound lightning makes when it heats the air very fast.",
-     "zh": "雷",
-     "zhBack": "闪电让空气迅速变热时发出的声音。"
+     "front": "equator",
+     "back": "0° latitude. Splits Earth into north and south.",
+     "zh": "赤道",
+     "zhBack": "纬度 0°。",
+     "img": "issie/w9-lines.svg"
+    },
+    {
+     "front": "Prime Meridian",
+     "back": "0° longitude. Splits Earth into east and west.",
+     "zh": "本初子午线",
+     "zhBack": "经度 0°。",
+     "img": "issie/w15-longitude.svg"
+    },
+    {
+     "front": "Tropic of Cancer / Capricorn",
+     "back": "23.5° N / 23.5° S.",
+     "zh": "北回归线 / 南回归线",
+     "zhBack": "23.5° N / 23.5° S。",
+     "img": "issie/w9-lines.svg"
+    },
+    {
+     "front": "Arctic / Antarctic Circle",
+     "back": "66.5° N / 66.5° S.",
+     "zh": "北极圈 / 南极圈",
+     "zhBack": "66.5° N / 66.5° S。",
+     "img": "issie/w9-lines.svg"
+    },
+    {
+     "front": "latitude",
+     "back": "Lines going AROUND Earth. How far north or south.",
+     "zh": "纬度",
+     "zhBack": "绕地球的线，表示南北。",
+     "img": "issie/w15-latitude.svg"
+    },
+    {
+     "front": "longitude",
+     "back": "Lines from pole to pole. How far east or west.",
+     "zh": "经度",
+     "zhBack": "从极到极的线，表示东西。",
+     "img": "issie/w15-longitude.svg"
+    },
+    {
+     "front": "coordinates",
+     "back": "Latitude first, then longitude: 19° N, 99° E.",
+     "zh": "坐标",
+     "zhBack": "先纬度后经度。",
+     "img": "issie/w15-coordinates.svg"
+    },
+    {
+     "front": "climate zones",
+     "back": "Tropical (hot), temperate (mild), polar (cold).",
+     "zh": "气候带",
+     "zhBack": "热带、温带、寒带。",
+     "img": "issie/w9-zones.svg"
+    },
+    {
+     "front": "types of climate",
+     "back": "Tropical, dry, temperate, continental, polar.",
+     "zh": "气候类型",
+     "zhBack": "热带、干旱、温带、大陆性、极地。",
+     "img": "issie/w9-types.svg"
     }
    ],
    "canNow": {
@@ -2782,7 +3016,8 @@
      "ozh": {
       "Act 1": "第一幕",
       "Act 3": "第三幕"
-     }
+     },
+     "img": "issie/e7-acts.svg"
     },
     {
      "q": "The most exciting moment, the climax, is at the end of...",
@@ -2825,8 +3060,8 @@
     "zh": "期中复习：科学"
    },
    "subtitle": {
-    "en": "8 questions",
-    "zh": "8 道题"
+    "en": "20 questions, no timer: take your time",
+    "zh": "20 道题，不计时：慢慢做"
    },
    "intro": {
     "en": "Mixed science review for the midterm.",
@@ -2866,7 +3101,8 @@
       "argon": "氩气",
       "nitrogen": "氮气",
       "carbon dioxide": "二氧化碳"
-     }
+     },
+     "img": "issie/w10-gases.svg"
     },
     {
      "q": "The layer with the ozone layer is the...",
@@ -2901,7 +3137,8 @@
       "mesosphere": "中间层",
       "exosphere": "外逸层",
       "stratosphere": "平流层"
-     }
+     },
+     "img": "issie/w10-ozone.svg"
     },
     {
      "q": "Which tool measures wind speed?",
@@ -2936,7 +3173,8 @@
       "anemometer": "风速计",
       "thermometer": "温度计",
       "hygrometer": "湿度计"
-     }
+     },
+     "img": "issie/w11-anemometer.svg"
     },
     {
      "q": "The unit for air pressure is...",
@@ -2968,7 +3206,8 @@
      "qzh": "气压的单位是……",
      "ozh": {
       "millibars (mb)": "毫巴（mb）"
-     }
+     },
+     "img": "issie/w11-pressure.svg"
     },
     {
      "q": "Boiling water moving in a pot is...",
@@ -2997,7 +3236,8 @@
       "convection": "对流",
       "conduction": "传导",
       "radiation": "辐射"
-     }
+     },
+     "img": "issie/w12-convection.svg"
     },
     {
      "q": "A hurricane and a tornado both...",
@@ -3032,7 +3272,8 @@
       "last for weeks": "持续几个星期",
       "spin around low air pressure": "绕着低气压旋转",
       "are hundreds of km wide": "有几百公里宽"
-     }
+     },
+     "img": "issie/w14-compare.svg"
     },
     {
      "q": "The Arctic Circle is at...",
@@ -3061,7 +3302,8 @@
        "zh": "0° 是赤道。"
       }
      },
-     "qzh": "北极圈在……"
+     "qzh": "北极圈在……",
+     "img": "issie/w9-lines.svg"
     },
     {
      "q": "Weather is today. Climate is...",
@@ -3084,7 +3326,440 @@
      "ozh": {
       "the usual weather over many years": "很多年通常的天气",
       "next week's weather": "下周的天气"
-     }
+     },
+     "img": "issie/w1-weather-climate.svg"
+    },
+    {
+     "q": "Which layer of the atmosphere has ALL our weather?",
+     "qzh": "所有天气都发生在哪一层？",
+     "options": [
+      "troposphere",
+      "stratosphere",
+      "mesosphere",
+      "thermosphere"
+     ],
+     "ozh": {
+      "troposphere": "对流层",
+      "stratosphere": "平流层",
+      "mesosphere": "中间层",
+      "thermosphere": "热层"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The troposphere is the lowest layer, from the ground to about 12 km. Clouds, rain and wind are all here.",
+      "zh": "对流层是最低的一层，从地面到约 12 千米，云、雨、风都在这里。"
+     },
+     "wrong": {
+      "stratosphere": {
+       "en": "The stratosphere is above the weather. It has the ozone layer.",
+       "zh": "平流层在天气上方，有臭氧层。"
+      },
+      "mesosphere": {
+       "en": "The mesosphere is where meteors burn up, far above the weather.",
+       "zh": "中间层是流星燃烧的地方，远在天气上方。"
+      },
+      "thermosphere": {
+       "en": "The thermosphere has auroras, not rain and clouds.",
+       "zh": "热层有极光，没有云和雨。"
+      }
+     },
+     "img": "issie/w10-layers.svg"
+    },
+    {
+     "q": "About how much of the air is oxygen?",
+     "qzh": "空气中大约多少是氧气？",
+     "options": [
+      "21%",
+      "78%",
+      "1%",
+      "50%"
+     ],
+     "ozh": {
+      "21%": "21%",
+      "78%": "78%",
+      "1%": "1%",
+      "50%": "50%"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Oxygen is about 21% of the air. Nitrogen is about 78%.",
+      "zh": "氧气约占 21%，氮气约占 78%。"
+     },
+     "wrong": {
+      "78%": {
+       "en": "78% is nitrogen, the most common gas.",
+       "zh": "78% 是氮气，最多的气体。"
+      },
+      "1%": {
+       "en": "About 1% is argon and other gases.",
+       "zh": "约 1% 是氩气等其他气体。"
+      },
+      "50%": {
+       "en": "No gas is half the air. Nitrogen 78%, oxygen 21%.",
+       "zh": "没有气体占一半。"
+      }
+     },
+     "img": "issie/w10-gases.svg"
+    },
+    {
+     "q": "Which tool measures air pressure?",
+     "qzh": "哪种工具测量气压？",
+     "options": [
+      "barometer",
+      "thermometer",
+      "hygrometer",
+      "anemometer"
+     ],
+     "ozh": {
+      "barometer": "气压计",
+      "thermometer": "温度计",
+      "hygrometer": "湿度计",
+      "anemometer": "风速计"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A barometer measures air pressure, in millibars (mb) or hPa.",
+      "zh": "气压计测量气压，单位是毫巴或百帕。"
+     },
+     "wrong": {
+      "thermometer": {
+       "en": "A thermometer measures temperature.",
+       "zh": "温度计测温度。"
+      },
+      "hygrometer": {
+       "en": "A hygrometer measures humidity.",
+       "zh": "湿度计测湿度。"
+      },
+      "anemometer": {
+       "en": "An anemometer measures wind speed.",
+       "zh": "风速计测风速。"
+      }
+     },
+     "img": "issie/w11-pressure.svg"
+    },
+    {
+     "q": "Humidity is measured as a...",
+     "qzh": "湿度用什么表示？",
+     "options": [
+      "percent (%)",
+      "degree (°C)",
+      "millibar (mb)",
+      "km/h"
+     ],
+     "ozh": {
+      "percent (%)": "百分比 (%)",
+      "degree (°C)": "度 (°C)",
+      "millibar (mb)": "毫巴 (mb)",
+      "km/h": "千米/时"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Relative humidity is a percent: 100% means the air is full of water vapour.",
+      "zh": "相对湿度用百分比表示，100% 表示空气充满水蒸气。"
+     },
+     "wrong": {
+      "degree (°C)": {
+       "en": "°C is for temperature.",
+       "zh": "°C 用于温度。"
+      },
+      "millibar (mb)": {
+       "en": "mb is for air pressure.",
+       "zh": "毫巴用于气压。"
+      },
+      "km/h": {
+       "en": "km/h is for wind speed.",
+       "zh": "千米/时用于风速。"
+      }
+     },
+     "img": "issie/w11-humidity.svg"
+    },
+    {
+     "q": "A wind vane arrow points north. The wind is coming...",
+     "qzh": "风向标指向北，风从哪里来？",
+     "options": [
+      "from the north",
+      "from the south",
+      "towards the north",
+      "from the east"
+     ],
+     "ozh": {
+      "from the north": "从北边来",
+      "from the south": "从南边来",
+      "towards the north": "吹向北边",
+      "from the east": "从东边来"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A wind vane points INTO the wind, so the wind comes FROM the north. We call it a north wind.",
+      "zh": "风向标指向风来的方向，所以风从北边来，叫北风。"
+     },
+     "wrong": {
+      "from the south": {
+       "en": "The arrow points where the wind comes FROM, which is north.",
+       "zh": "箭头指向风的来向，是北。"
+      },
+      "towards the north": {
+       "en": "A north wind blows from the north towards the south.",
+       "zh": "北风从北吹向南。"
+      },
+      "from the east": {
+       "en": "The arrow points north, not east.",
+       "zh": "箭头指向北，不是东。"
+      }
+     },
+     "img": "issie/w11-windvane.svg"
+    },
+    {
+     "q": "A metal spoon in hot soup gets hot. This is...",
+     "qzh": "金属勺在热汤里变烫，这是……",
+     "options": [
+      "conduction",
+      "convection",
+      "radiation",
+      "evaporation"
+     ],
+     "ozh": {
+      "conduction": "传导",
+      "convection": "对流",
+      "radiation": "辐射",
+      "evaporation": "蒸发"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Conduction is heat moving by touching: the hot soup touches the spoon.",
+      "zh": "传导是通过接触传热：热汤接触勺子。"
+     },
+     "wrong": {
+      "convection": {
+       "en": "Convection is heat carried by moving liquid or gas in a loop.",
+       "zh": "对流是流动的液体或气体循环带走热量。"
+      },
+      "radiation": {
+       "en": "Radiation is heat as rays, with no touching, like the Sun.",
+       "zh": "辐射是不用接触的热射线，像太阳。"
+      },
+      "evaporation": {
+       "en": "Evaporation is liquid turning to gas, not a way heat moves.",
+       "zh": "蒸发是液体变气体，不是传热方式。"
+      }
+     },
+     "img": "issie/w12-conduction.svg"
+    },
+    {
+     "q": "The Sun warms Earth across empty space. This is...",
+     "qzh": "太阳隔着太空温暖地球，这是……",
+     "options": [
+      "radiation",
+      "conduction",
+      "convection",
+      "condensation"
+     ],
+     "ozh": {
+      "radiation": "辐射",
+      "conduction": "传导",
+      "convection": "对流",
+      "condensation": "凝结"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Radiation can travel through empty space as rays. Nothing needs to touch.",
+      "zh": "辐射能以射线穿过太空，不需要接触。"
+     },
+     "wrong": {
+      "conduction": {
+       "en": "Conduction needs touching. Space is empty.",
+       "zh": "传导需要接触，太空是空的。"
+      },
+      "convection": {
+       "en": "Convection needs a moving liquid or gas. Space has none.",
+       "zh": "对流需要流动的液体或气体，太空没有。"
+      },
+      "condensation": {
+       "en": "Condensation is gas turning to liquid.",
+       "zh": "凝结是气体变液体。"
+      }
+     },
+     "img": "issie/w12-radiation.svg"
+    },
+    {
+     "q": "In the Northern Hemisphere, the Coriolis effect makes winds curve to the...",
+     "qzh": "在北半球，科里奥利效应让风向哪边弯？",
+     "options": [
+      "right",
+      "left",
+      "up",
+      "they go straight"
+     ],
+     "ozh": {
+      "right": "右",
+      "left": "左",
+      "up": "上",
+      "they go straight": "直走"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Earth spins, so winds curve. North of the equator they curve to the RIGHT.",
+      "zh": "地球自转，风会弯，北半球向右弯。"
+     },
+     "wrong": {
+      "left": {
+       "en": "Left is for the Southern Hemisphere.",
+       "zh": "向左是南半球。"
+      },
+      "up": {
+       "en": "Winds curve sideways, not up.",
+       "zh": "风是左右弯，不是向上。"
+      },
+      "they go straight": {
+       "en": "Because Earth spins, winds do not go straight.",
+       "zh": "因为地球自转，风不会直走。"
+      }
+     },
+     "img": "issie/w13-coriolis.svg"
+    },
+    {
+     "q": "The trade winds blow between the equator and...",
+     "qzh": "信风在赤道和哪里之间吹？",
+     "options": [
+      "30°",
+      "60°",
+      "90°",
+      "45°"
+     ],
+     "ozh": {
+      "30°": "30°",
+      "60°": "60°",
+      "90°": "90°",
+      "45°": "45°"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Trade winds: 0° to 30°. Westerlies: 30° to 60°. Polar easterlies: 60° to 90°.",
+      "zh": "信风 0° 到 30°，西风带 30° 到 60°，极地东风 60° 到 90°。"
+     },
+     "wrong": {
+      "60°": {
+       "en": "30° to 60° is the westerlies.",
+       "zh": "30° 到 60° 是西风带。"
+      },
+      "90°": {
+       "en": "60° to 90° is the polar easterlies.",
+       "zh": "60° 到 90° 是极地东风。"
+      },
+      "45°": {
+       "en": "The belts change at 30° and 60°, not 45°.",
+       "zh": "风带在 30° 和 60° 分界。"
+      }
+     },
+     "img": "issie/w13-belts.svg"
+    },
+    {
+     "q": "A sea breeze happens in the day because...",
+     "qzh": "白天为什么有海风？",
+     "options": [
+      "land heats up faster than the sea",
+      "the sea heats up faster than land",
+      "the Moon pulls the air",
+      "it is always windy at the beach"
+     ],
+     "ozh": {
+      "land heats up faster than the sea": "陆地比海水热得快",
+      "the sea heats up faster than land": "海水比陆地热得快",
+      "the Moon pulls the air": "月亮拉动空气",
+      "it is always windy at the beach": "海边总是有风"
+     },
+     "answer": 0,
+     "why": {
+      "en": "In the day land gets hot quickly, warm air over land rises, and cool sea air moves in.",
+      "zh": "白天陆地热得快，陆地上暖空气上升，海上凉空气吹进来。"
+     },
+     "wrong": {
+      "the sea heats up faster than land": {
+       "en": "It is the opposite: water heats up slowly.",
+       "zh": "相反：水热得慢。"
+      },
+      "the Moon pulls the air": {
+       "en": "The Moon moves tides, not sea breezes.",
+       "zh": "月亮影响潮汐，不是海风。"
+      },
+      "it is always windy at the beach": {
+       "en": "The reason is uneven heating of land and sea.",
+       "zh": "原因是海陆受热不均。"
+      }
+     },
+     "img": "issie/w13-breeze.svg"
+    },
+    {
+     "q": "A hurricane forms over...",
+     "qzh": "飓风在哪里形成？",
+     "options": [
+      "warm ocean water",
+      "cold land",
+      "deserts",
+      "snowy mountains"
+     ],
+     "ozh": {
+      "warm ocean water": "温暖的海面",
+      "cold land": "寒冷的陆地",
+      "deserts": "沙漠",
+      "snowy mountains": "雪山"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hurricanes need warm, wet air rising from warm tropical oceans.",
+      "zh": "飓风需要温暖热带海洋上升的暖湿空气。"
+     },
+     "wrong": {
+      "cold land": {
+       "en": "Cold land gives no warm wet air, so no hurricane.",
+       "zh": "寒冷陆地没有暖湿空气。"
+      },
+      "deserts": {
+       "en": "Deserts are too dry.",
+       "zh": "沙漠太干。"
+      },
+      "snowy mountains": {
+       "en": "Mountains are too cold and dry.",
+       "zh": "雪山太冷太干。"
+      }
+     },
+     "img": "issie/w14-hurricane.svg"
+    },
+    {
+     "q": "Chiang Mai is at about 19° N, 99° E. Which number is the latitude?",
+     "qzh": "清迈约在 19° N, 99° E，哪个是纬度？",
+     "options": [
+      "19° N",
+      "99° E",
+      "both",
+      "neither"
+     ],
+     "ozh": {
+      "19° N": "19° N",
+      "99° E": "99° E",
+      "both": "两个都是",
+      "neither": "都不是"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Latitude is written FIRST and says north or south: 19° N.",
+      "zh": "纬度写在前面，表示南北：19° N。"
+     },
+     "wrong": {
+      "99° E": {
+       "en": "99° E is the longitude: east or west of the Prime Meridian.",
+       "zh": "99° E 是经度。"
+      },
+      "both": {
+       "en": "Only the first one, with N or S, is latitude.",
+       "zh": "只有带 N 或 S 的第一个是纬度。"
+      },
+      "neither": {
+       "en": "19° N is the latitude.",
+       "zh": "19° N 是纬度。"
+      }
+     },
+     "img": "issie/w15-coordinates.svg"
     }
    ],
    "canNow": {
@@ -3104,8 +3779,8 @@
     "zh": "期中复习：数学"
    },
    "subtitle": {
-    "en": "8 questions",
-    "zh": "8 道题"
+    "en": "20 questions, no timer: take your time",
+    "zh": "20 道题，不计时：慢慢做"
    },
    "intro": {
     "en": "Mixed maths review for the midterm.",
@@ -3139,7 +3814,8 @@
        "zh": "4 是 10 − 6，用了 2 × 3 = 6。但 2³ 是 2 × 2 × 2 = 8，不是 2 × 3。"
       }
      },
-     "qzh": "10 − 2³ 等于多少？"
+     "qzh": "10 − 2³ 等于多少？",
+     "img": "issie/m3-order.svg"
     },
     {
      "q": "\"6 less than y\" is...",
@@ -3168,7 +3844,8 @@
        "zh": "y + 6 是比 y 多 6。"
       }
      },
-     "qzh": "“比 y 少 6”是……"
+     "qzh": "“比 y 少 6”是……",
+     "img": "issie/m3-word-expr.svg"
     },
     {
      "q": "3a + 4 + a = ?",
@@ -3197,7 +3874,8 @@
        "zh": "7a 把普通的数 4 合并进了 a 项。4 没有 a，要分开。"
       }
      },
-     "qzh": "3a + 4 + a 等于多少？"
+     "qzh": "3a + 4 + a 等于多少？",
+     "img": "issie/m3-like-terms.svg"
     },
     {
      "q": "n − 15 = 30. n = ?",
@@ -3226,7 +3904,8 @@
        "zh": "450 是 30 × 15。减法要用加法抵消。检查：450 − 15 = 435。"
       }
      },
-     "qzh": "n − 15 = 30。n 等于多少？"
+     "qzh": "n − 15 = 30。n 等于多少？",
+     "img": "issie/m4-undo-minus.svg"
     },
     {
      "q": "12 = 3m. m = ?",
@@ -3255,7 +3934,8 @@
        "zh": "15 是 12 + 3，应该除。检查：3 × 15 = 45。"
       }
      },
-     "qzh": "12 = 3m。m 等于多少？"
+     "qzh": "12 = 3m。m 等于多少？",
+     "img": "issie/m1-balance.svg"
     },
     {
      "q": "Graph of x > 1: the circle on 1 is...",
@@ -3278,7 +3958,8 @@
      "ozh": {
       "closed": "实心的",
       "open": "空心的"
-     }
+     },
+     "img": "issie/m5-solutions.svg"
     },
     {
      "q": "y = x + 3. If x = 7, y = ?",
@@ -3307,7 +3988,8 @@
        "zh": "73 是把数字并排写。+ 表示加：7 + 3。"
       }
      },
-     "qzh": "y = x + 3。如果 x = 7，y 等于多少？"
+     "qzh": "y = x + 3。如果 x = 7，y 等于多少？",
+     "img": "issie/m6-table.svg"
     },
     {
      "q": "The point (4, 0) is...",
@@ -3330,7 +4012,440 @@
      "ozh": {
       "on the y-axis": "y 轴上",
       "on the x-axis": "x 轴上"
-     }
+     },
+     "img": "issie/w15-grid.svg"
+    },
+    {
+     "q": "3³ = ?",
+     "qzh": "3³ = ?",
+     "options": [
+      "27",
+      "9",
+      "6",
+      "33"
+     ],
+     "ozh": {
+      "27": "27",
+      "9": "9",
+      "6": "6",
+      "33": "33"
+     },
+     "answer": 0,
+     "why": {
+      "en": "3³ = 3 × 3 × 3 = 9 × 3 = 27.",
+      "zh": "3³ = 3 × 3 × 3 = 27。"
+     },
+     "wrong": {
+      "9": {
+       "en": "9 is 3², only two 3s.",
+       "zh": "9 是 3²，只乘了两个 3。"
+      },
+      "6": {
+       "en": "6 is 3 × 2. The exponent is NOT a multiplier.",
+       "zh": "6 是 3 × 2，指数不是乘数。"
+      },
+      "33": {
+       "en": "The 3 is not written next to the 3. It means multiply 3 times.",
+       "zh": "不是把 3 写在旁边。"
+      }
+     },
+     "img": "issie/m3-exponent.svg"
+    },
+    {
+     "q": "2 + 3 × 4 = ?",
+     "qzh": "2 + 3 × 4 = ?",
+     "options": [
+      "14",
+      "20",
+      "24",
+      "9"
+     ],
+     "ozh": {
+      "14": "14",
+      "20": "20",
+      "24": "24",
+      "9": "9"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Multiply first: 3 × 4 = 12. Then 2 + 12 = 14.",
+      "zh": "先乘：3 × 4 = 12，再 2 + 12 = 14。"
+     },
+     "wrong": {
+      "20": {
+       "en": "20 comes from adding first. Multiply before adding.",
+       "zh": "20 是先加了。要先乘。"
+      },
+      "24": {
+       "en": "2 × 3 × 4 is not the question.",
+       "zh": "不是 2 × 3 × 4。"
+      },
+      "9": {
+       "en": "9 is just 2 + 3 + 4. The × must be done.",
+       "zh": "9 是全部相加。"
+      }
+     },
+     "img": "issie/m3-order.svg"
+    },
+    {
+     "q": "Evaluate 4x + 1 when x = 5.",
+     "qzh": "x = 5 时 4x + 1 = ?",
+     "options": [
+      "21",
+      "45",
+      "10",
+      "41"
+     ],
+     "ozh": {
+      "21": "21",
+      "45": "45",
+      "10": "10",
+      "41": "41"
+     },
+     "answer": 0,
+     "why": {
+      "en": "4 × 5 + 1 = 20 + 1 = 21.",
+      "zh": "4 × 5 + 1 = 21。"
+     },
+     "wrong": {
+      "45": {
+       "en": "4x means 4 × x, not 4 then 5.",
+       "zh": "4x 是 4 × x，不是 45。"
+      },
+      "10": {
+       "en": "10 is 4 + 5 + 1. 4x means multiply.",
+       "zh": "4x 是乘法。"
+      },
+      "41": {
+       "en": "41 puts 4 and 1 together. Multiply 4 × 5 first.",
+       "zh": "要先算 4 × 5。"
+      }
+     },
+     "img": "issie/m3-evaluate.svg"
+    },
+    {
+     "q": "In 7y + 2, the coefficient is...",
+     "qzh": "7y + 2 的系数是……",
+     "options": [
+      "7",
+      "2",
+      "y",
+      "9"
+     ],
+     "ozh": {
+      "7": "7",
+      "2": "2",
+      "y": "y",
+      "9": "9"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The coefficient is the number in front of the variable: 7.",
+      "zh": "系数是变量前面的数：7。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 is the constant, a number on its own.",
+       "zh": "2 是常数。"
+      },
+      "y": {
+       "en": "y is the variable.",
+       "zh": "y 是变量。"
+      },
+      "9": {
+       "en": "Do not add 7 and 2. They are different terms.",
+       "zh": "7 和 2 不能相加。"
+      }
+     },
+     "img": "issie/m3-words.svg"
+    },
+    {
+     "q": "Which is equivalent to 2(x + 3)?",
+     "qzh": "哪个等于 2(x + 3)？",
+     "options": [
+      "2x + 6",
+      "2x + 3",
+      "x + 6",
+      "2x + 5"
+     ],
+     "ozh": {
+      "2x + 6": "2x + 6",
+      "2x + 3": "2x + 3",
+      "x + 6": "x + 6",
+      "2x + 5": "2x + 5"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Multiply 2 by EVERY term: 2 × x = 2x, 2 × 3 = 6.",
+      "zh": "2 要乘括号里每一项：2x + 6。"
+     },
+     "wrong": {
+      "2x + 3": {
+       "en": "The 3 must be multiplied by 2 too.",
+       "zh": "3 也要乘 2。"
+      },
+      "x + 6": {
+       "en": "The x must be multiplied by 2 too.",
+       "zh": "x 也要乘 2。"
+      },
+      "2x + 5": {
+       "en": "2 × 3 = 6, not 5.",
+       "zh": "2 × 3 = 6。"
+      }
+     },
+     "img": "issie/m3-distribute.svg"
+    },
+    {
+     "q": "5b + 2 + 3b = ?",
+     "qzh": "5b + 2 + 3b = ?",
+     "options": [
+      "8b + 2",
+      "10b",
+      "8b + 5",
+      "5b + 5"
+     ],
+     "ozh": {
+      "8b + 2": "8b + 2",
+      "10b": "10b",
+      "8b + 5": "8b + 5",
+      "5b + 5": "5b + 5"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Like terms: 5b + 3b = 8b. The 2 stays: 8b + 2.",
+      "zh": "同类项 5b + 3b = 8b，2 不变。"
+     },
+     "wrong": {
+      "10b": {
+       "en": "2 is not a b-term, so it cannot join.",
+       "zh": "2 不是 b 项。"
+      },
+      "8b + 5": {
+       "en": "The 3 belongs to 3b, not to the 2.",
+       "zh": "3 属于 3b。"
+      },
+      "5b + 5": {
+       "en": "5b and 3b must be combined.",
+       "zh": "5b 和 3b 要合并。"
+      }
+     },
+     "img": "issie/m3-like-terms.svg"
+    },
+    {
+     "q": "6k = 48. k = ?",
+     "qzh": "6k = 48，k = ?",
+     "options": [
+      "8",
+      "42",
+      "54",
+      "288"
+     ],
+     "ozh": {
+      "8": "8",
+      "42": "42",
+      "54": "54",
+      "288": "288"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Divide both sides by 6: 48 ÷ 6 = 8. Check: 6 × 8 = 48.",
+      "zh": "两边除以 6：k = 8。"
+     },
+     "wrong": {
+      "42": {
+       "en": "Do not subtract 6. 6k means 6 × k, so divide.",
+       "zh": "6k 是乘法，要除。"
+      },
+      "54": {
+       "en": "Adding 6 does not undo × 6.",
+       "zh": "加 6 不能抵消乘 6。"
+      },
+      "288": {
+       "en": "Multiplying again makes it bigger. Divide.",
+       "zh": "要除，不是乘。"
+      }
+     },
+     "img": "issie/m1-balance.svg"
+    },
+    {
+     "q": "x − 18 = 7. x = ?",
+     "qzh": "x − 18 = 7，x = ?",
+     "options": [
+      "25",
+      "11",
+      "−11",
+      "126"
+     ],
+     "ozh": {
+      "25": "25",
+      "11": "11",
+      "−11": "−11",
+      "126": "126"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Add 18 to both sides: x = 7 + 18 = 25. Check: 25 − 18 = 7.",
+      "zh": "两边加 18：x = 25。"
+     },
+     "wrong": {
+      "11": {
+       "en": "11 is 18 − 7. Undo − 18 by ADDING 18.",
+       "zh": "要加 18。"
+      },
+      "−11": {
+       "en": "Check: −11 − 18 is not 7.",
+       "zh": "代回去不对。"
+      },
+      "126": {
+       "en": "Do not multiply. Add 18.",
+       "zh": "不要乘。"
+      }
+     },
+     "img": "issie/m4-undo-minus.svg"
+    },
+    {
+     "q": "'At most 10' is written...",
+     "qzh": "\"最多 10\" 怎么写？",
+     "options": [
+      "x ≤ 10",
+      "x ≥ 10",
+      "x < 10",
+      "x > 10"
+     ],
+     "ozh": {
+      "x ≤ 10": "x ≤ 10",
+      "x ≥ 10": "x ≥ 10",
+      "x < 10": "x < 10",
+      "x > 10": "x > 10"
+     },
+     "answer": 0,
+     "why": {
+      "en": "At most 10 means 10 or less: x ≤ 10.",
+      "zh": "最多 10 = 10 或更少：x ≤ 10。"
+     },
+     "wrong": {
+      "x ≥ 10": {
+       "en": "x ≥ 10 means 10 or MORE (at least).",
+       "zh": "x ≥ 10 是至少 10。"
+      },
+      "x < 10": {
+       "en": "x < 10 leaves out 10 itself, but 10 is allowed.",
+       "zh": "x < 10 不包括 10。"
+      },
+      "x > 10": {
+       "en": "x > 10 means more than 10.",
+       "zh": "x > 10 是大于 10。"
+      }
+     },
+     "img": "issie/m5-signs.svg"
+    },
+    {
+     "q": "Graph x ≥ 4: the circle on 4 is...",
+     "qzh": "画 x ≥ 4：4 上的圆是……",
+     "options": [
+      "closed, arrow right",
+      "open, arrow right",
+      "closed, arrow left",
+      "open, arrow left"
+     ],
+     "ozh": {
+      "closed, arrow right": "实心，向右",
+      "open, arrow right": "空心，向右",
+      "closed, arrow left": "实心，向左",
+      "open, arrow left": "空心，向左"
+     },
+     "answer": 0,
+     "why": {
+      "en": "≥ includes 4, so a closed circle. Bigger numbers, so arrow right.",
+      "zh": "≥ 包括 4，用实心圆；更大的数，箭头向右。"
+     },
+     "wrong": {
+      "open, arrow right": {
+       "en": "Open is for > or <, when 4 is NOT included.",
+       "zh": "空心用于 > 或 <。"
+      },
+      "closed, arrow left": {
+       "en": "Left is for smaller numbers (≤).",
+       "zh": "向左是更小的数。"
+      },
+      "open, arrow left": {
+       "en": "Both are wrong: 4 is included and the arrow goes right.",
+       "zh": "两个都错。"
+      }
+     },
+     "img": "issie/m5-solutions.svg"
+    },
+    {
+     "q": "Hours worked and money earned. The INDEPENDENT variable is...",
+     "qzh": "工作小时和赚的钱，自变量是……",
+     "options": [
+      "hours worked",
+      "money earned",
+      "both",
+      "neither"
+     ],
+     "ozh": {
+      "hours worked": "工作小时",
+      "money earned": "赚的钱",
+      "both": "两个都是",
+      "neither": "都不是"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hours change on their own. Money DEPENDS on hours.",
+      "zh": "小时自己变化，钱取决于小时。"
+     },
+     "wrong": {
+      "money earned": {
+       "en": "Money depends on hours, so it is the dependent variable.",
+       "zh": "钱是因变量。"
+      },
+      "both": {
+       "en": "Only one is independent.",
+       "zh": "只有一个是自变量。"
+      },
+      "neither": {
+       "en": "Hours worked is the independent one.",
+       "zh": "工作小时是自变量。"
+      }
+     },
+     "img": "issie/m6-machine.svg"
+    },
+    {
+     "q": "x: 1, 2, 3, 4 and y: 3, 6, 9, 12. The equation is...",
+     "qzh": "x：1, 2, 3, 4；y：3, 6, 9, 12，方程是……",
+     "options": [
+      "y = 3x",
+      "y = x + 2",
+      "y = x + 3",
+      "y = 2x"
+     ],
+     "ozh": {
+      "y = 3x": "y = 3x",
+      "y = x + 2": "y = x + 2",
+      "y = x + 3": "y = x + 3",
+      "y = 2x": "y = 2x"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Each y is 3 times x: 3 × 4 = 12. So y = 3x.",
+      "zh": "每个 y 都是 x 的 3 倍。"
+     },
+     "wrong": {
+      "y = x + 2": {
+       "en": "Works for x = 1 only (3), not x = 2 (6).",
+       "zh": "只对 x = 1 成立。"
+      },
+      "y = x + 3": {
+       "en": "1 + 3 = 4, not 3.",
+       "zh": "1 + 3 = 4，不是 3。"
+      },
+      "y = 2x": {
+       "en": "2 × 1 = 2, not 3.",
+       "zh": "2 × 1 = 2，不是 3。"
+      }
+     },
+     "img": "issie/m6-table.svg"
     }
    ],
    "canNow": {
@@ -3350,8 +4465,8 @@
     "zh": "期中复习：英语"
    },
    "subtitle": {
-    "en": "8 questions",
-    "zh": "8 道题"
+    "en": "20 questions, no timer: take your time",
+    "zh": "20 道题，不计时：慢慢做"
    },
    "intro": {
     "en": "Mixed English review for the midterm.",
@@ -3378,7 +4493,8 @@
      "qzh": "___ 和我一起走路去学校。（选 He 或 Him）",
      "ozh": {
       "Him": ""
-     }
+     },
+     "img": "issie/e4-subject.svg"
     },
     {
      "q": "The coach chose Emma and ___.",
@@ -3397,7 +4513,8 @@
        "zh": "I 是主格，用于做动作的人。遮住 Emma and：The coach chose I 听起来不对。"
       }
      },
-     "qzh": "教练选了 Emma 和 ___。（选 I 或 me）"
+     "qzh": "教练选了 Emma 和 ___。（选 I 或 me）",
+     "img": "issie/e4-object.svg"
     },
     {
      "q": "Mount Everest is the ___ mountain in the world.",
@@ -3432,7 +4549,8 @@
       "highest": "",
       "most highest": "",
       "more high": ""
-     }
+     },
+     "img": "issie/e5-tall.svg"
     },
     {
      "q": "Today is ___ than yesterday.",
@@ -3467,7 +4585,8 @@
       "hottest": "",
       "more hotter": "",
       "more hot": ""
-     }
+     },
+     "img": "issie/e5-rules.svg"
     },
     {
      "q": "Which sentence is correct?",
@@ -3502,7 +4621,8 @@
       "This is the most worst film I have seen.": "",
       "This is the worse film I have seen.": "",
       "This is the worst film I have seen.": ""
-     }
+     },
+     "img": "issie/e6-cancel.svg"
     },
     {
      "q": "Which sentence has a double negative?",
@@ -3537,7 +4657,8 @@
       "I found nothing.": "",
       "I can't find nothing.": "",
       "I can find it.": ""
-     }
+     },
+     "img": "issie/e6-words.svg"
     },
     {
      "q": "Fix it: \"We never go nowhere.\"",
@@ -3572,7 +4693,8 @@
       "We never go nowhere fun.": "",
       "We always go nowhere.": "",
       "We don't never go anywhere.": ""
-     }
+     },
+     "img": "issie/e6-cancel.svg"
     },
     {
      "q": "In a three-act story, how the character has changed is shown in...",
@@ -3595,12 +4717,5193 @@
      "ozh": {
       "Act 1": "第一幕",
       "Act 3": "第三幕"
+     },
+     "img": "issie/e7-acts.svg"
+    },
+    {
+     "q": "Mom made lunch for Emma and ___.",
+     "qzh": "妈妈给 Emma 和___做了午饭。",
+     "options": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+     ],
+     "ozh": {
+      "me": "",
+      "I": "",
+      "myself": "",
+      "mine": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Cover 'Emma and': Mom made lunch for me. After 'for' use the object pronoun me.",
+      "zh": "遮住 Emma and：for me。for 后面用宾格 me。"
+     },
+     "wrong": {
+      "I": {
+       "en": "'Mom made lunch for I' sounds wrong. I is a subject pronoun.",
+       "zh": "for I 不对，I 是主格。"
+      },
+      "myself": {
+       "en": "Use myself only when I do the action to me.",
+       "zh": "myself 只用于自己对自己。"
+      },
+      "mine": {
+       "en": "Mine means belongs to me.",
+       "zh": "mine 是 \"我的\"。"
+      }
+     },
+     "img": "issie/e4-cover.svg"
+    },
+    {
+     "q": "___ went to the beach on Sunday.",
+     "qzh": "___周日去了海边。",
+     "options": [
+      "They",
+      "Them",
+      "Their",
+      "Theirs"
+     ],
+     "ozh": {
+      "They": "",
+      "Them": "",
+      "Their": "",
+      "Theirs": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "The subject DOES the action, so use a subject pronoun: They went.",
+      "zh": "主语做动作，用主格 They。"
+     },
+     "wrong": {
+      "Them": {
+       "en": "Them is an object pronoun. 'Them went' is wrong.",
+       "zh": "Them 是宾格。"
+      },
+      "Their": {
+       "en": "Their means belongs to them.",
+       "zh": "Their 是 \"他们的\"。"
+      },
+      "Theirs": {
+       "en": "Theirs means belonging to them, not doing.",
+       "zh": "Theirs 是 \"他们的东西\"。"
+      }
+     },
+     "img": "issie/e4-subject.svg"
+    },
+    {
+     "q": "Tom is ___ than Sam.",
+     "qzh": "Tom 比 Sam ___。",
+     "options": [
+      "taller",
+      "tallest",
+      "more taller",
+      "most tall"
+     ],
+     "ozh": {
+      "taller": "",
+      "tallest": "",
+      "more taller": "",
+      "most tall": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Two people: comparative -er: taller.",
+      "zh": "比较两个人用 -er：taller。"
+     },
+     "wrong": {
+      "tallest": {
+       "en": "-est is for three or more.",
+       "zh": "-est 用于三个以上。"
+      },
+      "more taller": {
+       "en": "Never use more AND -er together.",
+       "zh": "more 和 -er 不能一起用。"
+      },
+      "most tall": {
+       "en": "Most is for three or more, and tall takes -est.",
+       "zh": "most 用于三个以上。"
+      }
+     },
+     "img": "issie/e5-tall.svg"
+    },
+    {
+     "q": "This is the ___ day of the year!",
+     "qzh": "这是一年中___的一天！",
+     "options": [
+      "hottest",
+      "hotest",
+      "hotter",
+      "most hot"
+     ],
+     "ozh": {
+      "hottest": "",
+      "hotest": "",
+      "hotter": "",
+      "most hot": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hot: short vowel + one consonant, so double the t: hottest.",
+      "zh": "hot 双写 t：hottest。"
+     },
+     "wrong": {
+      "hotest": {
+       "en": "Double the t: hottest.",
+       "zh": "要双写 t。"
+      },
+      "hotter": {
+       "en": "'Of the year' compares many days, so use -est.",
+       "zh": "和很多天比，用 -est。"
+      },
+      "most hot": {
+       "en": "Short words take -est, not most.",
+       "zh": "短词用 -est。"
+      }
+     },
+     "img": "issie/e5-rules.svg"
+    },
+    {
+     "q": "good → better → ___",
+     "qzh": "good → better → ___",
+     "options": [
+      "best",
+      "goodest",
+      "most good",
+      "bestest"
+     ],
+     "ozh": {
+      "best": "",
+      "goodest": "",
+      "most good": "",
+      "bestest": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Good is irregular: good, better, best.",
+      "zh": "good 是不规则的：good, better, best。"
+     },
+     "wrong": {
+      "goodest": {
+       "en": "Goodest is not a word.",
+       "zh": "goodest 不是单词。"
+      },
+      "most good": {
+       "en": "Good changes to best.",
+       "zh": "good 变成 best。"
+      },
+      "bestest": {
+       "en": "Best is already the top. No -est.",
+       "zh": "best 已经是最高级。"
+      }
+     },
+     "img": "issie/e5-irregular.svg"
+    },
+    {
+     "q": "bad → ___ → worst",
+     "qzh": "bad → ___ → worst",
+     "options": [
+      "worse",
+      "badder",
+      "more bad",
+      "worst"
+     ],
+     "ozh": {
+      "worse": "",
+      "badder": "",
+      "more bad": "",
+      "worst": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Bad is irregular: bad, worse, worst.",
+      "zh": "bad 不规则：bad, worse, worst。"
+     },
+     "wrong": {
+      "badder": {
+       "en": "Badder is not correct English.",
+       "zh": "badder 不正确。"
+      },
+      "more bad": {
+       "en": "Bad changes to worse.",
+       "zh": "bad 变 worse。"
+      },
+      "worst": {
+       "en": "Worst is the last step (three or more).",
+       "zh": "worst 是最高级。"
+      }
+     },
+     "img": "issie/e5-irregular.svg"
+    },
+    {
+     "q": "Fix it: \"I can't find nobody.\"",
+     "qzh": "改正：\"I can't find nobody.\"",
+     "options": [
+      "I can't find anybody.",
+      "I can find nobody not.",
+      "I can't find nobody never.",
+      "I not find nobody."
+     ],
+     "ozh": {
+      "I can't find anybody.": "",
+      "I can find nobody not.": "",
+      "I can't find nobody never.": "",
+      "I not find nobody.": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Only ONE negative. can't is negative, so change nobody to anybody.",
+      "zh": "只能有一个否定。can't 已是否定，nobody 改 anybody。"
+     },
+     "wrong": {
+      "I can find nobody not.": {
+       "en": "This still has two negatives.",
+       "zh": "还是两个否定。"
+      },
+      "I can't find nobody never.": {
+       "en": "Three negatives now!",
+       "zh": "变成三个否定了！"
+      },
+      "I not find nobody.": {
+       "en": "Two negatives and wrong grammar.",
+       "zh": "两个否定，语法也错。"
+      }
+     },
+     "img": "issie/e6-cancel.svg"
+    },
+    {
+     "q": "Which word is a negative word?",
+     "qzh": "哪个是否定词？",
+     "options": [
+      "hardly",
+      "happy",
+      "always",
+      "every"
+     ],
+     "ozh": {
+      "hardly": "",
+      "happy": "",
+      "always": "",
+      "every": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hardly, barely and scarcely are negative words too.",
+      "zh": "hardly、barely、scarcely 也是否定词。"
+     },
+     "wrong": {
+      "happy": {
+       "en": "Happy is a feeling word, not negative.",
+       "zh": "happy 不是否定词。"
+      },
+      "always": {
+       "en": "Always means every time.",
+       "zh": "always 是总是。"
+      },
+      "every": {
+       "en": "Every means all.",
+       "zh": "every 是每个。"
+      }
+     },
+     "img": "issie/e6-words.svg"
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪句正确？",
+     "options": [
+      "We don't have any milk.",
+      "We don't have no milk.",
+      "We haven't got no milk.",
+      "We don't have none milk."
+     ],
+     "ozh": {
+      "We don't have any milk.": "",
+      "We don't have no milk.": "",
+      "We haven't got no milk.": "",
+      "We don't have none milk.": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "One negative (don't) plus any. That is correct.",
+      "zh": "一个否定 don't + any，正确。"
+     },
+     "wrong": {
+      "We don't have no milk.": {
+       "en": "don't + no = double negative.",
+       "zh": "双重否定。"
+      },
+      "We haven't got no milk.": {
+       "en": "haven't + no = double negative.",
+       "zh": "双重否定。"
+      },
+      "We don't have none milk.": {
+       "en": "don't + none = double negative.",
+       "zh": "双重否定。"
+      }
+     },
+     "img": "issie/e6-cancel.svg"
+    },
+    {
+     "q": "In Act 1 of a story we...",
+     "qzh": "故事第一幕我们……",
+     "options": [
+      "meet the character and the setting, and the problem starts",
+      "see the problem solved",
+      "reach the climax",
+      "read the ending"
+     ],
+     "ozh": {
+      "meet the character and the setting, and the problem starts": "认识人物和地点，问题开始",
+      "see the problem solved": "看到问题解决",
+      "reach the climax": "到达高潮",
+      "read the ending": "读结尾"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Act 1 is the setup: who, where, and what starts the problem.",
+      "zh": "第一幕是开头：谁、在哪、问题开始。"
+     },
+     "wrong": {
+      "see the problem solved": {
+       "en": "The problem is solved in Act 3.",
+       "zh": "问题在第三幕解决。"
+      },
+      "reach the climax": {
+       "en": "The climax is at the end of Act 2.",
+       "zh": "高潮在第二幕末尾。"
+      },
+      "read the ending": {
+       "en": "The ending is Act 3.",
+       "zh": "结尾是第三幕。"
+      }
+     },
+     "img": "issie/e7-acts.svg"
+    },
+    {
+     "q": "The CLIMAX of a story is...",
+     "qzh": "故事的高潮是……",
+     "options": [
+      "the most exciting moment",
+      "the first sentence",
+      "the title",
+      "the characters' names"
+     ],
+     "ozh": {
+      "the most exciting moment": "最紧张的时刻",
+      "the first sentence": "第一句话",
+      "the title": "标题",
+      "the characters' names": "人物的名字"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The climax is the most exciting point, at the top of the story mountain.",
+      "zh": "高潮是最紧张的时刻，在故事山的顶端。"
+     },
+     "wrong": {
+      "the first sentence": {
+       "en": "That is the start of Act 1.",
+       "zh": "那是第一幕的开头。"
+      },
+      "the title": {
+       "en": "The title is the name of the story.",
+       "zh": "标题是故事名。"
+      },
+      "the characters' names": {
+       "en": "Names are part of the setup.",
+       "zh": "名字属于开头部分。"
+      }
+     },
+     "img": "issie/e7-example.svg"
+    },
+    {
+     "q": "Which is a COMPLETE sentence with a capital letter and full stop?",
+     "qzh": "哪个是完整的句子？",
+     "options": [
+      "The storm hit the town at night.",
+      "the storm hit the town at night",
+      "Hit the town at night.",
+      "The storm at night"
+     ],
+     "ozh": {
+      "The storm hit the town at night.": "",
+      "the storm hit the town at night": "",
+      "Hit the town at night.": "",
+      "The storm at night": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "It has a subject (the storm), a verb (hit), a capital and a full stop.",
+      "zh": "有主语、动词、大写开头和句号。"
+     },
+     "wrong": {
+      "the storm hit the town at night": {
+       "en": "No capital letter and no full stop.",
+       "zh": "没有大写和句号。"
+      },
+      "Hit the town at night.": {
+       "en": "No subject: WHO hit the town?",
+       "zh": "没有主语。"
+      },
+      "The storm at night": {
+       "en": "No verb and no full stop.",
+       "zh": "没有动词和句号。"
+      }
      }
     }
    ],
    "canNow": {
     "en": "I am ready for the English midterm.",
     "zh": "我已经准备好英语期中考试了。"
+   }
+  },
+  {
+   "id": "math-cards",
+   "type": "flashcards",
+   "part": "M",
+   "icon": "🧮",
+   "title": {
+    "en": "Maths Midterm Words (Chapters 7 to 9)",
+    "zh": "数学期中词汇（第 7 到 9 章）"
+   },
+   "subtitle": {
+    "en": "14 cards with pictures",
+    "zh": "14 张带图卡片"
+   },
+   "intro": {
+    "en": "Read the word, say what it means, then tap to check.",
+    "zh": "读词，说出意思，再点卡片检查。"
+   },
+   "cards": [
+    {
+     "front": "exponent",
+     "back": "How many times to multiply the base. 2³ = 2 × 2 × 2 = 8.",
+     "zh": "指数",
+     "zhBack": "底数乘自己几次。",
+     "img": "issie/m3-exponent.svg"
+    },
+    {
+     "front": "order of operations",
+     "back": "( ) first, then exponents, then × ÷, then + −.",
+     "zh": "运算顺序",
+     "zhBack": "括号、指数、乘除、加减。",
+     "img": "issie/m3-order.svg"
+    },
+    {
+     "front": "variable / coefficient / constant",
+     "back": "In 4x + 7: x variable, 4 coefficient, 7 constant.",
+     "zh": "变量 / 系数 / 常数",
+     "zhBack": "4x + 7 中 x 变量，4 系数，7 常数。",
+     "img": "issie/m3-words.svg"
+    },
+    {
+     "front": "evaluate",
+     "back": "Put the number in for the letter, then calculate.",
+     "zh": "求值",
+     "zhBack": "把数代入字母再计算。",
+     "img": "issie/m3-evaluate.svg"
+    },
+    {
+     "front": "like terms",
+     "back": "Same variable: 3x + 2x = 5x.",
+     "zh": "同类项",
+     "zhBack": "变量相同：3x + 2x = 5x。",
+     "img": "issie/m3-like-terms.svg"
+    },
+    {
+     "front": "distributive property",
+     "back": "3(x + 2) = 3x + 6. Multiply EVERY term.",
+     "zh": "分配律",
+     "zhBack": "乘括号里每一项。",
+     "img": "issie/m3-distribute.svg"
+    },
+    {
+     "front": "solution",
+     "back": "The number that makes the equation TRUE.",
+     "zh": "解",
+     "zhBack": "让方程成立的数。",
+     "img": "issie/m4-solution.svg"
+    },
+    {
+     "front": "undo + and −",
+     "back": "x + 9 = 15: subtract 9 both sides. y − 4 = 10: add 4.",
+     "zh": "加减还原",
+     "zhBack": "两边做相反运算。",
+     "img": "issie/m4-undo-plus.svg"
+    },
+    {
+     "front": "undo × and ÷",
+     "back": "6m = 42: divide both sides by 6. m = 7.",
+     "zh": "乘除还原",
+     "zhBack": "两边除以 6。",
+     "img": "issie/m1-balance.svg"
+    },
+    {
+     "front": "inequality symbols",
+     "back": "> greater, < less, ≥ at least, ≤ at most.",
+     "zh": "不等号",
+     "zhBack": "大于、小于、至少、最多。",
+     "img": "issie/m5-signs.svg"
+    },
+    {
+     "front": "graph an inequality",
+     "back": "Open circle for > <, closed for ≥ ≤. Arrow to the solutions.",
+     "zh": "画不等式",
+     "zhBack": "> < 空心，≥ ≤ 实心。",
+     "img": "issie/m5-solutions.svg"
+    },
+    {
+     "front": "independent / dependent",
+     "back": "Independent changes on its own (input). Dependent depends on it (output).",
+     "zh": "自变量 / 因变量",
+     "zhBack": "输入 / 输出。",
+     "img": "issie/m6-machine.svg"
+    },
+    {
+     "front": "table to equation",
+     "back": "x 1,2,3 and y 3,6,9: y = 3x.",
+     "zh": "表格到方程",
+     "zhBack": "找规律写方程。",
+     "img": "issie/m6-table.svg"
+    },
+    {
+     "front": "graph a relationship",
+     "back": "Plot (x, y): across first, then up.",
+     "zh": "画关系图",
+     "zhBack": "先横后竖。",
+     "img": "issie/m6-graph.svg"
+    }
+   ],
+   "canNow": {
+    "en": "I can now explain the maths midterm words.",
+    "zh": "我现在能解释数学期中的词汇。"
+   }
+  },
+  {
+   "id": "spelling-mid",
+   "type": "spelling",
+   "title": {
+    "en": "Spelling: Coral Reef Words",
+    "zh": "拼写：珊瑚礁单词"
+   },
+   "subtitle": {
+    "en": "Midterm spelling words (Coral Reef list)",
+    "zh": "期中拼写单词（珊瑚礁单词表）"
+   },
+   "intro": {
+    "en": "Listen, then type the word. Step 1: hear it. Step 2: say it slowly in parts (con-fi-dent). Step 3: type it. Missed words come back until you get them all!",
+    "zh": "听一听，再输入单词。第 1 步：听。第 2 步：慢慢分开读（con-fi-dent）。第 3 步：输入。拼错的词会再出现，直到全部拼对！"
+   },
+   "groups": [
+    {
+     "id": "sea",
+     "en": "Sea and Animals",
+     "zh": "海洋和动物"
+    },
+    {
+     "id": "people",
+     "en": "People and Feelings",
+     "zh": "人和感受"
+    },
+    {
+     "id": "science",
+     "en": "Science and Numbers",
+     "zh": "科学和数字"
+    }
+   ],
+   "words": [
+    {
+     "word": "ecologist",
+     "sentence": "The ecologist counted the fish on the coral reef.",
+     "zh": "生态学家",
+     "group": "science"
+    },
+    {
+     "word": "shell",
+     "sentence": "Lily found a white shell on the beach.",
+     "zh": "壳",
+     "group": "sea"
+    },
+    {
+     "word": "dissolve",
+     "sentence": "Watch the sugar dissolve in the hot tea.",
+     "zh": "溶解",
+     "group": "science"
+    },
+    {
+     "word": "venom",
+     "sentence": "Some sea snakes have strong venom.",
+     "zh": "毒液",
+     "group": "sea"
+    },
+    {
+     "word": "personality",
+     "sentence": "Emma has a kind and funny personality.",
+     "zh": "性格",
+     "group": "people"
+    },
+    {
+     "word": "saltwater",
+     "sentence": "Clownfish are saltwater fish.",
+     "zh": "咸水的；海水的",
+     "group": "sea"
+    },
+    {
+     "word": "classify",
+     "sentence": "We classify animals by how they live.",
+     "zh": "分类",
+     "group": "science"
+    },
+    {
+     "word": "coral",
+     "sentence": "Coral grows slowly in warm, clear water.",
+     "zh": "珊瑚",
+     "group": "sea"
+    },
+    {
+     "word": "disruption",
+     "sentence": "The storm caused a disruption to the school trip.",
+     "zh": "中断；扰乱",
+     "group": "science"
+    },
+    {
+     "word": "confident",
+     "sentence": "Sophie felt confident before her singing show.",
+     "zh": "自信的",
+     "group": "people"
+    },
+    {
+     "word": "perplexing",
+     "sentence": "The last maths question was perplexing.",
+     "zh": "令人困惑的",
+     "group": "people"
+    },
+    {
+     "word": "billion",
+     "sentence": "There are about eight billion people on Earth.",
+     "zh": "十亿",
+     "group": "science"
+    },
+    {
+     "word": "neurons",
+     "sentence": "Neurons send messages from your brain to your hand.",
+     "zh": "神经元",
+     "group": "science"
+    },
+    {
+     "word": "captivity",
+     "sentence": "The turtle lived in captivity at the aquarium.",
+     "zh": "圈养；囚禁",
+     "group": "sea"
+    },
+    {
+     "word": "female",
+     "sentence": "The female turtle laid her eggs on the sand.",
+     "zh": "女性的；雌性的",
+     "group": "people"
+    }
+   ],
+   "canNow": {
+    "en": "I can now spell all 15 coral reef words.",
+    "zh": "我现在可以拼写全部 15 个珊瑚礁单词。"
+   },
+   "part": "E"
+  },
+  {
+   "id": "reading-mid",
+   "type": "reading",
+   "title": {
+    "en": "Reading: Weather Made Easy",
+    "zh": "阅读：轻松学天气"
+   },
+   "intro": {
+    "en": "Step 1: learn the key words. Step 2: read the passage out loud. Step 3: answer the questions. Step 4: write one sentence with \"because\".",
+    "zh": "第 1 步：学关键词。第 2 步：大声读短文。第 3 步：回答问题。第 4 步：用 because 写一个句子。"
+   },
+   "storyTitle": "Weather Made Easy",
+   "keywords": [
+    {
+     "word": "weather",
+     "meaning": "what the air and sky are like today (sunny, rainy, windy)",
+     "zh": "天气"
+    },
+    {
+     "word": "climate",
+     "meaning": "the usual weather of a place over many years",
+     "zh": "气候"
+    },
+    {
+     "word": "air mass",
+     "meaning": "a huge body of air with the same heat and wetness",
+     "zh": "气团"
+    },
+    {
+     "word": "front",
+     "meaning": "the place where two air masses meet",
+     "zh": "锋（锋面）"
+    },
+    {
+     "word": "condensation",
+     "meaning": "when water vapour cools and turns back into water drops",
+     "zh": "凝结"
+    }
+   ],
+   "paragraphs": [
+    "Weather is like your OUTFIT: it changes every day. Today you might wear a raincoat, tomorrow a T-shirt. Climate is like your WARDROBE: it is what a place has over many years. Thailand's wardrobe has lots of T-shirts and a few jackets for the cool season.",
+    "An air mass is a huge body of air. It is like a giant sponge. It sits over one place for a long time and soaks up that place's heat or cold, and its wetness or dryness. An air mass over the warm sea becomes warm and wet.",
+    "A front is where two air masses meet. At a cold front, heavy cold air pushes under warm air like a bulldozer. The warm air is pushed up quickly and steeply, so we often get short, heavy rain and thunderstorms.",
+    "At a warm front, warm air slides gently up over cold air, like walking up a ramp. The air rises slowly, so we get long, light rain and grey clouds.",
+    "Why do clouds form? Think of a cold can of drink on a hot day. Tiny water drops appear on the outside. Warm air touched the cold can and the water vapour turned back into water. This is condensation. High in the sky, air cools down, and condensation makes clouds."
+   ],
+   "questions": [
+    {
+     "q": "Weather is like your ________; climate is like your ________.",
+     "options": [
+      "shoes / hat",
+      "sponge / ramp",
+      "wardrobe / outfit",
+      "outfit / wardrobe"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Paragraph 1: weather changes every day like an outfit. Climate is over many years, like a wardrobe.",
+      "zh": "第 1 段：天气每天变，像衣服；气候是很多年的情况，像衣柜。"
+     },
+     "wrong": {
+      "shoes / hat": {
+       "en": "Shoes and a hat are both small parts of today's clothes. Neither one shows the long-term pattern that climate is.",
+       "zh": "鞋和帽子都只是今天穿的一小部分，都表示不了气候那种长期的规律。"
+      },
+      "sponge / ramp": {
+       "en": "The text uses sponge for an air mass and ramp for a warm front, not for weather and climate.",
+       "zh": "文章里 sponge 比喻气团，ramp 比喻暖锋，不是比喻天气和气候。"
+      },
+      "wardrobe / outfit": {
+       "en": "This is back to front. Weather changes daily, like an outfit; climate is the long-term collection, like a wardrobe.",
+       "zh": "前后颠倒了。天气每天变，像一套衣服；气候是长期的，像整个衣柜。"
+      }
+     },
+     "qzh": "天气就像你的 ________；气候就像你的 ________。",
+     "ozh": {
+      "shoes / hat": "鞋子 / 帽子",
+      "sponge / ramp": "海绵 / 斜坡",
+      "wardrobe / outfit": "衣柜 / 一套衣服",
+      "outfit / wardrobe": "一套衣服 / 衣柜"
+     }
+    },
+    {
+     "q": "\"Bangkok is hot and wet for most of the year.\" This sentence is about...",
+     "options": [
+      "climate",
+      "an air mass",
+      "weather",
+      "a cold front"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "\"Most of the year\" means over a long time. That is climate, not today's weather.",
+      "zh": "“一年中大部分时间”说的是长时间的情况，所以是气候，不是今天的天气。"
+     },
+     "wrong": {
+      "an air mass": {
+       "en": "An air mass is one huge body of air that moves around. The sentence describes a city's usual pattern over the year.",
+       "zh": "气团是一大团会移动的空气。这句话说的是一个城市一年里通常的样子。"
+      },
+      "weather": {
+       "en": "Weather is the conditions on ONE day (today it is rainy). \"For most of the year\" is a long-term pattern, which is climate.",
+       "zh": "天气是某一天的情况（今天下雨）。for most of the year 是长期规律，那是气候。"
+      },
+      "a cold front": {
+       "en": "A cold front is where cold air pushes under warm air for a day or two. It is not a yearly pattern.",
+       "zh": "冷锋是冷空气推到暖空气下面，只有一两天，不是全年的规律。"
+      }
+     },
+     "qzh": "“曼谷一年中大部分时间又热又湿。”这句话说的是……",
+     "ozh": {
+      "climate": "气候",
+      "an air mass": "气团",
+      "weather": "天气",
+      "a cold front": "冷锋"
+     }
+    },
+    {
+     "q": "Why is an air mass like a giant sponge?",
+     "options": [
+      "It cleans the sky.",
+      "It soaks up the heat and wetness of the place it sits over.",
+      "It moves very fast.",
+      "It is yellow and soft."
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Paragraph 2: the air mass soaks up heat or cold, wetness or dryness, like a sponge soaks up water.",
+      "zh": "第 2 段：气团像海绵吸水一样，吸收所在地方的冷热和干湿。"
+     },
+     "wrong": {
+      "It cleans the sky.": {
+       "en": "A sponge can clean, but the text compares the air mass to a sponge because it SOAKS UP heat and water, not because it cleans.",
+       "zh": "海绵可以擦东西，但文章说气团像海绵是因为它会吸收热和水分，不是清洁。"
+      },
+      "It moves very fast.": {
+       "en": "Sponges do not move fast. The comparison is about soaking up, not speed.",
+       "zh": "海绵不会快速移动，这个比喻讲的是吸收，不是速度。"
+      },
+      "It is yellow and soft.": {
+       "en": "That is what a kitchen sponge looks like, but air has no colour. The comparison is about what it DOES: soaks things up.",
+       "zh": "厨房海绵是黄色软软的，但空气没有颜色。比喻讲的是它做什么：吸收。"
+      }
+     },
+     "qzh": "为什么气团像一块巨大的海绵？",
+     "ozh": {
+      "It cleans the sky.": "它会清洁天空。",
+      "It soaks up the heat and wetness of the place it sits over.": "它会吸收所在地方的热量和水分。",
+      "It moves very fast.": "它移动得很快。",
+      "It is yellow and soft.": "它是黄色、软软的。"
+     }
+    },
+    {
+     "q": "At a cold front, warm air is pushed up...",
+     "options": [
+      "slowly and gently",
+      "sideways",
+      "not at all",
+      "quickly and steeply"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Paragraph 3: the cold air is a bulldozer. It pushes the warm air up quickly and steeply.",
+      "zh": "第 3 段：冷空气像推土机，把暖空气又快又陡地推上去。"
+     },
+     "wrong": {
+      "slowly and gently": {
+       "en": "Slow and gentle is the WARM front (the ramp). A cold front is heavy cold air shoving in like a bulldozer.",
+       "zh": "慢慢地、轻轻地是暖锋（斜坡）。冷锋是重的冷空气像推土机一样冲进来。"
+      },
+      "sideways": {
+       "en": "Warm air is lighter than cold air, so it is pushed UP, not sideways.",
+       "zh": "暖空气比冷空气轻，所以被往上推，不是往旁边推。"
+      },
+      "not at all": {
+       "en": "At every front air is lifted. That lifting is what makes the clouds and rain.",
+       "zh": "每个锋面都会把空气抬升，正是抬升才形成云和雨。"
+      }
+     },
+     "qzh": "在冷锋处，暖空气被……推上去。",
+     "ozh": {
+      "slowly and gently": "慢慢地、轻轻地",
+      "sideways": "往旁边",
+      "not at all": "完全没有",
+      "quickly and steeply": "又快又陡地"
+     }
+    },
+    {
+     "q": "A cold front often brings...",
+     "options": [
+      "light rain for days",
+      "heavy rain and storms",
+      "snow every time",
+      "no clouds at all"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Paragraph 3: short, heavy rain and thunderstorms. \"Light rain for days\" is the warm front trap!",
+      "zh": "第 3 段：短时大雨和雷暴。“连续几天小雨”是暖锋，是陷阱！"
+     },
+     "wrong": {
+      "light rain for days": {
+       "en": "Light rain for days comes with a warm front, where warm air slides up slowly.",
+       "zh": "连续几天的小雨是暖锋带来的，暖空气慢慢往上滑。"
+      },
+      "snow every time": {
+       "en": "Snow needs freezing temperatures. A cold front in a warm place brings rain, not snow.",
+       "zh": "下雪要温度在零度以下。暖和地方的冷锋带来的是雨，不是雪。"
+      },
+      "no clouds at all": {
+       "en": "Lifting warm, wet air always makes clouds. A cold front lifts air fast, so it makes tall storm clouds.",
+       "zh": "把暖湿空气抬起来一定会形成云。冷锋抬得快，形成高高的雷雨云。"
+      }
+     },
+     "qzh": "冷锋常常带来……",
+     "ozh": {
+      "light rain for days": "连续几天的小雨",
+      "heavy rain and storms": "大雨和暴风雨",
+      "snow every time": "每次都下雪",
+      "no clouds at all": "完全没有云"
+     }
+    },
+    {
+     "q": "Which comparison matches a warm front?",
+     "options": [
+      "a bulldozer",
+      "a wardrobe",
+      "a can of drink",
+      "a ramp"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Paragraph 4: warm air slides gently up over cold air, like walking up a ramp.",
+      "zh": "第 4 段：暖空气慢慢滑到冷空气上面，像走上斜坡。"
+     },
+     "wrong": {
+      "a bulldozer": {
+       "en": "The bulldozer is the COLD front: cold air shoving warm air up fast.",
+       "zh": "推土机是冷锋：冷空气把暖空气快速推上去。"
+      },
+      "a wardrobe": {
+       "en": "The wardrobe is the comparison for climate, not a front.",
+       "zh": "衣柜比喻的是气候，不是锋面。"
+      },
+      "a can of drink": {
+       "en": "A cold can is the example of condensation, not of a front.",
+       "zh": "冰饮料罐是凝结的例子，不是锋面。"
+      }
+     },
+     "qzh": "哪个比喻对应暖锋？",
+     "ozh": {
+      "a bulldozer": "推土机",
+      "a wardrobe": "衣柜",
+      "a can of drink": "一罐饮料",
+      "a ramp": "斜坡"
+     }
+    },
+    {
+     "q": "Water drops on a cold can of drink are an example of...",
+     "options": [
+      "condensation",
+      "dissolving",
+      "captivity",
+      "evaporation"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Paragraph 5: water vapour turns back into water. That is condensation. Evaporation is the opposite.",
+      "zh": "第 5 段：水蒸气变回水，这是凝结。蒸发正好相反。"
+     },
+     "wrong": {
+      "dissolving": {
+       "en": "Dissolving is a solid mixing into a liquid (sugar in tea). Here water appears from the air, which is condensation.",
+       "zh": "溶解是固体溶进液体（糖溶进茶）。这里是空气中的水出现了，那是凝结。"
+      },
+      "captivity": {
+       "en": "Captivity means being kept somewhere and not allowed to leave. It is not about water.",
+       "zh": "captivity 是被关起来，跟水没有关系。"
+      },
+      "evaporation": {
+       "en": "Evaporation is liquid water turning INTO a gas. The drops on the can are the opposite: gas turning back into liquid.",
+       "zh": "蒸发是液态水变成气体。罐子上的水珠正相反：气体变回液体。"
+      }
+     },
+     "qzh": "冰饮料罐上的水珠是……的例子。",
+     "ozh": {
+      "condensation": "凝结",
+      "dissolving": "溶解",
+      "captivity": "圈养",
+      "evaporation": "蒸发"
+     }
+    },
+    {
+     "q": "TEST TIP: Which question word tells you to give a REASON?",
+     "options": [
+      "Circle...",
+      "Explain why...",
+      "List...",
+      "Name..."
+     ],
+     "answer": 1,
+     "why": {
+      "en": "\"Explain why\" asks for a reason. Answer with \"because\".",
+      "zh": "“Explain why”要求你给出原因，用 because 回答。"
+     },
+     "wrong": {
+      "Circle...": {
+       "en": "Circle asks you to mark an answer, not to explain.",
+       "zh": "Circle 是让你圈出答案，不是解释。"
+      },
+      "List...": {
+       "en": "List asks for several items, one after another, with no reasons.",
+       "zh": "List 是让你列出几项，不用讲原因。"
+      },
+      "Name...": {
+       "en": "Name asks for one word or a name only, with no reason.",
+       "zh": "Name 只要写出名字或一个词，不用讲原因。"
+      }
+     },
+     "qzh": "考试小技巧：哪个题目用语要你写出原因？",
+     "ozh": {
+      "Circle...": "圈出……",
+      "Explain why...": "解释为什么……",
+      "List...": "列出……",
+      "Name...": "说出名字……"
+     }
+    }
+   ],
+   "write": {
+    "prompt": {
+     "en": "Explain why clouds form high in the sky. Use the word \"because\".",
+     "zh": "解释为什么云在高空形成。要用 because。"
+    },
+    "model": "Clouds form high in the sky because the air cools down and the water vapour turns into tiny water drops."
+   },
+   "canNow": {
+    "en": "I can now explain weather, climate, air masses, fronts and condensation with simple comparisons.",
+    "zh": "我现在可以用简单的比喻解释天气、气候、气团、锋和凝结。"
+   },
+   "part": "S"
+  },
+  {
+   "id": "warm8",
+   "type": "hwquiz",
+   "icon": "🌅",
+   "title": {
+    "en": "Test-Day Warm-Up: Tuesday 8 Dec",
+    "zh": "考试日热身：12月8日 星期二"
+   },
+   "subtitle": {
+    "en": "20 questions, no timer",
+    "zh": "20 道题，不计时"
+   },
+   "intro": {
+    "en": "A short mixed warm-up before the test. Try as many times as you like, then look at every answer in Homework Review.",
+    "zh": "考前的混合小热身。可以做很多次，然后在作业讲评里看每道题。"
+   },
+   "questions": [
+    {
+     "q": "A wind vane arrow points north. The wind is coming...",
+     "qzh": "风向标指向北，风从哪里来？",
+     "options": [
+      "from the north",
+      "from the south",
+      "towards the north",
+      "from the east"
+     ],
+     "ozh": {
+      "from the north": "从北边来",
+      "from the south": "从南边来",
+      "towards the north": "吹向北边",
+      "from the east": "从东边来"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A wind vane points INTO the wind, so the wind comes FROM the north. We call it a north wind.",
+      "zh": "风向标指向风来的方向，所以风从北边来，叫北风。"
+     },
+     "wrong": {
+      "from the south": {
+       "en": "The arrow points where the wind comes FROM, which is north.",
+       "zh": "箭头指向风的来向，是北。"
+      },
+      "towards the north": {
+       "en": "A north wind blows from the north towards the south.",
+       "zh": "北风从北吹向南。"
+      },
+      "from the east": {
+       "en": "The arrow points north, not east.",
+       "zh": "箭头指向北，不是东。"
+      }
+     },
+     "img": "issie/w11-windvane.svg"
+    },
+    {
+     "q": "Which sentence has a double negative?",
+     "options": [
+      "I can't find anything.",
+      "I found nothing.",
+      "I can't find nothing.",
+      "I can find it."
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A double negative is TWO negative words in one sentence. \"Can't\" (can + not) and \"nothing\" are both negative, so this sentence has the mistake. It should be: I can't find anything.",
+      "zh": "双重否定是一句话里有两个否定词。can't（can + not）和 nothing 都是否定，所以这句有错。应该是：I can't find anything。"
+     },
+     "wrong": {
+      "I can't find anything.": {
+       "en": "Only can't is negative; anything is positive. One negative, so it is correct.",
+       "zh": "只有 can't 是否定，anything 是肯定。只有一个否定，是对的。"
+      },
+      "I found nothing.": {
+       "en": "Only nothing is negative. One negative, so it is correct.",
+       "zh": "只有 nothing 是否定。只有一个否定，是对的。"
+      },
+      "I can find it.": {
+       "en": "There is no negative word at all.",
+       "zh": "根本没有否定词。"
+      }
+     },
+     "qzh": "哪个句子有双重否定的错误？",
+     "ozh": {
+      "I can't find anything.": "",
+      "I found nothing.": "",
+      "I can't find nothing.": "",
+      "I can find it.": ""
+     },
+     "img": "issie/e6-words.svg"
+    },
+    {
+     "q": "Which tool measures air pressure?",
+     "qzh": "哪种工具测量气压？",
+     "options": [
+      "barometer",
+      "thermometer",
+      "hygrometer",
+      "anemometer"
+     ],
+     "ozh": {
+      "barometer": "气压计",
+      "thermometer": "温度计",
+      "hygrometer": "湿度计",
+      "anemometer": "风速计"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A barometer measures air pressure, in millibars (mb) or hPa.",
+      "zh": "气压计测量气压，单位是毫巴或百帕。"
+     },
+     "wrong": {
+      "thermometer": {
+       "en": "A thermometer measures temperature.",
+       "zh": "温度计测温度。"
+      },
+      "hygrometer": {
+       "en": "A hygrometer measures humidity.",
+       "zh": "湿度计测湿度。"
+      },
+      "anemometer": {
+       "en": "An anemometer measures wind speed.",
+       "zh": "风速计测风速。"
+      }
+     },
+     "img": "issie/w11-pressure.svg"
+    },
+    {
+     "q": "___ and I walked to school.",
+     "options": [
+      "He",
+      "Him"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The gap is part of the SUBJECT, the people doing the walking. Subjects take subject pronouns (I, he, she, we, they). Cover \"and I\": He walked to school.",
+      "zh": "空格是主语的一部分，是走路的人。主语用主格代词（I、he、she、we、they）。遮住 and I：He walked to school。"
+     },
+     "wrong": {
+      "Him": {
+       "en": "\"Him\" is an OBJECT pronoun (I saw him). Cover \"and I\": \"Him walked to school\" sounds wrong.",
+       "zh": "him 是宾格（I saw him）。遮住 and I：Him walked to school 听起来不对。"
+      }
+     },
+     "qzh": "___ 和我一起走路去学校。（选 He 或 Him）",
+     "ozh": {
+      "Him": ""
+     },
+     "img": "issie/e4-subject.svg"
+    },
+    {
+     "q": "Tom is ___ than Sam.",
+     "qzh": "Tom 比 Sam ___。",
+     "options": [
+      "taller",
+      "tallest",
+      "more taller",
+      "most tall"
+     ],
+     "ozh": {
+      "taller": "",
+      "tallest": "",
+      "more taller": "",
+      "most tall": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Two people: comparative -er: taller.",
+      "zh": "比较两个人用 -er：taller。"
+     },
+     "wrong": {
+      "tallest": {
+       "en": "-est is for three or more.",
+       "zh": "-est 用于三个以上。"
+      },
+      "more taller": {
+       "en": "Never use more AND -er together.",
+       "zh": "more 和 -er 不能一起用。"
+      },
+      "most tall": {
+       "en": "Most is for three or more, and tall takes -est.",
+       "zh": "most 用于三个以上。"
+      }
+     },
+     "img": "issie/e5-tall.svg"
+    },
+    {
+     "q": "bad → ___ → worst",
+     "qzh": "bad → ___ → worst",
+     "options": [
+      "worse",
+      "badder",
+      "more bad",
+      "worst"
+     ],
+     "ozh": {
+      "worse": "",
+      "badder": "",
+      "more bad": "",
+      "worst": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Bad is irregular: bad, worse, worst.",
+      "zh": "bad 不规则：bad, worse, worst。"
+     },
+     "wrong": {
+      "badder": {
+       "en": "Badder is not correct English.",
+       "zh": "badder 不正确。"
+      },
+      "more bad": {
+       "en": "Bad changes to worse.",
+       "zh": "bad 变 worse。"
+      },
+      "worst": {
+       "en": "Worst is the last step (three or more).",
+       "zh": "worst 是最高级。"
+      }
+     },
+     "img": "issie/e5-irregular.svg"
+    },
+    {
+     "q": "Evaluate 4x + 1 when x = 5.",
+     "qzh": "x = 5 时 4x + 1 = ?",
+     "options": [
+      "21",
+      "45",
+      "10",
+      "41"
+     ],
+     "ozh": {
+      "21": "21",
+      "45": "45",
+      "10": "10",
+      "41": "41"
+     },
+     "answer": 0,
+     "why": {
+      "en": "4 × 5 + 1 = 20 + 1 = 21.",
+      "zh": "4 × 5 + 1 = 21。"
+     },
+     "wrong": {
+      "45": {
+       "en": "4x means 4 × x, not 4 then 5.",
+       "zh": "4x 是 4 × x，不是 45。"
+      },
+      "10": {
+       "en": "10 is 4 + 5 + 1. 4x means multiply.",
+       "zh": "4x 是乘法。"
+      },
+      "41": {
+       "en": "41 puts 4 and 1 together. Multiply 4 × 5 first.",
+       "zh": "要先算 4 × 5。"
+      }
+     },
+     "img": "issie/m3-evaluate.svg"
+    },
+    {
+     "q": "The trade winds blow between the equator and...",
+     "qzh": "信风在赤道和哪里之间吹？",
+     "options": [
+      "30°",
+      "60°",
+      "90°",
+      "45°"
+     ],
+     "ozh": {
+      "30°": "30°",
+      "60°": "60°",
+      "90°": "90°",
+      "45°": "45°"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Trade winds: 0° to 30°. Westerlies: 30° to 60°. Polar easterlies: 60° to 90°.",
+      "zh": "信风 0° 到 30°，西风带 30° 到 60°，极地东风 60° 到 90°。"
+     },
+     "wrong": {
+      "60°": {
+       "en": "30° to 60° is the westerlies.",
+       "zh": "30° 到 60° 是西风带。"
+      },
+      "90°": {
+       "en": "60° to 90° is the polar easterlies.",
+       "zh": "60° 到 90° 是极地东风。"
+      },
+      "45°": {
+       "en": "The belts change at 30° and 60°, not 45°.",
+       "zh": "风带在 30° 和 60° 分界。"
+      }
+     },
+     "img": "issie/w13-belts.svg"
+    },
+    {
+     "q": "Which gas is about 78% of the air?",
+     "options": [
+      "oxygen",
+      "argon",
+      "nitrogen",
+      "carbon dioxide"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Air is about 78% nitrogen, 21% oxygen and 1% other gases. The biggest share, 78%, is nitrogen.",
+      "zh": "空气大约 78% 是氮气，21% 是氧气，1% 是其他气体。最多的 78% 是氮气。"
+     },
+     "wrong": {
+      "oxygen": {
+       "en": "Oxygen is only about 21%, about one fifth of the air.",
+       "zh": "氧气只占约 21%，大约五分之一。"
+      },
+      "argon": {
+       "en": "Argon is part of the last 1% of other gases.",
+       "zh": "氩气属于最后 1% 的其他气体。"
+      },
+      "carbon dioxide": {
+       "en": "Carbon dioxide is a tiny part of the air, well under 1%.",
+       "zh": "二氧化碳只占很小一部分，远少于 1%。"
+      }
+     },
+     "qzh": "哪种气体大约占空气的 78%？",
+     "ozh": {
+      "oxygen": "氧气",
+      "argon": "氩气",
+      "nitrogen": "氮气",
+      "carbon dioxide": "二氧化碳"
+     },
+     "img": "issie/w10-gases.svg"
+    },
+    {
+     "q": "Chiang Mai is at about 19° N, 99° E. Which number is the latitude?",
+     "qzh": "清迈约在 19° N, 99° E，哪个是纬度？",
+     "options": [
+      "19° N",
+      "99° E",
+      "both",
+      "neither"
+     ],
+     "ozh": {
+      "19° N": "19° N",
+      "99° E": "99° E",
+      "both": "两个都是",
+      "neither": "都不是"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Latitude is written FIRST and says north or south: 19° N.",
+      "zh": "纬度写在前面，表示南北：19° N。"
+     },
+     "wrong": {
+      "99° E": {
+       "en": "99° E is the longitude: east or west of the Prime Meridian.",
+       "zh": "99° E 是经度。"
+      },
+      "both": {
+       "en": "Only the first one, with N or S, is latitude.",
+       "zh": "只有带 N 或 S 的第一个是纬度。"
+      },
+      "neither": {
+       "en": "19° N is the latitude.",
+       "zh": "19° N 是纬度。"
+      }
+     },
+     "img": "issie/w15-coordinates.svg"
+    },
+    {
+     "q": "12 = 3m. m = ?",
+     "options": [
+      "36",
+      "9",
+      "4",
+      "15"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3m means 3 × m. Undo it by dividing both sides by 3: m = 12 ÷ 3 = 4. Check: 3 × 4 = 12 ✓. (It does not matter that the equation is written the other way round.)",
+      "zh": "3m 是 3 × m，两边都除以 3 来抵消：m = 12 ÷ 3 = 4。检查：3 × 4 = 12 ✓。（等式左右写反了也没关系。）"
+     },
+     "wrong": {
+      "36": {
+       "en": "36 is 12 × 3, multiplying again. Check: 3 × 36 = 108.",
+       "zh": "36 是 12 × 3，又乘了一次。检查：3 × 36 = 108。"
+      },
+      "9": {
+       "en": "9 is 12 − 3. 3m is multiplication, so divide. Check: 3 × 9 = 27.",
+       "zh": "9 是 12 − 3。3m 是乘法，要除。检查：3 × 9 = 27。"
+      },
+      "15": {
+       "en": "15 is 12 + 3. Divide instead. Check: 3 × 15 = 45.",
+       "zh": "15 是 12 + 3，应该除。检查：3 × 15 = 45。"
+      }
+     },
+     "qzh": "12 = 3m。m 等于多少？",
+     "img": "issie/m1-balance.svg"
+    },
+    {
+     "q": "Humidity is measured as a...",
+     "qzh": "湿度用什么表示？",
+     "options": [
+      "percent (%)",
+      "degree (°C)",
+      "millibar (mb)",
+      "km/h"
+     ],
+     "ozh": {
+      "percent (%)": "百分比 (%)",
+      "degree (°C)": "度 (°C)",
+      "millibar (mb)": "毫巴 (mb)",
+      "km/h": "千米/时"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Relative humidity is a percent: 100% means the air is full of water vapour.",
+      "zh": "相对湿度用百分比表示，100% 表示空气充满水蒸气。"
+     },
+     "wrong": {
+      "degree (°C)": {
+       "en": "°C is for temperature.",
+       "zh": "°C 用于温度。"
+      },
+      "millibar (mb)": {
+       "en": "mb is for air pressure.",
+       "zh": "毫巴用于气压。"
+      },
+      "km/h": {
+       "en": "km/h is for wind speed.",
+       "zh": "千米/时用于风速。"
+      }
+     },
+     "img": "issie/w11-humidity.svg"
+    },
+    {
+     "q": "Which layer of the atmosphere has ALL our weather?",
+     "qzh": "所有天气都发生在哪一层？",
+     "options": [
+      "troposphere",
+      "stratosphere",
+      "mesosphere",
+      "thermosphere"
+     ],
+     "ozh": {
+      "troposphere": "对流层",
+      "stratosphere": "平流层",
+      "mesosphere": "中间层",
+      "thermosphere": "热层"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The troposphere is the lowest layer, from the ground to about 12 km. Clouds, rain and wind are all here.",
+      "zh": "对流层是最低的一层，从地面到约 12 千米，云、雨、风都在这里。"
+     },
+     "wrong": {
+      "stratosphere": {
+       "en": "The stratosphere is above the weather. It has the ozone layer.",
+       "zh": "平流层在天气上方，有臭氧层。"
+      },
+      "mesosphere": {
+       "en": "The mesosphere is where meteors burn up, far above the weather.",
+       "zh": "中间层是流星燃烧的地方，远在天气上方。"
+      },
+      "thermosphere": {
+       "en": "The thermosphere has auroras, not rain and clouds.",
+       "zh": "热层有极光，没有云和雨。"
+      }
+     },
+     "img": "issie/w10-layers.svg"
+    },
+    {
+     "q": "2 + 3 × 4 = ?",
+     "qzh": "2 + 3 × 4 = ?",
+     "options": [
+      "14",
+      "20",
+      "24",
+      "9"
+     ],
+     "ozh": {
+      "14": "14",
+      "20": "20",
+      "24": "24",
+      "9": "9"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Multiply first: 3 × 4 = 12. Then 2 + 12 = 14.",
+      "zh": "先乘：3 × 4 = 12，再 2 + 12 = 14。"
+     },
+     "wrong": {
+      "20": {
+       "en": "20 comes from adding first. Multiply before adding.",
+       "zh": "20 是先加了。要先乘。"
+      },
+      "24": {
+       "en": "2 × 3 × 4 is not the question.",
+       "zh": "不是 2 × 3 × 4。"
+      },
+      "9": {
+       "en": "9 is just 2 + 3 + 4. The × must be done.",
+       "zh": "9 是全部相加。"
+      }
+     },
+     "img": "issie/m3-order.svg"
+    },
+    {
+     "q": "Which is a COMPLETE sentence with a capital letter and full stop?",
+     "qzh": "哪个是完整的句子？",
+     "options": [
+      "The storm hit the town at night.",
+      "the storm hit the town at night",
+      "Hit the town at night.",
+      "The storm at night"
+     ],
+     "ozh": {
+      "The storm hit the town at night.": "",
+      "the storm hit the town at night": "",
+      "Hit the town at night.": "",
+      "The storm at night": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "It has a subject (the storm), a verb (hit), a capital and a full stop.",
+      "zh": "有主语、动词、大写开头和句号。"
+     },
+     "wrong": {
+      "the storm hit the town at night": {
+       "en": "No capital letter and no full stop.",
+       "zh": "没有大写和句号。"
+      },
+      "Hit the town at night.": {
+       "en": "No subject: WHO hit the town?",
+       "zh": "没有主语。"
+      },
+      "The storm at night": {
+       "en": "No verb and no full stop.",
+       "zh": "没有动词和句号。"
+      }
+     }
+    },
+    {
+     "q": "This is the ___ day of the year!",
+     "qzh": "这是一年中___的一天！",
+     "options": [
+      "hottest",
+      "hotest",
+      "hotter",
+      "most hot"
+     ],
+     "ozh": {
+      "hottest": "",
+      "hotest": "",
+      "hotter": "",
+      "most hot": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hot: short vowel + one consonant, so double the t: hottest.",
+      "zh": "hot 双写 t：hottest。"
+     },
+     "wrong": {
+      "hotest": {
+       "en": "Double the t: hottest.",
+       "zh": "要双写 t。"
+      },
+      "hotter": {
+       "en": "'Of the year' compares many days, so use -est.",
+       "zh": "和很多天比，用 -est。"
+      },
+      "most hot": {
+       "en": "Short words take -est, not most.",
+       "zh": "短词用 -est。"
+      }
+     },
+     "img": "issie/e5-rules.svg"
+    },
+    {
+     "q": "\"6 less than y\" is...",
+     "options": [
+      "6 − y",
+      "6y",
+      "y − 6",
+      "y + 6"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "\"6 less than y\" means start with y and take 6 away: y − 6. The words come in the opposite order to the maths (\"less than\" flips it). Test: 6 less than 10 is 4, and 10 − 6 = 4.",
+      "zh": "“比 y 少 6”是从 y 开始减去 6：y − 6。文字顺序和算式相反（less than 要倒过来）。试试：比 10 少 6 是 4，10 − 6 = 4。"
+     },
+     "wrong": {
+      "6 − y": {
+       "en": "This takes y away from 6, the wrong order. Test with y = 10: 6 − 10 is not 4.",
+       "zh": "这是从 6 里减 y，顺序反了。用 y = 10 试：6 − 10 不是 4。"
+      },
+      "6y": {
+       "en": "6y means 6 TIMES y. \"Less than\" means subtract.",
+       "zh": "6y 是 6 乘以 y。less than 是减。"
+      },
+      "y + 6": {
+       "en": "y + 6 is 6 MORE than y.",
+       "zh": "y + 6 是比 y 多 6。"
+      }
+     },
+     "qzh": "“比 y 少 6”是……",
+     "img": "issie/m3-word-expr.svg"
+    },
+    {
+     "q": "x: 1, 2, 3, 4 and y: 3, 6, 9, 12. The equation is...",
+     "qzh": "x：1, 2, 3, 4；y：3, 6, 9, 12，方程是……",
+     "options": [
+      "y = 3x",
+      "y = x + 2",
+      "y = x + 3",
+      "y = 2x"
+     ],
+     "ozh": {
+      "y = 3x": "y = 3x",
+      "y = x + 2": "y = x + 2",
+      "y = x + 3": "y = x + 3",
+      "y = 2x": "y = 2x"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Each y is 3 times x: 3 × 4 = 12. So y = 3x.",
+      "zh": "每个 y 都是 x 的 3 倍。"
+     },
+     "wrong": {
+      "y = x + 2": {
+       "en": "Works for x = 1 only (3), not x = 2 (6).",
+       "zh": "只对 x = 1 成立。"
+      },
+      "y = x + 3": {
+       "en": "1 + 3 = 4, not 3.",
+       "zh": "1 + 3 = 4，不是 3。"
+      },
+      "y = 2x": {
+       "en": "2 × 1 = 2, not 3.",
+       "zh": "2 × 1 = 2，不是 3。"
+      }
+     },
+     "img": "issie/m6-table.svg"
+    },
+    {
+     "q": "3a + 4 + a = ?",
+     "options": [
+      "4a + 4",
+      "8a",
+      "3a + 5",
+      "7a"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Only LIKE TERMS combine (same letter). 3a and a are like terms: a means 1a, so 3a + 1a = 4a. The 4 has no letter, so it stays on its own: 4a + 4.",
+      "zh": "只有同类项（字母一样）才能合并。3a 和 a 是同类项：a 就是 1a，所以 3a + 1a = 4a。4 没有字母，单独留着：4a + 4。"
+     },
+     "wrong": {
+      "8a": {
+       "en": "8a adds 3 + 4 + 1. But 4 has no letter, so it cannot join the a terms.",
+       "zh": "8a 是 3 + 4 + 1。但 4 没有字母，不能和 a 项合并。"
+      },
+      "3a + 5": {
+       "en": "This adds 4 + a as if a were 1. But a is a letter (an unknown number), so it combines with 3a, not with 4.",
+       "zh": "这把 a 当成 1 加到 4 上。但 a 是字母（未知数），要和 3a 合并，不是和 4。"
+      },
+      "7a": {
+       "en": "7a joins the plain number 4 to the a terms. 4 has no a, so it stays separate.",
+       "zh": "7a 把普通的数 4 合并进了 a 项。4 没有 a，要分开。"
+      }
+     },
+     "qzh": "3a + 4 + a 等于多少？",
+     "img": "issie/m3-like-terms.svg"
+    },
+    {
+     "q": "In a three-act story, how the character has changed is shown in...",
+     "options": [
+      "Act 1",
+      "Act 3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Act 3 is the RESOLUTION: the problem is solved, and we see what the character learned or how they changed because of everything in Act 2.",
+      "zh": "第三幕是结局：问题解决了，我们看到人物经历了第二幕之后学到了什么、有了什么变化。"
+     },
+     "wrong": {
+      "Act 1": {
+       "en": "Act 1 shows the character BEFORE the problem. They cannot have changed yet.",
+       "zh": "第一幕展示的是问题发生之前的人物，那时还不可能有变化。"
+      }
+     },
+     "qzh": "在三幕故事里，人物的变化在哪一幕表现出来？",
+     "ozh": {
+      "Act 1": "第一幕",
+      "Act 3": "第三幕"
+     },
+     "img": "issie/e7-acts.svg"
+    }
+   ],
+   "canNow": {
+    "en": "I warmed up my brain for the test.",
+    "zh": "我为考试热好身了。"
+   }
+  },
+  {
+   "id": "warm9",
+   "type": "hwquiz",
+   "icon": "🌅",
+   "title": {
+    "en": "Test-Day Warm-Up: Wednesday 9 Dec",
+    "zh": "考试日热身：12月9日 星期三"
+   },
+   "subtitle": {
+    "en": "20 questions, no timer",
+    "zh": "20 道题，不计时"
+   },
+   "intro": {
+    "en": "A short mixed warm-up before the test. Try as many times as you like, then look at every answer in Homework Review.",
+    "zh": "考前的混合小热身。可以做很多次，然后在作业讲评里看每道题。"
+   },
+   "questions": [
+    {
+     "q": "A hurricane forms over...",
+     "qzh": "飓风在哪里形成？",
+     "options": [
+      "warm ocean water",
+      "cold land",
+      "deserts",
+      "snowy mountains"
+     ],
+     "ozh": {
+      "warm ocean water": "温暖的海面",
+      "cold land": "寒冷的陆地",
+      "deserts": "沙漠",
+      "snowy mountains": "雪山"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hurricanes need warm, wet air rising from warm tropical oceans.",
+      "zh": "飓风需要温暖热带海洋上升的暖湿空气。"
+     },
+     "wrong": {
+      "cold land": {
+       "en": "Cold land gives no warm wet air, so no hurricane.",
+       "zh": "寒冷陆地没有暖湿空气。"
+      },
+      "deserts": {
+       "en": "Deserts are too dry.",
+       "zh": "沙漠太干。"
+      },
+      "snowy mountains": {
+       "en": "Mountains are too cold and dry.",
+       "zh": "雪山太冷太干。"
+      }
+     },
+     "img": "issie/w14-hurricane.svg"
+    },
+    {
+     "q": "In 7y + 2, the coefficient is...",
+     "qzh": "7y + 2 的系数是……",
+     "options": [
+      "7",
+      "2",
+      "y",
+      "9"
+     ],
+     "ozh": {
+      "7": "7",
+      "2": "2",
+      "y": "y",
+      "9": "9"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The coefficient is the number in front of the variable: 7.",
+      "zh": "系数是变量前面的数：7。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 is the constant, a number on its own.",
+       "zh": "2 是常数。"
+      },
+      "y": {
+       "en": "y is the variable.",
+       "zh": "y 是变量。"
+      },
+      "9": {
+       "en": "Do not add 7 and 2. They are different terms.",
+       "zh": "7 和 2 不能相加。"
+      }
+     },
+     "img": "issie/m3-words.svg"
+    },
+    {
+     "q": "3³ = ?",
+     "qzh": "3³ = ?",
+     "options": [
+      "27",
+      "9",
+      "6",
+      "33"
+     ],
+     "ozh": {
+      "27": "27",
+      "9": "9",
+      "6": "6",
+      "33": "33"
+     },
+     "answer": 0,
+     "why": {
+      "en": "3³ = 3 × 3 × 3 = 9 × 3 = 27.",
+      "zh": "3³ = 3 × 3 × 3 = 27。"
+     },
+     "wrong": {
+      "9": {
+       "en": "9 is 3², only two 3s.",
+       "zh": "9 是 3²，只乘了两个 3。"
+      },
+      "6": {
+       "en": "6 is 3 × 2. The exponent is NOT a multiplier.",
+       "zh": "6 是 3 × 2，指数不是乘数。"
+      },
+      "33": {
+       "en": "The 3 is not written next to the 3. It means multiply 3 times.",
+       "zh": "不是把 3 写在旁边。"
+      }
+     },
+     "img": "issie/m3-exponent.svg"
+    },
+    {
+     "q": "Mount Everest is the ___ mountain in the world.",
+     "options": [
+      "higher",
+      "highest",
+      "most highest",
+      "more high"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Comparing one mountain with ALL the mountains in the world (3 or more) needs the SUPERLATIVE. \"High\" is short, so add -est: the highest.",
+      "zh": "把一座山和世界上所有山（三个以上）比较，要用最高级。high 是短词，加 -est：the highest。"
+     },
+     "wrong": {
+      "higher": {
+       "en": "\"Higher\" is the comparative, for comparing TWO things with than.",
+       "zh": "higher 是比较级，用于两个东西、配 than。"
+      },
+      "most highest": {
+       "en": "Double comparison: most and -est both mean \"the most\". Use only one.",
+       "zh": "双重比较：most 和 -est 都是“最”，只能用一个。"
+      },
+      "more high": {
+       "en": "Short words take -er/-est, not more. And \"in the world\" needs the superlative.",
+       "zh": "短词加 -er/-est，不用 more。而且 in the world 要用最高级。"
+      }
+     },
+     "qzh": "珠穆朗玛峰是世界上 ___ 的山。（选正确的比较形式）",
+     "ozh": {
+      "higher": "",
+      "highest": "",
+      "most highest": "",
+      "more high": ""
+     },
+     "img": "issie/e5-tall.svg"
+    },
+    {
+     "q": "Fix it: \"We never go nowhere.\"",
+     "options": [
+      "We never go anywhere.",
+      "We never go nowhere fun.",
+      "We always go nowhere.",
+      "We don't never go anywhere."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "\"Never\" is negative, so the second word must be positive: nowhere → anywhere. One negative per sentence.",
+      "zh": "never 是否定，所以第二个词要用肯定的：nowhere → anywhere。一句话只有一个否定。"
+     },
+     "wrong": {
+      "We never go nowhere fun.": {
+       "en": "This still has never AND nowhere: still a double negative.",
+       "zh": "这里还是有 never 和 nowhere，仍然是双重否定。"
+      },
+      "We always go nowhere.": {
+       "en": "This changes the meaning, and \"always go nowhere\" does not make sense.",
+       "zh": "这改变了意思，而且 always go nowhere 说不通。"
+      },
+      "We don't never go anywhere.": {
+       "en": "Don't and never are both negative: a new double negative.",
+       "zh": "don't 和 never 都是否定，又成了双重否定。"
+      }
+     },
+     "qzh": "改正：“We never go nowhere.”",
+     "ozh": {
+      "We never go anywhere.": "",
+      "We never go nowhere fun.": "",
+      "We always go nowhere.": "",
+      "We don't never go anywhere.": ""
+     },
+     "img": "issie/e6-cancel.svg"
+    },
+    {
+     "q": "The CLIMAX of a story is...",
+     "qzh": "故事的高潮是……",
+     "options": [
+      "the most exciting moment",
+      "the first sentence",
+      "the title",
+      "the characters' names"
+     ],
+     "ozh": {
+      "the most exciting moment": "最紧张的时刻",
+      "the first sentence": "第一句话",
+      "the title": "标题",
+      "the characters' names": "人物的名字"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The climax is the most exciting point, at the top of the story mountain.",
+      "zh": "高潮是最紧张的时刻，在故事山的顶端。"
+     },
+     "wrong": {
+      "the first sentence": {
+       "en": "That is the start of Act 1.",
+       "zh": "那是第一幕的开头。"
+      },
+      "the title": {
+       "en": "The title is the name of the story.",
+       "zh": "标题是故事名。"
+      },
+      "the characters' names": {
+       "en": "Names are part of the setup.",
+       "zh": "名字属于开头部分。"
+      }
+     },
+     "img": "issie/e7-example.svg"
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪句正确？",
+     "options": [
+      "We don't have any milk.",
+      "We don't have no milk.",
+      "We haven't got no milk.",
+      "We don't have none milk."
+     ],
+     "ozh": {
+      "We don't have any milk.": "",
+      "We don't have no milk.": "",
+      "We haven't got no milk.": "",
+      "We don't have none milk.": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "One negative (don't) plus any. That is correct.",
+      "zh": "一个否定 don't + any，正确。"
+     },
+     "wrong": {
+      "We don't have no milk.": {
+       "en": "don't + no = double negative.",
+       "zh": "双重否定。"
+      },
+      "We haven't got no milk.": {
+       "en": "haven't + no = double negative.",
+       "zh": "双重否定。"
+      },
+      "We don't have none milk.": {
+       "en": "don't + none = double negative.",
+       "zh": "双重否定。"
+      }
+     },
+     "img": "issie/e6-cancel.svg"
+    },
+    {
+     "q": "___ went to the beach on Sunday.",
+     "qzh": "___周日去了海边。",
+     "options": [
+      "They",
+      "Them",
+      "Their",
+      "Theirs"
+     ],
+     "ozh": {
+      "They": "",
+      "Them": "",
+      "Their": "",
+      "Theirs": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "The subject DOES the action, so use a subject pronoun: They went.",
+      "zh": "主语做动作，用主格 They。"
+     },
+     "wrong": {
+      "Them": {
+       "en": "Them is an object pronoun. 'Them went' is wrong.",
+       "zh": "Them 是宾格。"
+      },
+      "Their": {
+       "en": "Their means belongs to them.",
+       "zh": "Their 是 \"他们的\"。"
+      },
+      "Theirs": {
+       "en": "Theirs means belonging to them, not doing.",
+       "zh": "Theirs 是 \"他们的东西\"。"
+      }
+     },
+     "img": "issie/e4-subject.svg"
+    },
+    {
+     "q": "A sea breeze happens in the day because...",
+     "qzh": "白天为什么有海风？",
+     "options": [
+      "land heats up faster than the sea",
+      "the sea heats up faster than land",
+      "the Moon pulls the air",
+      "it is always windy at the beach"
+     ],
+     "ozh": {
+      "land heats up faster than the sea": "陆地比海水热得快",
+      "the sea heats up faster than land": "海水比陆地热得快",
+      "the Moon pulls the air": "月亮拉动空气",
+      "it is always windy at the beach": "海边总是有风"
+     },
+     "answer": 0,
+     "why": {
+      "en": "In the day land gets hot quickly, warm air over land rises, and cool sea air moves in.",
+      "zh": "白天陆地热得快，陆地上暖空气上升，海上凉空气吹进来。"
+     },
+     "wrong": {
+      "the sea heats up faster than land": {
+       "en": "It is the opposite: water heats up slowly.",
+       "zh": "相反：水热得慢。"
+      },
+      "the Moon pulls the air": {
+       "en": "The Moon moves tides, not sea breezes.",
+       "zh": "月亮影响潮汐，不是海风。"
+      },
+      "it is always windy at the beach": {
+       "en": "The reason is uneven heating of land and sea.",
+       "zh": "原因是海陆受热不均。"
+      }
+     },
+     "img": "issie/w13-breeze.svg"
+    },
+    {
+     "q": "The layer with the ozone layer is the...",
+     "options": [
+      "troposphere",
+      "mesosphere",
+      "exosphere",
+      "stratosphere"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The ozone layer is inside the STRATOSPHERE, the second layer (about 12 to 50 km up). Ozone there soaks up harmful UV rays from the Sun.",
+      "zh": "臭氧层在平流层里，是第二层（大约 12 到 50 公里高）。那里的臭氧吸收太阳的有害紫外线。"
+     },
+     "wrong": {
+      "troposphere": {
+       "en": "The troposphere is the lowest layer, where weather happens. Ozone is above it.",
+       "zh": "对流层是最低的一层，天气在那里发生。臭氧在它上面。"
+      },
+      "mesosphere": {
+       "en": "The mesosphere is the third layer, where meteors burn up.",
+       "zh": "中间层是第三层，流星在那里烧掉。"
+      },
+      "exosphere": {
+       "en": "The exosphere is the outermost edge, where satellites are.",
+       "zh": "外逸层是最外边，卫星在那里。"
+      }
+     },
+     "qzh": "有臭氧层的那一层是……",
+     "ozh": {
+      "troposphere": "对流层",
+      "mesosphere": "中间层",
+      "exosphere": "外逸层",
+      "stratosphere": "平流层"
+     },
+     "img": "issie/w10-ozone.svg"
+    },
+    {
+     "q": "Hours worked and money earned. The INDEPENDENT variable is...",
+     "qzh": "工作小时和赚的钱，自变量是……",
+     "options": [
+      "hours worked",
+      "money earned",
+      "both",
+      "neither"
+     ],
+     "ozh": {
+      "hours worked": "工作小时",
+      "money earned": "赚的钱",
+      "both": "两个都是",
+      "neither": "都不是"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hours change on their own. Money DEPENDS on hours.",
+      "zh": "小时自己变化，钱取决于小时。"
+     },
+     "wrong": {
+      "money earned": {
+       "en": "Money depends on hours, so it is the dependent variable.",
+       "zh": "钱是因变量。"
+      },
+      "both": {
+       "en": "Only one is independent.",
+       "zh": "只有一个是自变量。"
+      },
+      "neither": {
+       "en": "Hours worked is the independent one.",
+       "zh": "工作小时是自变量。"
+      }
+     },
+     "img": "issie/m6-machine.svg"
+    },
+    {
+     "q": "5b + 2 + 3b = ?",
+     "qzh": "5b + 2 + 3b = ?",
+     "options": [
+      "8b + 2",
+      "10b",
+      "8b + 5",
+      "5b + 5"
+     ],
+     "ozh": {
+      "8b + 2": "8b + 2",
+      "10b": "10b",
+      "8b + 5": "8b + 5",
+      "5b + 5": "5b + 5"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Like terms: 5b + 3b = 8b. The 2 stays: 8b + 2.",
+      "zh": "同类项 5b + 3b = 8b，2 不变。"
+     },
+     "wrong": {
+      "10b": {
+       "en": "2 is not a b-term, so it cannot join.",
+       "zh": "2 不是 b 项。"
+      },
+      "8b + 5": {
+       "en": "The 3 belongs to 3b, not to the 2.",
+       "zh": "3 属于 3b。"
+      },
+      "5b + 5": {
+       "en": "5b and 3b must be combined.",
+       "zh": "5b 和 3b 要合并。"
+      }
+     },
+     "img": "issie/m3-like-terms.svg"
+    },
+    {
+     "q": "In Act 1 of a story we...",
+     "qzh": "故事第一幕我们……",
+     "options": [
+      "meet the character and the setting, and the problem starts",
+      "see the problem solved",
+      "reach the climax",
+      "read the ending"
+     ],
+     "ozh": {
+      "meet the character and the setting, and the problem starts": "认识人物和地点，问题开始",
+      "see the problem solved": "看到问题解决",
+      "reach the climax": "到达高潮",
+      "read the ending": "读结尾"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Act 1 is the setup: who, where, and what starts the problem.",
+      "zh": "第一幕是开头：谁、在哪、问题开始。"
+     },
+     "wrong": {
+      "see the problem solved": {
+       "en": "The problem is solved in Act 3.",
+       "zh": "问题在第三幕解决。"
+      },
+      "reach the climax": {
+       "en": "The climax is at the end of Act 2.",
+       "zh": "高潮在第二幕末尾。"
+      },
+      "read the ending": {
+       "en": "The ending is Act 3.",
+       "zh": "结尾是第三幕。"
+      }
+     },
+     "img": "issie/e7-acts.svg"
+    },
+    {
+     "q": "'At most 10' is written...",
+     "qzh": "\"最多 10\" 怎么写？",
+     "options": [
+      "x ≤ 10",
+      "x ≥ 10",
+      "x < 10",
+      "x > 10"
+     ],
+     "ozh": {
+      "x ≤ 10": "x ≤ 10",
+      "x ≥ 10": "x ≥ 10",
+      "x < 10": "x < 10",
+      "x > 10": "x > 10"
+     },
+     "answer": 0,
+     "why": {
+      "en": "At most 10 means 10 or less: x ≤ 10.",
+      "zh": "最多 10 = 10 或更少：x ≤ 10。"
+     },
+     "wrong": {
+      "x ≥ 10": {
+       "en": "x ≥ 10 means 10 or MORE (at least).",
+       "zh": "x ≥ 10 是至少 10。"
+      },
+      "x < 10": {
+       "en": "x < 10 leaves out 10 itself, but 10 is allowed.",
+       "zh": "x < 10 不包括 10。"
+      },
+      "x > 10": {
+       "en": "x > 10 means more than 10.",
+       "zh": "x > 10 是大于 10。"
+      }
+     },
+     "img": "issie/m5-signs.svg"
+    },
+    {
+     "q": "The Sun warms Earth across empty space. This is...",
+     "qzh": "太阳隔着太空温暖地球，这是……",
+     "options": [
+      "radiation",
+      "conduction",
+      "convection",
+      "condensation"
+     ],
+     "ozh": {
+      "radiation": "辐射",
+      "conduction": "传导",
+      "convection": "对流",
+      "condensation": "凝结"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Radiation can travel through empty space as rays. Nothing needs to touch.",
+      "zh": "辐射能以射线穿过太空，不需要接触。"
+     },
+     "wrong": {
+      "conduction": {
+       "en": "Conduction needs touching. Space is empty.",
+       "zh": "传导需要接触，太空是空的。"
+      },
+      "convection": {
+       "en": "Convection needs a moving liquid or gas. Space has none.",
+       "zh": "对流需要流动的液体或气体，太空没有。"
+      },
+      "condensation": {
+       "en": "Condensation is gas turning to liquid.",
+       "zh": "凝结是气体变液体。"
+      }
+     },
+     "img": "issie/w12-radiation.svg"
+    },
+    {
+     "q": "Weather is today. Climate is...",
+     "options": [
+      "the usual weather over many years",
+      "next week's weather"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Climate = many years.",
+      "zh": "气候 = 很多年。"
+     },
+     "wrong": {
+      "next week's weather": {
+       "en": "Next week's weather is still weather, just a forecast. Climate is the pattern over 30 years or more.",
+       "zh": "下周的天气还是天气，只是预报。气候是 30 年以上的规律。"
+      }
+     },
+     "qzh": "天气是今天的。气候是……",
+     "ozh": {
+      "the usual weather over many years": "很多年通常的天气",
+      "next week's weather": "下周的天气"
+     },
+     "img": "issie/w1-weather-climate.svg"
+    },
+    {
+     "q": "Mom made lunch for Emma and ___.",
+     "qzh": "妈妈给 Emma 和___做了午饭。",
+     "options": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+     ],
+     "ozh": {
+      "me": "",
+      "I": "",
+      "myself": "",
+      "mine": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Cover 'Emma and': Mom made lunch for me. After 'for' use the object pronoun me.",
+      "zh": "遮住 Emma and：for me。for 后面用宾格 me。"
+     },
+     "wrong": {
+      "I": {
+       "en": "'Mom made lunch for I' sounds wrong. I is a subject pronoun.",
+       "zh": "for I 不对，I 是主格。"
+      },
+      "myself": {
+       "en": "Use myself only when I do the action to me.",
+       "zh": "myself 只用于自己对自己。"
+      },
+      "mine": {
+       "en": "Mine means belongs to me.",
+       "zh": "mine 是 \"我的\"。"
+      }
+     },
+     "img": "issie/e4-cover.svg"
+    },
+    {
+     "q": "Today is ___ than yesterday.",
+     "options": [
+      "hotter",
+      "hottest",
+      "more hotter",
+      "more hot"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Two days are compared with \"than\", so use the COMPARATIVE (-er). \"Hot\" has one vowel then one consonant, so double the t: hot → hotter.",
+      "zh": "比较两天，有 than，用比较级（-er）。hot 是一个元音加一个辅音，所以双写 t：hot → hotter。"
+     },
+     "wrong": {
+      "hottest": {
+       "en": "\"Hottest\" is the superlative, for 3 or more, and is not used with than.",
+       "zh": "hottest 是最高级，用于三个以上，不和 than 一起用。"
+      },
+      "more hotter": {
+       "en": "Double comparison: more and -er both mean more. Just hotter.",
+       "zh": "双重比较：more 和 -er 都是“更”。只要 hotter。"
+      },
+      "more hot": {
+       "en": "Short one-syllable words take -er, not more.",
+       "zh": "一个音节的短词加 -er，不用 more。"
+      }
+     },
+     "qzh": "今天比昨天 ___。（选正确的比较形式）",
+     "ozh": {
+      "hotter": "",
+      "hottest": "",
+      "more hotter": "",
+      "more hot": ""
+     },
+     "img": "issie/e5-rules.svg"
+    },
+    {
+     "q": "x − 18 = 7. x = ?",
+     "qzh": "x − 18 = 7，x = ?",
+     "options": [
+      "25",
+      "11",
+      "−11",
+      "126"
+     ],
+     "ozh": {
+      "25": "25",
+      "11": "11",
+      "−11": "−11",
+      "126": "126"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Add 18 to both sides: x = 7 + 18 = 25. Check: 25 − 18 = 7.",
+      "zh": "两边加 18：x = 25。"
+     },
+     "wrong": {
+      "11": {
+       "en": "11 is 18 − 7. Undo − 18 by ADDING 18.",
+       "zh": "要加 18。"
+      },
+      "−11": {
+       "en": "Check: −11 − 18 is not 7.",
+       "zh": "代回去不对。"
+      },
+      "126": {
+       "en": "Do not multiply. Add 18.",
+       "zh": "不要乘。"
+      }
+     },
+     "img": "issie/m4-undo-minus.svg"
+    },
+    {
+     "q": "Which sentence is correct?",
+     "options": [
+      "This is the baddest film I have seen.",
+      "This is the most worst film I have seen.",
+      "This is the worse film I have seen.",
+      "This is the worst film I have seen."
+     ],
+     "answer": 3,
+     "why": {
+      "en": "\"Bad\" is irregular: bad → worse (two) → worst (three or more). \"The ___ film I have seen\" compares it with ALL the films, so the superlative: the worst.",
+      "zh": "bad 是不规则的：bad → worse（两个）→ worst（三个以上）。“我看过的最……的电影”是和所有电影比，所以用最高级：the worst。"
+     },
+     "wrong": {
+      "This is the baddest film I have seen.": {
+       "en": "Bad is irregular, so we never add -est. Its superlative is worst.",
+       "zh": "bad 是不规则的，不能加 -est，最高级是 worst。"
+      },
+      "This is the most worst film I have seen.": {
+       "en": "Double comparison: worst already means \"most bad\", so \"most\" is extra.",
+       "zh": "双重比较：worst 已经是“最差”，most 是多余的。"
+      },
+      "This is the worse film I have seen.": {
+       "en": "\"Worse\" is the comparative, for TWO films. Comparing with every film you have seen needs worst.",
+       "zh": "worse 是比较级，用于两部电影。和你看过的所有电影比要用 worst。"
+      }
+     },
+     "qzh": "哪一句是正确的？",
+     "ozh": {
+      "This is the baddest film I have seen.": "",
+      "This is the most worst film I have seen.": "",
+      "This is the worse film I have seen.": "",
+      "This is the worst film I have seen.": ""
+     },
+     "img": "issie/e6-cancel.svg"
+    }
+   ],
+   "canNow": {
+    "en": "I warmed up my brain for the test.",
+    "zh": "我为考试热好身了。"
+   }
+  },
+  {
+   "id": "warm10",
+   "type": "hwquiz",
+   "icon": "🌅",
+   "title": {
+    "en": "Test-Day Warm-Up: Thursday 10 Dec",
+    "zh": "考试日热身：12月10日 星期四"
+   },
+   "subtitle": {
+    "en": "20 questions, no timer",
+    "zh": "20 道题，不计时"
+   },
+   "intro": {
+    "en": "A short mixed warm-up before the test. Try as many times as you like, then look at every answer in Homework Review.",
+    "zh": "考前的混合小热身。可以做很多次，然后在作业讲评里看每道题。"
+   },
+   "questions": [
+    {
+     "q": "In the Northern Hemisphere, the Coriolis effect makes winds curve to the...",
+     "qzh": "在北半球，科里奥利效应让风向哪边弯？",
+     "options": [
+      "right",
+      "left",
+      "up",
+      "they go straight"
+     ],
+     "ozh": {
+      "right": "右",
+      "left": "左",
+      "up": "上",
+      "they go straight": "直走"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Earth spins, so winds curve. North of the equator they curve to the RIGHT.",
+      "zh": "地球自转，风会弯，北半球向右弯。"
+     },
+     "wrong": {
+      "left": {
+       "en": "Left is for the Southern Hemisphere.",
+       "zh": "向左是南半球。"
+      },
+      "up": {
+       "en": "Winds curve sideways, not up.",
+       "zh": "风是左右弯，不是向上。"
+      },
+      "they go straight": {
+       "en": "Because Earth spins, winds do not go straight.",
+       "zh": "因为地球自转，风不会直走。"
+      }
+     },
+     "img": "issie/w13-coriolis.svg"
+    },
+    {
+     "q": "Fix it: \"I can't find nobody.\"",
+     "qzh": "改正：\"I can't find nobody.\"",
+     "options": [
+      "I can't find anybody.",
+      "I can find nobody not.",
+      "I can't find nobody never.",
+      "I not find nobody."
+     ],
+     "ozh": {
+      "I can't find anybody.": "",
+      "I can find nobody not.": "",
+      "I can't find nobody never.": "",
+      "I not find nobody.": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Only ONE negative. can't is negative, so change nobody to anybody.",
+      "zh": "只能有一个否定。can't 已是否定，nobody 改 anybody。"
+     },
+     "wrong": {
+      "I can find nobody not.": {
+       "en": "This still has two negatives.",
+       "zh": "还是两个否定。"
+      },
+      "I can't find nobody never.": {
+       "en": "Three negatives now!",
+       "zh": "变成三个否定了！"
+      },
+      "I not find nobody.": {
+       "en": "Two negatives and wrong grammar.",
+       "zh": "两个否定，语法也错。"
+      }
+     },
+     "img": "issie/e6-cancel.svg"
+    },
+    {
+     "q": "y = x + 3. If x = 7, y = ?",
+     "options": [
+      "21",
+      "10",
+      "4",
+      "73"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Replace x with 7 and follow the rule: y = 7 + 3 = 10.",
+      "zh": "把 x 换成 7，按规律算：y = 7 + 3 = 10。"
+     },
+     "wrong": {
+      "21": {
+       "en": "21 is 7 × 3. The rule says ADD 3.",
+       "zh": "21 是 7 × 3。规律是加 3。"
+      },
+      "4": {
+       "en": "4 is 7 − 3. The rule says add 3.",
+       "zh": "4 是 7 − 3。规律是加 3。"
+      },
+      "73": {
+       "en": "73 writes the digits side by side. The + means add: 7 + 3.",
+       "zh": "73 是把数字并排写。+ 表示加：7 + 3。"
+      }
+     },
+     "qzh": "y = x + 3。如果 x = 7，y 等于多少？",
+     "img": "issie/m6-table.svg"
+    },
+    {
+     "q": "The point (4, 0) is...",
+     "options": [
+      "on the y-axis",
+      "on the x-axis"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "In (4, 0), y = 0, so you go 4 across and 0 up. You stay on the across line, which is the x-axis.",
+      "zh": "(4, 0) 里 y = 0，所以往右 4、往上 0。你停在横线上，就是 x 轴。"
+     },
+     "wrong": {
+      "on the y-axis": {
+       "en": "Points on the y-axis have x = 0, like (0, 4). This point has x = 4, so it moved across.",
+       "zh": "y 轴上的点 x = 0，比如 (0, 4)。这个点 x = 4，已经往右走了。"
+      }
+     },
+     "qzh": "点 (4, 0) 在……",
+     "ozh": {
+      "on the y-axis": "y 轴上",
+      "on the x-axis": "x 轴上"
+     },
+     "img": "issie/w15-grid.svg"
+    },
+    {
+     "q": "A hurricane and a tornado both...",
+     "options": [
+      "form over warm oceans",
+      "last for weeks",
+      "spin around low air pressure",
+      "are hundreds of km wide"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Both spin around a low-pressure centre. Only hurricanes form over oceans and last long.",
+      "zh": "两者都围着低气压中心旋转。只有飓风在海上形成、持续很久。"
+     },
+     "wrong": {
+      "form over warm oceans": {
+       "en": "Only hurricanes form over warm oceans. Tornadoes form over LAND.",
+       "zh": "只有飓风在温暖的海上形成。龙卷风在陆地上形成。"
+      },
+      "last for weeks": {
+       "en": "Hurricanes can last weeks, but tornadoes last only minutes.",
+       "zh": "飓风能持续几周，但龙卷风只有几分钟。"
+      },
+      "are hundreds of km wide": {
+       "en": "Hurricanes are hundreds of km wide, but tornadoes are usually less than 1 km.",
+       "zh": "飓风有几百公里宽，但龙卷风通常不到 1 公里。"
+      }
+     },
+     "qzh": "飓风和龙卷风都……",
+     "ozh": {
+      "form over warm oceans": "在温暖的海上形成",
+      "last for weeks": "持续几个星期",
+      "spin around low air pressure": "绕着低气压旋转",
+      "are hundreds of km wide": "有几百公里宽"
+     },
+     "img": "issie/w14-compare.svg"
+    },
+    {
+     "q": "Which tool measures wind speed?",
+     "options": [
+      "barometer",
+      "anemometer",
+      "thermometer",
+      "hygrometer"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "\"Anemo\" means wind. The anemometer's cups catch the wind and spin: faster spinning means faster wind.",
+      "zh": "anemo 是“风”。风速计的杯子被风吹得转起来：转得越快，风越大。"
+     },
+     "wrong": {
+      "barometer": {
+       "en": "A barometer (baro = pressure) measures AIR PRESSURE.",
+       "zh": "气压计（baro = 压力）测量气压。"
+      },
+      "thermometer": {
+       "en": "A thermometer (thermo = heat) measures TEMPERATURE.",
+       "zh": "温度计（thermo = 热）测量温度。"
+      },
+      "hygrometer": {
+       "en": "A hygrometer (hygro = wet) measures HUMIDITY.",
+       "zh": "湿度计（hygro = 湿）测量湿度。"
+      }
+     },
+     "qzh": "哪个工具测量风速？",
+     "ozh": {
+      "barometer": "气压计",
+      "anemometer": "风速计",
+      "thermometer": "温度计",
+      "hygrometer": "湿度计"
+     },
+     "img": "issie/w11-anemometer.svg"
+    },
+    {
+     "q": "A metal spoon in hot soup gets hot. This is...",
+     "qzh": "金属勺在热汤里变烫，这是……",
+     "options": [
+      "conduction",
+      "convection",
+      "radiation",
+      "evaporation"
+     ],
+     "ozh": {
+      "conduction": "传导",
+      "convection": "对流",
+      "radiation": "辐射",
+      "evaporation": "蒸发"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Conduction is heat moving by touching: the hot soup touches the spoon.",
+      "zh": "传导是通过接触传热：热汤接触勺子。"
+     },
+     "wrong": {
+      "convection": {
+       "en": "Convection is heat carried by moving liquid or gas in a loop.",
+       "zh": "对流是流动的液体或气体循环带走热量。"
+      },
+      "radiation": {
+       "en": "Radiation is heat as rays, with no touching, like the Sun.",
+       "zh": "辐射是不用接触的热射线，像太阳。"
+      },
+      "evaporation": {
+       "en": "Evaporation is liquid turning to gas, not a way heat moves.",
+       "zh": "蒸发是液体变气体，不是传热方式。"
+      }
+     },
+     "img": "issie/w12-conduction.svg"
+    },
+    {
+     "q": "Which is equivalent to 2(x + 3)?",
+     "qzh": "哪个等于 2(x + 3)？",
+     "options": [
+      "2x + 6",
+      "2x + 3",
+      "x + 6",
+      "2x + 5"
+     ],
+     "ozh": {
+      "2x + 6": "2x + 6",
+      "2x + 3": "2x + 3",
+      "x + 6": "x + 6",
+      "2x + 5": "2x + 5"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Multiply 2 by EVERY term: 2 × x = 2x, 2 × 3 = 6.",
+      "zh": "2 要乘括号里每一项：2x + 6。"
+     },
+     "wrong": {
+      "2x + 3": {
+       "en": "The 3 must be multiplied by 2 too.",
+       "zh": "3 也要乘 2。"
+      },
+      "x + 6": {
+       "en": "The x must be multiplied by 2 too.",
+       "zh": "x 也要乘 2。"
+      },
+      "2x + 5": {
+       "en": "2 × 3 = 6, not 5.",
+       "zh": "2 × 3 = 6。"
+      }
+     },
+     "img": "issie/m3-distribute.svg"
+    },
+    {
+     "q": "Which word is a negative word?",
+     "qzh": "哪个是否定词？",
+     "options": [
+      "hardly",
+      "happy",
+      "always",
+      "every"
+     ],
+     "ozh": {
+      "hardly": "",
+      "happy": "",
+      "always": "",
+      "every": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hardly, barely and scarcely are negative words too.",
+      "zh": "hardly、barely、scarcely 也是否定词。"
+     },
+     "wrong": {
+      "happy": {
+       "en": "Happy is a feeling word, not negative.",
+       "zh": "happy 不是否定词。"
+      },
+      "always": {
+       "en": "Always means every time.",
+       "zh": "always 是总是。"
+      },
+      "every": {
+       "en": "Every means all.",
+       "zh": "every 是每个。"
+      }
+     },
+     "img": "issie/e6-words.svg"
+    },
+    {
+     "q": "Graph x ≥ 4: the circle on 4 is...",
+     "qzh": "画 x ≥ 4：4 上的圆是……",
+     "options": [
+      "closed, arrow right",
+      "open, arrow right",
+      "closed, arrow left",
+      "open, arrow left"
+     ],
+     "ozh": {
+      "closed, arrow right": "实心，向右",
+      "open, arrow right": "空心，向右",
+      "closed, arrow left": "实心，向左",
+      "open, arrow left": "空心，向左"
+     },
+     "answer": 0,
+     "why": {
+      "en": "≥ includes 4, so a closed circle. Bigger numbers, so arrow right.",
+      "zh": "≥ 包括 4，用实心圆；更大的数，箭头向右。"
+     },
+     "wrong": {
+      "open, arrow right": {
+       "en": "Open is for > or <, when 4 is NOT included.",
+       "zh": "空心用于 > 或 <。"
+      },
+      "closed, arrow left": {
+       "en": "Left is for smaller numbers (≤).",
+       "zh": "向左是更小的数。"
+      },
+      "open, arrow left": {
+       "en": "Both are wrong: 4 is included and the arrow goes right.",
+       "zh": "两个都错。"
+      }
+     },
+     "img": "issie/m5-solutions.svg"
+    },
+    {
+     "q": "n − 15 = 30. n = ?",
+     "options": [
+      "15",
+      "45",
+      "2",
+      "450"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Undo \"− 15\" with \"+ 15\" on both sides: n = 30 + 15 = 45. Check: 45 − 15 = 30 ✓.",
+      "zh": "用“+ 15”抵消“− 15”，两边都加：n = 30 + 15 = 45。检查：45 − 15 = 30 ✓。"
+     },
+     "wrong": {
+      "15": {
+       "en": "15 is 30 − 15, subtracting again. Check: 15 − 15 = 0.",
+       "zh": "15 是 30 − 15，又减了一次。检查：15 − 15 = 0。"
+      },
+      "2": {
+       "en": "2 is 30 ÷ 15. The equation has subtraction, so undo it with addition. Check: 2 − 15 is below zero.",
+       "zh": "2 是 30 ÷ 15。等式里是减法，要用加法抵消。检查：2 − 15 小于 0。"
+      },
+      "450": {
+       "en": "450 is 30 × 15. Undo subtraction with addition. Check: 450 − 15 = 435.",
+       "zh": "450 是 30 × 15。减法要用加法抵消。检查：450 − 15 = 435。"
+      }
+     },
+     "qzh": "n − 15 = 30。n 等于多少？",
+     "img": "issie/m4-undo-minus.svg"
+    },
+    {
+     "q": "The Arctic Circle is at...",
+     "options": [
+      "23.5° N",
+      "66.5° N",
+      "66.5° S",
+      "0°"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The polar circles are at 66.5°. \"Arctic\" is the NORTH (the Arctic Ocean is at the top of the world), so 66.5° N.",
+      "zh": "极圈在 66.5°。Arctic 是北边（北冰洋在地球顶部），所以是 66.5° N。"
+     },
+     "wrong": {
+      "23.5° N": {
+       "en": "23.5° N is the Tropic of Cancer, much closer to the equator.",
+       "zh": "23.5° N 是北回归线，离赤道近得多。"
+      },
+      "66.5° S": {
+       "en": "66.5° S is the ANTARCTIC Circle, in the south.",
+       "zh": "66.5° S 是南极圈，在南边。"
+      },
+      "0°": {
+       "en": "0° is the equator.",
+       "zh": "0° 是赤道。"
+      }
+     },
+     "qzh": "北极圈在……",
+     "img": "issie/w9-lines.svg"
+    },
+    {
+     "q": "6k = 48. k = ?",
+     "qzh": "6k = 48，k = ?",
+     "options": [
+      "8",
+      "42",
+      "54",
+      "288"
+     ],
+     "ozh": {
+      "8": "8",
+      "42": "42",
+      "54": "54",
+      "288": "288"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Divide both sides by 6: 48 ÷ 6 = 8. Check: 6 × 8 = 48.",
+      "zh": "两边除以 6：k = 8。"
+     },
+     "wrong": {
+      "42": {
+       "en": "Do not subtract 6. 6k means 6 × k, so divide.",
+       "zh": "6k 是乘法，要除。"
+      },
+      "54": {
+       "en": "Adding 6 does not undo × 6.",
+       "zh": "加 6 不能抵消乘 6。"
+      },
+      "288": {
+       "en": "Multiplying again makes it bigger. Divide.",
+       "zh": "要除，不是乘。"
+      }
+     },
+     "img": "issie/m1-balance.svg"
+    },
+    {
+     "q": "good → better → ___",
+     "qzh": "good → better → ___",
+     "options": [
+      "best",
+      "goodest",
+      "most good",
+      "bestest"
+     ],
+     "ozh": {
+      "best": "",
+      "goodest": "",
+      "most good": "",
+      "bestest": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Good is irregular: good, better, best.",
+      "zh": "good 是不规则的：good, better, best。"
+     },
+     "wrong": {
+      "goodest": {
+       "en": "Goodest is not a word.",
+       "zh": "goodest 不是单词。"
+      },
+      "most good": {
+       "en": "Good changes to best.",
+       "zh": "good 变成 best。"
+      },
+      "bestest": {
+       "en": "Best is already the top. No -est.",
+       "zh": "best 已经是最高级。"
+      }
+     },
+     "img": "issie/e5-irregular.svg"
+    },
+    {
+     "q": "Boiling water moving in a pot is...",
+     "options": [
+      "convection",
+      "conduction",
+      "radiation"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Convection is heat carried by a moving liquid or gas. Hot water at the bottom rises, cooler water at the top sinks, and the water goes round in a loop: a convection current.",
+      "zh": "对流是热被流动的液体或气体带走。底部的热水上升，顶部较凉的水下沉，水就绕着圈流动：对流环流。"
+     },
+     "wrong": {
+      "conduction": {
+       "en": "Conduction heats the POT itself (touching the stove). The water moving around in a loop is convection.",
+       "zh": "传导是加热锅本身（锅碰着炉子）。水绕圈流动是对流。"
+      },
+      "radiation": {
+       "en": "Radiation is rays crossing a gap, like sunlight. Here the water itself moves.",
+       "zh": "辐射是隔空的射线，比如阳光。这里是水自己在流动。"
+      }
+     },
+     "qzh": "锅里沸腾的水在流动，这是……",
+     "ozh": {
+      "convection": "对流",
+      "conduction": "传导",
+      "radiation": "辐射"
+     },
+     "img": "issie/w12-convection.svg"
+    },
+    {
+     "q": "The unit for air pressure is...",
+     "options": [
+      "km/h",
+      "°C",
+      "%",
+      "millibars (mb)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Air pressure is measured with a barometer in millibars (mb), also called hectopascals (hPa). Normal sea-level pressure is about 1013 mb.",
+      "zh": "气压用气压计测量，单位是毫巴（mb），也叫百帕（hPa）。海平面正常气压约 1013 毫巴。"
+     },
+     "wrong": {
+      "km/h": {
+       "en": "km/h is for WIND SPEED.",
+       "zh": "km/h 是风速的单位。"
+      },
+      "°C": {
+       "en": "°C is for TEMPERATURE.",
+       "zh": "°C 是温度的单位。"
+      },
+      "%": {
+       "en": "Percent is for HUMIDITY.",
+       "zh": "百分比是湿度的单位。"
+      }
+     },
+     "qzh": "气压的单位是……",
+     "ozh": {
+      "millibars (mb)": "毫巴（mb）"
+     },
+     "img": "issie/w11-pressure.svg"
+    },
+    {
+     "q": "The coach chose Emma and ___.",
+     "options": [
+      "me",
+      "I"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Emma and ___ RECEIVE the action (the coach chose them), so they are the OBJECT. Objects take object pronouns: me. Cover \"Emma and\": The coach chose me.",
+      "zh": "Emma 和空格是接受动作的（教练选了他们），是宾语。宾语用宾格代词：me。遮住 Emma and：The coach chose me。"
+     },
+     "wrong": {
+      "I": {
+       "en": "\"I\" is a SUBJECT pronoun, for the one doing the action. Cover \"Emma and\": \"The coach chose I\" sounds wrong.",
+       "zh": "I 是主格，用于做动作的人。遮住 Emma and：The coach chose I 听起来不对。"
+      }
+     },
+     "qzh": "教练选了 Emma 和 ___。（选 I 或 me）",
+     "img": "issie/e4-object.svg"
+    },
+    {
+     "q": "Graph of x > 1: the circle on 1 is...",
+     "options": [
+      "closed",
+      "open"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "> means \"greater than\" with no equal line, so 1 itself is NOT a solution (1 > 1 is false). A number that is not included gets an OPEN (empty) circle.",
+      "zh": "> 是“大于”，没有等于线，所以 1 本身不是解（1 > 1 不成立）。不包括的数画空心圆。"
+     },
+     "wrong": {
+      "closed": {
+       "en": "A closed circle means 1 IS included, which is ≥. With > the circle stays open.",
+       "zh": "实心圆表示包括 1，那是 ≥。用 > 时画空心圆。"
+      }
+     },
+     "qzh": "x > 1 的图：1 上的圆是……",
+     "ozh": {
+      "closed": "实心的",
+      "open": "空心的"
+     },
+     "img": "issie/m5-solutions.svg"
+    },
+    {
+     "q": "About how much of the air is oxygen?",
+     "qzh": "空气中大约多少是氧气？",
+     "options": [
+      "21%",
+      "78%",
+      "1%",
+      "50%"
+     ],
+     "ozh": {
+      "21%": "21%",
+      "78%": "78%",
+      "1%": "1%",
+      "50%": "50%"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Oxygen is about 21% of the air. Nitrogen is about 78%.",
+      "zh": "氧气约占 21%，氮气约占 78%。"
+     },
+     "wrong": {
+      "78%": {
+       "en": "78% is nitrogen, the most common gas.",
+       "zh": "78% 是氮气，最多的气体。"
+      },
+      "1%": {
+       "en": "About 1% is argon and other gases.",
+       "zh": "约 1% 是氩气等其他气体。"
+      },
+      "50%": {
+       "en": "No gas is half the air. Nitrogen 78%, oxygen 21%.",
+       "zh": "没有气体占一半。"
+      }
+     },
+     "img": "issie/w10-gases.svg"
+    },
+    {
+     "q": "10 − 2³ = ?",
+     "options": [
+      "512",
+      "16",
+      "4",
+      "2"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Order of operations: Exponents come BEFORE subtraction. 2³ = 2 × 2 × 2 = 8, then 10 − 8 = 2.",
+      "zh": "运算顺序：先算指数，再算减法。2³ = 2 × 2 × 2 = 8，然后 10 − 8 = 2。"
+     },
+     "wrong": {
+      "512": {
+       "en": "512 is (10 − 2)³ = 8³: it subtracted first. Exponents must be done before subtracting.",
+       "zh": "512 是 (10 − 2)³ = 8³，先减了。要先算指数再减。"
+      },
+      "16": {
+       "en": "2³ is 8, so 10 − 8 must be less than 10. 16 is too big.",
+       "zh": "2³ 是 8，10 − 8 一定比 10 小。16 太大了。"
+      },
+      "4": {
+       "en": "4 is 10 − 6, using 2 × 3 = 6. But 2³ means 2 × 2 × 2 = 8, not 2 × 3.",
+       "zh": "4 是 10 − 6，用了 2 × 3 = 6。但 2³ 是 2 × 2 × 2 = 8，不是 2 × 3。"
+      }
+     },
+     "qzh": "10 − 2³ 等于多少？",
+     "img": "issie/m3-order.svg"
+    }
+   ],
+   "canNow": {
+    "en": "I warmed up my brain for the test.",
+    "zh": "我为考试热好身了。"
+   }
+  },
+  {
+   "id": "mid-mix",
+   "type": "quiz",
+   "icon": "🎯",
+   "timed": false,
+   "count": 25,
+   "title": {
+    "en": "Big Midterm Mix: Science, Maths, English",
+    "zh": "期中大混合：科学、数学、英语"
+   },
+   "subtitle": {
+    "en": "25 questions picked from all 60, no timer",
+    "zh": "从 60 道题中选 25 道，不计时"
+   },
+   "intro": {
+    "en": "A different mix every time. Take your time.",
+    "zh": "每次的题目都不同，慢慢做。"
+   },
+   "questions": [
+    {
+     "q": "A wind vane arrow points north. The wind is coming...",
+     "qzh": "风向标指向北，风从哪里来？",
+     "options": [
+      "from the north",
+      "from the south",
+      "towards the north",
+      "from the east"
+     ],
+     "ozh": {
+      "from the north": "从北边来",
+      "from the south": "从南边来",
+      "towards the north": "吹向北边",
+      "from the east": "从东边来"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A wind vane points INTO the wind, so the wind comes FROM the north. We call it a north wind.",
+      "zh": "风向标指向风来的方向，所以风从北边来，叫北风。"
+     },
+     "wrong": {
+      "from the south": {
+       "en": "The arrow points where the wind comes FROM, which is north.",
+       "zh": "箭头指向风的来向，是北。"
+      },
+      "towards the north": {
+       "en": "A north wind blows from the north towards the south.",
+       "zh": "北风从北吹向南。"
+      },
+      "from the east": {
+       "en": "The arrow points north, not east.",
+       "zh": "箭头指向北，不是东。"
+      }
+     },
+     "img": "issie/w11-windvane.svg"
+    },
+    {
+     "q": "Which sentence has a double negative?",
+     "options": [
+      "I can't find anything.",
+      "I found nothing.",
+      "I can't find nothing.",
+      "I can find it."
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A double negative is TWO negative words in one sentence. \"Can't\" (can + not) and \"nothing\" are both negative, so this sentence has the mistake. It should be: I can't find anything.",
+      "zh": "双重否定是一句话里有两个否定词。can't（can + not）和 nothing 都是否定，所以这句有错。应该是：I can't find anything。"
+     },
+     "wrong": {
+      "I can't find anything.": {
+       "en": "Only can't is negative; anything is positive. One negative, so it is correct.",
+       "zh": "只有 can't 是否定，anything 是肯定。只有一个否定，是对的。"
+      },
+      "I found nothing.": {
+       "en": "Only nothing is negative. One negative, so it is correct.",
+       "zh": "只有 nothing 是否定。只有一个否定，是对的。"
+      },
+      "I can find it.": {
+       "en": "There is no negative word at all.",
+       "zh": "根本没有否定词。"
+      }
+     },
+     "qzh": "哪个句子有双重否定的错误？",
+     "ozh": {
+      "I can't find anything.": "",
+      "I found nothing.": "",
+      "I can't find nothing.": "",
+      "I can find it.": ""
+     },
+     "img": "issie/e6-words.svg"
+    },
+    {
+     "q": "Which tool measures air pressure?",
+     "qzh": "哪种工具测量气压？",
+     "options": [
+      "barometer",
+      "thermometer",
+      "hygrometer",
+      "anemometer"
+     ],
+     "ozh": {
+      "barometer": "气压计",
+      "thermometer": "温度计",
+      "hygrometer": "湿度计",
+      "anemometer": "风速计"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A barometer measures air pressure, in millibars (mb) or hPa.",
+      "zh": "气压计测量气压，单位是毫巴或百帕。"
+     },
+     "wrong": {
+      "thermometer": {
+       "en": "A thermometer measures temperature.",
+       "zh": "温度计测温度。"
+      },
+      "hygrometer": {
+       "en": "A hygrometer measures humidity.",
+       "zh": "湿度计测湿度。"
+      },
+      "anemometer": {
+       "en": "An anemometer measures wind speed.",
+       "zh": "风速计测风速。"
+      }
+     },
+     "img": "issie/w11-pressure.svg"
+    },
+    {
+     "q": "___ and I walked to school.",
+     "options": [
+      "He",
+      "Him"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The gap is part of the SUBJECT, the people doing the walking. Subjects take subject pronouns (I, he, she, we, they). Cover \"and I\": He walked to school.",
+      "zh": "空格是主语的一部分，是走路的人。主语用主格代词（I、he、she、we、they）。遮住 and I：He walked to school。"
+     },
+     "wrong": {
+      "Him": {
+       "en": "\"Him\" is an OBJECT pronoun (I saw him). Cover \"and I\": \"Him walked to school\" sounds wrong.",
+       "zh": "him 是宾格（I saw him）。遮住 and I：Him walked to school 听起来不对。"
+      }
+     },
+     "qzh": "___ 和我一起走路去学校。（选 He 或 Him）",
+     "ozh": {
+      "Him": ""
+     },
+     "img": "issie/e4-subject.svg"
+    },
+    {
+     "q": "Tom is ___ than Sam.",
+     "qzh": "Tom 比 Sam ___。",
+     "options": [
+      "taller",
+      "tallest",
+      "more taller",
+      "most tall"
+     ],
+     "ozh": {
+      "taller": "",
+      "tallest": "",
+      "more taller": "",
+      "most tall": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Two people: comparative -er: taller.",
+      "zh": "比较两个人用 -er：taller。"
+     },
+     "wrong": {
+      "tallest": {
+       "en": "-est is for three or more.",
+       "zh": "-est 用于三个以上。"
+      },
+      "more taller": {
+       "en": "Never use more AND -er together.",
+       "zh": "more 和 -er 不能一起用。"
+      },
+      "most tall": {
+       "en": "Most is for three or more, and tall takes -est.",
+       "zh": "most 用于三个以上。"
+      }
+     },
+     "img": "issie/e5-tall.svg"
+    },
+    {
+     "q": "bad → ___ → worst",
+     "qzh": "bad → ___ → worst",
+     "options": [
+      "worse",
+      "badder",
+      "more bad",
+      "worst"
+     ],
+     "ozh": {
+      "worse": "",
+      "badder": "",
+      "more bad": "",
+      "worst": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Bad is irregular: bad, worse, worst.",
+      "zh": "bad 不规则：bad, worse, worst。"
+     },
+     "wrong": {
+      "badder": {
+       "en": "Badder is not correct English.",
+       "zh": "badder 不正确。"
+      },
+      "more bad": {
+       "en": "Bad changes to worse.",
+       "zh": "bad 变 worse。"
+      },
+      "worst": {
+       "en": "Worst is the last step (three or more).",
+       "zh": "worst 是最高级。"
+      }
+     },
+     "img": "issie/e5-irregular.svg"
+    },
+    {
+     "q": "Evaluate 4x + 1 when x = 5.",
+     "qzh": "x = 5 时 4x + 1 = ?",
+     "options": [
+      "21",
+      "45",
+      "10",
+      "41"
+     ],
+     "ozh": {
+      "21": "21",
+      "45": "45",
+      "10": "10",
+      "41": "41"
+     },
+     "answer": 0,
+     "why": {
+      "en": "4 × 5 + 1 = 20 + 1 = 21.",
+      "zh": "4 × 5 + 1 = 21。"
+     },
+     "wrong": {
+      "45": {
+       "en": "4x means 4 × x, not 4 then 5.",
+       "zh": "4x 是 4 × x，不是 45。"
+      },
+      "10": {
+       "en": "10 is 4 + 5 + 1. 4x means multiply.",
+       "zh": "4x 是乘法。"
+      },
+      "41": {
+       "en": "41 puts 4 and 1 together. Multiply 4 × 5 first.",
+       "zh": "要先算 4 × 5。"
+      }
+     },
+     "img": "issie/m3-evaluate.svg"
+    },
+    {
+     "q": "The trade winds blow between the equator and...",
+     "qzh": "信风在赤道和哪里之间吹？",
+     "options": [
+      "30°",
+      "60°",
+      "90°",
+      "45°"
+     ],
+     "ozh": {
+      "30°": "30°",
+      "60°": "60°",
+      "90°": "90°",
+      "45°": "45°"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Trade winds: 0° to 30°. Westerlies: 30° to 60°. Polar easterlies: 60° to 90°.",
+      "zh": "信风 0° 到 30°，西风带 30° 到 60°，极地东风 60° 到 90°。"
+     },
+     "wrong": {
+      "60°": {
+       "en": "30° to 60° is the westerlies.",
+       "zh": "30° 到 60° 是西风带。"
+      },
+      "90°": {
+       "en": "60° to 90° is the polar easterlies.",
+       "zh": "60° 到 90° 是极地东风。"
+      },
+      "45°": {
+       "en": "The belts change at 30° and 60°, not 45°.",
+       "zh": "风带在 30° 和 60° 分界。"
+      }
+     },
+     "img": "issie/w13-belts.svg"
+    },
+    {
+     "q": "Which gas is about 78% of the air?",
+     "options": [
+      "oxygen",
+      "argon",
+      "nitrogen",
+      "carbon dioxide"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Air is about 78% nitrogen, 21% oxygen and 1% other gases. The biggest share, 78%, is nitrogen.",
+      "zh": "空气大约 78% 是氮气，21% 是氧气，1% 是其他气体。最多的 78% 是氮气。"
+     },
+     "wrong": {
+      "oxygen": {
+       "en": "Oxygen is only about 21%, about one fifth of the air.",
+       "zh": "氧气只占约 21%，大约五分之一。"
+      },
+      "argon": {
+       "en": "Argon is part of the last 1% of other gases.",
+       "zh": "氩气属于最后 1% 的其他气体。"
+      },
+      "carbon dioxide": {
+       "en": "Carbon dioxide is a tiny part of the air, well under 1%.",
+       "zh": "二氧化碳只占很小一部分，远少于 1%。"
+      }
+     },
+     "qzh": "哪种气体大约占空气的 78%？",
+     "ozh": {
+      "oxygen": "氧气",
+      "argon": "氩气",
+      "nitrogen": "氮气",
+      "carbon dioxide": "二氧化碳"
+     },
+     "img": "issie/w10-gases.svg"
+    },
+    {
+     "q": "Chiang Mai is at about 19° N, 99° E. Which number is the latitude?",
+     "qzh": "清迈约在 19° N, 99° E，哪个是纬度？",
+     "options": [
+      "19° N",
+      "99° E",
+      "both",
+      "neither"
+     ],
+     "ozh": {
+      "19° N": "19° N",
+      "99° E": "99° E",
+      "both": "两个都是",
+      "neither": "都不是"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Latitude is written FIRST and says north or south: 19° N.",
+      "zh": "纬度写在前面，表示南北：19° N。"
+     },
+     "wrong": {
+      "99° E": {
+       "en": "99° E is the longitude: east or west of the Prime Meridian.",
+       "zh": "99° E 是经度。"
+      },
+      "both": {
+       "en": "Only the first one, with N or S, is latitude.",
+       "zh": "只有带 N 或 S 的第一个是纬度。"
+      },
+      "neither": {
+       "en": "19° N is the latitude.",
+       "zh": "19° N 是纬度。"
+      }
+     },
+     "img": "issie/w15-coordinates.svg"
+    },
+    {
+     "q": "12 = 3m. m = ?",
+     "options": [
+      "36",
+      "9",
+      "4",
+      "15"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3m means 3 × m. Undo it by dividing both sides by 3: m = 12 ÷ 3 = 4. Check: 3 × 4 = 12 ✓. (It does not matter that the equation is written the other way round.)",
+      "zh": "3m 是 3 × m，两边都除以 3 来抵消：m = 12 ÷ 3 = 4。检查：3 × 4 = 12 ✓。（等式左右写反了也没关系。）"
+     },
+     "wrong": {
+      "36": {
+       "en": "36 is 12 × 3, multiplying again. Check: 3 × 36 = 108.",
+       "zh": "36 是 12 × 3，又乘了一次。检查：3 × 36 = 108。"
+      },
+      "9": {
+       "en": "9 is 12 − 3. 3m is multiplication, so divide. Check: 3 × 9 = 27.",
+       "zh": "9 是 12 − 3。3m 是乘法，要除。检查：3 × 9 = 27。"
+      },
+      "15": {
+       "en": "15 is 12 + 3. Divide instead. Check: 3 × 15 = 45.",
+       "zh": "15 是 12 + 3，应该除。检查：3 × 15 = 45。"
+      }
+     },
+     "qzh": "12 = 3m。m 等于多少？",
+     "img": "issie/m1-balance.svg"
+    },
+    {
+     "q": "Humidity is measured as a...",
+     "qzh": "湿度用什么表示？",
+     "options": [
+      "percent (%)",
+      "degree (°C)",
+      "millibar (mb)",
+      "km/h"
+     ],
+     "ozh": {
+      "percent (%)": "百分比 (%)",
+      "degree (°C)": "度 (°C)",
+      "millibar (mb)": "毫巴 (mb)",
+      "km/h": "千米/时"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Relative humidity is a percent: 100% means the air is full of water vapour.",
+      "zh": "相对湿度用百分比表示，100% 表示空气充满水蒸气。"
+     },
+     "wrong": {
+      "degree (°C)": {
+       "en": "°C is for temperature.",
+       "zh": "°C 用于温度。"
+      },
+      "millibar (mb)": {
+       "en": "mb is for air pressure.",
+       "zh": "毫巴用于气压。"
+      },
+      "km/h": {
+       "en": "km/h is for wind speed.",
+       "zh": "千米/时用于风速。"
+      }
+     },
+     "img": "issie/w11-humidity.svg"
+    },
+    {
+     "q": "Which layer of the atmosphere has ALL our weather?",
+     "qzh": "所有天气都发生在哪一层？",
+     "options": [
+      "troposphere",
+      "stratosphere",
+      "mesosphere",
+      "thermosphere"
+     ],
+     "ozh": {
+      "troposphere": "对流层",
+      "stratosphere": "平流层",
+      "mesosphere": "中间层",
+      "thermosphere": "热层"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The troposphere is the lowest layer, from the ground to about 12 km. Clouds, rain and wind are all here.",
+      "zh": "对流层是最低的一层，从地面到约 12 千米，云、雨、风都在这里。"
+     },
+     "wrong": {
+      "stratosphere": {
+       "en": "The stratosphere is above the weather. It has the ozone layer.",
+       "zh": "平流层在天气上方，有臭氧层。"
+      },
+      "mesosphere": {
+       "en": "The mesosphere is where meteors burn up, far above the weather.",
+       "zh": "中间层是流星燃烧的地方，远在天气上方。"
+      },
+      "thermosphere": {
+       "en": "The thermosphere has auroras, not rain and clouds.",
+       "zh": "热层有极光，没有云和雨。"
+      }
+     },
+     "img": "issie/w10-layers.svg"
+    },
+    {
+     "q": "2 + 3 × 4 = ?",
+     "qzh": "2 + 3 × 4 = ?",
+     "options": [
+      "14",
+      "20",
+      "24",
+      "9"
+     ],
+     "ozh": {
+      "14": "14",
+      "20": "20",
+      "24": "24",
+      "9": "9"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Multiply first: 3 × 4 = 12. Then 2 + 12 = 14.",
+      "zh": "先乘：3 × 4 = 12，再 2 + 12 = 14。"
+     },
+     "wrong": {
+      "20": {
+       "en": "20 comes from adding first. Multiply before adding.",
+       "zh": "20 是先加了。要先乘。"
+      },
+      "24": {
+       "en": "2 × 3 × 4 is not the question.",
+       "zh": "不是 2 × 3 × 4。"
+      },
+      "9": {
+       "en": "9 is just 2 + 3 + 4. The × must be done.",
+       "zh": "9 是全部相加。"
+      }
+     },
+     "img": "issie/m3-order.svg"
+    },
+    {
+     "q": "Which is a COMPLETE sentence with a capital letter and full stop?",
+     "qzh": "哪个是完整的句子？",
+     "options": [
+      "The storm hit the town at night.",
+      "the storm hit the town at night",
+      "Hit the town at night.",
+      "The storm at night"
+     ],
+     "ozh": {
+      "The storm hit the town at night.": "",
+      "the storm hit the town at night": "",
+      "Hit the town at night.": "",
+      "The storm at night": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "It has a subject (the storm), a verb (hit), a capital and a full stop.",
+      "zh": "有主语、动词、大写开头和句号。"
+     },
+     "wrong": {
+      "the storm hit the town at night": {
+       "en": "No capital letter and no full stop.",
+       "zh": "没有大写和句号。"
+      },
+      "Hit the town at night.": {
+       "en": "No subject: WHO hit the town?",
+       "zh": "没有主语。"
+      },
+      "The storm at night": {
+       "en": "No verb and no full stop.",
+       "zh": "没有动词和句号。"
+      }
+     }
+    },
+    {
+     "q": "This is the ___ day of the year!",
+     "qzh": "这是一年中___的一天！",
+     "options": [
+      "hottest",
+      "hotest",
+      "hotter",
+      "most hot"
+     ],
+     "ozh": {
+      "hottest": "",
+      "hotest": "",
+      "hotter": "",
+      "most hot": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hot: short vowel + one consonant, so double the t: hottest.",
+      "zh": "hot 双写 t：hottest。"
+     },
+     "wrong": {
+      "hotest": {
+       "en": "Double the t: hottest.",
+       "zh": "要双写 t。"
+      },
+      "hotter": {
+       "en": "'Of the year' compares many days, so use -est.",
+       "zh": "和很多天比，用 -est。"
+      },
+      "most hot": {
+       "en": "Short words take -est, not most.",
+       "zh": "短词用 -est。"
+      }
+     },
+     "img": "issie/e5-rules.svg"
+    },
+    {
+     "q": "\"6 less than y\" is...",
+     "options": [
+      "6 − y",
+      "6y",
+      "y − 6",
+      "y + 6"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "\"6 less than y\" means start with y and take 6 away: y − 6. The words come in the opposite order to the maths (\"less than\" flips it). Test: 6 less than 10 is 4, and 10 − 6 = 4.",
+      "zh": "“比 y 少 6”是从 y 开始减去 6：y − 6。文字顺序和算式相反（less than 要倒过来）。试试：比 10 少 6 是 4，10 − 6 = 4。"
+     },
+     "wrong": {
+      "6 − y": {
+       "en": "This takes y away from 6, the wrong order. Test with y = 10: 6 − 10 is not 4.",
+       "zh": "这是从 6 里减 y，顺序反了。用 y = 10 试：6 − 10 不是 4。"
+      },
+      "6y": {
+       "en": "6y means 6 TIMES y. \"Less than\" means subtract.",
+       "zh": "6y 是 6 乘以 y。less than 是减。"
+      },
+      "y + 6": {
+       "en": "y + 6 is 6 MORE than y.",
+       "zh": "y + 6 是比 y 多 6。"
+      }
+     },
+     "qzh": "“比 y 少 6”是……",
+     "img": "issie/m3-word-expr.svg"
+    },
+    {
+     "q": "x: 1, 2, 3, 4 and y: 3, 6, 9, 12. The equation is...",
+     "qzh": "x：1, 2, 3, 4；y：3, 6, 9, 12，方程是……",
+     "options": [
+      "y = 3x",
+      "y = x + 2",
+      "y = x + 3",
+      "y = 2x"
+     ],
+     "ozh": {
+      "y = 3x": "y = 3x",
+      "y = x + 2": "y = x + 2",
+      "y = x + 3": "y = x + 3",
+      "y = 2x": "y = 2x"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Each y is 3 times x: 3 × 4 = 12. So y = 3x.",
+      "zh": "每个 y 都是 x 的 3 倍。"
+     },
+     "wrong": {
+      "y = x + 2": {
+       "en": "Works for x = 1 only (3), not x = 2 (6).",
+       "zh": "只对 x = 1 成立。"
+      },
+      "y = x + 3": {
+       "en": "1 + 3 = 4, not 3.",
+       "zh": "1 + 3 = 4，不是 3。"
+      },
+      "y = 2x": {
+       "en": "2 × 1 = 2, not 3.",
+       "zh": "2 × 1 = 2，不是 3。"
+      }
+     },
+     "img": "issie/m6-table.svg"
+    },
+    {
+     "q": "3a + 4 + a = ?",
+     "options": [
+      "4a + 4",
+      "8a",
+      "3a + 5",
+      "7a"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Only LIKE TERMS combine (same letter). 3a and a are like terms: a means 1a, so 3a + 1a = 4a. The 4 has no letter, so it stays on its own: 4a + 4.",
+      "zh": "只有同类项（字母一样）才能合并。3a 和 a 是同类项：a 就是 1a，所以 3a + 1a = 4a。4 没有字母，单独留着：4a + 4。"
+     },
+     "wrong": {
+      "8a": {
+       "en": "8a adds 3 + 4 + 1. But 4 has no letter, so it cannot join the a terms.",
+       "zh": "8a 是 3 + 4 + 1。但 4 没有字母，不能和 a 项合并。"
+      },
+      "3a + 5": {
+       "en": "This adds 4 + a as if a were 1. But a is a letter (an unknown number), so it combines with 3a, not with 4.",
+       "zh": "这把 a 当成 1 加到 4 上。但 a 是字母（未知数），要和 3a 合并，不是和 4。"
+      },
+      "7a": {
+       "en": "7a joins the plain number 4 to the a terms. 4 has no a, so it stays separate.",
+       "zh": "7a 把普通的数 4 合并进了 a 项。4 没有 a，要分开。"
+      }
+     },
+     "qzh": "3a + 4 + a 等于多少？",
+     "img": "issie/m3-like-terms.svg"
+    },
+    {
+     "q": "In a three-act story, how the character has changed is shown in...",
+     "options": [
+      "Act 1",
+      "Act 3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Act 3 is the RESOLUTION: the problem is solved, and we see what the character learned or how they changed because of everything in Act 2.",
+      "zh": "第三幕是结局：问题解决了，我们看到人物经历了第二幕之后学到了什么、有了什么变化。"
+     },
+     "wrong": {
+      "Act 1": {
+       "en": "Act 1 shows the character BEFORE the problem. They cannot have changed yet.",
+       "zh": "第一幕展示的是问题发生之前的人物，那时还不可能有变化。"
+      }
+     },
+     "qzh": "在三幕故事里，人物的变化在哪一幕表现出来？",
+     "ozh": {
+      "Act 1": "第一幕",
+      "Act 3": "第三幕"
+     },
+     "img": "issie/e7-acts.svg"
+    },
+    {
+     "q": "A hurricane forms over...",
+     "qzh": "飓风在哪里形成？",
+     "options": [
+      "warm ocean water",
+      "cold land",
+      "deserts",
+      "snowy mountains"
+     ],
+     "ozh": {
+      "warm ocean water": "温暖的海面",
+      "cold land": "寒冷的陆地",
+      "deserts": "沙漠",
+      "snowy mountains": "雪山"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hurricanes need warm, wet air rising from warm tropical oceans.",
+      "zh": "飓风需要温暖热带海洋上升的暖湿空气。"
+     },
+     "wrong": {
+      "cold land": {
+       "en": "Cold land gives no warm wet air, so no hurricane.",
+       "zh": "寒冷陆地没有暖湿空气。"
+      },
+      "deserts": {
+       "en": "Deserts are too dry.",
+       "zh": "沙漠太干。"
+      },
+      "snowy mountains": {
+       "en": "Mountains are too cold and dry.",
+       "zh": "雪山太冷太干。"
+      }
+     },
+     "img": "issie/w14-hurricane.svg"
+    },
+    {
+     "q": "In 7y + 2, the coefficient is...",
+     "qzh": "7y + 2 的系数是……",
+     "options": [
+      "7",
+      "2",
+      "y",
+      "9"
+     ],
+     "ozh": {
+      "7": "7",
+      "2": "2",
+      "y": "y",
+      "9": "9"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The coefficient is the number in front of the variable: 7.",
+      "zh": "系数是变量前面的数：7。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 is the constant, a number on its own.",
+       "zh": "2 是常数。"
+      },
+      "y": {
+       "en": "y is the variable.",
+       "zh": "y 是变量。"
+      },
+      "9": {
+       "en": "Do not add 7 and 2. They are different terms.",
+       "zh": "7 和 2 不能相加。"
+      }
+     },
+     "img": "issie/m3-words.svg"
+    },
+    {
+     "q": "3³ = ?",
+     "qzh": "3³ = ?",
+     "options": [
+      "27",
+      "9",
+      "6",
+      "33"
+     ],
+     "ozh": {
+      "27": "27",
+      "9": "9",
+      "6": "6",
+      "33": "33"
+     },
+     "answer": 0,
+     "why": {
+      "en": "3³ = 3 × 3 × 3 = 9 × 3 = 27.",
+      "zh": "3³ = 3 × 3 × 3 = 27。"
+     },
+     "wrong": {
+      "9": {
+       "en": "9 is 3², only two 3s.",
+       "zh": "9 是 3²，只乘了两个 3。"
+      },
+      "6": {
+       "en": "6 is 3 × 2. The exponent is NOT a multiplier.",
+       "zh": "6 是 3 × 2，指数不是乘数。"
+      },
+      "33": {
+       "en": "The 3 is not written next to the 3. It means multiply 3 times.",
+       "zh": "不是把 3 写在旁边。"
+      }
+     },
+     "img": "issie/m3-exponent.svg"
+    },
+    {
+     "q": "Mount Everest is the ___ mountain in the world.",
+     "options": [
+      "higher",
+      "highest",
+      "most highest",
+      "more high"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Comparing one mountain with ALL the mountains in the world (3 or more) needs the SUPERLATIVE. \"High\" is short, so add -est: the highest.",
+      "zh": "把一座山和世界上所有山（三个以上）比较，要用最高级。high 是短词，加 -est：the highest。"
+     },
+     "wrong": {
+      "higher": {
+       "en": "\"Higher\" is the comparative, for comparing TWO things with than.",
+       "zh": "higher 是比较级，用于两个东西、配 than。"
+      },
+      "most highest": {
+       "en": "Double comparison: most and -est both mean \"the most\". Use only one.",
+       "zh": "双重比较：most 和 -est 都是“最”，只能用一个。"
+      },
+      "more high": {
+       "en": "Short words take -er/-est, not more. And \"in the world\" needs the superlative.",
+       "zh": "短词加 -er/-est，不用 more。而且 in the world 要用最高级。"
+      }
+     },
+     "qzh": "珠穆朗玛峰是世界上 ___ 的山。（选正确的比较形式）",
+     "ozh": {
+      "higher": "",
+      "highest": "",
+      "most highest": "",
+      "more high": ""
+     },
+     "img": "issie/e5-tall.svg"
+    },
+    {
+     "q": "Fix it: \"We never go nowhere.\"",
+     "options": [
+      "We never go anywhere.",
+      "We never go nowhere fun.",
+      "We always go nowhere.",
+      "We don't never go anywhere."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "\"Never\" is negative, so the second word must be positive: nowhere → anywhere. One negative per sentence.",
+      "zh": "never 是否定，所以第二个词要用肯定的：nowhere → anywhere。一句话只有一个否定。"
+     },
+     "wrong": {
+      "We never go nowhere fun.": {
+       "en": "This still has never AND nowhere: still a double negative.",
+       "zh": "这里还是有 never 和 nowhere，仍然是双重否定。"
+      },
+      "We always go nowhere.": {
+       "en": "This changes the meaning, and \"always go nowhere\" does not make sense.",
+       "zh": "这改变了意思，而且 always go nowhere 说不通。"
+      },
+      "We don't never go anywhere.": {
+       "en": "Don't and never are both negative: a new double negative.",
+       "zh": "don't 和 never 都是否定，又成了双重否定。"
+      }
+     },
+     "qzh": "改正：“We never go nowhere.”",
+     "ozh": {
+      "We never go anywhere.": "",
+      "We never go nowhere fun.": "",
+      "We always go nowhere.": "",
+      "We don't never go anywhere.": ""
+     },
+     "img": "issie/e6-cancel.svg"
+    },
+    {
+     "q": "The CLIMAX of a story is...",
+     "qzh": "故事的高潮是……",
+     "options": [
+      "the most exciting moment",
+      "the first sentence",
+      "the title",
+      "the characters' names"
+     ],
+     "ozh": {
+      "the most exciting moment": "最紧张的时刻",
+      "the first sentence": "第一句话",
+      "the title": "标题",
+      "the characters' names": "人物的名字"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The climax is the most exciting point, at the top of the story mountain.",
+      "zh": "高潮是最紧张的时刻，在故事山的顶端。"
+     },
+     "wrong": {
+      "the first sentence": {
+       "en": "That is the start of Act 1.",
+       "zh": "那是第一幕的开头。"
+      },
+      "the title": {
+       "en": "The title is the name of the story.",
+       "zh": "标题是故事名。"
+      },
+      "the characters' names": {
+       "en": "Names are part of the setup.",
+       "zh": "名字属于开头部分。"
+      }
+     },
+     "img": "issie/e7-example.svg"
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪句正确？",
+     "options": [
+      "We don't have any milk.",
+      "We don't have no milk.",
+      "We haven't got no milk.",
+      "We don't have none milk."
+     ],
+     "ozh": {
+      "We don't have any milk.": "",
+      "We don't have no milk.": "",
+      "We haven't got no milk.": "",
+      "We don't have none milk.": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "One negative (don't) plus any. That is correct.",
+      "zh": "一个否定 don't + any，正确。"
+     },
+     "wrong": {
+      "We don't have no milk.": {
+       "en": "don't + no = double negative.",
+       "zh": "双重否定。"
+      },
+      "We haven't got no milk.": {
+       "en": "haven't + no = double negative.",
+       "zh": "双重否定。"
+      },
+      "We don't have none milk.": {
+       "en": "don't + none = double negative.",
+       "zh": "双重否定。"
+      }
+     },
+     "img": "issie/e6-cancel.svg"
+    },
+    {
+     "q": "___ went to the beach on Sunday.",
+     "qzh": "___周日去了海边。",
+     "options": [
+      "They",
+      "Them",
+      "Their",
+      "Theirs"
+     ],
+     "ozh": {
+      "They": "",
+      "Them": "",
+      "Their": "",
+      "Theirs": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "The subject DOES the action, so use a subject pronoun: They went.",
+      "zh": "主语做动作，用主格 They。"
+     },
+     "wrong": {
+      "Them": {
+       "en": "Them is an object pronoun. 'Them went' is wrong.",
+       "zh": "Them 是宾格。"
+      },
+      "Their": {
+       "en": "Their means belongs to them.",
+       "zh": "Their 是 \"他们的\"。"
+      },
+      "Theirs": {
+       "en": "Theirs means belonging to them, not doing.",
+       "zh": "Theirs 是 \"他们的东西\"。"
+      }
+     },
+     "img": "issie/e4-subject.svg"
+    },
+    {
+     "q": "A sea breeze happens in the day because...",
+     "qzh": "白天为什么有海风？",
+     "options": [
+      "land heats up faster than the sea",
+      "the sea heats up faster than land",
+      "the Moon pulls the air",
+      "it is always windy at the beach"
+     ],
+     "ozh": {
+      "land heats up faster than the sea": "陆地比海水热得快",
+      "the sea heats up faster than land": "海水比陆地热得快",
+      "the Moon pulls the air": "月亮拉动空气",
+      "it is always windy at the beach": "海边总是有风"
+     },
+     "answer": 0,
+     "why": {
+      "en": "In the day land gets hot quickly, warm air over land rises, and cool sea air moves in.",
+      "zh": "白天陆地热得快，陆地上暖空气上升，海上凉空气吹进来。"
+     },
+     "wrong": {
+      "the sea heats up faster than land": {
+       "en": "It is the opposite: water heats up slowly.",
+       "zh": "相反：水热得慢。"
+      },
+      "the Moon pulls the air": {
+       "en": "The Moon moves tides, not sea breezes.",
+       "zh": "月亮影响潮汐，不是海风。"
+      },
+      "it is always windy at the beach": {
+       "en": "The reason is uneven heating of land and sea.",
+       "zh": "原因是海陆受热不均。"
+      }
+     },
+     "img": "issie/w13-breeze.svg"
+    },
+    {
+     "q": "The layer with the ozone layer is the...",
+     "options": [
+      "troposphere",
+      "mesosphere",
+      "exosphere",
+      "stratosphere"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The ozone layer is inside the STRATOSPHERE, the second layer (about 12 to 50 km up). Ozone there soaks up harmful UV rays from the Sun.",
+      "zh": "臭氧层在平流层里，是第二层（大约 12 到 50 公里高）。那里的臭氧吸收太阳的有害紫外线。"
+     },
+     "wrong": {
+      "troposphere": {
+       "en": "The troposphere is the lowest layer, where weather happens. Ozone is above it.",
+       "zh": "对流层是最低的一层，天气在那里发生。臭氧在它上面。"
+      },
+      "mesosphere": {
+       "en": "The mesosphere is the third layer, where meteors burn up.",
+       "zh": "中间层是第三层，流星在那里烧掉。"
+      },
+      "exosphere": {
+       "en": "The exosphere is the outermost edge, where satellites are.",
+       "zh": "外逸层是最外边，卫星在那里。"
+      }
+     },
+     "qzh": "有臭氧层的那一层是……",
+     "ozh": {
+      "troposphere": "对流层",
+      "mesosphere": "中间层",
+      "exosphere": "外逸层",
+      "stratosphere": "平流层"
+     },
+     "img": "issie/w10-ozone.svg"
+    },
+    {
+     "q": "Hours worked and money earned. The INDEPENDENT variable is...",
+     "qzh": "工作小时和赚的钱，自变量是……",
+     "options": [
+      "hours worked",
+      "money earned",
+      "both",
+      "neither"
+     ],
+     "ozh": {
+      "hours worked": "工作小时",
+      "money earned": "赚的钱",
+      "both": "两个都是",
+      "neither": "都不是"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hours change on their own. Money DEPENDS on hours.",
+      "zh": "小时自己变化，钱取决于小时。"
+     },
+     "wrong": {
+      "money earned": {
+       "en": "Money depends on hours, so it is the dependent variable.",
+       "zh": "钱是因变量。"
+      },
+      "both": {
+       "en": "Only one is independent.",
+       "zh": "只有一个是自变量。"
+      },
+      "neither": {
+       "en": "Hours worked is the independent one.",
+       "zh": "工作小时是自变量。"
+      }
+     },
+     "img": "issie/m6-machine.svg"
+    },
+    {
+     "q": "5b + 2 + 3b = ?",
+     "qzh": "5b + 2 + 3b = ?",
+     "options": [
+      "8b + 2",
+      "10b",
+      "8b + 5",
+      "5b + 5"
+     ],
+     "ozh": {
+      "8b + 2": "8b + 2",
+      "10b": "10b",
+      "8b + 5": "8b + 5",
+      "5b + 5": "5b + 5"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Like terms: 5b + 3b = 8b. The 2 stays: 8b + 2.",
+      "zh": "同类项 5b + 3b = 8b，2 不变。"
+     },
+     "wrong": {
+      "10b": {
+       "en": "2 is not a b-term, so it cannot join.",
+       "zh": "2 不是 b 项。"
+      },
+      "8b + 5": {
+       "en": "The 3 belongs to 3b, not to the 2.",
+       "zh": "3 属于 3b。"
+      },
+      "5b + 5": {
+       "en": "5b and 3b must be combined.",
+       "zh": "5b 和 3b 要合并。"
+      }
+     },
+     "img": "issie/m3-like-terms.svg"
+    },
+    {
+     "q": "In Act 1 of a story we...",
+     "qzh": "故事第一幕我们……",
+     "options": [
+      "meet the character and the setting, and the problem starts",
+      "see the problem solved",
+      "reach the climax",
+      "read the ending"
+     ],
+     "ozh": {
+      "meet the character and the setting, and the problem starts": "认识人物和地点，问题开始",
+      "see the problem solved": "看到问题解决",
+      "reach the climax": "到达高潮",
+      "read the ending": "读结尾"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Act 1 is the setup: who, where, and what starts the problem.",
+      "zh": "第一幕是开头：谁、在哪、问题开始。"
+     },
+     "wrong": {
+      "see the problem solved": {
+       "en": "The problem is solved in Act 3.",
+       "zh": "问题在第三幕解决。"
+      },
+      "reach the climax": {
+       "en": "The climax is at the end of Act 2.",
+       "zh": "高潮在第二幕末尾。"
+      },
+      "read the ending": {
+       "en": "The ending is Act 3.",
+       "zh": "结尾是第三幕。"
+      }
+     },
+     "img": "issie/e7-acts.svg"
+    },
+    {
+     "q": "'At most 10' is written...",
+     "qzh": "\"最多 10\" 怎么写？",
+     "options": [
+      "x ≤ 10",
+      "x ≥ 10",
+      "x < 10",
+      "x > 10"
+     ],
+     "ozh": {
+      "x ≤ 10": "x ≤ 10",
+      "x ≥ 10": "x ≥ 10",
+      "x < 10": "x < 10",
+      "x > 10": "x > 10"
+     },
+     "answer": 0,
+     "why": {
+      "en": "At most 10 means 10 or less: x ≤ 10.",
+      "zh": "最多 10 = 10 或更少：x ≤ 10。"
+     },
+     "wrong": {
+      "x ≥ 10": {
+       "en": "x ≥ 10 means 10 or MORE (at least).",
+       "zh": "x ≥ 10 是至少 10。"
+      },
+      "x < 10": {
+       "en": "x < 10 leaves out 10 itself, but 10 is allowed.",
+       "zh": "x < 10 不包括 10。"
+      },
+      "x > 10": {
+       "en": "x > 10 means more than 10.",
+       "zh": "x > 10 是大于 10。"
+      }
+     },
+     "img": "issie/m5-signs.svg"
+    },
+    {
+     "q": "The Sun warms Earth across empty space. This is...",
+     "qzh": "太阳隔着太空温暖地球，这是……",
+     "options": [
+      "radiation",
+      "conduction",
+      "convection",
+      "condensation"
+     ],
+     "ozh": {
+      "radiation": "辐射",
+      "conduction": "传导",
+      "convection": "对流",
+      "condensation": "凝结"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Radiation can travel through empty space as rays. Nothing needs to touch.",
+      "zh": "辐射能以射线穿过太空，不需要接触。"
+     },
+     "wrong": {
+      "conduction": {
+       "en": "Conduction needs touching. Space is empty.",
+       "zh": "传导需要接触，太空是空的。"
+      },
+      "convection": {
+       "en": "Convection needs a moving liquid or gas. Space has none.",
+       "zh": "对流需要流动的液体或气体，太空没有。"
+      },
+      "condensation": {
+       "en": "Condensation is gas turning to liquid.",
+       "zh": "凝结是气体变液体。"
+      }
+     },
+     "img": "issie/w12-radiation.svg"
+    },
+    {
+     "q": "Weather is today. Climate is...",
+     "options": [
+      "the usual weather over many years",
+      "next week's weather"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Climate = many years.",
+      "zh": "气候 = 很多年。"
+     },
+     "wrong": {
+      "next week's weather": {
+       "en": "Next week's weather is still weather, just a forecast. Climate is the pattern over 30 years or more.",
+       "zh": "下周的天气还是天气，只是预报。气候是 30 年以上的规律。"
+      }
+     },
+     "qzh": "天气是今天的。气候是……",
+     "ozh": {
+      "the usual weather over many years": "很多年通常的天气",
+      "next week's weather": "下周的天气"
+     },
+     "img": "issie/w1-weather-climate.svg"
+    },
+    {
+     "q": "Mom made lunch for Emma and ___.",
+     "qzh": "妈妈给 Emma 和___做了午饭。",
+     "options": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+     ],
+     "ozh": {
+      "me": "",
+      "I": "",
+      "myself": "",
+      "mine": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Cover 'Emma and': Mom made lunch for me. After 'for' use the object pronoun me.",
+      "zh": "遮住 Emma and：for me。for 后面用宾格 me。"
+     },
+     "wrong": {
+      "I": {
+       "en": "'Mom made lunch for I' sounds wrong. I is a subject pronoun.",
+       "zh": "for I 不对，I 是主格。"
+      },
+      "myself": {
+       "en": "Use myself only when I do the action to me.",
+       "zh": "myself 只用于自己对自己。"
+      },
+      "mine": {
+       "en": "Mine means belongs to me.",
+       "zh": "mine 是 \"我的\"。"
+      }
+     },
+     "img": "issie/e4-cover.svg"
+    },
+    {
+     "q": "Today is ___ than yesterday.",
+     "options": [
+      "hotter",
+      "hottest",
+      "more hotter",
+      "more hot"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Two days are compared with \"than\", so use the COMPARATIVE (-er). \"Hot\" has one vowel then one consonant, so double the t: hot → hotter.",
+      "zh": "比较两天，有 than，用比较级（-er）。hot 是一个元音加一个辅音，所以双写 t：hot → hotter。"
+     },
+     "wrong": {
+      "hottest": {
+       "en": "\"Hottest\" is the superlative, for 3 or more, and is not used with than.",
+       "zh": "hottest 是最高级，用于三个以上，不和 than 一起用。"
+      },
+      "more hotter": {
+       "en": "Double comparison: more and -er both mean more. Just hotter.",
+       "zh": "双重比较：more 和 -er 都是“更”。只要 hotter。"
+      },
+      "more hot": {
+       "en": "Short one-syllable words take -er, not more.",
+       "zh": "一个音节的短词加 -er，不用 more。"
+      }
+     },
+     "qzh": "今天比昨天 ___。（选正确的比较形式）",
+     "ozh": {
+      "hotter": "",
+      "hottest": "",
+      "more hotter": "",
+      "more hot": ""
+     },
+     "img": "issie/e5-rules.svg"
+    },
+    {
+     "q": "x − 18 = 7. x = ?",
+     "qzh": "x − 18 = 7，x = ?",
+     "options": [
+      "25",
+      "11",
+      "−11",
+      "126"
+     ],
+     "ozh": {
+      "25": "25",
+      "11": "11",
+      "−11": "−11",
+      "126": "126"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Add 18 to both sides: x = 7 + 18 = 25. Check: 25 − 18 = 7.",
+      "zh": "两边加 18：x = 25。"
+     },
+     "wrong": {
+      "11": {
+       "en": "11 is 18 − 7. Undo − 18 by ADDING 18.",
+       "zh": "要加 18。"
+      },
+      "−11": {
+       "en": "Check: −11 − 18 is not 7.",
+       "zh": "代回去不对。"
+      },
+      "126": {
+       "en": "Do not multiply. Add 18.",
+       "zh": "不要乘。"
+      }
+     },
+     "img": "issie/m4-undo-minus.svg"
+    },
+    {
+     "q": "Which sentence is correct?",
+     "options": [
+      "This is the baddest film I have seen.",
+      "This is the most worst film I have seen.",
+      "This is the worse film I have seen.",
+      "This is the worst film I have seen."
+     ],
+     "answer": 3,
+     "why": {
+      "en": "\"Bad\" is irregular: bad → worse (two) → worst (three or more). \"The ___ film I have seen\" compares it with ALL the films, so the superlative: the worst.",
+      "zh": "bad 是不规则的：bad → worse（两个）→ worst（三个以上）。“我看过的最……的电影”是和所有电影比，所以用最高级：the worst。"
+     },
+     "wrong": {
+      "This is the baddest film I have seen.": {
+       "en": "Bad is irregular, so we never add -est. Its superlative is worst.",
+       "zh": "bad 是不规则的，不能加 -est，最高级是 worst。"
+      },
+      "This is the most worst film I have seen.": {
+       "en": "Double comparison: worst already means \"most bad\", so \"most\" is extra.",
+       "zh": "双重比较：worst 已经是“最差”，most 是多余的。"
+      },
+      "This is the worse film I have seen.": {
+       "en": "\"Worse\" is the comparative, for TWO films. Comparing with every film you have seen needs worst.",
+       "zh": "worse 是比较级，用于两部电影。和你看过的所有电影比要用 worst。"
+      }
+     },
+     "qzh": "哪一句是正确的？",
+     "ozh": {
+      "This is the baddest film I have seen.": "",
+      "This is the most worst film I have seen.": "",
+      "This is the worse film I have seen.": "",
+      "This is the worst film I have seen.": ""
+     },
+     "img": "issie/e6-cancel.svg"
+    },
+    {
+     "q": "In the Northern Hemisphere, the Coriolis effect makes winds curve to the...",
+     "qzh": "在北半球，科里奥利效应让风向哪边弯？",
+     "options": [
+      "right",
+      "left",
+      "up",
+      "they go straight"
+     ],
+     "ozh": {
+      "right": "右",
+      "left": "左",
+      "up": "上",
+      "they go straight": "直走"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Earth spins, so winds curve. North of the equator they curve to the RIGHT.",
+      "zh": "地球自转，风会弯，北半球向右弯。"
+     },
+     "wrong": {
+      "left": {
+       "en": "Left is for the Southern Hemisphere.",
+       "zh": "向左是南半球。"
+      },
+      "up": {
+       "en": "Winds curve sideways, not up.",
+       "zh": "风是左右弯，不是向上。"
+      },
+      "they go straight": {
+       "en": "Because Earth spins, winds do not go straight.",
+       "zh": "因为地球自转，风不会直走。"
+      }
+     },
+     "img": "issie/w13-coriolis.svg"
+    },
+    {
+     "q": "Fix it: \"I can't find nobody.\"",
+     "qzh": "改正：\"I can't find nobody.\"",
+     "options": [
+      "I can't find anybody.",
+      "I can find nobody not.",
+      "I can't find nobody never.",
+      "I not find nobody."
+     ],
+     "ozh": {
+      "I can't find anybody.": "",
+      "I can find nobody not.": "",
+      "I can't find nobody never.": "",
+      "I not find nobody.": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Only ONE negative. can't is negative, so change nobody to anybody.",
+      "zh": "只能有一个否定。can't 已是否定，nobody 改 anybody。"
+     },
+     "wrong": {
+      "I can find nobody not.": {
+       "en": "This still has two negatives.",
+       "zh": "还是两个否定。"
+      },
+      "I can't find nobody never.": {
+       "en": "Three negatives now!",
+       "zh": "变成三个否定了！"
+      },
+      "I not find nobody.": {
+       "en": "Two negatives and wrong grammar.",
+       "zh": "两个否定，语法也错。"
+      }
+     },
+     "img": "issie/e6-cancel.svg"
+    },
+    {
+     "q": "y = x + 3. If x = 7, y = ?",
+     "options": [
+      "21",
+      "10",
+      "4",
+      "73"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Replace x with 7 and follow the rule: y = 7 + 3 = 10.",
+      "zh": "把 x 换成 7，按规律算：y = 7 + 3 = 10。"
+     },
+     "wrong": {
+      "21": {
+       "en": "21 is 7 × 3. The rule says ADD 3.",
+       "zh": "21 是 7 × 3。规律是加 3。"
+      },
+      "4": {
+       "en": "4 is 7 − 3. The rule says add 3.",
+       "zh": "4 是 7 − 3。规律是加 3。"
+      },
+      "73": {
+       "en": "73 writes the digits side by side. The + means add: 7 + 3.",
+       "zh": "73 是把数字并排写。+ 表示加：7 + 3。"
+      }
+     },
+     "qzh": "y = x + 3。如果 x = 7，y 等于多少？",
+     "img": "issie/m6-table.svg"
+    },
+    {
+     "q": "The point (4, 0) is...",
+     "options": [
+      "on the y-axis",
+      "on the x-axis"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "In (4, 0), y = 0, so you go 4 across and 0 up. You stay on the across line, which is the x-axis.",
+      "zh": "(4, 0) 里 y = 0，所以往右 4、往上 0。你停在横线上，就是 x 轴。"
+     },
+     "wrong": {
+      "on the y-axis": {
+       "en": "Points on the y-axis have x = 0, like (0, 4). This point has x = 4, so it moved across.",
+       "zh": "y 轴上的点 x = 0，比如 (0, 4)。这个点 x = 4，已经往右走了。"
+      }
+     },
+     "qzh": "点 (4, 0) 在……",
+     "ozh": {
+      "on the y-axis": "y 轴上",
+      "on the x-axis": "x 轴上"
+     },
+     "img": "issie/w15-grid.svg"
+    },
+    {
+     "q": "A hurricane and a tornado both...",
+     "options": [
+      "form over warm oceans",
+      "last for weeks",
+      "spin around low air pressure",
+      "are hundreds of km wide"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Both spin around a low-pressure centre. Only hurricanes form over oceans and last long.",
+      "zh": "两者都围着低气压中心旋转。只有飓风在海上形成、持续很久。"
+     },
+     "wrong": {
+      "form over warm oceans": {
+       "en": "Only hurricanes form over warm oceans. Tornadoes form over LAND.",
+       "zh": "只有飓风在温暖的海上形成。龙卷风在陆地上形成。"
+      },
+      "last for weeks": {
+       "en": "Hurricanes can last weeks, but tornadoes last only minutes.",
+       "zh": "飓风能持续几周，但龙卷风只有几分钟。"
+      },
+      "are hundreds of km wide": {
+       "en": "Hurricanes are hundreds of km wide, but tornadoes are usually less than 1 km.",
+       "zh": "飓风有几百公里宽，但龙卷风通常不到 1 公里。"
+      }
+     },
+     "qzh": "飓风和龙卷风都……",
+     "ozh": {
+      "form over warm oceans": "在温暖的海上形成",
+      "last for weeks": "持续几个星期",
+      "spin around low air pressure": "绕着低气压旋转",
+      "are hundreds of km wide": "有几百公里宽"
+     },
+     "img": "issie/w14-compare.svg"
+    },
+    {
+     "q": "Which tool measures wind speed?",
+     "options": [
+      "barometer",
+      "anemometer",
+      "thermometer",
+      "hygrometer"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "\"Anemo\" means wind. The anemometer's cups catch the wind and spin: faster spinning means faster wind.",
+      "zh": "anemo 是“风”。风速计的杯子被风吹得转起来：转得越快，风越大。"
+     },
+     "wrong": {
+      "barometer": {
+       "en": "A barometer (baro = pressure) measures AIR PRESSURE.",
+       "zh": "气压计（baro = 压力）测量气压。"
+      },
+      "thermometer": {
+       "en": "A thermometer (thermo = heat) measures TEMPERATURE.",
+       "zh": "温度计（thermo = 热）测量温度。"
+      },
+      "hygrometer": {
+       "en": "A hygrometer (hygro = wet) measures HUMIDITY.",
+       "zh": "湿度计（hygro = 湿）测量湿度。"
+      }
+     },
+     "qzh": "哪个工具测量风速？",
+     "ozh": {
+      "barometer": "气压计",
+      "anemometer": "风速计",
+      "thermometer": "温度计",
+      "hygrometer": "湿度计"
+     },
+     "img": "issie/w11-anemometer.svg"
+    },
+    {
+     "q": "A metal spoon in hot soup gets hot. This is...",
+     "qzh": "金属勺在热汤里变烫，这是……",
+     "options": [
+      "conduction",
+      "convection",
+      "radiation",
+      "evaporation"
+     ],
+     "ozh": {
+      "conduction": "传导",
+      "convection": "对流",
+      "radiation": "辐射",
+      "evaporation": "蒸发"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Conduction is heat moving by touching: the hot soup touches the spoon.",
+      "zh": "传导是通过接触传热：热汤接触勺子。"
+     },
+     "wrong": {
+      "convection": {
+       "en": "Convection is heat carried by moving liquid or gas in a loop.",
+       "zh": "对流是流动的液体或气体循环带走热量。"
+      },
+      "radiation": {
+       "en": "Radiation is heat as rays, with no touching, like the Sun.",
+       "zh": "辐射是不用接触的热射线，像太阳。"
+      },
+      "evaporation": {
+       "en": "Evaporation is liquid turning to gas, not a way heat moves.",
+       "zh": "蒸发是液体变气体，不是传热方式。"
+      }
+     },
+     "img": "issie/w12-conduction.svg"
+    },
+    {
+     "q": "Which is equivalent to 2(x + 3)?",
+     "qzh": "哪个等于 2(x + 3)？",
+     "options": [
+      "2x + 6",
+      "2x + 3",
+      "x + 6",
+      "2x + 5"
+     ],
+     "ozh": {
+      "2x + 6": "2x + 6",
+      "2x + 3": "2x + 3",
+      "x + 6": "x + 6",
+      "2x + 5": "2x + 5"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Multiply 2 by EVERY term: 2 × x = 2x, 2 × 3 = 6.",
+      "zh": "2 要乘括号里每一项：2x + 6。"
+     },
+     "wrong": {
+      "2x + 3": {
+       "en": "The 3 must be multiplied by 2 too.",
+       "zh": "3 也要乘 2。"
+      },
+      "x + 6": {
+       "en": "The x must be multiplied by 2 too.",
+       "zh": "x 也要乘 2。"
+      },
+      "2x + 5": {
+       "en": "2 × 3 = 6, not 5.",
+       "zh": "2 × 3 = 6。"
+      }
+     },
+     "img": "issie/m3-distribute.svg"
+    },
+    {
+     "q": "Which word is a negative word?",
+     "qzh": "哪个是否定词？",
+     "options": [
+      "hardly",
+      "happy",
+      "always",
+      "every"
+     ],
+     "ozh": {
+      "hardly": "",
+      "happy": "",
+      "always": "",
+      "every": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hardly, barely and scarcely are negative words too.",
+      "zh": "hardly、barely、scarcely 也是否定词。"
+     },
+     "wrong": {
+      "happy": {
+       "en": "Happy is a feeling word, not negative.",
+       "zh": "happy 不是否定词。"
+      },
+      "always": {
+       "en": "Always means every time.",
+       "zh": "always 是总是。"
+      },
+      "every": {
+       "en": "Every means all.",
+       "zh": "every 是每个。"
+      }
+     },
+     "img": "issie/e6-words.svg"
+    },
+    {
+     "q": "Graph x ≥ 4: the circle on 4 is...",
+     "qzh": "画 x ≥ 4：4 上的圆是……",
+     "options": [
+      "closed, arrow right",
+      "open, arrow right",
+      "closed, arrow left",
+      "open, arrow left"
+     ],
+     "ozh": {
+      "closed, arrow right": "实心，向右",
+      "open, arrow right": "空心，向右",
+      "closed, arrow left": "实心，向左",
+      "open, arrow left": "空心，向左"
+     },
+     "answer": 0,
+     "why": {
+      "en": "≥ includes 4, so a closed circle. Bigger numbers, so arrow right.",
+      "zh": "≥ 包括 4，用实心圆；更大的数，箭头向右。"
+     },
+     "wrong": {
+      "open, arrow right": {
+       "en": "Open is for > or <, when 4 is NOT included.",
+       "zh": "空心用于 > 或 <。"
+      },
+      "closed, arrow left": {
+       "en": "Left is for smaller numbers (≤).",
+       "zh": "向左是更小的数。"
+      },
+      "open, arrow left": {
+       "en": "Both are wrong: 4 is included and the arrow goes right.",
+       "zh": "两个都错。"
+      }
+     },
+     "img": "issie/m5-solutions.svg"
+    },
+    {
+     "q": "n − 15 = 30. n = ?",
+     "options": [
+      "15",
+      "45",
+      "2",
+      "450"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Undo \"− 15\" with \"+ 15\" on both sides: n = 30 + 15 = 45. Check: 45 − 15 = 30 ✓.",
+      "zh": "用“+ 15”抵消“− 15”，两边都加：n = 30 + 15 = 45。检查：45 − 15 = 30 ✓。"
+     },
+     "wrong": {
+      "15": {
+       "en": "15 is 30 − 15, subtracting again. Check: 15 − 15 = 0.",
+       "zh": "15 是 30 − 15，又减了一次。检查：15 − 15 = 0。"
+      },
+      "2": {
+       "en": "2 is 30 ÷ 15. The equation has subtraction, so undo it with addition. Check: 2 − 15 is below zero.",
+       "zh": "2 是 30 ÷ 15。等式里是减法，要用加法抵消。检查：2 − 15 小于 0。"
+      },
+      "450": {
+       "en": "450 is 30 × 15. Undo subtraction with addition. Check: 450 − 15 = 435.",
+       "zh": "450 是 30 × 15。减法要用加法抵消。检查：450 − 15 = 435。"
+      }
+     },
+     "qzh": "n − 15 = 30。n 等于多少？",
+     "img": "issie/m4-undo-minus.svg"
+    },
+    {
+     "q": "The Arctic Circle is at...",
+     "options": [
+      "23.5° N",
+      "66.5° N",
+      "66.5° S",
+      "0°"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The polar circles are at 66.5°. \"Arctic\" is the NORTH (the Arctic Ocean is at the top of the world), so 66.5° N.",
+      "zh": "极圈在 66.5°。Arctic 是北边（北冰洋在地球顶部），所以是 66.5° N。"
+     },
+     "wrong": {
+      "23.5° N": {
+       "en": "23.5° N is the Tropic of Cancer, much closer to the equator.",
+       "zh": "23.5° N 是北回归线，离赤道近得多。"
+      },
+      "66.5° S": {
+       "en": "66.5° S is the ANTARCTIC Circle, in the south.",
+       "zh": "66.5° S 是南极圈，在南边。"
+      },
+      "0°": {
+       "en": "0° is the equator.",
+       "zh": "0° 是赤道。"
+      }
+     },
+     "qzh": "北极圈在……",
+     "img": "issie/w9-lines.svg"
+    },
+    {
+     "q": "6k = 48. k = ?",
+     "qzh": "6k = 48，k = ?",
+     "options": [
+      "8",
+      "42",
+      "54",
+      "288"
+     ],
+     "ozh": {
+      "8": "8",
+      "42": "42",
+      "54": "54",
+      "288": "288"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Divide both sides by 6: 48 ÷ 6 = 8. Check: 6 × 8 = 48.",
+      "zh": "两边除以 6：k = 8。"
+     },
+     "wrong": {
+      "42": {
+       "en": "Do not subtract 6. 6k means 6 × k, so divide.",
+       "zh": "6k 是乘法，要除。"
+      },
+      "54": {
+       "en": "Adding 6 does not undo × 6.",
+       "zh": "加 6 不能抵消乘 6。"
+      },
+      "288": {
+       "en": "Multiplying again makes it bigger. Divide.",
+       "zh": "要除，不是乘。"
+      }
+     },
+     "img": "issie/m1-balance.svg"
+    },
+    {
+     "q": "good → better → ___",
+     "qzh": "good → better → ___",
+     "options": [
+      "best",
+      "goodest",
+      "most good",
+      "bestest"
+     ],
+     "ozh": {
+      "best": "",
+      "goodest": "",
+      "most good": "",
+      "bestest": ""
+     },
+     "answer": 0,
+     "why": {
+      "en": "Good is irregular: good, better, best.",
+      "zh": "good 是不规则的：good, better, best。"
+     },
+     "wrong": {
+      "goodest": {
+       "en": "Goodest is not a word.",
+       "zh": "goodest 不是单词。"
+      },
+      "most good": {
+       "en": "Good changes to best.",
+       "zh": "good 变成 best。"
+      },
+      "bestest": {
+       "en": "Best is already the top. No -est.",
+       "zh": "best 已经是最高级。"
+      }
+     },
+     "img": "issie/e5-irregular.svg"
+    },
+    {
+     "q": "Boiling water moving in a pot is...",
+     "options": [
+      "convection",
+      "conduction",
+      "radiation"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Convection is heat carried by a moving liquid or gas. Hot water at the bottom rises, cooler water at the top sinks, and the water goes round in a loop: a convection current.",
+      "zh": "对流是热被流动的液体或气体带走。底部的热水上升，顶部较凉的水下沉，水就绕着圈流动：对流环流。"
+     },
+     "wrong": {
+      "conduction": {
+       "en": "Conduction heats the POT itself (touching the stove). The water moving around in a loop is convection.",
+       "zh": "传导是加热锅本身（锅碰着炉子）。水绕圈流动是对流。"
+      },
+      "radiation": {
+       "en": "Radiation is rays crossing a gap, like sunlight. Here the water itself moves.",
+       "zh": "辐射是隔空的射线，比如阳光。这里是水自己在流动。"
+      }
+     },
+     "qzh": "锅里沸腾的水在流动，这是……",
+     "ozh": {
+      "convection": "对流",
+      "conduction": "传导",
+      "radiation": "辐射"
+     },
+     "img": "issie/w12-convection.svg"
+    },
+    {
+     "q": "The unit for air pressure is...",
+     "options": [
+      "km/h",
+      "°C",
+      "%",
+      "millibars (mb)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Air pressure is measured with a barometer in millibars (mb), also called hectopascals (hPa). Normal sea-level pressure is about 1013 mb.",
+      "zh": "气压用气压计测量，单位是毫巴（mb），也叫百帕（hPa）。海平面正常气压约 1013 毫巴。"
+     },
+     "wrong": {
+      "km/h": {
+       "en": "km/h is for WIND SPEED.",
+       "zh": "km/h 是风速的单位。"
+      },
+      "°C": {
+       "en": "°C is for TEMPERATURE.",
+       "zh": "°C 是温度的单位。"
+      },
+      "%": {
+       "en": "Percent is for HUMIDITY.",
+       "zh": "百分比是湿度的单位。"
+      }
+     },
+     "qzh": "气压的单位是……",
+     "ozh": {
+      "millibars (mb)": "毫巴（mb）"
+     },
+     "img": "issie/w11-pressure.svg"
+    },
+    {
+     "q": "The coach chose Emma and ___.",
+     "options": [
+      "me",
+      "I"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Emma and ___ RECEIVE the action (the coach chose them), so they are the OBJECT. Objects take object pronouns: me. Cover \"Emma and\": The coach chose me.",
+      "zh": "Emma 和空格是接受动作的（教练选了他们），是宾语。宾语用宾格代词：me。遮住 Emma and：The coach chose me。"
+     },
+     "wrong": {
+      "I": {
+       "en": "\"I\" is a SUBJECT pronoun, for the one doing the action. Cover \"Emma and\": \"The coach chose I\" sounds wrong.",
+       "zh": "I 是主格，用于做动作的人。遮住 Emma and：The coach chose I 听起来不对。"
+      }
+     },
+     "qzh": "教练选了 Emma 和 ___。（选 I 或 me）",
+     "img": "issie/e4-object.svg"
+    },
+    {
+     "q": "Graph of x > 1: the circle on 1 is...",
+     "options": [
+      "closed",
+      "open"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "> means \"greater than\" with no equal line, so 1 itself is NOT a solution (1 > 1 is false). A number that is not included gets an OPEN (empty) circle.",
+      "zh": "> 是“大于”，没有等于线，所以 1 本身不是解（1 > 1 不成立）。不包括的数画空心圆。"
+     },
+     "wrong": {
+      "closed": {
+       "en": "A closed circle means 1 IS included, which is ≥. With > the circle stays open.",
+       "zh": "实心圆表示包括 1，那是 ≥。用 > 时画空心圆。"
+      }
+     },
+     "qzh": "x > 1 的图：1 上的圆是……",
+     "ozh": {
+      "closed": "实心的",
+      "open": "空心的"
+     },
+     "img": "issie/m5-solutions.svg"
+    },
+    {
+     "q": "About how much of the air is oxygen?",
+     "qzh": "空气中大约多少是氧气？",
+     "options": [
+      "21%",
+      "78%",
+      "1%",
+      "50%"
+     ],
+     "ozh": {
+      "21%": "21%",
+      "78%": "78%",
+      "1%": "1%",
+      "50%": "50%"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Oxygen is about 21% of the air. Nitrogen is about 78%.",
+      "zh": "氧气约占 21%，氮气约占 78%。"
+     },
+     "wrong": {
+      "78%": {
+       "en": "78% is nitrogen, the most common gas.",
+       "zh": "78% 是氮气，最多的气体。"
+      },
+      "1%": {
+       "en": "About 1% is argon and other gases.",
+       "zh": "约 1% 是氩气等其他气体。"
+      },
+      "50%": {
+       "en": "No gas is half the air. Nitrogen 78%, oxygen 21%.",
+       "zh": "没有气体占一半。"
+      }
+     },
+     "img": "issie/w10-gases.svg"
+    },
+    {
+     "q": "10 − 2³ = ?",
+     "options": [
+      "512",
+      "16",
+      "4",
+      "2"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Order of operations: Exponents come BEFORE subtraction. 2³ = 2 × 2 × 2 = 8, then 10 − 8 = 2.",
+      "zh": "运算顺序：先算指数，再算减法。2³ = 2 × 2 × 2 = 8，然后 10 − 8 = 2。"
+     },
+     "wrong": {
+      "512": {
+       "en": "512 is (10 − 2)³ = 8³: it subtracted first. Exponents must be done before subtracting.",
+       "zh": "512 是 (10 − 2)³ = 8³，先减了。要先算指数再减。"
+      },
+      "16": {
+       "en": "2³ is 8, so 10 − 8 must be less than 10. 16 is too big.",
+       "zh": "2³ 是 8，10 − 8 一定比 10 小。16 太大了。"
+      },
+      "4": {
+       "en": "4 is 10 − 6, using 2 × 3 = 6. But 2³ means 2 × 2 × 2 = 8, not 2 × 3.",
+       "zh": "4 是 10 − 6，用了 2 × 3 = 6。但 2³ 是 2 × 2 × 2 = 8，不是 2 × 3。"
+      }
+     },
+     "qzh": "10 − 2³ 等于多少？",
+     "img": "issie/m3-order.svg"
+    }
+   ],
+   "canNow": {
+    "en": "I can answer mixed midterm questions.",
+    "zh": "我会做期中混合题了。"
    }
   }
  ]
