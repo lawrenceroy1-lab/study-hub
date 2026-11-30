@@ -310,7 +310,7 @@
     /* Three small groups so the menu is easy to scan: My work, Learn, Extra. */
     var st = S.student, items = [['g', 'My work', '我的功课'], ['today', '#/', '🏠', 'Today', '今天'], ['homework', '#/homework', '📝', 'Homework', '作业'],
       ['review', '#/review', '📋', 'Homework Review', '作业讲评'], ['class', '#/class', '👩‍🏫', 'Class with Roy', '和 Roy 上课'],
-      ['calendar', '#/calendar', '📅', 'Calendar', '日历'], ['g', 'Learn', '学习'], ['subjects', '#/subject', '🗂️', 'Subjects', '科目']];
+      ['calendar', '#/calendar', '📅', 'Calendar', '日历'], ['g', 'Learn', '学习'], ['words', '#/words', '🔤', 'Words of the Week', '本周单词'], ['subjects', '#/subject', '🗂️', 'Subjects', '科目']];
     if (st.mainBook) items.push(['book', '#/book', '📖', 'Main Book', '主课本']);
     if (st.schoolHomework) items.push(['school', '#/school', '🏫', 'School homework', '学校作业']);
     if (st.library) items.push(['library', '#/library', '📚', 'Library', '资料库']);
@@ -385,12 +385,13 @@
     if (parts[0] === 'review') return parts[3] ? renderTry(parts[1], parts[2], +parts[3]) : renderTryList();
     if (parts[0] === 'results' || parts[0] === 'log') return renderResults();
     if (parts[0] === 'practice') return renderPractice();
+    if (parts[0] === 'words') return renderWords();
     if (parts[0] === 'w' && parts[1]) {
       return loadWeek(parts[1]).then(function (w) {
         if (parts[2] === 'reviews') renderResults();
         else if (parts[2] === 'review') renderReview(w, parts[3]);
         else if (parts[2] === 'day') renderDay(w, parts[3]);
-        else if (parts[2]) renderActivity(w, parts[2]); else renderWeek(w, false);
+        else if (parts[2]) renderActivity(w, parts[2], S.student.id === 'issie' && parts[3] === 'midterm'); else renderWeek(w, false);
       }).catch(renderError);
     }
     if (parts[0] === 'log') return renderLog();
@@ -683,13 +684,37 @@
         h('div', null, h('div', { class: 'plan-kind' }, hw ? E('Homework', '作业') : E('Class with Roy', '和 Roy 老师上课')),
           h(big ? 'h1' : 'h2', null, dayLabel(d.date)), d.title ? h('p', { class: 'plan-title' }, bi(d.title)) : null),
         statusChip(x)),
-      hw ? h('div', { class: 'box teach' }, E('Do it here on this website' + (mins ? ', about ' + mins + ' minutes' : '') + '. You do not need to print anything.',
-                                              '就在这个网站上做' + (mins ? '，大约 ' + mins + ' 分钟' : '') + '。不需要打印任何东西。'))
+      hw ? h('div', { class: 'box teach' }, E('Do it here on this website' + (mins ? ', about ' + mins + ' minutes' : '') + '. The only thing to print is the Words of the Week sheet: write on it every day.',
+                                              '就在这个网站上做' + (mins ? '，大约 ' + mins + ' 分钟' : '') + '。只需要打印“本周单词”练习纸，每天在上面写。'))
          : h('div', { class: 'box teach' }, E('Roy goes through this with you in class. Nothing to do before class.', 'Roy 老师上课时和你一起做。上课前不用做任何事。')),
       steps.length ? h('ol', { class: 'plan-steps' }, steps) : null);
   }
 
   /* ---------------- Today ---------------- */
+  function midtermPrep(all, today) {
+    if (S.student.id !== 'issie' || today < '2026-11-30' || today > '2026-12-11') return null;
+    var entry = all.filter(function (x) { return x.w.week === '2026-11-30'; })[0];
+    if (!entry) return null;
+    var week = entry.w;
+    function links(items) {
+      return h('div', { class: 'step-links' }, items.filter(function (item) {
+        return week.activities.some(function (activity) { return activity.id === item[0]; });
+      }).map(function (item) {
+        return h('a', { class: 'step-link', href: '#/w/' + week.week + '/' + item[0] + '/midterm' },
+          E(item[1], item[2]));
+      }));
+    }
+    return h('section', { class: 'card', 'aria-labelledby': 'midterm-prep-title' },
+      h('h2', { id: 'midterm-prep-title' }, E('Midterm Prep', '期中复习')),
+      h('p', { class: 'muted' }, E('Exams on 8, 9 and 11 December', '考试日期为12月8日、9日和11日')),
+      h('h3', null, E('Review by subject', '按科目复习')),
+      links([['mid-math', 'Maths review', '数学复习'], ['mid-sci', 'Science review', '科学复习'],
+        ['mid-eng', 'English review', '英语复习']]),
+      h('h3', null, E('Mixed warm-ups', '综合热身练习')),
+      links([['warm8', '8 Dec warm-up', '12月8日热身练习'], ['warm9', '9 Dec warm-up', '12月9日热身练习'],
+        ['warm10', '10 Dec warm-up', '12月10日热身练习']]));
+  }
+
   function renderToday() {
     var holder = h('div', null, h('p', { class: 'muted' }, '…'));
     show(h('div', { class: 'page-head' },
@@ -703,7 +728,7 @@
       var late = all.filter(function (x) { return x.d.date < today && x.s && !x.s.done; });
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
-      var out = [];
+      var out = [midtermPrep(all, today)];
       var monday = mondayOf(today);
       var wkHw = all.filter(function (x) { return mondayOf(x.d.date) === monday && x.s && x.d.kind === 'homework'; });
       var wkDone = wkHw.filter(function (x) { return x.s.done; }).length;
@@ -919,16 +944,16 @@
 
   function renderWeek(w) { show(backLink(), weekBlock(w)); }
 
-  function activityHeader(a, backHref) {
-    return [backLink(backHref), h('h1', null, (a.icon || ICONS[a.type] || '') + ' ' + tx(a.title)),
+  function activityHeader(a, backHref, fromMidterm) {
+    return [fromMidterm ? h('a', { class: 'back', href: backHref }, E('← Back to Today', '返回今天')) : backLink(backHref), h('h1', null, (a.icon || ICONS[a.type] || '') + ' ' + tx(a.title)),
       a.intro ? h('div', { class: 'box teach' }, bi(a.intro)) : null];
   }
-  function renderActivity(w, id) {
+  function renderActivity(w, id, fromMidterm) {
     var a = (w.activities || []).filter(function (x) { return x.id === id; })[0];
     if (!a) return renderError();
-    var ctx = { week: w.week, name: tx(a.title), en: (typeof a.title === 'string' ? a.title : a.title.en), back: placedIds(w)[a.id] || '#/' };
+    var ctx = { week: w.week, name: tx(a.title), en: (typeof a.title === 'string' ? a.title : a.title.en), back: fromMidterm ? '#/' : placedIds(w)[a.id] || '#/' };
     var area = h('div');
-    show(activityHeader(a, ctx.back), area);
+    show(activityHeader(a, ctx.back, fromMidterm), area);
     var fn = ACT[a.type];
     if (!fn) return area.appendChild(h('p', null, 'Unknown activity.'));
     fn(a, ctx, area);
@@ -936,6 +961,114 @@
 
   /* ================= ACTIVITIES ================= */
   var ACT = {};
+
+  /* ---------- Words of the Week: every word with meaning, sound, picture and example; printable sheet; links to typing + sentences ---------- */
+  ACT.wordweek = function (a, ctx, area) {
+    var link = function (id, label, cls) { return id ? h('a', { class: 'btn big ' + (cls || ''), href: '#/w/' + ctx.week + '/' + id }, label) : null; };
+    add(area, [
+      a.dictation ? h('div', { class: 'box hint' }, h('b', null, '📝 ' + L('Dictation test with Roy: ', '和 Roy 的听写测试：')), bi(a.dictation, true)) : null,
+      h('div', { class: 'box teach' }, h('b', null, '✍️ ' + L('How to practise every day (10 to 15 minutes)', '每天怎么练（10 到 15 分钟）')),
+        h('ol', null, (a.how || []).map(function (x) { return h('li', null, bi(x, true)); }))),
+      h('div', { class: 'row center wrap' },
+        a.pdf ? h('a', { class: 'btn big green', href: '../' + a.pdf, target: '_blank', rel: 'noopener', download: '' }, '🖨️ ' + L('Download the worksheet (PDF)', '下载练习纸（PDF）')) : null,
+        link(a.spelling, '⌨️ ' + L('Type the words', '打字练单词')),
+        link(a.sentences, '💬 ' + L('Sentence practice', '句子练习'), 'blue'))]);
+    var list = h('div', { class: 'ww-list' });
+    a.words.forEach(function (w, n) {
+      var pic = h('div', { class: 'ww-pic hidden' },
+        w.img ? picFig(w.img) : (w.pic ? h('div', { class: 'ww-emoji' }, w.pic) : null),
+        w.sentence ? h('div', { class: 'ww-sent' }, h('b', null, L('Example: ', '例句：')), bi({ en: w.sentence, zh: w.szh }, true),
+          h('button', { class: 'btn ghost small', onclick: function () { say(w.sentence); } }, '🔊')) : null);
+      var btn = h('button', { class: 'btn blue small', onclick: function () { var hid = pic.classList.toggle('hidden'); btn.textContent = hid ? '🖼️ ' + L('Explain with a picture', '看图解释') : '🙈 ' + L('Hide', '收起'); } }, '🖼️ ' + L('Explain with a picture', '看图解释'));
+      add(list, h('div', { class: 'card ww-word' },
+        h('div', { class: 'ww-top' }, h('span', { class: 'ww-n' }, String(n + 1)), h('span', { class: 'ww-w' }, w.word),
+          h('button', { class: 'btn ghost small', 'aria-label': 'Hear ' + w.word, onclick: function () { say(w.word); } }, '🔊'),
+          h('button', { class: 'btn ghost small', onclick: function () { say(w.word, true); } }, '🐢')),
+        w.parts ? h('div', { class: 'ww-parts' }, L('Say it in parts: ', '分开读：') + w.parts) : null,
+        h('div', { class: 'ww-mean' }, bi({ en: w.meaning, zh: w.zh })),
+        btn, pic));
+    });
+    add(area, list);
+  };
+
+  /* ---------- Sentence practice: look, cover, type, check (mistakes are OK, just try) ---------- */
+  ACT.sentences = function (a, ctx, area) {
+    var items = a.items.slice(), i = 0, firstTry = 0, tries = {}, missed = [], t0 = Date.now();
+    function clean(w) { return w.toLowerCase().replace(/[^a-z0-9'’-]/g, '').replace(/’/g, "'"); }
+    function words(s) { return s.trim().split(/\s+/).filter(Boolean); }
+    function look() {
+      var it = items[i]; clear(area);
+      var big = h('div', { class: 'sent-big' }, words(it.sentence).map(function (w) { return h('span', { class: clean(w) === clean(it.word) ? 'sent-key' : '' }, w + ' '); }));
+      add(area, h('div', { class: 'card' },
+        h('div', { class: 'stats' }, (i + 1) + ' / ' + items.length + '   ⭐ ' + firstTry),
+        h('div', { class: 'quick-head' }, '👀 ' + L('1. Look and read it out loud', '1. 看一看，大声读出来')),
+        big, it.zh ? h('div', { class: 'zh', lang: 'zh' }, it.zh) : null,
+        h('div', { class: 'row center' }, h('button', { class: 'btn ghost', onclick: function () { say(it.sentence); } }, '🔊 ' + L('Hear it', '听')),
+          h('button', { class: 'btn ghost', onclick: function () { say(it.sentence, true); } }, '🐢 ' + L('Slow', '慢速'))),
+        h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: type }, '🙈 ' + L('2. Cover it and type it', '2. 盖住，打出来')))));
+    }
+    function type() {
+      var it = items[i]; clear(area);
+      var input = h('textarea', { class: 'sent-input', rows: 2, autocapitalize: 'off', autocomplete: 'off', spellcheck: 'false', placeholder: L('Type the sentence here...', '在这里打句子……') });
+      var fb = h('div');
+      var ctl = h('div', { class: 'row center' }, h('button', { class: 'btn ghost', onclick: look }, '👀 ' + L('Look again', '再看一次')),
+          h('button', { class: 'btn big', onclick: function () { if (!input.value.trim()) { input.focus(); return; } ctl.remove(); check(input, fb); } }, '✅ ' + L('Check', '检查')));
+      add(area, h('div', { class: 'card' },
+        h('div', { class: 'stats' }, (i + 1) + ' / ' + items.length + '   ⭐ ' + firstTry),
+        h('div', { class: 'quick-head' }, '⌨️ ' + L('Type it from memory. Mistakes are OK, just try!', '凭记忆打出来。错了没关系，试一试！')),
+        h('div', { class: 'muted small' }, L('Key word: ', '关键词：') + it.word),
+        input, fb, ctl));
+      input.focus();
+    }
+    function check(input, fb) {
+      var it = items[i], typed = input.value.trim();
+      if (!typed) { input.focus(); return; }
+      tries[i] = (tries[i] || 0) + 1;
+      var want = words(it.sentence), got = words(typed), wrong = 0;
+      var shown = want.map(function (w, k) { var ok = got[k] != null && clean(got[k]) === clean(w); if (!ok) wrong++; return h('span', { class: ok ? 'w-ok' : 'w-bad' }, w + ' '); });
+      if (got.length > want.length) wrong += got.length - want.length;
+      var cap = /^[A-Z]/.test(typed), stop = /[.!?]$/.test(typed);
+      var perfect = !wrong && cap && stop;
+      if (perfect && tries[i] === 1) firstTry++;
+      if (!perfect && missed.indexOf(it.word) < 0) missed.push(it.word);
+      clear(fb);
+      add(fb, h('div', { class: 'box ' + (perfect ? 'ans pop' : 'bad') },
+        perfect ? h('div', { class: 'praise' }, '⭐ ' + praise()) : h('div', null, h('b', null, L('Good try! Green is right, red needs fixing:', '很好的尝试！绿色是对的，红色要改：'))),
+        h('div', { class: 'sent-big' }, shown),
+        h('div', { class: 'small' }, (cap ? '✅' : '❌') + ' ' + L('capital letter at the start', '开头大写'), '   ', (stop ? '✅' : '❌') + ' ' + L('full stop at the end', '结尾句号'),
+          '   ', (wrong ? '❌ ' + wrong + L(' word(s) to fix', ' 个词要改') : '✅ ' + L('all words right', '每个词都对'))),
+        h('div', { class: 'small muted' }, L('You typed: ', '你打的：') + typed)));
+      add(fb, h('div', { class: 'row center' },
+        perfect ? null : h('button', { class: 'btn ghost', onclick: look }, '🔁 ' + L('Look, cover and try again', '再看一次，盖住再试')),
+        h('button', { class: 'btn big', onclick: next }, i < items.length - 1 ? T('next') : '🏁 ' + L('Finish', '完成'))));
+      input.disabled = true;
+    }
+    function next() { if (i < items.length - 1) { i++; look(); } else finish(); }
+    function finish() {
+      var secs = (Date.now() - t0) / 1000;
+      record(ctx.en, ctx.week, firstTry, items.length, secs, missed);
+      clear(area);
+      add(area, h('div', { class: 'card center' },
+        h('h2', null, '🎉 ' + L('All sentences done!', '所有句子都完成了！')), h('div', { class: 'bigscore' }, firstTry + ' / ' + items.length),
+        h('p', { class: 'small muted' }, L('Perfect on the first try. Every try helps your English grow!', '第一次就全对的句子数。每一次尝试都让你的英语进步！')),
+        missed.length ? h('div', { class: 'box hint' }, h('b', null, L('Practise these again: ', '再练练这些：')), missed.join(', ')) : null,
+        canNow(a),
+        h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: function () { i = 0; firstTry = 0; tries = {}; missed = []; t0 = Date.now(); look(); } }, T('again')))));
+    }
+    look();
+  };
+
+  /* Words of the Week from the menu: open the newest week that has one */
+  function renderWords() {
+    Promise.all(weekIds().map(function (id) { return loadWeek(id).catch(function () { return null; }); })).then(function (weeks) {
+      for (var k = 0; k < weeks.length; k++) {
+        var w = weeks[k]; if (!w) continue;
+        var a = (w.activities || []).filter(function (x) { return x.type === 'wordweek'; })[0];
+        if (a) { renderActivity(w, a.id); return; }
+      }
+      show(h('h1', null, E('Words of the Week', '本周单词')), h('p', { class: 'muted' }, E('No words yet this week.', '本周还没有单词。')));
+    });
+  }
 
   /* ---------- 1. SPELLING ---------- */
   ACT.spelling = function (a, ctx, area) {

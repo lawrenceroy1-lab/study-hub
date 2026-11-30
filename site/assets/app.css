@@ -711,3 +711,20 @@ span.chip { min-height: 0; min-width: 0; border: 0; cursor: default; }   /* stat
 .step-nums { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 8px 0; }
 .step-nums .chip.done { opacity: .6; }
 .step-now { font-size: 1.05em; font-weight: 600; }
+
+.ww-word { padding: 14px 16px; margin: 10px 0; }
+.ww-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ww-n { background: var(--accent-soft, #eef); color: var(--accent, #333); border-radius: 999px; min-width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: .85em; }
+.ww-w { font-size: 1.6em; font-weight: 800; letter-spacing: .02em; }
+.ww-parts { color: var(--muted); margin: 4px 0; font-weight: 600; }
+.ww-mean { margin: 6px 0 10px; }
+.ww-pic { margin-top: 10px; }
+.ww-emoji { font-size: 64px; text-align: center; line-height: 1.2; }
+.ww-sent { margin-top: 8px; }
+.btn.small { min-height: 36px; padding: 4px 12px; font-size: .9em; }
+.sent-big { font-size: 1.3em; font-weight: 700; line-height: 1.6; margin: 10px 0; }
+.sent-key { color: var(--accent, #7b3fe4); text-decoration: underline; }
+.sent-input { width: 100%; font-size: 1.2em; padding: 12px; border-radius: 12px; border: 2px solid var(--line); box-sizing: border-box; font-family: inherit; }
+.w-ok { color: #1f8a4c; }
+.w-bad { color: #d23a5a; text-decoration: underline wavy; }
+.row.wrap { flex-wrap: wrap; }
