@@ -161,7 +161,9 @@ def check_mcq(where, qs, need_why=True):
 
 # ---------- spelling ----------
 def check_spelling(where, student, week, a):
-    src = ROOT / "checks" / "lists" / student / f"{week}.txt"
+    src = ROOT / "checks" / "lists" / student / f"{week}-{a['id']}.txt"
+    if not src.exists():
+        src = ROOT / "checks" / "lists" / student / f"{week}.txt"
     words = [w["word"] for w in a["words"]]
     if not src.exists():
         bad(where, f"no source list at {src.relative_to(ROOT)}. Run extract_spelling_list.py first.")
