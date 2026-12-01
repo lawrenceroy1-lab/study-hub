@@ -2716,7 +2716,7 @@
       h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' }),
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '4';
+  var IMGV = '5';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex) {
     if (!ex) return null;

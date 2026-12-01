@@ -3194,21 +3194,33 @@
      },
      "points": [
       {
-       "en": "Wrong way: 1 1/2 × 2 1/3, do 1 × 2 = 2 and 1/2 × 1/3 = 1/6, and say 2 1/6. That misses a lot!",
-       "zh": "错误做法：1 1/2 × 2 1/3，算 1 × 2 = 2 和 1/2 × 1/3 = 1/6，说答案是 2 1/6。这样漏掉了很多！"
+       "en": "Question: 2 1/2 × 2 = ?",
+       "zh": "题目：2 1/2 × 2 = ？"
       },
       {
-       "en": "Always change to improper fractions FIRST.",
-       "zh": "一定要先变成假分数。"
+       "en": "Step 1: change to an improper fraction. 2 1/2 = 5/2.",
+       "zh": "第 1 步：变成假分数。2 1/2 = 5/2。"
       },
       {
-       "en": "Check by estimating: 1 1/2 is about 1.5 and 2 1/3 is about 2, so the answer is about 3. 3 1/2 makes sense.",
-       "zh": "用估算检查：1 1/2 约等于 1.5，2 1/3 约等于 2，答案大约是 3。3 1/2 是合理的。"
+       "en": "Step 2: multiply. 5/2 × 2/1 = 10/2.",
+       "zh": "第 2 步：相乘。5/2 × 2/1 = 10/2。"
+      },
+      {
+       "en": "Step 3: simplify. 10/2 = 5. The answer is 5.",
+       "zh": "第 3 步：化简。10/2 = 5。答案是 5。"
+      },
+      {
+       "en": "Check: 2 1/2 + 2 1/2 = 5. ✓",
+       "zh": "检查：2 1/2 + 2 1/2 = 5。✓"
+      },
+      {
+       "en": "The trap: 2 × 2 = 4 and keep the 1/2 gives 4 1/2. That is wrong, because the 1/2 was not multiplied too.",
+       "zh": "陷阱：2 × 2 = 4，再留下 1/2，得 4 1/2。这是错的，因为 1/2 也要乘。"
       }
      ],
      "remember": {
-      "en": "improper first, then multiply, then estimate to check",
-      "zh": "先变假分数，再乘，再估算检查"
+      "en": "Change to improper fractions first. Never multiply only the whole numbers.",
+      "zh": "先变成假分数。不要只乘整数部分。"
      },
      "img": {
       "src": "daisy/m5-trap.svg",
@@ -3217,29 +3229,48 @@
        "zh": "陷阱：不要把两部分分开乘"
       },
       "caption": {
-       "en": "Multiplying the parts on their own misses two pieces.",
-       "zh": "只把各部分分开乘会漏掉两块。"
+       "en": "Two lots of 2 1/2 make 5, not 4 1/2.",
+       "zh": "两个 2 1/2 是 5，不是 4 1/2。"
       }
      },
      "example": {
       "explain": {
-       "en": "2 1/2 × 2. Wrong way: 2 × 2 = 4, and 1/2 stays, so 4 1/2. Right way: 5/2 × 2/1 = 10/2 = 5. Estimate: 2 1/2 twice is 2 1/2 + 2 1/2 = 5. The wrong way lost half!",
-       "zh": "2 1/2 × 2。错误：2 × 2 = 4，留下 1/2，得 4 1/2。正确：5/2 × 2/1 = 5。估算：2 1/2 + 2 1/2 = 5。"
+       "en": "1 1/2 × 2. Step 1: 1 1/2 = 3/2. Step 2: 3/2 × 2/1 = 6/2. Step 3: 6/2 = 3. Check: 1 1/2 + 1 1/2 = 3. ✓ (The trap answer would be 2 1/2.)",
+       "zh": "1 1/2 × 2。第 1 步：1 1/2 = 3/2。第 2 步：3/2 × 2/1 = 6/2。第 3 步：6/2 = 3。检查：1 1/2 + 1 1/2 = 3。✓（陷阱答案是 2 1/2。）"
       },
       "more": [
        {
-        "en": "1 1/2 × 1 1/2: wrong = 1 1/4, right = 2 1/4",
-        "zh": "错 1 1/4，对 2 1/4"
+        "en": "3 1/2 × 2 = 7/2 × 2/1 = 14/2 = 7 (not 6 1/2)",
+        "zh": "3 1/2 × 2 = 7/2 × 2/1 = 14/2 = 7（不是 6 1/2）"
        },
        {
-        "en": "2 1/2 × 4: right = 10 (about 2.5 × 4 = 10)",
-        "zh": "对 = 10"
+        "en": "2 1/2 × 4 = 5/2 × 4/1 = 20/2 = 10 (not 8 1/2)",
+        "zh": "2 1/2 × 4 = 5/2 × 4/1 = 20/2 = 10（不是 8 1/2）"
        }
       ]
      },
      "fun": {
       "en": "Multiplying the parts on their own is like eating only the crust and calling it pizza!",
       "zh": "只乘整数和分数部分，就像只吃饼边就说吃了披萨！"
+     },
+     "quick": {
+      "q": "1 1/2 × 4 = ?",
+      "qzh": "1 1/2 × 4 = ？",
+      "options": [
+       "4 1/2",
+       "6"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "1 1/2 = 3/2. 3/2 × 4/1 = 12/2 = 6. Check: 1 1/2 four times is 1 1/2 + 1 1/2 + 1 1/2 + 1 1/2 = 6.",
+       "zh": "1 1/2 = 3/2。3/2 × 4/1 = 12/2 = 6。检查：4 个 1 1/2 相加 = 6。"
+      },
+      "wrong": {
+       "4 1/2": {
+        "en": "4 1/2 is the trap: 1 × 4 = 4 and the 1/2 was kept, not multiplied. 1/2 × 4 = 2, so 4 + 2 = 6.",
+        "zh": "4 1/2 是陷阱：1 × 4 = 4，1/2 没有乘。1/2 × 4 = 2，所以 4 + 2 = 6。"
+       }
+      }
      }
     },
     {
