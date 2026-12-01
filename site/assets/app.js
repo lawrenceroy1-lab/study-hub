@@ -502,6 +502,8 @@
     var w = null, ww = null;
     for (var k = 0; k < wks.length; k++) { var a0 = (wks[k].activities || []).filter(function (x) { return x.type === 'wordweek'; })[0]; if (a0 && wks[k].week <= today) { w = wks[k]; ww = a0; break; } }
     if (!ww) return null;
+    var pz = S.student.wordsPause;
+    if (pz && today <= pz.until) return h('div', { class: 'card tw-card' }, h('h2', null, '🔤 ' + L('Words of the Week: resting', '本周单词：暂停')), h('p', { class: 'small muted' }, bi(pz.note)));
     var title = function (id) { var a = actById(w, id); return a ? (typeof a.title === 'string' ? a.title : a.title.en) : '\u0000'; };
     var spT = title(ww.spelling), seT = title(ww.sentences);
     var log = lsGet(key('results'), []), wrote = lsGet(key('ww_wrote'), []);
@@ -521,6 +523,8 @@
     return h('div', { class: 'card tw-card' + (allDone ? ' done' : '') },
       h('div', { class: 'tw-head' }, h('h2', null, '🔤 ' + L("Today's words", '今天的单词')),
         streak ? h('span', { class: 'tw-streak' }, '🔥 ' + streak + L(streak === 1 ? ' day' : ' days in a row', ' 天连续')) : null),
+      ww.pdf ? h('a', { class: 'btn big tw-print', href: '../' + ww.pdf, target: '_blank', rel: 'noopener', download: '' }, '🖨️ ' + L("Print this week's words sheet (PDF)", '打印本周单词练习纸（PDF）')) : null,
+      ww.pdf ? h('p', { class: 'small muted' }, L('Download it, print a copy for every day, write on it, bring it to class.', '下载、每天打印一张、在纸上写、带到课上。')) : null,
       h('p', { class: 'small muted' }, L('Every day, 10 to 15 minutes. Mistakes are OK, just try!', '每天 10 到 15 分钟。错了没关系，试一试！'),
         ww.dictation ? h('span', null, ' 📝 ' + L('Dictation: ', '听写：'), bi(ww.dictation)) : null),
       row(d0.w, E('Write on my sheet: each word 3 times, cover, write once', '在练习纸上写：每个词写 3 遍，盖住写 1 遍'),
@@ -688,6 +692,7 @@
     var w = x.w, d = x.d, s = x.s, hw = d.kind === 'homework';
     var acts = (d.activities || []).map(function (id) { return actById(w, id); }).filter(Boolean);
     var wwA = acts.filter(function (a) { return a.type === 'wordweek'; })[0];
+    if (S.student.wordsPause && d.date <= S.student.wordsPause.until) wwA = null;
     acts = acts.filter(function (a) { return a.type !== 'wordweek'; });
     var quizzes = acts.filter(function (a) { return a.type === 'hwquiz'; });
     var practice = acts.filter(function (a) { return a.type !== 'hwquiz'; });
