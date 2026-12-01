@@ -504,6 +504,14 @@
     if (!ww) return null;
     var pz = S.student.wordsPause;
     if (pz && today <= pz.until) return h('div', { class: 'card tw-card' }, h('h2', null, '🔤 ' + L('Words of the Week: resting', '本周单词：暂停')), h('p', { class: 'small muted' }, bi(pz.note)));
+    var DN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], wd = DN[isoDate(today).getDay()];
+    if (ww.sheetDays && ww.sheetDays.indexOf(wd) < 0) {
+      return h('div', { class: 'card tw-card' }, h('div', { class: 'tw-head' }, h('h2', null, '🔤 ' + L('Words of the Week', '本周单词'))),
+        h('p', { class: 'small' }, bi(ww.offDayNote || { en: 'No words sheet today.', zh: '今天不用写单词练习纸。' })),
+        h('div', { class: 'row' }, ww.pdf ? h('a', { class: 'btn small ghost', href: '../' + ww.pdf, target: '_blank', rel: 'noopener', download: '' }, '🖨️ ' + L('Worksheet (PDF)', '练习纸（PDF）')) : null,
+          h('a', { class: 'btn small ghost', href: '#/w/' + w.week + '/' + ww.id }, '📖 ' + L('My words', '我的单词'))));
+    }
+    var nW = ww.writeTimes || 3;
     var title = function (id) { var a = actById(w, id); return a ? (typeof a.title === 'string' ? a.title : a.title.en) : '\u0000'; };
     var spT = title(ww.spelling), seT = title(ww.sentences);
     var log = lsGet(key('results'), []), wrote = lsGet(key('ww_wrote'), []);
@@ -527,7 +535,7 @@
       ww.pdf ? h('p', { class: 'small muted' }, L('Download it, print a copy for every day, write on it, bring it to class.', '下载、每天打印一张、在纸上写、带到课上。')) : null,
       h('p', { class: 'small muted' }, L('Every day, 10 to 15 minutes. Mistakes are OK, just try!', '每天 10 到 15 分钟。错了没关系，试一试！'),
         ww.dictation ? h('span', null, ' 📝 ' + L('Dictation: ', '听写：'), bi(ww.dictation)) : null),
-      row(d0.w, E('Write on my sheet: each word 3 times, cover, write once', '在练习纸上写：每个词写 3 遍，盖住写 1 遍'),
+      row(d0.w, E('Write on my sheet: each word ' + nW + ' times, cover, write once', '在练习纸上写：每个词写 ' + nW + ' 遍，盖住写 1 遍'),
         d0.w ? h('span', { class: 'small muted' }, L('Done today', '今天完成了')) : h('button', { class: 'btn small green', onclick: function () {
           wrote.push(today); lsSet(key('ww_wrote'), wrote);
           record('Words sheet written (Words of the Week)', w.week, 1, 1, 0, []);
@@ -703,7 +711,7 @@
     };
     var book = (d.book || []).map(function (c) { return link('#/book/' + c, '📖 ' + c); });
     var steps = [];
-    if (wwA) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Every day: Words of the Week (sheet, typing, sentences)', '每天：本周单词（练习纸、打字、句子）')),
+    if (wwA) steps.push(h('li', null, h('div', { class: 'step-t' }, (wwA.sheetDays ? E('Words day: write your words sheet, then type the words and sentences', '单词日：写单词练习纸，然后打字练单词和句子') : E('Every day: Words of the Week (sheet, typing, sentences)', '每天：本周单词（练习纸、打字、句子）'))),
       h('div', { class: 'step-links' }, link('#/w/' + w.week + '/' + wwA.id, '🔤 ' + L('My words', '我的单词'), 'go'))));
     if (hw) {
       if (book.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Read the Main Book', '读主课本')), h('div', { class: 'step-links' }, book)));
