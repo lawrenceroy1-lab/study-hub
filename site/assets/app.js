@@ -1285,8 +1285,8 @@
         link(a.sentences, '💬 ' + L('Sentence practice', '句子练习'), 'blue'))]);
     var list = h('div', { class: 'ww-list' });
     a.words.forEach(function (w, n) {
-      var pic = h('div', { class: 'ww-pic hidden' },
-        w.img ? picFig(w.img) : (w.pic ? h('div', { class: 'ww-emoji' }, w.pic) : null),
+      var pic = h('div', { class: 'ww-pic' + (w.img ? '' : ' hidden') },
+        w.img ? h('figure', { class: 'ww-img' }, h('img', { src: '../assets/img/' + w.img + '?v=' + IMGV, alt: w.word, loading: 'lazy' })) : null,
         w.sentence ? h('div', { class: 'ww-sent' }, h('b', null, L('Example: ', '例句：')), bi({ en: w.sentence, zh: w.szh }, true),
           h('button', { class: 'btn ghost small', onclick: function () { say(w.sentence); } }, '🔊')) : null);
       var btn = h('button', { class: 'btn blue small', onclick: function () { var hid = pic.classList.toggle('hidden'); btn.textContent = hid ? '🖼️ ' + L('Explain with a picture', '看图解释') : '🙈 ' + L('Hide', '收起'); } }, '🖼️ ' + L('Explain with a picture', '看图解释'));
@@ -1296,7 +1296,7 @@
           h('button', { class: 'btn ghost small', onclick: function () { say(w.word, true); } }, '🐢')),
         w.parts ? h('div', { class: 'ww-parts' }, L('Say it in parts: ', '分开读：') + w.parts) : null,
         h('div', { class: 'ww-mean' }, bi({ en: w.meaning, zh: w.zh })),
-        btn, pic));
+        w.img ? null : btn, pic));
     });
     add(area, list);
   };
@@ -2721,7 +2721,7 @@
       h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' }),
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '5';
+  var IMGV = '6';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex) {
     if (!ex) return null;
