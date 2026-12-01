@@ -2349,7 +2349,7 @@
   };
   /* Steps joined by arrows, one lights up at a time (e.g. the path of sound through the ear). */
   VIS.flow = function (v) {
-    var chips = (v.steps || []).map(function (s) { return h('div', { class: 'flow-step' }, h('div', { class: 'flow-ico' }, s.icon), h('div', { class: 'flow-text' }, bi(s))); });
+    var chips = (v.steps || []).map(function (s, si) { return h('div', { class: 'flow-step' }, h('div', { class: 'flow-ico' + (s.icon ? '' : ' num') }, s.icon || String(si + 1)), h('div', { class: 'flow-text' }, bi(s))); });
     var row = h('div', { class: 'flow' });
     chips.forEach(function (c, i) { row.appendChild(c); if (i < chips.length - 1) row.appendChild(h('div', { class: 'flow-arrow', 'aria-hidden': 'true' }, '➜')); });
     var k = 0;
@@ -2377,7 +2377,7 @@
   function bi2(v) { return bi(v); }
   VIS.emoji = function (v) {
     return h('div', { class: 'emoji-grid' }, (v.items || []).map(function (it) {
-      return h('div', { class: 'emoji-card' }, h('div', { class: 'emoji-big' }, it.icon), h('div', { class: 'emoji-label' }, bi(it)));
+      return h('div', { class: 'emoji-card' + (it.icon ? '' : ' plain') }, it.icon ? h('div', { class: 'emoji-big' }, it.icon) : null, h('div', { class: 'emoji-label' }, bi(it)));
     }));
   };
   VIS.formula = function (v) {
