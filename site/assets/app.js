@@ -709,7 +709,7 @@
       var title = a.title || '', en = typeof title === 'string' ? title : title.en || '';
       return h('span', null, (a.icon || ICONS[a.type] || '⭐') + ' ' + (/^\d+\./.test(en) ? '' : (n + 1) + '. '), bi(title));
     };
-    var book = (d.book || []).map(function (c) { return link('#/book/' + c, '📖 ' + c); });
+    var book = (d.book || []).map(function (c) { var a = link('#/book/' + c, '📖 ' + c); a.onclick = function () { S.returnTo = { hash: location.hash, label: dayName(d) + ': ' + dayLabel(d.date) }; }; return a; });
     var steps = [];
     if (wwA) steps.push(h('li', null, h('div', { class: 'step-t' }, (wwA.sheetDays ? E('Words day: write your words sheet, then type the words and sentences', '单词日：写单词练习纸，然后打字练单词和句子') : E('Every day: Words of the Week (sheet, typing, sentences)', '每天：本周单词（练习纸、打字、句子）'))),
       h('div', { class: 'step-links' }, link('#/w/' + w.week + '/' + wwA.id, '🔤 ' + L('My words', '我的单词'), 'go'))));
@@ -2578,15 +2578,24 @@
   /* Right = every button turns green. Wrong = every button turns red. No mixed colours. */
   function allColour(btns, ok) { btns.forEach(function (b) { b.disabled = true; b.classList.add(ok ? 'right' : 'picked-wrong'); }); }
   function quickBox(q) {
-    var fb = h('div'), done = false;
-    var btns = q.options.map(function (o, k) {
+    /* Study mode: a wrong answer can be tried again (no need to leave the page). Right answer: all green + why. */
+    var fb = h('div'), tries = 0, btns;
+    function reset() { clear(fb); btns.forEach(function (b) { b.disabled = false; b.classList.remove('right', 'picked-wrong'); }); }
+    function showAnswer() {
+      clear(fb); allColour(btns, true);
+      add(fb, h('div', { class: 'box ans' }, h('div', { class: 'q-text' }, '✅ ', OT(q, q.options[q.answer])), whyBox(q, null, 'why-box')));
+    }
+    btns = q.options.map(function (o, k) {
       return h('button', { class: 'ansbtn c' + (k % 4), onclick: function () {
-        if (done) return; done = true;
-        var ok = k === q.answer;
-        allColour(btns, ok);
-        add(fb, h('div', { class: 'box ' + (ok ? 'ans pop' : 'bad') }, h('div', { class: ok ? 'praise' : 'oops' }, ok ? '✅ ' + praise() : '❌ ' + T('notQuite')),
-          !ok ? h('div', { class: 'q-text' }, '✅ ', OT(q, q.options[q.answer])) : null,
-          whyBox(q, q.options[k], 'why-box')));
+        if (this.disabled) return;
+        var ok = k === q.answer; tries++;
+        allColour(btns, ok); clear(fb);
+        if (ok) return add(fb, h('div', { class: 'box ans pop' }, h('div', { class: 'praise' }, '✅ ' + praise()), whyBox(q, q.options[k], 'why-box')));
+        var ww = q.wrongWhy || (q.wrong ? q.wrong[q.options[k]] : null);
+        add(fb, h('div', { class: 'box bad' }, h('div', { class: 'oops' }, '❌ ' + L('Not quite. Have another go!', '还不对，再试一次！')),
+          ww ? h('div', { class: 'why-wrong' }, h('b', null, '❌ ' + L('Why that is wrong: ', '为什么这个是错的：')), bi(ww, true)) : null,
+          h('div', { class: 'row' }, h('button', { class: 'btn small', onclick: reset }, '🔁 ' + L('Try again', '再试一次')),
+            tries >= 2 ? h('button', { class: 'btn small ghost', onclick: showAnswer }, '👀 ' + L('Show the answer', '看答案')) : null)));
       } }, h('span', { class: 'shape' }, SHAPES[k % 4]), h('span', null, OT(q, q.options[k])));
     });
     return h('div', { class: 'quick' }, h('div', { class: 'quick-head' }, '⚡ ' + L('Quick question!', '快问快答！')),
