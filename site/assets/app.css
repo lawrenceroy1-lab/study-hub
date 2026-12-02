@@ -750,3 +750,4 @@ span.chip { min-height: 0; min-width: 0; border: 0; cursor: default; }   /* stat
 .flow-ico.num{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 6px}
 .emoji-card.plain{border-left:4px solid var(--accent);display:flex;align-items:center;justify-content:center;min-height:64px}
 .emoji-card.plain .emoji-label{font-weight:700}
+.person.drawn{display:inline-block;width:16px;height:32px;position:relative}.person.drawn::before{content:'';position:absolute;top:0;left:4px;width:9px;height:9px;border-radius:50%;background:#f6c9a0;box-shadow:0 -2px 0 #5b3a29}.person.drawn::after{content:'';position:absolute;top:11px;left:1px;width:14px;height:19px;border-radius:7px 7px 3px 3px;background:var(--accent)}

@@ -2348,7 +2348,7 @@
   /* A row of people doing a stadium wave: each person only stands up and sits down, but the wave travels along. */
   VIS.stadium = function (v) {
     var row = h('div', { class: 'stadium' }), people = [], ph = 0;
-    for (var i = 0; i < 11; i++) { var p = h('span', { class: 'person' }, v.icon || '🧍'); people.push(p); row.appendChild(p); }
+    for (var i = 0; i < 11; i++) { var p = h('span', { class: 'person' + (v.icon ? '' : ' drawn') }, v.icon || ''); people.push(p); row.appendChild(p); }
     every(60, function () {
       ph += 0.18;
       people.forEach(function (p, i) { var up = Math.max(0, Math.sin(ph - i * 0.6)); p.style.transform = 'translateY(' + (-34 * up).toFixed(1) + 'px)'; });
@@ -2729,7 +2729,7 @@
       h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' }),
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '7';
+  var IMGV = '8';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex) {
     if (!ex) return null;
