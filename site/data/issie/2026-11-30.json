@@ -123,8 +123,11 @@
     "math-cards",
     "mid-math",
     "hw-sat5d",
-    "sci-important",
-    "var-trainer"
+    "var-trainer",
+    "tq-weather",
+    "tq-cross",
+    "tq-latlong",
+    "tq-maps"
    ],
    "book": [
     "W15",
@@ -153,7 +156,8 @@
     "mm-9-2",
     "mid-eng",
     "spelling-mid",
-    "hw-sun6d"
+    "hw-sun6d",
+    "sci-important"
    ],
    "book": [
     "M3",
@@ -179,8 +183,11 @@
     "sci-cards",
     "math-cards",
     "spelling-mid",
-    "sci-important",
-    "var-trainer"
+    "var-trainer",
+    "tq-weather",
+    "tq-cross",
+    "tq-latlong",
+    "tq-maps"
    ],
    "book": [
     "W10",
@@ -11810,6 +11817,2325 @@
    "canNow": {
     "en": "I can tell the independent and dependent variable apart with the \"depends on\" test.",
     "zh": "我能用 \"取决于\" 的方法分清自变量和因变量。"
+   }
+  },
+  {
+   "id": "tq-weather",
+   "type": "quiz",
+   "part": "S",
+   "timed": false,
+   "shuffle": false,
+   "icon": "⭐",
+   "title": {
+    "en": "Teacher's Questions 1: Weather vs Climate",
+    "zh": "老师的重要题 1：天气和气候"
+   },
+   "subtitle": {
+    "en": "From your teacher's worksheets. Very likely in the exam!",
+    "zh": "来自老师的练习纸，考试很可能会考！"
+   },
+   "intro": {
+    "en": "The questions from your teacher's Weather vs. Climate worksheet: vocabulary match, true or false, and short answers.",
+    "zh": "老师「天气和气候」练习纸上的题：词汇配对、判断对错和简答。"
+   },
+   "questions": [
+    {
+     "q": "Which word matches this meaning? \"The average weather pattern in an area over a long period.\"",
+     "qzh": "哪个词符合这个意思？\"一个地区长期的平均天气模式。\"",
+     "options": [
+      "climate",
+      "precipitation",
+      "weather",
+      "temperature"
+     ],
+     "answer": 0,
+     "ozh": {
+      "climate": "气候",
+      "precipitation": "降水",
+      "weather": "天气",
+      "temperature": "温度"
+     },
+     "why": {
+      "en": "Climate: The average weather pattern in an area over a long period.",
+      "zh": "气候：一个地区长期的平均天气模式。"
+     },
+     "wrong": {
+      "precipitation": {
+       "en": "Precipitation means: Water that falls to the earth, such as rain, snow, or sleet.",
+       "zh": "降水 的意思是：落到地面的水，比如雨、雪或冻雨。"
+      },
+      "weather": {
+       "en": "Weather means: The condition of the atmosphere at a specific time and place.",
+       "zh": "天气 的意思是：某个时间、某个地点的大气状况。"
+      },
+      "temperature": {
+       "en": "Temperature means: Measurement of heat in the atmosphere.",
+       "zh": "温度 的意思是：大气中热量的测量。"
+      }
+     }
+    },
+    {
+     "q": "Which word matches this meaning? \"The condition of the atmosphere at a specific time and place.\"",
+     "qzh": "哪个词符合这个意思？\"某个时间、某个地点的大气状况。\"",
+     "options": [
+      "wind",
+      "temperature",
+      "humidity",
+      "weather"
+     ],
+     "answer": 3,
+     "ozh": {
+      "wind": "风",
+      "temperature": "温度",
+      "humidity": "湿度",
+      "weather": "天气"
+     },
+     "why": {
+      "en": "Weather: The condition of the atmosphere at a specific time and place.",
+      "zh": "天气：某个时间、某个地点的大气状况。"
+     },
+     "wrong": {
+      "wind": {
+       "en": "Wind means: Movement of air across the earth's surface.",
+       "zh": "风 的意思是：空气在地球表面上的流动。"
+      },
+      "temperature": {
+       "en": "Temperature means: Measurement of heat in the atmosphere.",
+       "zh": "温度 的意思是：大气中热量的测量。"
+      },
+      "humidity": {
+       "en": "Humidity means: The amount of water vapor in the air.",
+       "zh": "湿度 的意思是：空气中水汽的多少。"
+      }
+     }
+    },
+    {
+     "q": "Which word matches this meaning? \"The amount of water vapor in the air.\"",
+     "qzh": "哪个词符合这个意思？\"空气中水汽的多少。\"",
+     "options": [
+      "wind",
+      "climate",
+      "humidity",
+      "temperature"
+     ],
+     "answer": 2,
+     "ozh": {
+      "wind": "风",
+      "climate": "气候",
+      "humidity": "湿度",
+      "temperature": "温度"
+     },
+     "why": {
+      "en": "Humidity: The amount of water vapor in the air.",
+      "zh": "湿度：空气中水汽的多少。"
+     },
+     "wrong": {
+      "temperature": {
+       "en": "Temperature means: Measurement of heat in the atmosphere.",
+       "zh": "温度 的意思是：大气中热量的测量。"
+      },
+      "wind": {
+       "en": "Wind means: Movement of air across the earth's surface.",
+       "zh": "风 的意思是：空气在地球表面上的流动。"
+      },
+      "climate": {
+       "en": "Climate means: The average weather pattern in an area over a long period.",
+       "zh": "气候 的意思是：一个地区长期的平均天气模式。"
+      }
+     }
+    },
+    {
+     "q": "Which word matches this meaning? \"Movement of air across the earth's surface.\"",
+     "qzh": "哪个词符合这个意思？\"空气在地球表面上的流动。\"",
+     "options": [
+      "climate",
+      "wind",
+      "weather",
+      "humidity"
+     ],
+     "answer": 1,
+     "ozh": {
+      "climate": "气候",
+      "wind": "风",
+      "weather": "天气",
+      "humidity": "湿度"
+     },
+     "why": {
+      "en": "Wind: Movement of air across the earth's surface.",
+      "zh": "风：空气在地球表面上的流动。"
+     },
+     "wrong": {
+      "weather": {
+       "en": "Weather means: The condition of the atmosphere at a specific time and place.",
+       "zh": "天气 的意思是：某个时间、某个地点的大气状况。"
+      },
+      "humidity": {
+       "en": "Humidity means: The amount of water vapor in the air.",
+       "zh": "湿度 的意思是：空气中水汽的多少。"
+      },
+      "climate": {
+       "en": "Climate means: The average weather pattern in an area over a long period.",
+       "zh": "气候 的意思是：一个地区长期的平均天气模式。"
+      }
+     }
+    },
+    {
+     "q": "Which word matches this meaning? \"Measurement of heat in the atmosphere.\"",
+     "qzh": "哪个词符合这个意思？\"大气中热量的测量。\"",
+     "options": [
+      "temperature",
+      "weather",
+      "humidity",
+      "precipitation"
+     ],
+     "answer": 0,
+     "ozh": {
+      "temperature": "温度",
+      "weather": "天气",
+      "humidity": "湿度",
+      "precipitation": "降水"
+     },
+     "why": {
+      "en": "Temperature: Measurement of heat in the atmosphere.",
+      "zh": "温度：大气中热量的测量。"
+     },
+     "wrong": {
+      "weather": {
+       "en": "Weather means: The condition of the atmosphere at a specific time and place.",
+       "zh": "天气 的意思是：某个时间、某个地点的大气状况。"
+      },
+      "humidity": {
+       "en": "Humidity means: The amount of water vapor in the air.",
+       "zh": "湿度 的意思是：空气中水汽的多少。"
+      },
+      "precipitation": {
+       "en": "Precipitation means: Water that falls to the earth, such as rain, snow, or sleet.",
+       "zh": "降水 的意思是：落到地面的水，比如雨、雪或冻雨。"
+      }
+     }
+    },
+    {
+     "q": "Which word matches this meaning? \"Water that falls to the earth, such as rain, snow, or sleet.\"",
+     "qzh": "哪个词符合这个意思？\"落到地面的水，比如雨、雪或冻雨。\"",
+     "options": [
+      "wind",
+      "temperature",
+      "humidity",
+      "precipitation"
+     ],
+     "answer": 3,
+     "ozh": {
+      "wind": "风",
+      "temperature": "温度",
+      "humidity": "湿度",
+      "precipitation": "降水"
+     },
+     "why": {
+      "en": "Precipitation: Water that falls to the earth, such as rain, snow, or sleet.",
+      "zh": "降水：落到地面的水，比如雨、雪或冻雨。"
+     },
+     "wrong": {
+      "wind": {
+       "en": "Wind means: Movement of air across the earth's surface.",
+       "zh": "风 的意思是：空气在地球表面上的流动。"
+      },
+      "temperature": {
+       "en": "Temperature means: Measurement of heat in the atmosphere.",
+       "zh": "温度 的意思是：大气中热量的测量。"
+      },
+      "humidity": {
+       "en": "Humidity means: The amount of water vapor in the air.",
+       "zh": "湿度 的意思是：空气中水汽的多少。"
+      }
+     }
+    },
+    {
+     "q": "True or false? Climate is what you expect; weather is what you get.",
+     "qzh": "对还是错？气候是你预料的；天气是你实际遇到的。",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "ozh": {
+      "True": "对",
+      "False": "错"
+     },
+     "why": {
+      "en": "True. Climate is the usual pattern you expect. Weather is what actually happens today.",
+      "zh": "对。气候是你预料的通常情况，天气是今天实际发生的。"
+     },
+     "wrong": {
+      "False": {
+       "en": "This statement is true. Climate is the usual pattern you expect. Weather is what actually happens today.",
+       "zh": "对。气候是你预料的通常情况，天气是今天实际发生的。"
+      }
+     }
+    },
+    {
+     "q": "True or false? Weather can change from day to day, while climate changes every year.",
+     "qzh": "对还是错？天气每天都会变，而气候每年都变。",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "ozh": {
+      "True": "对",
+      "False": "错"
+     },
+     "why": {
+      "en": "False. Weather changes day to day, but climate changes only over a long time (many years).",
+      "zh": "错。天气每天变，但气候只在很长时间（很多年）里才会变。"
+     },
+     "wrong": {
+      "True": {
+       "en": "This statement is false. Weather changes day to day, but climate changes only over a long time (many years).",
+       "zh": "错。天气每天变，但气候只在很长时间（很多年）里才会变。"
+      }
+     }
+    },
+    {
+     "q": "True or false? Humidity is related to how much water vapor is in the air.",
+     "qzh": "对还是错？湿度和空气中有多少水汽有关。",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "ozh": {
+      "True": "对",
+      "False": "错"
+     },
+     "why": {
+      "en": "True. Humidity is the amount of water vapor in the air.",
+      "zh": "对。湿度就是空气中水汽的多少。"
+     },
+     "wrong": {
+      "False": {
+       "en": "This statement is true. Humidity is the amount of water vapor in the air.",
+       "zh": "对。湿度就是空气中水汽的多少。"
+      }
+     }
+    },
+    {
+     "q": "True or false? The temperature is measured in kilometers.",
+     "qzh": "对还是错？温度用公里来测量。",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "ozh": {
+      "True": "对",
+      "False": "错"
+     },
+     "why": {
+      "en": "False. Temperature is measured in degrees Celsius (°C). Kilometres measure distance.",
+      "zh": "错。温度用摄氏度（°C）测量，公里是测距离的。"
+     },
+     "wrong": {
+      "True": {
+       "en": "This statement is false. Temperature is measured in degrees Celsius (°C). Kilometres measure distance.",
+       "zh": "错。温度用摄氏度（°C）测量，公里是测距离的。"
+      }
+     }
+    },
+    {
+     "q": "True or false? Precipitation includes rain, snow, and sleet.",
+     "qzh": "对还是错？降水包括雨、雪和冻雨。",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "ozh": {
+      "True": "对",
+      "False": "错"
+     },
+     "why": {
+      "en": "True. Precipitation is any water that falls from the sky: rain, snow, sleet or hail.",
+      "zh": "对。降水是从天上落下的水：雨、雪、冻雨或冰雹。"
+     },
+     "wrong": {
+      "False": {
+       "en": "This statement is true. Precipitation is any water that falls from the sky: rain, snow, sleet or hail.",
+       "zh": "对。降水是从天上落下的水：雨、雪、冻雨或冰雹。"
+      }
+     }
+    },
+    {
+     "q": "How do weather and climate differ?",
+     "qzh": "天气和气候有什么不同？",
+     "options": [
+      "Climate changes every day; weather stays the same for years.",
+      "Weather is the condition of the air at one time and place; climate is the average weather over many years.",
+      "Weather is only about rain; climate is only about temperature.",
+      "Weather and climate mean exactly the same thing."
+     ],
+     "answer": 1,
+     "ozh": {
+      "Climate changes every day; weather stays the same for years.": "气候每天变；天气很多年不变。",
+      "Weather is the condition of the air at one time and place; climate is the average weather over many years.": "天气是某个时间地点的大气状况；气候是很多年的平均天气。",
+      "Weather is only about rain; climate is only about temperature.": "天气只和雨有关；气候只和温度有关。",
+      "Weather and climate mean exactly the same thing.": "天气和气候意思完全一样。"
+     },
+     "why": {
+      "en": "Weather = right now, in one place (it can change in hours). Climate = the average weather pattern over a long time (30 years or more).",
+      "zh": "天气 = 此时此地（几小时就会变）。气候 = 很长时间（30 年或更久）的平均天气模式。"
+     },
+     "wrong": {
+      "Weather is only about rain; climate is only about temperature.": {
+       "en": "Both include temperature, rain, wind and humidity. The difference is TIME.",
+       "zh": "两者都包括温度、雨、风和湿度，区别在于时间长短。"
+      },
+      "Weather and climate mean exactly the same thing.": {
+       "en": "They are different: weather is short-term, climate is long-term.",
+       "zh": "它们不同：天气是短期的，气候是长期的。"
+      },
+      "Climate changes every day; weather stays the same for years.": {
+       "en": "It is the other way round: weather changes every day, climate stays the same for many years.",
+       "zh": "正好相反：天气每天变，气候很多年都差不多。"
+      }
+     }
+    },
+    {
+     "q": "Why is it important to study climate?",
+     "qzh": "为什么研究气候很重要？",
+     "options": [
+      "It helps people plan farming, buildings, clothes and how to stay safe, and to understand climate change.",
+      "It tells us exactly what to wear tomorrow morning.",
+      "It helps us measure how tall mountains are.",
+      "It is not important, because climate never changes."
+     ],
+     "answer": 0,
+     "ozh": {
+      "It helps people plan farming, buildings, clothes and how to stay safe, and to understand climate change.": "它帮助人们规划农业、建筑、衣着和安全，并了解气候变化。",
+      "It tells us exactly what to wear tomorrow morning.": "它准确告诉我们明天早上穿什么。",
+      "It helps us measure how tall mountains are.": "它帮我们测量山有多高。",
+      "It is not important, because climate never changes.": "不重要，因为气候从不变化。"
+     },
+     "why": {
+      "en": "Knowing the climate helps farmers choose crops, builders design houses, families choose clothes, and scientists understand climate change.",
+      "zh": "了解气候能帮农民选庄稼、帮建筑师设计房子、帮家庭选衣服，也帮科学家了解气候变化。"
+     },
+     "wrong": {
+      "It tells us exactly what to wear tomorrow morning.": {
+       "en": "Tomorrow morning is WEATHER, from a weather forecast, not climate.",
+       "zh": "明天早上是天气（看天气预报），不是气候。"
+      },
+      "It helps us measure how tall mountains are.": {
+       "en": "Mountain height is measured with maps and surveys, not by studying climate.",
+       "zh": "山的高度用地图和测量得出，不是研究气候。"
+      },
+      "It is not important, because climate never changes.": {
+       "en": "Climate does change over long periods, and it affects food, homes and safety.",
+       "zh": "气候会在长时间里变化，而且影响食物、住房和安全。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can answer my teacher's important questions.",
+    "zh": "我能回答老师的重要题。"
+   }
+  },
+  {
+   "id": "tq-cross",
+   "type": "quiz",
+   "part": "S",
+   "timed": false,
+   "shuffle": false,
+   "icon": "⭐",
+   "title": {
+    "en": "Teacher's Questions 2: Weather Review (crossword)",
+    "zh": "老师的重要题 2：天气复习（填字谜）"
+   },
+   "subtitle": {
+    "en": "From your teacher's worksheets. Very likely in the exam!",
+    "zh": "来自老师的练习纸，考试很可能会考！"
+   },
+   "intro": {
+    "en": "Every clue from your teacher's Weather Review crossword. Choose the word for each clue.",
+    "zh": "老师「天气复习」填字谜的每条提示。为每条提示选出正确的词。"
+   },
+   "questions": [
+    {
+     "q": "Crossword clue: A giant spark of electricity in the atmosphere between clouds, the air, or the ground.",
+     "qzh": "填字谜提示：大气中云、空气或地面之间的巨大电火花。",
+     "options": [
+      "lightning",
+      "thunder",
+      "thunderstorm",
+      "radiation"
+     ],
+     "answer": 0,
+     "ozh": {
+      "lightning": "闪电",
+      "thunder": "雷",
+      "thunderstorm": "雷暴",
+      "radiation": "辐射"
+     },
+     "why": {
+      "en": "Lightning (闪电): A giant spark of electricity in the atmosphere between clouds, the air, or the ground.",
+      "zh": "闪电（lightning）：大气中云、空气或地面之间的巨大电火花。"
+     },
+     "wrong": {
+      "thunder": {
+       "en": "Thunder is a different word. It means: A sound caused by the rapid expansion of the air surrounding the path of a lightning bolt.",
+       "zh": "雷是另一个词，意思是：闪电路径周围的空气快速膨胀发出的声音。"
+      },
+      "thunderstorm": {
+       "en": "Thunderstorm is a different word. It means: A rain shower during which you hear thunder.",
+       "zh": "雷暴是另一个词，意思是：能听到雷声的阵雨。"
+      },
+      "radiation": {
+       "en": "Radiation is a different word. It means: Transferring heat through space by electromagnetic radiation.",
+       "zh": "辐射是另一个词，意思是：通过电磁辐射穿过太空传递热量。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: The amount of water stored in the air.",
+     "qzh": "填字谜提示：空气中储存的水量。",
+     "options": [
+      "relative humidity",
+      "dew point",
+      "clouds",
+      "humidity"
+     ],
+     "answer": 3,
+     "ozh": {
+      "relative humidity": "相对湿度",
+      "dew point": "露点",
+      "clouds": "云",
+      "humidity": "湿度"
+     },
+     "why": {
+      "en": "Humidity (湿度): The amount of water stored in the air.",
+      "zh": "湿度（humidity）：空气中储存的水量。"
+     },
+     "wrong": {
+      "relative humidity": {
+       "en": "Relative humidity is a different word. It means: How much water vapor is in the air, compared to how much it could hold at a temperature.",
+       "zh": "相对湿度是另一个词，意思是：空气中的水汽，和它在这个温度下最多能容纳的水汽相比是多少。"
+      },
+      "dew point": {
+       "en": "Dew point is a different word. It means: The temperature at which the relative humidity is 100%.",
+       "zh": "露点是另一个词，意思是：相对湿度达到 100% 时的温度。"
+      },
+      "clouds": {
+       "en": "Clouds is a different word. It means: Made of water drops or ice crystals floating in the sky.",
+       "zh": "云是另一个词，意思是：由飘在天上的小水滴或冰晶组成。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: The temperature at which the relative humidity is 100%.",
+     "qzh": "填字谜提示：相对湿度达到 100% 时的温度。",
+     "options": [
+      "relative humidity",
+      "heat index",
+      "dew point",
+      "humidity"
+     ],
+     "answer": 2,
+     "ozh": {
+      "relative humidity": "相对湿度",
+      "heat index": "酷热指数",
+      "dew point": "露点",
+      "humidity": "湿度"
+     },
+     "why": {
+      "en": "Dew point (露点): The temperature at which the relative humidity is 100%.",
+      "zh": "露点（dew point）：相对湿度达到 100% 时的温度。"
+     },
+     "wrong": {
+      "humidity": {
+       "en": "Humidity is a different word. It means: The amount of water stored in the air.",
+       "zh": "湿度是另一个词，意思是：空气中储存的水量。"
+      },
+      "relative humidity": {
+       "en": "Relative humidity is a different word. It means: How much water vapor is in the air, compared to how much it could hold at a temperature.",
+       "zh": "相对湿度是另一个词，意思是：空气中的水汽，和它在这个温度下最多能容纳的水汽相比是多少。"
+      },
+      "heat index": {
+       "en": "Heat index is a different word. It means: A measurement that combines temperature and relative humidity to determine how hot it feels to humans.",
+       "zh": "酷热指数是另一个词，意思是：把温度和相对湿度结合起来、表示人感觉有多热的测量值。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: A violently rotating column of air extending from a thunderstorm down to the ground.",
+     "qzh": "填字谜提示：从雷暴向下伸到地面、猛烈旋转的空气柱。",
+     "options": [
+      "jet stream",
+      "tornado",
+      "hurricane",
+      "thunderstorm"
+     ],
+     "answer": 1,
+     "ozh": {
+      "jet stream": "急流",
+      "tornado": "龙卷风",
+      "hurricane": "飓风",
+      "thunderstorm": "雷暴"
+     },
+     "why": {
+      "en": "Tornado (龙卷风): A violently rotating column of air extending from a thunderstorm down to the ground.",
+      "zh": "龙卷风（tornado）：从雷暴向下伸到地面、猛烈旋转的空气柱。"
+     },
+     "wrong": {
+      "hurricane": {
+       "en": "Hurricane is a different word. It means: A tropical cyclone with maximum sustained winds of 119 kph or higher.",
+       "zh": "飓风是另一个词，意思是：最大持续风速每小时 119 公里或以上的热带气旋。"
+      },
+      "thunderstorm": {
+       "en": "Thunderstorm is a different word. It means: A rain shower during which you hear thunder.",
+       "zh": "雷暴是另一个词，意思是：能听到雷声的阵雨。"
+      },
+      "jet stream": {
+       "en": "Jet stream is a different word. It means: A global high-altitude wind that blows at speeds up to 350 kph.",
+       "zh": "急流是另一个词，意思是：高空中速度可达每小时 350 公里的全球性大风。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: Transferring heat through a fluid.",
+     "qzh": "填字谜提示：通过流体（液体或气体）传递热量。",
+     "options": [
+      "convection",
+      "conduction",
+      "radiation",
+      "jet stream"
+     ],
+     "answer": 0,
+     "ozh": {
+      "convection": "对流",
+      "conduction": "传导",
+      "radiation": "辐射",
+      "jet stream": "急流"
+     },
+     "why": {
+      "en": "Convection (对流): Transferring heat through a fluid.",
+      "zh": "对流（convection）：通过流体（液体或气体）传递热量。"
+     },
+     "wrong": {
+      "conduction": {
+       "en": "Conduction is a different word. It means: Transferring heat by direct contact.",
+       "zh": "传导是另一个词，意思是：通过直接接触传递热量。"
+      },
+      "radiation": {
+       "en": "Radiation is a different word. It means: Transferring heat through space by electromagnetic radiation.",
+       "zh": "辐射是另一个词，意思是：通过电磁辐射穿过太空传递热量。"
+      },
+      "jet stream": {
+       "en": "Jet stream is a different word. It means: A global high-altitude wind that blows at speeds up to 350 kph.",
+       "zh": "急流是另一个词，意思是：高空中速度可达每小时 350 公里的全球性大风。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: The amount of heat energy in something.",
+     "qzh": "填字谜提示：物体里热能的多少。",
+     "options": [
+      "heat index",
+      "humidity",
+      "weather",
+      "temperature"
+     ],
+     "answer": 3,
+     "ozh": {
+      "heat index": "酷热指数",
+      "humidity": "湿度",
+      "weather": "天气",
+      "temperature": "温度"
+     },
+     "why": {
+      "en": "Temperature (温度): The amount of heat energy in something.",
+      "zh": "温度（temperature）：物体里热能的多少。"
+     },
+     "wrong": {
+      "heat index": {
+       "en": "Heat index is a different word. It means: A measurement that combines temperature and relative humidity to determine how hot it feels to humans.",
+       "zh": "酷热指数是另一个词，意思是：把温度和相对湿度结合起来、表示人感觉有多热的测量值。"
+      },
+      "humidity": {
+       "en": "Humidity is a different word. It means: The amount of water stored in the air.",
+       "zh": "湿度是另一个词，意思是：空气中储存的水量。"
+      },
+      "weather": {
+       "en": "Weather is a different word. It means: The current state of the atmosphere.",
+       "zh": "天气是另一个词，意思是：大气现在的状态。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: How much water vapor is in the air, compared to how much it could hold at a temperature.",
+     "qzh": "填字谜提示：空气中的水汽，和它在这个温度下最多能容纳的水汽相比是多少。",
+     "options": [
+      "dew point",
+      "heat index",
+      "relative humidity",
+      "humidity"
+     ],
+     "answer": 2,
+     "ozh": {
+      "dew point": "露点",
+      "heat index": "酷热指数",
+      "relative humidity": "相对湿度",
+      "humidity": "湿度"
+     },
+     "why": {
+      "en": "Relative humidity (相对湿度): How much water vapor is in the air, compared to how much it could hold at a temperature.",
+      "zh": "相对湿度（relative humidity）：空气中的水汽，和它在这个温度下最多能容纳的水汽相比是多少。"
+     },
+     "wrong": {
+      "humidity": {
+       "en": "Humidity is a different word. It means: The amount of water stored in the air.",
+       "zh": "湿度是另一个词，意思是：空气中储存的水量。"
+      },
+      "dew point": {
+       "en": "Dew point is a different word. It means: The temperature at which the relative humidity is 100%.",
+       "zh": "露点是另一个词，意思是：相对湿度达到 100% 时的温度。"
+      },
+      "heat index": {
+       "en": "Heat index is a different word. It means: A measurement that combines temperature and relative humidity to determine how hot it feels to humans.",
+       "zh": "酷热指数是另一个词，意思是：把温度和相对湿度结合起来、表示人感觉有多热的测量值。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: Made of water drops or ice crystals floating in the sky.",
+     "qzh": "填字谜提示：由飘在天上的小水滴或冰晶组成。",
+     "options": [
+      "thunderstorm",
+      "clouds",
+      "dew point",
+      "humidity"
+     ],
+     "answer": 1,
+     "ozh": {
+      "thunderstorm": "雷暴",
+      "clouds": "云",
+      "dew point": "露点",
+      "humidity": "湿度"
+     },
+     "why": {
+      "en": "Clouds (云): Made of water drops or ice crystals floating in the sky.",
+      "zh": "云（clouds）：由飘在天上的小水滴或冰晶组成。"
+     },
+     "wrong": {
+      "dew point": {
+       "en": "Dew point is a different word. It means: The temperature at which the relative humidity is 100%.",
+       "zh": "露点是另一个词，意思是：相对湿度达到 100% 时的温度。"
+      },
+      "humidity": {
+       "en": "Humidity is a different word. It means: The amount of water stored in the air.",
+       "zh": "湿度是另一个词，意思是：空气中储存的水量。"
+      },
+      "thunderstorm": {
+       "en": "Thunderstorm is a different word. It means: A rain shower during which you hear thunder.",
+       "zh": "雷暴是另一个词，意思是：能听到雷声的阵雨。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: Transferring heat through space by electromagnetic radiation.",
+     "qzh": "填字谜提示：通过电磁辐射穿过太空传递热量。",
+     "options": [
+      "radiation",
+      "convection",
+      "conduction",
+      "lightning"
+     ],
+     "answer": 0,
+     "ozh": {
+      "radiation": "辐射",
+      "convection": "对流",
+      "conduction": "传导",
+      "lightning": "闪电"
+     },
+     "why": {
+      "en": "Radiation (辐射): Transferring heat through space by electromagnetic radiation.",
+      "zh": "辐射（radiation）：通过电磁辐射穿过太空传递热量。"
+     },
+     "wrong": {
+      "convection": {
+       "en": "Convection is a different word. It means: Transferring heat through a fluid.",
+       "zh": "对流是另一个词，意思是：通过流体（液体或气体）传递热量。"
+      },
+      "conduction": {
+       "en": "Conduction is a different word. It means: Transferring heat by direct contact.",
+       "zh": "传导是另一个词，意思是：通过直接接触传递热量。"
+      },
+      "lightning": {
+       "en": "Lightning is a different word. It means: A giant spark of electricity in the atmosphere between clouds, the air, or the ground.",
+       "zh": "闪电是另一个词，意思是：大气中云、空气或地面之间的巨大电火花。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: A global high-altitude wind that blows at speeds up to 350 kph.",
+     "qzh": "填字谜提示：高空中速度可达每小时 350 公里的全球性大风。",
+     "options": [
+      "wind",
+      "troposphere",
+      "tornado",
+      "jet stream"
+     ],
+     "answer": 3,
+     "ozh": {
+      "wind": "风",
+      "troposphere": "对流层",
+      "tornado": "龙卷风",
+      "jet stream": "急流"
+     },
+     "why": {
+      "en": "Jet stream (急流): A global high-altitude wind that blows at speeds up to 350 kph.",
+      "zh": "急流（jet stream）：高空中速度可达每小时 350 公里的全球性大风。"
+     },
+     "wrong": {
+      "wind": {
+       "en": "Wind is a different word. It means: The horizontal movement of air.",
+       "zh": "风是另一个词，意思是：空气的水平流动。"
+      },
+      "troposphere": {
+       "en": "Troposphere is a different word. It means: The layer of the atmosphere that is closest to earth.",
+       "zh": "对流层是另一个词，意思是：离地球最近的大气层。"
+      },
+      "tornado": {
+       "en": "Tornado is a different word. It means: A violently rotating column of air extending from a thunderstorm down to the ground.",
+       "zh": "龙卷风是另一个词，意思是：从雷暴向下伸到地面、猛烈旋转的空气柱。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: The layer of the atmosphere that is closest to earth.",
+     "qzh": "填字谜提示：离地球最近的大气层。",
+     "options": [
+      "air pressure",
+      "climate",
+      "troposphere",
+      "jet stream"
+     ],
+     "answer": 2,
+     "ozh": {
+      "air pressure": "气压",
+      "climate": "气候",
+      "troposphere": "对流层",
+      "jet stream": "急流"
+     },
+     "why": {
+      "en": "Troposphere (对流层): The layer of the atmosphere that is closest to earth.",
+      "zh": "对流层（troposphere）：离地球最近的大气层。"
+     },
+     "wrong": {
+      "jet stream": {
+       "en": "Jet stream is a different word. It means: A global high-altitude wind that blows at speeds up to 350 kph.",
+       "zh": "急流是另一个词，意思是：高空中速度可达每小时 350 公里的全球性大风。"
+      },
+      "air pressure": {
+       "en": "Air pressure is a different word. It means: The weight of air pressing down onto Earth's surface.",
+       "zh": "气压是另一个词，意思是：空气压在地球表面上的重量。"
+      },
+      "climate": {
+       "en": "Climate is a different word. It means: Weather over a long period of time in a specific area.",
+       "zh": "气候是另一个词，意思是：某个地区很长一段时间的天气。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: The current state of the atmosphere.",
+     "qzh": "填字谜提示：大气现在的状态。",
+     "options": [
+      "wind",
+      "weather",
+      "climate",
+      "temperature"
+     ],
+     "answer": 1,
+     "ozh": {
+      "wind": "风",
+      "weather": "天气",
+      "climate": "气候",
+      "temperature": "温度"
+     },
+     "why": {
+      "en": "Weather (天气): The current state of the atmosphere.",
+      "zh": "天气（weather）：大气现在的状态。"
+     },
+     "wrong": {
+      "climate": {
+       "en": "Climate is a different word. It means: Weather over a long period of time in a specific area.",
+       "zh": "气候是另一个词，意思是：某个地区很长一段时间的天气。"
+      },
+      "temperature": {
+       "en": "Temperature is a different word. It means: The amount of heat energy in something.",
+       "zh": "温度是另一个词，意思是：物体里热能的多少。"
+      },
+      "wind": {
+       "en": "Wind is a different word. It means: The horizontal movement of air.",
+       "zh": "风是另一个词，意思是：空气的水平流动。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: A sound caused by the rapid expansion of the air surrounding the path of a lightning bolt.",
+     "qzh": "填字谜提示：闪电路径周围的空气快速膨胀发出的声音。",
+     "options": [
+      "thunder",
+      "lightning",
+      "thunderstorm",
+      "air pressure"
+     ],
+     "answer": 0,
+     "ozh": {
+      "thunder": "雷",
+      "lightning": "闪电",
+      "thunderstorm": "雷暴",
+      "air pressure": "气压"
+     },
+     "why": {
+      "en": "Thunder (雷): A sound caused by the rapid expansion of the air surrounding the path of a lightning bolt.",
+      "zh": "雷（thunder）：闪电路径周围的空气快速膨胀发出的声音。"
+     },
+     "wrong": {
+      "lightning": {
+       "en": "Lightning is a different word. It means: A giant spark of electricity in the atmosphere between clouds, the air, or the ground.",
+       "zh": "闪电是另一个词，意思是：大气中云、空气或地面之间的巨大电火花。"
+      },
+      "thunderstorm": {
+       "en": "Thunderstorm is a different word. It means: A rain shower during which you hear thunder.",
+       "zh": "雷暴是另一个词，意思是：能听到雷声的阵雨。"
+      },
+      "air pressure": {
+       "en": "Air pressure is a different word. It means: The weight of air pressing down onto Earth's surface.",
+       "zh": "气压是另一个词，意思是：空气压在地球表面上的重量。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: The weight of air pressing down onto Earth's surface.",
+     "qzh": "填字谜提示：空气压在地球表面上的重量。",
+     "options": [
+      "wind",
+      "barometer",
+      "humidity",
+      "air pressure"
+     ],
+     "answer": 3,
+     "ozh": {
+      "wind": "风",
+      "barometer": "气压计",
+      "humidity": "湿度",
+      "air pressure": "气压"
+     },
+     "why": {
+      "en": "Air pressure (气压): The weight of air pressing down onto Earth's surface.",
+      "zh": "气压（air pressure）：空气压在地球表面上的重量。"
+     },
+     "wrong": {
+      "wind": {
+       "en": "Wind is a different word. It means: The horizontal movement of air.",
+       "zh": "风是另一个词，意思是：空气的水平流动。"
+      },
+      "barometer": {
+       "en": "Barometer is a different word. It means: Device used to measure air pressure.",
+       "zh": "气压计是另一个词，意思是：测量气压的仪器。"
+      },
+      "humidity": {
+       "en": "Humidity is a different word. It means: The amount of water stored in the air.",
+       "zh": "湿度是另一个词，意思是：空气中储存的水量。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: A cycle that examines how water moves around the planet.",
+     "qzh": "填字谜提示：研究水怎样在地球上循环移动的过程。",
+     "options": [
+      "clouds",
+      "climate",
+      "water cycle (hydrologic cycle)",
+      "humidity"
+     ],
+     "answer": 2,
+     "ozh": {
+      "clouds": "云",
+      "climate": "气候",
+      "water cycle (hydrologic cycle)": "水循环",
+      "humidity": "湿度"
+     },
+     "why": {
+      "en": "Water cycle (hydrologic cycle) (水循环): A cycle that examines how water moves around the planet.",
+      "zh": "水循环（water cycle (hydrologic cycle)）：研究水怎样在地球上循环移动的过程。"
+     },
+     "wrong": {
+      "humidity": {
+       "en": "Humidity is a different word. It means: The amount of water stored in the air.",
+       "zh": "湿度是另一个词，意思是：空气中储存的水量。"
+      },
+      "clouds": {
+       "en": "Clouds is a different word. It means: Made of water drops or ice crystals floating in the sky.",
+       "zh": "云是另一个词，意思是：由飘在天上的小水滴或冰晶组成。"
+      },
+      "climate": {
+       "en": "Climate is a different word. It means: Weather over a long period of time in a specific area.",
+       "zh": "气候是另一个词，意思是：某个地区很长一段时间的天气。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: A measurement that combines temperature and relative humidity to determine how hot it feels to humans.",
+     "qzh": "填字谜提示：把温度和相对湿度结合起来、表示人感觉有多热的测量值。",
+     "options": [
+      "dew point",
+      "heat index",
+      "temperature",
+      "relative humidity"
+     ],
+     "answer": 1,
+     "ozh": {
+      "dew point": "露点",
+      "heat index": "酷热指数",
+      "temperature": "温度",
+      "relative humidity": "相对湿度"
+     },
+     "why": {
+      "en": "Heat index (酷热指数): A measurement that combines temperature and relative humidity to determine how hot it feels to humans.",
+      "zh": "酷热指数（heat index）：把温度和相对湿度结合起来、表示人感觉有多热的测量值。"
+     },
+     "wrong": {
+      "temperature": {
+       "en": "Temperature is a different word. It means: The amount of heat energy in something.",
+       "zh": "温度是另一个词，意思是：物体里热能的多少。"
+      },
+      "relative humidity": {
+       "en": "Relative humidity is a different word. It means: How much water vapor is in the air, compared to how much it could hold at a temperature.",
+       "zh": "相对湿度是另一个词，意思是：空气中的水汽，和它在这个温度下最多能容纳的水汽相比是多少。"
+      },
+      "dew point": {
+       "en": "Dew point is a different word. It means: The temperature at which the relative humidity is 100%.",
+       "zh": "露点是另一个词，意思是：相对湿度达到 100% 时的温度。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: The horizontal movement of air.",
+     "qzh": "填字谜提示：空气的水平流动。",
+     "options": [
+      "wind",
+      "jet stream",
+      "air pressure",
+      "convection"
+     ],
+     "answer": 0,
+     "ozh": {
+      "wind": "风",
+      "jet stream": "急流",
+      "air pressure": "气压",
+      "convection": "对流"
+     },
+     "why": {
+      "en": "Wind (风): The horizontal movement of air.",
+      "zh": "风（wind）：空气的水平流动。"
+     },
+     "wrong": {
+      "jet stream": {
+       "en": "Jet stream is a different word. It means: A global high-altitude wind that blows at speeds up to 350 kph.",
+       "zh": "急流是另一个词，意思是：高空中速度可达每小时 350 公里的全球性大风。"
+      },
+      "air pressure": {
+       "en": "Air pressure is a different word. It means: The weight of air pressing down onto Earth's surface.",
+       "zh": "气压是另一个词，意思是：空气压在地球表面上的重量。"
+      },
+      "convection": {
+       "en": "Convection is a different word. It means: Transferring heat through a fluid.",
+       "zh": "对流是另一个词，意思是：通过流体（液体或气体）传递热量。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: Transferring heat by direct contact.",
+     "qzh": "填字谜提示：通过直接接触传递热量。",
+     "options": [
+      "convection",
+      "radiation",
+      "thunder",
+      "conduction"
+     ],
+     "answer": 3,
+     "ozh": {
+      "convection": "对流",
+      "radiation": "辐射",
+      "thunder": "雷",
+      "conduction": "传导"
+     },
+     "why": {
+      "en": "Conduction (传导): Transferring heat by direct contact.",
+      "zh": "传导（conduction）：通过直接接触传递热量。"
+     },
+     "wrong": {
+      "convection": {
+       "en": "Convection is a different word. It means: Transferring heat through a fluid.",
+       "zh": "对流是另一个词，意思是：通过流体（液体或气体）传递热量。"
+      },
+      "radiation": {
+       "en": "Radiation is a different word. It means: Transferring heat through space by electromagnetic radiation.",
+       "zh": "辐射是另一个词，意思是：通过电磁辐射穿过太空传递热量。"
+      },
+      "thunder": {
+       "en": "Thunder is a different word. It means: A sound caused by the rapid expansion of the air surrounding the path of a lightning bolt.",
+       "zh": "雷是另一个词，意思是：闪电路径周围的空气快速膨胀发出的声音。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: A tropical cyclone with maximum sustained winds of 63 to 118 kph.",
+     "qzh": "填字谜提示：最大持续风速每小时 63 到 118 公里的热带气旋。",
+     "options": [
+      "tornado",
+      "thunderstorm",
+      "tropical storm",
+      "hurricane"
+     ],
+     "answer": 2,
+     "ozh": {
+      "tornado": "龙卷风",
+      "thunderstorm": "雷暴",
+      "tropical storm": "热带风暴",
+      "hurricane": "飓风"
+     },
+     "why": {
+      "en": "Tropical storm (热带风暴): A tropical cyclone with maximum sustained winds of 63 to 118 kph.",
+      "zh": "热带风暴（tropical storm）：最大持续风速每小时 63 到 118 公里的热带气旋。"
+     },
+     "wrong": {
+      "hurricane": {
+       "en": "Hurricane is a different word. It means: A tropical cyclone with maximum sustained winds of 119 kph or higher.",
+       "zh": "飓风是另一个词，意思是：最大持续风速每小时 119 公里或以上的热带气旋。"
+      },
+      "tornado": {
+       "en": "Tornado is a different word. It means: A violently rotating column of air extending from a thunderstorm down to the ground.",
+       "zh": "龙卷风是另一个词，意思是：从雷暴向下伸到地面、猛烈旋转的空气柱。"
+      },
+      "thunderstorm": {
+       "en": "Thunderstorm is a different word. It means: A rain shower during which you hear thunder.",
+       "zh": "雷暴是另一个词，意思是：能听到雷声的阵雨。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: A tropical cyclone with maximum sustained winds of 119 kph or higher.",
+     "qzh": "填字谜提示：最大持续风速每小时 119 公里或以上的热带气旋。",
+     "options": [
+      "thunderstorm",
+      "hurricane",
+      "tropical storm",
+      "tornado"
+     ],
+     "answer": 1,
+     "ozh": {
+      "thunderstorm": "雷暴",
+      "hurricane": "飓风",
+      "tropical storm": "热带风暴",
+      "tornado": "龙卷风"
+     },
+     "why": {
+      "en": "Hurricane (飓风): A tropical cyclone with maximum sustained winds of 119 kph or higher.",
+      "zh": "飓风（hurricane）：最大持续风速每小时 119 公里或以上的热带气旋。"
+     },
+     "wrong": {
+      "tropical storm": {
+       "en": "Tropical storm is a different word. It means: A tropical cyclone with maximum sustained winds of 63 to 118 kph.",
+       "zh": "热带风暴是另一个词，意思是：最大持续风速每小时 63 到 118 公里的热带气旋。"
+      },
+      "tornado": {
+       "en": "Tornado is a different word. It means: A violently rotating column of air extending from a thunderstorm down to the ground.",
+       "zh": "龙卷风是另一个词，意思是：从雷暴向下伸到地面、猛烈旋转的空气柱。"
+      },
+      "thunderstorm": {
+       "en": "Thunderstorm is a different word. It means: A rain shower during which you hear thunder.",
+       "zh": "雷暴是另一个词，意思是：能听到雷声的阵雨。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: A rain shower during which you hear thunder.",
+     "qzh": "填字谜提示：能听到雷声的阵雨。",
+     "options": [
+      "thunderstorm",
+      "thunder",
+      "lightning",
+      "tornado"
+     ],
+     "answer": 0,
+     "ozh": {
+      "thunderstorm": "雷暴",
+      "thunder": "雷",
+      "lightning": "闪电",
+      "tornado": "龙卷风"
+     },
+     "why": {
+      "en": "Thunderstorm (雷暴): A rain shower during which you hear thunder.",
+      "zh": "雷暴（thunderstorm）：能听到雷声的阵雨。"
+     },
+     "wrong": {
+      "thunder": {
+       "en": "Thunder is a different word. It means: A sound caused by the rapid expansion of the air surrounding the path of a lightning bolt.",
+       "zh": "雷是另一个词，意思是：闪电路径周围的空气快速膨胀发出的声音。"
+      },
+      "lightning": {
+       "en": "Lightning is a different word. It means: A giant spark of electricity in the atmosphere between clouds, the air, or the ground.",
+       "zh": "闪电是另一个词，意思是：大气中云、空气或地面之间的巨大电火花。"
+      },
+      "tornado": {
+       "en": "Tornado is a different word. It means: A violently rotating column of air extending from a thunderstorm down to the ground.",
+       "zh": "龙卷风是另一个词，意思是：从雷暴向下伸到地面、猛烈旋转的空气柱。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: Device used to measure air pressure.",
+     "qzh": "填字谜提示：测量气压的仪器。",
+     "options": [
+      "air pressure",
+      "thunder",
+      "troposphere",
+      "barometer"
+     ],
+     "answer": 3,
+     "ozh": {
+      "air pressure": "气压",
+      "thunder": "雷",
+      "troposphere": "对流层",
+      "barometer": "气压计"
+     },
+     "why": {
+      "en": "Barometer (气压计): Device used to measure air pressure.",
+      "zh": "气压计（barometer）：测量气压的仪器。"
+     },
+     "wrong": {
+      "air pressure": {
+       "en": "Air pressure is a different word. It means: The weight of air pressing down onto Earth's surface.",
+       "zh": "气压是另一个词，意思是：空气压在地球表面上的重量。"
+      },
+      "thunder": {
+       "en": "Thunder is a different word. It means: A sound caused by the rapid expansion of the air surrounding the path of a lightning bolt.",
+       "zh": "雷是另一个词，意思是：闪电路径周围的空气快速膨胀发出的声音。"
+      },
+      "troposphere": {
+       "en": "Troposphere is a different word. It means: The layer of the atmosphere that is closest to earth.",
+       "zh": "对流层是另一个词，意思是：离地球最近的大气层。"
+      }
+     }
+    },
+    {
+     "q": "Crossword clue: Weather over a long period of time in a specific area.",
+     "qzh": "填字谜提示：某个地区很长一段时间的天气。",
+     "options": [
+      "temperature",
+      "humidity",
+      "climate",
+      "weather"
+     ],
+     "answer": 2,
+     "ozh": {
+      "temperature": "温度",
+      "humidity": "湿度",
+      "climate": "气候",
+      "weather": "天气"
+     },
+     "why": {
+      "en": "Climate (气候): Weather over a long period of time in a specific area.",
+      "zh": "气候（climate）：某个地区很长一段时间的天气。"
+     },
+     "wrong": {
+      "weather": {
+       "en": "Weather is a different word. It means: The current state of the atmosphere.",
+       "zh": "天气是另一个词，意思是：大气现在的状态。"
+      },
+      "temperature": {
+       "en": "Temperature is a different word. It means: The amount of heat energy in something.",
+       "zh": "温度是另一个词，意思是：物体里热能的多少。"
+      },
+      "humidity": {
+       "en": "Humidity is a different word. It means: The amount of water stored in the air.",
+       "zh": "湿度是另一个词，意思是：空气中储存的水量。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can answer my teacher's important questions.",
+    "zh": "我能回答老师的重要题。"
+   }
+  },
+  {
+   "id": "tq-latlong",
+   "type": "quiz",
+   "part": "S",
+   "timed": false,
+   "shuffle": false,
+   "icon": "⭐",
+   "title": {
+    "en": "Teacher's Questions 3: Latitude and Longitude",
+    "zh": "老师的重要题 3：纬度和经度"
+   },
+   "subtitle": {
+    "en": "From your teacher's worksheets. Very likely in the exam!",
+    "zh": "来自老师的练习纸，考试很可能会考！"
+   },
+   "intro": {
+    "en": "The questions from your teacher's latitude and longitude worksheets: the grid system, special lines and cities.",
+    "zh": "老师纬度和经度练习纸上的题：经纬网、特殊纬线和城市。"
+   },
+   "questions": [
+    {
+     "q": "What is the name of the line that marks zero degrees (0°) latitude?",
+     "qzh": "标记纬度 0° 的线叫什么？",
+     "options": [
+      "the equator",
+      "the Prime Meridian",
+      "the Tropic of Cancer",
+      "the Arctic Circle"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the equator": "赤道",
+      "the Prime Meridian": "本初子午线",
+      "the Tropic of Cancer": "北回归线",
+      "the Arctic Circle": "北极圈"
+     },
+     "why": {
+      "en": "The equator is 0° latitude. It goes around the middle of Earth.",
+      "zh": "赤道是纬度 0°，绕地球中间一圈。"
+     },
+     "wrong": {
+      "the Prime Meridian": {
+       "en": "The Prime Meridian is 0° LONGITUDE, not latitude.",
+       "zh": "本初子午线是经度 0°，不是纬度。"
+      },
+      "the Tropic of Cancer": {
+       "en": "The Tropic of Cancer is about 23° N.",
+       "zh": "北回归线大约在北纬 23°。"
+      },
+      "the Arctic Circle": {
+       "en": "The Arctic Circle is about 66° N.",
+       "zh": "北极圈大约在北纬 66°。"
+      }
+     }
+    },
+    {
+     "q": "How many degrees of latitude are there from zero degrees latitude to the North Pole?",
+     "qzh": "从纬度 0° 到北极有多少度？",
+     "options": [
+      "180°",
+      "45°",
+      "360°",
+      "90°"
+     ],
+     "answer": 3,
+     "ozh": {
+      "180°": "180°",
+      "45°": "45°",
+      "360°": "360°",
+      "90°": "90°"
+     },
+     "why": {
+      "en": "From the equator (0°) to the North Pole is 90° N. The South Pole is 90° S.",
+      "zh": "从赤道（0°）到北极是北纬 90°。南极是南纬 90°。"
+     },
+     "wrong": {
+      "180°": {
+       "en": "180° is the line of longitude opposite the Prime Meridian.",
+       "zh": "180° 是本初子午线对面的经线。"
+      },
+      "45°": {
+       "en": "45° N is only halfway to the North Pole.",
+       "zh": "北纬 45° 只是到北极的一半。"
+      },
+      "360°": {
+       "en": "360° is a full circle, not latitude.",
+       "zh": "360° 是一整圈，不是纬度。"
+      }
+     }
+    },
+    {
+     "q": "How many degrees of latitude are there from zero degrees latitude to the South Pole?",
+     "qzh": "从纬度 0° 到南极有多少度？",
+     "options": [
+      "60°",
+      "0°",
+      "90°",
+      "180°"
+     ],
+     "answer": 2,
+     "ozh": {
+      "60°": "60°",
+      "0°": "0°",
+      "90°": "90°",
+      "180°": "180°"
+     },
+     "why": {
+      "en": "From the equator to the South Pole is 90° S, the same as to the North Pole.",
+      "zh": "从赤道到南极是南纬 90°，和到北极一样。"
+     },
+     "wrong": {
+      "180°": {
+       "en": "180° is a line of longitude.",
+       "zh": "180° 是一条经线。"
+      },
+      "60°": {
+       "en": "60° S is not yet at the pole.",
+       "zh": "南纬 60° 还没到南极。"
+      },
+      "0°": {
+       "en": "0° is the equator itself.",
+       "zh": "0° 就是赤道本身。"
+      }
+     }
+    },
+    {
+     "q": "Which lines meet at the poles: latitude or longitude?",
+     "qzh": "哪种线在两极相交：纬线还是经线？",
+     "options": [
+      "both",
+      "longitude",
+      "latitude",
+      "neither"
+     ],
+     "answer": 1,
+     "ozh": {
+      "both": "都会",
+      "longitude": "经线",
+      "latitude": "纬线",
+      "neither": "都不"
+     },
+     "why": {
+      "en": "Longitude lines (meridians) run from pole to pole, so they all meet at the North and South Poles.",
+      "zh": "经线（子午线）从北极连到南极，所以它们都在两极相交。"
+     },
+     "wrong": {
+      "latitude": {
+       "en": "Latitude lines are parallel circles. They never meet.",
+       "zh": "纬线是平行的圆圈，永远不会相交。"
+      },
+      "neither": {
+       "en": "Longitude lines do meet at the poles.",
+       "zh": "经线确实在两极相交。"
+      },
+      "both": {
+       "en": "Latitude lines are parallel, so they never meet.",
+       "zh": "纬线是平行的，所以不会相交。"
+      }
+     }
+    },
+    {
+     "q": "What is the name of the line that marks zero degrees longitude?",
+     "qzh": "标记经度 0° 的线叫什么？",
+     "options": [
+      "the Prime Meridian",
+      "the equator",
+      "the Tropic of Capricorn",
+      "the International Date Line"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the Prime Meridian": "本初子午线",
+      "the equator": "赤道",
+      "the Tropic of Capricorn": "南回归线",
+      "the International Date Line": "国际日期变更线"
+     },
+     "why": {
+      "en": "0° longitude is the Prime Meridian. It runs from pole to pole through London.",
+      "zh": "经度 0° 是本初子午线，从北极到南极，经过伦敦。"
+     },
+     "wrong": {
+      "the equator": {
+       "en": "The equator is 0° LATITUDE.",
+       "zh": "赤道是纬度 0°。"
+      },
+      "the Tropic of Capricorn": {
+       "en": "The Tropic of Capricorn is about 23° S latitude.",
+       "zh": "南回归线大约在南纬 23°。"
+      },
+      "the International Date Line": {
+       "en": "The Date Line is near 180° longitude, on the other side of Earth.",
+       "zh": "国际日期变更线在经度 180° 附近，在地球另一边。"
+      }
+     }
+    },
+    {
+     "q": "On which continent does 30° south latitude cross 60° west longitude?",
+     "qzh": "南纬 30° 和西经 60° 在哪个大洲相交？",
+     "options": [
+      "Africa",
+      "Australia",
+      "North America",
+      "South America"
+     ],
+     "answer": 3,
+     "ozh": {
+      "Africa": "非洲",
+      "Australia": "澳大利亚",
+      "North America": "北美洲",
+      "South America": "南美洲"
+     },
+     "why": {
+      "en": "30° S, 60° W is in Argentina, in South America.",
+      "zh": "南纬 30°、西经 60° 在阿根廷，属于南美洲。"
+     },
+     "wrong": {
+      "Africa": {
+       "en": "Africa is EAST of 0° longitude at that latitude.",
+       "zh": "在这个纬度，非洲在经度 0° 的东边。"
+      },
+      "Australia": {
+       "en": "Australia is at about 120° to 150° EAST.",
+       "zh": "澳大利亚大约在东经 120° 到 150°。"
+      },
+      "North America": {
+       "en": "North America is NORTH of the equator.",
+       "zh": "北美洲在赤道北边。"
+      }
+     }
+    },
+    {
+     "q": "The Prime Meridian (0° longitude) crosses which of these countries?",
+     "qzh": "本初子午线（经度 0°）经过下面哪个国家？",
+     "options": [
+      "Brazil",
+      "Australia",
+      "the United Kingdom",
+      "Thailand"
+     ],
+     "answer": 2,
+     "ozh": {
+      "Brazil": "巴西",
+      "Australia": "澳大利亚",
+      "the United Kingdom": "英国",
+      "Thailand": "泰国"
+     },
+     "why": {
+      "en": "The Prime Meridian runs through the United Kingdom (London), France, Spain, Algeria, Burkina Faso, Togo and Ghana.",
+      "zh": "本初子午线经过英国（伦敦）、法国、西班牙、阿尔及利亚、布基纳法索、多哥和加纳。"
+     },
+     "wrong": {
+      "Thailand": {
+       "en": "Thailand is at about 100° E.",
+       "zh": "泰国大约在东经 100°。"
+      },
+      "Brazil": {
+       "en": "Brazil is at about 35° to 74° W.",
+       "zh": "巴西大约在西经 35° 到 74°。"
+      },
+      "Australia": {
+       "en": "Australia is at about 113° to 154° E.",
+       "zh": "澳大利亚大约在东经 113° 到 154°。"
+      }
+     }
+    },
+    {
+     "q": "If you took a journey along 45° south latitude, which countries would you cross?",
+     "qzh": "如果沿着南纬 45° 旅行，会经过哪些国家？",
+     "options": [
+      "4: Peru, Chile, Brazil and Australia",
+      "3: Chile, Argentina and New Zealand",
+      "2: Australia and Brazil",
+      "1: South Africa"
+     ],
+     "answer": 1,
+     "ozh": {
+      "4: Peru, Chile, Brazil and Australia": "4 个：秘鲁、智利、巴西和澳大利亚",
+      "3: Chile, Argentina and New Zealand": "3 个：智利、阿根廷和新西兰",
+      "2: Australia and Brazil": "2 个：澳大利亚和巴西",
+      "1: South Africa": "1 个：南非"
+     },
+     "why": {
+      "en": "45° S crosses the bottom of South America (Chile and Argentina) and New Zealand. Everywhere else on that line is ocean.",
+      "zh": "南纬 45° 经过南美洲南部（智利和阿根廷）和新西兰，其余都是海洋。"
+     },
+     "wrong": {
+      "2: Australia and Brazil": {
+       "en": "Brazil ends at about 34° S and Australia's mainland at about 39° S, so 45° S misses both.",
+       "zh": "巴西最南约南纬 34°，澳大利亚大陆最南约南纬 39°，都碰不到南纬 45°。"
+      },
+      "1: South Africa": {
+       "en": "South Africa ends at about 35° S.",
+       "zh": "南非最南约南纬 35°。"
+      },
+      "4: Peru, Chile, Brazil and Australia": {
+       "en": "Peru and Brazil are much further north than 45° S.",
+       "zh": "秘鲁和巴西比南纬 45° 靠北得多。"
+      }
+     }
+    },
+    {
+     "q": "Identify the latitude and longitude of Ottawa, Ontario, in Canada.",
+     "qzh": "找出加拿大安大略省渥太华的纬度和经度。",
+     "options": [
+      "about 45° N, 76° W",
+      "about 45° S, 76° E",
+      "about 76° N, 45° W",
+      "about 19° N, 99° E"
+     ],
+     "answer": 0,
+     "ozh": {
+      "about 45° N, 76° W": "about 45° N, 76° W",
+      "about 45° S, 76° E": "about 45° S, 76° E",
+      "about 76° N, 45° W": "about 76° N, 45° W",
+      "about 19° N, 99° E": "about 19° N, 99° E"
+     },
+     "why": {
+      "en": "Ottawa is north of the equator and west of the Prime Meridian: about 45° N, 76° W.",
+      "zh": "渥太华在赤道北边、本初子午线西边：大约北纬 45°、西经 76°。"
+     },
+     "wrong": {
+      "about 45° S, 76° E": {
+       "en": "Canada is NORTH (N) of the equator and WEST (W) of 0°.",
+       "zh": "加拿大在赤道以北（N）、0° 以西（W）。"
+      },
+      "about 76° N, 45° W": {
+       "en": "Latitude and longitude are swapped. Latitude comes first: 45° N.",
+       "zh": "纬度和经度弄反了。纬度在前：北纬 45°。"
+      },
+      "about 19° N, 99° E": {
+       "en": "19° N, 99° E is Chiang Mai, not Ottawa.",
+       "zh": "北纬 19°、东经 99° 是清迈，不是渥太华。"
+      }
+     }
+    },
+    {
+     "q": "Match the city with its location: Mumbai (Bombay), India",
+     "qzh": "把城市和位置配对：孟买（印度）",
+     "options": [
+      "34° S, 151° E",
+      "51° N, 0°",
+      "31° N, 121° E",
+      "19° N, 72° E"
+     ],
+     "answer": 3,
+     "ozh": {
+      "34° S, 151° E": "34° S, 151° E",
+      "51° N, 0°": "51° N, 0°",
+      "31° N, 121° E": "31° N, 121° E",
+      "19° N, 72° E": "19° N, 72° E"
+     },
+     "why": {
+      "en": "Mumbai (Bombay), India is at 19° N, 72° E.",
+      "zh": "孟买（印度）在 19° N, 72° E。"
+     },
+     "wrong": {
+      "34° S, 151° E": {
+       "en": "34° S, 151° E is Sydney, Australia.",
+       "zh": "34° S, 151° E 是悉尼（澳大利亚）。"
+      },
+      "51° N, 0°": {
+       "en": "51° N, 0° is London, United Kingdom.",
+       "zh": "51° N, 0° 是伦敦（英国）。"
+      },
+      "31° N, 121° E": {
+       "en": "31° N, 121° E is Shanghai, China.",
+       "zh": "31° N, 121° E 是上海（中国）。"
+      }
+     }
+    },
+    {
+     "q": "Match the city with its location: Sydney, Australia",
+     "qzh": "把城市和位置配对：悉尼（澳大利亚）",
+     "options": [
+      "51° N, 0°",
+      "31° N, 121° E",
+      "34° S, 151° E",
+      "19° N, 72° E"
+     ],
+     "answer": 2,
+     "ozh": {
+      "51° N, 0°": "51° N, 0°",
+      "31° N, 121° E": "31° N, 121° E",
+      "34° S, 151° E": "34° S, 151° E",
+      "19° N, 72° E": "19° N, 72° E"
+     },
+     "why": {
+      "en": "Sydney, Australia is at 34° S, 151° E.",
+      "zh": "悉尼（澳大利亚）在 34° S, 151° E。"
+     },
+     "wrong": {
+      "19° N, 72° E": {
+       "en": "19° N, 72° E is Mumbai (Bombay), India.",
+       "zh": "19° N, 72° E 是孟买（印度）。"
+      },
+      "51° N, 0°": {
+       "en": "51° N, 0° is London, United Kingdom.",
+       "zh": "51° N, 0° 是伦敦（英国）。"
+      },
+      "31° N, 121° E": {
+       "en": "31° N, 121° E is Shanghai, China.",
+       "zh": "31° N, 121° E 是上海（中国）。"
+      }
+     }
+    },
+    {
+     "q": "Match the city with its location: London, United Kingdom",
+     "qzh": "把城市和位置配对：伦敦（英国）",
+     "options": [
+      "31° N, 121° E",
+      "51° N, 0°",
+      "19° N, 72° E",
+      "34° S, 151° E"
+     ],
+     "answer": 1,
+     "ozh": {
+      "31° N, 121° E": "31° N, 121° E",
+      "51° N, 0°": "51° N, 0°",
+      "19° N, 72° E": "19° N, 72° E",
+      "34° S, 151° E": "34° S, 151° E"
+     },
+     "why": {
+      "en": "London, United Kingdom is at 51° N, 0°.",
+      "zh": "伦敦（英国）在 51° N, 0°。"
+     },
+     "wrong": {
+      "19° N, 72° E": {
+       "en": "19° N, 72° E is Mumbai (Bombay), India.",
+       "zh": "19° N, 72° E 是孟买（印度）。"
+      },
+      "34° S, 151° E": {
+       "en": "34° S, 151° E is Sydney, Australia.",
+       "zh": "34° S, 151° E 是悉尼（澳大利亚）。"
+      },
+      "31° N, 121° E": {
+       "en": "31° N, 121° E is Shanghai, China.",
+       "zh": "31° N, 121° E 是上海（中国）。"
+      }
+     }
+    },
+    {
+     "q": "Match the city with its location: Shanghai, China",
+     "qzh": "把城市和位置配对：上海（中国）",
+     "options": [
+      "31° N, 121° E",
+      "19° N, 72° E",
+      "34° S, 151° E",
+      "51° N, 0°"
+     ],
+     "answer": 0,
+     "ozh": {
+      "31° N, 121° E": "31° N, 121° E",
+      "19° N, 72° E": "19° N, 72° E",
+      "34° S, 151° E": "34° S, 151° E",
+      "51° N, 0°": "51° N, 0°"
+     },
+     "why": {
+      "en": "Shanghai, China is at 31° N, 121° E.",
+      "zh": "上海（中国）在 31° N, 121° E。"
+     },
+     "wrong": {
+      "19° N, 72° E": {
+       "en": "19° N, 72° E is Mumbai (Bombay), India.",
+       "zh": "19° N, 72° E 是孟买（印度）。"
+      },
+      "34° S, 151° E": {
+       "en": "34° S, 151° E is Sydney, Australia.",
+       "zh": "34° S, 151° E 是悉尼（澳大利亚）。"
+      },
+      "51° N, 0°": {
+       "en": "51° N, 0° is London, United Kingdom.",
+       "zh": "51° N, 0° 是伦敦（英国）。"
+      }
+     }
+    },
+    {
+     "q": "Match the city with its location: Rio de Janeiro, Brazil",
+     "qzh": "把城市和位置配对：里约热内卢（巴西）",
+     "options": [
+      "19° N, 72° E",
+      "34° S, 151° E",
+      "51° N, 0°",
+      "23° S, 43° W"
+     ],
+     "answer": 3,
+     "ozh": {
+      "19° N, 72° E": "19° N, 72° E",
+      "34° S, 151° E": "34° S, 151° E",
+      "51° N, 0°": "51° N, 0°",
+      "23° S, 43° W": "23° S, 43° W"
+     },
+     "why": {
+      "en": "Rio de Janeiro, Brazil is at 23° S, 43° W.",
+      "zh": "里约热内卢（巴西）在 23° S, 43° W。"
+     },
+     "wrong": {
+      "19° N, 72° E": {
+       "en": "19° N, 72° E is Mumbai (Bombay), India.",
+       "zh": "19° N, 72° E 是孟买（印度）。"
+      },
+      "34° S, 151° E": {
+       "en": "34° S, 151° E is Sydney, Australia.",
+       "zh": "34° S, 151° E 是悉尼（澳大利亚）。"
+      },
+      "51° N, 0°": {
+       "en": "51° N, 0° is London, United Kingdom.",
+       "zh": "51° N, 0° 是伦敦（英国）。"
+      }
+     }
+    },
+    {
+     "q": "One place is at 21° N, 158° W and the other at 61° N, 149° W (both in the United States). All flights are cancelled. What other transport could you use?",
+     "qzh": "一个地方在北纬 21°、西经 158°，另一个在北纬 61°、西经 149°（都在美国）。所有航班取消了，你还能用什么交通工具？",
+     "options": [
+      "a bus",
+      "a bicycle",
+      "a ship or boat",
+      "a train"
+     ],
+     "answer": 2,
+     "ozh": {
+      "a bus": "巴士",
+      "a bicycle": "自行车",
+      "a ship or boat": "轮船",
+      "a train": "火车"
+     },
+     "why": {
+      "en": "21° N, 158° W is Hawaii (islands) and 61° N, 149° W is Alaska. The Pacific Ocean is between them, so you must go by ship.",
+      "zh": "北纬 21°、西经 158° 是夏威夷（群岛），北纬 61°、西经 149° 是阿拉斯加。中间隔着太平洋，所以只能坐船。"
+     },
+     "wrong": {
+      "a train": {
+       "en": "No train can cross the Pacific Ocean from Hawaii.",
+       "zh": "没有火车能从夏威夷穿过太平洋。"
+      },
+      "a bus": {
+       "en": "Hawaii is islands in the ocean, so a bus cannot get there.",
+       "zh": "夏威夷是海上的岛，巴士去不了。"
+      },
+      "a bicycle": {
+       "en": "You cannot ride across the Pacific Ocean.",
+       "zh": "不能骑车穿过太平洋。"
+      }
+     }
+    },
+    {
+     "q": "What is the special line of latitude at about 23° north?",
+     "qzh": "大约北纬 23° 的特殊纬线叫什么？",
+     "options": [
+      "the equator",
+      "the Tropic of Cancer",
+      "the Tropic of Capricorn",
+      "the Arctic Circle"
+     ],
+     "answer": 1,
+     "ozh": {
+      "the equator": "赤道",
+      "the Tropic of Cancer": "北回归线",
+      "the Tropic of Capricorn": "南回归线",
+      "the Arctic Circle": "北极圈"
+     },
+     "why": {
+      "en": "About 23° N is the Tropic of Cancer. About 23° S is the Tropic of Capricorn. The hot tropical climates are between them.",
+      "zh": "大约北纬 23° 是北回归线，大约南纬 23° 是南回归线。炎热的热带气候在它们之间。"
+     },
+     "wrong": {
+      "the Tropic of Capricorn": {
+       "en": "Capricorn is the SOUTH one, at about 23° S.",
+       "zh": "南回归线在南边，大约南纬 23°。"
+      },
+      "the Arctic Circle": {
+       "en": "The Arctic Circle is about 66° N.",
+       "zh": "北极圈大约在北纬 66°。"
+      },
+      "the equator": {
+       "en": "The equator is 0°.",
+       "zh": "赤道是 0°。"
+      }
+     }
+    },
+    {
+     "q": "How are the Tropic of Cancer and the Tropic of Capricorn related to hot climates?",
+     "qzh": "北回归线和南回归线和炎热气候有什么关系？",
+     "options": [
+      "The hot tropical climates are between these two lines.",
+      "Hot climates are only north of the Tropic of Cancer.",
+      "Hot climates are only south of the Tropic of Capricorn.",
+      "They have nothing to do with climate."
+     ],
+     "answer": 0,
+     "ozh": {
+      "The hot tropical climates are between these two lines.": "炎热的热带气候在这两条线之间。",
+      "Hot climates are only north of the Tropic of Cancer.": "炎热气候只在北回归线以北。",
+      "Hot climates are only south of the Tropic of Capricorn.": "炎热气候只在南回归线以南。",
+      "They have nothing to do with climate.": "它们和气候没关系。"
+     },
+     "why": {
+      "en": "The Sun shines most directly between 23° N and 23° S, so the tropics between these lines are hot all year.",
+      "zh": "太阳在北纬 23° 和南纬 23° 之间照射最直接，所以这两条线之间的热带全年炎热。"
+     },
+     "wrong": {
+      "Hot climates are only north of the Tropic of Cancer.": {
+       "en": "North of 23° N the Sun is lower in the sky, so it gets cooler.",
+       "zh": "北纬 23° 以北，太阳更斜，所以更冷。"
+      },
+      "Hot climates are only south of the Tropic of Capricorn.": {
+       "en": "South of 23° S it also gets cooler towards the pole.",
+       "zh": "南纬 23° 以南越往南极越冷。"
+      },
+      "They have nothing to do with climate.": {
+       "en": "They mark the edges of the hot tropical zone.",
+       "zh": "它们标出了热带炎热地区的边界。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can answer my teacher's important questions.",
+    "zh": "我能回答老师的重要题。"
+   }
+  },
+  {
+   "id": "tq-maps",
+   "type": "quiz",
+   "part": "S",
+   "timed": false,
+   "shuffle": false,
+   "icon": "⭐",
+   "title": {
+    "en": "Teacher's Questions 4: Continents, Oceans and the Code",
+    "zh": "老师的重要题 4：大洲、海洋和密码"
+   },
+   "subtitle": {
+    "en": "From your teacher's worksheets. Very likely in the exam!",
+    "zh": "来自老师的练习纸，考试很可能会考！"
+   },
+   "intro": {
+    "en": "From your teacher's map worksheets: which continent or ocean is at each coordinate, and the For Fun code.",
+    "zh": "老师地图练习纸上的题：每个坐标在哪个大洲或海洋，还有趣味密码。"
+   },
+   "questions": [
+    {
+     "q": "Which continent are these coordinates in? 80° S, 15° E",
+     "qzh": "这个坐标在哪个大洲？80° S, 15° E",
+     "options": [
+      "Africa",
+      "Europe",
+      "Asia",
+      "Antarctica"
+     ],
+     "answer": 3,
+     "ozh": {
+      "Africa": "非洲",
+      "Europe": "欧洲",
+      "Asia": "亚洲",
+      "Antarctica": "南极洲"
+     },
+     "why": {
+      "en": "80° S, 15° E is near the South Pole, so it is in Antarctica.",
+      "zh": "80° S, 15° E 在南极洲。"
+     },
+     "wrong": {
+      "Africa": {
+       "en": "Africa is around the equator, between about 17° W and 51° E.",
+       "zh": "非洲在赤道附近，约西经 17° 到东经 51°。"
+      },
+      "Europe": {
+       "en": "Europe is NORTH (N), around 0°-40° E.",
+       "zh": "欧洲在北边（N），约东经 0° 到 40°。"
+      },
+      "Asia": {
+       "en": "Asia is NORTH (N) and EAST (E).",
+       "zh": "亚洲在北边（N）和东边（E）。"
+      }
+     }
+    },
+    {
+     "q": "Which continent are these coordinates in? 0°, 60° W",
+     "qzh": "这个坐标在哪个大洲？0°, 60° W",
+     "options": [
+      "Europe",
+      "Asia",
+      "South America",
+      "Africa"
+     ],
+     "answer": 2,
+     "ozh": {
+      "Europe": "欧洲",
+      "Asia": "亚洲",
+      "South America": "南美洲",
+      "Africa": "非洲"
+     },
+     "why": {
+      "en": "0°, 60° W is on the equator in the Amazon, Brazil, so it is in South America.",
+      "zh": "0°, 60° W 在南美洲。"
+     },
+     "wrong": {
+      "Africa": {
+       "en": "Africa is around the equator, between about 17° W and 51° E.",
+       "zh": "非洲在赤道附近，约西经 17° 到东经 51°。"
+      },
+      "Europe": {
+       "en": "Europe is NORTH (N), around 0°-40° E.",
+       "zh": "欧洲在北边（N），约东经 0° 到 40°。"
+      },
+      "Asia": {
+       "en": "Asia is NORTH (N) and EAST (E).",
+       "zh": "亚洲在北边（N）和东边（E）。"
+      }
+     }
+    },
+    {
+     "q": "Which continent are these coordinates in? 30° N, 75° E",
+     "qzh": "这个坐标在哪个大洲？30° N, 75° E",
+     "options": [
+      "Australia",
+      "Asia",
+      "Africa",
+      "Europe"
+     ],
+     "answer": 1,
+     "ozh": {
+      "Australia": "澳大利亚",
+      "Asia": "亚洲",
+      "Africa": "非洲",
+      "Europe": "欧洲"
+     },
+     "why": {
+      "en": "30° N, 75° E is in northern India / Pakistan, so it is in Asia.",
+      "zh": "30° N, 75° E 在亚洲。"
+     },
+     "wrong": {
+      "Africa": {
+       "en": "Africa is around the equator, between about 17° W and 51° E.",
+       "zh": "非洲在赤道附近，约西经 17° 到东经 51°。"
+      },
+      "Europe": {
+       "en": "Europe is NORTH (N), around 0°-40° E.",
+       "zh": "欧洲在北边（N），约东经 0° 到 40°。"
+      },
+      "Australia": {
+       "en": "Australia is SOUTH (S) and EAST (E), around 113°-154° E.",
+       "zh": "澳大利亚在南边（S）和东边（E），约东经 113° 到 154°。"
+      }
+     }
+    },
+    {
+     "q": "Which continent are these coordinates in? 45° N, 90° W",
+     "qzh": "这个坐标在哪个大洲？45° N, 90° W",
+     "options": [
+      "North America",
+      "Africa",
+      "Europe",
+      "Asia"
+     ],
+     "answer": 0,
+     "ozh": {
+      "North America": "北美洲",
+      "Africa": "非洲",
+      "Europe": "欧洲",
+      "Asia": "亚洲"
+     },
+     "why": {
+      "en": "45° N, 90° W is in the USA, so it is in North America.",
+      "zh": "45° N, 90° W 在北美洲。"
+     },
+     "wrong": {
+      "Africa": {
+       "en": "Africa is around the equator, between about 17° W and 51° E.",
+       "zh": "非洲在赤道附近，约西经 17° 到东经 51°。"
+      },
+      "Europe": {
+       "en": "Europe is NORTH (N), around 0°-40° E.",
+       "zh": "欧洲在北边（N），约东经 0° 到 40°。"
+      },
+      "Asia": {
+       "en": "Asia is NORTH (N) and EAST (E).",
+       "zh": "亚洲在北边（N）和东边（E）。"
+      }
+     }
+    },
+    {
+     "q": "Which continent are these coordinates in? 30° S, 120° E",
+     "qzh": "这个坐标在哪个大洲？30° S, 120° E",
+     "options": [
+      "Africa",
+      "Europe",
+      "Asia",
+      "Australia"
+     ],
+     "answer": 3,
+     "ozh": {
+      "Africa": "非洲",
+      "Europe": "欧洲",
+      "Asia": "亚洲",
+      "Australia": "澳大利亚"
+     },
+     "why": {
+      "en": "30° S, 120° E is in Western Australia, so it is in Australia.",
+      "zh": "30° S, 120° E 在澳大利亚。"
+     },
+     "wrong": {
+      "Africa": {
+       "en": "Africa is around the equator, between about 17° W and 51° E.",
+       "zh": "非洲在赤道附近，约西经 17° 到东经 51°。"
+      },
+      "Europe": {
+       "en": "Europe is NORTH (N), around 0°-40° E.",
+       "zh": "欧洲在北边（N），约东经 0° 到 40°。"
+      },
+      "Asia": {
+       "en": "Asia is NORTH (N) and EAST (E).",
+       "zh": "亚洲在北边（N）和东边（E）。"
+      }
+     }
+    },
+    {
+     "q": "Which continent are these coordinates in? 60° N, 15° E",
+     "qzh": "这个坐标在哪个大洲？60° N, 15° E",
+     "options": [
+      "Asia",
+      "Australia",
+      "Europe",
+      "Africa"
+     ],
+     "answer": 2,
+     "ozh": {
+      "Asia": "亚洲",
+      "Australia": "澳大利亚",
+      "Europe": "欧洲",
+      "Africa": "非洲"
+     },
+     "why": {
+      "en": "60° N, 15° E is in Sweden, so it is in Europe.",
+      "zh": "60° N, 15° E 在欧洲。"
+     },
+     "wrong": {
+      "Africa": {
+       "en": "Africa is around the equator, between about 17° W and 51° E.",
+       "zh": "非洲在赤道附近，约西经 17° 到东经 51°。"
+      },
+      "Asia": {
+       "en": "Asia is NORTH (N) and EAST (E).",
+       "zh": "亚洲在北边（N）和东边（E）。"
+      },
+      "Australia": {
+       "en": "Australia is SOUTH (S) and EAST (E), around 113°-154° E.",
+       "zh": "澳大利亚在南边（S）和东边（E），约东经 113° 到 154°。"
+      }
+     }
+    },
+    {
+     "q": "Which continent are these coordinates in? 60° N, 150° W",
+     "qzh": "这个坐标在哪个大洲？60° N, 150° W",
+     "options": [
+      "Asia",
+      "North America",
+      "Africa",
+      "Europe"
+     ],
+     "answer": 1,
+     "ozh": {
+      "Asia": "亚洲",
+      "North America": "北美洲",
+      "Africa": "非洲",
+      "Europe": "欧洲"
+     },
+     "why": {
+      "en": "60° N, 150° W is in Alaska, USA, so it is in North America.",
+      "zh": "60° N, 150° W 在北美洲。"
+     },
+     "wrong": {
+      "Africa": {
+       "en": "Africa is around the equator, between about 17° W and 51° E.",
+       "zh": "非洲在赤道附近，约西经 17° 到东经 51°。"
+      },
+      "Europe": {
+       "en": "Europe is NORTH (N), around 0°-40° E.",
+       "zh": "欧洲在北边（N），约东经 0° 到 40°。"
+      },
+      "Asia": {
+       "en": "Asia is NORTH (N) and EAST (E).",
+       "zh": "亚洲在北边（N）和东边（E）。"
+      }
+     }
+    },
+    {
+     "q": "Which coordinates are in the Indian Ocean?",
+     "qzh": "哪个坐标在印度洋？",
+     "options": [
+      "20° S, 80° E",
+      "85° N, 0°",
+      "0°, 150° W",
+      "30° N, 40° W"
+     ],
+     "answer": 0,
+     "ozh": {
+      "20° S, 80° E": "20° S, 80° E",
+      "85° N, 0°": "85° N, 0°",
+      "0°, 150° W": "0°, 150° W",
+      "30° N, 40° W": "30° N, 40° W"
+     },
+     "why": {
+      "en": "20° S, 80° E is in the Indian Ocean.",
+      "zh": "20° S, 80° E 在印度洋。"
+     },
+     "wrong": {
+      "85° N, 0°": {
+       "en": "85° N, 0° is in the Arctic Ocean.",
+       "zh": "85° N, 0° 在北冰洋。"
+      },
+      "0°, 150° W": {
+       "en": "0°, 150° W is in the Pacific Ocean.",
+       "zh": "0°, 150° W 在太平洋。"
+      },
+      "30° N, 40° W": {
+       "en": "30° N, 40° W is in the Atlantic Ocean.",
+       "zh": "30° N, 40° W 在大西洋。"
+      }
+     }
+    },
+    {
+     "q": "Which coordinates are in the Arctic Ocean?",
+     "qzh": "哪个坐标在北冰洋？",
+     "options": [
+      "20° S, 80° E",
+      "0°, 150° W",
+      "30° N, 40° W",
+      "85° N, 0°"
+     ],
+     "answer": 3,
+     "ozh": {
+      "20° S, 80° E": "20° S, 80° E",
+      "0°, 150° W": "0°, 150° W",
+      "30° N, 40° W": "30° N, 40° W",
+      "85° N, 0°": "85° N, 0°"
+     },
+     "why": {
+      "en": "85° N, 0° is in the Arctic Ocean.",
+      "zh": "85° N, 0° 在北冰洋。"
+     },
+     "wrong": {
+      "20° S, 80° E": {
+       "en": "20° S, 80° E is in the Indian Ocean.",
+       "zh": "20° S, 80° E 在印度洋。"
+      },
+      "0°, 150° W": {
+       "en": "0°, 150° W is in the Pacific Ocean.",
+       "zh": "0°, 150° W 在太平洋。"
+      },
+      "30° N, 40° W": {
+       "en": "30° N, 40° W is in the Atlantic Ocean.",
+       "zh": "30° N, 40° W 在大西洋。"
+      }
+     }
+    },
+    {
+     "q": "Which coordinates are in the Pacific Ocean?",
+     "qzh": "哪个坐标在太平洋？",
+     "options": [
+      "85° N, 0°",
+      "30° N, 40° W",
+      "0°, 150° W",
+      "20° S, 80° E"
+     ],
+     "answer": 2,
+     "ozh": {
+      "85° N, 0°": "85° N, 0°",
+      "30° N, 40° W": "30° N, 40° W",
+      "0°, 150° W": "0°, 150° W",
+      "20° S, 80° E": "20° S, 80° E"
+     },
+     "why": {
+      "en": "0°, 150° W is in the Pacific Ocean.",
+      "zh": "0°, 150° W 在太平洋。"
+     },
+     "wrong": {
+      "20° S, 80° E": {
+       "en": "20° S, 80° E is in the Indian Ocean.",
+       "zh": "20° S, 80° E 在印度洋。"
+      },
+      "85° N, 0°": {
+       "en": "85° N, 0° is in the Arctic Ocean.",
+       "zh": "85° N, 0° 在北冰洋。"
+      },
+      "30° N, 40° W": {
+       "en": "30° N, 40° W is in the Atlantic Ocean.",
+       "zh": "30° N, 40° W 在大西洋。"
+      }
+     }
+    },
+    {
+     "q": "Which coordinates are in the Atlantic Ocean?",
+     "qzh": "哪个坐标在大西洋？",
+     "options": [
+      "0°, 150° W",
+      "30° N, 40° W",
+      "20° S, 80° E",
+      "85° N, 0°"
+     ],
+     "answer": 1,
+     "ozh": {
+      "0°, 150° W": "0°, 150° W",
+      "30° N, 40° W": "30° N, 40° W",
+      "20° S, 80° E": "20° S, 80° E",
+      "85° N, 0°": "85° N, 0°"
+     },
+     "why": {
+      "en": "30° N, 40° W is in the Atlantic Ocean.",
+      "zh": "30° N, 40° W 在大西洋。"
+     },
+     "wrong": {
+      "20° S, 80° E": {
+       "en": "20° S, 80° E is in the Indian Ocean.",
+       "zh": "20° S, 80° E 在印度洋。"
+      },
+      "85° N, 0°": {
+       "en": "85° N, 0° is in the Arctic Ocean.",
+       "zh": "85° N, 0° 在北冰洋。"
+      },
+      "0°, 150° W": {
+       "en": "0°, 150° W is in the Pacific Ocean.",
+       "zh": "0°, 150° W 在太平洋。"
+      }
+     }
+    },
+    {
+     "q": "For Fun code: the first letters of the countries at these points spell the invasion time: 40° N 30° E, 30° N 30° E, 20° S 15° E, 30° S 60° W, 25° N 105° W, 45° N 105° E, 20° N 55° E, 12° N 85° W, 57° N 10° E, 75° S 0°, 15° N 45° E. What is the answer?",
+     "qzh": "趣味密码：这些坐标所在国家的首字母拼出时间：北纬40°东经30°、北纬30°东经30°、南纬20°东经15°、南纬30°西经60°、北纬25°西经105°、北纬45°东经105°、北纬20°东经55°、北纬12°西经85°、北纬57°东经10°、南纬75° 0°、北纬15°东经45°。答案是？",
+     "options": [
+      "TEN AM MONDAY",
+      "TEN PM SUNDAY",
+      "NINE AM FRIDAY",
+      "TEN AM TUESDAY"
+     ],
+     "answer": 0,
+     "ozh": {
+      "TEN AM MONDAY": "星期一上午十点",
+      "TEN PM SUNDAY": "星期日晚上十点",
+      "NINE AM FRIDAY": "星期五上午九点",
+      "TEN AM TUESDAY": "星期二上午十点"
+     },
+     "why": {
+      "en": "Turkey, Egypt, Namibia, Argentina, Mexico, Mongolia, Oman, Nicaragua, Denmark, Antarctica, Yemen: T-E-N A-M M-O-N-D-A-Y.",
+      "zh": "土耳其、埃及、纳米比亚、阿根廷、墨西哥、蒙古、阿曼、尼加拉瓜、丹麦、南极洲、也门：T-E-N A-M M-O-N-D-A-Y（星期一上午十点）。"
+     },
+     "wrong": {
+      "TEN PM SUNDAY": {
+       "en": "The 4th place, 30° S 60° W, is Argentina: A, so it is AM.",
+       "zh": "第 4 个南纬 30° 西经 60° 是阿根廷（A），所以是 AM。"
+      },
+      "NINE AM FRIDAY": {
+       "en": "The first place, 40° N 30° E, is Turkey: T, so it starts with T.",
+       "zh": "第一个北纬 40° 东经 30° 是土耳其（T），所以以 T 开头。"
+      },
+      "TEN AM TUESDAY": {
+       "en": "The 6th place, 45° N 105° E, is Mongolia: M, so the day starts with M.",
+       "zh": "第 6 个北纬 45° 东经 105° 是蒙古（M），所以星期几以 M 开头。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can answer my teacher's important questions.",
+    "zh": "我能回答老师的重要题。"
    }
   }
  ]
