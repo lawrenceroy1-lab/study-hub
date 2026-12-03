@@ -545,6 +545,26 @@
     }).catch(function () {});
     return box;
   }
+  /* Upcoming school tests (student.json "tests"): one small card with the days left and the practice for each. */
+  function testsCard(today) {
+    var ts = (S.student.tests || []).filter(function (x) { return x.date >= today; });
+    if (!ts.length) return null;
+    var box = h('div', { class: 'card tests-card' }, h('h2', null, '🎯 ' + L('Tests coming', '快要考试了')));
+    ts.forEach(function (x) {
+      var days = Math.round((isoDate(x.date) - isoDate(today)) / 864e5);
+      var when = days === 0 ? L('TODAY', '今天') : days === 1 ? L('tomorrow', '明天') : L('in ' + days + ' days', days + ' 天后');
+      var row = h('div', { class: 'tc-row' }, h('div', { class: 'tc-head' }, h('b', null, dayLabel(x.date)), ' · ', h('span', { class: 'tc-when' }, when)),
+        h('div', null, E(x.en, x.zh)), h('div', { class: 'tc-links' }));
+      var links = row.lastChild;
+      if (x.book) links.appendChild(h('a', { class: 'chip', href: '#/book/' + x.book }, '📖 ' + x.book));
+      (x.links || []).forEach(function (l) {
+        loadWeek(l[0]).then(function (w) { var a = (w.activities || []).filter(function (q) { return q.id === l[1]; })[0];
+          if (a) links.appendChild(h('a', { class: 'chip', href: '#/w/' + l[0] + '/' + l[1] }, (a.icon || '⭐') + ' ' + tx(a.title))); }).catch(function () {});
+      });
+      box.appendChild(row);
+    });
+    return box;
+  }
   function wordsToday(all, today) {
     var seen = {}, wks = [];
     all.forEach(function (x) { if (!seen[x.w.week]) { seen[x.w.week] = 1; wks.push(x.w); } });
@@ -553,7 +573,7 @@
     for (var k = 0; k < wks.length; k++) { var a0 = (wks[k].activities || []).filter(function (x) { return x.type === 'wordweek'; })[0]; if (a0 && wks[k].week <= today) { w = wks[k]; ww = a0; break; } }
     if (!ww) return null;
     var pz = S.student.wordsPause;
-    if (pz && today <= pz.until) return h('div', { class: 'card tw-card' }, h('h2', null, '🔤 ' + L('Words of the Week: resting', '本周单词：暂停')), h('p', { class: 'small muted' }, bi(pz.note)));
+    if (pz && today <= pz.until) return null; /* paused: nothing on Today */
     var DN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], wd = DN[isoDate(today).getDay()];
     if (ww.sheetDays && ww.sheetDays.indexOf(wd) < 0) {
       return h('div', { class: 'card tw-card' }, h('div', { class: 'tw-head' }, h('h2', null, '🔤 ' + L('Words of the Week', '本周单词'))),
@@ -847,20 +867,11 @@
       if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next));
       out.push(schoolToday());
       if (late.length) out.push(h('h2', { class: 'sec' }, '📌 ' + L('Not finished yet (do the oldest first)', '还没完成（先做最早的）')), h('div', { class: 'card list' }, late.map(dayRow)));
-      out.push(wordsToday(all, today), midtermPrep(all, today));
-      var monday = mondayOf(today);
-      var wkHw = all.filter(function (x) { return mondayOf(x.d.date) === monday && x.s && x.d.kind === 'homework'; });
-      var wkDone = wkHw.filter(function (x) { return x.s.done; }).length;
-      var nextClass = all.filter(function (x) { return x.d.date >= today && x.d.kind !== 'homework'; })[0];
-      if (wkHw.length || nextClass) out.push(h('div', { class: 'card progress-card' },
-        wkHw.length ? h('div', { class: 'pc-item' }, h('div', { class: 'pc-label' }, E('Homework this week', '本周作业')),
-          h('div', { class: 'pc-big' }, wkDone + ' / ' + wkHw.length, h('small', null, ' ' + L('finished', '已完成'))),
-          h('div', { class: 'pc-bar' }, h('div', { style: 'width:' + Math.round(100 * wkDone / wkHw.length) + '%' }))) : null,
-        nextClass ? h('div', { class: 'pc-item' }, h('div', { class: 'pc-label' }, E('Next class with Roy', '下次和 Roy 上课')),
-          h('div', { class: 'pc-date' }, dayLabel(nextClass.d.date)), nextClass.d.title ? h('div', { class: 'small muted' }, tx(nextClass.d.title)) : null) : null));
+      out.push(testsCard(today), wordsToday(all, today), midtermPrep(all, today));
       var thisMonday = mondayOf(today);
       var wk = all.filter(function (x) { return mondayOf(x.d.date) === thisMonday; });
-      if (wk.length) out.push(h('h2', { class: 'sec' }, E('This week', '本周')), h('div', { class: 'card list' }, wk.map(dayRow)));
+      /* The whole week stays one tap away, folded so Today stays calm. */
+      if (wk.length) out.push(h('details', { class: 'card fold-week' }, h('summary', null, '🗓️ ' + L('This week', '本周') + ' (' + wk.length + ')'), h('div', { class: 'list' }, wk.map(dayRow))));
       clear(holder); add(holder, out);
     }).catch(function () { clear(holder); holder.appendChild(h('p', null, T('loadError'))); });
   }
