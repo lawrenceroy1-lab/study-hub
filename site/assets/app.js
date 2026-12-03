@@ -496,6 +496,24 @@
   }
 
   /* Today's words: a daily must-do card on Today (sheet + typing + sentences), with a day streak */
+  /* Today: the school homework still to finish, with due date and how to hand it in (filled in after school.json loads) */
+  function schoolToday() {
+    if (!S.student.schoolHomework) return null;
+    var box = h('div');
+    loadSchool().then(function (b) {
+      var list = (b.sheets || []).filter(function (x) { return x.due && !sheetDone(x.id); });
+      list.sort(function (a, c) { return (a.dueISO || '') < (c.dueISO || '') ? -1 : 1; });
+      if (!list.length) return;
+      add(box, h('div', { class: 'card tw-card' }, h('div', { class: 'tw-head' }, h('h2', null, '🏫 ' + L('School homework to finish', '要完成的学校作业'))),
+        h('p', { class: 'small muted' }, L('Open each one, learn how, then copy the answer onto your school work. Each shows the due date and how to hand it in.', '打开每一份，学会怎么做，再把答案抄到学校作业上。每份都写了截止日期和怎么交。')),
+        list.map(function (x) {
+          return h('a', { class: 'list-link', href: '#/school/' + x.id }, h('span', null, (x.icon || '📄') + ' ' + tx(x.title),
+            h('div', { class: 'small muted' }, '📅 ' + tx(x.due) + (x.handIn ? ' · 📤 ' + (/^UPLOAD/.test(x.handIn.en) ? L('upload a document', '上传文档') : /^TYPE/.test(x.handIn.en) ? L('type on the device and Turn in', '在设备上打字并 Turn in') : L('write on paper', '写在纸上')) : ''))),
+            h('span', { class: 'small' }, '➡️'));
+        })));
+    }).catch(function () {});
+    return box;
+  }
   function wordsToday(all, today) {
     var seen = {}, wks = [];
     all.forEach(function (x) { if (!seen[x.w.week]) { seen[x.w.week] = 1; wks.push(x.w); } });
@@ -712,6 +730,8 @@
     };
     var book = (d.book || []).map(function (c) { var a = link('#/book/' + c, '📖 ' + c); a.onclick = function () { S.returnTo = { hash: location.hash, label: dayName(d) + ': ' + dayLabel(d.date) }; }; return a; });
     var steps = [];
+    if (d.school && d.school.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('School homework with Roy\'s help: learn how, then copy onto your school paper', '学校作业（Roy 老师的帮助）：先学怎么做，再抄到学校作业纸上')),
+      h('div', { class: 'step-links' }, d.school.map(function (x) { return link('#/school/' + x.id, '🏫 ' + tx(x), 'go'); }))));
     if (wwA) steps.push(h('li', null, h('div', { class: 'step-t' }, (wwA.sheetDays ? E('Words day: write your words sheet, then type the words and sentences', '单词日：写单词练习纸，然后打字练单词和句子') : E('Every day: Words of the Week (sheet, typing, sentences)', '每天：本周单词（练习纸、打字、句子）'))),
       h('div', { class: 'step-links' }, link('#/w/' + w.week + '/' + wwA.id, '🔤 ' + L('My words', '我的单词'), 'go'))));
     if (hw) {
@@ -789,7 +809,7 @@
       var late = all.filter(function (x) { return x.d.date < today && x.s && !x.s.done; });
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
-      var out = [wordsToday(all, today), midtermPrep(all, today)];
+      var out = [schoolToday(), wordsToday(all, today), midtermPrep(all, today)];
       var monday = mondayOf(today);
       var wkHw = all.filter(function (x) { return mondayOf(x.d.date) === monday && x.s && x.d.kind === 'homework'; });
       var wkDone = wkHw.filter(function (x) { return x.s.done; }).length;
@@ -2389,6 +2409,9 @@
       return h('div', { class: 'emoji-card' + (it.icon ? '' : ' plain') }, it.icon ? h('div', { class: 'emoji-big' }, it.icon) : null, h('div', { class: 'emoji-label' }, bi(it)));
     }));
   };
+  VIS.img = function (v) {
+    return h('figure', { class: 'slide-img' }, h('img', { src: '../assets/img/' + v.src + '?v=' + IMGV, alt: tx(v.caption || ''), loading: 'lazy' }), v.caption ? h('figcaption', null, bi(v.caption)) : null);
+  };
   VIS.formula = function (v) {
     return h('div', { class: 'formula' }, h('div', { class: 'formula-main' }, bi(v.main, true)), v.example ? h('div', { class: 'formula-ex' }, bi(v.example, true)) : null);
   };
@@ -2739,7 +2762,7 @@
       h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' }),
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '8';
+  var IMGV = '9';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex) {
     if (!ex) return null;
@@ -2887,7 +2910,7 @@
           b.sheets.map(function (x) {
             var d = sheetDone(x.id);
             return h('a', { class: 'list-link', href: '#/school/' + x.id },
-              h('span', null, (x.icon || '📄') + ' ' + tx(x.title), h('div', { class: 'small muted' }, tx(x.subject) + ' · ' + x.items.length + ' ' + L('questions', '题'))),
+              h('span', null, (x.icon || '📄') + ' ' + tx(x.title), h('div', { class: 'small muted' }, tx(x.subject) + ' · ' + x.items.length + ' ' + L('questions', '题') + (x.due ? ' · 📅 ' + tx(x.due) : ''))),
               h('span', { class: 'small' }, d ? '✅ ' + L('Done', '完成') : '⏳ ' + L('To do', '待完成')));
           }));
       }
@@ -2906,6 +2929,7 @@
       paintDone();
       show(backLink('#/school'), h('h1', null, (sh.icon || '📄') + ' ' + tx(sh.title)),
         sh.intro ? h('div', { class: 'box teach' }, bi(sh.intro, true)) : null,
+        sh.due || sh.handIn ? h('div', { class: 'box q' }, sh.due ? h('div', null, h('b', null, '📅 ' + L('Due: ', '截止：')), tx(sh.due)) : null, sh.handIn ? h('div', null, h('b', null, '📤 ' + L('How to hand it in: ', '怎么交：')), bi(sh.handIn)) : null) : null,
         sh.note ? h('div', { class: 'box hint' }, bi(sh.note)) : null, area, doneBox);
       function one() {
         clear(area);

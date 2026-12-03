@@ -250,9 +250,26 @@
     "frac-trainer"
    ],
    "message": {
-    "en": "Class with Roy. Main Book M6 first, then the practice.",
-    "zh": "和 Roy 老师上课。先学主课本 M6，再做练习。"
-   }
+    "en": "Class with Roy. 1. Dictation of this week's words (tomorrow is a school holiday). 2. Do school homework together: Maths Lessons 1 and 2 practice, then start Science 4.1. 3. If time: the Fractions Trainer.",
+    "zh": "和 Roy 老师上课。1. 本周单词听写（明天学校放假）。2. 一起做学校作业：数学第 1、2 课练习，再开始科学 4.1。3. 有时间就做分数训练。"
+   },
+   "school": [
+    {
+     "id": "hp1",
+     "en": "Maths Lesson 1 practice",
+     "zh": "数学第 1 课练习"
+    },
+    {
+     "id": "hp2",
+     "en": "Maths Lesson 2 practice",
+     "zh": "数学第 2 课练习"
+    },
+    {
+     "id": "sci-41",
+     "en": "Science 4.1 worksheet",
+     "zh": "科学 4.1 练习"
+    }
+   ]
   },
   {
    "date": "2026-12-04",
@@ -273,9 +290,26 @@
    ],
    "kind": "homework",
    "message": {
-    "en": "Spelling test at school today. No words sheet today. A bigger homework day (about 45 minutes): read Main Book M5, M6 and E7, then the homework quiz and two maths practice quizzes.",
-    "zh": "今天学校拼写测试。今天不用写单词练习纸。今天作业多一点（约 45 分钟）：读 Main Book M5、M6 和 E7，然后做作业测验和两个数学练习。"
-   }
+    "en": "School holiday. About 45 minutes: Maths Lessons 3 and 4 practice, then the missing Science 2.2 worksheets. No words sheet today.",
+    "zh": "学校放假。大约 45 分钟：数学第 3、4 课练习，再做欠交的科学 2.2 练习。今天不用写单词练习纸。"
+   },
+   "school": [
+    {
+     "id": "hp3",
+     "en": "Maths Lesson 3 practice",
+     "zh": "数学第 3 课练习"
+    },
+    {
+     "id": "hp4",
+     "en": "Maths Lesson 4 practice",
+     "zh": "数学第 4 课练习"
+    },
+    {
+     "id": "sci-22-ws",
+     "en": "Science 2.2 worksheets (missing)",
+     "zh": "科学 2.2 练习（欠交）"
+    }
+   ]
   },
   {
    "date": "2026-12-05",
@@ -293,13 +327,26 @@
     "m5match",
     "fracprep",
     "ss-words",
-    "frac-trainer"
+    "frac-trainer",
+    "ss-writing-cards"
    ],
    "kind": "homework",
    "message": {
     "en": "No words sheet today. A bigger homework day (about 45 minutes): read Main Book R6, E4 and E5, do the homework quiz, then the fraction match and the fractions practice.",
     "zh": "今天不用写单词练习纸。今天作业多一点（约 45 分钟）：读 Main Book R6、E4 和 E5，做作业测验，再做分数配对和分数练习。"
-   }
+   },
+   "school": [
+    {
+     "id": "sci-41",
+     "en": "Science 4.1 worksheet (finish)",
+     "zh": "科学 4.1 练习（完成）"
+    },
+    {
+     "id": "sci-22-sg",
+     "en": "Science 2.2 study guide (missing)",
+     "zh": "科学 2.2 学习指南（欠交）"
+    }
+   ]
   },
   {
    "date": "2026-12-06",
@@ -313,12 +360,20 @@
    "activities": [
     "m7cards",
     "m7quiz",
-    "fracprep"
+    "fracprep",
+    "ss-writing-quiz"
    ],
    "message": {
     "en": "Class with Roy. Main Book M7 first, then the practice.",
     "zh": "和 Roy 老师上课。先学主课本 M7，再做练习。"
-   }
+   },
+   "school": [
+    {
+     "id": "narrative",
+     "en": "Story final draft checklist",
+     "zh": "故事定稿检查表"
+    }
+   ]
   },
   {
    "date": "2026-12-07",
@@ -340,7 +395,14 @@
    "message": {
     "en": "Words day, light homework (about 30 minutes). 1. Write your Words of the Week sheet (each word 2 times, cover, write once; then the sentences). 2. Type the words and the sentences here. 3. Do the one small homework quiz.",
     "zh": "单词日，作业较少（约 30 分钟）。1. 写本周单词练习纸（每个词写 2 遍，盖住写 1 遍；再写句子）。2. 在网站上打字练单词和句子。3. 做一个小作业测验。"
-   }
+   },
+   "school": [
+    {
+     "id": "narrative",
+     "en": "Story final draft: finish and upload",
+     "zh": "故事定稿：完成并上传"
+    }
+   ]
   }
  ],
  "activities": [
@@ -10427,6 +10489,575 @@
    "canNow": {
     "en": "I can multiply mixed numbers without falling into the trap.",
     "zh": "我会做带分数乘法，不会掉进陷阱。"
+   }
+  },
+  {
+   "id": "ss-writing-cards",
+   "type": "flashcards",
+   "part": "SS",
+   "icon": "📜",
+   "title": {
+    "en": "Social Studies: Writing Changed Humanity (cards)",
+    "zh": "社会：文字改变了人类（卡片）"
+   },
+   "intro": {
+    "en": "Unit 2 Written Language: Mesopotamia, Egypt and Kush. Say each word out loud.",
+    "zh": "第 2 单元书面语言：美索不达米亚、埃及和库施。每个词大声读出来。"
+   },
+   "cards": [
+    {
+     "front": "oral language",
+     "back": "Speaking with sounds and hand signals. Problem: the words disappear once spoken.",
+     "zh": "口头语言",
+     "zhBack": "用声音和手势交流。问题：话说完就消失了。"
+    },
+    {
+     "front": "memory",
+     "back": "Remembering information. Problem: people forget, and stories change when retold.",
+     "zh": "记忆",
+     "zhBack": "把信息记在脑子里。问题：人会忘记，转述时会改变。"
+    },
+    {
+     "front": "writing",
+     "back": "Using visible marks to record language or information, so it lasts longer than memory.",
+     "zh": "文字",
+     "zhBack": "用看得见的符号记录语言或信息，比记忆保存得更久。"
+    },
+    {
+     "front": "record",
+     "back": "Writing down facts like how much food, who owns what, who owes what.",
+     "zh": "记录",
+     "zhBack": "写下事实，比如有多少粮食、谁拥有什么、谁欠什么。"
+    },
+    {
+     "front": "communicate",
+     "back": "Sending messages: letters, orders and messages to people far away.",
+     "zh": "交流",
+     "zhBack": "传递信息：给远方的人写信、下命令、送消息。"
+    },
+    {
+     "front": "preserve",
+     "back": "Keeping stories, laws, religious ideas and history for the future.",
+     "zh": "保存",
+     "zhBack": "把故事、法律、宗教思想和历史留给将来。"
+    },
+    {
+     "front": "cuneiform",
+     "back": "Mesopotamian writing: wedge-shaped marks pressed into wet clay tablets. About 600 to 1000 symbols for syllables.",
+     "zh": "楔形文字",
+     "zhBack": "美索不达米亚的文字：在湿泥板上压出的楔形符号，大约 600 到 1000 个表示音节的符号。"
+    },
+    {
+     "front": "hieroglyphs",
+     "back": "Egyptian writing with picture symbols. Early versions had more than 700 symbols for objects or ideas.",
+     "zh": "象形文字",
+     "zhBack": "古埃及的图画文字。早期有 700 多个表示物体或意思的符号。"
+    },
+    {
+     "front": "Meroitic writing",
+     "back": "The writing of Kush. It began about 220 BCE and uses letters for sounds.",
+     "zh": "麦罗埃文字",
+     "zhBack": "库施的文字，大约公元前 220 年开始，用字母表示声音。"
+    },
+    {
+     "front": "scribe",
+     "back": "A person trained for 10 to 12 years to read and write and to record information.",
+     "zh": "书吏",
+     "zhBack": "受过 10 到 12 年训练、会读写并负责记录信息的人。"
+    },
+    {
+     "front": "clay tablet",
+     "back": "Mesopotamian \"paper\": wet mud written on with a reed pen, then dried.",
+     "zh": "泥板",
+     "zhBack": "美索不达米亚的\"纸\"：用芦苇笔在湿泥上写，再晒干。"
+    },
+    {
+     "front": "papyrus",
+     "back": "Egyptian writing material made from reed plants, rolled into scrolls.",
+     "zh": "莎草纸",
+     "zhBack": "古埃及用芦苇类植物做的书写材料，卷成卷轴。"
+    },
+    {
+     "front": "literacy",
+     "back": "Being able to read and write. About 90% of people in Mesopotamia could not.",
+     "zh": "读写能力",
+     "zhBack": "会读和写。美索不达米亚大约 90% 的人不会。"
+    },
+    {
+     "front": "Code of Ur-Nammu",
+     "back": "The oldest known written laws, written by the ruler of Ur in about 2000 BC.",
+     "zh": "乌尔纳姆法典",
+     "zhBack": "已知最古老的成文法律，乌尔的统治者在大约公元前 2000 年写成。"
+    },
+    {
+     "front": "logographic (idea-based)",
+     "back": "Each symbol stands for an idea or a whole word, like some Chinese characters. Many symbols to learn.",
+     "zh": "表意文字",
+     "zhBack": "每个符号代表一个意思或整个词，比如一些汉字。要记很多符号。"
+    },
+    {
+     "front": "syllabic (syllable-based)",
+     "back": "Each symbol stands for a syllable like \"ba\" or \"ku\". Example: cuneiform.",
+     "zh": "音节文字",
+     "zhBack": "每个符号代表一个音节，比如 \"ba\" 或 \"ku\"。例子：楔形文字。"
+    },
+    {
+     "front": "alphabetic (sound-based)",
+     "back": "Letters stand for single sounds: C-A-T makes \"cat\". Few letters to learn. Example: Meroitic, English.",
+     "zh": "字母文字",
+     "zhBack": "字母代表单个声音：C-A-T 拼成 cat。要学的字母少。例子：麦罗埃文字、英语。"
+    },
+    {
+     "front": "about 3200 BCE",
+     "back": "When writing began in Mesopotamia (and soon after, hieroglyphs in Egypt).",
+     "zh": "约公元前 3200 年",
+     "zhBack": "美索不达米亚开始出现文字的时间（埃及象形文字随后出现）。"
+    }
+   ],
+   "canNow": {
+    "en": "I know the key words about early writing.",
+    "zh": "我认识早期文字的关键词。"
+   }
+  },
+  {
+   "id": "ss-writing-quiz",
+   "type": "quiz",
+   "part": "SS",
+   "timed": false,
+   "icon": "📜",
+   "title": {
+    "en": "Social Studies: Writing Systems Quiz",
+    "zh": "社会：文字系统小测"
+   },
+   "intro": {
+    "en": "12 questions from your Writing Systems lesson. No timer.",
+    "zh": "文字系统课的 12 道题，不计时。"
+   },
+   "questions": [
+    {
+     "q": "What was the BIG change that writing brought?",
+     "qzh": "文字带来的最大改变是什么？",
+     "options": [
+      "Information could last longer than a human memory.",
+      "People stopped speaking.",
+      "Everyone could read at once.",
+      "Memory became more reliable."
+     ],
+     "ozh": {
+      "Information could last longer than a human memory.": "信息能比人的记忆保存得更久。",
+      "People stopped speaking.": "人们不再说话了。",
+      "Everyone could read at once.": "每个人马上都会读了。",
+      "Memory became more reliable.": "记忆变得更可靠了。"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The big idea: writing made information last longer than memory.",
+      "zh": "核心思想：文字让信息比记忆保存得更久。"
+     },
+     "wrong": {
+      "People stopped speaking.": {
+       "en": "Writing did not replace speaking. People still talked.",
+       "zh": "文字没有取代说话，人们还在说话。"
+      },
+      "Everyone could read at once.": {
+       "en": "Most people (about 90%) could NOT read.",
+       "zh": "大多数人（约 90%）不会读。"
+      },
+      "Memory became more reliable.": {
+       "en": "Memory is still unreliable. Writing solved that problem.",
+       "zh": "记忆还是不可靠，文字解决了这个问题。"
+      }
+     }
+    },
+    {
+     "q": "What is the main problem with oral language (speaking)?",
+     "qzh": "口头语言（说话）的主要问题是什么？",
+     "options": [
+      "It disappears once it is spoken.",
+      "It needs clay tablets.",
+      "It takes 10 years to learn.",
+      "Only kings could use it."
+     ],
+     "ozh": {
+      "It disappears once it is spoken.": "说完就消失了。",
+      "It needs clay tablets.": "需要泥板。",
+      "It takes 10 years to learn.": "要学 10 年。",
+      "Only kings could use it.": "只有国王能用。"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Once words are spoken, they are gone.",
+      "zh": "话一说完就没了。"
+     },
+     "wrong": {
+      "It needs clay tablets.": {
+       "en": "Clay tablets were for WRITING.",
+       "zh": "泥板是用来写字的。"
+      },
+      "It takes 10 years to learn.": {
+       "en": "That was learning to be a scribe.",
+       "zh": "那是学当书吏的时间。"
+      },
+      "Only kings could use it.": {
+       "en": "Everyone can speak.",
+       "zh": "每个人都会说话。"
+      }
+     }
+    },
+    {
+     "q": "Why is memory unreliable?",
+     "qzh": "为什么记忆不可靠？",
+     "options": [
+      "People forget, and stories change when retold.",
+      "Memory is written on papyrus.",
+      "Memory lasts forever.",
+      "Memory needs ink."
+     ],
+     "ozh": {
+      "People forget, and stories change when retold.": "人会忘记，转述时故事会变。",
+      "Memory is written on papyrus.": "记忆写在莎草纸上。",
+      "Memory lasts forever.": "记忆永远不会消失。",
+      "Memory needs ink.": "记忆需要墨水。"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Forgetting, changing stories and loss when people die.",
+      "zh": "会忘记、故事会变、人死了信息就丢了。"
+     },
+     "wrong": {
+      "Memory is written on papyrus.": {
+       "en": "Papyrus is for writing, not memory.",
+       "zh": "莎草纸是写字用的。"
+      },
+      "Memory lasts forever.": {
+       "en": "Memory is lost when people forget or die.",
+       "zh": "人忘了或去世，记忆就丢了。"
+      },
+      "Memory needs ink.": {
+       "en": "Ink is for writing.",
+       "zh": "墨水是写字用的。"
+      }
+     }
+    },
+    {
+     "q": "Early writing in Mesopotamia was mostly used to...",
+     "qzh": "美索不达米亚早期的文字主要用来……",
+     "options": [
+      "keep records of food, animals and goods",
+      "write fun stories",
+      "send emails",
+      "draw maps of the stars"
+     ],
+     "ozh": {
+      "keep records of food, animals and goods": "记录粮食、动物和货物",
+      "write fun stories": "写有趣的故事",
+      "send emails": "发电子邮件",
+      "draw maps of the stars": "画星图"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The first tablets recorded grain, fish and animals: keeping track of things.",
+      "zh": "最早的泥板记录粮食、鱼和动物：记账。"
+     },
+     "wrong": {
+      "write fun stories": {
+       "en": "Stories came later.",
+       "zh": "故事是后来才有的。"
+      },
+      "send emails": {
+       "en": "There were no computers.",
+       "zh": "那时没有电脑。"
+      },
+      "draw maps of the stars": {
+       "en": "The first tablets were about goods, not stars.",
+       "zh": "最早的泥板记的是货物，不是星星。"
+      }
+     }
+    },
+    {
+     "q": "Cuneiform was written on...",
+     "qzh": "楔形文字写在……",
+     "options": [
+      "clay tablets",
+      "papyrus scrolls",
+      "paper books",
+      "stone phones"
+     ],
+     "ozh": {
+      "clay tablets": "泥板上",
+      "papyrus scrolls": "莎草纸卷上",
+      "paper books": "纸书上",
+      "stone phones": "石头手机上"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Mesopotamians pressed reed pens into wet clay, then dried it.",
+      "zh": "美索不达米亚人用芦苇笔在湿泥上压字再晒干。"
+     },
+     "wrong": {
+      "papyrus scrolls": {
+       "en": "Papyrus was used in Egypt.",
+       "zh": "莎草纸是埃及用的。"
+      },
+      "paper books": {
+       "en": "Paper books came much later.",
+       "zh": "纸书出现得晚得多。"
+      },
+      "stone phones": {
+       "en": "There were no phones.",
+       "zh": "那时没有手机。"
+      }
+     }
+    },
+    {
+     "q": "Which writing belongs to Egypt?",
+     "qzh": "哪种文字属于埃及？",
+     "options": [
+      "hieroglyphs",
+      "cuneiform",
+      "Meroitic",
+      "the English alphabet"
+     ],
+     "ozh": {
+      "hieroglyphs": "象形文字",
+      "cuneiform": "楔形文字",
+      "Meroitic": "麦罗埃文字",
+      "the English alphabet": "英文字母"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Egypt = hieroglyphs. Mesopotamia = cuneiform. Kush = Meroitic.",
+      "zh": "埃及 = 象形文字。美索不达米亚 = 楔形文字。库施 = 麦罗埃文字。"
+     },
+     "wrong": {
+      "cuneiform": {
+       "en": "Cuneiform is from Mesopotamia.",
+       "zh": "楔形文字来自美索不达米亚。"
+      },
+      "Meroitic": {
+       "en": "Meroitic is from Kush.",
+       "zh": "麦罗埃文字来自库施。"
+      },
+      "the English alphabet": {
+       "en": "English came thousands of years later.",
+       "zh": "英语晚了几千年。"
+      }
+     }
+    },
+    {
+     "q": "Which civilization used Meroitic writing?",
+     "qzh": "哪个文明使用麦罗埃文字？",
+     "options": [
+      "Kush",
+      "Egypt",
+      "Mesopotamia",
+      "China"
+     ],
+     "ozh": {
+      "Kush": "库施",
+      "Egypt": "埃及",
+      "Mesopotamia": "美索不达米亚",
+      "China": "中国"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Meroitic writing developed in Kush around 220 BCE.",
+      "zh": "麦罗埃文字大约公元前 220 年在库施形成。"
+     },
+     "wrong": {
+      "Egypt": {
+       "en": "Egypt used hieroglyphs.",
+       "zh": "埃及用象形文字。"
+      },
+      "Mesopotamia": {
+       "en": "Mesopotamia used cuneiform.",
+       "zh": "美索不达米亚用楔形文字。"
+      },
+      "China": {
+       "en": "China is not part of this unit.",
+       "zh": "中国不在这个单元里。"
+      }
+     }
+    },
+    {
+     "q": "Who was a scribe?",
+     "qzh": "书吏是什么人？",
+     "options": [
+      "a person trained to read, write and record information",
+      "a farmer who grew grain",
+      "a king who made laws",
+      "a merchant who sold goods"
+     ],
+     "ozh": {
+      "a person trained to read, write and record information": "受过训练、会读写并记录信息的人",
+      "a farmer who grew grain": "种粮食的农民",
+      "a king who made laws": "制定法律的国王",
+      "a merchant who sold goods": "卖货的商人"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Scribes trained for 10 to 12 years to read and write.",
+      "zh": "书吏要训练 10 到 12 年才会读写。"
+     },
+     "wrong": {
+      "a farmer who grew grain": {
+       "en": "Farmers usually could not read.",
+       "zh": "农民通常不会读。"
+      },
+      "a king who made laws": {
+       "en": "Kings had scribes to write for them.",
+       "zh": "国王让书吏替他们写。"
+      },
+      "a merchant who sold goods": {
+       "en": "Merchants needed scribes to keep records.",
+       "zh": "商人需要书吏记账。"
+      }
+     }
+    },
+    {
+     "q": "What is a con (problem) of writing?",
+     "qzh": "文字的一个缺点是什么？",
+     "options": [
+      "People must learn to read and write first.",
+      "Information lasts longer.",
+      "Messages can travel far.",
+      "Ideas survive for generations."
+     ],
+     "ozh": {
+      "People must learn to read and write first.": "人们必须先学会读写。",
+      "Information lasts longer.": "信息保存更久。",
+      "Messages can travel far.": "信息能传得很远。",
+      "Ideas survive for generations.": "思想能流传好几代。"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Literacy: you need training to use writing. That is a con.",
+      "zh": "读写能力：要经过训练才能用文字，这是缺点。"
+     },
+     "wrong": {
+      "Information lasts longer.": {
+       "en": "That is a PRO.",
+       "zh": "这是优点。"
+      },
+      "Messages can travel far.": {
+       "en": "That is a PRO.",
+       "zh": "这是优点。"
+      },
+      "Ideas survive for generations.": {
+       "en": "That is a PRO.",
+       "zh": "这是优点。"
+      }
+     }
+    },
+    {
+     "q": "In which writing system does each symbol stand for a whole idea or word?",
+     "qzh": "哪种文字里每个符号代表一个意思或整个词？",
+     "options": [
+      "logographic (idea-based)",
+      "syllabic (syllable-based)",
+      "alphabetic (sound-based)",
+      "none"
+     ],
+     "ozh": {
+      "logographic (idea-based)": "表意文字",
+      "syllabic (syllable-based)": "音节文字",
+      "alphabetic (sound-based)": "字母文字",
+      "none": "都不是"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Logographic = idea-based, like some Chinese characters.",
+      "zh": "表意文字 = 以意思为基础，比如一些汉字。"
+     },
+     "wrong": {
+      "syllabic (syllable-based)": {
+       "en": "Syllabic symbols stand for syllables like \"ba\".",
+       "zh": "音节文字的符号代表音节，比如 ba。"
+      },
+      "alphabetic (sound-based)": {
+       "en": "Alphabet letters stand for single sounds.",
+       "zh": "字母代表单个声音。"
+      },
+      "none": {
+       "en": "Logographic writing does this.",
+       "zh": "表意文字就是这样。"
+      }
+     }
+    },
+    {
+     "q": "Why is an alphabet easier to learn?",
+     "qzh": "为什么字母文字更容易学？",
+     "options": [
+      "It needs only a few letters to make many words.",
+      "It has thousands of symbols.",
+      "Every word is a picture.",
+      "It does not use sounds."
+     ],
+     "ozh": {
+      "It needs only a few letters to make many words.": "只要很少的字母就能拼出很多词。",
+      "It has thousands of symbols.": "有几千个符号。",
+      "Every word is a picture.": "每个词都是一幅画。",
+      "It does not use sounds.": "不用声音。"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Few letters, many combinations.",
+      "zh": "字母少，组合多。"
+     },
+     "wrong": {
+      "It has thousands of symbols.": {
+       "en": "That is logographic writing, which is harder.",
+       "zh": "那是表意文字，更难。"
+      },
+      "Every word is a picture.": {
+       "en": "That describes early picture writing.",
+       "zh": "那是早期图画文字。"
+      },
+      "It does not use sounds.": {
+       "en": "Alphabets ARE sound-based.",
+       "zh": "字母文字就是以声音为基础的。"
+      }
+     }
+    },
+    {
+     "q": "How did writing change POWER?",
+     "qzh": "文字怎样改变了权力？",
+     "options": [
+      "Governments could keep records of land, food, taxes and laws.",
+      "Kings stopped ruling.",
+      "Nobody needed scribes.",
+      "Everyone became equal."
+     ],
+     "ozh": {
+      "Governments could keep records of land, food, taxes and laws.": "政府能记录土地、粮食、税收和法律。",
+      "Kings stopped ruling.": "国王不再统治了。",
+      "Nobody needed scribes.": "没人需要书吏了。",
+      "Everyone became equal.": "人人都平等了。"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Records let governments manage more people and resources.",
+      "zh": "记录让政府能管理更多的人和资源。"
+     },
+     "wrong": {
+      "Kings stopped ruling.": {
+       "en": "Writing helped rulers control more.",
+       "zh": "文字帮统治者管得更多。"
+      },
+      "Nobody needed scribes.": {
+       "en": "Scribes became more important.",
+       "zh": "书吏变得更重要。"
+      },
+      "Everyone became equal.": {
+       "en": "Social classes stayed; scribes gained status.",
+       "zh": "社会阶层还在，书吏地位提高。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can explain why writing was invented and the 3 ways of writing.",
+    "zh": "我能解释为什么发明文字，以及 3 种文字系统。"
    }
   }
  ],
