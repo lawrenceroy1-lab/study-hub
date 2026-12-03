@@ -1689,6 +1689,1073 @@
     "zh": "我准备好第 4 章考试了。"
    },
    "timed": false
+  },
+  {
+   "id": "g-edit",
+   "type": "quiz",
+   "icon": "✏️",
+   "title": {
+    "en": "Grammar: Fix the Sentence",
+    "zh": "语法：改正句子"
+   },
+   "intro": {
+    "en": "Like part 4 of every grammar page: capitals, apostrophes, commas, quotation marks.",
+    "zh": "像每页的第 4 题：大写、撇号、逗号、引号。"
+   },
+   "questions": [
+    {
+     "q": "Which is correct dialogue?",
+     "qzh": "哪个对话标点正确？",
+     "options": [
+      "\"Hey, do you have any homework tonight?\" asked Samantha.",
+      "\"hey do you hav any home work tonight asked samantha.",
+      "\"Hey, do you have any homework tonight.\" asked samantha"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Capital H, comma after Hey, question mark INSIDE the quotes, capital S for the name.",
+      "zh": "大写、逗号、问号在引号里，名字大写。"
+     },
+     "wrong": {
+      "\"hey do you hav any home work tonight asked samantha.": {
+       "en": "No capitals, spelling mistakes, no question mark, no closing quote.",
+       "zh": "没有大写，拼错，没有问号。"
+      },
+      "\"Hey, do you have any homework tonight.\" asked samantha": {
+       "en": "A question needs ?, and Samantha needs a capital S.",
+       "zh": "问句要用问号，名字要大写。"
+      }
+     }
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪个正确？",
+     "options": [
+      "I'm really excited for the costume ball this year because I've got the perfect outfit.",
+      "im really excited for the costume ball this yeer becuz Ive got the perfect outfit.",
+      "Im really excited for the costume ball this year because Ive got the perfect outfit."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "I'm and I've need apostrophes. year, because.",
+      "zh": "I'm、I've 要撇号；year、because 拼写。"
+     },
+     "wrong": {
+      "im really excited for the costume ball this yeer becuz Ive got the perfect outfit.": {
+       "en": "Capital I, apostrophes, and spelling (year, because).",
+       "zh": "大写、撇号、拼写都错了。"
+      },
+      "Im really excited for the costume ball this year because Ive got the perfect outfit.": {
+       "en": "Im and Ive need apostrophes: I'm, I've.",
+       "zh": "缺撇号。"
+      }
+     }
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪个正确？",
+     "options": [
+      "I'm going to borrow my friend's black dress.",
+      "Im going to borrow my friends black dress.",
+      "I'm going to borrow my friends' black dress"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "friend's = belongs to one friend (apostrophe before s). End with a full stop.",
+      "zh": "一个朋友的：friend's。"
+     },
+     "wrong": {
+      "Im going to borrow my friends black dress.": {
+       "en": "Needs I'm and friend's.",
+       "zh": "要 I'm 和 friend's。"
+      },
+      "I'm going to borrow my friends' black dress": {
+       "en": "One friend: friend's. And no full stop.",
+       "zh": "一个朋友用 friend's，还缺句号。"
+      }
+     }
+    },
+    {
+     "q": "\"What is it's meaning?\" Which word is wrong?",
+     "qzh": "哪个词错了？",
+     "options": [
+      "it's (should be its)",
+      "What",
+      "meaning"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "its = belongs to it. it's = it is. \"What is it is meaning?\" does not make sense.",
+      "zh": "its = 它的；it's = it is。"
+     },
+     "wrong": {
+      "What": {
+       "en": "What is correct.",
+       "zh": "What 没错。"
+      },
+      "meaning": {
+       "en": "meaning is correct.",
+       "zh": "meaning 没错。"
+      }
+     }
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪个正确？",
+     "options": [
+      "SpaceX is an American company.",
+      "spaceX is an american company.",
+      "SpaceX is an american company."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Names of companies and countries' adjectives need capitals: SpaceX, American.",
+      "zh": "公司名、国家形容词要大写。"
+     },
+     "wrong": {
+      "spaceX is an american company.": {
+       "en": "SpaceX and American need capitals.",
+       "zh": "要大写。"
+      },
+      "SpaceX is an american company.": {
+       "en": "American needs a capital A.",
+       "zh": "American 要大写。"
+      }
+     }
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪个正确？",
+     "options": [
+      "There's no doubt that screens are everywhere. You might be reading this on a phone, tablet, or computer.",
+      "Theres no doubt that screens are everywhere you might be reading this on a phone tablet or computer.",
+      "There's no doubt that screens are everywhere, you might be reading this on a phone tablet or computer."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "There's needs an apostrophe, split the run-on, and use commas in the list.",
+      "zh": "撇号、分开连写句、列举加逗号。"
+     },
+     "wrong": {
+      "Theres no doubt that screens are everywhere you might be reading this on a phone tablet or computer.": {
+       "en": "Missing apostrophe, run-on, no list commas.",
+       "zh": "缺撇号、连写句、缺逗号。"
+      },
+      "There's no doubt that screens are everywhere, you might be reading this on a phone tablet or computer.": {
+       "en": "A comma cannot join two sentences, and the list needs commas.",
+       "zh": "逗号不能连两个句子，列举也缺逗号。"
+      }
+     }
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪个正确？",
+     "options": [
+      "The teachers talked to them about their behavior.",
+      "the teachers talked to they about thair behavior",
+      "The teachers talked to they about their behavior."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Capital T, \"them\" (not they) after \"to\", their, full stop.",
+      "zh": "大写、them、their、句号。"
+     },
+     "wrong": {
+      "the teachers talked to they about thair behavior": {
+       "en": "Capital, them, their, full stop.",
+       "zh": "大写、them、their、句号都错。"
+      },
+      "The teachers talked to they about their behavior.": {
+       "en": "After \"to\" use them, not they.",
+       "zh": "to 后面用 them。"
+      }
+     }
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪个正确？",
+     "options": [
+      "Dogs don't care about mistakes.",
+      "Dogs dont care about misteaks.",
+      "dogs don't care about mistakes"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "don't needs an apostrophe; mistakes; capital D and full stop.",
+      "zh": "don't、mistakes、大写和句号。"
+     },
+     "wrong": {
+      "Dogs dont care about misteaks.": {
+       "en": "don't and mistakes are spelled wrong.",
+       "zh": "don't 和 mistakes 错了。"
+      },
+      "dogs don't care about mistakes": {
+       "en": "Needs a capital D and a full stop.",
+       "zh": "要大写 D 和句号。"
+      }
+     }
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪个正确？",
+     "options": [
+      "\"Sure!\" said Jorge. \"My mom won't mind.\"",
+      "sure! said jorge my mom wont mind",
+      "\"Sure!\" said jorge. \"My mom wont mind.\""
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Quotation marks around the words spoken, capital J, won't.",
+      "zh": "引号、名字大写、won't。"
+     },
+     "wrong": {
+      "sure! said jorge my mom wont mind": {
+       "en": "No quotes, no capitals, no apostrophe.",
+       "zh": "没有引号、大写、撇号。"
+      },
+      "\"Sure!\" said jorge. \"My mom wont mind.\"": {
+       "en": "Jorge needs a capital J, and won't needs an apostrophe.",
+       "zh": "Jorge 要大写，won't 要撇号。"
+      }
+     }
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪个正确？",
+     "options": [
+      "On May 30, 2020, the company made history.",
+      "On may 30 2020, the company make history.",
+      "On May 30 2020 the company make history."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Capital M for May, comma in the date, past tense \"made\".",
+      "zh": "May 大写、日期逗号、过去式 made。"
+     },
+     "wrong": {
+      "On may 30 2020, the company make history.": {
+       "en": "May needs a capital, and use made (past).",
+       "zh": "May 要大写，要用 made。"
+      },
+      "On May 30 2020 the company make history.": {
+       "en": "Comma after 30, and use made (past).",
+       "zh": "30 后加逗号，要用 made。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can fix capitals, commas and quotation marks.",
+    "zh": "我会改大写、逗号和引号。"
+   },
+   "timed": false
+  },
+  {
+   "id": "g-cards",
+   "type": "flashcards",
+   "icon": "🃏",
+   "title": {
+    "en": "Grammar Test Cards: weeks 8 to 15",
+    "zh": "语法考试卡：第 8 到 15 周"
+   },
+   "subtitle": {
+    "en": "24 cards",
+    "zh": "24 张卡"
+   },
+   "intro": {
+    "en": "Say what it means, then tap to check.",
+    "zh": "说出意思，再点卡片检查。"
+   },
+   "cards": [
+    {
+     "front": "phon",
+     "back": "sound: telephone, microphone, homophone",
+     "zh": "词根 phon",
+     "zhBack": "声音"
+    },
+    {
+     "front": "vis / vid",
+     "back": "see: visible, television, video",
+     "zh": "词根 vis / vid",
+     "zhBack": "看"
+    },
+    {
+     "front": "opt",
+     "back": "choose (Latin) or eye (Greek): option, optician",
+     "zh": "词根 opt",
+     "zhBack": "选择 / 眼睛"
+    },
+    {
+     "front": "spect",
+     "back": "watch or see: spectator, inspect, respect",
+     "zh": "词根 spect",
+     "zhBack": "看"
+    },
+    {
+     "front": "rupt",
+     "back": "break: erupt, interrupt, bankrupt",
+     "zh": "词根 rupt",
+     "zhBack": "破"
+    },
+    {
+     "front": "-ance / -ence",
+     "back": "the action or state of: brilliance, independence",
+     "zh": "后缀 -ance / -ence",
+     "zhBack": "……的状态"
+    },
+    {
+     "front": "-er / -or",
+     "back": "one who: writer, survivor, conductor",
+     "zh": "后缀 -er / -or",
+     "zhBack": "……的人"
+    },
+    {
+     "front": "-tion",
+     "back": "makes a verb into a noun: act → action",
+     "zh": "后缀 -tion",
+     "zhBack": "动词变名词"
+    },
+    {
+     "front": "subject",
+     "back": "WHO or WHAT the sentence is about",
+     "zh": "主语",
+     "zhBack": "句子讲的是谁"
+    },
+    {
+     "front": "predicate",
+     "back": "what the subject DOES or IS (has the verb)",
+     "zh": "谓语",
+     "zhBack": "主语做什么"
+    },
+    {
+     "front": "fragment",
+     "back": "not a full sentence: missing a subject or predicate",
+     "zh": "不完整句",
+     "zhBack": "缺主语或谓语"
+    },
+    {
+     "front": "run-on",
+     "back": "two sentences joined with no full stop",
+     "zh": "连写句",
+     "zhBack": "两句连在一起没有句号"
+    },
+    {
+     "front": "compound sentence",
+     "back": "two sentences joined with a comma + and / but / or / so",
+     "zh": "复合句",
+     "zhBack": "逗号 + 连词"
+    },
+    {
+     "front": "conjunction",
+     "back": "a joining word: and, but, or, so, yet",
+     "zh": "连词",
+     "zhBack": "连接的词"
+    },
+    {
+     "front": "personification",
+     "back": "giving human actions to things: the flowers begged",
+     "zh": "拟人",
+     "zhBack": "让东西像人一样"
+    },
+    {
+     "front": "allusion",
+     "back": "a reference to a famous story, person or event",
+     "zh": "典故",
+     "zhBack": "提到有名的故事或人"
+    },
+    {
+     "front": "Achilles heel",
+     "back": "a weak spot",
+     "zh": "阿喀琉斯之踵",
+     "zhBack": "弱点"
+    },
+    {
+     "front": "kryptonite",
+     "back": "something you cannot resist; a weakness",
+     "zh": "氪石",
+     "zhBack": "弱点"
+    },
+    {
+     "front": "Pandora's box",
+     "back": "something that starts lots of trouble",
+     "zh": "潘多拉的盒子",
+     "zhBack": "引来很多麻烦"
+    },
+    {
+     "front": "Jekyll and Hyde",
+     "back": "sometimes nice, sometimes mean",
+     "zh": "两面人",
+     "zhBack": "时好时坏"
+    },
+    {
+     "front": "the icing on the cake",
+     "back": "something that makes it even better",
+     "zh": "锦上添花",
+     "zhBack": "让好事更好"
+    },
+    {
+     "front": "go out on a limb",
+     "back": "to take a chance",
+     "zh": "冒险",
+     "zhBack": "冒风险"
+    },
+    {
+     "front": "beat around the bush",
+     "back": "to avoid saying the main point",
+     "zh": "拐弯抹角",
+     "zhBack": "不直接说"
+    },
+    {
+     "front": "analogy",
+     "back": "A is to B as C is to D: ladder : climb :: towel : dry",
+     "zh": "类比",
+     "zhBack": "两组词关系一样"
+    }
+   ],
+   "canNow": {
+    "en": "I know the grammar test words.",
+    "zh": "我认识语法考试的词。"
+   }
+  },
+  {
+   "id": "ch4-mock",
+   "type": "quiz",
+   "icon": "🏁",
+   "title": {
+    "en": "Chapter 4 Practice Test",
+    "zh": "第 4 章模拟测验"
+   },
+   "intro": {
+    "en": "15 mixed questions like the real test. No timer. Show your working on paper.",
+    "zh": "15 道混合题，像真的考试。不计时，在纸上写过程。"
+   },
+   "questions": [
+    {
+     "q": "8 × 3/4 = ?",
+     "qzh": "8 × 3/4 = ？",
+     "options": [
+      "6",
+      "8 3/4",
+      "6 1/2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "8/1 × 3/4 = 24/4 = 6.",
+      "zh": "8/1 × 3/4 = 24/4 = 6。"
+     },
+     "wrong": {
+      "8 3/4": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "6 1/2": {
+       "en": "Check: multiply tops, multiply bottoms, then simplify.",
+       "zh": "检查：分子乘分子，分母乘分母，再化简。"
+      }
+     }
+    },
+    {
+     "q": "1/2 × 3/5 = ?",
+     "qzh": "1/2 × 3/5 = ？",
+     "options": [
+      "3/10",
+      "1 1/10",
+      "4/5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "1/2 × 3/5 = 3/10 = 3/10.",
+      "zh": "1/2 × 3/5 = 3/10 = 3/10。"
+     },
+     "wrong": {
+      "1 1/10": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "4/5": {
+       "en": "Check: multiply tops, multiply bottoms, then simplify.",
+       "zh": "检查：分子乘分子，分母乘分母，再化简。"
+      }
+     }
+    },
+    {
+     "q": "2 1/3 × 3 = ?",
+     "qzh": "2 1/3 × 3 = ？",
+     "options": [
+      "7",
+      "5 1/3",
+      "7 1/2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "7/3 × 3/1 = 21/3 = 7.",
+      "zh": "7/3 × 3/1 = 21/3 = 7。"
+     },
+     "wrong": {
+      "5 1/3": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "7 1/2": {
+       "en": "Trap: multiply whole numbers and fractions separately does not work. Change to improper fractions first.",
+       "zh": "陷阱：整数和分数分开乘不对，先变假分数。"
+      }
+     }
+    },
+    {
+     "q": "1 1/4 × 2 2/5 = ?",
+     "qzh": "1 1/4 × 2 2/5 = ？",
+     "options": [
+      "3",
+      "3 13/20",
+      "2 1/10"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "5/4 × 12/5 = 60/20 = 3.",
+      "zh": "5/4 × 12/5 = 60/20 = 3。"
+     },
+     "wrong": {
+      "3 13/20": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "2 1/10": {
+       "en": "Trap: multiply whole numbers and fractions separately does not work. Change to improper fractions first.",
+       "zh": "陷阱：整数和分数分开乘不对，先变假分数。"
+      }
+     }
+    },
+    {
+     "q": "Estimate: 1/3 × 29 is about...",
+     "qzh": "估算：1/3 × 29 大约是……",
+     "options": [
+      "10",
+      "9",
+      "30"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "29 ≈ 30, and 1/3 of 30 = 30 ÷ 3 = 10.",
+      "zh": "29 ≈ 30，30 ÷ 3 = 10。"
+     },
+     "wrong": {
+      "9": {
+       "en": "29 is close to 30, and 30 ÷ 3 = 10.",
+       "zh": "29 接近 30，30 ÷ 3 = 10。"
+      },
+      "30": {
+       "en": "You forgot to take 1/3 of it.",
+       "zh": "忘了取三分之一。"
+      }
+     }
+    },
+    {
+     "q": "4 ÷ 1/3 = ?",
+     "qzh": "4 ÷ 1/3 = ？",
+     "options": [
+      "12",
+      "1 1/3",
+      "1/12"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 4/1 × 3/1 = 12/1 = 12.",
+      "zh": "不变、变号、倒过来：4/1 × 3/1 = 12。"
+     },
+     "wrong": {
+      "1 1/3": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1/12": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "3/5 ÷ 3 = ?",
+     "qzh": "3/5 ÷ 3 = ？",
+     "options": [
+      "1/5",
+      "1 4/5",
+      "5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 3/5 × 1/3 = 1/5 = 1/5.",
+      "zh": "不变、变号、倒过来：3/5 × 1/3 = 1/5。"
+     },
+     "wrong": {
+      "1 4/5": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "5": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "2/3 ÷ 5/6 = ?",
+     "qzh": "2/3 ÷ 5/6 = ？",
+     "options": [
+      "4/5",
+      "5/9",
+      "1 1/4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 2/3 × 6/5 = 4/5 = 4/5.",
+      "zh": "不变、变号、倒过来：2/3 × 6/5 = 4/5。"
+     },
+     "wrong": {
+      "5/9": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1 1/4": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "1 1/2 ÷ 3/4 = ?",
+     "qzh": "1 1/2 ÷ 3/4 = ？",
+     "options": [
+      "2",
+      "1 1/8",
+      "1/2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 3/2 × 4/3 = 2/1 = 2.",
+      "zh": "不变、变号、倒过来：3/2 × 4/3 = 2。"
+     },
+     "wrong": {
+      "1 1/8": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1/2": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "3 3/4 ÷ 1 1/4 = ?",
+     "qzh": "3 3/4 ÷ 1 1/4 = ？",
+     "options": [
+      "3",
+      "4 11/16",
+      "1/3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 15/4 × 4/5 = 3/1 = 3.",
+      "zh": "不变、变号、倒过来：15/4 × 4/5 = 3。"
+     },
+     "wrong": {
+      "4 11/16": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1/3": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "A recipe needs 3/4 cup of sugar. Sophie makes 1/2 of the recipe. How much sugar?",
+     "qzh": "食谱要 3/4 杯糖，Sophie 做一半，需要多少糖？",
+     "options": [
+      "3/8 cup",
+      "1 1/2 cup",
+      "1 1/4 cup"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "1/2 of 3/4 = 1/2 × 3/4 = 3/8 cup.",
+      "zh": "1/2 × 3/4 = 3/8 杯。"
+     },
+     "wrong": {
+      "1 1/2 cup": {
+       "en": "Half the recipe means LESS sugar, so not ÷ 1/2.",
+       "zh": "一半的食谱糖更少，不是除。"
+      },
+      "1 1/4 cup": {
+       "en": "\"of\" means ×, not +.",
+       "zh": "of 是乘，不是加。"
+      }
+     }
+    },
+    {
+     "q": "Emma has 4 m of ribbon. Each bow needs 2/3 m. How many bows?",
+     "qzh": "Emma 有 4 米丝带，每个蝴蝶结要 2/3 米，能做几个？",
+     "options": [
+      "6 bows",
+      "2 2/3 bows",
+      "4 bows"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6 bows.",
+      "zh": "4 × 3/2 = 12/2 = 6 个。"
+     },
+     "wrong": {
+      "2 2/3 bows": {
+       "en": "\"How many ... in\" means DIVIDE.",
+       "zh": "能做几个是除法。"
+      },
+      "4 bows": {
+       "en": "4 is the ribbon length, not the number of bows.",
+       "zh": "4 是丝带长度。"
+      }
+     }
+    },
+    {
+     "q": "A swimming pool lane is 25 m. James swims 2 1/2 lengths. How far?",
+     "qzh": "泳道 25 米，James 游 2 1/2 个来回长度，游了多远？",
+     "options": [
+      "62 1/2 m",
+      "50 m",
+      "10 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "25 × 5/2 = 125/2 = 62 1/2 m.",
+      "zh": "25 × 5/2 = 125/2 = 62 1/2 米。"
+     },
+     "wrong": {
+      "50 m": {
+       "en": "You forgot the 1/2 length.",
+       "zh": "忘了那半个长度。"
+      },
+      "10 m": {
+       "en": "Multiply, do not divide.",
+       "zh": "要乘，不是除。"
+      }
+     }
+    },
+    {
+     "q": "3 friends share 3/4 of a pizza equally. How much does each get?",
+     "qzh": "3 个朋友平分 3/4 个披萨，每人多少？",
+     "options": [
+      "1/4 pizza",
+      "2 1/4 pizza",
+      "4 pizza"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3/4 ÷ 3 = 3/4 × 1/3 = 3/12 = 1/4 of the pizza.",
+      "zh": "3/4 × 1/3 = 3/12 = 1/4 个。"
+     },
+     "wrong": {
+      "2 1/4 pizza": {
+       "en": "Sharing means DIVIDE.",
+       "zh": "平分是除法。"
+      },
+      "4 pizza": {
+       "en": "Divide the pizza by the friends: 3/4 ÷ 3.",
+       "zh": "是披萨除以人数。"
+      }
+     }
+    },
+    {
+     "q": "A bottle holds 1 1/2 L. A cup holds 1/4 L. How many cups can you fill?",
+     "qzh": "一瓶 1 1/2 升，一杯 1/4 升，可以倒几杯？",
+     "options": [
+      "6 cups",
+      "3/8 cups",
+      "4 cups"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "1 1/2 ÷ 1/4 = 3/2 × 4/1 = 12/2 = 6 cups.",
+      "zh": "3/2 × 4/1 = 12/2 = 6 杯。"
+     },
+     "wrong": {
+      "3/8 cups": {
+       "en": "You multiplied. \"How many cups\" means divide.",
+       "zh": "要除，不是乘。"
+      },
+      "4 cups": {
+       "en": "Check: 3/2 ÷ 1/4 = 3/2 × 4/1.",
+       "zh": "检查：3/2 × 4/1。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I am ready for the Chapter 4 test.",
+    "zh": "我准备好第 4 章考试了。"
+   },
+   "timed": false
+  },
+  {
+   "id": "ctx-clues",
+   "type": "quiz",
+   "icon": "🔎",
+   "title": {
+    "en": "Context Clues Practice",
+    "zh": "上下文线索练习"
+   },
+   "intro": {
+    "en": "For the Reading test: use the words around a hard word to find its meaning.",
+    "zh": "阅读考试：用旁边的词猜难词的意思。"
+   },
+   "questions": [
+    {
+     "q": "\"Emma was famished after swimming all morning, so she ate three sandwiches.\" famished means...",
+     "qzh": "famished 的意思是……",
+     "options": [
+      "very hungry",
+      "very tired",
+      "very wet"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Clue: \"ate three sandwiches\" after a long swim.",
+      "zh": "线索：吃了三个三明治。"
+     },
+     "wrong": {
+      "very tired": {
+       "en": "Tired people sleep. She ATE a lot.",
+       "zh": "她吃了很多。"
+      },
+      "very wet": {
+       "en": "The clue is about eating, not water.",
+       "zh": "线索是吃东西。"
+      }
+     }
+    },
+    {
+     "q": "\"The puppy was timid and hid behind the sofa when guests came.\" timid means...",
+     "qzh": "timid 的意思是……",
+     "options": [
+      "shy and scared",
+      "happy and loud",
+      "big and strong"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Clue: \"hid behind the sofa\".",
+      "zh": "线索：躲在沙发后面。"
+     },
+     "wrong": {
+      "happy and loud": {
+       "en": "A loud, happy puppy would not hide.",
+       "zh": "开心的小狗不会躲。"
+      },
+      "big and strong": {
+       "en": "Hiding shows fear, not size.",
+       "zh": "躲起来说明害怕。"
+      }
+     }
+    },
+    {
+     "q": "\"Unlike his messy brother, James kept his room immaculate.\" immaculate means...",
+     "qzh": "immaculate 的意思是……",
+     "options": [
+      "very clean",
+      "very messy",
+      "very small"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Clue: \"Unlike his messy brother\", so the opposite of messy.",
+      "zh": "线索：和乱的哥哥不一样 → 很干净。"
+     },
+     "wrong": {
+      "very messy": {
+       "en": "\"Unlike\" tells you it is the opposite of messy.",
+       "zh": "unlike 表示相反。"
+      },
+      "very small": {
+       "en": "The clue is about messy vs clean.",
+       "zh": "线索是乱和干净。"
+      }
+     }
+    },
+    {
+     "q": "\"The K-pop concert was so boisterous that Sophie's ears were ringing.\" boisterous means...",
+     "qzh": "boisterous 的意思是……",
+     "options": [
+      "very loud and lively",
+      "very quiet",
+      "very short"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Clue: \"ears were ringing\".",
+      "zh": "线索：耳朵嗡嗡响。"
+     },
+     "wrong": {
+      "very quiet": {
+       "en": "Quiet would not make ears ring.",
+       "zh": "安静不会让耳朵响。"
+      },
+      "very short": {
+       "en": "The clue is about noise, not time.",
+       "zh": "线索是声音。"
+      }
+     }
+    },
+    {
+     "q": "\"Lily was elated when she won first place; she jumped and cheered.\" elated means...",
+     "qzh": "elated 的意思是……",
+     "options": [
+      "very happy",
+      "very angry",
+      "very sleepy"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Clue: \"won first place\", \"jumped and cheered\".",
+      "zh": "线索：得了第一，跳起来欢呼。"
+     },
+     "wrong": {
+      "very angry": {
+       "en": "Cheering shows joy, not anger.",
+       "zh": "欢呼表示开心。"
+      },
+      "very sleepy": {
+       "en": "Jumping shows energy.",
+       "zh": "跳起来说明有精神。"
+      }
+     }
+    },
+    {
+     "q": "\"The old bridge was fragile, so only one person could cross at a time.\" fragile means...",
+     "qzh": "fragile 的意思是……",
+     "options": [
+      "easy to break",
+      "very long",
+      "brand new"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Clue: \"only one person at a time\" because it might break.",
+      "zh": "线索：一次只能一个人过。"
+     },
+     "wrong": {
+      "very long": {
+       "en": "Length is not why only one person can cross.",
+       "zh": "不是因为长。"
+      },
+      "brand new": {
+       "en": "It is \"old\", the opposite of new.",
+       "zh": "是旧的。"
+      }
+     }
+    },
+    {
+     "q": "\"Tom was reluctant to jump into the cold pool and stood at the edge for ten minutes.\" reluctant means...",
+     "qzh": "reluctant 的意思是……",
+     "options": [
+      "not wanting to",
+      "very excited",
+      "very fast"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Clue: \"stood at the edge for ten minutes\".",
+      "zh": "线索：在边上站了十分钟。"
+     },
+     "wrong": {
+      "very excited": {
+       "en": "Excited people jump in quickly.",
+       "zh": "兴奋的人会马上跳。"
+      },
+      "very fast": {
+       "en": "He waited a long time.",
+       "zh": "他等了很久。"
+      }
+     }
+    },
+    {
+     "q": "\"The stationery shop had an abundance of pens: hundreds in every colour.\" abundance means...",
+     "qzh": "abundance 的意思是……",
+     "options": [
+      "a large amount",
+      "a few",
+      "none"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Clue: \"hundreds in every colour\".",
+      "zh": "线索：每种颜色几百支。"
+     },
+     "wrong": {
+      "a few": {
+       "en": "Hundreds is a lot, not a few.",
+       "zh": "几百是很多。"
+      },
+      "none": {
+       "en": "There were hundreds.",
+       "zh": "有几百支。"
+      }
+     }
+    },
+    {
+     "q": "Which clue type? \"Unlike Bob, who was rude, Brendan was jovial.\"",
+     "qzh": "这是哪种线索？",
+     "options": [
+      "opposite (antonym) clue",
+      "definition clue",
+      "example clue"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "\"Unlike\" shows the opposite: rude vs jovial.",
+      "zh": "unlike 表示相反。"
+     },
+     "wrong": {
+      "definition clue": {
+       "en": "A definition clue tells the meaning directly (that is, means).",
+       "zh": "定义线索会直接解释。"
+      },
+      "example clue": {
+       "en": "An example clue gives examples (such as, like).",
+       "zh": "举例线索会举例子。"
+      }
+     }
+    },
+    {
+     "q": "Which clue type? \"Arachnids, such as spiders and scorpions, have eight legs.\"",
+     "qzh": "这是哪种线索？",
+     "options": [
+      "example clue",
+      "opposite clue",
+      "no clue"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "\"such as\" gives examples.",
+      "zh": "such as 后面是例子。"
+     },
+     "wrong": {
+      "opposite clue": {
+       "en": "No \"unlike\" or \"but\" here.",
+       "zh": "没有 unlike 或 but。"
+      },
+      "no clue": {
+       "en": "\"such as spiders\" is a clue.",
+       "zh": "such as spiders 就是线索。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can use context clues.",
+    "zh": "我会用上下文线索。"
+   },
+   "timed": false
   }
  ],
  "days": [
@@ -1696,58 +2763,74 @@
    "date": "2026-12-08",
    "kind": null,
    "title": {
-    "en": "Maths Chapter 4 review",
-    "zh": "数学第 4 章复习"
+    "en": "Class: Chapter 4 Review + Practice Test",
+    "zh": "上课：第 4 章复习 + 模拟测验"
    },
    "book": [
+    "M3",
     "M6",
-    "M3"
+    "M4"
    ],
    "activities": [
-    "ch4-review"
+    "ch4-review",
+    "ch4-mock",
+    "gram-a"
    ],
    "message": {
-    "en": "Class with Roy: Chapter 4 test review (dividing fractions and mixed numbers).",
-    "zh": "和 Roy 上课：第 4 章考试复习（分数和带分数除法）。"
-   }
+    "en": "Class with Roy. Chapter 4 Review, then the Practice Test with working on paper. Grammar Practice A if there is time.",
+    "zh": "和 Roy 上课：第 4 章复习，再做模拟测验（在纸上写过程）。有时间再做语法练习 A。"
+   },
+   "school": [
+    {
+     "id": "find-clues",
+     "en": "Find the Clues: check it is handed in",
+     "zh": "找线索：确认已交"
+    }
+   ]
   },
   {
    "date": "2026-12-09",
    "kind": "homework",
    "title": {
-    "en": "Grammar weeks 8 to 11 + Maths review",
-    "zh": "语法第 8 到 11 周 + 数学复习"
+    "en": "Maths test tomorrow! Practice Test + Grammar A",
+    "zh": "明天数学考试！模拟测验 + 语法 A"
    },
    "book": [
+    "M3",
     "E8"
    ],
    "activities": [
+    "ch4-mock",
     "gram-a",
-    "ch4-review"
+    "g-edit"
    ],
    "message": {
-    "en": "About 40 minutes. 1. Read Main Book E8 pages 1 to 5. 2. Grammar Practice A. 3. Optional: Chapter 4 review again (test tomorrow!).",
-    "zh": "大约 40 分钟。1. 读主课本 E8 第 1 到 5 页。2. 语法练习 A。3. 自选：再做一次第 4 章复习（明天考试！）。"
-   }
+    "en": "About 45 minutes. 1) Chapter 4 Practice Test again: aim for 13 out of 15 or more. 2) Grammar Practice A. 3) Fix the Sentence. Sleep early!",
+    "zh": "大约 45 分钟。1）再做第 4 章模拟测验：目标 13/15 以上。2）语法练习 A。3）改正句子。早点睡！"
+   },
+   "school": []
   },
   {
    "date": "2026-12-10",
    "kind": null,
    "title": {
-    "en": "Grammar weeks 12 to 15 + context clues",
-    "zh": "语法第 12 到 15 周 + 上下文线索"
+    "en": "Class: Grammar and Reading test tomorrow!",
+    "zh": "上课：明天语法和阅读考试！"
    },
    "book": [
     "E8",
     "R6"
    ],
    "activities": [
-    "gram-b"
+    "gram-b",
+    "ctx-clues",
+    "g-cards"
    ],
    "message": {
-    "en": "Maths test at school today. Class with Roy: grammar weeks 12 to 15 and context clues for tomorrow's Reading and Grammar test.",
-    "zh": "今天学校数学考试。和 Roy 上课：语法第 12 到 15 周和上下文线索，为明天阅读和语法考试做准备。"
-   }
+    "en": "Maths test at school today. Class with Roy: Grammar Practice B, Context Clues Practice, then the Grammar Test Cards.",
+    "zh": "今天学校数学考试。和 Roy 上课：语法练习 B，上下文线索练习，然后语法考试卡。"
+   },
+   "school": []
   }
  ]
 }
