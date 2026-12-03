@@ -246,7 +246,8 @@
    "activities": [
     "m6quiz",
     "prematch",
-    "spelling2"
+    "spelling2",
+    "frac-trainer"
    ],
    "message": {
     "en": "Class with Roy. Main Book M6 first, then the practice.",
@@ -291,7 +292,8 @@
     "hw-sat5",
     "m5match",
     "fracprep",
-    "ss-words"
+    "ss-words",
+    "frac-trainer"
    ],
    "kind": "homework",
    "message": {
@@ -331,7 +333,8 @@
     "words",
     "spelling2",
     "sentences",
-    "hw-mon7"
+    "hw-mon7",
+    "frac-trainer"
    ],
    "kind": "homework",
    "message": {
@@ -10110,6 +10113,320 @@
    "canNow": {
     "en": "I know the key words for ancient civilizations in English and Chinese.",
     "zh": "我认识古代文明单元的关键词（英文和中文）。"
+   }
+  },
+  {
+   "id": "frac-trainer",
+   "type": "quiz",
+   "part": "M",
+   "timed": false,
+   "shuffle": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Fractions Trainer: multiply mixed numbers",
+    "zh": "分数训练：带分数乘法"
+   },
+   "subtitle": {
+    "en": "Change, multiply, simplify. Never multiply only the whole numbers.",
+    "zh": "变假分数、相乘、化简。不要只乘整数部分。"
+   },
+   "intro": {
+    "en": "Every question has a trap answer. Remember the 3 steps: 1. change mixed numbers to improper fractions, 2. tops × tops and bottoms × bottoms, 3. simplify and change back to a mixed number. Use paper for your working!",
+    "zh": "每道题都有一个陷阱答案。记住 3 步：1. 把带分数变成假分数，2. 分子乘分子、分母乘分母，3. 化简再变回带分数。用纸写出步骤！"
+   },
+   "questions": [
+    {
+     "q": "2 1/2 × 3 = ?",
+     "qzh": "2 1/2 × 3 = ？",
+     "options": [
+      "7 1/2",
+      "6 1/2",
+      "5 1/2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Step 1: 2 1/2 = 5/2, and 3 = 3/1. Step 2: 5/2 × 3/1 = 15/2. Step 3: simplify: 15/2 = 7 1/2.",
+      "zh": "第 1 步：2 1/2 = 5/2，3 = 3/1。第 2 步：5/2 × 3/1 = 15/2。第 3 步：化简：15/2 = 7 1/2。"
+     },
+     "wrong": {
+      "6 1/2": {
+       "en": "6 1/2 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 2 1/2 to 5/2 first, then multiply.",
+       "zh": "6 1/2 是陷阱：只乘了整数部分，漏掉了一部分。先把 2 1/2 变成 5/2，再相乘。"
+      },
+      "5 1/2": {
+       "en": "5 1/2 is what you get if you ADD. The sign is ×, so multiply: 5/2 × 3/1 = 15/2.",
+       "zh": "5 1/2 是相加得到的。符号是 ×，要相乘：5/2 × 3/1 = 15/2。"
+      }
+     }
+    },
+    {
+     "q": "1 1/2 × 4 = ?",
+     "qzh": "1 1/2 × 4 = ？",
+     "options": [
+      "4 1/2",
+      "5 1/2",
+      "6"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Step 1: 1 1/2 = 3/2, and 4 = 4/1. Step 2: 3/2 × 4/1 = 12/2. Step 3: simplify: 12/2 = 6.",
+      "zh": "第 1 步：1 1/2 = 3/2，4 = 4/1。第 2 步：3/2 × 4/1 = 12/2。第 3 步：化简：12/2 = 6。"
+     },
+     "wrong": {
+      "4 1/2": {
+       "en": "4 1/2 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 1 1/2 to 3/2 first, then multiply.",
+       "zh": "4 1/2 是陷阱：只乘了整数部分，漏掉了一部分。先把 1 1/2 变成 3/2，再相乘。"
+      },
+      "5 1/2": {
+       "en": "5 1/2 is what you get if you ADD. The sign is ×, so multiply: 3/2 × 4/1 = 12/2.",
+       "zh": "5 1/2 是相加得到的。符号是 ×，要相乘：3/2 × 4/1 = 12/2。"
+      }
+     }
+    },
+    {
+     "q": "3 1/3 × 3 = ?",
+     "qzh": "3 1/3 × 3 = ？",
+     "options": [
+      "6 1/3",
+      "10",
+      "9 1/3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Step 1: 3 1/3 = 10/3, and 3 = 3/1. Step 2: 10/3 × 3/1 = 30/3. Step 3: simplify: 30/3 = 10.",
+      "zh": "第 1 步：3 1/3 = 10/3，3 = 3/1。第 2 步：10/3 × 3/1 = 30/3。第 3 步：化简：30/3 = 10。"
+     },
+     "wrong": {
+      "9 1/3": {
+       "en": "9 1/3 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 3 1/3 to 10/3 first, then multiply.",
+       "zh": "9 1/3 是陷阱：只乘了整数部分，漏掉了一部分。先把 3 1/3 变成 10/3，再相乘。"
+      },
+      "6 1/3": {
+       "en": "6 1/3 is what you get if you ADD. The sign is ×, so multiply: 10/3 × 3/1 = 30/3.",
+       "zh": "6 1/3 是相加得到的。符号是 ×，要相乘：10/3 × 3/1 = 30/3。"
+      }
+     }
+    },
+    {
+     "q": "1 1/4 × 2 = ?",
+     "qzh": "1 1/4 × 2 = ？",
+     "options": [
+      "2 1/2",
+      "2 1/4",
+      "3 1/4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Step 1: 1 1/4 = 5/4, and 2 = 2/1. Step 2: 5/4 × 2/1 = 10/4. Step 3: simplify: 10/4 = 2 1/2.",
+      "zh": "第 1 步：1 1/4 = 5/4，2 = 2/1。第 2 步：5/4 × 2/1 = 10/4。第 3 步：化简：10/4 = 2 1/2。"
+     },
+     "wrong": {
+      "2 1/4": {
+       "en": "2 1/4 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 1 1/4 to 5/4 first, then multiply.",
+       "zh": "2 1/4 是陷阱：只乘了整数部分，漏掉了一部分。先把 1 1/4 变成 5/4，再相乘。"
+      },
+      "3 1/4": {
+       "en": "3 1/4 is what you get if you ADD. The sign is ×, so multiply: 5/4 × 2/1 = 10/4.",
+       "zh": "3 1/4 是相加得到的。符号是 ×，要相乘：5/4 × 2/1 = 10/4。"
+      }
+     }
+    },
+    {
+     "q": "2 1/4 × 4 = ?",
+     "qzh": "2 1/4 × 4 = ？",
+     "options": [
+      "8 1/4",
+      "6 1/4",
+      "9"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Step 1: 2 1/4 = 9/4, and 4 = 4/1. Step 2: 9/4 × 4/1 = 36/4. Step 3: simplify: 36/4 = 9.",
+      "zh": "第 1 步：2 1/4 = 9/4，4 = 4/1。第 2 步：9/4 × 4/1 = 36/4。第 3 步：化简：36/4 = 9。"
+     },
+     "wrong": {
+      "8 1/4": {
+       "en": "8 1/4 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 2 1/4 to 9/4 first, then multiply.",
+       "zh": "8 1/4 是陷阱：只乘了整数部分，漏掉了一部分。先把 2 1/4 变成 9/4，再相乘。"
+      },
+      "6 1/4": {
+       "en": "6 1/4 is what you get if you ADD. The sign is ×, so multiply: 9/4 × 4/1 = 36/4.",
+       "zh": "6 1/4 是相加得到的。符号是 ×，要相乘：9/4 × 4/1 = 36/4。"
+      }
+     }
+    },
+    {
+     "q": "1 2/3 × 3 = ?",
+     "qzh": "1 2/3 × 3 = ？",
+     "options": [
+      "4 2/3",
+      "5",
+      "3 2/3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Step 1: 1 2/3 = 5/3, and 3 = 3/1. Step 2: 5/3 × 3/1 = 15/3. Step 3: simplify: 15/3 = 5.",
+      "zh": "第 1 步：1 2/3 = 5/3，3 = 3/1。第 2 步：5/3 × 3/1 = 15/3。第 3 步：化简：15/3 = 5。"
+     },
+     "wrong": {
+      "3 2/3": {
+       "en": "3 2/3 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 1 2/3 to 5/3 first, then multiply.",
+       "zh": "3 2/3 是陷阱：只乘了整数部分，漏掉了一部分。先把 1 2/3 变成 5/3，再相乘。"
+      },
+      "4 2/3": {
+       "en": "4 2/3 is what you get if you ADD. The sign is ×, so multiply: 5/3 × 3/1 = 15/3.",
+       "zh": "4 2/3 是相加得到的。符号是 ×，要相乘：5/3 × 3/1 = 15/3。"
+      }
+     }
+    },
+    {
+     "q": "1 1/2 × 2/3 = ?",
+     "qzh": "1 1/2 × 2/3 = ？",
+     "options": [
+      "1",
+      "1 1/6",
+      "2 1/6"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Step 1: 1 1/2 = 3/2. Step 2: 3/2 × 2/3 = 6/6. Step 3: simplify: 6/6 = 1.",
+      "zh": "第 1 步：1 1/2 = 3/2。第 2 步：3/2 × 2/3 = 6/6。第 3 步：化简：6/6 = 1。"
+     },
+     "wrong": {
+      "1 1/6": {
+       "en": "1 1/6 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 1 1/2 to 3/2 first, then multiply.",
+       "zh": "1 1/6 是陷阱：只乘了整数部分，漏掉了一部分。先把 1 1/2 变成 3/2，再相乘。"
+      },
+      "2 1/6": {
+       "en": "2 1/6 is what you get if you ADD. The sign is ×, so multiply: 3/2 × 2/3 = 6/6.",
+       "zh": "2 1/6 是相加得到的。符号是 ×，要相乘：3/2 × 2/3 = 6/6。"
+      }
+     }
+    },
+    {
+     "q": "2 1/2 × 3/5 = ?",
+     "qzh": "2 1/2 × 3/5 = ？",
+     "options": [
+      "1 7/10",
+      "3 1/10",
+      "1 1/2"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Step 1: 2 1/2 = 5/2. Step 2: 5/2 × 3/5 = 15/10. Step 3: simplify: 15/10 = 1 1/2.",
+      "zh": "第 1 步：2 1/2 = 5/2。第 2 步：5/2 × 3/5 = 15/10。第 3 步：化简：15/10 = 1 1/2。"
+     },
+     "wrong": {
+      "1 7/10": {
+       "en": "1 7/10 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 2 1/2 to 5/2 first, then multiply.",
+       "zh": "1 7/10 是陷阱：只乘了整数部分，漏掉了一部分。先把 2 1/2 变成 5/2，再相乘。"
+      },
+      "3 1/10": {
+       "en": "3 1/10 is what you get if you ADD. The sign is ×, so multiply: 5/2 × 3/5 = 15/10.",
+       "zh": "3 1/10 是相加得到的。符号是 ×，要相乘：5/2 × 3/5 = 15/10。"
+      }
+     }
+    },
+    {
+     "q": "1 1/3 × 1/2 = ?",
+     "qzh": "1 1/3 × 1/2 = ？",
+     "options": [
+      "1 5/6",
+      "2/3",
+      "5/6"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Step 1: 1 1/3 = 4/3. Step 2: 4/3 × 1/2 = 4/6. Step 3: simplify: 4/6 = 2/3.",
+      "zh": "第 1 步：1 1/3 = 4/3。第 2 步：4/3 × 1/2 = 4/6。第 3 步：化简：4/6 = 2/3。"
+     },
+     "wrong": {
+      "5/6": {
+       "en": "5/6 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 1 1/3 to 4/3 first, then multiply.",
+       "zh": "5/6 是陷阱：只乘了整数部分，漏掉了一部分。先把 1 1/3 变成 4/3，再相乘。"
+      },
+      "1 5/6": {
+       "en": "1 5/6 is what you get if you ADD. The sign is ×, so multiply: 4/3 × 1/2 = 4/6.",
+       "zh": "1 5/6 是相加得到的。符号是 ×，要相乘：4/3 × 1/2 = 4/6。"
+      }
+     }
+    },
+    {
+     "q": "3 1/2 × 1/7 = ?",
+     "qzh": "3 1/2 × 1/7 = ？",
+     "options": [
+      "1/2",
+      "13/14",
+      "3 9/14"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Step 1: 3 1/2 = 7/2. Step 2: 7/2 × 1/7 = 7/14. Step 3: simplify: 7/14 = 1/2.",
+      "zh": "第 1 步：3 1/2 = 7/2。第 2 步：7/2 × 1/7 = 7/14。第 3 步：化简：7/14 = 1/2。"
+     },
+     "wrong": {
+      "13/14": {
+       "en": "13/14 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 3 1/2 to 7/2 first, then multiply.",
+       "zh": "13/14 是陷阱：只乘了整数部分，漏掉了一部分。先把 3 1/2 变成 7/2，再相乘。"
+      },
+      "3 9/14": {
+       "en": "3 9/14 is what you get if you ADD. The sign is ×, so multiply: 7/2 × 1/7 = 7/14.",
+       "zh": "3 9/14 是相加得到的。符号是 ×，要相乘：7/2 × 1/7 = 7/14。"
+      }
+     }
+    },
+    {
+     "q": "1 1/2 × 1 1/3 = ?",
+     "qzh": "1 1/2 × 1 1/3 = ？",
+     "options": [
+      "1 1/6",
+      "2 5/6",
+      "2"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Step 1: 1 1/2 = 3/2, and 1 1/3 = 4/3. Step 2: 3/2 × 4/3 = 12/6. Step 3: simplify: 12/6 = 2.",
+      "zh": "第 1 步：1 1/2 = 3/2，1 1/3 = 4/3。第 2 步：3/2 × 4/3 = 12/6。第 3 步：化简：12/6 = 2。"
+     },
+     "wrong": {
+      "1 1/6": {
+       "en": "1 1/6 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 1 1/2 to 3/2 first, then multiply.",
+       "zh": "1 1/6 是陷阱：只乘了整数部分，漏掉了一部分。先把 1 1/2 变成 3/2，再相乘。"
+      },
+      "2 5/6": {
+       "en": "2 5/6 is what you get if you ADD. The sign is ×, so multiply: 3/2 × 4/3 = 12/6.",
+       "zh": "2 5/6 是相加得到的。符号是 ×，要相乘：3/2 × 4/3 = 12/6。"
+      }
+     }
+    },
+    {
+     "q": "2 1/2 × 1 1/5 = ?",
+     "qzh": "2 1/2 × 1 1/5 = ？",
+     "options": [
+      "3 7/10",
+      "3",
+      "2 1/10"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Step 1: 2 1/2 = 5/2, and 1 1/5 = 6/5. Step 2: 5/2 × 6/5 = 30/10. Step 3: simplify: 30/10 = 3.",
+      "zh": "第 1 步：2 1/2 = 5/2，1 1/5 = 6/5。第 2 步：5/2 × 6/5 = 30/10。第 3 步：化简：30/10 = 3。"
+     },
+     "wrong": {
+      "2 1/10": {
+       "en": "2 1/10 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 2 1/2 to 5/2 first, then multiply.",
+       "zh": "2 1/10 是陷阱：只乘了整数部分，漏掉了一部分。先把 2 1/2 变成 5/2，再相乘。"
+      },
+      "3 7/10": {
+       "en": "3 7/10 is what you get if you ADD. The sign is ×, so multiply: 5/2 × 6/5 = 30/10.",
+       "zh": "3 7/10 是相加得到的。符号是 ×，要相乘：5/2 × 6/5 = 30/10。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can multiply mixed numbers without falling into the trap.",
+    "zh": "我会做带分数乘法，不会掉进陷阱。"
    }
   }
  ],
