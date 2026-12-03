@@ -2122,14 +2122,38 @@
    "type": "quiz",
    "icon": "🏁",
    "title": {
-    "en": "Chapter 4 Practice Test",
-    "zh": "第 4 章模拟测验"
+    "en": "Chapter 4 Practice Test: Part 1",
+    "zh": "第 4 章模拟测验：第 1 部分"
    },
    "intro": {
-    "en": "15 mixed questions like the real test. No timer. Show your working on paper.",
-    "zh": "15 道混合题，像真的考试。不计时，在纸上写过程。"
+    "en": "Part 1 of 2 (25 questions): estimating, multiplying and dividing. No timer. Show your working on paper.",
+    "zh": "共 2 部分，第 1 部分（25 题）：估算、乘法和除法。不计时，在纸上写过程。"
    },
    "questions": [
+    {
+     "q": "3 × 1/4 = ?",
+     "qzh": "3 × 1/4 = ？",
+     "options": [
+      "3/4",
+      "3 1/4",
+      "1 1/4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3/1 × 1/4 = 3/4 = 3/4.",
+      "zh": "3/1 × 1/4 = 3/4 = 3/4。"
+     },
+     "wrong": {
+      "3 1/4": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "1 1/4": {
+       "en": "Check: multiply tops, multiply bottoms, then simplify.",
+       "zh": "检查：分子乘分子，分母乘分母，再化简。"
+      }
+     }
+    },
     {
      "q": "8 × 3/4 = ?",
      "qzh": "8 × 3/4 = ？",
@@ -2145,6 +2169,30 @@
      },
      "wrong": {
       "8 3/4": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "6 1/2": {
+       "en": "Check: multiply tops, multiply bottoms, then simplify.",
+       "zh": "检查：分子乘分子，分母乘分母，再化简。"
+      }
+     }
+    },
+    {
+     "q": "2/5 × 15 = ?",
+     "qzh": "2/5 × 15 = ？",
+     "options": [
+      "6",
+      "15 2/5",
+      "6 1/2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "2/5 × 15/1 = 30/5 = 6.",
+      "zh": "2/5 × 15/1 = 30/5 = 6。"
+     },
+     "wrong": {
+      "15 2/5": {
        "en": "That is ADDING. The sign is ×.",
        "zh": "这是相加，符号是 ×。"
       },
@@ -2173,6 +2221,54 @@
        "zh": "这是相加，符号是 ×。"
       },
       "4/5": {
+       "en": "Check: multiply tops, multiply bottoms, then simplify.",
+       "zh": "检查：分子乘分子，分母乘分母，再化简。"
+      }
+     }
+    },
+    {
+     "q": "3/4 × 2/9 = ?",
+     "qzh": "3/4 × 2/9 = ？",
+     "options": [
+      "1/6",
+      "35/36",
+      "2/3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3/4 × 2/9 = 6/36 = 1/6.",
+      "zh": "3/4 × 2/9 = 6/36 = 1/6。"
+     },
+     "wrong": {
+      "35/36": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "2/3": {
+       "en": "Check: multiply tops, multiply bottoms, then simplify.",
+       "zh": "检查：分子乘分子，分母乘分母，再化简。"
+      }
+     }
+    },
+    {
+     "q": "5/6 × 3/10 = ?",
+     "qzh": "5/6 × 3/10 = ？",
+     "options": [
+      "1/4",
+      "1 2/15",
+      "3/4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "5/6 × 3/10 = 15/60 = 1/4.",
+      "zh": "5/6 × 3/10 = 15/60 = 1/4。"
+     },
+     "wrong": {
+      "1 2/15": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "3/4": {
        "en": "Check: multiply tops, multiply bottoms, then simplify.",
        "zh": "检查：分子乘分子，分母乘分母，再化简。"
       }
@@ -2227,6 +2323,54 @@
      }
     },
     {
+     "q": "3 1/2 × 1 1/7 = ?",
+     "qzh": "3 1/2 × 1 1/7 = ？",
+     "options": [
+      "4",
+      "4 9/14",
+      "3 1/14"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "7/2 × 8/7 = 56/14 = 4.",
+      "zh": "7/2 × 8/7 = 56/14 = 4。"
+     },
+     "wrong": {
+      "4 9/14": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "3 1/14": {
+       "en": "Trap: multiply whole numbers and fractions separately does not work. Change to improper fractions first.",
+       "zh": "陷阱：整数和分数分开乘不对，先变假分数。"
+      }
+     }
+    },
+    {
+     "q": "1 2/3 × 3/5 = ?",
+     "qzh": "1 2/3 × 3/5 = ？",
+     "options": [
+      "1",
+      "2 4/15",
+      "1 1/2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "5/3 × 3/5 = 15/15 = 1.",
+      "zh": "5/3 × 3/5 = 15/15 = 1。"
+     },
+     "wrong": {
+      "2 4/15": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "1 1/2": {
+       "en": "Trap: multiply whole numbers and fractions separately does not work. Change to improper fractions first.",
+       "zh": "陷阱：整数和分数分开乘不对，先变假分数。"
+      }
+     }
+    },
+    {
      "q": "Estimate: 1/3 × 29 is about...",
      "qzh": "估算：1/3 × 29 大约是……",
      "options": [
@@ -2251,6 +2395,30 @@
      }
     },
     {
+     "q": "Estimate: 3 7/8 × 4 1/5 is about...",
+     "qzh": "估算：3 7/8 × 4 1/5 大约是……",
+     "options": [
+      "16",
+      "12",
+      "20"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3 7/8 ≈ 4 and 4 1/5 ≈ 4, so about 4 × 4 = 16.",
+      "zh": "约 4 × 4 = 16。"
+     },
+     "wrong": {
+      "12": {
+       "en": "3 7/8 rounds UP to 4.",
+       "zh": "3 7/8 估成 4。"
+      },
+      "20": {
+       "en": "4 1/5 rounds DOWN to 4.",
+       "zh": "4 1/5 估成 4。"
+      }
+     }
+    },
+    {
      "q": "4 ÷ 1/3 = ?",
      "qzh": "4 ÷ 1/3 = ？",
      "options": [
@@ -2269,6 +2437,78 @@
        "zh": "没有倒过来就乘了。不变、变号、倒过来。"
       },
       "1/12": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "5 ÷ 1/2 = ?",
+     "qzh": "5 ÷ 1/2 = ？",
+     "options": [
+      "10",
+      "2 1/2",
+      "1/10"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 5/1 × 2/1 = 10/1 = 10.",
+      "zh": "不变、变号、倒过来：5/1 × 2/1 = 10。"
+     },
+     "wrong": {
+      "2 1/2": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1/10": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "3 ÷ 3/4 = ?",
+     "qzh": "3 ÷ 3/4 = ？",
+     "options": [
+      "4",
+      "2 1/4",
+      "1/4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 3/1 × 4/3 = 4/1 = 4.",
+      "zh": "不变、变号、倒过来：3/1 × 4/3 = 4。"
+     },
+     "wrong": {
+      "2 1/4": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1/4": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "1/2 ÷ 4 = ?",
+     "qzh": "1/2 ÷ 4 = ？",
+     "options": [
+      "1/8",
+      "2",
+      "8"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 1/2 × 1/4 = 1/8 = 1/8.",
+      "zh": "不变、变号、倒过来：1/2 × 1/4 = 1/8。"
+     },
+     "wrong": {
+      "2": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "8": {
        "en": "You flipped the FIRST number. Flip only the second one.",
        "zh": "你把第一个数倒过来了，只倒第二个。"
       }
@@ -2299,6 +2539,30 @@
      }
     },
     {
+     "q": "7/8 ÷ 1/4 = ?",
+     "qzh": "7/8 ÷ 1/4 = ？",
+     "options": [
+      "3 1/2",
+      "7/32",
+      "2/7"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 7/8 × 4/1 = 7/2 = 3 1/2.",
+      "zh": "不变、变号、倒过来：7/8 × 4/1 = 3 1/2。"
+     },
+     "wrong": {
+      "7/32": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "2/7": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
      "q": "2/3 ÷ 5/6 = ?",
      "qzh": "2/3 ÷ 5/6 = ？",
      "options": [
@@ -2317,6 +2581,30 @@
        "zh": "没有倒过来就乘了。不变、变号、倒过来。"
       },
       "1 1/4": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "3/4 ÷ 3/8 = ?",
+     "qzh": "3/4 ÷ 3/8 = ？",
+     "options": [
+      "2",
+      "9/32",
+      "1/2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 3/4 × 8/3 = 2/1 = 2.",
+      "zh": "不变、变号、倒过来：3/4 × 8/3 = 2。"
+     },
+     "wrong": {
+      "9/32": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1/2": {
        "en": "You flipped the FIRST number. Flip only the second one.",
        "zh": "你把第一个数倒过来了，只倒第二个。"
       }
@@ -2371,6 +2659,54 @@
      }
     },
     {
+     "q": "2 2/3 ÷ 2 = ?",
+     "qzh": "2 2/3 ÷ 2 = ？",
+     "options": [
+      "1 1/3",
+      "5 1/3",
+      "3/4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 8/3 × 1/2 = 4/3 = 1 1/3.",
+      "zh": "不变、变号、倒过来：8/3 × 1/2 = 1 1/3。"
+     },
+     "wrong": {
+      "5 1/3": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "3/4": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "5 ÷ 1 1/4 = ?",
+     "qzh": "5 ÷ 1 1/4 = ？",
+     "options": [
+      "4",
+      "6 1/4",
+      "1/4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 5/1 × 4/5 = 4/1 = 4.",
+      "zh": "不变、变号、倒过来：5/1 × 4/5 = 4。"
+     },
+     "wrong": {
+      "6 1/4": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1/4": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
      "q": "A recipe needs 3/4 cup of sugar. Sophie makes 1/2 of the recipe. How much sugar?",
      "qzh": "食谱要 3/4 杯糖，Sophie 做一半，需要多少糖？",
      "options": [
@@ -2391,102 +2727,6 @@
       "1 1/4 cup": {
        "en": "\"of\" means ×, not +.",
        "zh": "of 是乘，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Emma has 4 m of ribbon. Each bow needs 2/3 m. How many bows?",
-     "qzh": "Emma 有 4 米丝带，每个蝴蝶结要 2/3 米，能做几个？",
-     "options": [
-      "6 bows",
-      "2 2/3 bows",
-      "4 bows"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6 bows.",
-      "zh": "4 × 3/2 = 12/2 = 6 个。"
-     },
-     "wrong": {
-      "2 2/3 bows": {
-       "en": "\"How many ... in\" means DIVIDE.",
-       "zh": "能做几个是除法。"
-      },
-      "4 bows": {
-       "en": "4 is the ribbon length, not the number of bows.",
-       "zh": "4 是丝带长度。"
-      }
-     }
-    },
-    {
-     "q": "A swimming pool lane is 25 m. James swims 2 1/2 lengths. How far?",
-     "qzh": "泳道 25 米，James 游 2 1/2 个来回长度，游了多远？",
-     "options": [
-      "62 1/2 m",
-      "50 m",
-      "10 m"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "25 × 5/2 = 125/2 = 62 1/2 m.",
-      "zh": "25 × 5/2 = 125/2 = 62 1/2 米。"
-     },
-     "wrong": {
-      "50 m": {
-       "en": "You forgot the 1/2 length.",
-       "zh": "忘了那半个长度。"
-      },
-      "10 m": {
-       "en": "Multiply, do not divide.",
-       "zh": "要乘，不是除。"
-      }
-     }
-    },
-    {
-     "q": "3 friends share 3/4 of a pizza equally. How much does each get?",
-     "qzh": "3 个朋友平分 3/4 个披萨，每人多少？",
-     "options": [
-      "1/4 pizza",
-      "2 1/4 pizza",
-      "4 pizza"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "3/4 ÷ 3 = 3/4 × 1/3 = 3/12 = 1/4 of the pizza.",
-      "zh": "3/4 × 1/3 = 3/12 = 1/4 个。"
-     },
-     "wrong": {
-      "2 1/4 pizza": {
-       "en": "Sharing means DIVIDE.",
-       "zh": "平分是除法。"
-      },
-      "4 pizza": {
-       "en": "Divide the pizza by the friends: 3/4 ÷ 3.",
-       "zh": "是披萨除以人数。"
-      }
-     }
-    },
-    {
-     "q": "A bottle holds 1 1/2 L. A cup holds 1/4 L. How many cups can you fill?",
-     "qzh": "一瓶 1 1/2 升，一杯 1/4 升，可以倒几杯？",
-     "options": [
-      "6 cups",
-      "3/8 cups",
-      "4 cups"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "1 1/2 ÷ 1/4 = 3/2 × 4/1 = 12/2 = 6 cups.",
-      "zh": "3/2 × 4/1 = 12/2 = 6 杯。"
-     },
-     "wrong": {
-      "3/8 cups": {
-       "en": "You multiplied. \"How many cups\" means divide.",
-       "zh": "要除，不是乘。"
-      },
-      "4 cups": {
-       "en": "Check: 3/2 ÷ 1/4 = 3/2 × 4/1.",
-       "zh": "检查：3/2 × 4/1。"
       }
      }
     }
@@ -2756,6 +2996,636 @@
     "zh": "我会用上下文线索。"
    },
    "timed": false
+  },
+  {
+   "id": "ch4-mock2",
+   "type": "quiz",
+   "icon": "🏁",
+   "title": {
+    "en": "Chapter 4 Practice Test: Part 2",
+    "zh": "第 4 章模拟测验：第 2 部分"
+   },
+   "intro": {
+    "en": "Part 2 of 2 (25 questions): word problems, mixed numbers and units. No timer. Show your working on paper.",
+    "zh": "共 2 部分，第 2 部分（25 题）：应用题、带分数和单位。不计时，在纸上写过程。"
+   },
+   "questions": [
+    {
+     "q": "Emma has 4 m of ribbon. Each bow needs 2/3 m. How many bows?",
+     "qzh": "Emma 有 4 米丝带，每个蝴蝶结要 2/3 米，能做几个？",
+     "options": [
+      "6 bows",
+      "2 2/3 bows",
+      "4 bows"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6 bows.",
+      "zh": "4 × 3/2 = 12/2 = 6 个。"
+     },
+     "wrong": {
+      "2 2/3 bows": {
+       "en": "\"How many ... in\" means DIVIDE.",
+       "zh": "能做几个是除法。"
+      },
+      "4 bows": {
+       "en": "4 is the ribbon length, not the number of bows.",
+       "zh": "4 是丝带长度。"
+      }
+     }
+    },
+    {
+     "q": "A swimming pool lane is 25 m. James swims 2 1/2 lengths. How far?",
+     "qzh": "泳道 25 米，James 游 2 1/2 个来回长度，游了多远？",
+     "options": [
+      "62 1/2 m",
+      "50 m",
+      "10 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "25 × 5/2 = 125/2 = 62 1/2 m.",
+      "zh": "25 × 5/2 = 125/2 = 62 1/2 米。"
+     },
+     "wrong": {
+      "50 m": {
+       "en": "You forgot the 1/2 length.",
+       "zh": "忘了那半个长度。"
+      },
+      "10 m": {
+       "en": "Multiply, do not divide.",
+       "zh": "要乘，不是除。"
+      }
+     }
+    },
+    {
+     "q": "3 friends share 3/4 of a pizza equally. How much does each get?",
+     "qzh": "3 个朋友平分 3/4 个披萨，每人多少？",
+     "options": [
+      "1/4 pizza",
+      "2 1/4 pizza",
+      "4 pizza"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3/4 ÷ 3 = 3/4 × 1/3 = 3/12 = 1/4 of the pizza.",
+      "zh": "3/4 × 1/3 = 3/12 = 1/4 个。"
+     },
+     "wrong": {
+      "2 1/4 pizza": {
+       "en": "Sharing means DIVIDE.",
+       "zh": "平分是除法。"
+      },
+      "4 pizza": {
+       "en": "Divide the pizza by the friends: 3/4 ÷ 3.",
+       "zh": "是披萨除以人数。"
+      }
+     }
+    },
+    {
+     "q": "A bottle holds 1 1/2 L. A cup holds 1/4 L. How many cups can you fill?",
+     "qzh": "一瓶 1 1/2 升，一杯 1/4 升，可以倒几杯？",
+     "options": [
+      "6 cups",
+      "3/8 cups",
+      "4 cups"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "1 1/2 ÷ 1/4 = 3/2 × 4/1 = 12/2 = 6 cups.",
+      "zh": "3/2 × 4/1 = 12/2 = 6 杯。"
+     },
+     "wrong": {
+      "3/8 cups": {
+       "en": "You multiplied. \"How many cups\" means divide.",
+       "zh": "要除，不是乘。"
+      },
+      "4 cups": {
+       "en": "Check: 3/2 ÷ 1/4 = 3/2 × 4/1.",
+       "zh": "检查：3/2 × 4/1。"
+      }
+     }
+    },
+    {
+     "q": "Lily reads 2/5 of a 60-page book. How many pages?",
+     "qzh": "Lily 读了 60 页书的 2/5，读了多少页？",
+     "options": [
+      "24 pages",
+      "150 pages",
+      "12 pages"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "2/5 × 60 = 120/5 = 24 pages.",
+      "zh": "2/5 × 60 = 120/5 = 24 页。"
+     },
+     "wrong": {
+      "150 pages": {
+       "en": "You divided. \"of\" means multiply.",
+       "zh": "of 是乘。"
+      },
+      "12 pages": {
+       "en": "12 is 1/5. You need 2/5.",
+       "zh": "12 是 1/5，要 2/5。"
+      }
+     }
+    },
+    {
+     "q": "A cat sleeps 2/3 of a 24-hour day. How many hours?",
+     "qzh": "猫一天 24 小时睡 2/3，睡几小时？",
+     "options": [
+      "16 hours",
+      "8 hours",
+      "36 hours"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "2/3 × 24 = 48/3 = 16 hours.",
+      "zh": "2/3 × 24 = 48/3 = 16 小时。"
+     },
+     "wrong": {
+      "8 hours": {
+       "en": "8 is 1/3. Sleeping is 2/3.",
+       "zh": "8 是 1/3。"
+      },
+      "36 hours": {
+       "en": "You divided by 2/3. \"of\" means ×.",
+       "zh": "of 是乘。"
+      }
+     }
+    },
+    {
+     "q": "Tom has 5 1/4 kg of rice. He puts it in bags of 3/4 kg. How many bags?",
+     "qzh": "Tom 有 5 1/4 千克米，每袋 3/4 千克，装几袋？",
+     "options": [
+      "7 bags",
+      "3 15/16 bags",
+      "6 bags"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "5 1/4 ÷ 3/4 = 21/4 × 4/3 = 84/12 = 7 bags.",
+      "zh": "21/4 × 4/3 = 84/12 = 7 袋。"
+     },
+     "wrong": {
+      "3 15/16 bags": {
+       "en": "You multiplied. Putting into bags means divide.",
+       "zh": "装袋是除法。"
+      },
+      "6 bags": {
+       "en": "Check: 21/4 × 4/3 = 84/12.",
+       "zh": "检查：21/4 × 4/3 = 84/12。"
+      }
+     }
+    },
+    {
+     "q": "A K-pop dance video is 3 1/3 minutes. Daisy watches it 3 times. How long?",
+     "qzh": "K-pop 舞蹈视频 3 1/3 分钟，Daisy 看了 3 次，一共多久？",
+     "options": [
+      "10 minutes",
+      "9 1/3 minutes",
+      "6 1/3 minutes"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3 1/3 × 3 = 10/3 × 3/1 = 30/3 = 10 minutes.",
+      "zh": "10/3 × 3 = 30/3 = 10 分钟。"
+     },
+     "wrong": {
+      "9 1/3 minutes": {
+       "en": "Trap: 3 × 3 = 9 and 1/3 kept. Multiply the 1/3 too.",
+       "zh": "1/3 也要乘。"
+      },
+      "6 1/3 minutes": {
+       "en": "Same video 3 times means ×, not + 3.",
+       "zh": "看 3 次是乘，不是加 3。"
+      }
+     }
+    },
+    {
+     "q": "2/3 × 3/4 = ?",
+     "qzh": "2/3 × 3/4 = ？",
+     "options": [
+      "1/2",
+      "1 5/12",
+      "1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Change to fractions: 2/3 × 3/4 = 1/2 → 1/2.",
+      "zh": "变成分数相乘再化简，答案 1/2。"
+     },
+     "wrong": {
+      "1 5/12": {
+       "en": "That is what you get if you ADD. The sign is ×.",
+       "zh": "这是相加的结果，符号是 ×。"
+      },
+      "1": {
+       "en": "Check: change to fractions, multiply tops and bottoms, then simplify.",
+       "zh": "检查：变成分数，分子乘分子、分母乘分母，再化简。"
+      }
+     }
+    },
+    {
+     "q": "3/5 × 10 = ?",
+     "qzh": "3/5 × 10 = ？",
+     "options": [
+      "10 3/5",
+      "6 1/2",
+      "6"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Change to fractions: 3/5 × 10/1 = 6/1 → 6.",
+      "zh": "变成分数相乘再化简，答案 6。"
+     },
+     "wrong": {
+      "10 3/5": {
+       "en": "That is what you get if you ADD. The sign is ×.",
+       "zh": "这是相加的结果，符号是 ×。"
+      },
+      "6 1/2": {
+       "en": "Check: change to fractions, multiply tops and bottoms, then simplify.",
+       "zh": "检查：变成分数，分子乘分子、分母乘分母，再化简。"
+      }
+     }
+    },
+    {
+     "q": "1 1/2 × 2 2/3 = ?",
+     "qzh": "1 1/2 × 2 2/3 = ？",
+     "options": [
+      "4 1/2",
+      "4",
+      "4 1/6"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Change to fractions: 3/2 × 8/3 = 4/1 → 4.",
+      "zh": "变成分数相乘再化简，答案 4。"
+     },
+     "wrong": {
+      "4 1/6": {
+       "en": "That is what you get if you ADD. The sign is ×.",
+       "zh": "这是相加的结果，符号是 ×。"
+      },
+      "4 1/2": {
+       "en": "Check: change to fractions, multiply tops and bottoms, then simplify.",
+       "zh": "检查：变成分数，分子乘分子、分母乘分母，再化简。"
+      }
+     }
+    },
+    {
+     "q": "2 1/4 × 1 1/3 = ?",
+     "qzh": "2 1/4 × 1 1/3 = ？",
+     "options": [
+      "3",
+      "3 7/12",
+      "3 1/2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Change to fractions: 9/4 × 4/3 = 3/1 → 3.",
+      "zh": "变成分数相乘再化简，答案 3。"
+     },
+     "wrong": {
+      "3 7/12": {
+       "en": "That is what you get if you ADD. The sign is ×.",
+       "zh": "这是相加的结果，符号是 ×。"
+      },
+      "3 1/2": {
+       "en": "Check: change to fractions, multiply tops and bottoms, then simplify.",
+       "zh": "检查：变成分数，分子乘分子、分母乘分母，再化简。"
+      }
+     }
+    },
+    {
+     "q": "4/5 × 5/8 = ?",
+     "qzh": "4/5 × 5/8 = ？",
+     "options": [
+      "1 17/40",
+      "1",
+      "1/2"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Change to fractions: 4/5 × 5/8 = 1/2 → 1/2.",
+      "zh": "变成分数相乘再化简，答案 1/2。"
+     },
+     "wrong": {
+      "1 17/40": {
+       "en": "That is what you get if you ADD. The sign is ×.",
+       "zh": "这是相加的结果，符号是 ×。"
+      },
+      "1": {
+       "en": "Check: change to fractions, multiply tops and bottoms, then simplify.",
+       "zh": "检查：变成分数，分子乘分子、分母乘分母，再化简。"
+      }
+     }
+    },
+    {
+     "q": "3/4 ÷ 1/8 = ?",
+     "qzh": "3/4 ÷ 1/8 = ？",
+     "options": [
+      "1/6",
+      "6",
+      "3/32"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Keep, Change, Flip: 3/4 × 8/1 = 6.",
+      "zh": "不变、变号、倒过来：答案 6。"
+     },
+     "wrong": {
+      "3/32": {
+       "en": "You multiplied without flipping. Keep, Change, Flip: × by the upside-down fraction.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1/6": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "2/3 ÷ 4 = ?",
+     "qzh": "2/3 ÷ 4 = ？",
+     "options": [
+      "1/6",
+      "2 2/3",
+      "6"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 2/3 × 1/4 = 1/6.",
+      "zh": "不变、变号、倒过来：答案 1/6。"
+     },
+     "wrong": {
+      "2 2/3": {
+       "en": "You multiplied without flipping. Keep, Change, Flip: × by the upside-down fraction.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "6": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "5/6 ÷ 1/3 = ?",
+     "qzh": "5/6 ÷ 1/3 = ？",
+     "options": [
+      "5/18",
+      "2/5",
+      "2 1/2"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Keep, Change, Flip: 5/6 × 3/1 = 2 1/2.",
+      "zh": "不变、变号、倒过来：答案 2 1/2。"
+     },
+     "wrong": {
+      "5/18": {
+       "en": "You multiplied without flipping. Keep, Change, Flip: × by the upside-down fraction.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "2/5": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "6 ÷ 2/3 = ?",
+     "qzh": "6 ÷ 2/3 = ？",
+     "options": [
+      "1/9",
+      "9",
+      "4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Keep, Change, Flip: 6 × 3/2 = 9.",
+      "zh": "不变、变号、倒过来：答案 9。"
+     },
+     "wrong": {
+      "4": {
+       "en": "You multiplied without flipping. Keep, Change, Flip: × by the upside-down fraction.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1/9": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "2 1/2 ÷ 1 1/4 = ?",
+     "qzh": "2 1/2 ÷ 1 1/4 = ？",
+     "options": [
+      "2",
+      "3 1/8",
+      "1/2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 2 1/2 × 4/5 = 2.",
+      "zh": "不变、变号、倒过来：答案 2。"
+     },
+     "wrong": {
+      "3 1/8": {
+       "en": "You multiplied without flipping. Keep, Change, Flip: × by the upside-down fraction.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1/2": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "3 1/3 ÷ 5/6 = ?",
+     "qzh": "3 1/3 ÷ 5/6 = ？",
+     "options": [
+      "2 7/9",
+      "1/4",
+      "4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Keep, Change, Flip: 3 1/3 × 6/5 = 4.",
+      "zh": "不变、变号、倒过来：答案 4。"
+     },
+     "wrong": {
+      "2 7/9": {
+       "en": "You multiplied without flipping. Keep, Change, Flip: × by the upside-down fraction.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "1/4": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "4 1/2 ÷ 3 = ?",
+     "qzh": "4 1/2 ÷ 3 = ？",
+     "options": [
+      "2/3",
+      "1 1/2",
+      "13 1/2"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Keep, Change, Flip: 4 1/2 × 1/3 = 1 1/2.",
+      "zh": "不变、变号、倒过来：答案 1 1/2。"
+     },
+     "wrong": {
+      "13 1/2": {
+       "en": "You multiplied without flipping. Keep, Change, Flip: × by the upside-down fraction.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "2/3": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     }
+    },
+    {
+     "q": "Lily has 6 m of ribbon. Each bow uses 3/4 m. How many bows can she make?",
+     "qzh": "Lily 有 6 米丝带，每个蝴蝶结用 3/4 米，能做几个？",
+     "options": [
+      "8 bows",
+      "4 1/2 bows",
+      "6 bows"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "6 ÷ 3/4 = 6 × 4/3 = 24/3 = 8 bows.",
+      "zh": "6 ÷ 3/4 = 6 × 4/3 = 24/3 = 8 个。"
+     },
+     "wrong": {
+      "4 1/2 bows": {
+       "en": "\"How many ... in?\" means DIVIDE, not multiply.",
+       "zh": "\"能做几个\" 是除法，不是乘法。"
+      },
+      "6 bows": {
+       "en": "6 is the ribbon length, not the number of bows.",
+       "zh": "6 是丝带长度，不是蝴蝶结数量。"
+      }
+     }
+    },
+    {
+     "q": "Daisy drinks 2/3 of a 3/4 L bubble tea. How much does she drink?",
+     "qzh": "Daisy 喝了 3/4 升珍珠奶茶的 2/3，喝了多少？",
+     "options": [
+      "1 5/12 L",
+      "1 1/8 L",
+      "1/2 L"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "2/3 of 3/4 = 2/3 × 3/4 = 6/12 = 1/2 L.",
+      "zh": "2/3 × 3/4 = 6/12 = 1/2 升。"
+     },
+     "wrong": {
+      "1 5/12 L": {
+       "en": "\"of\" means ×, not +.",
+       "zh": "of 表示乘，不是加。"
+      },
+      "1 1/8 L": {
+       "en": "This is \"of\", so multiply, not divide.",
+       "zh": "这是 of，要乘，不是除。"
+      }
+     }
+    },
+    {
+     "q": "Tom swims 1 1/2 km each day for 4 days. How far?",
+     "qzh": "Tom 每天游 1 1/2 公里，游 4 天，一共多远？",
+     "options": [
+      "5 1/2 km",
+      "6 km",
+      "4 1/2 km"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "3/2 × 4/1 = 12/2 = 6 km.",
+      "zh": "3/2 × 4/1 = 12/2 = 6 公里。"
+     },
+     "wrong": {
+      "4 1/2 km": {
+       "en": "Trap: 1 × 4 = 4 and keep the 1/2. Multiply the 1/2 too.",
+       "zh": "陷阱：只乘了 1，1/2 也要乘。"
+      },
+      "5 1/2 km": {
+       "en": "Same distance each day means multiply, not add once.",
+       "zh": "每天一样远要乘，不是加一次。"
+      }
+     }
+    },
+    {
+     "q": "5 pt = ? c",
+     "options": [
+      "10 c",
+      "2 1/2 c",
+      "7 c",
+      "40 c"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "1 pt = 2 c. Big to small: multiply. 5 × 2 = 10 c.",
+      "zh": "1 品脱 = 2 杯。大换小：乘。5 × 2 = 10 杯。"
+     },
+     "wrong": {
+      "2 1/2 c": {
+       "en": "2 1/2 is 5 ÷ 2: it divides. Pints are bigger than cups, so you get MORE cups.",
+       "zh": "2 1/2 是 5 ÷ 2，除了。品脱比杯大，换成杯会更多。"
+      },
+      "7 c": {
+       "en": "7 is 5 + 2: it adds. Multiply: 5 × 2.",
+       "zh": "7 是 5 + 2，加了。要乘：5 × 2。"
+      },
+      "40 c": {
+       "en": "40 uses 8 cups in a pint. 1 pint is only 2 cups.",
+       "zh": "40 是用 1 品脱 = 8 杯算的。1 品脱只有 2 杯。"
+      }
+     },
+     "qzh": "5 品脱 = ? 杯"
+    },
+    {
+     "q": "18 in = ? ft",
+     "options": [
+      "216 ft",
+      "1 1/2 ft",
+      "1 1/4 ft",
+      "6 ft"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 ft = 12 in. Small to big: divide. 18 ÷ 12 = 18/12 = 3/2 = 1 1/2 ft.",
+      "zh": "1 英尺 = 12 英寸。小换大：除。18 ÷ 12 = 18/12 = 3/2 = 1 1/2 英尺。"
+     },
+     "wrong": {
+      "216 ft": {
+       "en": "216 is 18 × 12: it multiplied. Inches are SMALL, so you get FEWER feet.",
+       "zh": "216 是 18 × 12，乘了。英寸是小单位，换成英尺会更少。"
+      },
+      "1 1/4 ft": {
+       "en": "1 1/4 ft = 15 in. 18 in is 12 + 6, which is 1 1/2 ft.",
+       "zh": "1 1/4 英尺 = 15 英寸。18 英寸 = 12 + 6，是 1 1/2 英尺。"
+      },
+      "6 ft": {
+       "en": "6 is 18 ÷ 3 (yards use 3). For feet, divide by 12.",
+       "zh": "6 是 18 ÷ 3（码才用 3）。英尺要除以 12。"
+      }
+     },
+     "qzh": "18 英寸 = ? 英尺"
+    }
+   ],
+   "canNow": {
+    "en": "I finished all 50 practice test questions.",
+    "zh": "我完成了全部 50 道模拟题。"
+   },
+   "timed": false
   }
  ],
  "days": [
@@ -2777,8 +3647,8 @@
     "gram-a"
    ],
    "message": {
-    "en": "Class with Roy. Chapter 4 Review, then the Practice Test with working on paper. Grammar Practice A if there is time.",
-    "zh": "和 Roy 上课：第 4 章复习，再做模拟测验（在纸上写过程）。有时间再做语法练习 A。"
+    "en": "Class with Roy. Chapter 4 Review, then Practice Test Part 1 (25 questions) with working on paper. Grammar Practice A if there is time.",
+    "zh": "和 Roy 上课：第 4 章复习，再做模拟测验第 1 部分（25 题，在纸上写过程）。有时间再做语法练习 A。"
    },
    "school": [
     {
@@ -2792,21 +3662,22 @@
    "date": "2026-12-09",
    "kind": "homework",
    "title": {
-    "en": "Maths test tomorrow! Practice Test + Grammar A",
-    "zh": "明天数学考试！模拟测验 + 语法 A"
+    "en": "Maths test tomorrow! Practice Test Part 2 + Grammar A",
+    "zh": "明天数学考试！模拟测验第 2 部分 + 语法 A"
    },
    "book": [
     "M3",
     "E8"
    ],
    "activities": [
+    "ch4-mock2",
     "ch4-mock",
     "gram-a",
     "g-edit"
    ],
    "message": {
-    "en": "About 45 minutes. 1) Chapter 4 Practice Test again: aim for 13 out of 15 or more. 2) Grammar Practice A. 3) Fix the Sentence. Sleep early!",
-    "zh": "大约 45 分钟。1）再做第 4 章模拟测验：目标 13/15 以上。2）语法练习 A。3）改正句子。早点睡！"
+    "en": "About 1 hour. 1) Chapter 4 Practice Test Part 2 (25 questions). 2) Practice Test Part 1 again. Goal: 45 out of 50 or more. 3) Grammar Practice A. 4) Fix the Sentence. Sleep early!",
+    "zh": "大约 1 小时。1）第 4 章模拟测验第 2 部分（25 题）。2）再做一次第 1 部分。目标：50 题对 45 题以上。3）语法练习 A。4）改正句子。早点睡！"
    },
    "school": []
   },
