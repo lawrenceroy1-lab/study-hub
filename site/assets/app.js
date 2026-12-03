@@ -501,7 +501,7 @@
   function schoolGroups(b) {
     var g = { can: [], ask: [], done: [], older: [] };
     (b.sheets || []).forEach(function (x) {
-      if (sheetDone(x.id)) return g.done.push(x);
+      if (x.status === 'done' || sheetDone(x.id)) return g.done.push(x);
       if (x.status === 'overdue' && !teacherOk(x.id)) return g.ask.push(x);
       if (x.due) return g.can.push(x);
       g.older.push(x);
