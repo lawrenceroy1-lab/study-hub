@@ -311,6 +311,7 @@
     var st = S.student, items = [['g', 'My work', '我的功课'], ['today', '#/', '🏠', 'Today', '今天'], ['homework', '#/homework', '📝', 'Homework', '作业'],
       ['review', '#/review', '📋', 'Homework Review', '作业讲评'], ['class', '#/class', '👩‍🏫', 'Class with Roy', '和 Roy 上课'],
       ['calendar', '#/calendar', '📅', 'Calendar', '日历'], ['g', 'Learn', '学习'], ['words', '#/words', '🔤', 'Words of the Week', '本周单词'], ['subjects', '#/subject', '🗂️', 'Subjects', '科目']];
+    (st.important || []).forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '⭐', x.en, x.zh]); });
     if (st.mainBook) items.push(['book', '#/book', '📖', 'Main Book', '主课本']);
     if (st.schoolHomework) items.push(['school', '#/school', '🏫', 'School homework', '学校作业']);
     if (st.library) items.push(['library', '#/library', '📚', 'Library', '资料库']);

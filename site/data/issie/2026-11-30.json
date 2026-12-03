@@ -70,7 +70,8 @@
     "mm-7-8",
     "reading-mid",
     "spelling-mid",
-    "hw-thu3d"
+    "hw-thu3d",
+    "var-trainer"
    ],
    "book": [
     "W12",
@@ -121,7 +122,9 @@
     "mm-8-8",
     "math-cards",
     "mid-math",
-    "hw-sat5d"
+    "hw-sat5d",
+    "sci-important",
+    "var-trainer"
    ],
    "book": [
     "W15",
@@ -175,7 +178,9 @@
     "mm-9-5",
     "sci-cards",
     "math-cards",
-    "spelling-mid"
+    "spelling-mid",
+    "sci-important",
+    "var-trainer"
    ],
    "book": [
     "W10",
@@ -10606,6 +10611,1205 @@
    "canNow": {
     "en": "I can answer mixed maths midterm questions.",
     "zh": "我会做期中数学混合题了。"
+   }
+  },
+  {
+   "id": "sci-important",
+   "type": "quiz",
+   "part": "S",
+   "timed": false,
+   "shuffle": true,
+   "icon": "⭐",
+   "title": {
+    "en": "Important Science Questions (midterm)",
+    "zh": "重要科学题（期中）"
+   },
+   "subtitle": {
+    "en": "Every science topic on the midterm list, chosen by Roy. Do it twice before the exam.",
+    "zh": "期中考试范围里的每个科学主题，Roy 老师精选。考试前做两次。"
+   },
+   "intro": {
+    "en": "25 important questions from every science topic on your midterm list. No timer. Read each question carefully. After each answer, read why it is right.",
+    "zh": "期中考试范围每个科学主题的 25 道重要题。不计时。仔细读题，每题答完后读一读为什么是对的。"
+   },
+   "questions": [
+    {
+     "q": "Which gas is about 78% of the air?",
+     "options": [
+      "oxygen",
+      "argon",
+      "nitrogen",
+      "carbon dioxide"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Air is about 78% nitrogen, 21% oxygen and 1% other gases. The biggest share, 78%, is nitrogen.",
+      "zh": "空气大约 78% 是氮气，21% 是氧气，1% 是其他气体。最多的 78% 是氮气。"
+     },
+     "wrong": {
+      "oxygen": {
+       "en": "Oxygen is only about 21%, about one fifth of the air.",
+       "zh": "氧气只占约 21%，大约五分之一。"
+      },
+      "argon": {
+       "en": "Argon is part of the last 1% of other gases.",
+       "zh": "氩气属于最后 1% 的其他气体。"
+      },
+      "carbon dioxide": {
+       "en": "Carbon dioxide is a tiny part of the air, well under 1%.",
+       "zh": "二氧化碳只占很小一部分，远少于 1%。"
+      }
+     },
+     "qzh": "哪种气体大约占空气的 78%？",
+     "ozh": {
+      "oxygen": "氧气",
+      "argon": "氩气",
+      "nitrogen": "氮气",
+      "carbon dioxide": "二氧化碳"
+     },
+     "img": "issie/w10-gases.svg"
+    },
+    {
+     "q": "The layer with the ozone layer is the...",
+     "options": [
+      "troposphere",
+      "mesosphere",
+      "exosphere",
+      "stratosphere"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The ozone layer is inside the STRATOSPHERE, the second layer (about 12 to 50 km up). Ozone there soaks up harmful UV rays from the Sun.",
+      "zh": "臭氧层在平流层里，是第二层（大约 12 到 50 公里高）。那里的臭氧吸收太阳的有害紫外线。"
+     },
+     "wrong": {
+      "troposphere": {
+       "en": "The troposphere is the lowest layer, where weather happens. Ozone is above it.",
+       "zh": "对流层是最低的一层，天气在那里发生。臭氧在它上面。"
+      },
+      "mesosphere": {
+       "en": "The mesosphere is the third layer, where meteors burn up.",
+       "zh": "中间层是第三层，流星在那里烧掉。"
+      },
+      "exosphere": {
+       "en": "The exosphere is the outermost edge, where satellites are.",
+       "zh": "外逸层是最外边，卫星在那里。"
+      }
+     },
+     "qzh": "有臭氧层的那一层是……",
+     "ozh": {
+      "troposphere": "对流层",
+      "mesosphere": "中间层",
+      "exosphere": "外逸层",
+      "stratosphere": "平流层"
+     },
+     "img": "issie/w10-ozone.svg"
+    },
+    {
+     "q": "Which tool measures wind speed?",
+     "options": [
+      "barometer",
+      "anemometer",
+      "thermometer",
+      "hygrometer"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "\"Anemo\" means wind. The anemometer's cups catch the wind and spin: faster spinning means faster wind.",
+      "zh": "anemo 是“风”。风速计的杯子被风吹得转起来：转得越快，风越大。"
+     },
+     "wrong": {
+      "barometer": {
+       "en": "A barometer (baro = pressure) measures AIR PRESSURE.",
+       "zh": "气压计（baro = 压力）测量气压。"
+      },
+      "thermometer": {
+       "en": "A thermometer (thermo = heat) measures TEMPERATURE.",
+       "zh": "温度计（thermo = 热）测量温度。"
+      },
+      "hygrometer": {
+       "en": "A hygrometer (hygro = wet) measures HUMIDITY.",
+       "zh": "湿度计（hygro = 湿）测量湿度。"
+      }
+     },
+     "qzh": "哪个工具测量风速？",
+     "ozh": {
+      "barometer": "气压计",
+      "anemometer": "风速计",
+      "thermometer": "温度计",
+      "hygrometer": "湿度计"
+     },
+     "img": "issie/w11-anemometer.svg"
+    },
+    {
+     "q": "The unit for air pressure is...",
+     "options": [
+      "km/h",
+      "°C",
+      "%",
+      "millibars (mb)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Air pressure is measured with a barometer in millibars (mb), also called hectopascals (hPa). Normal sea-level pressure is about 1013 mb.",
+      "zh": "气压用气压计测量，单位是毫巴（mb），也叫百帕（hPa）。海平面正常气压约 1013 毫巴。"
+     },
+     "wrong": {
+      "km/h": {
+       "en": "km/h is for WIND SPEED.",
+       "zh": "km/h 是风速的单位。"
+      },
+      "°C": {
+       "en": "°C is for TEMPERATURE.",
+       "zh": "°C 是温度的单位。"
+      },
+      "%": {
+       "en": "Percent is for HUMIDITY.",
+       "zh": "百分比是湿度的单位。"
+      }
+     },
+     "qzh": "气压的单位是……",
+     "ozh": {
+      "millibars (mb)": "毫巴（mb）"
+     },
+     "img": "issie/w11-pressure.svg"
+    },
+    {
+     "q": "Boiling water moving in a pot is...",
+     "options": [
+      "convection",
+      "conduction",
+      "radiation"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Convection is heat carried by a moving liquid or gas. Hot water at the bottom rises, cooler water at the top sinks, and the water goes round in a loop: a convection current.",
+      "zh": "对流是热被流动的液体或气体带走。底部的热水上升，顶部较凉的水下沉，水就绕着圈流动：对流环流。"
+     },
+     "wrong": {
+      "conduction": {
+       "en": "Conduction heats the POT itself (touching the stove). The water moving around in a loop is convection.",
+       "zh": "传导是加热锅本身（锅碰着炉子）。水绕圈流动是对流。"
+      },
+      "radiation": {
+       "en": "Radiation is rays crossing a gap, like sunlight. Here the water itself moves.",
+       "zh": "辐射是隔空的射线，比如阳光。这里是水自己在流动。"
+      }
+     },
+     "qzh": "锅里沸腾的水在流动，这是……",
+     "ozh": {
+      "convection": "对流",
+      "conduction": "传导",
+      "radiation": "辐射"
+     },
+     "img": "issie/w12-convection.svg"
+    },
+    {
+     "q": "A hurricane and a tornado both...",
+     "options": [
+      "form over warm oceans",
+      "last for weeks",
+      "spin around low air pressure",
+      "are hundreds of km wide"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Both spin around a low-pressure centre. Only hurricanes form over oceans and last long.",
+      "zh": "两者都围着低气压中心旋转。只有飓风在海上形成、持续很久。"
+     },
+     "wrong": {
+      "form over warm oceans": {
+       "en": "Only hurricanes form over warm oceans. Tornadoes form over LAND.",
+       "zh": "只有飓风在温暖的海上形成。龙卷风在陆地上形成。"
+      },
+      "last for weeks": {
+       "en": "Hurricanes can last weeks, but tornadoes last only minutes.",
+       "zh": "飓风能持续几周，但龙卷风只有几分钟。"
+      },
+      "are hundreds of km wide": {
+       "en": "Hurricanes are hundreds of km wide, but tornadoes are usually less than 1 km.",
+       "zh": "飓风有几百公里宽，但龙卷风通常不到 1 公里。"
+      }
+     },
+     "qzh": "飓风和龙卷风都……",
+     "ozh": {
+      "form over warm oceans": "在温暖的海上形成",
+      "last for weeks": "持续几个星期",
+      "spin around low air pressure": "绕着低气压旋转",
+      "are hundreds of km wide": "有几百公里宽"
+     },
+     "img": "issie/w14-compare.svg"
+    },
+    {
+     "q": "The Arctic Circle is at...",
+     "options": [
+      "23.5° N",
+      "66.5° N",
+      "66.5° S",
+      "0°"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The polar circles are at 66.5°. \"Arctic\" is the NORTH (the Arctic Ocean is at the top of the world), so 66.5° N.",
+      "zh": "极圈在 66.5°。Arctic 是北边（北冰洋在地球顶部），所以是 66.5° N。"
+     },
+     "wrong": {
+      "23.5° N": {
+       "en": "23.5° N is the Tropic of Cancer, much closer to the equator.",
+       "zh": "23.5° N 是北回归线，离赤道近得多。"
+      },
+      "66.5° S": {
+       "en": "66.5° S is the ANTARCTIC Circle, in the south.",
+       "zh": "66.5° S 是南极圈，在南边。"
+      },
+      "0°": {
+       "en": "0° is the equator.",
+       "zh": "0° 是赤道。"
+      }
+     },
+     "qzh": "北极圈在……",
+     "img": "issie/w9-lines.svg"
+    },
+    {
+     "q": "Weather is today. Climate is...",
+     "options": [
+      "the usual weather over many years",
+      "next week's weather"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Climate = many years.",
+      "zh": "气候 = 很多年。"
+     },
+     "wrong": {
+      "next week's weather": {
+       "en": "Next week's weather is still weather, just a forecast. Climate is the pattern over 30 years or more.",
+       "zh": "下周的天气还是天气，只是预报。气候是 30 年以上的规律。"
+      }
+     },
+     "qzh": "天气是今天的。气候是……",
+     "ozh": {
+      "the usual weather over many years": "很多年通常的天气",
+      "next week's weather": "下周的天气"
+     },
+     "img": "issie/w1-weather-climate.svg"
+    },
+    {
+     "q": "Which tool measures air pressure?",
+     "qzh": "哪种工具测量气压？",
+     "options": [
+      "barometer",
+      "thermometer",
+      "hygrometer",
+      "anemometer"
+     ],
+     "ozh": {
+      "barometer": "气压计",
+      "thermometer": "温度计",
+      "hygrometer": "湿度计",
+      "anemometer": "风速计"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A barometer measures air pressure, in millibars (mb) or hPa.",
+      "zh": "气压计测量气压，单位是毫巴或百帕。"
+     },
+     "wrong": {
+      "thermometer": {
+       "en": "A thermometer measures temperature.",
+       "zh": "温度计测温度。"
+      },
+      "hygrometer": {
+       "en": "A hygrometer measures humidity.",
+       "zh": "湿度计测湿度。"
+      },
+      "anemometer": {
+       "en": "An anemometer measures wind speed.",
+       "zh": "风速计测风速。"
+      }
+     },
+     "img": "issie/w11-pressure.svg"
+    },
+    {
+     "q": "Humidity is measured as a...",
+     "qzh": "湿度用什么表示？",
+     "options": [
+      "percent (%)",
+      "degree (°C)",
+      "millibar (mb)",
+      "km/h"
+     ],
+     "ozh": {
+      "percent (%)": "百分比 (%)",
+      "degree (°C)": "度 (°C)",
+      "millibar (mb)": "毫巴 (mb)",
+      "km/h": "千米/时"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Relative humidity is a percent: 100% means the air is full of water vapour.",
+      "zh": "相对湿度用百分比表示，100% 表示空气充满水蒸气。"
+     },
+     "wrong": {
+      "degree (°C)": {
+       "en": "°C is for temperature.",
+       "zh": "°C 用于温度。"
+      },
+      "millibar (mb)": {
+       "en": "mb is for air pressure.",
+       "zh": "毫巴用于气压。"
+      },
+      "km/h": {
+       "en": "km/h is for wind speed.",
+       "zh": "千米/时用于风速。"
+      }
+     },
+     "img": "issie/w11-humidity.svg"
+    },
+    {
+     "q": "A wind vane arrow points north. The wind is coming...",
+     "qzh": "风向标指向北，风从哪里来？",
+     "options": [
+      "from the north",
+      "from the south",
+      "towards the north",
+      "from the east"
+     ],
+     "ozh": {
+      "from the north": "从北边来",
+      "from the south": "从南边来",
+      "towards the north": "吹向北边",
+      "from the east": "从东边来"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A wind vane points INTO the wind, so the wind comes FROM the north. We call it a north wind.",
+      "zh": "风向标指向风来的方向，所以风从北边来，叫北风。"
+     },
+     "wrong": {
+      "from the south": {
+       "en": "The arrow points where the wind comes FROM, which is north.",
+       "zh": "箭头指向风的来向，是北。"
+      },
+      "towards the north": {
+       "en": "A north wind blows from the north towards the south.",
+       "zh": "北风从北吹向南。"
+      },
+      "from the east": {
+       "en": "The arrow points north, not east.",
+       "zh": "箭头指向北，不是东。"
+      }
+     },
+     "img": "issie/w11-windvane.svg"
+    },
+    {
+     "q": "A metal spoon in hot soup gets hot. This is...",
+     "qzh": "金属勺在热汤里变烫，这是……",
+     "options": [
+      "conduction",
+      "convection",
+      "radiation",
+      "evaporation"
+     ],
+     "ozh": {
+      "conduction": "传导",
+      "convection": "对流",
+      "radiation": "辐射",
+      "evaporation": "蒸发"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Conduction is heat moving by touching: the hot soup touches the spoon.",
+      "zh": "传导是通过接触传热：热汤接触勺子。"
+     },
+     "wrong": {
+      "convection": {
+       "en": "Convection is heat carried by moving liquid or gas in a loop.",
+       "zh": "对流是流动的液体或气体循环带走热量。"
+      },
+      "radiation": {
+       "en": "Radiation is heat as rays, with no touching, like the Sun.",
+       "zh": "辐射是不用接触的热射线，像太阳。"
+      },
+      "evaporation": {
+       "en": "Evaporation is liquid turning to gas, not a way heat moves.",
+       "zh": "蒸发是液体变气体，不是传热方式。"
+      }
+     },
+     "img": "issie/w12-conduction.svg"
+    },
+    {
+     "q": "The Sun warms Earth across empty space. This is...",
+     "qzh": "太阳隔着太空温暖地球，这是……",
+     "options": [
+      "radiation",
+      "conduction",
+      "convection",
+      "condensation"
+     ],
+     "ozh": {
+      "radiation": "辐射",
+      "conduction": "传导",
+      "convection": "对流",
+      "condensation": "凝结"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Radiation can travel through empty space as rays. Nothing needs to touch.",
+      "zh": "辐射能以射线穿过太空，不需要接触。"
+     },
+     "wrong": {
+      "conduction": {
+       "en": "Conduction needs touching. Space is empty.",
+       "zh": "传导需要接触，太空是空的。"
+      },
+      "convection": {
+       "en": "Convection needs a moving liquid or gas. Space has none.",
+       "zh": "对流需要流动的液体或气体，太空没有。"
+      },
+      "condensation": {
+       "en": "Condensation is gas turning to liquid.",
+       "zh": "凝结是气体变液体。"
+      }
+     },
+     "img": "issie/w12-radiation.svg"
+    },
+    {
+     "q": "A hurricane forms over...",
+     "qzh": "飓风在哪里形成？",
+     "options": [
+      "warm ocean water",
+      "cold land",
+      "deserts",
+      "snowy mountains"
+     ],
+     "ozh": {
+      "warm ocean water": "温暖的海面",
+      "cold land": "寒冷的陆地",
+      "deserts": "沙漠",
+      "snowy mountains": "雪山"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Hurricanes need warm, wet air rising from warm tropical oceans.",
+      "zh": "飓风需要温暖热带海洋上升的暖湿空气。"
+     },
+     "wrong": {
+      "cold land": {
+       "en": "Cold land gives no warm wet air, so no hurricane.",
+       "zh": "寒冷陆地没有暖湿空气。"
+      },
+      "deserts": {
+       "en": "Deserts are too dry.",
+       "zh": "沙漠太干。"
+      },
+      "snowy mountains": {
+       "en": "Mountains are too cold and dry.",
+       "zh": "雪山太冷太干。"
+      }
+     },
+     "img": "issie/w14-hurricane.svg"
+    },
+    {
+     "q": "Chiang Mai is at about 19° N, 99° E. Which number is the latitude?",
+     "qzh": "清迈约在 19° N, 99° E，哪个是纬度？",
+     "options": [
+      "19° N",
+      "99° E",
+      "both",
+      "neither"
+     ],
+     "ozh": {
+      "19° N": "19° N",
+      "99° E": "99° E",
+      "both": "两个都是",
+      "neither": "都不是"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Latitude is written FIRST and says north or south: 19° N.",
+      "zh": "纬度写在前面，表示南北：19° N。"
+     },
+     "wrong": {
+      "99° E": {
+       "en": "99° E is the longitude: east or west of the Prime Meridian.",
+       "zh": "99° E 是经度。"
+      },
+      "both": {
+       "en": "Only the first one, with N or S, is latitude.",
+       "zh": "只有带 N 或 S 的第一个是纬度。"
+      },
+      "neither": {
+       "en": "19° N is the latitude.",
+       "zh": "19° N 是纬度。"
+      }
+     },
+     "img": "issie/w15-coordinates.svg"
+    },
+    {
+     "q": "Which tool measures temperature, and in which unit?",
+     "qzh": "哪种工具测量温度？单位是什么？",
+     "options": [
+      "thermometer, °C",
+      "barometer, mb",
+      "hygrometer, %",
+      "anemometer, km/h"
+     ],
+     "ozh": {
+      "thermometer, °C": "温度计，°C",
+      "barometer, mb": "气压计，mb",
+      "hygrometer, %": "湿度计，%",
+      "anemometer, km/h": "风速计，km/h"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A thermometer measures temperature in degrees Celsius (°C).",
+      "zh": "温度计测量温度，单位是摄氏度（°C）。"
+     },
+     "wrong": {
+      "barometer, mb": {
+       "en": "A barometer measures air PRESSURE in millibars, not temperature.",
+       "zh": "气压计测量气压，单位是毫巴，不是温度。"
+      },
+      "hygrometer, %": {
+       "en": "A hygrometer measures HUMIDITY (water in the air) in percent.",
+       "zh": "湿度计测量湿度（空气中的水汽），单位是百分比。"
+      },
+      "anemometer, km/h": {
+       "en": "An anemometer measures WIND SPEED in km/h.",
+       "zh": "风速计测量风速，单位是 km/h。"
+      }
+     },
+     "img": "issie/w11-station.svg"
+    },
+    {
+     "q": "You see lightning. 6 seconds later you hear thunder. About how far away is the storm?",
+     "qzh": "你看到闪电，6 秒后听到雷声。暴风雨大约有多远？",
+     "options": [
+      "2 km",
+      "6 km",
+      "18 km",
+      "3 km"
+     ],
+     "ozh": {
+      "2 km": "2 公里",
+      "6 km": "6 公里",
+      "18 km": "18 公里",
+      "3 km": "3 公里"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Sound travels about 1 km every 3 seconds, so divide the seconds by 3: 6 ÷ 3 = 2 km.",
+      "zh": "声音每 3 秒大约走 1 公里，所以把秒数除以 3：6 ÷ 3 = 2 公里。"
+     },
+     "wrong": {
+      "6 km": {
+       "en": "6 is the number of seconds, not kilometres. Divide by 3: 6 ÷ 3 = 2 km.",
+       "zh": "6 是秒数，不是公里数。要除以 3：6 ÷ 3 = 2 公里。"
+      },
+      "18 km": {
+       "en": "18 comes from 6 × 3. We DIVIDE by 3, not multiply: 6 ÷ 3 = 2 km.",
+       "zh": "18 是 6 × 3 得来的。应该除以 3，不是乘：6 ÷ 3 = 2 公里。"
+      },
+      "3 km": {
+       "en": "3 is the number we divide by, not the answer: 6 ÷ 3 = 2 km.",
+       "zh": "3 是除数，不是答案：6 ÷ 3 = 2 公里。"
+      }
+     },
+     "img": "issie/w14-lightning.svg"
+    },
+    {
+     "q": "Why do we see lightning before we hear thunder?",
+     "qzh": "为什么我们先看到闪电，后听到雷声？",
+     "options": [
+      "Light travels much faster than sound.",
+      "Thunder happens later than lightning.",
+      "Sound travels faster than light.",
+      "Our ears are slower than our eyes."
+     ],
+     "ozh": {
+      "Light travels much faster than sound.": "光比声音传得快得多。",
+      "Thunder happens later than lightning.": "雷声比闪电发生得晚。",
+      "Sound travels faster than light.": "声音比光传得快。",
+      "Our ears are slower than our eyes.": "耳朵比眼睛慢。"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Lightning and thunder happen at the SAME time. Light reaches us almost at once, but sound is much slower.",
+      "zh": "闪电和雷声是同时发生的。光几乎马上到达我们，声音慢得多。"
+     },
+     "wrong": {
+      "Thunder happens later than lightning.": {
+       "en": "They happen at the same moment. The sound just takes longer to reach us.",
+       "zh": "它们同时发生，只是声音要更久才传到我们这里。"
+      },
+      "Sound travels faster than light.": {
+       "en": "It is the other way round: light is far faster than sound.",
+       "zh": "正好相反：光比声音快得多。"
+      },
+      "Our ears are slower than our eyes.": {
+       "en": "Our ears are fine. The sound itself travels slowly through the air.",
+       "zh": "耳朵没问题，是声音在空气中传得慢。"
+      }
+     }
+    },
+    {
+     "q": "A tornado usually forms...",
+     "qzh": "龙卷风通常在哪里形成？",
+     "options": [
+      "over land, under a big thunderstorm",
+      "over warm ocean water",
+      "only at the North Pole",
+      "inside the stratosphere"
+     ],
+     "ozh": {
+      "over land, under a big thunderstorm": "在陆地上，大雷暴下面",
+      "over warm ocean water": "在温暖的海面上",
+      "only at the North Pole": "只在北极",
+      "inside the stratosphere": "在平流层里"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A tornado is a narrow spinning funnel that comes down from a thunderstorm cloud over LAND.",
+      "zh": "龙卷风是从雷暴云伸到陆地上的细长旋转漏斗。"
+     },
+     "wrong": {
+      "over warm ocean water": {
+       "en": "That is where HURRICANES form. Tornadoes form over land.",
+       "zh": "那是飓风形成的地方。龙卷风在陆地上形成。"
+      },
+      "only at the North Pole": {
+       "en": "The poles are too cold. Tornadoes need warm, wet air meeting cool air.",
+       "zh": "两极太冷。龙卷风需要暖湿空气和冷空气相遇。"
+      },
+      "inside the stratosphere": {
+       "en": "All weather, tornadoes too, happens in the troposphere, the lowest layer.",
+       "zh": "所有天气（包括龙卷风）都发生在最低的对流层。"
+      }
+     },
+     "img": "issie/w14-tornado.svg"
+    },
+    {
+     "q": "Near Asia, in the west Pacific Ocean, a tropical cyclone is called a...",
+     "qzh": "在亚洲附近的西太平洋，热带气旋叫作……",
+     "options": [
+      "typhoon",
+      "hurricane",
+      "tornado",
+      "monsoon"
+     ],
+     "ozh": {
+      "typhoon": "台风",
+      "hurricane": "飓风",
+      "tornado": "龙卷风",
+      "monsoon": "季风"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Same storm, three names: hurricane (Atlantic), typhoon (west Pacific, near Asia), cyclone (Indian Ocean).",
+      "zh": "同一种风暴，三个名字：飓风（大西洋）、台风（西太平洋，靠近亚洲）、气旋（印度洋）。"
+     },
+     "wrong": {
+      "hurricane": {
+       "en": "Hurricane is the name used in the Atlantic Ocean, near America.",
+       "zh": "飓风是大西洋（靠近美洲）的叫法。"
+      },
+      "tornado": {
+       "en": "A tornado is a different, much smaller storm over land.",
+       "zh": "龙卷风是另一种、小得多的陆地风暴。"
+      },
+      "monsoon": {
+       "en": "A monsoon is a seasonal wind that brings the rainy season, not a spinning storm.",
+       "zh": "季风是带来雨季的季节风，不是旋转的风暴。"
+      }
+     },
+     "img": "issie/w14-names.svg"
+    },
+    {
+     "q": "The equator is at...",
+     "qzh": "赤道在……",
+     "options": [
+      "0° latitude",
+      "0° longitude",
+      "23.5° N",
+      "90° N"
+     ],
+     "ozh": {
+      "0° latitude": "纬度 0°",
+      "0° longitude": "经度 0°",
+      "23.5° N": "北纬 23.5°",
+      "90° N": "北纬 90°"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The equator is the line of 0° LATITUDE. It goes around the middle of Earth.",
+      "zh": "赤道是纬度 0° 的线，绕地球中间一圈。"
+     },
+     "wrong": {
+      "0° longitude": {
+       "en": "0° longitude is the Prime Meridian, which runs from pole to pole.",
+       "zh": "经度 0° 是本初子午线，从北极到南极。"
+      },
+      "23.5° N": {
+       "en": "23.5° N is the Tropic of Cancer.",
+       "zh": "北纬 23.5° 是北回归线。"
+      },
+      "90° N": {
+       "en": "90° N is the North Pole.",
+       "zh": "北纬 90° 是北极。"
+      }
+     },
+     "img": "issie/w15-latitude.svg"
+    },
+    {
+     "q": "The Prime Meridian is the line of...",
+     "qzh": "本初子午线是……的线",
+     "options": [
+      "0° longitude",
+      "0° latitude",
+      "66.5° N",
+      "23.5° S"
+     ],
+     "ozh": {
+      "0° longitude": "经度 0°",
+      "0° latitude": "纬度 0°",
+      "66.5° N": "北纬 66.5°",
+      "23.5° S": "南纬 23.5°"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The Prime Meridian is 0° LONGITUDE. It runs from the North Pole to the South Pole.",
+      "zh": "本初子午线是经度 0°，从北极连到南极。"
+     },
+     "wrong": {
+      "0° latitude": {
+       "en": "0° latitude is the equator, which goes around the middle.",
+       "zh": "纬度 0° 是赤道，绕地球中间。"
+      },
+      "66.5° N": {
+       "en": "66.5° N is the Arctic Circle.",
+       "zh": "北纬 66.5° 是北极圈。"
+      },
+      "23.5° S": {
+       "en": "23.5° S is the Tropic of Capricorn.",
+       "zh": "南纬 23.5° 是南回归线。"
+      }
+     }
+    },
+    {
+     "q": "The Tropic of Cancer is at...",
+     "qzh": "北回归线在……",
+     "options": [
+      "23.5° N",
+      "23.5° S",
+      "66.5° N",
+      "0°"
+     ],
+     "ozh": {
+      "23.5° N": "北纬 23.5°",
+      "23.5° S": "南纬 23.5°",
+      "66.5° N": "北纬 66.5°",
+      "0°": "0°"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Cancer is the NORTH tropic: 23.5° N. Capricorn is the south one: 23.5° S.",
+      "zh": "北回归线在北边：北纬 23.5°。南回归线在南纬 23.5°。"
+     },
+     "wrong": {
+      "23.5° S": {
+       "en": "23.5° S is the Tropic of Capricorn, the southern one.",
+       "zh": "南纬 23.5° 是南回归线。"
+      },
+      "66.5° N": {
+       "en": "66.5° N is the Arctic Circle.",
+       "zh": "北纬 66.5° 是北极圈。"
+      },
+      "0°": {
+       "en": "0° is the equator.",
+       "zh": "0° 是赤道。"
+      }
+     },
+     "img": "issie/w8-latitude.svg"
+    },
+    {
+     "q": "Lines of latitude tell us...",
+     "qzh": "纬线告诉我们……",
+     "options": [
+      "how far north or south of the equator a place is",
+      "how far east or west a place is",
+      "how high a mountain is",
+      "how hot a place is today"
+     ],
+     "ozh": {
+      "how far north or south of the equator a place is": "一个地方离赤道向北或向南有多远",
+      "how far east or west a place is": "一个地方向东或向西有多远",
+      "how high a mountain is": "山有多高",
+      "how hot a place is today": "一个地方今天多热"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Latitude lines run flat, like the rungs of a ladder, and measure north or south from the equator (0° to 90°).",
+      "zh": "纬线是横的，像梯子的横档，测量从赤道向北或向南（0° 到 90°）。"
+     },
+     "wrong": {
+      "how far east or west a place is": {
+       "en": "East or west is LONGITUDE, measured from the Prime Meridian.",
+       "zh": "东西方向是经度，从本初子午线算起。"
+      },
+      "how high a mountain is": {
+       "en": "Height is altitude, not latitude.",
+       "zh": "高度是海拔，不是纬度。"
+      },
+      "how hot a place is today": {
+       "en": "Today's temperature is weather. Latitude is a position on the map.",
+       "zh": "今天的温度是天气。纬度是地图上的位置。"
+      }
+     },
+     "img": "issie/w15-latitude.svg"
+    },
+    {
+     "q": "Thailand is hot and wet for most of the year. Which climate type is it?",
+     "qzh": "泰国一年大部分时间又热又湿。它是哪种气候类型？",
+     "options": [
+      "tropical",
+      "polar",
+      "dry",
+      "continental"
+     ],
+     "ozh": {
+      "tropical": "热带",
+      "polar": "极地",
+      "dry": "干旱",
+      "continental": "大陆性"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Places near the equator, like Thailand, are tropical: hot all year with a lot of rain.",
+      "zh": "靠近赤道的地方（比如泰国）是热带气候：全年炎热，雨水多。"
+     },
+     "wrong": {
+      "polar": {
+       "en": "Polar climates are freezing all year, near the North and South Poles.",
+       "zh": "极地气候全年寒冷，在南北极附近。"
+      },
+      "dry": {
+       "en": "Dry climates (deserts) get very little rain. Thailand gets a lot.",
+       "zh": "干旱气候（沙漠）雨很少。泰国雨很多。"
+      },
+      "continental": {
+       "en": "Continental climates have hot summers and freezing winters, like Moscow.",
+       "zh": "大陆性气候夏天热、冬天冷，比如莫斯科。"
+      }
+     },
+     "img": "issie/w9-types.svg"
+    }
+   ],
+   "canNow": {
+    "en": "I can answer the important science questions for my midterm.",
+    "zh": "我能回答期中考试的重要科学题。"
+   }
+  },
+  {
+   "id": "var-trainer",
+   "type": "quiz",
+   "part": "M",
+   "timed": false,
+   "shuffle": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Variables Trainer: independent or dependent?",
+    "zh": "变量训练：自变量还是因变量？"
+   },
+   "subtitle": {
+    "en": "The one trick: say \"___ DEPENDS ON ___\".",
+    "zh": "一个窍门：说 \"___ 取决于 ___\"。"
+   },
+   "intro": {
+    "en": "INDEPENDENT = the one that changes first, the cause. DEPENDENT = the result, it DEPENDS ON the other one. Trick: put both in the sentence \"___ depends on ___\". The one that comes first in the sentence that makes sense is the DEPENDENT one. Example: \"Test score depends on hours studied\" makes sense, so test score is dependent.",
+    "zh": "自变量 = 先变的那个，是原因。因变量 = 结果，它取决于另一个。窍门：把两个放进句子 \"___ 取决于 ___\"。说得通的句子里，放在前面的就是因变量。例子：\"考试分数取决于学习时间\" 说得通，所以考试分数是因变量。"
+   },
+   "questions": [
+    {
+     "q": "Hours studied and test score. Which is the DEPENDENT variable?",
+     "qzh": "学习时间 和 考试分数。哪个是因变量？",
+     "options": [
+      "hours studied",
+      "test score"
+     ],
+     "ozh": {
+      "hours studied": "学习时间",
+      "test score": "考试分数"
+     },
+     "answer": 1,
+     "why": {
+      "en": "Test it: \"Test score DEPENDS ON hours studied.\" That makes sense. So test score is DEPENDENT (the result) and hours studied is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"考试分数 取决于 学习时间。\" 说得通。所以 考试分数 是因变量（结果），学习时间 是自变量（先变的）。"
+     },
+     "wrong": {
+      "hours studied": {
+       "en": "Try the sentence the other way: \"Hours studied depends on test score.\" That does NOT make sense. The dependent variable is test score.",
+       "zh": "反过来说：\"学习时间 取决于 考试分数。\" 说不通。因变量是 考试分数。"
+      }
+     }
+    },
+    {
+     "q": "The number of seats in a cinema and the number of tickets that can be sold. Which is the INDEPENDENT variable?",
+     "qzh": "电影院的座位数 和 能卖出的票数。哪个是自变量？",
+     "options": [
+      "the number of seats in a cinema",
+      "the number of tickets that can be sold"
+     ],
+     "ozh": {
+      "the number of seats in a cinema": "电影院的座位数",
+      "the number of tickets that can be sold": "能卖出的票数"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Test it: \"The number of tickets that can be sold DEPENDS ON the number of seats in a cinema.\" That makes sense. So the number of tickets that can be sold is DEPENDENT (the result) and the number of seats in a cinema is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"能卖出的票数 取决于 电影院的座位数。\" 说得通。所以 能卖出的票数 是因变量（结果），电影院的座位数 是自变量（先变的）。"
+     },
+     "wrong": {
+      "the number of tickets that can be sold": {
+       "en": "Try the sentence the other way: \"The number of seats in a cinema depends on the number of tickets that can be sold.\" That does NOT make sense. The independent variable is the number of seats in a cinema.",
+       "zh": "反过来说：\"电影院的座位数 取决于 能卖出的票数。\" 说不通。自变量是 电影院的座位数。"
+      }
+     }
+    },
+    {
+     "q": "How many litres of milk you have and how many cups of milk you can pour. Which is the DEPENDENT variable?",
+     "qzh": "你有多少升牛奶 和 你能倒多少杯牛奶。哪个是因变量？",
+     "options": [
+      "how many cups of milk you can pour",
+      "how many litres of milk you have"
+     ],
+     "ozh": {
+      "how many cups of milk you can pour": "你能倒多少杯牛奶",
+      "how many litres of milk you have": "你有多少升牛奶"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Test it: \"How many cups of milk you can pour DEPENDS ON how many litres of milk you have.\" That makes sense. So how many cups of milk you can pour is DEPENDENT (the result) and how many litres of milk you have is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"你能倒多少杯牛奶 取决于 你有多少升牛奶。\" 说得通。所以 你能倒多少杯牛奶 是因变量（结果），你有多少升牛奶 是自变量（先变的）。"
+     },
+     "wrong": {
+      "how many litres of milk you have": {
+       "en": "Try the sentence the other way: \"How many litres of milk you have depends on how many cups of milk you can pour.\" That does NOT make sense. The dependent variable is how many cups of milk you can pour.",
+       "zh": "反过来说：\"你有多少升牛奶 取决于 你能倒多少杯牛奶。\" 说不通。因变量是 你能倒多少杯牛奶。"
+      }
+     }
+    },
+    {
+     "q": "A child's age and the child's height. Which is the INDEPENDENT variable?",
+     "qzh": "孩子的年龄 和 孩子的身高。哪个是自变量？",
+     "options": [
+      "the child's height",
+      "a child's age"
+     ],
+     "ozh": {
+      "the child's height": "孩子的身高",
+      "a child's age": "孩子的年龄"
+     },
+     "answer": 1,
+     "why": {
+      "en": "Test it: \"The child's height DEPENDS ON a child's age.\" That makes sense. So the child's height is DEPENDENT (the result) and a child's age is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"孩子的身高 取决于 孩子的年龄。\" 说得通。所以 孩子的身高 是因变量（结果），孩子的年龄 是自变量（先变的）。"
+     },
+     "wrong": {
+      "the child's height": {
+       "en": "Try the sentence the other way: \"A child's age depends on the child's height.\" That does NOT make sense. The independent variable is a child's age.",
+       "zh": "反过来说：\"孩子的年龄 取决于 孩子的身高。\" 说不通。自变量是 孩子的年龄。"
+      }
+     }
+    },
+    {
+     "q": "A city's population and the number of hospitals it needs. Which is the DEPENDENT variable?",
+     "qzh": "城市人口 和 需要的医院数量。哪个是因变量？",
+     "options": [
+      "the number of hospitals it needs",
+      "a city's population"
+     ],
+     "ozh": {
+      "the number of hospitals it needs": "需要的医院数量",
+      "a city's population": "城市人口"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Test it: \"The number of hospitals it needs DEPENDS ON a city's population.\" That makes sense. So the number of hospitals it needs is DEPENDENT (the result) and a city's population is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"需要的医院数量 取决于 城市人口。\" 说得通。所以 需要的医院数量 是因变量（结果），城市人口 是自变量（先变的）。"
+     },
+     "wrong": {
+      "a city's population": {
+       "en": "Try the sentence the other way: \"A city's population depends on the number of hospitals it needs.\" That does NOT make sense. The dependent variable is the number of hospitals it needs.",
+       "zh": "反过来说：\"城市人口 取决于 需要的医院数量。\" 说不通。因变量是 需要的医院数量。"
+      }
+     }
+    },
+    {
+     "q": "The time since a plane started landing and the plane's height above the ground. Which is the INDEPENDENT variable?",
+     "qzh": "飞机开始降落后经过的时间 和 飞机离地面的高度。哪个是自变量？",
+     "options": [
+      "the time since a plane started landing",
+      "the plane's height above the ground"
+     ],
+     "ozh": {
+      "the time since a plane started landing": "飞机开始降落后经过的时间",
+      "the plane's height above the ground": "飞机离地面的高度"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Test it: \"The plane's height above the ground DEPENDS ON the time since a plane started landing.\" That makes sense. So the plane's height above the ground is DEPENDENT (the result) and the time since a plane started landing is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"飞机离地面的高度 取决于 飞机开始降落后经过的时间。\" 说得通。所以 飞机离地面的高度 是因变量（结果），飞机开始降落后经过的时间 是自变量（先变的）。"
+     },
+     "wrong": {
+      "the plane's height above the ground": {
+       "en": "Try the sentence the other way: \"The time since a plane started landing depends on the plane's height above the ground.\" That does NOT make sense. The independent variable is the time since a plane started landing.",
+       "zh": "反过来说：\"飞机开始降落后经过的时间 取决于 飞机离地面的高度。\" 说不通。自变量是 飞机开始降落后经过的时间。"
+      }
+     }
+    },
+    {
+     "q": "Hours worked and money earned. Which is the DEPENDENT variable?",
+     "qzh": "工作小时数 和 赚的钱。哪个是因变量？",
+     "options": [
+      "hours worked",
+      "money earned"
+     ],
+     "ozh": {
+      "hours worked": "工作小时数",
+      "money earned": "赚的钱"
+     },
+     "answer": 1,
+     "why": {
+      "en": "Test it: \"Money earned DEPENDS ON hours worked.\" That makes sense. So money earned is DEPENDENT (the result) and hours worked is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"赚的钱 取决于 工作小时数。\" 说得通。所以 赚的钱 是因变量（结果），工作小时数 是自变量（先变的）。"
+     },
+     "wrong": {
+      "hours worked": {
+       "en": "Try the sentence the other way: \"Hours worked depends on money earned.\" That does NOT make sense. The dependent variable is money earned.",
+       "zh": "反过来说：\"工作小时数 取决于 赚的钱。\" 说不通。因变量是 赚的钱。"
+      }
+     }
+    },
+    {
+     "q": "The number of pizzas ordered and the total cost. Which is the INDEPENDENT variable?",
+     "qzh": "点的披萨数量 和 总价钱。哪个是自变量？",
+     "options": [
+      "the number of pizzas ordered",
+      "the total cost"
+     ],
+     "ozh": {
+      "the number of pizzas ordered": "点的披萨数量",
+      "the total cost": "总价钱"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Test it: \"The total cost DEPENDS ON the number of pizzas ordered.\" That makes sense. So the total cost is DEPENDENT (the result) and the number of pizzas ordered is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"总价钱 取决于 点的披萨数量。\" 说得通。所以 总价钱 是因变量（结果），点的披萨数量 是自变量（先变的）。"
+     },
+     "wrong": {
+      "the total cost": {
+       "en": "Try the sentence the other way: \"The number of pizzas ordered depends on the total cost.\" That does NOT make sense. The independent variable is the number of pizzas ordered.",
+       "zh": "反过来说：\"点的披萨数量 取决于 总价钱。\" 说不通。自变量是 点的披萨数量。"
+      }
+     }
+    },
+    {
+     "q": "The temperature outside and the number of ice creams sold. Which is the DEPENDENT variable?",
+     "qzh": "室外温度 和 卖出的冰淇淋数量。哪个是因变量？",
+     "options": [
+      "the number of ice creams sold",
+      "the temperature outside"
+     ],
+     "ozh": {
+      "the number of ice creams sold": "卖出的冰淇淋数量",
+      "the temperature outside": "室外温度"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Test it: \"The number of ice creams sold DEPENDS ON the temperature outside.\" That makes sense. So the number of ice creams sold is DEPENDENT (the result) and the temperature outside is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"卖出的冰淇淋数量 取决于 室外温度。\" 说得通。所以 卖出的冰淇淋数量 是因变量（结果），室外温度 是自变量（先变的）。"
+     },
+     "wrong": {
+      "the temperature outside": {
+       "en": "Try the sentence the other way: \"The temperature outside depends on the number of ice creams sold.\" That does NOT make sense. The dependent variable is the number of ice creams sold.",
+       "zh": "反过来说：\"室外温度 取决于 卖出的冰淇淋数量。\" 说不通。因变量是 卖出的冰淇淋数量。"
+      }
+     }
+    },
+    {
+     "q": "Minutes spent on a phone call and the phone bill. Which is the INDEPENDENT variable?",
+     "qzh": "通话分钟数 和 电话费。哪个是自变量？",
+     "options": [
+      "the phone bill",
+      "minutes spent on a phone call"
+     ],
+     "ozh": {
+      "the phone bill": "电话费",
+      "minutes spent on a phone call": "通话分钟数"
+     },
+     "answer": 1,
+     "why": {
+      "en": "Test it: \"The phone bill DEPENDS ON minutes spent on a phone call.\" That makes sense. So the phone bill is DEPENDENT (the result) and minutes spent on a phone call is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"电话费 取决于 通话分钟数。\" 说得通。所以 电话费 是因变量（结果），通话分钟数 是自变量（先变的）。"
+     },
+     "wrong": {
+      "the phone bill": {
+       "en": "Try the sentence the other way: \"Minutes spent on a phone call depends on the phone bill.\" That does NOT make sense. The independent variable is minutes spent on a phone call.",
+       "zh": "反过来说：\"通话分钟数 取决于 电话费。\" 说不通。自变量是 通话分钟数。"
+      }
+     }
+    },
+    {
+     "q": "The amount of water a plant gets and how tall the plant grows. Which is the DEPENDENT variable?",
+     "qzh": "植物得到的水量 和 植物长多高。哪个是因变量？",
+     "options": [
+      "how tall the plant grows",
+      "the amount of water a plant gets"
+     ],
+     "ozh": {
+      "how tall the plant grows": "植物长多高",
+      "the amount of water a plant gets": "植物得到的水量"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Test it: \"How tall the plant grows DEPENDS ON the amount of water a plant gets.\" That makes sense. So how tall the plant grows is DEPENDENT (the result) and the amount of water a plant gets is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"植物长多高 取决于 植物得到的水量。\" 说得通。所以 植物长多高 是因变量（结果），植物得到的水量 是自变量（先变的）。"
+     },
+     "wrong": {
+      "the amount of water a plant gets": {
+       "en": "Try the sentence the other way: \"The amount of water a plant gets depends on how tall the plant grows.\" That does NOT make sense. The dependent variable is how tall the plant grows.",
+       "zh": "反过来说：\"植物得到的水量 取决于 植物长多高。\" 说不通。因变量是 植物长多高。"
+      }
+     }
+    },
+    {
+     "q": "The number of friends invited and the slices of pizza needed. Which is the INDEPENDENT variable?",
+     "qzh": "邀请的朋友人数 和 需要的披萨片数。哪个是自变量？",
+     "options": [
+      "the number of friends invited",
+      "the slices of pizza needed"
+     ],
+     "ozh": {
+      "the number of friends invited": "邀请的朋友人数",
+      "the slices of pizza needed": "需要的披萨片数"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Test it: \"The slices of pizza needed DEPENDS ON the number of friends invited.\" That makes sense. So the slices of pizza needed is DEPENDENT (the result) and the number of friends invited is INDEPENDENT (it changes first).",
+      "zh": "用这句话检查：\"需要的披萨片数 取决于 邀请的朋友人数。\" 说得通。所以 需要的披萨片数 是因变量（结果），邀请的朋友人数 是自变量（先变的）。"
+     },
+     "wrong": {
+      "the slices of pizza needed": {
+       "en": "Try the sentence the other way: \"The number of friends invited depends on the slices of pizza needed.\" That does NOT make sense. The independent variable is the number of friends invited.",
+       "zh": "反过来说：\"邀请的朋友人数 取决于 需要的披萨片数。\" 说不通。自变量是 邀请的朋友人数。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can tell the independent and dependent variable apart with the \"depends on\" test.",
+    "zh": "我能用 \"取决于\" 的方法分清自变量和因变量。"
    }
   }
  ]
