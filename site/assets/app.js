@@ -496,21 +496,52 @@
   }
 
   /* Today's words: a daily must-do card on Today (sheet + typing + sentences), with a day streak */
-  /* Today: the school homework still to finish, with due date and how to hand it in (filled in after school.json loads) */
+  /* School homework, sorted into neat groups: can hand in / due date passed (ask the teacher) / done / earlier practice */
+  function teacherOk(id) { return lsGet(key('sch_ok_' + id), null); }
+  function schoolGroups(b) {
+    var g = { can: [], ask: [], done: [], older: [] };
+    (b.sheets || []).forEach(function (x) {
+      if (sheetDone(x.id)) return g.done.push(x);
+      if (x.status === 'overdue' && !teacherOk(x.id)) return g.ask.push(x);
+      if (x.due) return g.can.push(x);
+      g.older.push(x);
+    });
+    g.can.sort(function (a, c) { return (a.dueISO || '') < (c.dueISO || '') ? -1 : 1; });
+    return g;
+  }
+  function howShort(x) {
+    if (!x.handIn) return '';
+    return /^UPLOAD/.test(x.handIn.en) ? L('upload a document', '上传文档') : /^TYPE/.test(x.handIn.en) ? L('type it and Turn in', '打字后 Turn in') : L('write on paper', '写在纸上');
+  }
+  function sheetRow(x, extra) {
+    return h('div', { class: 'sch-row' }, h('a', { class: 'list-link', href: '#/school/' + x.id },
+      h('span', null, (x.icon || '📄') + ' ' + tx(x.title), h('div', { class: 'small muted' }, [x.due ? '📅 ' + tx(x.due) : '', howShort(x) ? '📤 ' + howShort(x) : ''].filter(Boolean).join(' · '))),
+      h('span', { class: 'small' }, sheetDone(x.id) ? '✅' : '➡️')), extra || null);
+  }
+  function schoolBoard(b, again) {
+    var g = schoolGroups(b), wrap = h('div', { class: 'sch-board' });
+    function sec(cls, title, sub, rows) { return h('div', { class: 'card sch-sec ' + cls }, h('h2', null, title), sub ? h('p', { class: 'small muted' }, sub) : null, rows); }
+    if (g.can.length) add(wrap, sec('can', '✅ ' + L('Can hand in', '可以交'), L('Do the one with the nearest date first.', '先做截止日期最近的。'), g.can.map(function (x) { return sheetRow(x); })));
+    if (g.ask.length) add(wrap, sec('ask', '⚠️ ' + L('Due date passed: ask your teacher first', '截止日期已过：先问老师'),
+      h('div', null, h('p', null, L('Do not do these yet. First ask your teacher:', '先不要做。先问老师：')),
+        h('div', { class: 'box q' }, h('b', null, '"Excuse me, teacher. I missed this homework. May I still hand it in?"'), h('div', { class: 'zh-sub', lang: 'zh' }, '"老师，不好意思，这份作业我没交。我现在还可以交吗？"')),
+        h('p', { class: 'small muted' }, L('If your teacher says YES, tap the button. It moves to "Can hand in".', '如果老师说可以，就点按钮，它会移到"可以交"。'))),
+      g.ask.map(function (x) {
+        return sheetRow(x, h('button', { class: 'btn small green', onclick: function () { lsSet(key('sch_ok_' + x.id), { when: localTime() }); record('Teacher said yes to late work: ' + enText(x.title), 'school', 1, 1, 0, []); again(); } }, '👍 ' + L('My teacher said YES', '老师同意了')));
+      })));
+    if (g.done.length) add(wrap, h('details', { class: 'card sch-sec done' }, h('summary', null, '🎉 ' + L('Done', '已完成') + ' (' + g.done.length + ')'), g.done.map(function (x) { return sheetRow(x); })));
+    if (g.older.length) add(wrap, h('details', { class: 'card sch-sec older' }, h('summary', null, '📚 ' + L('Earlier school practice', '以前的学校练习') + ' (' + g.older.length + ')'), g.older.map(function (x) { return sheetRow(x); })));
+    return wrap;
+  }
+  /* Today: ONE small line about school homework, so Today stays calm. The details live in Homework and School homework. */
   function schoolToday() {
     if (!S.student.schoolHomework) return null;
     var box = h('div');
     loadSchool().then(function (b) {
-      var list = (b.sheets || []).filter(function (x) { return x.due && !sheetDone(x.id); });
-      list.sort(function (a, c) { return (a.dueISO || '') < (c.dueISO || '') ? -1 : 1; });
-      if (!list.length) return;
-      add(box, h('div', { class: 'card tw-card' }, h('div', { class: 'tw-head' }, h('h2', null, '🏫 ' + L('School homework to finish', '要完成的学校作业'))),
-        h('p', { class: 'small muted' }, L('Open each one, learn how, then copy the answer onto your school work. Each shows the due date and how to hand it in.', '打开每一份，学会怎么做，再把答案抄到学校作业上。每份都写了截止日期和怎么交。')),
-        list.map(function (x) {
-          return h('a', { class: 'list-link', href: '#/school/' + x.id }, h('span', null, (x.icon || '📄') + ' ' + tx(x.title),
-            h('div', { class: 'small muted' }, '📅 ' + tx(x.due) + (x.handIn ? ' · 📤 ' + (/^UPLOAD/.test(x.handIn.en) ? L('upload a document', '上传文档') : /^TYPE/.test(x.handIn.en) ? L('type on the device and Turn in', '在设备上打字并 Turn in') : L('write on paper', '写在纸上')) : ''))),
-            h('span', { class: 'small' }, '➡️'));
-        })));
+      var g = schoolGroups(b);
+      if (!g.can.length && !g.ask.length) return;
+      add(box, h('a', { class: 'card sch-mini', href: '#/school' }, h('span', null, '🏫 ' + L('School homework', '学校作业') + ': ',
+        h('b', null, g.can.length + ' ' + L('to hand in', '份要交')), g.ask.length ? ' · ⚠️ ' + g.ask.length + ' ' + L('ask your teacher', '份要先问老师') : ''), h('span', { class: 'small' }, L('Open', '打开') + ' ➡️')));
     }).catch(function () {});
     return box;
   }
@@ -809,7 +840,14 @@
       var late = all.filter(function (x) { return x.d.date < today && x.s && !x.s.done; });
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
-      var out = [schoolToday(), wordsToday(all, today), midtermPrep(all, today)];
+      /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
+      var out = [h('h2', { class: 'sec' }, E('Today', '今天'))];
+      if (now) out.push(dayPlan(now));
+      else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
+      if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next));
+      out.push(schoolToday());
+      if (late.length) out.push(h('h2', { class: 'sec' }, '📌 ' + L('Not finished yet (do the oldest first)', '还没完成（先做最早的）')), h('div', { class: 'card list' }, late.map(dayRow)));
+      out.push(wordsToday(all, today), midtermPrep(all, today));
       var monday = mondayOf(today);
       var wkHw = all.filter(function (x) { return mondayOf(x.d.date) === monday && x.s && x.d.kind === 'homework'; });
       var wkDone = wkHw.filter(function (x) { return x.s.done; }).length;
@@ -818,16 +856,8 @@
         wkHw.length ? h('div', { class: 'pc-item' }, h('div', { class: 'pc-label' }, E('Homework this week', '本周作业')),
           h('div', { class: 'pc-big' }, wkDone + ' / ' + wkHw.length, h('small', null, ' ' + L('finished', '已完成'))),
           h('div', { class: 'pc-bar' }, h('div', { style: 'width:' + Math.round(100 * wkDone / wkHw.length) + '%' }))) : null,
-        late.length ? h('div', { class: 'pc-item' }, h('div', { class: 'pc-label' }, E('Late homework', '逾期作业')),
-          h('div', { class: 'pc-big late' }, String(late.length)), h('div', { class: 'small muted' }, L('Do the oldest first', '先做最早的'))) : null,
         nextClass ? h('div', { class: 'pc-item' }, h('div', { class: 'pc-label' }, E('Next class with Roy', '下次和 Roy 上课')),
           h('div', { class: 'pc-date' }, dayLabel(nextClass.d.date)), nextClass.d.title ? h('div', { class: 'small muted' }, tx(nextClass.d.title)) : null) : null));
-      if (late.length) out.push(h('h2', { class: 'sec' }, E('Finish this first', '先完成这个')), dayPlan(late[0]),
-        late.length > 1 ? h('p', { class: 'muted small' }, L('Also not done yet: ', '还没做完的还有：') + late.slice(1).map(function (x) { return dayLabel(x.d.date); }).join(', ')) : null);
-      out.push(h('h2', { class: 'sec' }, E('Today', '今天')));
-      if (now) out.push(dayPlan(now));
-      else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
-      if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next));
       var thisMonday = mondayOf(today);
       var wk = all.filter(function (x) { return mondayOf(x.d.date) === thisMonday; });
       if (wk.length) out.push(h('h2', { class: 'sec' }, E('This week', '本周')), h('div', { class: 'card list' }, wk.map(dayRow)));
@@ -853,6 +883,8 @@
       clear(body);
       if (!list.length) return add(body, h('div', { class: 'card' }, L('Nothing here yet.', '这里还没有内容。')));
       if (view === 'cal') return calendarView(list, body);
+      if (hw && S.student.schoolHomework) { var sb = h('div'); add(body, h('h2', { class: 'sec' }, '🏫 ' + L('School homework', '学校作业')), sb, h('h2', { class: 'sec' }, '📝 ' + L('Homework with Roy', 'Roy 老师的作业')));
+        loadSchool().then(function (b) { add(sb, schoolBoard(b, function () { renderDayList(kind); })); }).catch(function () {}); }
       add(body, dayListByWeek(list));
       var t = todayISO(), target = list.filter(function (x) { return x.d.date >= t; })[0];
       if (target) setTimeout(function () { var el = body.querySelector('[data-date="' + target.d.date + '"]'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center' }); }, 60);
@@ -2906,13 +2938,7 @@
         var done = b.sheets.filter(function (x) { return sheetDone(x.id); }).length;
         return show(backLink(), h('h1', null, '🏫 ' + L('School Homework', '学校作业')),
           h('div', { class: 'box teach' }, bi({ en: 'Open a sheet. Go through each question with Roy: learn HOW, then copy the answer onto your school paper. Press Done when the paper is finished.', zh: '打开一份作业。和 Roy 老师一题一题看：先学怎么做，再把答案抄到学校的作业纸上。写完后按“完成”。' })),
-          h('div', { class: 'card center' }, h('div', { class: 'bigscore' }, done + ' / ' + b.sheets.length), h('p', null, L('sheets done', '份已完成'))),
-          b.sheets.map(function (x) {
-            var d = sheetDone(x.id);
-            return h('a', { class: 'list-link', href: '#/school/' + x.id },
-              h('span', null, (x.icon || '📄') + ' ' + tx(x.title), h('div', { class: 'small muted' }, tx(x.subject) + ' · ' + x.items.length + ' ' + L('questions', '题') + (x.due ? ' · 📅 ' + tx(x.due) : ''))),
-              h('span', { class: 'small' }, d ? '✅ ' + L('Done', '完成') : '⏳ ' + L('To do', '待完成')));
-          }));
+          schoolBoard(b, function () { renderSchool(); }));
       }
       var sh = b.sheets.filter(function (x) { return x.id === id; })[0];
       if (!sh) return renderError();

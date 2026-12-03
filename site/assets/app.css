@@ -751,3 +751,5 @@ span.chip { min-height: 0; min-width: 0; border: 0; cursor: default; }   /* stat
 .emoji-card.plain{border-left:4px solid var(--accent);display:flex;align-items:center;justify-content:center;min-height:64px}
 .emoji-card.plain .emoji-label{font-weight:700}
 .person.drawn{display:inline-block;width:16px;height:32px;position:relative}.person.drawn::before{content:'';position:absolute;top:0;left:4px;width:9px;height:9px;border-radius:50%;background:#f6c9a0;box-shadow:0 -2px 0 #5b3a29}.person.drawn::after{content:'';position:absolute;top:11px;left:1px;width:14px;height:19px;border-radius:7px 7px 3px 3px;background:var(--accent)}
+.sch-mini{display:flex;justify-content:space-between;align-items:center;gap:8px;text-decoration:none;color:inherit;border-left:4px solid var(--accent)}
+.sch-sec h2{font-size:1.05rem;margin:0 0 6px}.sch-sec.ask{border-left:4px solid #f0a500}.sch-sec.can{border-left:4px solid #1f8a4c}.sch-sec summary{cursor:pointer;font-weight:700}.sch-row{margin:4px 0}.sch-row .btn{margin:4px 0 8px}
