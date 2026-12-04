@@ -2716,7 +2716,7 @@
       })) : h('div', { class: 'card empty-today' }, E('No saved drawings yet. Find a "✏️ Draw it" page in the Main Book, draw, then tap 💾 Save.', '还没有保存的画。在主课本里找“✏️ 画一画”页，画完点 💾 保存。')));
   }
   /* d.sample = "student/file.svg": a finished example drawing, hidden until the child taps "See a sample". */
-  /* Draw it step by step: one instruction at a time; the finished sample only after the last step */
+  /* Draw it step by step: one instruction at a time; the finished sample button is on every step */
   function drawSteps(steps, src) {
     steps = steps || [];
     var k = 0, box = h('div', { class: 'draw-steps' });
@@ -2740,7 +2740,7 @@
           h('button', { class: 'btn ghost', disabled: k === 0, onclick: function () { k--; paint(); } }, '◀ ' + L('Step back', '上一步')),
           last ? null : h('button', { class: 'btn', onclick: function () { k++; paint(); } }, L('Next step', '下一步') + ' ▶')),
         last ? h('p', { class: 'muted small center' }, L('Last step done? Then compare with a sample.', '最后一步画完了吗？再和例子比一比。')) : null,
-        last ? sampleBtn() : null]);
+        sampleBtn()]);
     }
     paint();
     return h('div', null, box, fig);
