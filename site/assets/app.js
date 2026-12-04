@@ -2296,7 +2296,7 @@
         h('div', { class: 'row center' },
           h('a', { class: 'btn big', href: tryHref(ctx.week, a.id, tries.length) }, '📋 ' + L('See every answer', '看每道题的答案')),
           h('button', { class: 'btn ghost', onclick: begin }, '🔁 ' + L('Try again', '再做一次')),
-          h('a', { class: 'btn ghost', href: '#/' }, L('Back to Today', '回到今天')))));
+          h('a', { class: 'btn ghost', href: (ctx && ctx.back) || '#/' }, (ctx && ctx.back && ctx.back !== '#/') ? L('Back to this day', '回到这一天') : L('Back to Today', '回到今天')))));
     }
   };
 
@@ -2805,7 +2805,7 @@
       h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' }),
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '11';
+  var IMGV = '12';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex) {
     if (!ex) return null;
