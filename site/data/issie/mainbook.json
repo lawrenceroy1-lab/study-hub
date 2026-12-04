@@ -4210,16 +4210,16 @@
        "zh": "双重否定是一个句子里用了两个否定词。正确的英语只用一个。"
       },
       {
-       "en": "I don't have no money. ✓ I don't have any money. ✓ I have no money.",
-       "zh": "I don't have no money. ✓ I don't have any money. ✓ I have no money."
+       "en": "✗ I don't have no money.  →  ✓ I don't have any money.  ✓ I have no money.",
+       "zh": "✗ I don't have no money.  →  ✓ I don't have any money.  ✓ I have no money."
       },
       {
-       "en": "Nobody never calls me. ✓ Nobody ever calls me.",
-       "zh": "Nobody never calls me. ✓ Nobody ever calls me."
+       "en": "✗ Nobody never calls me.  →  ✓ Nobody ever calls me.",
+       "zh": "✗ Nobody never calls me.  →  ✓ Nobody ever calls me."
       },
       {
-       "en": "I can't hardly see. ✓ I can hardly see.",
-       "zh": "I can't hardly see. ✓ I can hardly see."
+       "en": "✗ I can't hardly see.  →  ✓ I can hardly see.",
+       "zh": "✗ I can't hardly see.  →  ✓ I can hardly see."
       }
      ],
      "remember": {
@@ -7484,6 +7484,17 @@
      "fun": {
       "en": "A cold front is a bulldozer. It does not knock, it just barges in!",
       "zh": "冷锋是推土机，不敲门，直接闯进来！"
+     },
+     "img": {
+      "src": "issie/w3-cold.svg",
+      "alt": {
+       "en": "Cold front",
+       "zh": "冷锋"
+      },
+      "caption": {
+       "en": "Cold air pushes warm air up fast: storms, then cool and clear.",
+       "zh": "冷空气把暖空气快速推上去：先有雷雨，后来变凉变晴。"
+      }
      }
     },
     {
@@ -7572,6 +7583,17 @@
      "fun": {
       "en": "A warm front is a polite guest who stays a bit too long!",
       "zh": "暖锋是个很有礼貌、但待得有点久的客人！"
+     },
+     "img": {
+      "src": "issie/w3-warm.svg",
+      "alt": {
+       "en": "Warm front",
+       "zh": "暖锋"
+      },
+      "caption": {
+       "en": "Warm air slides slowly up over cold air: long gentle rain.",
+       "zh": "暖空气慢慢滑到冷空气上面：长时间的小雨。"
+      }
      }
     },
     {
@@ -7776,6 +7798,17 @@
      "fun": {
       "en": "A cloud is a floating puddle that has not decided when to fall!",
       "zh": "云是一个还没决定什么时候掉下来的漂浮水坑！"
+     },
+     "img": {
+      "src": "issie/w4-cloud.svg",
+      "alt": {
+       "en": "How a cloud is made",
+       "zh": "云的形成"
+      },
+      "caption": {
+       "en": "Rise, cool, condense: a cloud.",
+       "zh": "上升、变冷、凝结：云。"
+      }
      }
     },
     {
@@ -8091,6 +8124,17 @@
      "fun": {
       "en": "Wind is air running from a crowded room to an empty one!",
       "zh": "风就是空气从拥挤的房间跑到空房间！"
+     },
+     "img": {
+      "src": "issie/w5-pressure.svg",
+      "alt": {
+       "en": "Wind from high to low",
+       "zh": "风从高压吹向低压"
+      },
+      "caption": {
+       "en": "Wind always goes from H to L.",
+       "zh": "风总是从 H 吹到 L。"
+      }
      }
     },
     {
