@@ -860,6 +860,7 @@
         h('div', null, h('div', { class: 'plan-kind' }, hw ? E('Homework', '作业') : E('Class with Roy', '和 Roy 老师上课')),
           h(big ? 'h1' : 'h2', null, dayLabel(d.date)), d.title ? h('p', { class: 'plan-title' }, bi(d.title)) : null),
         statusChip(x)),
+      d.note ? h('div', { class: 'box hint day-note' }, '⏰ ', bi(d.note)) : null,   /* 6 Dec 2026: one-off note, e.g. a changed class time */
       hw ? h('div', { class: 'box teach' }, E('Do it here on this website' + (mins ? ', about ' + mins + ' minutes' : '') + '. The only thing to print is the Words of the Week sheet: write on it every day.',
                                               '就在这个网站上做' + (mins ? '，大约 ' + mins + ' 分钟' : '') + '。只需要打印“本周单词”练习纸，每天在上面写。'))
          : h('div', { class: 'box teach' }, E('Roy goes through this with you in class. Nothing to do before class.', 'Roy 老师上课时和你一起做。上课前不用做任何事。')),
@@ -2855,6 +2856,7 @@
     if (!ex) return null;
     return h('div', { class: 'box example' },
       h('div', { class: 'ex-head' }, '🌟 ' + L('Example', '例子')),
+      ex.img ? slideImg(ex.img) : null,   /* 6 Dec 2026: a real-life photo for the example (optional) */
       ex.explain ? h('div', { class: 'ex-explain' }, bi(ex.explain, true)) : null,
       ex.more && ex.more.length ? h('div', { class: 'ex-more' }, h('b', null, L('More examples: ', '更多例子：')),
         h('ul', null, ex.more.map(function (m) { return h('li', null, bi(m, true)); }))) : null);
