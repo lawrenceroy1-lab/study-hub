@@ -8883,43 +8883,43 @@
      },
      "points": [
       {
-       "en": "Equator 赤道 0°. Tropic of Cancer 北回归线 23.5°N. Tropic of Capricorn 南回归线 23.5°S.",
-       "zh": "赤道 0°。北回归线 23.5°N。南回归线 23.5°S。"
+       "en": "Equator 赤道 0°. Tropic of Cancer 北回归线 23.5°N (23°N). Tropic of Capricorn 南回归线 23.5°S (23°S).",
+       "zh": "赤道 0°。北回归线 23.5°N (23°N)。南回归线 23.5°S (23°S)。"
       },
       {
-       "en": "Arctic Circle 北极圈 66.5°N. Antarctic Circle 南极圈 66.5°S.",
-       "zh": "北极圈 66.5°N。南极圈 66.5°S。"
+       "en": "Arctic Circle 北极圈 66.5°N (66°N). Antarctic Circle 南极圈 66.5°S (66°S).",
+       "zh": "北极圈 66.5°N (66°N)。南极圈 66.5°S (66°S)。"
       }
      ],
      "visual": {
       "type": "flow",
       "steps": [
        {
-        "en": "Arctic Circle 66.5°N",
-        "zh": "北极圈 66.5°N"
+        "en": "Arctic Circle 66.5°N (66°N)",
+        "zh": "北极圈 66.5°N (66°N)"
        },
        {
-        "en": "Tropic of Cancer 23.5°N",
-        "zh": "北回归线 23.5°N"
+        "en": "Tropic of Cancer 23.5°N (23°N)",
+        "zh": "北回归线 23.5°N (23°N)"
        },
        {
         "en": "Equator 0°",
         "zh": "赤道 0°"
        },
        {
-        "en": "Tropic of Capricorn 23.5°S",
-        "zh": "南回归线 23.5°S"
+        "en": "Tropic of Capricorn 23.5°S (23°S)",
+        "zh": "南回归线 23.5°S (23°S)"
        },
        {
-        "en": "Antarctic Circle 66.5°S",
-        "zh": "南极圈 66.5°S"
+        "en": "Antarctic Circle 66.5°S (66°S)",
+        "zh": "南极圈 66.5°S (66°S)"
        }
       ]
      },
      "quick": {
       "q": "The equator is at...",
       "options": [
-       "23.5°",
+       "23.5° (23°)",
        "0°"
       ],
       "answer": 1,
@@ -8928,9 +8928,9 @@
        "zh": "赤道是纬度的起点，所以是 0°。其他纬度都是从它往北或往南量的。"
       },
       "wrong": {
-       "23.5°": {
-        "en": "23.5° is where the two TROPICS are (Cancer in the north, Capricorn in the south).",
-        "zh": "23.5° 是两条回归线的位置（北回归线和南回归线）。"
+       "23.5° (23°)": {
+        "en": "23.5° (23°) is where the two TROPICS are (Cancer in the north, Capricorn in the south).",
+        "zh": "23.5° (23°) 是两条回归线的位置（北回归线和南回归线）。"
        }
       },
       "qzh": "赤道在……"
@@ -8948,8 +8948,8 @@
      },
      "example": {
       "explain": {
-       "en": "Find the equator: it is the belt around Earth's middle, at 0°. Go up to 23.5°N: the Tropic of Cancer. Keep going to 66.5°N: the Arctic Circle.",
-       "zh": "赤道在地球中间 0°，往上 23.5°N 是北回归线，再往上 66.5°N 是北极圈。"
+       "en": "Find the equator: it is the belt around Earth's middle, at 0°. Go up to 23.5°N (23°N): the Tropic of Cancer. Keep going to 66.5°N (66°N): the Arctic Circle.",
+       "zh": "赤道在地球中间 0°，往上 23.5°N (23°N) 是北回归线，再往上 66.5°N (66°N) 是北极圈。"
       },
       "more": [
        {
@@ -8957,11 +8957,11 @@
         "zh": "赤道 0°"
        },
        {
-        "en": "Tropic of Capricorn 23.5°S",
+        "en": "Tropic of Capricorn 23.5°S (23°S)",
         "zh": "南回归线"
        },
        {
-        "en": "Antarctic Circle 66.5°S",
+        "en": "Antarctic Circle 66.5°S (66°S)",
         "zh": "南极圈"
        }
       ]
@@ -9015,13 +9015,13 @@
       ],
       "answer": 0,
       "why": {
-       "en": "The tropics (23.5° N and 23.5° S) are where the Sun can shine straight down. The zone between them gets the most direct sunlight, so it is tropical: hot all year.",
-       "zh": "回归线（23.5° N 和 23.5° S）是太阳能直射的地方。两条线之间阳光最直，所以是热带：全年炎热。"
+       "en": "The tropics (23.5° N (23° N) and 23.5° S (23° S)) are where the Sun can shine straight down. The zone between them gets the most direct sunlight, so it is tropical: hot all year.",
+       "zh": "回归线（23.5° N (23° N) 和 23.5° S (23° S)）是太阳能直射的地方。两条线之间阳光最直，所以是热带：全年炎热。"
       },
       "wrong": {
        "polar": {
-        "en": "Polar zones are near the POLES, beyond 66.5°, the farthest from the tropics.",
-        "zh": "极地在两极附近，超过 66.5°，离回归线最远。"
+        "en": "Polar zones are near the POLES, beyond 66.5° (66°), the farthest from the tropics.",
+        "zh": "极地在两极附近，超过 66.5° (66°)，离回归线最远。"
        }
       },
       "qzh": "两条回归线之间的地带是……",
@@ -11772,36 +11772,36 @@
        "zh": "本初子午线：0° 经线，把地球分成东半球和西半球。"
       },
       {
-       "en": "Tropic of Cancer: 23.5° N. Tropic of Capricorn: 23.5° S.",
-       "zh": "北回归线：北纬 23.5°。南回归线：南纬 23.5°。"
+       "en": "Tropic of Cancer: 23.5° N (23° N). Tropic of Capricorn: 23.5° S (23° S).",
+       "zh": "北回归线：北纬 23.5° (23°)。南回归线：南纬 23.5° (23°)。"
       },
       {
-       "en": "Arctic Circle: 66.5° N. Antarctic Circle: 66.5° S.",
-       "zh": "北极圈：北纬 66.5°。南极圈：南纬 66.5°。"
+       "en": "Arctic Circle: 66.5° N (66° N). Antarctic Circle: 66.5° S (66° S).",
+       "zh": "北极圈：北纬 66.5° (66°)。南极圈：南纬 66.5° (66°)。"
       }
      ],
      "visual": {
       "type": "flow",
       "steps": [
        {
-        "en": "Arctic Circle 66.5° N",
-        "zh": "北极圈 66.5° N"
+        "en": "Arctic Circle 66.5° N (66° N)",
+        "zh": "北极圈 66.5° N (66° N)"
        },
        {
-        "en": "Tropic of Cancer 23.5° N",
-        "zh": "北回归线 23.5° N"
+        "en": "Tropic of Cancer 23.5° N (23° N)",
+        "zh": "北回归线 23.5° N (23° N)"
        },
        {
         "en": "Equator 0°",
         "zh": "赤道 0°"
        },
        {
-        "en": "Tropic of Capricorn 23.5° S",
-        "zh": "南回归线 23.5° S"
+        "en": "Tropic of Capricorn 23.5° S (23° S)",
+        "zh": "南回归线 23.5° S (23° S)"
        },
        {
-        "en": "Antarctic Circle 66.5° S",
-        "zh": "南极圈 66.5° S"
+        "en": "Antarctic Circle 66.5° S (66° S)",
+        "zh": "南极圈 66.5° S (66° S)"
        }
       ]
      },
@@ -11812,18 +11812,18 @@
      "quick": {
       "q": "The Tropic of Capricorn is at...",
       "options": [
-       "23.5° S",
-       "23.5° N"
+       "23.5° S (23° S)",
+       "23.5° N (23° N)"
       ],
       "answer": 0,
       "why": {
-       "en": "The two tropics are 23.5° from the equator. Capricorn is the SOUTHERN one, so 23.5° S. (Cancer is 23.5° N.)",
-       "zh": "两条回归线离赤道 23.5°。Capricorn（南回归线）在南边，所以是 23.5° S。（Cancer 是 23.5° N。）"
+       "en": "The two tropics are 23.5° (23°) from the equator. Capricorn is the SOUTHERN one, so 23.5° S (23° S). (Cancer is 23.5° N (23° N).)",
+       "zh": "两条回归线离赤道 23.5° (23°)。Capricorn（南回归线）在南边，所以是 23.5° S (23° S)。（Cancer 是 23.5° N (23° N)。）"
       },
       "wrong": {
-       "23.5° N": {
-        "en": "23.5° N is the Tropic of CANCER, in the north.",
-        "zh": "23.5° N 是北回归线（Cancer），在北边。"
+       "23.5° N (23° N)": {
+        "en": "23.5° N (23° N) is the Tropic of CANCER, in the north.",
+        "zh": "23.5° N (23° N) 是北回归线（Cancer），在北边。"
        }
       },
       "qzh": "南回归线在……"
@@ -12043,10 +12043,10 @@
       "labels": [
        "equator 0°",
        "Prime Meridian 0°",
-       "Tropic of Cancer 23.5° N",
-       "Tropic of Capricorn 23.5° S",
-       "Arctic Circle 66.5° N",
-       "Antarctic Circle 66.5° S",
+       "Tropic of Cancer 23.5° N (23° N)",
+       "Tropic of Capricorn 23.5° S (23° S)",
+       "Arctic Circle 66.5° N (66° N)",
+       "Antarctic Circle 66.5° S (66° S)",
        "Chiang Mai 19° N, 99° E"
       ],
       "sample": "samples/issie-w15.svg",

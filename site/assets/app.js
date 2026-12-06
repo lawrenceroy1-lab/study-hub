@@ -568,6 +568,47 @@
     });
     return box;
   }
+  /* Review quiz scores (6 Dec 2026): student.json "reviewGoal" {until, by, pass, en, zh}. Shows every School Review
+     quiz with tries, best and last score (this device + the score sheet), highlighted until the exams end. */
+  function reviewScoreCard(all, today) {
+    var g = S.student.reviewGoal, papers = S.student.reviewPapers || [];
+    if (!g || !papers.length || today > g.until) return null;
+    var pass = g.pass || 80, weeks = {};
+    all.forEach(function (x) { weeks[x.w.week] = x.w; });
+    var box = h('section', { class: 'card review-goal' });
+    function paint() {
+      var done = 0, rows = papers.map(function (p) {
+        var w = weeks[p.week], a = w && (w.activities || []).filter(function (q) { return q.id === p.id; })[0];
+        if (!a) return null;
+        var en = typeof a.title === 'string' ? a.title : (a.title || {}).en, tries = [], seen = {};
+        var log = []; try { log = JSON.parse(localStorage.getItem('tut_' + STUDENT_ID + '_results') || '[]') || []; } catch (e) {}
+        log.forEach(function (r) { if (r.week === p.week && r.activity === en) { seen[r.id] = 1; tries.push({ when: r.time, right: r.score, total: r.total }); } });
+        (REMOTE.cls[p.week + '|' + en] || []).forEach(function (t) { if (!t.id || !seen[t.id]) tries.push(t); });
+        tries.sort(function (u, v) { return String(u.when) < String(v.when) ? -1 : 1; });
+        var pct = function (t) { return t.total ? Math.round(100 * t.right / t.total) : 0; };
+        var best = tries.reduce(function (m, t) { return Math.max(m, pct(t)); }, -1), last = tries[tries.length - 1];
+        var ok = best >= pass; if (ok) done++;
+        var st = ok ? '✅' : tries.length ? '🔁' : '⭕';
+        return h('a', { class: 'rg-row' + (ok ? ' ok' : tries.length ? ' try' : ' none'), href: '#/w/' + p.week + '/' + p.id },
+          h('span', { class: 'rg-st' }, st),
+          h('span', { class: 'rg-name' }, (p.icon || '📋') + ' ', E(p.en, p.zh)),
+          h('span', { class: 'rg-score' }, tries.length
+            ? L('Best ' + best + '% · last time ' + last.right + ' out of ' + last.total + ' · ' + tries.length + (tries.length === 1 ? ' try' : ' tries'),
+                '最好 ' + best + '% · 最近一次 ' + last.total + ' 题对 ' + last.right + ' 题 · ' + tries.length + ' 次')
+            : L('Not started', '还没开始')));
+      }).filter(Boolean);
+      clear(box);
+      add(box, h('h2', null, '⭐ ' + L('Review quiz scores: VERY IMPORTANT', '复习小测成绩：非常重要')),
+        h('p', { class: 'rg-goal' }, E(g.en, g.zh)),
+        h('div', { class: 'rg-bar' }, h('div', { class: 'rg-fill', style: 'width:' + Math.round(100 * done / rows.length) + '%' })),
+        h('p', { class: 'small' }, h('b', null, L(done + ' of ' + rows.length + ' done', '已完成 ' + done + ' / ' + rows.length)),
+          ' · ' + L('Done = best score ' + pass + '% or more. 🔁 = try again. ⭕ = not started.', '完成 = 最好成绩 ' + pass + '% 或以上。🔁 = 再做一次。⭕ = 还没开始。')),
+        h('div', { class: 'rg-list' }, rows));
+    }
+    paint();
+    loadRemote(true).then(function () { if (box.isConnected) paint(); });
+    return box;
+  }
   function wordsToday(all, today) {
     var seen = {}, wks = [];
     all.forEach(function (x) { if (!seen[x.w.week]) { seen[x.w.week] = 1; wks.push(x.w); } });
@@ -864,7 +905,7 @@
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
-      var out = [h('h2', { class: 'sec' }, E('Today', '今天'))];
+      var out = [reviewScoreCard(all, today), h('h2', { class: 'sec' }, E('Today', '今天'))];
       if (now) out.push(dayPlan(now));
       else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
       if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next));

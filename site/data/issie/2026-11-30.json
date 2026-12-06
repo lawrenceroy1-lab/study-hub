@@ -2026,16 +2026,16 @@
     },
     {
      "front": "Tropic of Cancer / Capricorn",
-     "back": "23.5° N / 23.5° S.",
+     "back": "23.5° N (23° N) / 23.5° S (23° S).",
      "zh": "北回归线 / 南回归线",
-     "zhBack": "23.5° N / 23.5° S。",
+     "zhBack": "23.5° N (23° N) / 23.5° S (23° S)。",
      "img": "issie/w9-lines.svg"
     },
     {
      "front": "Arctic / Antarctic Circle",
-     "back": "66.5° N / 66.5° S.",
+     "back": "66.5° N (66° N) / 66.5° S (66° S).",
      "zh": "北极圈 / 南极圈",
-     "zhBack": "66.5° N / 66.5° S。",
+     "zhBack": "66.5° N (66° N) / 66.5° S (66° S)。",
      "img": "issie/w9-lines.svg"
     },
     {
@@ -2501,7 +2501,7 @@
      "options": [
       "0° latitude",
       "0° longitude",
-      "23.5° N",
+      "23.5° N (23° N)",
       "90° N"
      ],
      "answer": 0,
@@ -2514,9 +2514,9 @@
        "en": "0° longitude is the PRIME MERIDIAN, the line from pole to pole through Greenwich.",
        "zh": "0° 经度是本初子午线，从北极到南极经过格林尼治的线。"
       },
-      "23.5° N": {
-       "en": "23.5° N is the Tropic of Cancer, north of the equator.",
-       "zh": "23.5° N 是北回归线，在赤道北边。"
+      "23.5° N (23° N)": {
+       "en": "23.5° N (23° N) is the Tropic of Cancer, north of the equator.",
+       "zh": "23.5° N (23° N) 是北回归线，在赤道北边。"
       },
       "90° N": {
        "en": "90° N is the North Pole, as far north as you can go.",
@@ -2535,7 +2535,7 @@
       "0° latitude",
       "180° longitude",
       "0° longitude",
-      "23.5° S"
+      "23.5° S (23° S)"
      ],
      "answer": 2,
      "why": {
@@ -2551,9 +2551,9 @@
        "en": "180° is on the opposite side of Earth from the Prime Meridian.",
        "zh": "180° 在地球上和本初子午线相对的另一边。"
       },
-      "23.5° S": {
-       "en": "23.5° S is the Tropic of Capricorn, a latitude line.",
-       "zh": "23.5° S 是南回归线，是纬线。"
+      "23.5° S (23° S)": {
+       "en": "23.5° S (23° S) is the Tropic of Capricorn, a latitude line.",
+       "zh": "23.5° S (23° S) 是南回归线，是纬线。"
       }
      },
      "qzh": "本初子午线在……",
@@ -2566,24 +2566,24 @@
     {
      "q": "The Tropic of Cancer is at...",
      "options": [
-      "23.5° S",
-      "23.5° N",
-      "66.5° N",
+      "23.5° S (23° S)",
+      "23.5° N (23° N)",
+      "66.5° N (66° N)",
       "0°"
      ],
      "answer": 1,
      "why": {
-      "en": "The two tropics are 23.5° from the equator. Cancer is the NORTHERN one (C for Cancer is on top, like the letter C sits higher in the alphabet), so 23.5° N. Capricorn is 23.5° S.",
-      "zh": "两条回归线都离赤道 23.5°。北回归线（Cancer）在北边，所以是 23.5° N。南回归线（Capricorn）是 23.5° S。"
+      "en": "The two tropics are 23.5° (23°) from the equator. Cancer is the NORTHERN one (C for Cancer is on top, like the letter C sits higher in the alphabet), so 23.5° N (23° N). Capricorn is 23.5° S (23° S).",
+      "zh": "两条回归线都离赤道 23.5° (23°)。北回归线（Cancer）在北边，所以是 23.5° N (23° N)。南回归线（Capricorn）是 23.5° S (23° S)。"
      },
      "wrong": {
-      "23.5° S": {
-       "en": "23.5° S is the Tropic of CAPRICORN, in the south.",
-       "zh": "23.5° S 是南回归线（Capricorn），在南边。"
+      "23.5° S (23° S)": {
+       "en": "23.5° S (23° S) is the Tropic of CAPRICORN, in the south.",
+       "zh": "23.5° S (23° S) 是南回归线（Capricorn），在南边。"
       },
-      "66.5° N": {
-       "en": "66.5° N is the ARCTIC Circle, much further north.",
-       "zh": "66.5° N 是北极圈，更北得多。"
+      "66.5° N (66° N)": {
+       "en": "66.5° N (66° N) is the ARCTIC Circle, much further north.",
+       "zh": "66.5° N (66° N) 是北极圈，更北得多。"
       },
       "0°": {
        "en": "0° is the equator.",
@@ -2595,24 +2595,24 @@
     {
      "q": "The Antarctic Circle is at...",
      "options": [
-      "66.5° S",
-      "66.5° N",
-      "23.5° S",
+      "66.5° S (66° S)",
+      "66.5° N (66° N)",
+      "23.5° S (23° S)",
       "90° S"
      ],
      "answer": 0,
      "why": {
-      "en": "The polar circles are 66.5° from the equator. \"Antarctic\" is the SOUTH (Antarctica is the southern continent), so 66.5° S.",
-      "zh": "极圈离赤道 66.5°。Antarctic 是南边（南极洲在南边），所以是 66.5° S。"
+      "en": "The polar circles are 66.5° (66°) from the equator. \"Antarctic\" is the SOUTH (Antarctica is the southern continent), so 66.5° S (66° S).",
+      "zh": "极圈离赤道 66.5° (66°)。Antarctic 是南边（南极洲在南边），所以是 66.5° S (66° S)。"
      },
      "wrong": {
-      "66.5° N": {
-       "en": "66.5° N is the ARCTIC Circle, in the north.",
-       "zh": "66.5° N 是北极圈，在北边。"
+      "66.5° N (66° N)": {
+       "en": "66.5° N (66° N) is the ARCTIC Circle, in the north.",
+       "zh": "66.5° N (66° N) 是北极圈，在北边。"
       },
-      "23.5° S": {
-       "en": "23.5° S is the Tropic of Capricorn, much closer to the equator.",
-       "zh": "23.5° S 是南回归线，离赤道近得多。"
+      "23.5° S (23° S)": {
+       "en": "23.5° S (23° S) is the Tropic of Capricorn, much closer to the equator.",
+       "zh": "23.5° S (23° S) 是南回归线，离赤道近得多。"
       },
       "90° S": {
        "en": "90° S is the South Pole itself, not the circle around it.",
@@ -3322,24 +3322,24 @@
     {
      "q": "The Arctic Circle is at...",
      "options": [
-      "23.5° N",
-      "66.5° N",
-      "66.5° S",
+      "23.5° N (23° N)",
+      "66.5° N (66° N)",
+      "66.5° S (66° S)",
       "0°"
      ],
      "answer": 1,
      "why": {
-      "en": "The polar circles are at 66.5°. \"Arctic\" is the NORTH (the Arctic Ocean is at the top of the world), so 66.5° N.",
-      "zh": "极圈在 66.5°。Arctic 是北边（北冰洋在地球顶部），所以是 66.5° N。"
+      "en": "The polar circles are at 66.5° (66°). \"Arctic\" is the NORTH (the Arctic Ocean is at the top of the world), so 66.5° N (66° N).",
+      "zh": "极圈在 66.5° (66°)。Arctic 是北边（北冰洋在地球顶部），所以是 66.5° N (66° N)。"
      },
      "wrong": {
-      "23.5° N": {
-       "en": "23.5° N is the Tropic of Cancer, much closer to the equator.",
-       "zh": "23.5° N 是北回归线，离赤道近得多。"
+      "23.5° N (23° N)": {
+       "en": "23.5° N (23° N) is the Tropic of Cancer, much closer to the equator.",
+       "zh": "23.5° N (23° N) 是北回归线，离赤道近得多。"
       },
-      "66.5° S": {
-       "en": "66.5° S is the ANTARCTIC Circle, in the south.",
-       "zh": "66.5° S 是南极圈，在南边。"
+      "66.5° S (66° S)": {
+       "en": "66.5° S (66° S) is the ANTARCTIC Circle, in the south.",
+       "zh": "66.5° S (66° S) 是南极圈，在南边。"
       },
       "0°": {
        "en": "0° is the equator.",
@@ -7616,24 +7616,24 @@
     {
      "q": "The Arctic Circle is at...",
      "options": [
-      "23.5° N",
-      "66.5° N",
-      "66.5° S",
+      "23.5° N (23° N)",
+      "66.5° N (66° N)",
+      "66.5° S (66° S)",
       "0°"
      ],
      "answer": 1,
      "why": {
-      "en": "The polar circles are at 66.5°. \"Arctic\" is the NORTH (the Arctic Ocean is at the top of the world), so 66.5° N.",
-      "zh": "极圈在 66.5°。Arctic 是北边（北冰洋在地球顶部），所以是 66.5° N。"
+      "en": "The polar circles are at 66.5° (66°). \"Arctic\" is the NORTH (the Arctic Ocean is at the top of the world), so 66.5° N (66° N).",
+      "zh": "极圈在 66.5° (66°)。Arctic 是北边（北冰洋在地球顶部），所以是 66.5° N (66° N)。"
      },
      "wrong": {
-      "23.5° N": {
-       "en": "23.5° N is the Tropic of Cancer, much closer to the equator.",
-       "zh": "23.5° N 是北回归线，离赤道近得多。"
+      "23.5° N (23° N)": {
+       "en": "23.5° N (23° N) is the Tropic of Cancer, much closer to the equator.",
+       "zh": "23.5° N (23° N) 是北回归线，离赤道近得多。"
       },
-      "66.5° S": {
-       "en": "66.5° S is the ANTARCTIC Circle, in the south.",
-       "zh": "66.5° S 是南极圈，在南边。"
+      "66.5° S (66° S)": {
+       "en": "66.5° S (66° S) is the ANTARCTIC Circle, in the south.",
+       "zh": "66.5° S (66° S) 是南极圈，在南边。"
       },
       "0°": {
        "en": "0° is the equator.",
@@ -9672,24 +9672,24 @@
     {
      "q": "The Arctic Circle is at...",
      "options": [
-      "23.5° N",
-      "66.5° N",
-      "66.5° S",
+      "23.5° N (23° N)",
+      "66.5° N (66° N)",
+      "66.5° S (66° S)",
       "0°"
      ],
      "answer": 1,
      "why": {
-      "en": "The polar circles are at 66.5°. \"Arctic\" is the NORTH (the Arctic Ocean is at the top of the world), so 66.5° N.",
-      "zh": "极圈在 66.5°。Arctic 是北边（北冰洋在地球顶部），所以是 66.5° N。"
+      "en": "The polar circles are at 66.5° (66°). \"Arctic\" is the NORTH (the Arctic Ocean is at the top of the world), so 66.5° N (66° N).",
+      "zh": "极圈在 66.5° (66°)。Arctic 是北边（北冰洋在地球顶部），所以是 66.5° N (66° N)。"
      },
      "wrong": {
-      "23.5° N": {
-       "en": "23.5° N is the Tropic of Cancer, much closer to the equator.",
-       "zh": "23.5° N 是北回归线，离赤道近得多。"
+      "23.5° N (23° N)": {
+       "en": "23.5° N (23° N) is the Tropic of Cancer, much closer to the equator.",
+       "zh": "23.5° N (23° N) 是北回归线，离赤道近得多。"
       },
-      "66.5° S": {
-       "en": "66.5° S is the ANTARCTIC Circle, in the south.",
-       "zh": "66.5° S 是南极圈，在南边。"
+      "66.5° S (66° S)": {
+       "en": "66.5° S (66° S) is the ANTARCTIC Circle, in the south.",
+       "zh": "66.5° S (66° S) 是南极圈，在南边。"
       },
       "0°": {
        "en": "0° is the equator.",
@@ -10866,24 +10866,24 @@
     {
      "q": "The Arctic Circle is at...",
      "options": [
-      "23.5° N",
-      "66.5° N",
-      "66.5° S",
+      "23.5° N (23° N)",
+      "66.5° N (66° N)",
+      "66.5° S (66° S)",
       "0°"
      ],
      "answer": 1,
      "why": {
-      "en": "The polar circles are at 66.5°. \"Arctic\" is the NORTH (the Arctic Ocean is at the top of the world), so 66.5° N.",
-      "zh": "极圈在 66.5°。Arctic 是北边（北冰洋在地球顶部），所以是 66.5° N。"
+      "en": "The polar circles are at 66.5° (66°). \"Arctic\" is the NORTH (the Arctic Ocean is at the top of the world), so 66.5° N (66° N).",
+      "zh": "极圈在 66.5° (66°)。Arctic 是北边（北冰洋在地球顶部），所以是 66.5° N (66° N)。"
      },
      "wrong": {
-      "23.5° N": {
-       "en": "23.5° N is the Tropic of Cancer, much closer to the equator.",
-       "zh": "23.5° N 是北回归线，离赤道近得多。"
+      "23.5° N (23° N)": {
+       "en": "23.5° N (23° N) is the Tropic of Cancer, much closer to the equator.",
+       "zh": "23.5° N (23° N) 是北回归线，离赤道近得多。"
       },
-      "66.5° S": {
-       "en": "66.5° S is the ANTARCTIC Circle, in the south.",
-       "zh": "66.5° S 是南极圈，在南边。"
+      "66.5° S (66° S)": {
+       "en": "66.5° S (66° S) is the ANTARCTIC Circle, in the south.",
+       "zh": "66.5° S (66° S) 是南极圈，在南边。"
       },
       "0°": {
        "en": "0° is the equator.",
@@ -11354,13 +11354,13 @@
      "options": [
       "0° latitude",
       "0° longitude",
-      "23.5° N",
+      "23.5° N (23° N)",
       "90° N"
      ],
      "ozh": {
       "0° latitude": "纬度 0°",
       "0° longitude": "经度 0°",
-      "23.5° N": "北纬 23.5°",
+      "23.5° N (23° N)": "北纬 23.5° (23°)",
       "90° N": "北纬 90°"
      },
      "answer": 0,
@@ -11373,9 +11373,9 @@
        "en": "0° longitude is the Prime Meridian, which runs from pole to pole.",
        "zh": "经度 0° 是本初子午线，从北极到南极。"
       },
-      "23.5° N": {
-       "en": "23.5° N is the Tropic of Cancer.",
-       "zh": "北纬 23.5° 是北回归线。"
+      "23.5° N (23° N)": {
+       "en": "23.5° N (23° N) is the Tropic of Cancer.",
+       "zh": "北纬 23.5° (23°) 是北回归线。"
       },
       "90° N": {
        "en": "90° N is the North Pole.",
@@ -11390,14 +11390,14 @@
      "options": [
       "0° longitude",
       "0° latitude",
-      "66.5° N",
-      "23.5° S"
+      "66.5° N (66° N)",
+      "23.5° S (23° S)"
      ],
      "ozh": {
       "0° longitude": "经度 0°",
       "0° latitude": "纬度 0°",
-      "66.5° N": "北纬 66.5°",
-      "23.5° S": "南纬 23.5°"
+      "66.5° N (66° N)": "北纬 66.5° (66°)",
+      "23.5° S (23° S)": "南纬 23.5° (23°)"
      },
      "answer": 0,
      "why": {
@@ -11409,13 +11409,13 @@
        "en": "0° latitude is the equator, which goes around the middle.",
        "zh": "纬度 0° 是赤道，绕地球中间。"
       },
-      "66.5° N": {
-       "en": "66.5° N is the Arctic Circle.",
-       "zh": "北纬 66.5° 是北极圈。"
+      "66.5° N (66° N)": {
+       "en": "66.5° N (66° N) is the Arctic Circle.",
+       "zh": "北纬 66.5° (66°) 是北极圈。"
       },
-      "23.5° S": {
-       "en": "23.5° S is the Tropic of Capricorn.",
-       "zh": "南纬 23.5° 是南回归线。"
+      "23.5° S (23° S)": {
+       "en": "23.5° S (23° S) is the Tropic of Capricorn.",
+       "zh": "南纬 23.5° (23°) 是南回归线。"
       }
      }
     },
@@ -11423,30 +11423,30 @@
      "q": "The Tropic of Cancer is at...",
      "qzh": "北回归线在……",
      "options": [
-      "23.5° N",
-      "23.5° S",
-      "66.5° N",
+      "23.5° N (23° N)",
+      "23.5° S (23° S)",
+      "66.5° N (66° N)",
       "0°"
      ],
      "ozh": {
-      "23.5° N": "北纬 23.5°",
-      "23.5° S": "南纬 23.5°",
-      "66.5° N": "北纬 66.5°",
+      "23.5° N (23° N)": "北纬 23.5° (23°)",
+      "23.5° S (23° S)": "南纬 23.5° (23°)",
+      "66.5° N (66° N)": "北纬 66.5° (66°)",
       "0°": "0°"
      },
      "answer": 0,
      "why": {
-      "en": "Cancer is the NORTH tropic: 23.5° N. Capricorn is the south one: 23.5° S.",
-      "zh": "北回归线在北边：北纬 23.5°。南回归线在南纬 23.5°。"
+      "en": "Cancer is the NORTH tropic: 23.5° N (23° N). Capricorn is the south one: 23.5° S (23° S).",
+      "zh": "北回归线在北边：北纬 23.5° (23°)。南回归线在南纬 23.5° (23°)。"
      },
      "wrong": {
-      "23.5° S": {
-       "en": "23.5° S is the Tropic of Capricorn, the southern one.",
-       "zh": "南纬 23.5° 是南回归线。"
+      "23.5° S (23° S)": {
+       "en": "23.5° S (23° S) is the Tropic of Capricorn, the southern one.",
+       "zh": "南纬 23.5° (23°) 是南回归线。"
       },
-      "66.5° N": {
-       "en": "66.5° N is the Arctic Circle.",
-       "zh": "北纬 66.5° 是北极圈。"
+      "66.5° N (66° N)": {
+       "en": "66.5° N (66° N) is the Arctic Circle.",
+       "zh": "北纬 66.5° (66°) 是北极圈。"
       },
       "0°": {
        "en": "0° is the equator.",
@@ -13168,12 +13168,12 @@
        "zh": "本初子午线是经度 0°，不是纬度。"
       },
       "the Tropic of Cancer": {
-       "en": "The Tropic of Cancer is about 23° N.",
-       "zh": "北回归线大约在北纬 23°。"
+       "en": "The Tropic of Cancer is about 23.5° N (23° N).",
+       "zh": "北回归线大约在北纬 23.5° (23°)。"
       },
       "the Arctic Circle": {
-       "en": "The Arctic Circle is about 66° N.",
-       "zh": "北极圈大约在北纬 66°。"
+       "en": "The Arctic Circle is about 66.5° N (66° N).",
+       "zh": "北极圈大约在北纬 66.5° (66°)。"
       }
      },
      "img": "issie/w15-latitude.svg"
@@ -13312,8 +13312,8 @@
        "zh": "赤道是纬度 0°。"
       },
       "the Tropic of Capricorn": {
-       "en": "The Tropic of Capricorn is about 23° S latitude.",
-       "zh": "南回归线大约在南纬 23°。"
+       "en": "The Tropic of Capricorn is about 23.5° S (23° S) latitude.",
+       "zh": "南回归线大约在南纬 23.5° (23°)。"
       },
       "the International Date Line": {
        "en": "The Date Line is near 180° longitude, on the other side of Earth.",
@@ -13683,8 +13683,8 @@
      "img": "issie/w15-grid.svg"
     },
     {
-     "q": "What is the special line of latitude at about 23° north?",
-     "qzh": "大约北纬 23° 的特殊纬线叫什么？",
+     "q": "What is the special line of latitude at about 23.5° (23°) north?",
+     "qzh": "大约北纬 23.5° (23°) 的特殊纬线叫什么？",
      "options": [
       "the equator",
       "the Tropic of Cancer",
@@ -13699,17 +13699,17 @@
       "the Arctic Circle": "北极圈"
      },
      "why": {
-      "en": "About 23° N is the Tropic of Cancer. About 23° S is the Tropic of Capricorn. The hot tropical climates are between them.",
-      "zh": "大约北纬 23° 是北回归线，大约南纬 23° 是南回归线。炎热的热带气候在它们之间。"
+      "en": "About 23.5° N (23° N) is the Tropic of Cancer. About 23.5° S (23° S) is the Tropic of Capricorn. The hot tropical climates are between them.",
+      "zh": "大约北纬 23.5° (23°) 是北回归线，大约南纬 23.5° (23°) 是南回归线。炎热的热带气候在它们之间。"
      },
      "wrong": {
       "the Tropic of Capricorn": {
-       "en": "Capricorn is the SOUTH one, at about 23° S.",
-       "zh": "南回归线在南边，大约南纬 23°。"
+       "en": "Capricorn is the SOUTH one, at about 23.5° S (23° S).",
+       "zh": "南回归线在南边，大约南纬 23.5° (23°)。"
       },
       "the Arctic Circle": {
-       "en": "The Arctic Circle is about 66° N.",
-       "zh": "北极圈大约在北纬 66°。"
+       "en": "The Arctic Circle is about 66.5° N (66° N).",
+       "zh": "北极圈大约在北纬 66.5° (66°)。"
       },
       "the equator": {
        "en": "The equator is 0°.",
@@ -13735,17 +13735,17 @@
       "They have nothing to do with climate.": "它们和气候没关系。"
      },
      "why": {
-      "en": "The Sun shines most directly between 23° N and 23° S, so the tropics between these lines are hot all year.",
-      "zh": "太阳在北纬 23° 和南纬 23° 之间照射最直接，所以这两条线之间的热带全年炎热。"
+      "en": "The Sun shines most directly between 23.5° N (23° N) and 23.5° S (23° S), so the tropics between these lines are hot all year.",
+      "zh": "太阳在北纬 23.5° (23°) 和南纬 23.5° (23°) 之间照射最直接，所以这两条线之间的热带全年炎热。"
      },
      "wrong": {
       "Hot climates are only north of the Tropic of Cancer.": {
-       "en": "North of 23° N the Sun is lower in the sky, so it gets cooler.",
-       "zh": "北纬 23° 以北，太阳更斜，所以更冷。"
+       "en": "North of 23.5° N (23° N) the Sun is lower in the sky, so it gets cooler.",
+       "zh": "北纬 23.5° (23°) 以北，太阳更斜，所以更冷。"
       },
       "Hot climates are only south of the Tropic of Capricorn.": {
-       "en": "South of 23° S it also gets cooler towards the pole.",
-       "zh": "南纬 23° 以南越往南极越冷。"
+       "en": "South of 23.5° S (23° S) it also gets cooler towards the pole.",
+       "zh": "南纬 23.5° (23°) 以南越往南极越冷。"
       },
       "They have nothing to do with climate.": {
        "en": "They mark the edges of the hot tropical zone.",
@@ -19040,8 +19040,8 @@
      }
     },
     {
-     "q": "Unscramble the word. Clue: Famous symbol and attraction in Singapore.",
-     "qzh": "重新排列字母。提示：新加坡的著名标志和景点。",
+     "q": "Unscramble: NOLIERM. Clue: Famous symbol and attraction in Singapore.",
+     "qzh": "重新排列：NOLIERM。提示：新加坡的著名标志和景点。",
      "options": [
       "MERLION",
       "MERLINO",
@@ -21104,23 +21104,23 @@
      "q": "The Tropic of Cancer is at about...",
      "qzh": "北回归线大约在……",
      "options": [
-      "23° N",
-      "66° N",
-      "23° S"
+      "23.5° N (23° N)",
+      "66.5° N (66° N)",
+      "23.5° S (23° S)"
      ],
      "answer": 0,
      "why": {
-      "en": "Your study guide: Tropic of Cancer 23° N (more exactly 23.5° N).",
-      "zh": "学习指南：北回归线 23° N（更准确是 23.5° N）。"
+      "en": "Your study guide: Tropic of Cancer 23.5° N (23° N).",
+      "zh": "学习指南：北回归线 23.5° N（23° N）。"
      },
      "wrong": {
-      "66° N": {
-       "en": "66° N: that is the Arctic Circle.",
-       "zh": "66° N：那是北极圈。"
+      "66.5° N (66° N)": {
+       "en": "66.5° N (66° N): that is the Arctic Circle.",
+       "zh": "66.5° N (66° N)：那是北极圈。"
       },
-      "23° S": {
-       "en": "23° S: that is the Tropic of Capricorn.",
-       "zh": "23° S：那是南回归线。"
+      "23.5° S (23° S)": {
+       "en": "23.5° S (23° S): that is the Tropic of Capricorn.",
+       "zh": "23.5° S (23° S)：那是南回归线。"
       }
      }
     },
@@ -21128,23 +21128,23 @@
      "q": "The Arctic Circle is at about...",
      "qzh": "北极圈大约在……",
      "options": [
-      "66° N",
-      "23° N",
-      "66° S"
+      "66.5° N (66° N)",
+      "23.5° N (23° N)",
+      "66.5° S (66° S)"
      ],
      "answer": 0,
      "why": {
-      "en": "Your study guide: Arctic Circle 66° N (more exactly 66.5° N).",
-      "zh": "学习指南：北极圈 66° N（更准确是 66.5° N）。"
+      "en": "Your study guide: Arctic Circle 66.5° N (66° N).",
+      "zh": "学习指南：北极圈 66.5° N（66° N）。"
      },
      "wrong": {
-      "23° N": {
-       "en": "23° N: that is the Tropic of Cancer.",
-       "zh": "23° N：那是北回归线。"
+      "23.5° N (23° N)": {
+       "en": "23.5° N (23° N): that is the Tropic of Cancer.",
+       "zh": "23.5° N (23° N)：那是北回归线。"
       },
-      "66° S": {
-       "en": "66° S: that is the Antarctic Circle.",
-       "zh": "66° S：那是南极圈。"
+      "66.5° S (66° S)": {
+       "en": "66.5° S (66° S): that is the Antarctic Circle.",
+       "zh": "66.5° S (66° S)：那是南极圈。"
       }
      }
     },
@@ -22493,8 +22493,8 @@
     "zh": "学校复习卷：数学"
    },
    "subtitle": {
-    "en": "15 questions each time, picked from 72. No timer.",
-    "zh": "每次 15 题，从 72 题里抽。不计时。"
+    "en": "15 questions each time, picked from 74. No timer.",
+    "zh": "每次 15 题，从 74 题里抽。不计时。"
    },
    "intro": {
     "en": "The questions from your maths midterm reviewer, Parts 2 to 10. Remember: only like terms join!",
@@ -24276,6 +24276,64 @@
       "a curve": {
        "en": "Linear equations make a straight line.",
        "zh": "线性方程是一条直线。"
+      }
+     }
+    },
+    {
+     "q": "A student earns 8 points for every correct answer and loses 3 points one time as a penalty. The student answers 10 questions correctly. How many points does the student have after the penalty?",
+     "qzh": "每答对一题得 8 分，并且被罚一次 3 分。这个学生答对了 10 题。罚分后有多少分？",
+     "options": [
+      "77 points",
+      "50 points",
+      "80 points",
+      "83 points"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Step 1: points for correct answers = 8 × 10 = 80. Step 2: take away the penalty: 80 − 3 = 77. Expression: 8 × 10 − 3 = 77 points.",
+      "zh": "第 1 步：答对得分 = 8 × 10 = 80。第 2 步：减去罚分：80 − 3 = 77。算式：8 × 10 − 3 = 77 分。"
+     },
+     "wrong": {
+      "50 points": {
+       "en": "50 comes from (8 − 3) × 10. The penalty is taken away only once, after you multiply: 8 × 10 − 3.",
+       "zh": "50 是 (8 − 3) × 10 算出来的。罚分只扣一次，先乘再减：8 × 10 − 3。"
+      },
+      "80 points": {
+       "en": "80 is before the penalty. You still need to take away 3.",
+       "zh": "80 是罚分之前的分数，还要减 3。"
+      },
+      "83 points": {
+       "en": "A penalty takes points AWAY, so subtract 3, do not add it.",
+       "zh": "罚分是扣分，要减 3，不是加 3。"
+      }
+     }
+    },
+    {
+     "q": "A teacher has 32 worksheets. She gives 4 worksheets to each student, and no worksheets are left. Which equation finds the number of students, s?",
+     "qzh": "老师有 32 张练习纸，每个学生发 4 张，正好发完。哪个方程能求出学生人数 s？",
+     "options": [
+      "4s = 32, so s = 8",
+      "32 + 4 = s, so s = 36",
+      "32 − 4 = s, so s = 28",
+      "32 × 4 = s, so s = 128"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Each student gets 4, so s students get 4s worksheets. 4s = 32. Divide both sides by 4: s = 32 ÷ 4 = 8 students. Check: 4 × 8 = 32 ✓.",
+      "zh": "每人 4 张，s 个学生共 4s 张。4s = 32，两边除以 4：s = 32 ÷ 4 = 8 个学生。检查：4 × 8 = 32 ✓。"
+     },
+     "wrong": {
+      "32 + 4 = s, so s = 36": {
+       "en": "Sharing equally into groups of 4 is division, not adding.",
+       "zh": "平均分成每份 4 张是除法，不是加法。"
+      },
+      "32 − 4 = s, so s = 28": {
+       "en": "Taking away 4 only once is one student. Equal sharing means 32 ÷ 4.",
+       "zh": "只减一次 4 只是发给一个学生。平均分是 32 ÷ 4。"
+      },
+      "32 × 4 = s, so s = 128": {
+       "en": "Multiplying gives more worksheets, not fewer students. Use 4s = 32.",
+       "zh": "相乘会得到更大的数，不是人数。用 4s = 32。"
       }
      }
     }
