@@ -540,11 +540,27 @@
   function schoolToday() {
     if (!S.student.schoolHomework) return null;
     var box = h('div');
+    /* 6 Dec 2026: Finder-style folders (› opens, ⌄ closes): before the due date / due date passed (both open), done (closed). */
     loadSchool().then(function (b) {
-      var g = schoolGroups(b);
-      if (!g.can.length && !g.ask.length) return;
-      add(box, h('a', { class: 'card sch-mini', href: '#/school' }, h('span', null, '🏫 ' + L('School homework', '学校作业') + ': ',
-        h('b', null, g.can.length + ' ' + L('to hand in', '份要交')), g.ask.length ? ' · ⚠️ ' + g.ask.length + ' ' + L('ask your teacher', '份要先问老师') : ''), h('span', { class: 'small' }, L('Open', '打开') + ' ➡️')));
+      var g = schoolGroups(b), today = todayISO();
+      var before = g.can.filter(function (x) { return !x.dueISO || x.dueISO >= today || teacherOk(x.id); });
+      var passed = g.ask.concat(g.can.filter(function (x) { return before.indexOf(x) < 0; }));
+      if (!before.length && !passed.length && !g.done.length) return;
+      function row(x, showDate) {
+        var sd = showDate && x.dueISO ? shortDay(x.dueISO) : null;
+        return h('a', { class: 'fold-row', href: '#/school/' + x.id }, h('span', null, (x.icon || '📄') + ' ' + tx(x.title)),
+          h('span', { class: 'fr-meta' }, sd ? L(sd.en.replace(/^(\w{3})\w*/, '$1').replace(/(\w{3})\w*$/, '$1'), sd.zh) : '', h('span', { class: 'fr-go' }, '›')));
+      }
+      function folder(title, list, open, dates) {
+        var f = h('details', { class: 'fold' }, h('summary', null, h('span', null, title), h('span', { class: 'fold-n' }, String(list.length))), h('div', { class: 'fold-body' }, list.map(function (x) { return row(x, dates); })));
+        f.open = !!open; return f;
+      }
+      var top = h('details', { class: 'card fold-card' }, h('summary', null, h('span', null, '🏫 ' + L('School homework', '学校作业'))),
+        before.length ? folder(L('Before the due date', '还没到截止日期'), before, true, true) : null,
+        passed.length ? folder(L('Due date passed', '已过截止日期'), passed, true) : null,
+        g.done.length ? folder(L('Done', '已完成'), g.done, false) : null);
+      top.open = true;
+      add(box, top);
     }).catch(function () {});
     return box;
   }
@@ -556,13 +572,17 @@
     ts.forEach(function (x) {
       var days = Math.round((isoDate(x.date) - isoDate(today)) / 864e5);
       var when = days === 0 ? L('TODAY', '今天') : days === 1 ? L('tomorrow', '明天') : L('in ' + days + ' days', days + ' 天后');
-      var row = h('div', { class: 'tc-row' }, h('div', { class: 'tc-head' }, h('b', null, dayLabel(x.date)), ' · ', h('span', { class: 'tc-when' }, when)),
-        h('div', null, E(x.en, x.zh)), h('div', { class: 'tc-links' }));
-      var links = row.lastChild;
-      if (x.book) links.appendChild(h('a', { class: 'chip', href: '#/book/' + x.book }, '📖 ' + x.book));
-      (x.links || []).forEach(function (l) {
+      /* 6 Dec 2026: the practice is a folded list of rows (no bubbles); tap the test to open it. */
+      var n = (x.links || []).length + (x.book ? 1 : 0);
+      var links = h('div', { class: 'fold-body' });
+      var row = h('details', { class: 'fold tc-fold' },
+        h('summary', null, h('span', null, h('b', null, E(x.en, x.zh)), h('div', { class: 'small muted' }, dayLabel(x.date) + ' · ', h('span', { class: 'tc-when' }, when))),
+          h('span', { class: 'fold-n' }, L(n + ' practice', n + ' 项练习'))), links);
+      if (x.book) links.appendChild(h('a', { class: 'fold-row', href: '#/book/' + x.book }, h('span', null, '📖 ' + L('Main Book ' + x.book, '主课本 ' + x.book)), h('span', { class: 'fr-go' }, '›')));
+      var slots = (x.links || []).map(function () { return links.appendChild(h('span')); });
+      (x.links || []).forEach(function (l, k) {
         loadWeek(l[0]).then(function (w) { var a = (w.activities || []).filter(function (q) { return q.id === l[1]; })[0];
-          if (a) links.appendChild(h('a', { class: 'chip', href: '#/w/' + l[0] + '/' + l[1] }, (a.icon || '⭐') + ' ' + tx(a.title))); }).catch(function () {});
+          if (a) links.replaceChild(h('a', { class: 'fold-row', href: '#/w/' + l[0] + '/' + l[1] }, h('span', null, (a.icon || '⭐') + ' ' + tx(a.title)), h('span', { class: 'fr-go' }, '›')), slots[k]); }).catch(function () {});
       });
       box.appendChild(row);
     });
@@ -810,7 +830,38 @@
     return h('li', null, h('div', { class: 'step-t' }, E('Tries in class today: every score, latest first at the top. Tap a try to see what was wrong.', '今天课上的每次成绩：最新的在上面。点一次看哪里错了。')), blocks);
   }
   /* The plan for one day: what to read, what to practise, what to hand in. Used on Today and on the day page. */
-  function dayPlan(x, big) {
+  /* Class day (6 Dec 2026): praise for each homework finished since the last class, then the Main Book pages
+     she tapped "No, I did not understand" on (to review with Roy). Shows nothing if there is neither. */
+  function shortDay(iso) {
+    var p = iso.split('-'), dt = new Date(+p[0], +p[1] - 1, +p[2]);
+    return { en: DAYS_EN[dt.getDay()] + ' ' + dt.getDate() + ' ' + MONTHS[dt.getMonth()], zh: (dt.getMonth() + 1) + '月' + dt.getDate() + '日' };
+  }
+  function classPrep(all, x) {
+    var d = x.d, box = h('div', { class: 'class-prep' });
+    var prev = all.filter(function (y) { return y.d.kind !== 'homework' && y.d.date < d.date; }).map(function (y) { return y.d.date; }).sort().pop() || '';
+    function paint() {
+      clear(box);
+      var done = all.filter(function (y) { return y.d.kind === 'homework' && y.d.date > prev && y.d.date < d.date && y.s && y.s.done; });
+      if (done.length) add(box, h('div', { class: 'cp-block cp-done' }, done.map(function (y) {
+        var sd = shortDay(y.d.date);
+        return h('div', { class: 'cp-line' }, h('span', { class: 'cp-ic' }, '🌟'),
+          h('span', null, E('Well done for doing the homework on ' + sd.en + '!', '你完成了' + sd.zh + '的作业，真棒！')),
+          h('span', { class: 'cp-score' }, y.s.right + ' / ' + y.s.total));
+      })));
+      var list = notUnderstood(prev, d.date + '~');
+      if (list.length) add(box, h('div', { class: 'cp-block cp-review' },
+        h('div', { class: 'cp-h' }, E('To review with Roy', '和 Roy 一起复习')),
+        h('div', { class: 'small muted' }, E('You tapped "No, I did not understand" on these pages. Roy will explain them again.', '你在这些页面点了“没听懂”。Roy 老师会再讲一遍。')),
+        list.map(function (r) {
+          var m = /^Understood: (\S+) · (.*)$/.exec(r.act) || [];
+          return h('a', { class: 'fold-row', href: m[1] ? '#/book/' + m[1] : '#/book' }, h('span', null, '📖 ' + (m[1] ? m[1] + '  ' + m[2] : r.act)), h('span', { class: 'fr-go' }, '›'));
+        })));
+    }
+    paint();
+    loadRemote(true).then(function () { if (box.isConnected) paint(); }).catch(function () {});
+    return box;
+  }
+  function dayPlan(x, big, all) {
     var w = x.w, d = x.d, s = x.s, hw = d.kind === 'homework';
     var acts = (d.activities || []).map(function (id) { return actById(w, id); }).filter(Boolean);
     var wwA = acts.filter(function (a) { return a.type === 'wordweek'; })[0];
@@ -860,10 +911,10 @@
         h('div', null, h('div', { class: 'plan-kind' }, hw ? E('Homework', '作业') : E('Class with Roy', '和 Roy 老师上课')),
           h(big ? 'h1' : 'h2', null, dayLabel(d.date)), d.title ? h('p', { class: 'plan-title' }, bi(d.title)) : null),
         statusChip(x)),
-      d.note ? h('div', { class: 'box hint day-note' }, '⏰ ', bi(d.note)) : null,   /* 6 Dec 2026: one-off note, e.g. a changed class time */
+      d.note ? h('div', { class: 'box hint day-note' }, bi(d.note)) : null,   /* study notes only: never class times or Roy's own plans */
       hw ? h('div', { class: 'box teach' }, E('Do it here on this website' + (mins ? ', about ' + mins + ' minutes' : '') + '. The only thing to print is the Words of the Week sheet: write on it every day.',
                                               '就在这个网站上做' + (mins ? '，大约 ' + mins + ' 分钟' : '') + '。只需要打印“本周单词”练习纸，每天在上面写。'))
-         : h('div', { class: 'box teach' }, E('Roy goes through this with you in class. Nothing to do before class.', 'Roy 老师上课时和你一起做。上课前不用做任何事。')),
+         : (all ? classPrep(all, x) : null),
       steps.length ? h('ol', { class: 'plan-steps' }, steps) : null);
   }
 
@@ -907,9 +958,9 @@
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
       var out = [reviewScoreCard(all, today), h('h2', { class: 'sec' }, E('Today', '今天'))];
-      if (now) out.push(dayPlan(now));
+      if (now) out.push(dayPlan(now, false, all));
       else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
-      if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next));
+      if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next, false, all));
       out.push(schoolToday());
       if (late.length) out.push(h('h2', { class: 'sec' }, '📌 ' + L('Not finished yet (do the oldest first)', '还没完成（先做最早的）')), h('div', { class: 'card list' }, late.map(dayRow)));
       out.push(testsCard(today), wordsToday(all, today), midtermPrep(all, today));

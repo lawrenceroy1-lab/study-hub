@@ -771,3 +771,35 @@ span.chip { min-height: 0; min-width: 0; border: 0; cursor: default; }   /* stat
 .rg-st { grid-row: span 2; font-size: 20px; }
 .rg-name { font-weight: 700; }
 .rg-score { font-size: 14px; color: #555; }
+
+/* 6 Dec 2026: Finder-style folders (› closed, turns down when open) and plain list rows, used on Today */
+.fold-card{padding:14px 18px}
+.fold-card summary,.fold summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;justify-content:space-between}
+.fold-card summary::-webkit-details-marker,.fold summary::-webkit-details-marker{display:none}
+.fold-card>summary{font-weight:700;font-size:1.05rem;justify-content:flex-start}
+.fold-card>summary::before,.fold>summary>span:first-child::before{content:'›';display:inline-block;width:14px;margin-right:6px;font-weight:700;font-size:1.25em;line-height:1;color:var(--accent);transition:transform .15s}
+.fold-card[open]>summary::before,.fold[open]>summary>span:first-child::before{transform:rotate(90deg)}
+.fold>summary>span:first-child{display:flex;align-items:baseline}
+.tc-fold>summary>span:first-child{display:block}
+.tc-fold>summary>span:first-child::before{float:left;margin-top:2px}
+.fold-card .fold{margin:10px 0 0 4px;padding-top:10px;border-top:1px solid #eef0f4}
+.fold>summary{font-weight:600}
+.fold-n{font-size:.8rem;color:#6b7280;background:#f1f3f7;border-radius:10px;padding:1px 8px;white-space:nowrap}
+.fold-body{margin:6px 0 0 24px}
+.fold-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 2px;border-top:1px solid #f0f1f4;text-decoration:none;color:inherit;font-size:.95rem}
+.fold-row:first-child{border-top:0}
+.fold-row:hover{background:#f7f8fb}
+.fr-meta{display:flex;align-items:center;gap:10px;font-size:.8rem;color:#6b7280;white-space:nowrap}
+.fr-go{color:var(--accent);font-weight:700;font-size:1.2rem;line-height:1}
+.tests-card .tc-fold{padding:10px 0;border-top:1px solid #eef0f4}
+.tests-card .tc-fold:first-of-type{border-top:0}
+/* class day: praise + review with Roy */
+.class-prep{display:flex;flex-direction:column;gap:10px;margin:10px 0}
+.cp-block{border-radius:12px;padding:10px 14px}
+.cp-done{background:#effaf2;border-left:4px solid #2f9e5b}
+.cp-review{background:#fff6ec;border-left:4px solid #e8892b}
+.cp-line{display:flex;align-items:baseline;gap:8px;padding:4px 0}
+.cp-line>span:nth-child(2){flex:1}
+.cp-score{font-size:.85rem;font-weight:700;color:#2f9e5b;white-space:nowrap}
+.cp-h{font-weight:700;margin-bottom:2px}
+.cp-review .fold-row{border-top:1px solid #f3e3cf}
