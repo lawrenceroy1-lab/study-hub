@@ -56,3 +56,22 @@
 2026-12-06 | lyra | mainbook.json B7 slide 6 | kept | colour order supports the rainbow example
 2026-12-06 | lyra | mainbook.json B7 slide 7 | kept | overlaps illustrate coloured light mixing
 2026-12-06 | lyra | mainbook.json B7 slide 8 | swapped to gpt-b7-8.jpg | apple diagram focuses on red reflection without giving the quiz answer
+2026-12-07 | issie | mainbook.json W15 slide 1 | kept | parallels show north and south
+2026-12-07 | issie | mainbook.json W15 slide 2 | kept | meridians converge at the poles
+2026-12-07 | issie | mainbook.json W15 slide 3 | kept | special lines are labelled
+2026-12-07 | issie | mainbook.json W15 slide 4 | kept | map shows where the coordinates cross
+2026-12-07 | issie | mainbook.json W15 slide 5 | kept | grid shows across before up
+2026-12-07 | issie | mainbook.json W9 slide 1 | kept | special lines are labelled
+2026-12-07 | issie | mainbook.json W9 slide 2 | kept | bands distinguish the three zones
+2026-12-07 | issie | mainbook.json W9 slide 3 | kept | text-only chart needs coordinated slide and quiz review
+2026-12-07 | issie | mainbook.json W9 slide 4 | kept | photo grid distinguishes the biomes
+2026-12-07 | issie | mainbook.json H3 slide 1 | kept | clear move away, ask for help, tell sequence
+2026-12-07 | issie | mainbook.json H3 slide 2 | kept | clear move away, ask for help, tell sequence
+2026-12-07 | issie | mainbook.json H3 slide 3 | kept | same sequence applies outside
+2026-12-07 | issie | mainbook.json H3 slide 4 | kept | closed door and response steps shown
+2026-12-07 | issie | mainbook.json SS1 slide 1 | kept | membership count needs coordinated update
+2026-12-07 | issie | mainbook.json SS1 slide 2 | kept | timeline needs the latest member added with the lesson update
+2026-12-07 | issie | mainbook.json SS1 slide 3 | kept | three pillars are easy to compare
+2026-12-07 | issie | mainbook.json SS4 slide 1 | kept | categories are easy to scan
+2026-12-07 | issie | mainbook.json SS4 slide 2 | kept | religion chart includes Timor-Leste but slide summary conflicts
+2026-12-07 | issie | mainbook.json SS4 slide 3 | kept | ten-country chart needs coordinated update
