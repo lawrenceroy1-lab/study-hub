@@ -3062,7 +3062,18 @@
       ex.more && ex.more.length ? h('div', { class: 'ex-more' }, h('b', null, L('More examples: ', '更多例子：')),
         h('ul', null, ex.more.map(function (m) { return h('li', null, bi(m, true)); }))) : null);
   }
-  function slideFun(f) {
+  /* 7 Dec 2026: "On the funny side" became "You be the teacher": s.teach = { say: {en, zh}, show: {en, zh}, img } */
+  function slideTeach(t) {
+    if (!t) return null;
+    return h('div', { class: 'box teachit' },
+      h('div', { class: 'ti-head' }, '🎓 ' + L('You be the teacher', '你来当老师')),
+      h('div', { class: 'ti-sub' }, E('Explain this to your dad, your mum or a friend. Say it like this:', '把这个讲给爸爸、妈妈或朋友听。可以这样说：')),
+      h('div', { class: 'ti-say' }, bi(t.say, true)),
+      t.show ? h('div', { class: 'ti-show' }, h('b', null, '👐 ' + L('Show them: ', '演示给他们看：')), bi(t.show, true)) : null,
+      t.img ? picFig(t.img) : null);
+  }
+  function slideFun(f, t) {
+    if (t) return slideTeach(t);
     if (!f) return null;
     return h('div', { class: 'box fun' }, h('b', null, '😄 ' + L('On the funny side: ', '轻松一下：')), bi(f, true));
   }
@@ -3104,7 +3115,7 @@
         !s.draw && s.points && s.points.length ? h('ul', { class: 'slide-points' }, s.points.map(function (p) { return h('li', null, bi(p, true)); })) : null,
         s.remember ? h('div', { class: 'box hint' }, h('b', null, '⭐ ' + L('Remember: ', '记住：')), bi(s.remember, true)) : null,
         slideExample(s.example),
-        slideFun(s.fun),
+        slideFun(s.fun, s.teach),
         pad,
         s.quick ? quickBox(s.quick, a.code, i + 1) : null,
         h('div', { class: 'row', style: 'justify-content:space-between;margin-top:18px' },
@@ -3582,7 +3593,7 @@
             h('ul', null, (sl.points || []).map(function (pt) { return h('li', null, rich(enText(pt)), printZh(pt)); })),
             sl.example ? h('div', { class: 'pbox' }, h('b', null, '🌟 Example: '), rich(enText(sl.example.explain)), printZh(sl.example.explain),
               (sl.example.more || []).length ? h('div', null, 'More: ' + sl.example.more.map(enText).join(' · ')) : null) : null,
-            sl.fun ? h('div', { class: 'pbox' }, h('b', null, '😄 On the funny side: '), rich(enText(sl.fun)), printZh(sl.fun)) : null,
+            sl.teach ? h('div', { class: 'pbox' }, h('b', null, '🎓 You be the teacher: '), rich(enText(sl.teach.say)), printZh(sl.teach.say), sl.teach.show ? h('div', null, h('b', null, 'Show them: '), rich(enText(sl.teach.show)), printZh(sl.teach.show)) : null) : sl.fun ? h('div', { class: 'pbox' }, h('b', null, '😄 On the funny side: '), rich(enText(sl.fun)), printZh(sl.fun)) : null,
             sl.remember ? h('div', { class: 'pbox' }, h('b', null, '⭐ Remember: '), rich(enText(sl.remember)), printZh(sl.remember)) : null));
         });
       });
