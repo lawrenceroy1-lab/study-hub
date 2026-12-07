@@ -17,6 +17,13 @@
     "en": "Part B: Light, Sound and the Electromagnetic Spectrum",
     "zh": "B 部分：光、声音和电磁波谱"
    }
+  },
+  {
+   "id": "MS",
+   "title": {
+    "en": "Maths Block 6: Symmetry and Reflection",
+    "zh": "数学第 6 单元：对称与反射"
+   }
   }
  ],
  "chapters": [
@@ -9819,6 +9826,1240 @@
     "en": "I can now explain the key words in B8.",
     "zh": "我现在能解释 B8 的关键词。"
    }
+  },
+  {
+   "code": "MS1",
+   "part": "MS",
+   "title": {
+    "en": "Line Symmetry",
+    "zh": "轴对称"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "What is a line of symmetry?",
+      "zh": "什么是对称轴？"
+     },
+     "points": [
+      {
+       "en": "A line of symmetry (also called a mirror line) cuts a shape into two halves that match exactly.",
+       "zh": "对称轴（也叫镜面线）把图形分成完全一样的两半。"
+      },
+      {
+       "en": "Fold test: if you fold the shape along the line, one half lands exactly on top of the other.",
+       "zh": "折叠测试：沿这条线对折，一半正好盖住另一半。"
+      },
+      {
+       "en": "Mirror test: put a mirror on the line. The half you see plus its reflection makes the whole shape.",
+       "zh": "镜子测试：把镜子放在线上，看到的一半加上镜子里的一半就是整个图形。"
+      }
+     ],
+     "remember": {
+      "en": "line of symmetry 对称轴 = fold line where both halves match",
+      "zh": "对称轴 = 对折后两半完全重合的线"
+     },
+     "img": {
+      "src": "lyra/ms1-lines.svg",
+      "alt": {
+       "en": "Lines of symmetry",
+       "zh": "对称轴"
+      },
+      "caption": {
+       "en": "The dashed red lines are lines of symmetry.",
+       "zh": "红色虚线就是对称轴。"
+      }
+     },
+     "quick": {
+      "q": "A square has how many lines of symmetry?",
+      "qzh": "正方形有几条对称轴？",
+      "options": [
+       "2",
+       "4"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "A square has 4: one across, one down, and both diagonals. All 4 folds match.",
+       "zh": "正方形有 4 条：横一条、竖一条，还有两条对角线。4 种折法都能重合。"
+      },
+      "wrong": {
+       "2": {
+        "en": "2 is only the across and down lines. A square ALSO folds perfectly along both diagonals.",
+        "zh": "2 条只算了横竖两条。正方形沿两条对角线对折也能完全重合。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A butterfly has 1 line of symmetry down its body: the left wing matches the right wing.",
+       "zh": "蝴蝶沿身体有 1 条对称轴：左翅膀和右翅膀一样。"
+      },
+      "more": [
+       {
+        "en": "The letter A: 1 line (down the middle)",
+        "zh": "字母 A：1 条（竖直中线）"
+       },
+       {
+        "en": "The letter H: 2 lines",
+        "zh": "字母 H：2 条"
+       },
+       {
+        "en": "The letter Z: 0 lines",
+        "zh": "字母 Z：0 条"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "A line of symmetry splits a shape into two halves that are mirror images, so if I fold along it, the halves land exactly on each other.",
+       "zh": "对称轴把图形分成两个互为镜像的部分，沿它对折，两半正好重合。"
+      },
+      "show": {
+       "en": "Fold a piece of paper in half, cut out half a heart along the fold, and open it. Point to the fold: that is the line of symmetry.",
+       "zh": "把纸对折，沿折痕剪半个爱心，打开。指着折痕说：这就是对称轴。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "The fold test: careful with diagonals",
+      "zh": "折叠测试：小心对角线"
+     },
+     "points": [
+      {
+       "en": "A rectangle has only 2 lines of symmetry: across the middle and down the middle.",
+       "zh": "长方形只有 2 条对称轴：横中线和竖中线。"
+      },
+      {
+       "en": "Its diagonals are NOT lines of symmetry. Fold a rectangle along a diagonal and the corners stick out.",
+       "zh": "它的对角线不是对称轴。沿对角线折长方形，角会露出来。"
+      },
+      {
+       "en": "A parallelogram has 0 lines of symmetry, even though it looks balanced.",
+       "zh": "平行四边形有 0 条对称轴，虽然它看起来很平衡。"
+      }
+     ],
+     "remember": {
+      "en": "Always do the fold test. Looking balanced is not enough.",
+      "zh": "一定要做折叠测试。看起来平衡还不够。"
+     },
+     "img": {
+      "src": "lyra/ms1-fold.svg",
+      "alt": {
+       "en": "Fold test on a rectangle",
+       "zh": "长方形的折叠测试"
+      },
+      "caption": {
+       "en": "Fold along the diagonal: the halves do not match.",
+       "zh": "沿对角线折：两半不重合。"
+      }
+     },
+     "quick": {
+      "q": "Is the diagonal of a rectangle (not a square) a line of symmetry?",
+      "qzh": "长方形（不是正方形）的对角线是对称轴吗？",
+      "options": [
+       "Yes",
+       "No"
+      ],
+      "answer": 1,
+      "ozh": {
+       "Yes": "是",
+       "No": "不是"
+      },
+      "why": {
+       "en": "No. If you fold along the diagonal, the two triangles do not land on each other: the corners stick out.",
+       "zh": "不是。沿对角线对折，两个三角形不重合，角会露出来。"
+      },
+      "wrong": {
+       "Yes": {
+        "en": "It cuts the rectangle into two equal triangles, but equal is not enough. They must land ON each other when folded, and they do not.",
+        "zh": "它把长方形分成两个相等的三角形，但相等不够。折叠时必须重合，而它们不重合。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Take a phone (a rectangle). Fold it in your head along the diagonal: the top corner would hang over the edge. So the diagonal is not a line of symmetry.",
+       "zh": "拿手机（长方形）想象沿对角线对折：上面的角会伸出边外。所以对角线不是对称轴。"
+      },
+      "more": [
+       {
+        "en": "Rectangle: 2 lines",
+        "zh": "长方形：2 条"
+       },
+       {
+        "en": "Square: 4 lines",
+        "zh": "正方形：4 条"
+       },
+       {
+        "en": "Parallelogram: 0 lines",
+        "zh": "平行四边形：0 条"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "To check a line of symmetry I fold along it. Both halves must match exactly. A rectangle's diagonal splits it into two equal triangles, but they do not match when folded.",
+       "zh": "检查对称轴就是沿它对折，两半必须完全重合。长方形的对角线分出两个相等的三角形，但折起来不重合。"
+      },
+      "show": {
+       "en": "Cut a paper rectangle and fold it along the diagonal. Show the corners sticking out. Then fold it across the middle and show it matches.",
+       "zh": "剪一个纸长方形，沿对角线折，指出角露出来。再沿中线折，展示它重合了。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Complete a shape using a mirror line",
+      "zh": "用镜面线补全图形"
+     },
+     "points": [
+      {
+       "en": "To finish a symmetrical shape, reflect each corner across the mirror line.",
+       "zh": "要补全对称图形，把每个顶点沿镜面线反射过去。"
+      },
+      {
+       "en": "Count the squares from a corner to the line. Count the SAME number on the other side.",
+       "zh": "数顶点到线的格数，在另一边数同样多的格。"
+      },
+      {
+       "en": "Join the new corners with a ruler. The finished shape should look the same on both sides.",
+       "zh": "用尺子把新顶点连起来。完成的图形两边应该一样。"
+      }
+     ],
+     "remember": {
+      "en": "same distance, other side, at a right angle to the line",
+      "zh": "相同距离、另一边、与线成直角"
+     },
+     "img": {
+      "src": "lyra/ms3-vertical.svg",
+      "alt": {
+       "en": "Completing with a mirror line",
+       "zh": "用镜面线补全"
+      },
+      "caption": {
+       "en": "Each corner goes the same number of squares to the other side.",
+       "zh": "每个顶点到另一边走同样多的格。"
+      }
+     },
+     "quick": {
+      "q": "A corner is 3 squares to the LEFT of a vertical mirror line. Where is its image?",
+      "qzh": "一个顶点在竖直镜面线左边 3 格。它的像在哪里？",
+      "options": [
+       "3 squares to the right",
+       "6 squares to the right"
+      ],
+      "answer": 0,
+      "ozh": {
+       "3 squares to the right": "右边 3 格",
+       "6 squares to the right": "右边 6 格"
+      },
+      "why": {
+       "en": "The image is the same distance away on the other side: 3 squares to the right of the line.",
+       "zh": "像在另一边相同的距离：线的右边 3 格。"
+      },
+      "wrong": {
+       "6 squares to the right": {
+        "en": "6 is the distance between the corner and its image. From the LINE it is only 3.",
+        "zh": "6 是顶点和像之间的距离。到镜面线只有 3 格。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Stand 2 steps in front of a mirror. Your reflection looks 2 steps behind the glass, not 4.",
+       "zh": "站在镜子前 2 步，镜子里的你看起来在镜子后面 2 步，不是 4 步。"
+      },
+      "more": [
+       {
+        "en": "1 square away → 1 square away",
+        "zh": "离 1 格 → 另一边 1 格"
+       },
+       {
+        "en": "A corner ON the line stays where it is",
+        "zh": "在线上的顶点不动"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "To complete a symmetrical shape, I take each corner, count how far it is from the mirror line, and put a new corner the same distance on the other side.",
+       "zh": "补全对称图形时，我数每个顶点离镜面线多远，在另一边相同距离处画一个新顶点。"
+      },
+      "show": {
+       "en": "Draw half a house on squared paper next to a line. Ask Dad to say where each new corner goes before you draw it.",
+       "zh": "在方格纸上靠着一条线画半个房子。画之前让爸爸说出每个新顶点在哪里。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MS2",
+   "part": "MS",
+   "title": {
+    "en": "Rotational Symmetry",
+    "zh": "旋转对称"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "What is rotational symmetry?",
+      "zh": "什么是旋转对称？"
+     },
+     "points": [
+      {
+       "en": "Rotate means turn. A shape has rotational symmetry if it fits exactly onto its own outline before it has turned all the way round.",
+       "zh": "旋转就是转动。如果图形在转完一整圈之前就能和自己的轮廓完全重合，它就有旋转对称。"
+      },
+      {
+       "en": "Turn it about its centre and count how many times it looks exactly the same in one full turn (360°).",
+       "zh": "绕中心转动，数一数转一整圈（360°）里它看起来完全一样几次。"
+      },
+      {
+       "en": "That number is the ORDER of rotational symmetry.",
+       "zh": "这个次数就是旋转对称的阶数。"
+      }
+     ],
+     "remember": {
+      "en": "order 阶数 = number of matches in one full turn",
+      "zh": "阶数 = 转一整圈重合的次数"
+     },
+     "img": {
+      "src": "lyra/ms2-turn.svg",
+      "alt": {
+       "en": "Turning a rectangle",
+       "zh": "转动长方形"
+      },
+      "caption": {
+       "en": "A rectangle matches at 180° and at 360°: order 2.",
+       "zh": "长方形在 180° 和 360° 重合：2 阶。"
+      }
+     },
+     "quick": {
+      "q": "A rectangle fits its outline at 180° and at 360°. What is its order?",
+      "qzh": "长方形在 180° 和 360° 与轮廓重合。它是几阶？",
+      "options": [
+       "1",
+       "2"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "2 matches in one full turn, so the order is 2.",
+       "zh": "转一整圈重合 2 次，所以是 2 阶。"
+      },
+      "wrong": {
+       "1": {
+        "en": "You may have only counted 180°. The match at 360° (back to the start) counts too.",
+        "zh": "你可能只数了 180°。转回起点（360°）那次也要算。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A playing card with the same picture both ways up looks the same after a half turn (180°): order 2.",
+       "zh": "一张上下颠倒图案都一样的扑克牌，转半圈（180°）看起来一样：2 阶。"
+      },
+      "more": [
+       {
+        "en": "A ceiling fan with 3 blades: order 3",
+        "zh": "3 片叶子的吊扇：3 阶"
+       },
+       {
+        "en": "A 4-leaf clover: order 4",
+        "zh": "四叶草：4 阶"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Rotational symmetry means the shape looks the same after part of a turn. The order is how many times it matches its outline in one full turn.",
+       "zh": "旋转对称是指图形转了一部分后看起来一样。阶数是转一整圈和轮廓重合的次数。"
+      },
+      "show": {
+       "en": "Trace a shape on paper, put a pencil point in the middle and turn the paper slowly. Count each time it fits the tracing.",
+       "zh": "把图形描在纸上，用铅笔尖按住中心慢慢转纸，数它和描线重合几次。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Order of common shapes",
+      "zh": "常见图形的阶数"
+     },
+     "points": [
+      {
+       "en": "Every shape has order at least 1, because it always matches at 360°. Order 1 means NO rotational symmetry.",
+       "zh": "每个图形至少 1 阶，因为转到 360° 总会重合。1 阶就是没有旋转对称。"
+      },
+      {
+       "en": "A regular shape has the same order as its number of sides: equilateral triangle 3, square 4, regular hexagon 6.",
+       "zh": "正多边形的阶数等于边数：等边三角形 3，正方形 4，正六边形 6。"
+      },
+      {
+       "en": "Some shapes have rotational symmetry but no lines of symmetry: a parallelogram (order 2) and a Z shape (order 2).",
+       "zh": "有些图形有旋转对称但没有对称轴：平行四边形（2 阶）和 Z 形（2 阶）。"
+      }
+     ],
+     "remember": {
+      "en": "Order 1 = no rotational symmetry. Never order 0.",
+      "zh": "1 阶 = 没有旋转对称。没有 0 阶。"
+     },
+     "img": {
+      "src": "lyra/ms2-orders.svg",
+      "alt": {
+       "en": "Orders of rotational symmetry",
+       "zh": "旋转对称的阶数"
+      },
+      "caption": {
+       "en": "Count the matches in one full turn.",
+       "zh": "数一整圈里重合的次数。"
+      }
+     },
+     "quick": {
+      "q": "What is the order of rotational symmetry of a regular hexagon?",
+      "qzh": "正六边形的旋转对称阶数是多少？",
+      "options": [
+       "6",
+       "3"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "A regular hexagon has 6 equal sides. It matches every 60°, so 6 times in a full turn.",
+       "zh": "正六边形有 6 条相等的边，每转 60° 重合一次，一整圈 6 次。"
+      },
+      "wrong": {
+       "3": {
+        "en": "3 is the order of an equilateral triangle. A regular hexagon has 6 sides, so order 6.",
+        "zh": "3 是等边三角形的阶数。正六边形有 6 条边，所以是 6 阶。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A car wheel with 5 spokes looks the same 5 times as it turns once: order 5.",
+       "zh": "有 5 根辐条的车轮转一圈看起来一样 5 次：5 阶。"
+      },
+      "more": [
+       {
+        "en": "Isosceles triangle: order 1",
+        "zh": "等腰三角形：1 阶"
+       },
+       {
+        "en": "Parallelogram: order 2",
+        "zh": "平行四边形：2 阶"
+       },
+       {
+        "en": "Square: order 4",
+        "zh": "正方形：4 阶"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Every shape matches itself after a full turn, so the order is never 0. For a regular shape the order is the number of sides.",
+       "zh": "每个图形转一整圈都会重合，所以阶数不会是 0。正多边形的阶数就是边数。"
+      },
+      "show": {
+       "en": "Find 3 things at home (a plate, a fork, a window) and say the order of each one out loud.",
+       "zh": "在家找 3 样东西（盘子、叉子、窗户），大声说出每样的阶数。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MS3",
+   "part": "MS",
+   "title": {
+    "en": "Reflect a Shape in a Horizontal or Vertical Line",
+    "zh": "沿水平线或竖直线反射图形"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Reflecting in a vertical line",
+      "zh": "沿竖直线反射"
+     },
+     "points": [
+      {
+       "en": "A reflection makes a mirror image. The original is called the object, the new shape is the image.",
+       "zh": "反射产生镜像。原来的图形叫原像，新的叫像。"
+      },
+      {
+       "en": "For a vertical mirror line, each corner moves straight across (left or right).",
+       "zh": "竖直镜面线：每个顶点横着走（向左或向右）。"
+      },
+      {
+       "en": "Count the squares to the line, then count the same on the other side. Join the corners.",
+       "zh": "数到线的格数，在另一边数同样多，再把顶点连起来。"
+      }
+     ],
+     "remember": {
+      "en": "object 原像 → image 像. Same size, same shape, flipped.",
+      "zh": "原像 → 像。大小相同，形状相同，翻过来。"
+     },
+     "img": {
+      "src": "lyra/ms3-vertical.svg",
+      "alt": {
+       "en": "Reflection in a vertical line",
+       "zh": "沿竖直线反射"
+      },
+      "caption": {
+       "en": "Corners move straight across.",
+       "zh": "顶点横着走。"
+      }
+     },
+     "quick": {
+      "q": "After a reflection, the image is...",
+      "qzh": "反射之后，像……",
+      "options": [
+       "the same size and shape, but flipped",
+       "bigger"
+      ],
+      "answer": 0,
+      "ozh": {
+       "the same size and shape, but flipped": "大小形状相同，但翻过来了",
+       "bigger": "变大了"
+      },
+      "why": {
+       "en": "A reflection only flips the shape. Size and shape stay exactly the same.",
+       "zh": "反射只是把图形翻过来，大小和形状完全不变。"
+      },
+      "wrong": {
+       "bigger": {
+        "en": "Changing the size is an enlargement, not a reflection.",
+        "zh": "改变大小是放大，不是反射。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Write your name on paper and hold it up to a mirror: the letters are the same size but back to front.",
+       "zh": "在纸上写名字，对着镜子看：字母大小一样，但左右反了。"
+      },
+      "more": [
+       {
+        "en": "Corner 2 left of the line → 2 right of the line",
+        "zh": "线左边 2 格 → 线右边 2 格"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "To reflect in a vertical line, I move each corner straight across the line to the same distance on the other side, then join them up.",
+       "zh": "沿竖直线反射，我把每个顶点横着越过线，放到另一边相同距离处，再连起来。"
+      },
+      "show": {
+       "en": "Draw a small flag next to a line on squared paper. Reflect it and check with a small mirror.",
+       "zh": "在方格纸上靠一条线画一面小旗，反射它，用小镜子检查。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Reflecting in a horizontal line",
+      "zh": "沿水平线反射"
+     },
+     "points": [
+      {
+       "en": "For a horizontal mirror line, each corner moves straight up or down.",
+       "zh": "水平镜面线：每个顶点竖着走（向上或向下）。"
+      },
+      {
+       "en": "A corner 2 squares above the line goes to 2 squares below it.",
+       "zh": "在线上方 2 格的顶点到线下方 2 格。"
+      },
+      {
+       "en": "A corner touching the line stays where it is.",
+       "zh": "碰到线的顶点不动。"
+      }
+     ],
+     "remember": {
+      "en": "Vertical line: move across. Horizontal line: move up or down.",
+      "zh": "竖线：横着走。横线：竖着走。"
+     },
+     "img": {
+      "src": "lyra/ms3-horizontal.svg",
+      "alt": {
+       "en": "Reflection in a horizontal line",
+       "zh": "沿水平线反射"
+      },
+      "caption": {
+       "en": "Corners move straight up or down.",
+       "zh": "顶点竖着走。"
+      }
+     },
+     "quick": {
+      "q": "A corner is 4 squares ABOVE a horizontal mirror line. Where is its image?",
+      "qzh": "一个顶点在水平镜面线上方 4 格。它的像在哪？",
+      "options": [
+       "4 squares below the line",
+       "4 squares to the right"
+      ],
+      "answer": 0,
+      "ozh": {
+       "4 squares below the line": "线下方 4 格",
+       "4 squares to the right": "右边 4 格"
+      },
+      "why": {
+       "en": "For a horizontal line, the point moves straight down: the same 4 squares on the other side.",
+       "zh": "水平线反射，点竖直往下走：在另一边同样 4 格。"
+      },
+      "wrong": {
+       "4 squares to the right": {
+        "en": "Moving right is for a vertical line. For a horizontal line the point moves up or down.",
+        "zh": "向右走是竖直线的情况。水平线反射是上下走。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A tree by a still lake: the real tree is above the water line, its reflection is upside down below it.",
+       "zh": "平静湖边的树：真树在水面上，倒影倒着在水面下。"
+      },
+      "more": [
+       {
+        "en": "Top of the tree 5 m above the water → reflection 5 m below",
+        "zh": "树顶在水面上 5 米 → 倒影在水面下 5 米"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "For a horizontal mirror line I move each corner straight up or down, keeping the same distance from the line, like a reflection in a lake.",
+       "zh": "水平镜面线，我把每个顶点竖直上下移动，保持离线的距离一样，就像湖里的倒影。"
+      },
+      "show": {
+       "en": "Show a photo of a lake reflection. Point to the water line and one matching point above and below it.",
+       "zh": "找一张湖面倒影的照片，指出水面线，以及上下对应的一对点。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MS4",
+   "part": "MS",
+   "title": {
+    "en": "Reflect a Shape in a Diagonal Line",
+    "zh": "沿斜线反射图形"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Reflecting in a diagonal mirror line",
+      "zh": "沿斜的镜面线反射"
+     },
+     "points": [
+      {
+       "en": "A diagonal mirror line goes corner to corner through the squares.",
+       "zh": "斜的镜面线是穿过方格对角的线。"
+      },
+      {
+       "en": "Move each corner at a RIGHT ANGLE to the mirror line, diagonally through the squares.",
+       "zh": "每个顶点沿着和镜面线垂直的方向，斜着穿过方格移动。"
+      },
+      {
+       "en": "Count how many diagonal squares to the line, then the same number on the other side.",
+       "zh": "数到线要斜着走几格，在另一边走同样多。"
+      }
+     ],
+     "remember": {
+      "en": "Tip: turn the page so the mirror line is straight up, then reflect as normal.",
+      "zh": "小窍门：把纸转一下，让镜面线变竖直，再照常反射。"
+     },
+     "img": {
+      "src": "lyra/ms4-diagonal.svg",
+      "alt": {
+       "en": "Reflection in a diagonal line",
+       "zh": "沿斜线反射"
+      },
+      "caption": {
+       "en": "Each corner moves diagonally, at a right angle to the mirror.",
+       "zh": "每个顶点斜着走，与镜面线垂直。"
+      }
+     },
+     "quick": {
+      "q": "When reflecting in a diagonal line, a corner moves...",
+      "qzh": "沿斜线反射时，顶点……",
+      "options": [
+       "diagonally, at a right angle to the line",
+       "straight across, left or right"
+      ],
+      "answer": 0,
+      "ozh": {
+       "diagonally, at a right angle to the line": "斜着走，与线垂直",
+       "straight across, left or right": "横着走，向左或向右"
+      },
+      "why": {
+       "en": "The path from a point to its image always crosses the mirror at a right angle. For a diagonal mirror, that path is diagonal too.",
+       "zh": "点到像的路径总是和镜面线成直角。镜面线是斜的，所以路径也是斜的。"
+      },
+      "wrong": {
+       "straight across, left or right": {
+        "en": "Straight across only works for a vertical mirror line. A diagonal line needs a diagonal move.",
+        "zh": "横着走只适用于竖直镜面线。斜线要斜着走。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A corner 2 diagonal squares from the line goes 2 diagonal squares past it on the other side.",
+       "zh": "离线 2 个斜格的顶点，到另一边也是 2 个斜格。"
+      },
+      "more": [
+       {
+        "en": "Check: the shape and image should look like a mirror pair",
+        "zh": "检查：原像和像应该像一对镜像"
+       },
+       {
+        "en": "Use tracing paper: trace, flip over the line, press",
+        "zh": "用描图纸：描、沿线翻过来、按印"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "For a diagonal mirror line, I move each corner diagonally through the squares, at a right angle to the line, the same number of squares on the other side.",
+       "zh": "对斜的镜面线，我把每个顶点斜着穿过方格，与线垂直，在另一边走同样多格。"
+      },
+      "show": {
+       "en": "Draw a diagonal line on squared paper and a dot near it. Use tracing paper to flip it and check where the image lands.",
+       "zh": "在方格纸上画一条斜线和旁边一个点，用描图纸翻过去，检查像落在哪里。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MS5",
+   "part": "MS",
+   "title": {
+    "en": "Reflect a Shape Using the Equation of a Line",
+    "zh": "用直线方程反射图形"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Mirror lines have equations",
+      "zh": "镜面线有方程"
+     },
+     "points": [
+      {
+       "en": "x = 2 is a VERTICAL line: every point on it has x = 2, like (2, 0), (2, 5), (2, −1).",
+       "zh": "x = 2 是竖线：线上每个点的 x 都是 2，比如 (2, 0)、(2, 5)、(2, −1)。"
+      },
+      {
+       "en": "y = −3 is a HORIZONTAL line: every point on it has y = −3.",
+       "zh": "y = −3 是横线：线上每个点的 y 都是 −3。"
+      },
+      {
+       "en": "y = x goes up through (1, 1), (2, 2). y = −x goes down through (1, −1), (2, −2). The x-axis is y = 0 and the y-axis is x = 0.",
+       "zh": "y = x 向上经过 (1, 1)、(2, 2)。y = −x 向下经过 (1, −1)、(2, −2)。x 轴是 y = 0，y 轴是 x = 0。"
+      }
+     ],
+     "remember": {
+      "en": "x = number → vertical. y = number → horizontal.",
+      "zh": "x = 数 → 竖线。y = 数 → 横线。"
+     },
+     "img": {
+      "src": "lyra/ms5-lines.svg",
+      "alt": {
+       "en": "Lines from equations",
+       "zh": "方程表示的直线"
+      },
+      "caption": {
+       "en": "x = 2 is vertical, y = −3 is horizontal.",
+       "zh": "x = 2 是竖线，y = −3 是横线。"
+      }
+     },
+     "quick": {
+      "q": "What kind of line is x = 4?",
+      "qzh": "x = 4 是什么样的线？",
+      "options": [
+       "vertical",
+       "horizontal"
+      ],
+      "answer": 0,
+      "ozh": {
+       "vertical": "竖直的",
+       "horizontal": "水平的"
+      },
+      "why": {
+       "en": "Every point on x = 4 has x = 4: (4, 0), (4, 1), (4, 2)... They stack straight up, so it is vertical.",
+       "zh": "x = 4 上每个点的 x 都是 4：(4, 0)、(4, 1)、(4, 2)…… 它们竖着排，所以是竖线。"
+      },
+      "wrong": {
+       "horizontal": {
+        "en": "This is the most common mix-up. x = 4 means x stays 4 while y changes, so the line goes up and down.",
+        "zh": "这是最常见的混淆。x = 4 表示 x 保持 4，y 在变，所以线是上下竖着的。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Write 3 points with x = 3: (3, 0), (3, 2), (3, 5). Plot them: they stack straight up in a column.",
+       "zh": "写 3 个 x = 3 的点：(3, 0)、(3, 2)、(3, 5)。画出来：它们竖着排成一列。"
+      },
+      "more": [
+       {
+        "en": "y = 1: (0, 1), (3, 1), (−2, 1) → horizontal",
+        "zh": "y = 1：(0, 1)、(3, 1)、(−2, 1) → 横线"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "The equation x = 2 means every point on the line has an x-coordinate of 2, so the line is vertical. y = a number gives a horizontal line.",
+       "zh": "方程 x = 2 表示线上每个点的 x 坐标都是 2，所以是竖线。y = 一个数 就是横线。"
+      },
+      "show": {
+       "en": "Ask Dad to pick a number. Draw x = that number and y = that number on squared paper and say which is vertical.",
+       "zh": "让爸爸说一个数，在方格纸上画 x = 这个数 和 y = 这个数，说出哪条是竖线。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Reflect in x = a or y = b",
+      "zh": "沿 x = a 或 y = b 反射"
+     },
+     "points": [
+      {
+       "en": "Draw the mirror line first. Then count from each corner to the line.",
+       "zh": "先画镜面线，再从每个顶点数到线。"
+      },
+      {
+       "en": "In x = a, the y-coordinate stays the same. Only x changes.",
+       "zh": "沿 x = a 反射，y 坐标不变，只有 x 变。"
+      },
+      {
+       "en": "In y = b, the x-coordinate stays the same. Only y changes.",
+       "zh": "沿 y = b 反射，x 坐标不变，只有 y 变。"
+      }
+     ],
+     "remember": {
+      "en": "Draw the line, count the squares, same distance on the other side.",
+      "zh": "画线、数格、另一边相同距离。"
+     },
+     "img": {
+      "src": "lyra/ms5-x2.svg",
+      "alt": {
+       "en": "Reflect in x = 2",
+       "zh": "沿 x = 2 反射"
+      },
+      "caption": {
+       "en": "(3, 1) → (1, 1) and (5, 4) → (−1, 4).",
+       "zh": "(3, 1) → (1, 1)，(5, 4) → (−1, 4)。"
+      }
+     },
+     "quick": {
+      "q": "Reflect (6, 3) in the line x = 2.",
+      "qzh": "把 (6, 3) 沿直线 x = 2 反射。",
+      "options": [
+       "(−6, 3)",
+       "(6, 1)",
+       "(−1, 3)",
+       "(−2, 3)"
+      ],
+      "answer": 3,
+      "why": {
+       "en": "(6, 3) is 4 squares right of x = 2, so the image is 4 left of it: x = −2. The y stays 3. Answer: (−2, 3).",
+       "zh": "(6, 3) 在 x = 2 的右边 4 格，所以像在它的左边 4 格：x = −2。y 不变，还是 3。答案：(−2, 3)。"
+      },
+      "wrong": {
+       "(−6, 3)": {
+        "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = 2.",
+        "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = 2。"
+       },
+       "(6, 1)": {
+        "en": "In a vertical line like x = 2 the y never changes. Only x moves.",
+        "zh": "在竖直的线 x = 2 中反射，y 不变，只有 x 变。"
+       },
+       "(−1, 3)": {
+        "en": "Count the squares from the point to x = 2 again. The image must be the SAME distance on the other side.",
+        "zh": "再数一数点到 x = 2 的格数。像必须在另一边相同的距离。"
+       }
+      },
+      "example": {
+       "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+       "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "(5, 1) is 3 squares right of x = 2. Go 3 squares left of x = 2: x = −1. y stays 1. Image: (−1, 1).",
+       "zh": "(5, 1) 在 x = 2 右边 3 格。到 x = 2 左边 3 格：x = −1。y 还是 1。像：(−1, 1)。"
+      },
+      "more": [
+       {
+        "en": "Point (0, 3) in y = 1 → (0, −1)",
+        "zh": "点 (0, 3) 沿 y = 1 → (0, −1)"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "To reflect in x = a, I draw the vertical line at a, count how far each point is from it, and put the image the same distance on the other side. The y stays the same.",
+       "zh": "沿 x = a 反射：在 a 处画竖线，数每个点离它多远，像放在另一边相同距离。y 不变。"
+      },
+      "show": {
+       "en": "Mark (5, 1) and the line x = 2 on squared paper. Count 3 left from the line and show Dad (−1, 1).",
+       "zh": "在方格纸上标出 (5, 1) 和直线 x = 2，从线向左数 3 格，给爸爸看 (−1, 1)。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Reflect in y = x and y = −x",
+      "zh": "沿 y = x 和 y = −x 反射"
+     },
+     "points": [
+      {
+       "en": "In y = x, the two coordinates swap: (1, 3) → (3, 1).",
+       "zh": "沿 y = x 反射，两个坐标交换：(1, 3) → (3, 1)。"
+      },
+      {
+       "en": "In y = −x, they swap AND both change sign: (3, 2) → (−2, −3).",
+       "zh": "沿 y = −x 反射，交换并且都变号：(3, 2) → (−2, −3)。"
+      },
+      {
+       "en": "A point ON the mirror line does not move: (2, 2) stays (2, 2) in y = x.",
+       "zh": "在镜面线上的点不动：(2, 2) 沿 y = x 还是 (2, 2)。"
+      }
+     ],
+     "remember": {
+      "en": "y = x: swap. y = −x: swap and change both signs.",
+      "zh": "y = x：交换。y = −x：交换并都变号。"
+     },
+     "img": {
+      "src": "lyra/ms5-yx.svg",
+      "alt": {
+       "en": "Reflect in y = x",
+       "zh": "沿 y = x 反射"
+      },
+      "caption": {
+       "en": "The numbers swap.",
+       "zh": "两个数交换。"
+      }
+     },
+     "quick": {
+      "q": "Reflect (3, 6) in the line y = x.",
+      "qzh": "把 (3, 6) 沿直线 y = x 反射。",
+      "options": [
+       "(−6, −3)",
+       "(−3, 6)",
+       "(3, −6)",
+       "(6, 3)"
+      ],
+      "answer": 3,
+      "why": {
+       "en": "In y = x the two numbers swap places: (3, 6) → (6, 3).",
+       "zh": "沿 y = x 反射，两个数交换位置：(3, 6) → (6, 3)。"
+      },
+      "wrong": {
+       "(−6, −3)": {
+        "en": "This swaps and changes both signs. That is only for the line y = −x.",
+        "zh": "这是交换并都变号，只适用于直线 y = −x。"
+       },
+       "(−3, 6)": {
+        "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for y = x.",
+        "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 y = x。"
+       },
+       "(3, −6)": {
+        "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = x.",
+        "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = x。"
+       }
+      },
+      "example": {
+       "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+       "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Reflect (2, 5) in y = x: swap → (5, 2). Reflect (2, 5) in y = −x: swap and change signs → (−5, −2).",
+       "zh": "(2, 5) 沿 y = x：交换 → (5, 2)。(2, 5) 沿 y = −x：交换并变号 → (−5, −2)。"
+      },
+      "more": [
+       {
+        "en": "Check on the grid: both points are the same distance from the line",
+        "zh": "在方格上检查：两个点离线一样远"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Reflecting in y = x swaps the x and y. Reflecting in y = −x swaps them and changes both signs.",
+       "zh": "沿 y = x 反射就是交换 x 和 y。沿 y = −x 反射是交换并且都变号。"
+      },
+      "show": {
+       "en": "Plot (1, 4) and (4, 1), draw y = x through (0, 0), (1, 1), (2, 2), and show the line is exactly halfway between them.",
+       "zh": "画出 (1, 4) 和 (4, 1)，过 (0, 0)、(1, 1)、(2, 2) 画 y = x，展示这条线正好在它们中间。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "All the rules in one table",
+      "zh": "所有规律一张表"
+     },
+     "points": [
+      {
+       "en": "x-axis: (x, y) → (x, −y). y-axis: (x, y) → (−x, y).",
+       "zh": "x 轴：(x, y) → (x, −y)。y 轴：(x, y) → (−x, y)。"
+      },
+      {
+       "en": "x = a: y stays the same. y = b: x stays the same.",
+       "zh": "x = a：y 不变。y = b：x 不变。"
+      },
+      {
+       "en": "y = x: swap. y = −x: swap and change both signs.",
+       "zh": "y = x：交换。y = −x：交换并都变号。"
+      }
+     ],
+     "remember": {
+      "en": "A point ON the mirror line does not move.",
+      "zh": "在镜面线上的点不动。"
+     },
+     "img": {
+      "src": "lyra/ms5-rules.svg",
+      "alt": {
+       "en": "Reflection rules",
+       "zh": "反射规律"
+      },
+      "caption": {
+       "en": "Example point (3, 2) reflected in each line.",
+       "zh": "例子：点 (3, 2) 沿每条线反射。"
+      }
+     },
+     "quick": {
+      "q": "Reflect (5, −3) in the x-axis.",
+      "qzh": "把 (5, −3) 沿 x 轴反射。",
+      "options": [
+       "(5, 3)",
+       "(−5, −3)",
+       "(5, 2)",
+       "(−5, 3)"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "(5, −3) is 3 squares below the x-axis, so the image is 3 above it: y = 3. The x stays 5. Answer: (5, 3).",
+       "zh": "(5, −3) 在 the x-axis 的下方 3 格，所以像在它的上方 3 格：y = 3。x 不变，还是 5。答案：(5, 3)。"
+      },
+      "wrong": {
+       "(−5, −3)": {
+        "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
+        "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
+       },
+       "(5, 2)": {
+        "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
+        "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
+       },
+       "(−5, 3)": {
+        "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+        "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+       }
+      },
+      "example": {
+       "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+       "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "(3, −2) is 2 below the x-axis, so the image is 2 above it: (3, 2). The y changed sign.",
+       "zh": "(3, −2) 在 x 轴下方 2 格，像在上方 2 格：(3, 2)。y 变号了。"
+      },
+      "more": [
+       {
+        "en": "(−4, 1) in the y-axis → (4, 1)",
+        "zh": "(−4, 1) 沿 y 轴 → (4, 1)"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "For the axes one sign changes: x-axis changes y, y-axis changes x. For y = x the numbers swap, and for y = −x they swap and both change sign.",
+       "zh": "坐标轴反射只变一个符号：x 轴变 y，y 轴变 x。y = x 是交换，y = −x 是交换并都变号。"
+      },
+      "show": {
+       "en": "Write (3, 2) on a card. Ask Dad to name a mirror line, and you say the image in 3 seconds.",
+       "zh": "在卡片上写 (3, 2)。让爸爸说一条镜面线，你 3 秒内说出像。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MS6",
+   "part": "MS",
+   "title": {
+    "en": "Describe a Reflection",
+    "zh": "描述一个反射"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Find the mirror line",
+      "zh": "找到镜面线"
+     },
+     "points": [
+      {
+       "en": "You see shape A and shape B. You must say which mirror line turned A into B.",
+       "zh": "你看到图形 A 和图形 B，要说出是哪条镜面线把 A 变成 B。"
+      },
+      {
+       "en": "Pick a corner of A and its matching corner on B. The mirror line is exactly halfway between them.",
+       "zh": "选 A 的一个顶点和 B 上对应的顶点，镜面线正好在它们中间。"
+      },
+      {
+       "en": "Halfway between x = −4 and x = 2: add and halve, (−4 + 2) ÷ 2 = −1. So the line is x = −1.",
+       "zh": "x = −4 和 x = 2 的中间：相加再除以 2，(−4 + 2) ÷ 2 = −1。所以是 x = −1。"
+      }
+     ],
+     "remember": {
+      "en": "Full answer: Shape A has been reflected in the line ___ to give shape B.",
+      "zh": "完整答案：Shape A has been reflected in the line ___ to give shape B."
+     },
+     "img": {
+      "src": "lyra/ms6-describe.svg",
+      "alt": {
+       "en": "Describe a reflection",
+       "zh": "描述反射"
+      },
+      "caption": {
+       "en": "The mirror line is halfway between matching corners.",
+       "zh": "镜面线在对应顶点的中间。"
+      }
+     },
+     "quick": {
+      "q": "A corner of A is at x = 1 and the matching corner of B is at x = 5 (same y). What is the mirror line?",
+      "qzh": "A 的顶点在 x = 1，B 的对应顶点在 x = 5（y 相同）。镜面线是哪条？",
+      "options": [
+       "x = 3",
+       "x = 4"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "Halfway between 1 and 5: (1 + 5) ÷ 2 = 6 ÷ 2 = 3. So the mirror line is x = 3.",
+       "zh": "1 和 5 的中间：(1 + 5) ÷ 2 = 6 ÷ 2 = 3。所以镜面线是 x = 3。"
+      },
+      "wrong": {
+       "x = 4": {
+        "en": "4 is the distance between them (5 − 1 = 4), not the halfway point.",
+        "zh": "4 是它们之间的距离（5 − 1 = 4），不是中点。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A at (−2, 3) and B at (−2, −5): halfway in y is (3 + (−5)) ÷ 2 = −2 ÷ 2 = −1, so the line is y = −1.",
+       "zh": "A 在 (−2, 3)，B 在 (−2, −5)：y 的中点是 (3 + (−5)) ÷ 2 = −2 ÷ 2 = −1，所以是 y = −1。"
+      },
+      "more": [
+       {
+        "en": "Same y, different x → vertical line x = ...",
+        "zh": "y 相同、x 不同 → 竖线 x = …"
+       },
+       {
+        "en": "Same x, different y → horizontal line y = ...",
+        "zh": "x 相同、y 不同 → 横线 y = …"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "To describe a reflection, I find the line exactly halfway between matching corners, then write: Shape A has been reflected in the line x = −1 to give shape B.",
+       "zh": "描述反射时，我找对应顶点正中间的线，然后写：Shape A has been reflected in the line x = −1 to give shape B。"
+      },
+      "show": {
+       "en": "Put two identical toys facing each other on the table. Lay a pencil exactly halfway between them: that pencil is the mirror line.",
+       "zh": "把两个一样的玩具面对面放在桌上，在它们正中间放一支铅笔：这支铅笔就是镜面线。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Write the full answer",
+      "zh": "写出完整答案"
+     },
+     "points": [
+      {
+       "en": "Describe fully means say BOTH: it is a reflection, and the equation of the mirror line.",
+       "zh": "完整描述要说两样：这是反射，以及镜面线的方程。"
+      },
+      {
+       "en": "Write: Shape A has been reflected in the line y = −2 to give shape B.",
+       "zh": "写：Shape A has been reflected in the line y = −2 to give shape B。"
+      },
+      {
+       "en": "Check: fold your page along that line in your head. A must land exactly on B.",
+       "zh": "检查：想象沿这条线对折，A 必须正好落在 B 上。"
+      }
+     ],
+     "remember": {
+      "en": "reflection + the equation of the line",
+      "zh": "反射 + 直线方程"
+     },
+     "img": {
+      "src": "lyra/ms6-describe.svg",
+      "alt": {
+       "en": "Write the full description",
+       "zh": "写完整描述"
+      },
+      "caption": {
+       "en": "Say reflection and give the line.",
+       "zh": "说出反射并给出直线。"
+      }
+     },
+     "quick": {
+      "q": "Which answer describes the reflection fully?",
+      "qzh": "哪个答案描述得完整？",
+      "options": [
+       "Shape A has been reflected in the line y = −2 to give shape B.",
+       "Shape A has been flipped to give shape B."
+      ],
+      "answer": 0,
+      "ozh": {
+       "Shape A has been reflected in the line y = −2 to give shape B.": "图形 A 沿直线 y = −2 反射得到图形 B。",
+       "Shape A has been flipped to give shape B.": "图形 A 翻过来得到图形 B。"
+      },
+      "why": {
+       "en": "A full answer names the transformation (reflected) AND the mirror line (y = −2).",
+       "zh": "完整答案要说出变换（反射）和镜面线（y = −2）。"
+      },
+      "wrong": {
+       "Shape A has been flipped to give shape B.": {
+        "en": "This does not say which line. Without the equation of the mirror line you lose the marks.",
+        "zh": "这里没说是哪条线。没有镜面线的方程就会丢分。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Matching corners at y = 1 and y = −5: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2. Answer: Shape A has been reflected in the line y = −2 to give shape B.",
+       "zh": "对应顶点在 y = 1 和 y = −5：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。答案：Shape A has been reflected in the line y = −2 to give shape B。"
+      },
+      "more": [
+       {
+        "en": "Use the word reflected, not flipped",
+        "zh": "用 reflected，不要用 flipped"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "A full description says it is a reflection and gives the equation of the mirror line, in one complete sentence.",
+       "zh": "完整描述要说是反射，并给出镜面线的方程，写成一个完整的句子。"
+      },
+      "show": {
+       "en": "Draw two matching triangles on squared paper, then say the full sentence out loud to Mum.",
+       "zh": "在方格纸上画两个对应的三角形，然后对妈妈大声说出完整的句子。"
+      }
+     }
+    }
+   ]
   }
  ]
 }
