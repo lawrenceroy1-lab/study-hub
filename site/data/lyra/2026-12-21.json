@@ -13,16 +13,18 @@
    "date": "2026-12-21",
    "kind": "homework",
    "title": {
-    "en": "Changes and evidence",
-    "zh": "变化与证据"
+    "en": "Changes and evidence + Geography: Erosion and transport",
+    "zh": "变化与证据 + 地理：侵蚀和搬运"
    },
    "book": [
     "A5",
-    "A6"
+    "A6",
+    "GE2"
    ],
    "activities": [
     "science-1221-task",
-    "science-1221-practice"
+    "science-1221-practice",
+    "geo-20261221"
    ],
    "message": {
     "en": "Do the written task before the short quiz.",
@@ -55,12 +57,13 @@
    "date": "2026-12-23",
    "kind": "workbook",
    "title": {
-    "en": "Enzymes and substitution",
-    "zh": "酶与代入"
+    "en": "Enzymes and substitution + geography: upper course landforms",
+    "zh": "酶与代入 + 地理：上游地貌"
    },
    "book": [
     "A8",
     "C4",
+    "GE3",
     "MA3",
     "MA4"
    ],
@@ -78,15 +81,17 @@
    "date": "2026-12-24",
    "kind": "homework",
    "title": {
-    "en": "Using the EM spectrum",
-    "zh": "电磁波谱的应用"
+    "en": "Using the EM spectrum + Geography: Waterfalls and valleys",
+    "zh": "电磁波谱的应用 + 地理：瀑布和山谷"
    },
    "book": [
-    "B8"
+    "B8",
+    "GE3"
    ],
    "activities": [
     "science-1224-task",
-    "science-1224-practice"
+    "science-1224-practice",
+    "geo-20261224"
    ],
    "message": {
     "en": "Do the written task before the short quiz.",
@@ -139,8 +144,8 @@
    "date": "2026-12-27",
    "kind": "workbook",
    "title": {
-    "en": "Absorption and factorising",
-    "zh": "吸收与因式分解"
+    "en": "Absorption and factorising + geography: meanders, floodplains and levees",
+    "zh": "吸收与因式分解 + 地理：曲流、河漫滩和天然堤"
    },
    "book": [
     "A4",
@@ -149,6 +154,7 @@
     "B5",
     "B8",
     "C5",
+    "GE4",
     "MA5",
     "MA6"
    ],
@@ -2076,107 +2082,149 @@
      "img": "lyra/a4-count-many.svg"
     },
     {
-     "q": "Ratio of carbon : oxygen in CO₂?",
+     "q": "Which landform is found in the upper course?",
+     "qzh": "哪种地貌出现在上游？",
      "options": [
-      "2 : 1",
-      "1 : 2",
-      "1 : 1",
-      "3 : 1"
+      "oxbow lake",
+      "floodplain",
+      "interlocking spurs"
      ],
-     "answer": 1,
+     "answer": 2,
+     "ozh": {
+      "interlocking spurs": "交错山嘴",
+      "oxbow lake": "牛轭湖",
+      "floodplain": "河漫滩"
+     },
      "why": {
-      "en": "Read the formula: CO₂ = 1 carbon (no number means 1) and 2 oxygens. Write the ratio in the same order as the question: carbon : oxygen = 1 : 2.",
-      "zh": "看化学式：CO₂ = 1 个碳（没写数字就是 1）和 2 个氧。按题目的顺序写比：碳 : 氧 = 1 : 2。"
+      "en": "Interlocking spurs form where the young river winds around ridges high in the hills.",
+      "zh": "交错山嘴形成在年轻的河流在山里绕着山脊流的地方。"
      },
      "wrong": {
-      "2 : 1": {
-       "en": "This is oxygen : carbon, the wrong order. The question asks carbon first.",
-       "zh": "这是氧 : 碳，顺序反了。题目要碳在前。"
+      "oxbow lake": {
+       "en": "Oxbow lakes are in the lower course.",
+       "zh": "牛轭湖在下游。"
       },
-      "1 : 1": {
-       "en": "That would be CO (carbon monoxide). The small 2 means two oxygens.",
-       "zh": "那是 CO（一氧化碳）。小的 2 表示两个氧。"
-      },
-      "3 : 1": {
-       "en": "There are 3 atoms in TOTAL, but the ratio compares carbon (1) with oxygen (2).",
-       "zh": "总共有 3 个原子，但比是碳（1）比氧（2）。"
+      "floodplain": {
+       "en": "Floodplains are flat land in the middle and lower course.",
+       "zh": "河漫滩是中下游的平地。"
       }
-     },
-     "qzh": "CO₂ 里碳 : 氧的比是多少？",
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
-     },
-     "img": "lyra/a4-count-many.svg"
+     }
     },
     {
-     "q": "Bubbles of a new gas appear when two liquids are mixed. This is a sign of a...",
+     "q": "A waterfall forms where...",
+     "qzh": "瀑布形成在……",
      "options": [
-      "chemical change",
-      "physical change",
-      "melting point",
-      "fair test"
+      "soft rock lies on top of hard rock",
+      "the river reaches the sea",
+      "hard rock lies on top of soft rock"
+     ],
+     "answer": 2,
+     "ozh": {
+      "hard rock lies on top of soft rock": "硬岩压在软岩上",
+      "soft rock lies on top of hard rock": "软岩压在硬岩上",
+      "the river reaches the sea": "河流到达大海"
+     },
+     "why": {
+      "en": "The soft rock below erodes faster, undercutting the hard rock above.",
+      "zh": "下面的软岩侵蚀更快，掏空上面的硬岩。"
+     },
+     "wrong": {
+      "soft rock lies on top of hard rock": {
+       "en": "It is the other way round: HARD rock on top.",
+       "zh": "反过来了：硬岩在上面。"
+      },
+      "the river reaches the sea": {
+       "en": "That is the mouth. Waterfalls are in the upper course.",
+       "zh": "那是河口。瀑布在上游。"
+      }
+     }
+    },
+    {
+     "q": "What is the steep-sided valley left behind as a waterfall retreats?",
+     "qzh": "瀑布后退时留下的陡峭山谷叫什么？",
+     "options": [
+      "a meander",
+      "an estuary",
+      "a gorge"
+     ],
+     "answer": 2,
+     "ozh": {
+      "a gorge": "峡谷",
+      "a meander": "曲流",
+      "an estuary": "河口湾"
+     },
+     "why": {
+      "en": "Each collapse moves the waterfall back upstream, leaving a narrow, steep gorge.",
+      "zh": "每次崩塌都让瀑布向上游后退，留下狭窄陡峭的峡谷。"
+     },
+     "wrong": {
+      "a meander": {
+       "en": "A meander is a bend in the river.",
+       "zh": "曲流是河的弯道。"
+      },
+      "an estuary": {
+       "en": "An estuary is the tidal mouth of a river.",
+       "zh": "河口湾是受潮汐影响的河口。"
+      }
+     }
+    },
+    {
+     "q": "What forms at the bottom of a waterfall?",
+     "qzh": "瀑布底部会形成什么？",
+     "options": [
+      "an oxbow lake",
+      "a plunge pool",
+      "a levee"
+     ],
+     "answer": 1,
+     "ozh": {
+      "a plunge pool": "跌水潭",
+      "an oxbow lake": "牛轭湖",
+      "a levee": "天然堤"
+     },
+     "why": {
+      "en": "Water and falling rocks swirl at the base and erode a deep hole: a plunge pool.",
+      "zh": "水和落石在底部旋转，侵蚀出一个深坑：跌水潭。"
+     },
+     "wrong": {
+      "an oxbow lake": {
+       "en": "Oxbow lakes form from meanders in the lower course.",
+       "zh": "牛轭湖由下游的曲流形成。"
+      },
+      "a levee": {
+       "en": "Levees are raised banks formed by flooding in the lower course.",
+       "zh": "天然堤是下游洪水形成的高河岸。"
+      }
+     }
+    },
+    {
+     "q": "Which word describes the shape of a valley in the upper course?",
+     "qzh": "上游山谷的形状是什么？",
+     "options": [
+      "V-shaped",
+      "flat and wide",
+      "U-shaped"
      ],
      "answer": 0,
-     "why": {
-      "en": "A new gas appearing means a NEW substance was made, which is the sign of a chemical change. (Other signs: colour change, heat or light given out, a new solid.)",
-      "zh": "出现新的气体表示生成了新物质，这是化学变化的标志。（其他标志：颜色变化、放热或发光、生成新固体。）"
-     },
-     "wrong": {
-      "physical change": {
-       "en": "A physical change makes no new substance. New gas bubbles mean something new was made.",
-       "zh": "物理变化不产生新物质。新的气泡表示有新东西生成。"
-      },
-      "melting point": {
-       "en": "Melting point is a temperature, not a sign of a reaction.",
-       "zh": "熔点是一个温度，不是反应的标志。"
-      },
-      "fair test": {
-       "en": "A fair test is a way of planning an experiment, not something you observe.",
-       "zh": "公平测试是设计实验的方法，不是观察到的现象。"
-      }
-     },
-     "qzh": "两种液体混合时冒出了新气体的气泡。这是……的标志。",
      "ozh": {
-      "chemical change": "化学变化",
-      "physical change": "物理变化",
-      "melting point": "熔点",
-      "fair test": "公平测试"
+      "V-shaped": "V 形",
+      "U-shaped": "U 形",
+      "flat and wide": "平而宽"
      },
-     "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
-     },
-     "img": "lyra/a6-chemical.svg"
-    },
-    {
-     "q": "Simplify the ratio 6 : 9.",
-     "options": [
-      "3 : 2",
-      "2 : 3",
-      "1 : 3",
-      "6 : 3"
-     ],
-     "answer": 1,
      "why": {
-      "en": "Simplify a ratio by dividing BOTH sides by the same number, the biggest that goes into both (the HCF). 3 goes into 6 and 9: 6 ÷ 3 = 2, 9 ÷ 3 = 3, so 2 : 3.",
-      "zh": "化简比要把两边除以同一个数，用能同时整除的最大数（最大公因数）。3 能整除 6 和 9：6 ÷ 3 = 2，9 ÷ 3 = 3，所以是 2 : 3。"
+      "en": "Vertical erosion cuts down and the sides slip in, making a V.",
+      "zh": "垂直侵蚀向下切，两边滑落，形成 V 形。"
      },
      "wrong": {
-      "3 : 2": {
-       "en": "This swaps the order. The 6 came first, so its part (2) comes first.",
-       "zh": "这把顺序换了。6 在前面，所以它的 2 在前面。"
+      "U-shaped": {
+       "en": "U-shaped valleys are carved by glaciers, not rivers.",
+       "zh": "U 形谷是冰川切出来的，不是河流。"
       },
-      "1 : 3": {
-       "en": "1 : 3 is the same as 3 : 9, not 6 : 9. Both sides must be divided by the same number.",
-       "zh": "1 : 3 等于 3 : 9，不等于 6 : 9。两边要除以同一个数。"
-      },
-      "6 : 3": {
-       "en": "Only the 9 was divided. Divide BOTH sides by 3.",
-       "zh": "只除了 9。两边都要除以 3。"
+      "flat and wide": {
+       "en": "Flat, wide valleys are in the lower course.",
+       "zh": "平而宽的山谷在下游。"
       }
-     },
-     "qzh": "化简比 6 : 9。"
+     }
     },
     {
      "q": "Expand 5(2x − 3)",
@@ -2397,64 +2445,6 @@
       "−6x + 3": {
        "en": "Check the sign: −3 × 1 = −3.",
        "zh": "检查符号：−3 × 1 = −3。"
-      }
-     }
-    },
-    {
-     "q": "Expand 3(x + 4)",
-     "qzh": "展开 3(x + 4)",
-     "options": [
-      "3x + 12",
-      "3x + 4",
-      "4x + 7",
-      "3x − 12"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "3 × x = 3x and 3 × 4 = 12. Answer: 3x + 12.",
-      "zh": "3 × x = 3x，3 × 4 = 12。答案：3x + 12。"
-     },
-     "wrong": {
-      "3x + 4": {
-       "en": "Multiply EVERY term in the bracket by 3, including 4.",
-       "zh": "括号里的每一项都要乘 3，包括 4。"
-      },
-      "4x + 7": {
-       "en": "Expanding means multiplying, not adding.",
-       "zh": "展开是乘，不是加。"
-      },
-      "3x − 12": {
-       "en": "Check the sign: 3 × 4 = 12.",
-       "zh": "检查符号：3 × 4 = 12。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of x² + 2 when x = −3",
-     "qzh": "当 x = −3 时，求 x² + 2 的值",
-     "options": [
-      "−7",
-      "11",
-      "−4",
-      "7"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "(−3)² = 9, then 9 + 2 = 11.",
-      "zh": "(−3)² = 9，然后 9 + 2 = 11。"
-     },
-     "wrong": {
-      "−7": {
-       "en": "(−3)² = (−3) × (−3) = 9. A negative times a negative is positive.",
-       "zh": "(−3)² = (−3) × (−3) = 9。负负得正。"
-      },
-      "−4": {
-       "en": "x² means x × x, not 2 × x.",
-       "zh": "x² 表示 x × x，不是 2 × x。"
-      },
-      "7": {
-       "en": "Add 2, do not subtract it.",
-       "zh": "要加 2，不是减。"
       }
      }
     }
@@ -2903,112 +2893,149 @@
      "img": "lyra/b8-spectrum.svg"
     },
     {
-     "q": "Humans can hear about...",
+     "q": "Which of these is a lower course landform?",
+     "qzh": "哪个是下游地貌？",
      "options": [
-      "20 Hz to 20,000 Hz",
-      "2 Hz to 200 Hz",
-      "200 Hz to 2,000 Hz",
-      "20,000 Hz to 200,000 Hz"
+      "interlocking spur",
+      "waterfall",
+      "levee"
      ],
-     "answer": 0,
+     "answer": 2,
+     "ozh": {
+      "levee": "天然堤",
+      "waterfall": "瀑布",
+      "interlocking spur": "交错山嘴"
+     },
      "why": {
-      "en": "The human audible range is about 20 Hz to 20,000 Hz.",
-      "zh": "人类的可听范围大约是 20 到 20,000 赫兹。"
+      "en": "Levees form on the wide, flat floodplain of the lower course.",
+      "zh": "天然堤形成在下游宽阔平坦的河漫滩上。"
      },
      "wrong": {
-      "2 Hz to 200 Hz": {
-       "en": "This misses almost all of human hearing. We can hear up to about 20,000 Hz.",
-       "zh": "这几乎漏掉了人类听力的全部。我们能听到大约 20,000 Hz。"
+      "waterfall": {
+       "en": "Waterfalls are upper course landforms.",
+       "zh": "瀑布是上游地貌。"
       },
-      "200 Hz to 2,000 Hz": {
-       "en": "This range is too small. Humans hear from about 20 Hz to 20,000 Hz.",
-       "zh": "这个范围太小了。人类能听到约 20 Hz 到 20,000 Hz。"
-      },
-      "20,000 Hz to 200,000 Hz": {
-       "en": "Above 20,000 Hz is ULTRASOUND, which humans cannot hear (bats and dolphins can).",
-       "zh": "20,000 Hz 以上是超声波，人听不到（蝙蝠和海豚能听到）。"
+      "interlocking spur": {
+       "en": "Interlocking spurs are in the upper course.",
+       "zh": "交错山嘴在上游。"
       }
-     },
-     "qzh": "人能听到的范围大约是……",
-     "example": {
-      "en": "Humans hear from 20 Hz to 20 000 Hz. A dog whistle is higher than 20 000 Hz, so dogs hear it and we do not.",
-      "zh": "人能听到 20 Hz 到 20 000 Hz。狗哨高于 20 000 Hz，狗能听到，我们听不到。"
-     },
-     "img": "lyra/b2-audible.svg"
+     }
     },
     {
-     "q": "5 complete waves pass a point every second. The frequency is...",
+     "q": "What are levees?",
+     "qzh": "什么是天然堤？",
      "options": [
-      "1/5 Hz",
-      "5 Hz",
-      "5 dB",
-      "50 Hz"
+      "raised banks built up by deposits from floods",
+      "deep pools under waterfalls",
+      "small rivers that join a big one"
+     ],
+     "answer": 0,
+     "ozh": {
+      "raised banks built up by deposits from floods": "洪水沉积堆起的高河岸",
+      "deep pools under waterfalls": "瀑布下的深潭",
+      "small rivers that join a big one": "汇入大河的小河"
+     },
+     "why": {
+      "en": "In floods the heaviest load is dropped right next to the channel. Many floods build these deposits into raised banks.",
+      "zh": "洪水时最重的负载放在紧挨河道的地方。多次洪水后堆成高河岸。"
+     },
+     "wrong": {
+      "deep pools under waterfalls": {
+       "en": "Those are plunge pools.",
+       "zh": "那是跌水潭。"
+      },
+      "small rivers that join a big one": {
+       "en": "Those are tributaries.",
+       "zh": "那是支流。"
+      }
+     }
+    },
+    {
+     "q": "What happens on the OUTSIDE of a meander bend?",
+     "qzh": "曲流弯道外侧发生什么？",
+     "options": [
+      "fast water erodes the bank, making a river cliff",
+      "the river stops flowing",
+      "slow water deposits sand, making a slip-off slope"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fast water erodes the bank, making a river cliff": "快速的水侵蚀河岸，形成河岸崖",
+      "slow water deposits sand, making a slip-off slope": "缓慢的水沉积沙子，形成滑走坡",
+      "the river stops flowing": "河流停止流动"
+     },
+     "why": {
+      "en": "The fastest, deepest water swings to the outside of the bend and erodes it.",
+      "zh": "最快最深的水甩向弯道外侧并侵蚀它。"
+     },
+     "wrong": {
+      "slow water deposits sand, making a slip-off slope": {
+       "en": "That is the INSIDE of the bend.",
+       "zh": "那是弯道内侧。"
+      },
+      "the river stops flowing": {
+       "en": "The river keeps flowing. It is fastest on the outside.",
+       "zh": "河流一直在流，外侧最快。"
+      }
+     }
+    },
+    {
+     "q": "Why is the heaviest material dropped right next to the river in a flood?",
+     "qzh": "为什么洪水时最重的物质放在紧挨河边的地方？",
+     "options": [
+      "heavy material floats",
+      "the water slows down as soon as it leaves the channel",
+      "the water speeds up on the floodplain"
      ],
      "answer": 1,
+     "ozh": {
+      "the water slows down as soon as it leaves the channel": "水一离开河道就变慢",
+      "the water speeds up on the floodplain": "水在河漫滩上变快",
+      "heavy material floats": "重的物质会浮起来"
+     },
      "why": {
-      "en": "Frequency = waves per second. 5 per second = 5 Hz.",
-      "zh": "频率 = 每秒的波数。每秒 5 个 = 5 Hz。"
+      "en": "Leaving the deep channel, the water spreads out, becomes shallow and slows, so it drops the heaviest load first.",
+      "zh": "离开深河道后，水散开变浅变慢，所以先放下最重的负载。"
      },
      "wrong": {
-      "1/5 Hz": {
-       "en": "1/5 Hz would be one wave every 5 seconds. Here 5 waves pass EVERY second.",
-       "zh": "1/5 Hz 是 5 秒一个波。这里是每秒 5 个波。"
+      "the water speeds up on the floodplain": {
+       "en": "It slows down, which is why it deposits.",
+       "zh": "水是变慢，所以才沉积。"
       },
-      "5 dB": {
-       "en": "Decibels measure LOUDNESS, not frequency. Frequency is in hertz (Hz).",
-       "zh": "分贝测的是响度，不是频率。频率的单位是赫兹（Hz）。"
-      },
-      "50 Hz": {
-       "en": "50 Hz would be 50 waves every second. There are only 5.",
-       "zh": "50 Hz 是每秒 50 个波。这里只有 5 个。"
+      "heavy material floats": {
+       "en": "Heavy material sinks first.",
+       "zh": "重的物质先沉下去。"
       }
-     },
-     "qzh": "每秒有 5 个完整的波经过一个点。频率是……",
-     "example": {
-      "en": "Frequency = waves per second. 5 waves pass you in 1 second = 5 Hz.",
-      "zh": "频率 = 每秒经过的波数。1 秒有 5 个波经过 = 5 Hz。"
-     },
-     "img": "lyra/b1-frequency.svg"
+     }
     },
     {
-     "q": "Writing looks back to front in a plane mirror. The image is...",
+     "q": "What is found on the INSIDE of a meander bend?",
+     "qzh": "曲流弯道内侧有什么？",
      "options": [
-      "laterally inverted",
-      "refracted",
-      "dispersed",
-      "absorbed"
+      "a waterfall",
+      "a slip-off slope",
+      "a river cliff"
      ],
-     "answer": 0,
+     "answer": 1,
+     "ozh": {
+      "a slip-off slope": "滑走坡",
+      "a river cliff": "河岸崖",
+      "a waterfall": "瀑布"
+     },
      "why": {
-      "en": "A plane mirror reflects each point straight back, so left and right swap over: the image is laterally inverted (lateral = side). That is why AMBULANCE is written backwards on the front of ambulances.",
-      "zh": "平面镜把每个点直直反射回来，所以左右对调：像是左右颠倒的（lateral = 侧面）。所以救护车前面的 AMBULANCE 是反着写的。"
+      "en": "Slow, shallow water on the inside drops sand and gravel, building a gentle slip-off slope.",
+      "zh": "内侧又慢又浅的水放下沙子和砾石，堆成平缓的滑走坡。"
      },
      "wrong": {
-      "refracted": {
-       "en": "Refraction is light bending as it passes INTO a new material, not bouncing off a mirror.",
-       "zh": "折射是光进入新物质时弯折，不是从镜子上反弹。"
+      "a river cliff": {
+       "en": "The river cliff is on the OUTSIDE where erosion happens.",
+       "zh": "河岸崖在发生侵蚀的外侧。"
       },
-      "dispersed": {
-       "en": "Dispersion is white light splitting into colours.",
-       "zh": "色散是白光分成颜色。"
-      },
-      "absorbed": {
-       "en": "If the light were absorbed, you would see no image at all.",
-       "zh": "如果光被吸收了，就根本看不到像。"
+      "a waterfall": {
+       "en": "Waterfalls are in the upper course.",
+       "zh": "瀑布在上游。"
       }
-     },
-     "qzh": "在平面镜里，字看起来是反的。这个像是……",
-     "ozh": {
-      "laterally inverted": "左右颠倒的",
-      "refracted": "折射的",
-      "dispersed": "色散的",
-      "absorbed": "被吸收的"
-     },
-     "example": {
-      "en": "Raise your right hand in a mirror: your image raises its left. Left and right swap. That is lateral inversion.",
-      "zh": "在镜子前举右手，镜中人举的是左手。左右互换 = 左右颠倒。"
-     },
-     "img": "lyra/b5-lateral.svg"
+     }
     },
     {
      "q": "Factorise fully 12x − 6",
@@ -3234,59 +3261,6 @@
       "2x + 7": {
        "en": "x × x = x², not 2x.",
        "zh": "x × x = x²，不是 2x。"
-      }
-     }
-    },
-    {
-     "q": "Expand (x − 1)(x + 6)",
-     "qzh": "展开 (x − 1)(x + 6)",
-     "options": [
-      "x² + 5x − 6",
-      "x² − 6",
-      "x² − 6x + 5",
-      "2x + 5"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "x × x = x², x × 6 = 6x, −1 × x = −x, −1 × 6 = −6. Collect: x² + 5x − 6.",
-      "zh": "x × x = x²，x × 6 = 6x，−1 × x = −x，−1 × 6 = −6。合并：x² + 5x − 6。"
-     },
-     "wrong": {
-      "x² − 6": {
-       "en": "You missed the middle terms. Multiply every term by every term (4 multiplications).",
-       "zh": "你漏了中间项。每一项都要乘每一项（共 4 次乘法）。"
-      },
-      "x² − 6x + 5": {
-       "en": "The x term comes from ADDING, the number from MULTIPLYING.",
-       "zh": "x 项来自相加，常数来自相乘。"
-      },
-      "2x + 5": {
-       "en": "x × x = x², not 2x.",
-       "zh": "x × x = x²，不是 2x。"
-      }
-     }
-    },
-    {
-     "q": "Factorise fully 5x + 20",
-     "qzh": "完全因式分解 5x + 20",
-     "options": [
-      "5(x + 4)",
-      "5(x − 4)",
-      "5x(1 + 4)"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The HCF of 5 and 20 is 5. 5x ÷ 5 = x, 20 ÷ 5 = 4. Check: 5 × (x + 4) = 5x + 20.",
-      "zh": "5 和 20 的最大公因数是 5。5x ÷ 5 = x，20 ÷ 5 = 4。检查：5 × (x + 4) = 5x + 20。"
-     },
-     "wrong": {
-      "5(x − 4)": {
-       "en": "Expand to check: the sign of the second term has changed.",
-       "zh": "展开检查一下：第二项的符号变了。"
-      },
-      "5x(1 + 4)": {
-       "en": "x is not in both terms, so x cannot go outside the bracket.",
-       "zh": "x 不在两项中都有，所以不能提到括号外。"
       }
      }
     }
@@ -3941,6 +3915,402 @@
       "8": {
        "en": "−2x means −2 × x, not −2 + x.",
        "zh": "−2x 表示 −2 × x，不是 −2 + x。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo-20261221",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🌍",
+   "title": {
+    "en": "Geography: Erosion and transport · Homework quiz",
+    "zh": "地理：侵蚀和搬运 · 作业小测"
+   },
+   "subtitle": {
+    "en": "6 questions",
+    "zh": "6 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on erosion and transport.",
+    "zh": "我现在能回答关于侵蚀和搬运的问题。"
+   },
+   "questions": [
+    {
+     "q": "Rocks in a river bang into each other and become smaller and rounder. Which process is this?",
+     "qzh": "河里的石头互相碰撞，变得更小更圆。这是哪种过程？",
+     "options": [
+      "abrasion",
+      "solution",
+      "attrition"
+     ],
+     "answer": 2,
+     "ozh": {
+      "attrition": "碰撞磨圆",
+      "abrasion": "刮擦",
+      "solution": "溶蚀"
+     },
+     "why": {
+      "en": "Attrition is when the rocks hit EACH OTHER. That is why stones downstream are small and round.",
+      "zh": "碰撞磨圆就是石头互相撞击。所以下游的石头又小又圆。"
+     },
+     "wrong": {
+      "abrasion": {
+       "en": "Abrasion is rocks scraping the BED and BANKS, not each other.",
+       "zh": "刮擦是石头擦河床和河岸，不是互相撞。"
+      },
+      "solution": {
+       "en": "Solution is dissolving rock in water.",
+       "zh": "溶蚀是岩石溶解在水里。"
+      }
+     }
+    },
+    {
+     "q": "Why does a river deposit its load?",
+     "qzh": "河流为什么会沉积负载？",
+     "options": [
+      "the water gets colder",
+      "it slows down and loses energy",
+      "it speeds up after rain"
+     ],
+     "answer": 1,
+     "ozh": {
+      "it slows down and loses energy": "它变慢、失去能量",
+      "it speeds up after rain": "下雨后它变快",
+      "the water gets colder": "水变冷了"
+     },
+     "why": {
+      "en": "A slower river has less energy, so it cannot carry as much and drops the heaviest load first.",
+      "zh": "河流变慢就失去能量，带不动那么多，先放下最重的负载。"
+     },
+     "wrong": {
+      "it speeds up after rain": {
+       "en": "Faster water has MORE energy, so it carries more and erodes more.",
+       "zh": "水更快就有更多能量，搬运更多、侵蚀更多。"
+      },
+      "the water gets colder": {
+       "en": "Temperature is not the reason. Speed and energy are.",
+       "zh": "原因不是温度，是速度和能量。"
+      }
+     }
+    },
+    {
+     "q": "Which erosion process works best on limestone and chalk?",
+     "qzh": "哪种侵蚀过程对石灰岩和白垩最有效？",
+     "options": [
+      "solution",
+      "deposition",
+      "traction"
+     ],
+     "answer": 0,
+     "ozh": {
+      "solution": "溶蚀",
+      "traction": "推移",
+      "deposition": "沉积"
+     },
+     "why": {
+      "en": "Limestone and chalk slowly dissolve in slightly acidic river water: solution.",
+      "zh": "石灰岩和白垩在略带酸性的河水里慢慢溶解：溶蚀。"
+     },
+     "wrong": {
+      "traction": {
+       "en": "Traction is rolling boulders, a type of transport.",
+       "zh": "推移是滚动大石头，是一种搬运。"
+      },
+      "deposition": {
+       "en": "Deposition is dropping load, not eroding.",
+       "zh": "沉积是放下负载，不是侵蚀。"
+      }
+     }
+    },
+    {
+     "q": "Rocks carried by the river scrape against the river bed like sandpaper. Which process is this?",
+     "qzh": "河水带着的石头像砂纸一样刮擦河床。这是哪种过程？",
+     "options": [
+      "attrition",
+      "solution",
+      "abrasion"
+     ],
+     "answer": 2,
+     "ozh": {
+      "abrasion": "刮擦",
+      "attrition": "碰撞磨圆",
+      "solution": "溶蚀"
+     },
+     "why": {
+      "en": "Abrasion: the load rubs against the bed and banks and wears them away.",
+      "zh": "刮擦：负载摩擦河床和河岸，把它们磨掉。"
+     },
+     "wrong": {
+      "attrition": {
+       "en": "Attrition is rocks hitting each other, not the bed.",
+       "zh": "碰撞是石头互撞，不是擦河床。"
+      },
+      "solution": {
+       "en": "Solution is dissolving rock.",
+       "zh": "溶蚀是溶解岩石。"
+      }
+     }
+    },
+    {
+     "q": "Where does a river deposit most material?",
+     "qzh": "河流在哪里沉积最多？",
+     "options": [
+      "where it flows fastest",
+      "at the top of a waterfall",
+      "where it slows down, such as the inside of a bend"
+     ],
+     "answer": 2,
+     "ozh": {
+      "where it slows down, such as the inside of a bend": "变慢的地方，比如弯道内侧",
+      "where it flows fastest": "流得最快的地方",
+      "at the top of a waterfall": "瀑布顶上"
+     },
+     "why": {
+      "en": "Deposition happens where the water slows and loses energy, such as the inside of a bend or the mouth.",
+      "zh": "在水变慢、失去能量的地方沉积，比如弯道内侧或河口。"
+     },
+     "wrong": {
+      "where it flows fastest": {
+       "en": "Fast water has the most energy, so it erodes rather than deposits.",
+       "zh": "快速的水能量最大，所以是侵蚀而不是沉积。"
+      },
+      "at the top of a waterfall": {
+       "en": "Water is fast at a waterfall, so it erodes there.",
+       "zh": "瀑布处水很快，所以那里是侵蚀。"
+      }
+     }
+    },
+    {
+     "q": "Which one is a way of TRANSPORT, not erosion?",
+     "qzh": "哪个是搬运方式，不是侵蚀？",
+     "options": [
+      "hydraulic action",
+      "saltation",
+      "abrasion"
+     ],
+     "answer": 1,
+     "ozh": {
+      "saltation": "跃移",
+      "abrasion": "刮擦",
+      "hydraulic action": "水力作用"
+     },
+     "why": {
+      "en": "Saltation is pebbles bouncing along: a way of moving the load.",
+      "zh": "跃移是卵石跳着前进：一种移动负载的方式。"
+     },
+     "wrong": {
+      "abrasion": {
+       "en": "Abrasion wears away the bed: erosion.",
+       "zh": "刮擦磨掉河床：是侵蚀。"
+      },
+      "hydraulic action": {
+       "en": "Hydraulic action is the force of water: erosion.",
+       "zh": "水力作用是水的力量：是侵蚀。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo-20261224",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🌍",
+   "title": {
+    "en": "Geography: Waterfalls and valleys · Homework quiz",
+    "zh": "地理：瀑布和山谷 · 作业小测"
+   },
+   "subtitle": {
+    "en": "6 questions",
+    "zh": "6 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on waterfalls and valleys.",
+    "zh": "我现在能回答关于瀑布和山谷的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which process deepens a plunge pool?",
+     "qzh": "哪个过程让跌水潭变深？",
+     "options": [
+      "abrasion by swirling rocks",
+      "the water freezing",
+      "deposition of mud"
+     ],
+     "answer": 0,
+     "ozh": {
+      "abrasion by swirling rocks": "旋转石头的刮擦",
+      "deposition of mud": "泥沙沉积",
+      "the water freezing": "水结冰"
+     },
+     "why": {
+      "en": "Rocks that fall from the overhang swirl round in the pool and scrape it deeper: abrasion (with hydraulic action).",
+      "zh": "从悬岩掉下的石头在潭里旋转，把它刮得更深：刮擦（加上水力作用）。"
+     },
+     "wrong": {
+      "deposition of mud": {
+       "en": "Deposition fills holes up. It does not deepen them.",
+       "zh": "沉积会把坑填满，不会让它变深。"
+      },
+      "the water freezing": {
+       "en": "Freezing is not the main process at a waterfall.",
+       "zh": "结冰不是瀑布的主要过程。"
+      }
+     }
+    },
+    {
+     "q": "Which word describes the shape of a valley in the upper course?",
+     "qzh": "上游山谷的形状是什么？",
+     "options": [
+      "V-shaped",
+      "flat and wide",
+      "U-shaped"
+     ],
+     "answer": 0,
+     "ozh": {
+      "V-shaped": "V 形",
+      "U-shaped": "U 形",
+      "flat and wide": "平而宽"
+     },
+     "why": {
+      "en": "Vertical erosion cuts down and the sides slip in, making a V.",
+      "zh": "垂直侵蚀向下切，两边滑落，形成 V 形。"
+     },
+     "wrong": {
+      "U-shaped": {
+       "en": "U-shaped valleys are carved by glaciers, not rivers.",
+       "zh": "U 形谷是冰川切出来的，不是河流。"
+      },
+      "flat and wide": {
+       "en": "Flat, wide valleys are in the lower course.",
+       "zh": "平而宽的山谷在下游。"
+      }
+     }
+    },
+    {
+     "q": "Why does the overhang at a waterfall collapse?",
+     "qzh": "瀑布的悬岩为什么会崩塌？",
+     "options": [
+      "the soft rock underneath has been eroded, so nothing supports it",
+      "fish push it over",
+      "the hard rock dissolves in the rain"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the soft rock underneath has been eroded, so nothing supports it": "下面的软岩被侵蚀了，没有支撑",
+      "the hard rock dissolves in the rain": "硬岩被雨溶解",
+      "fish push it over": "鱼把它推倒"
+     },
+     "why": {
+      "en": "Undercutting removes the soft rock below. The hard rock is left hanging with no support, so it falls.",
+      "zh": "掏空作用去掉了下面的软岩。硬岩悬空没有支撑，就会掉下来。"
+     },
+     "wrong": {
+      "the hard rock dissolves in the rain": {
+       "en": "Hard rock is resistant. It falls because it is undercut.",
+       "zh": "硬岩耐侵蚀。它掉下来是因为被掏空。"
+      },
+      "fish push it over": {
+       "en": "Fish do not move rocks!",
+       "zh": "鱼不会推石头！"
+      }
+     }
+    },
+    {
+     "q": "What forms at the bottom of a waterfall?",
+     "qzh": "瀑布底部会形成什么？",
+     "options": [
+      "an oxbow lake",
+      "a plunge pool",
+      "a levee"
+     ],
+     "answer": 1,
+     "ozh": {
+      "a plunge pool": "跌水潭",
+      "an oxbow lake": "牛轭湖",
+      "a levee": "天然堤"
+     },
+     "why": {
+      "en": "Water and falling rocks swirl at the base and erode a deep hole: a plunge pool.",
+      "zh": "水和落石在底部旋转，侵蚀出一个深坑：跌水潭。"
+     },
+     "wrong": {
+      "an oxbow lake": {
+       "en": "Oxbow lakes form from meanders in the lower course.",
+       "zh": "牛轭湖由下游的曲流形成。"
+      },
+      "a levee": {
+       "en": "Levees are raised banks formed by flooding in the lower course.",
+       "zh": "天然堤是下游洪水形成的高河岸。"
+      }
+     }
+    },
+    {
+     "q": "What is the steep-sided valley left behind as a waterfall retreats?",
+     "qzh": "瀑布后退时留下的陡峭山谷叫什么？",
+     "options": [
+      "a meander",
+      "an estuary",
+      "a gorge"
+     ],
+     "answer": 2,
+     "ozh": {
+      "a gorge": "峡谷",
+      "a meander": "曲流",
+      "an estuary": "河口湾"
+     },
+     "why": {
+      "en": "Each collapse moves the waterfall back upstream, leaving a narrow, steep gorge.",
+      "zh": "每次崩塌都让瀑布向上游后退，留下狭窄陡峭的峡谷。"
+     },
+     "wrong": {
+      "a meander": {
+       "en": "A meander is a bend in the river.",
+       "zh": "曲流是河的弯道。"
+      },
+      "an estuary": {
+       "en": "An estuary is the tidal mouth of a river.",
+       "zh": "河口湾是受潮汐影响的河口。"
+      }
+     }
+    },
+    {
+     "q": "A waterfall forms where...",
+     "qzh": "瀑布形成在……",
+     "options": [
+      "soft rock lies on top of hard rock",
+      "the river reaches the sea",
+      "hard rock lies on top of soft rock"
+     ],
+     "answer": 2,
+     "ozh": {
+      "hard rock lies on top of soft rock": "硬岩压在软岩上",
+      "soft rock lies on top of hard rock": "软岩压在硬岩上",
+      "the river reaches the sea": "河流到达大海"
+     },
+     "why": {
+      "en": "The soft rock below erodes faster, undercutting the hard rock above.",
+      "zh": "下面的软岩侵蚀更快，掏空上面的硬岩。"
+     },
+     "wrong": {
+      "soft rock lies on top of hard rock": {
+       "en": "It is the other way round: HARD rock on top.",
+       "zh": "反过来了：硬岩在上面。"
+      },
+      "the river reaches the sea": {
+       "en": "That is the mouth. Waterfalls are in the upper course.",
+       "zh": "那是河口。瀑布在上游。"
       }
      }
     }

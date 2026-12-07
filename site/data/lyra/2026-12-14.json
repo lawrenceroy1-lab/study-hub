@@ -54,13 +54,14 @@
    "date": "2026-12-16",
    "kind": "workbook",
    "title": {
-    "en": "Food tests, sound and ratio",
-    "zh": "食物检测、声音与比"
+    "en": "Food tests, sound and ratio + geography: the river journey",
+    "zh": "食物检测、声音与比 + 地理：河流的旅程"
    },
    "book": [
     "B2",
     "B3",
     "C2",
+    "GE1",
     "MR3",
     "MR4"
    ],
@@ -78,15 +79,17 @@
    "date": "2026-12-17",
    "kind": "homework",
    "title": {
-    "en": "Light and materials",
-    "zh": "光与材料"
+    "en": "Light and materials + Geography: The river journey",
+    "zh": "光与材料 + 地理：河流的旅程"
    },
    "book": [
-    "B4"
+    "B4",
+    "GE1"
    ],
    "activities": [
     "science-1217-task",
-    "science-1217-practice"
+    "science-1217-practice",
+    "geo-20261217"
    ],
    "message": {
     "en": "Do the written task before the short quiz.",
@@ -139,8 +142,8 @@
    "date": "2026-12-20",
    "kind": "workbook",
    "title": {
-    "en": "Digestion, light and algebra",
-    "zh": "消化、光与代数"
+    "en": "Digestion, light and algebra + geography: erosion, transport and deposition",
+    "zh": "消化、光与代数 + 地理：侵蚀、搬运和沉积"
    },
    "book": [
     "B1",
@@ -149,6 +152,7 @@
     "B6",
     "B8",
     "C3",
+    "GE2",
     "MA1",
     "MA2"
    ],
@@ -2080,118 +2084,149 @@
      "img": "lyra/b2-audible.svg"
     },
     {
-     "q": "Which part of the ear turns vibrations into electrical signals?",
+     "q": "What does discharge mean?",
+     "qzh": "流量是什么意思？",
      "options": [
-      "cochlea",
-      "eardrum",
-      "pinna",
-      "ossicles"
+      "the amount of water flowing past a point each second",
+      "the speed of the fastest fish",
+      "the width of the river"
      ],
      "answer": 0,
+     "ozh": {
+      "the amount of water flowing past a point each second": "每秒流过某点的水量",
+      "the speed of the fastest fish": "最快的鱼的速度",
+      "the width of the river": "河的宽度"
+     },
      "why": {
-      "en": "The cochlea converts vibrations into electrical signals.",
-      "zh": "耳蜗把振动变成电信号。"
+      "en": "Discharge is the volume of water passing a point each second. It increases downstream as tributaries add water.",
+      "zh": "流量是每秒流过某一点的水的体积。越往下游支流越多，流量越大。"
      },
      "wrong": {
-      "eardrum": {
-       "en": "The eardrum VIBRATES when sound hits it, but it does not make electrical signals.",
-       "zh": "鼓膜被声音打到会振动，但不会产生电信号。"
+      "the speed of the fastest fish": {
+       "en": "That is nothing to do with rivers in geography.",
+       "zh": "这和地理里的河流无关。"
       },
-      "pinna": {
-       "en": "The pinna is the outer ear flap. It only collects sound.",
-       "zh": "耳廓是外耳，只负责收集声音。"
-      },
-      "ossicles": {
-       "en": "The ossicles are tiny bones that pass on and AMPLIFY the vibration. The cochlea changes it into signals.",
-       "zh": "听小骨是把振动传过去并放大的小骨头。耳蜗才把它变成信号。"
+      "the width of the river": {
+       "en": "Width is only one part. Discharge is the amount of water.",
+       "zh": "宽度只是一部分。流量是水量。"
       }
-     },
-     "qzh": "耳朵的哪个部分把振动变成电信号？",
-     "ozh": {
-      "cochlea": "耳蜗",
-      "eardrum": "鼓膜",
-      "pinna": "耳廓",
-      "ossicles": "听小骨"
-     },
-     "example": {
-      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
-      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
-     },
-     "img": "lyra/b3-ear.svg"
+     }
     },
     {
-     "q": "Pitch depends on the...",
+     "q": "What is a drainage basin?",
+     "qzh": "什么是流域？",
      "options": [
-      "amplitude",
-      "frequency",
-      "decibels",
-      "medium"
+      "the deepest part of a river",
+      "the area of land drained by a river and its tributaries",
+      "the high land between two rivers"
      ],
      "answer": 1,
+     "ozh": {
+      "the area of land drained by a river and its tributaries": "河流及其支流收集雨水的土地",
+      "the high land between two rivers": "两条河之间的高地",
+      "the deepest part of a river": "河流最深的部分"
+     },
      "why": {
-      "en": "Pitch depends ONLY on frequency: more vibrations per second = higher note.",
-      "zh": "音调只取决于频率：每秒振动越多，音越高。"
+      "en": "All the rain that falls in a drainage basin ends up in that river or its tributaries.",
+      "zh": "落在流域里的雨最终都流进这条河或它的支流。"
      },
      "wrong": {
-      "amplitude": {
-       "en": "Amplitude changes loudness, not pitch.",
-       "zh": "振幅改变响度，不是音调。"
+      "the high land between two rivers": {
+       "en": "That is the watershed, the edge of the basin.",
+       "zh": "那是分水岭，流域的边缘。"
       },
-      "decibels": {
-       "en": "Decibels measure loudness, not pitch.",
-       "zh": "分贝测量响度，不是音调。"
-      },
-      "medium": {
-       "en": "The medium changes how fast sound travels, not its pitch.",
-       "zh": "介质改变声速，不是音调。"
+      "the deepest part of a river": {
+       "en": "That is not a geography term for the basin.",
+       "zh": "那不是流域的意思。"
       }
-     },
-     "qzh": "音调取决于……",
-     "ozh": {
-      "amplitude": "振幅",
-      "frequency": "频率",
-      "decibels": "分贝",
-      "medium": "介质"
-     },
-     "example": {
-      "en": "A short guitar string vibrates fast: high frequency, high pitch. A long thick string vibrates slowly: low pitch.",
-      "zh": "短琴弦振动快：频率高，音调高。长粗琴弦振动慢：音调低。"
-     },
-     "img": "lyra/b2-pitch.svg"
+     }
     },
     {
-     "q": "Humans can hear about...",
+     "q": "In the upper course, which way does the river mainly erode?",
+     "qzh": "在上游，河流主要向哪个方向侵蚀？",
      "options": [
-      "20 Hz to 20,000 Hz",
-      "2 Hz to 200 Hz",
-      "200 Hz to 2,000 Hz",
-      "20,000 Hz to 200,000 Hz"
+      "it does not erode at all",
+      "sideways (lateral erosion)",
+      "downwards (vertical erosion)"
      ],
-     "answer": 0,
+     "answer": 2,
+     "ozh": {
+      "downwards (vertical erosion)": "向下（垂直侵蚀）",
+      "sideways (lateral erosion)": "向两侧（侧向侵蚀）",
+      "it does not erode at all": "完全不侵蚀"
+     },
      "why": {
-      "en": "The human audible range is about 20 Hz to 20,000 Hz.",
-      "zh": "人类的可听范围大约是 20 到 20,000 赫兹。"
+      "en": "High up the land is steep, so the river has energy to cut down into its bed: vertical erosion.",
+      "zh": "高处地势陡，河流有能量向下切河床：垂直侵蚀。"
      },
      "wrong": {
-      "2 Hz to 200 Hz": {
-       "en": "This misses almost all of human hearing. We can hear up to about 20,000 Hz.",
-       "zh": "这几乎漏掉了人类听力的全部。我们能听到大约 20,000 Hz。"
+      "sideways (lateral erosion)": {
+       "en": "Sideways erosion is mainly in the middle and lower course, around bends.",
+       "zh": "侧向侵蚀主要在中游和下游的弯道处。"
       },
-      "200 Hz to 2,000 Hz": {
-       "en": "This range is too small. Humans hear from about 20 Hz to 20,000 Hz.",
-       "zh": "这个范围太小了。人类能听到约 20 Hz 到 20,000 Hz。"
-      },
-      "20,000 Hz to 200,000 Hz": {
-       "en": "Above 20,000 Hz is ULTRASOUND, which humans cannot hear (bats and dolphins can).",
-       "zh": "20,000 Hz 以上是超声波，人听不到（蝙蝠和海豚能听到）。"
+      "it does not erode at all": {
+       "en": "The upper course erodes a lot. That is how V-shaped valleys form.",
+       "zh": "上游侵蚀很强，V 形谷就是这样形成的。"
       }
+     }
+    },
+    {
+     "q": "What is the watershed?",
+     "qzh": "什么是分水岭？",
+     "options": [
+      "the high edge of a drainage basin",
+      "the place where a river starts",
+      "a lake at the end of a river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the high edge of a drainage basin": "流域的高地边缘",
+      "the place where a river starts": "河流开始的地方",
+      "a lake at the end of a river": "河流末端的湖"
      },
-     "qzh": "人能听到的范围大约是……",
-     "example": {
-      "en": "Humans hear from 20 Hz to 20 000 Hz. A dog whistle is higher than 20 000 Hz, so dogs hear it and we do not.",
-      "zh": "人能听到 20 Hz 到 20 000 Hz。狗哨高于 20 000 Hz，狗能听到，我们听不到。"
+     "why": {
+      "en": "The watershed is the high ground that separates one drainage basin from another. Rain on each side flows to a different river.",
+      "zh": "分水岭是把一个流域和另一个流域分开的高地。两边的雨流向不同的河。"
      },
-     "img": "lyra/b2-audible.svg"
+     "wrong": {
+      "the place where a river starts": {
+       "en": "That is the source. The watershed is the edge of the whole basin.",
+       "zh": "那是源头。分水岭是整个流域的边缘。"
+      },
+      "a lake at the end of a river": {
+       "en": "A river ends at its mouth.",
+       "zh": "河流在河口结束。"
+      }
+     }
+    },
+    {
+     "q": "What is the source of a river?",
+     "qzh": "河流的源头是什么？",
+     "options": [
+      "where the river starts",
+      "where the river meets the sea",
+      "a river that joins another river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "where the river starts": "河流开始的地方",
+      "where the river meets the sea": "河流入海的地方",
+      "a river that joins another river": "汇入另一条河的河"
+     },
+     "why": {
+      "en": "The source is the start of the river, usually on high ground.",
+      "zh": "源头是河流的起点，通常在高地上。"
+     },
+     "wrong": {
+      "where the river meets the sea": {
+       "en": "That is the mouth.",
+       "zh": "那是河口。"
+      },
+      "a river that joins another river": {
+       "en": "That is a tributary.",
+       "zh": "那是支流。"
+      }
+     }
     },
     {
      "q": "Simplify 16 : 24",
@@ -2417,59 +2452,6 @@
       "5 : 1": {
        "en": "That is the form n : 1. The question asks for 1 : n.",
        "zh": "那是 n : 1 的形式。题目要 1 : n。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 20 : 45",
-     "qzh": "化简 20 : 45",
-     "options": [
-      "9 : 4",
-      "4 : 9",
-      "25 : 1"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The highest common factor of 20 and 45 is 5. 20 ÷ 5 = 4, 45 ÷ 5 = 9. So 4 : 9.",
-      "zh": "20 和 45 的最大公因数是 5。20 ÷ 5 = 4，45 ÷ 5 = 9。所以是 4 : 9。"
-     },
-     "wrong": {
-      "9 : 4": {
-       "en": "The order matters: keep the numbers in the same order as the question.",
-       "zh": "顺序很重要：数字顺序要和题目一样。"
-      },
-      "25 : 1": {
-       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
-       "zh": "化简是两个数除以同一个数，不是相减。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 36 : 48",
-     "qzh": "化简 36 : 48",
-     "options": [
-      "18 : 24",
-      "4 : 3",
-      "3 : 4",
-      "12 : 1"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "The highest common factor of 36 and 48 is 12. 36 ÷ 12 = 3, 48 ÷ 12 = 4. So 3 : 4.",
-      "zh": "36 和 48 的最大公因数是 12。36 ÷ 12 = 3，48 ÷ 12 = 4。所以是 3 : 4。"
-     },
-     "wrong": {
-      "18 : 24": {
-       "en": "Good start, but it can be simplified more: both still divide by 6.",
-       "zh": "开头对了，但还能再化简：两个数还能被 6 整除。"
-      },
-      "4 : 3": {
-       "en": "The order matters: keep the numbers in the same order as the question.",
-       "zh": "顺序很重要：数字顺序要和题目一样。"
-      },
-      "12 : 1": {
-       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
-       "zh": "化简是两个数除以同一个数，不是相减。"
       }
      }
     }
@@ -2913,112 +2895,149 @@
      "img": "lyra/b1-frequency.svg"
     },
     {
-     "q": "The normal is a line drawn at ___ to the surface.",
+     "q": "Which one is a way of TRANSPORT, not erosion?",
+     "qzh": "哪个是搬运方式，不是侵蚀？",
      "options": [
-      "90°",
-      "45°",
-      "180°",
-      "0°"
+      "hydraulic action",
+      "saltation",
+      "abrasion"
      ],
-     "answer": 0,
+     "answer": 1,
+     "ozh": {
+      "saltation": "跃移",
+      "abrasion": "刮擦",
+      "hydraulic action": "水力作用"
+     },
      "why": {
-      "en": "The normal is an imaginary line at 90° to the surface.",
-      "zh": "法线是和表面成 90° 的假想线。"
+      "en": "Saltation is pebbles bouncing along: a way of moving the load.",
+      "zh": "跃移是卵石跳着前进：一种移动负载的方式。"
      },
      "wrong": {
-      "45°": {
-       "en": "45° is halfway. The normal is always at a RIGHT angle (90°) to the surface.",
-       "zh": "45° 只是一半。法线总是和表面成直角（90°）。"
+      "abrasion": {
+       "en": "Abrasion wears away the bed: erosion.",
+       "zh": "刮擦磨掉河床：是侵蚀。"
       },
-      "180°": {
-       "en": "180° is a straight line, which would lie flat along the surface again.",
-       "zh": "180° 是一条直线，又躺回表面上了。"
-      },
-      "0°": {
-       "en": "0° would lie flat along the surface. The normal stands straight up at 90°.",
-       "zh": "0° 是平躺在表面上。法线是 90° 竖起来的。"
+      "hydraulic action": {
+       "en": "Hydraulic action is the force of water: erosion.",
+       "zh": "水力作用是水的力量：是侵蚀。"
       }
-     },
-     "qzh": "法线是和表面成 ___ 的线。",
-     "example": {
-      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
-      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
-     },
-     "img": "lyra/b5-normal.svg"
+     }
     },
     {
-     "q": "The angle of incidence is 35°. The angle of reflection is...",
+     "q": "Why does a river deposit its load?",
+     "qzh": "河流为什么会沉积负载？",
      "options": [
-      "35°",
-      "55°",
-      "70°",
-      "145°"
+      "the water gets colder",
+      "it slows down and loses energy",
+      "it speeds up after rain"
      ],
-     "answer": 0,
+     "answer": 1,
+     "ozh": {
+      "it slows down and loses energy": "它变慢、失去能量",
+      "it speeds up after rain": "下雨后它变快",
+      "the water gets colder": "水变冷了"
+     },
      "why": {
-      "en": "Angle of incidence = angle of reflection.",
-      "zh": "入射角 = 反射角。"
+      "en": "A slower river has less energy, so it cannot carry as much and drops the heaviest load first.",
+      "zh": "河流变慢就失去能量，带不动那么多，先放下最重的负载。"
      },
      "wrong": {
-      "55°": {
-       "en": "55° is 90° − 35°, the angle from the mirror surface. Both angles are measured from the normal, so they are equal.",
-       "zh": "55° 是 90° − 35°，是从镜面量的角。两个角都从法线量，所以相等。"
+      "it speeds up after rain": {
+       "en": "Faster water has MORE energy, so it carries more and erodes more.",
+       "zh": "水更快就有更多能量，搬运更多、侵蚀更多。"
       },
-      "70°": {
-       "en": "70° is 35° + 35°, the whole angle between the two rays. Each ray alone makes 35° with the normal.",
-       "zh": "70° 是 35° + 35°，是两条光线之间的总角度。每条光线和法线各成 35°。"
-      },
-      "145°": {
-       "en": "145° is 180° − 35°. The law of reflection says the two angles are EQUAL.",
-       "zh": "145° 是 180° − 35°。反射定律说两个角相等。"
+      "the water gets colder": {
+       "en": "Temperature is not the reason. Speed and energy are.",
+       "zh": "原因不是温度，是速度和能量。"
       }
-     },
-     "qzh": "入射角是 35°。反射角是……",
-     "example": {
-      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
-      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
-     },
-     "img": "lyra/b5-normal.svg"
+     }
     },
     {
-     "q": "X-rays are used for medical images because they...",
+     "q": "Where does a river deposit most material?",
+     "qzh": "河流在哪里沉积最多？",
      "options": [
-      "cook food",
-      "cause sunburn",
-      "pass through soft tissue",
-      "carry radio shows"
+      "where it flows fastest",
+      "at the top of a waterfall",
+      "where it slows down, such as the inside of a bend"
      ],
      "answer": 2,
+     "ozh": {
+      "where it slows down, such as the inside of a bend": "变慢的地方，比如弯道内侧",
+      "where it flows fastest": "流得最快的地方",
+      "at the top of a waterfall": "瀑布顶上"
+     },
      "why": {
-      "en": "X-rays pass through soft tissue but not bone.",
-      "zh": "X 射线能穿过软组织，但穿不过骨头。"
+      "en": "Deposition happens where the water slows and loses energy, such as the inside of a bend or the mouth.",
+      "zh": "在水变慢、失去能量的地方沉积，比如弯道内侧或河口。"
      },
      "wrong": {
-      "cook food": {
-       "en": "Cooking food is MICROWAVES.",
-       "zh": "做饭用的是微波。"
+      "where it flows fastest": {
+       "en": "Fast water has the most energy, so it erodes rather than deposits.",
+       "zh": "快速的水能量最大，所以是侵蚀而不是沉积。"
       },
-      "cause sunburn": {
-       "en": "Sunburn is caused by ULTRAVIOLET.",
-       "zh": "晒伤是紫外线造成的。"
-      },
-      "carry radio shows": {
-       "en": "Radio shows use RADIO waves.",
-       "zh": "广播节目用无线电波。"
+      "at the top of a waterfall": {
+       "en": "Water is fast at a waterfall, so it erodes there.",
+       "zh": "瀑布处水很快，所以那里是侵蚀。"
       }
-     },
-     "qzh": "X 光用于医学影像，因为它们……",
+     }
+    },
+    {
+     "q": "Rocks in a river bang into each other and become smaller and rounder. Which process is this?",
+     "qzh": "河里的石头互相碰撞，变得更小更圆。这是哪种过程？",
+     "options": [
+      "abrasion",
+      "solution",
+      "attrition"
+     ],
+     "answer": 2,
      "ozh": {
-      "cook food": "能做饭",
-      "cause sunburn": "会造成晒伤",
-      "pass through soft tissue": "能穿过软组织",
-      "carry radio shows": "能传送广播节目"
+      "attrition": "碰撞磨圆",
+      "abrasion": "刮擦",
+      "solution": "溶蚀"
      },
-     "example": {
-      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
-      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     "why": {
+      "en": "Attrition is when the rocks hit EACH OTHER. That is why stones downstream are small and round.",
+      "zh": "碰撞磨圆就是石头互相撞击。所以下游的石头又小又圆。"
      },
-     "img": "lyra/b8-spectrum.svg"
+     "wrong": {
+      "abrasion": {
+       "en": "Abrasion is rocks scraping the BED and BANKS, not each other.",
+       "zh": "刮擦是石头擦河床和河岸，不是互相撞。"
+      },
+      "solution": {
+       "en": "Solution is dissolving rock in water.",
+       "zh": "溶蚀是岩石溶解在水里。"
+      }
+     }
+    },
+    {
+     "q": "Which erosion process works best on limestone and chalk?",
+     "qzh": "哪种侵蚀过程对石灰岩和白垩最有效？",
+     "options": [
+      "solution",
+      "deposition",
+      "traction"
+     ],
+     "answer": 0,
+     "ozh": {
+      "solution": "溶蚀",
+      "traction": "推移",
+      "deposition": "沉积"
+     },
+     "why": {
+      "en": "Limestone and chalk slowly dissolve in slightly acidic river water: solution.",
+      "zh": "石灰岩和白垩在略带酸性的河水里慢慢溶解：溶蚀。"
+     },
+     "wrong": {
+      "traction": {
+       "en": "Traction is rolling boulders, a type of transport.",
+       "zh": "推移是滚动大石头，是一种搬运。"
+      },
+      "deposition": {
+       "en": "Deposition is dropping load, not eroding.",
+       "zh": "沉积是放下负载，不是侵蚀。"
+      }
+     }
     },
     {
      "q": "What is 5n + 2n?",
@@ -3279,64 +3298,6 @@
       "identity": {
        "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
        "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 3x + 4y − x + 2y",
-     "qzh": "化简 3x + 4y − x + 2y",
-     "options": [
-      "8xy",
-      "2x + 8y",
-      "4x + 6y",
-      "2x + 6y"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Collect like terms: x terms 3 + −1 = 2, y terms 4 + 2 = 6. Answer: 2x + 6y.",
-      "zh": "合并同类项：x 项 3 + −1 = 2，y 项 4 + 2 = 6。答案：2x + 6y。"
-     },
-     "wrong": {
-      "8xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
-      },
-      "2x + 8y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "4x + 6y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 5x − 2y + x + 6y",
-     "qzh": "化简 5x − 2y + x + 6y",
-     "options": [
-      "10xy",
-      "6x + 6y",
-      "6x + 4y",
-      "4x + 4y"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Collect like terms: x terms 5 + 1 = 6, y terms −2 + 6 = 4. Answer: 6x + 4y.",
-      "zh": "合并同类项：x 项 5 + 1 = 6，y 项 −2 + 6 = 4。答案：6x + 4y。"
-     },
-     "wrong": {
-      "10xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
-      },
-      "6x + 6y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "4x + 4y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
       }
      }
     }
@@ -3945,6 +3906,204 @@
       "6 : 1": {
        "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
        "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo-20261217",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🌍",
+   "title": {
+    "en": "Geography: The river journey · Homework quiz",
+    "zh": "地理：河流的旅程 · 作业小测"
+   },
+   "subtitle": {
+    "en": "6 questions",
+    "zh": "6 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on the river journey.",
+    "zh": "我现在能回答关于河流的旅程的问题。"
+   },
+   "questions": [
+    {
+     "q": "Where is the river channel widest and deepest?",
+     "qzh": "河道在哪里最宽最深？",
+     "options": [
+      "upper course",
+      "lower course",
+      "at the source"
+     ],
+     "answer": 1,
+     "ozh": {
+      "lower course": "下游",
+      "upper course": "上游",
+      "at the source": "源头"
+     },
+     "why": {
+      "en": "Tributaries keep adding water as the river flows down, so near the mouth (lower course) the channel is widest and deepest.",
+      "zh": "河流往下流时支流不断加入水，所以靠近河口（下游）的河道最宽最深。"
+     },
+     "wrong": {
+      "upper course": {
+       "en": "The upper course is narrow and shallow, with big rocks.",
+       "zh": "上游窄而浅，有大石头。"
+      },
+      "at the source": {
+       "en": "At the source the river is only a tiny stream.",
+       "zh": "在源头，河流只是一条小溪。"
+      }
+     }
+    },
+    {
+     "q": "What is the source of a river?",
+     "qzh": "河流的源头是什么？",
+     "options": [
+      "where the river starts",
+      "where the river meets the sea",
+      "a river that joins another river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "where the river starts": "河流开始的地方",
+      "where the river meets the sea": "河流入海的地方",
+      "a river that joins another river": "汇入另一条河的河"
+     },
+     "why": {
+      "en": "The source is the start of the river, usually on high ground.",
+      "zh": "源头是河流的起点，通常在高地上。"
+     },
+     "wrong": {
+      "where the river meets the sea": {
+       "en": "That is the mouth.",
+       "zh": "那是河口。"
+      },
+      "a river that joins another river": {
+       "en": "That is a tributary.",
+       "zh": "那是支流。"
+      }
+     }
+    },
+    {
+     "q": "In the upper course, which way does the river mainly erode?",
+     "qzh": "在上游，河流主要向哪个方向侵蚀？",
+     "options": [
+      "it does not erode at all",
+      "sideways (lateral erosion)",
+      "downwards (vertical erosion)"
+     ],
+     "answer": 2,
+     "ozh": {
+      "downwards (vertical erosion)": "向下（垂直侵蚀）",
+      "sideways (lateral erosion)": "向两侧（侧向侵蚀）",
+      "it does not erode at all": "完全不侵蚀"
+     },
+     "why": {
+      "en": "High up the land is steep, so the river has energy to cut down into its bed: vertical erosion.",
+      "zh": "高处地势陡，河流有能量向下切河床：垂直侵蚀。"
+     },
+     "wrong": {
+      "sideways (lateral erosion)": {
+       "en": "Sideways erosion is mainly in the middle and lower course, around bends.",
+       "zh": "侧向侵蚀主要在中游和下游的弯道处。"
+      },
+      "it does not erode at all": {
+       "en": "The upper course erodes a lot. That is how V-shaped valleys form.",
+       "zh": "上游侵蚀很强，V 形谷就是这样形成的。"
+      }
+     }
+    },
+    {
+     "q": "What is the watershed?",
+     "qzh": "什么是分水岭？",
+     "options": [
+      "the high edge of a drainage basin",
+      "the place where a river starts",
+      "a lake at the end of a river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the high edge of a drainage basin": "流域的高地边缘",
+      "the place where a river starts": "河流开始的地方",
+      "a lake at the end of a river": "河流末端的湖"
+     },
+     "why": {
+      "en": "The watershed is the high ground that separates one drainage basin from another. Rain on each side flows to a different river.",
+      "zh": "分水岭是把一个流域和另一个流域分开的高地。两边的雨流向不同的河。"
+     },
+     "wrong": {
+      "the place where a river starts": {
+       "en": "That is the source. The watershed is the edge of the whole basin.",
+       "zh": "那是源头。分水岭是整个流域的边缘。"
+      },
+      "a lake at the end of a river": {
+       "en": "A river ends at its mouth.",
+       "zh": "河流在河口结束。"
+      }
+     }
+    },
+    {
+     "q": "A small stream flows into the River Severn. The small stream is a...",
+     "qzh": "一条小溪流入塞文河。这条小溪是……",
+     "options": [
+      "watershed",
+      "tributary",
+      "mouth"
+     ],
+     "answer": 1,
+     "ozh": {
+      "tributary": "支流",
+      "mouth": "河口",
+      "watershed": "分水岭"
+     },
+     "why": {
+      "en": "A smaller river that joins a bigger one is a tributary.",
+      "zh": "汇入大河的小河是支流。"
+     },
+     "wrong": {
+      "mouth": {
+       "en": "The mouth is where a river reaches the sea.",
+       "zh": "河口是河流入海的地方。"
+      },
+      "watershed": {
+       "en": "The watershed is high land at the edge of a basin.",
+       "zh": "分水岭是流域边缘的高地。"
+      }
+     }
+    },
+    {
+     "q": "What is a drainage basin?",
+     "qzh": "什么是流域？",
+     "options": [
+      "the deepest part of a river",
+      "the area of land drained by a river and its tributaries",
+      "the high land between two rivers"
+     ],
+     "answer": 1,
+     "ozh": {
+      "the area of land drained by a river and its tributaries": "河流及其支流收集雨水的土地",
+      "the high land between two rivers": "两条河之间的高地",
+      "the deepest part of a river": "河流最深的部分"
+     },
+     "why": {
+      "en": "All the rain that falls in a drainage basin ends up in that river or its tributaries.",
+      "zh": "落在流域里的雨最终都流进这条河或它的支流。"
+     },
+     "wrong": {
+      "the high land between two rivers": {
+       "en": "That is the watershed, the edge of the basin.",
+       "zh": "那是分水岭，流域的边缘。"
+      },
+      "the deepest part of a river": {
+       "en": "That is not a geography term for the basin.",
+       "zh": "那不是流域的意思。"
       }
      }
     }
