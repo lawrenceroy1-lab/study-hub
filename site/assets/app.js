@@ -1209,9 +1209,13 @@
           var start = m[1].replace(/\.\.\.$/, '').trim().slice(0, 30);
           var q = a.questions.filter(function (y) { return String(y.q).indexOf(start) === 0; })[0]; if (q && items.every(function (it) { return it.q !== q; })) items.push({ q: q, pick: undefined });
         });
+        var allQ = +r.total === a.questions.length;
+        if (allQ) items = a.questions.map(function (q) { var m = items.filter(function (it) { return it.q === q; })[0]; return m || { q: q, pick: q.answer }; });
         show(h('div', { class: 'noprint' }, backLink('#/results')), head('Quiz review', '小测讲评', tx(a.title), r.time, r.score, r.total, r.secs),
-          h('div', { class: 'box hint' }, E('These are the ' + items.length + ' questions you got wrong, with the right answer and why. (The website started saving every answer on 7 December at 7 pm, so your own choices for this try were not saved.)',
-            '这是你做错的 ' + items.length + ' 道题，有正确答案和原因。（网站从 12 月 7 日晚上 7 点开始保存每个答案，所以这次你选的答案没有保存。）')),
+          h('div', { class: 'box hint' }, allQ ? E('Every question from this try: the ones you got right (well done!) and the ones to fix, each with why. (The website started saving every answer on 7 December at 7 pm, so for wrong ones your own choice was not saved.)',
+            '这次的每一道题：做对的（真棒！）和要改的，每题都有原因。（网站从 12 月 7 日晚上 7 点开始保存每个答案，所以做错的题没有保存你选的答案。）')
+            : E('These are the ' + items.length + ' questions you got wrong, with the right answer and why. (The website started saving every answer on 7 December at 7 pm, so the questions you got right in this try were not saved.)',
+            '这是你做错的 ' + items.length + ' 道题，有正确答案和原因。（网站从 12 月 7 日晚上 7 点开始保存每个答案，所以这次做对的题没有保存。）')),
           answerCards(items),
           h('div', { class: 'row noprint' }, h('a', { class: 'btn', href: '#/w/' + week + '/' + a.id }, '🔁 ' + L('Try again', '再做一次'))));
       });
