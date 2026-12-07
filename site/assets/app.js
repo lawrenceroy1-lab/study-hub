@@ -479,7 +479,7 @@
       q.img ? picFig(q.img) : null);
   }
   /* a picture that explains (only ever shown AFTER the answer: card backs and why boxes) */
-  function picFig(src) { return h('figure', { class: 'slide-img pic-small' }, h('img', { src: '../assets/img/' + src + '?v=' + IMGV, alt: '', loading: 'lazy' })); }
+  function picFig(src) { var u = '../assets/img/' + src + '?v=' + IMGV, big = /\/map-/.test(src); return h('figure', { class: 'slide-img' + (big ? ' pic-map' : ' pic-small') }, h('a', { href: u, target: '_blank', rel: 'noopener' }, h('img', { src: u, alt: '', loading: 'lazy' })), big ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null); }
   function hwWrong(a, st) {
     var out = [];
     (a.questions || []).forEach(function (q, n) {
@@ -3048,10 +3048,11 @@
   function slideImg(im) {
     if (!im || !im.src) return null;
     return h('figure', { class: 'slide-img' },
-      h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' }),
+      h('a', { href: '../assets/img/' + im.src + '?v=' + IMGV, target: '_blank', rel: 'noopener', title: L('Tap to open big', '点一下放大') }, h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' })),
+      /\/map-/.test(im.src) ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null,
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '12';
+  var IMGV = '13';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex) {
     if (!ex) return null;
