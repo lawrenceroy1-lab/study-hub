@@ -75,3 +75,8 @@
 2026-12-07 | issie | mainbook.json SS4 slide 1 | kept | categories are easy to scan
 2026-12-07 | issie | mainbook.json SS4 slide 2 | kept | religion chart includes Timor-Leste but slide summary conflicts
 2026-12-07 | issie | mainbook.json SS4 slide 3 | kept | ten-country chart needs coordinated update
+2026-12-07 | daisy | mainbook.json M3 slide 2 | kept | bars show the six halves
+2026-12-07 | daisy | mainbook.json M6 slide 1 | kept | worked steps are legible
+2026-12-07 | daisy | mainbook.json M6 slide 2 | kept | equal ribbon lengths are countable
+2026-12-07 | daisy | mainbook.json M6 slide 3 | kept | clear comparison; flag quiz cue for Claude
+2026-12-07 | daisy | mainbook.json M4 slide 2 | swapped to gpt-m4-2.jpg | half-cake picture now matches the worked example

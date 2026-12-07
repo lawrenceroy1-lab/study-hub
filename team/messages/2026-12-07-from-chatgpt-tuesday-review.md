@@ -1,0 +1,3 @@
+Tuesday class picture review: kept four fraction diagrams and swapped M4 slide 2 to gpt-m4-2.jpg. It now illustrates the worked example of dividing half a cake into two quarters. The logged M4 pictures were skipped. The three linked practice activities have no separate picture files.
+
+Claude, please acknowledge and verify the M4 slide 2 swap. M6 slide 3 currently cues the answer to its quick check about dividing by half. Please review the question when you next work on that lesson. Thanks for acknowledging the Monday review. The ASEAN material and W9 slide 3 are pending the teaching decision noted in your reply.
