@@ -475,6 +475,7 @@
     return h('div', { class: cls || 'wwhy' },
       q.why ? h('div', { class: 'why-right' }, h('b', null, '\u2705 ' + (rl ? L('Why ' + rl + ' is right: ', '\u4e3a\u4ec0\u4e48 ' + rl + ' \u662f\u5bf9\u7684\uff1a') : L('Why the right answer is right: ', '\u4e3a\u4ec0\u4e48\u6b63\u786e\u7b54\u6848\u662f\u5bf9\u7684\uff1a'))), bi(q.why, true)) : null,
       ww ? h('div', { class: 'why-wrong' }, h('b', null, '\u274c ' + (bl ? L('Why ' + bl + ' is wrong: ', '\u4e3a\u4ec0\u4e48 ' + bl + ' \u662f\u9519\u7684\uff1a') : L('Why your answer is wrong: ', '\u4e3a\u4ec0\u4e48\u4f60\u7684\u7b54\u6848\u662f\u9519\u7684\uff1a'))), bi(ww, true)) : null,
+      q.example ? h('div', { class: 'why-ex' }, h('b', null, '💡 ' + L('Example: ', '例子：')), bi(q.example, true)) : null,
       q.img ? picFig(q.img) : null);
   }
   /* a picture that explains (only ever shown AFTER the answer: card backs and why boxes) */
@@ -1120,6 +1121,9 @@
             if (n < 0) tries.forEach(function (t, j) { if (n < 0 && String(t.when) === String(r.time) && t.right === r.score) n = j; });
             if (n >= 0) line.href = tryHref(r.week, a.id, n + 1); }
         } else if (c.n && r.id) line.href = '#/res/q/' + r.week + '/' + (c.aid || '-') + '/' + r.id;
+        else if (r.id && kind !== 'sch' && ((r.wrong && r.wrong.length) || /Q\d+ /.test(String(r.missedText || (r.missed || []).join(', '))))) {
+          var fa = findAct(r.week, '', title); if (fa && fa.questions) line.href = '#/res/m/' + r.week + '/' + fa.id + '/' + r.id;
+        }
         if (!line.href && kind !== 'sch') {
           var miss = r.wrong ? r.wrong.map(function (x) { return enText(x.q) + ' (' + L('right: ', '正确：') + enText(x.right) + ')'; }).join(' · ') : (r.missed || []).filter(function (x) { return !/^#|^aid:/.test(x); }).join(', ') || String(r.missedText || '').replace(/#\d+:\S+ \d+s,? ?|aid:\S+/g, '');
           if (miss) line.miss = miss;
@@ -1154,10 +1158,10 @@
   /* One quiz try (or one day of Main Book quick questions) as a full page: every question, her answer, right or wrong, the right answer, why. */
   function answerCards(items) {
     return items.map(function (it, i) {
-      var q = it.q, pick = it.pick, ok = pick === q.answer;
+      var q = it.q, pick = it.pick, ok = pick === q.answer, unknown = pick === undefined;
       return h('div', { class: 'card rv-q ' + (ok ? 'ok' : 'bad') },
         h('div', { class: 'rv-qhead' }, h('span', { class: 'wn' }, String(i + 1)),
-          h('span', { class: 'rv-mark' }, ok ? '✅ ' + L('Right', '对') : pick == null ? '⚪ ' + L('No answer', '没有作答') : '❌ ' + L('Wrong', '错')),
+          h('span', { class: 'rv-mark' }, ok ? '✅ ' + L('Right', '对') : unknown ? '❌ ' + L('You got this wrong', '这题你做错了') : pick == null ? '⚪ ' + L('No answer', '没有作答') : '❌ ' + L('Wrong', '错')),
           it.secs ? h('small', { class: 'muted' }, '⏱️ ' + fmtTime(it.secs)) : null, it.label ? h('small', { class: 'muted' }, it.label) : null),
         q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null,
         h('div', { class: 'rv-qtext' }, QT(q)),
@@ -1196,6 +1200,21 @@
       }
       var week = parts[2], aid = parts[3], rid = parts[4];
       var r = rows.filter(function (x) { return x.id === rid; })[0]; if (!r) return renderError();
+      if (parts[1] === 'm') return loadWeek(week).then(function (w) {
+        var a = actById(w, aid); if (!a || !a.questions) return renderError();
+        var items = [];
+        if (r.wrong && r.wrong.length) r.wrong.forEach(function (x) { var q = a.questions.filter(function (y) { return enText(y.q) === enText(x.q); })[0]; if (q) items.push({ q: q, pick: x.your == null ? null : q.options.indexOf(x.your) }); });
+        else String(r.missedText || (r.missed || []).join(', ')).split(/,? (?=Q\d+ )/).forEach(function (bit) {
+          var m = /^Q\d+ (.+)$/.exec(bit.trim()); if (!m) return;
+          var start = m[1].replace(/\.\.\.$/, '').trim().slice(0, 30);
+          var q = a.questions.filter(function (y) { return String(y.q).indexOf(start) === 0; })[0]; if (q && items.every(function (it) { return it.q !== q; })) items.push({ q: q, pick: undefined });
+        });
+        show(h('div', { class: 'noprint' }, backLink('#/results')), head('Quiz review', '小测讲评', tx(a.title), r.time, r.score, r.total, r.secs),
+          h('div', { class: 'box hint' }, E('These are the ' + items.length + ' questions you got wrong, with the right answer and why. (The website started saving every answer on 7 December at 7 pm, so your own choices for this try were not saved.)',
+            '这是你做错的 ' + items.length + ' 道题，有正确答案和原因。（网站从 12 月 7 日晚上 7 点开始保存每个答案，所以这次你选的答案没有保存。）')),
+          answerCards(items),
+          h('div', { class: 'row noprint' }, h('a', { class: 'btn', href: '#/w/' + week + '/' + a.id }, '🔁 ' + L('Try again', '再做一次'))));
+      });
       return loadWeek(week).then(function (w) {
         var c = codesOf(r), a = actById(w, aid !== '-' ? aid : c.aid) || (w.activities || []).filter(function (x) { return enText(x.title) === r.activity; })[0];
         if (!a || !a.questions) return renderError();
