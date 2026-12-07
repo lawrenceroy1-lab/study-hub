@@ -803,3 +803,18 @@ span.chip { min-height: 0; min-width: 0; border: 0; cursor: default; }   /* stat
 .cp-score{font-size:.85rem;font-weight:700;color:#2f9e5b;white-space:nowrap}
 .cp-h{font-weight:700;margin-bottom:2px}
 .cp-review .fold-row{border-top:1px solid #f3e3cf}
+
+/* My results (7 Dec 2026): one line per score, grouped by day */
+.res-day .res-item{border-top:1px solid #f0f1f4}
+.res-day>summary+.res-item{margin-top:8px}
+.res-line{display:grid;grid-template-columns:44px 92px 1fr 44px 70px;gap:10px;align-items:center;width:100%;padding:9px 2px;background:none;border:0;text-align:left;font:inherit;color:inherit}
+button.res-line{cursor:pointer}
+.res-line:hover{background:#f7f8fb}
+.rl-time,.rl-secs{font-size:.8rem;color:#6b7280}
+.rl-kind{font-size:.78rem;font-weight:600;white-space:nowrap}
+.rl-rev{color:#b45309}.rl-hw{color:#2563eb}.rl-sch{color:#6b7280}.rl-q{color:#7c3aed}
+.rl-title{font-size:.93rem}
+.rl-score{font-weight:700;text-align:right;white-space:nowrap}
+.rl-score.ok{color:#2f9e5b}.rl-score.mid{color:#d97706}.rl-score.low{color:#dc2626}
+.res-detail{padding:0 4px 10px 56px;color:#4b5563}
+@media (max-width:600px){.res-line{grid-template-columns:40px 1fr 64px}.rl-kind,.rl-secs{display:none}}

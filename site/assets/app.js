@@ -1056,32 +1056,53 @@
   }
 
   /* ---------------- My results ---------------- */
+  /* My results (7 Dec 2026): EVERY score in one place, from every device (the score sheet) plus this device:
+     review quizzes, homework, class quizzes, games and school homework, grouped by day, newest first. */
   function renderResults() {
     S.nav = 'results'; setNav('results');
+    var body = h('div', null, h('p', { class: 'muted' }, '…'));
     show(h('div', { class: 'page-head' }, h('h1', null, E('My results', '我的成绩')),
-      h('p', { class: 'muted' }, E('Practice quizzes and games done on this device, newest first. Tap a row to see the questions that were wrong. Homework tries are in 📋 Homework Review.',
-        '在这台设备上做的练习小测和游戏，最新的在上面。点一行看做错的题。作业在“📋 作业讲评”里。'))), h('p', { class: 'muted' }, '…'));
-    allDays().then(function (all) {
-      var rows = [];
-      /* Homework tries live in Homework Review; this page is for the other quizzes and games. */
-      lsGet(key('results'), []).forEach(function (r) {
-        if (/^Homework: /.test(r.activity) || /^Homework review /.test(r.activity) || r.week === 'understand') return;
-        rows.push({ time: r.time, who: r.who, title: r.activity, sub: '', score: r.score, total: r.total, wrong: r.wrong, missed: r.missed });
-      });
+      h('p', { class: 'muted' }, E('Every quiz, review, homework and game, from every device, newest first.', '所有小测、复习、作业和游戏的成绩（所有设备），最新的在上面。'))), body);
+    var allP = allDays();
+    function paint(all) {
+      var revTitles = {}, weeks = {};
+      all.forEach(function (x) { weeks[x.w.week] = x.w; });
+      (S.student.reviewPapers || []).forEach(function (p) { var w = weeks[p.week], a = w && actById(w, p.id); if (a) revTitles[typeof a.title === 'string' ? a.title : (a.title || {}).en] = 1; });
+      var rows = [], seen = {};
+      function push(r) {
+        if (r.week === 'understand' || /^Homework review /.test(r.activity)) return;
+        var k = r.id ? 'id:' + r.id : r.time + '|' + r.activity + '|' + r.score;
+        if (seen[k]) return; seen[k] = 1; rows.push(r);
+      }
+      lsGet(key('results'), []).forEach(function (r) { if (!/LAWRENCE/i.test(r.who || '')) push({ time: r.time, week: r.week, activity: r.activity, score: r.score, total: r.total, secs: r.secs || 0, wrong: r.wrong, missed: r.missed, id: r.id || '' }); });
+      (REMOTE.all || []).forEach(push);
       rows.sort(function (a, b) { return String(a.time) < String(b.time) ? 1 : -1; });
-      main.removeChild(main.lastChild);
-      if (!rows.length) return main.appendChild(h('div', { class: 'card' }, L('No results on this device yet. Do a quiz and it will show here.', '这台设备上还没有成绩。做一个小测，成绩就会出现在这里。')));
-      main.appendChild(h('div', { class: 'card list' }, rows.map(function (r) {
-        var nWrong = r.wrong ? r.wrong.length : (r.missed || []).length;
-        var detail = h('div', { class: 'res-detail hidden' },
-          r.wrong ? wrongList(r.wrong) : (r.missed && r.missed.length ? h('div', { class: 'box hint' }, h('b', null, L('Missed: ', '错的：')), r.missed.join(', ')) : wrongList([])));
-        var head = h('button', { class: 'res-row', onclick: function () { detail.classList.toggle('hidden'); } },
-          h('span', { class: 'dr-date' }, String(r.time).slice(0, 16)),
-          h('span', { class: 'dr-title' }, h('span', { class: 'dr-kind' }, '👤 ' + r.who), r.title, r.sub ? h('small', { class: 'muted' }, r.sub) : null),
-          chip(r.score + ' / ' + r.total + (nWrong ? '  ·  ' + nWrong + ' ' + L('wrong', '错') : ''), nWrong ? 'started' : 'done'));
-        return h('div', { class: 'res' }, head, detail);
-      })));
-    }).catch(renderError);
+      clear(body);
+      if (!rows.length) return add(body, h('div', { class: 'card' }, L('No scores yet.', '还没有成绩。')));
+      var kinds = { rev: ['⭐', L('Review', '复习')], hw: ['🏠', L('Homework', '作业')], sch: ['🏫', L('School', '学校')], q: ['📝', L('Quiz', '小测')] };
+      function kindOf(r) { return revTitles[r.activity] ? 'rev' : /^Homework: /.test(r.activity) ? 'hw' : r.week === 'school' ? 'sch' : 'q'; }
+      function mmss(n) { n = +n || 0; return n ? Math.floor(n / 60) + ':' + ('0' + n % 60).slice(-2) : ''; }
+      var byDay = {}, days = [];
+      rows.forEach(function (r) { var d = String(r.time).slice(0, 10); if (!byDay[d]) { byDay[d] = []; days.push(d); } byDay[d].push(r); });
+      days.forEach(function (d, n) {
+        var f = h('details', { class: 'card fold-card res-day' }, h('summary', null, h('span', null, /^\d{4}-\d{2}-\d{2}$/.test(d) ? dayLabel(d) : d), h('span', { class: 'fold-n' }, String(byDay[d].length))),
+          byDay[d].map(function (r) {
+            var k = kindOf(r), pct = r.total ? Math.round(100 * r.score / r.total) : 0, sch = k === 'sch';
+            var title = String(r.activity).replace(/^Homework: /, '').replace(/^School homework done: /, '');
+            var miss = r.wrong ? (r.wrong.length ? r.wrong.length + ' ' + L('questions', '题') : '') : (r.missed || []).join(', ') || (k === 'hw' ? '' : r.missedText || '');
+            var detail = miss ? h('div', { class: 'res-detail hidden small' }, h('b', null, L('Missed: ', '错的：')), miss) : null;
+            var line = h(detail ? 'button' : 'div', { class: 'res-line', onclick: detail ? function () { detail.classList.toggle('hidden'); } : null },
+              h('span', { class: 'rl-time' }, String(r.time).slice(11, 16)),
+              h('span', { class: 'rl-kind rl-' + k }, kinds[k][0] + ' ' + kinds[k][1]),
+              h('span', { class: 'rl-title' }, title),
+              h('span', { class: 'rl-secs' }, mmss(r.secs)),
+              sch ? h('span', { class: 'rl-score ok' }, '✅') : h('span', { class: 'rl-score ' + (pct >= 80 ? 'ok' : pct >= 50 ? 'mid' : 'low') }, r.score + ' / ' + r.total));
+            return h('div', { class: 'res-item' }, line, detail);
+          }));
+        f.open = n < 2; add(body, f);
+      });
+    }
+    allP.then(function (all) { paint(all); loadRemote(true).then(function () { if (body.isConnected) paint(all); }); }).catch(renderError);
   }
 
   /* ---------------- More practice ---------------- */
@@ -3589,11 +3610,12 @@
     return rows;
   }
   function parseRemote(text) {
-    var out = {}, cls = {}, und = [];
+    var out = {}, cls = {}, und = [], every = [];
     csvRows(text).forEach(function (r) {
       var c = String(r[1] || '').split('\t');
       if (c.length < 8 || c[1] !== S.student.name) return;
       if (c[2] === 'understand') { und.push({ when: c[0], act: c[3], ok: +c[4] === 1 }); return; }
+      every.push({ time: c[0], week: c[2], activity: c[3], score: +c[4], total: +c[5], secs: +c[6], missedText: c[7] || '', id: c[8] || '' });
       if (!/^Homework: /.test(c[3])) {   /* class quizzes: score, time and the questions missed */
         var kc = c[2] + '|' + c[3];
         (cls[kc] = cls[kc] || []).push({ when: c[0], right: +c[4], total: +c[5], secs: +c[6], missedText: c[7] || '', id: c[8] || '', remote: true });
@@ -3609,7 +3631,7 @@
       var k = c[2] + (aid ? '|id:' + aid : '|t:' + c[3]);
       (out[k] = out[k] || []).push(t);
     });
-    REMOTE.rows = out; REMOTE.cls = cls; REMOTE.und = und; REMOTE.at = Date.now();
+    REMOTE.rows = out; REMOTE.cls = cls; REMOTE.und = und; REMOTE.all = every; REMOTE.at = Date.now();
   }
   function loadRemote(force) {
     var u = window.SCORE_READ;
