@@ -73,6 +73,20 @@
     "en": "Maths Block 6: Symmetry and Reflection",
     "zh": "数学第 6 单元：对称与反射"
    }
+  },
+  {
+   "id": "MV",
+   "title": {
+    "en": "Maths Spring Block 1: Area, Volume and Density",
+    "zh": "数学春季第 1 单元：面积、体积与密度"
+   }
+  },
+  {
+   "id": "ME",
+   "title": {
+    "en": "Maths Spring Block 2: Equations and Inequalities",
+    "zh": "数学春季第 2 单元：方程与不等式"
+   }
   }
  ],
  "chapters": [
@@ -16555,6 +16569,906 @@
        "zh": "在方格纸上画两个对应的三角形，然后对妈妈大声说出完整的句子。"
       }
      }
+    }
+   ]
+  },
+  {
+   "code": "MV1",
+   "part": "MV",
+   "title": {
+    "en": "Area of 2-D Shapes",
+    "zh": "平面图形的面积"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Four area formulae",
+      "zh": "四个面积公式"
+     },
+     "points": [
+      {
+       "en": "AREA is the amount of flat space inside a shape, measured in square units such as cm² and m².",
+       "zh": "面积是图形内部平面空间的大小，用平方单位，比如 cm² 和 m²。"
+      },
+      {
+       "en": "Rectangle: length × width. Parallelogram: base × perpendicular height. Triangle: base × perpendicular height ÷ 2.",
+       "zh": "长方形：长 × 宽。平行四边形：底 × 垂直高。三角形：底 × 垂直高 ÷ 2。"
+      },
+      {
+       "en": "Trapezium: (a + b) × h ÷ 2, where a and b are the two PARALLEL sides. PERPENDICULAR height means the height at a right angle to the base, not the slanted side.",
+       "zh": "梯形：(a + b) × h ÷ 2，a 和 b 是两条平行边。垂直高是与底成直角的高，不是斜边。"
+      }
+     ],
+     "remember": {
+      "en": "Triangle and trapezium: halve. Always use the perpendicular height.",
+      "zh": "三角形和梯形：要除以 2。一定用垂直高。"
+     },
+     "quick": {
+      "q": "A triangle has base 10 cm and perpendicular height 6 cm. Find its area.",
+      "qzh": "三角形底 10 cm，垂直高 6 cm。求面积。",
+      "options": [
+       "60 cm²",
+       "30 cm²",
+       "16 cm²",
+       "8 cm²"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "Area = base × height ÷ 2 = 10 × 6 ÷ 2 = 60 ÷ 2 = 30 cm².",
+       "zh": "面积 = 底 × 高 ÷ 2 = 10 × 6 ÷ 2 = 60 ÷ 2 = 30 cm²。"
+      },
+      "wrong": {
+       "60 cm²": {
+        "en": "You forgot to halve. A triangle is half of a rectangle.",
+        "zh": "你忘了除以 2。三角形是长方形的一半。"
+       },
+       "16 cm²": {
+        "en": "Multiply base by height, then halve.",
+        "zh": "底乘高，再除以 2。"
+       },
+       "8 cm²": {
+        "en": "Multiply base × height, do not add.",
+        "zh": "底 × 高，不是相加。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A triangle with base 8 cm and height 5 cm: 8 × 5 = 40, then 40 ÷ 2 = 20 cm².",
+       "zh": "底 8 cm、高 5 cm 的三角形：8 × 5 = 40，再 40 ÷ 2 = 20 cm²。"
+      },
+      "more": [
+       {
+        "en": "2-D shapes are flat: square, triangle, circle",
+        "zh": "平面图形是扁平的：正方形、三角形、圆"
+       },
+       {
+        "en": "3-D shapes are solid: cube, cylinder, pyramid",
+        "zh": "立体图形是实心的：正方体、圆柱、棱锥"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Area is the space inside a flat shape in square units. Rectangle is length times width, a parallelogram is base times perpendicular height, a triangle is half of base times height, and a trapezium is a plus b, times h, halved.",
+       "zh": "面积是平面图形内部的空间，用平方单位。长方形是长乘宽，平行四边形是底乘垂直高，三角形是底乘高的一半，梯形是 a 加 b 乘 h 再除以 2。"
+      },
+      "show": {
+       "en": "Cut a rectangle of paper along a diagonal. Show that each triangle is half the rectangle.",
+       "zh": "把一张长方形纸沿对角线剪开。说明每个三角形是长方形的一半。"
+      }
+     },
+     "canva": "Four shapes side by side with dimensions and formula: rectangle, parallelogram with dashed perpendicular height, triangle, trapezium with a and b marked"
+    }
+   ]
+  },
+  {
+   "code": "MV2",
+   "part": "MV",
+   "title": {
+    "en": "Compound Shapes",
+    "zh": "组合图形"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Split it or subtract it",
+      "zh": "分割或相减"
+     },
+     "points": [
+      {
+       "en": "A COMPOUND shape is made of two or more simple shapes joined together.",
+       "zh": "组合图形是由两个或更多简单图形拼成的。"
+      },
+      {
+       "en": "Method 1 (split): cut it into rectangles, find each area, then ADD.",
+       "zh": "方法 1（分割）：切成几个长方形，分别求面积，再相加。"
+      },
+      {
+       "en": "Method 2 (subtract): find the area of the big rectangle around it, then SUBTRACT the missing piece. Find missing lengths first by adding or subtracting the sides you know.",
+       "zh": "方法 2（相减）：求外面大长方形的面积，再减去缺的部分。先用已知边相加或相减求出缺少的长度。"
+      }
+     ],
+     "remember": {
+      "en": "Split and add, or big rectangle minus the missing bit.",
+      "zh": "分割再相加，或大长方形减去缺的部分。"
+     },
+     "quick": {
+      "q": "An L-shape is a 10 cm by 8 cm rectangle with a 4 cm by 3 cm rectangle cut out of one corner. Find its area.",
+      "qzh": "一个 L 形是从 10 cm × 8 cm 的长方形的一个角切掉 4 cm × 3 cm 的长方形。求面积。",
+      "options": [
+       "80 cm²",
+       "92 cm²",
+       "68 cm²",
+       "36 cm²"
+      ],
+      "answer": 2,
+      "why": {
+       "en": "Big rectangle: 10 × 8 = 80 cm². Cut-out: 4 × 3 = 12 cm². Area = 80 − 12 = 68 cm².",
+       "zh": "大长方形：10 × 8 = 80 cm²。切掉：4 × 3 = 12 cm²。面积 = 80 − 12 = 68 cm²。"
+      },
+      "wrong": {
+       "80 cm²": {
+        "en": "You did not take away the cut-out piece.",
+        "zh": "你没有减去切掉的部分。"
+       },
+       "92 cm²": {
+        "en": "The piece is cut OUT, so subtract it.",
+        "zh": "那部分被切掉了，要减去。"
+       },
+       "36 cm²": {
+        "en": "That is a perimeter, not an area.",
+        "zh": "那是周长，不是面积。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "An L-shape inside a 10 cm by 8 cm rectangle with a 4 cm by 3 cm corner missing: 80 − 12 = 68 cm².",
+       "zh": "一个 L 形在 10 cm × 8 cm 的长方形里，缺了 4 cm × 3 cm 的角：80 − 12 = 68 cm²。"
+      },
+      "more": [
+       {
+        "en": "Both methods give the same answer",
+        "zh": "两种方法答案一样"
+       },
+       {
+        "en": "Mark every missing length before you start",
+        "zh": "开始前标出每条缺少的边"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "For a compound shape I either split it into rectangles and add the areas, or take the big rectangle around it and subtract the missing piece.",
+       "zh": "对于组合图形，我要么分成几个长方形把面积相加，要么用外面的大长方形减去缺的部分。"
+      },
+      "show": {
+       "en": "Draw the floor plan of an L-shaped room and find its area both ways.",
+       "zh": "画一间 L 形房间的平面图，用两种方法求面积。"
+      }
+     },
+     "canva": "An L-shape drawn twice: once split into two rectangles A and B (add), once as a big rectangle with the corner piece shaded and crossed out (subtract)"
+    }
+   ]
+  },
+  {
+   "code": "MV3",
+   "part": "MV",
+   "title": {
+    "en": "Prisms and Volume",
+    "zh": "棱柱与体积"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Volume of cuboids and prisms",
+      "zh": "长方体和棱柱的体积"
+     },
+     "points": [
+      {
+       "en": "VOLUME is the amount of space inside a 3-D shape, measured in cubic units such as cm³ and m³.",
+       "zh": "体积是立体图形内部空间的大小，用立方单位，比如 cm³ 和 m³。"
+      },
+      {
+       "en": "A PRISM is a 3-D shape with the SAME cross-section all the way through: cuboid, triangular prism, cylinder-like shapes. A pyramid and a cone are NOT prisms.",
+       "zh": "棱柱是从头到尾横截面都相同的立体图形：长方体、三棱柱等。棱锥和圆锥不是棱柱。"
+      },
+      {
+       "en": "Volume of a cuboid = length × width × height. Volume of any prism = area of cross-section × length.",
+       "zh": "长方体体积 = 长 × 宽 × 高。任何棱柱体积 = 横截面积 × 长度。"
+      }
+     ],
+     "remember": {
+      "en": "Prism volume = cross-section area × length. Units: cm³.",
+      "zh": "棱柱体积 = 横截面积 × 长度。单位：cm³。"
+     },
+     "quick": {
+      "q": "Find the volume of a cuboid 5 cm by 4 cm by 3 cm.",
+      "qzh": "求 5 cm × 4 cm × 3 cm 长方体的体积。",
+      "options": [
+       "12 cm³",
+       "94 cm³",
+       "60 cm³",
+       "60 cm²"
+      ],
+      "answer": 2,
+      "why": {
+       "en": "Volume = length × width × height = 5 × 4 × 3 = 60 cm³.",
+       "zh": "体积 = 长 × 宽 × 高 = 5 × 4 × 3 = 60 cm³。"
+      },
+      "wrong": {
+       "12 cm³": {
+        "en": "Multiply the three lengths, do not add.",
+        "zh": "三个长度相乘，不是相加。"
+       },
+       "94 cm³": {
+        "en": "That is the surface area (cm²), not the volume.",
+        "zh": "那是表面积（cm²），不是体积。"
+       },
+       "60 cm²": {
+        "en": "Volume is in CUBIC units: cm³.",
+        "zh": "体积用立方单位：cm³。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A cereal box 20 cm by 7 cm by 30 cm: 20 × 7 = 140, then 140 × 30 = 4200 cm³.",
+       "zh": "一个麦片盒 20 cm × 7 cm × 30 cm：20 × 7 = 140，再 140 × 30 = 4200 cm³。"
+      },
+      "more": [
+       {
+        "en": "Toblerone box: a triangular prism",
+        "zh": "三角巧克力盒：三棱柱"
+       },
+       {
+        "en": "A cube with side 3 cm: 3 × 3 × 3 = 27 cm³",
+        "zh": "边长 3 cm 的正方体：3 × 3 × 3 = 27 cm³"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Volume is the space inside a 3-D shape in cubic units. A prism has the same cross-section all the way through, so its volume is the cross-section area times the length. For a cuboid that is length times width times height.",
+       "zh": "体积是立体图形内部的空间，用立方单位。棱柱从头到尾横截面一样，所以体积是横截面积乘长度。长方体就是长乘宽乘高。"
+      },
+      "show": {
+       "en": "Find a box at home, measure it and work out its volume.",
+       "zh": "在家找一个盒子，量一量，算出它的体积。"
+      }
+     },
+     "canva": "A cuboid built from centimetre cubes (5 by 4 by 3) with one layer highlighted, next to a triangular prism with its cross-section shaded"
+    }
+   ]
+  },
+  {
+   "code": "MV4",
+   "part": "MV",
+   "title": {
+    "en": "Metric Units of Mass and Capacity",
+    "zh": "质量和容量的公制单位"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Grams, kilograms, millilitres, litres",
+      "zh": "克、千克、毫升、升"
+     },
+     "points": [
+      {
+       "en": "MASS: 1 kg = 1000 g and 1 tonne (t) = 1000 kg. CAPACITY (how much liquid a container holds): 1 l = 1000 ml and 1 l = 100 cl.",
+       "zh": "质量：1 kg = 1000 g，1 吨 (t) = 1000 kg。容量（容器能装多少液体）：1 l = 1000 ml，1 l = 100 cl。"
+      },
+      {
+       "en": "Big unit to small unit: MULTIPLY (2 kg = 2000 g). Small unit to big unit: DIVIDE (750 ml = 0.75 l).",
+       "zh": "大单位换小单位：乘（2 kg = 2000 g）。小单位换大单位：除（750 ml = 0.75 l）。"
+      },
+      {
+       "en": "1 cm³ of space holds 1 ml of liquid, so 1000 cm³ = 1 litre.",
+       "zh": "1 cm³ 的空间能装 1 ml 液体，所以 1000 cm³ = 1 升。"
+      }
+     ],
+     "remember": {
+      "en": "To a smaller unit the number gets bigger. To a bigger unit the number gets smaller.",
+      "zh": "换成更小的单位，数字变大。换成更大的单位，数字变小。"
+     },
+     "quick": {
+      "q": "Convert 2.5 kg to g.",
+      "qzh": "把 2.5 kg 换算成 g。",
+      "options": [
+       "0.0025 g",
+       "2500 g",
+       "25 g",
+       "2.5 g"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "1 kg = 1000 g, so 2.5 × 1000 = 2500 g.",
+       "zh": "1 kg = 1000 g，所以 2.5 × 1000 = 2500 g。"
+      },
+      "wrong": {
+       "0.0025 g": {
+        "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+        "zh": "换成更小的单位，数字变大：要乘。"
+       },
+       "25 g": {
+        "en": "1 kg = 1000 g.",
+        "zh": "1 kg = 1000 g。"
+       },
+       "2.5 g": {
+        "en": "The number must change when the unit changes.",
+        "zh": "单位变了，数字也要变。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A 1.5 l bottle holds 1.5 × 1000 = 1500 ml. A 350 g bag is 350 ÷ 1000 = 0.35 kg.",
+       "zh": "1.5 l 的瓶子装 1.5 × 1000 = 1500 ml。350 g 的袋子是 350 ÷ 1000 = 0.35 kg。"
+      },
+      "more": [
+       {
+        "en": "kilo = 1000",
+        "zh": "千 = 1000"
+       },
+       {
+        "en": "milli = one thousandth",
+        "zh": "毫 = 千分之一"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "For mass, a kilogram is 1000 grams. For capacity, a litre is 1000 millilitres. Going to a smaller unit I multiply, going to a bigger unit I divide, and 1 cm³ holds 1 ml.",
+       "zh": "质量里 1 千克是 1000 克。容量里 1 升是 1000 毫升。换小单位就乘，换大单位就除，1 cm³ 装 1 ml。"
+      },
+      "show": {
+       "en": "Read the labels on 3 food packets. Change each mass or volume to the other unit.",
+       "zh": "看 3 个食品包装的标签，把每个质量或容量换成另一个单位。"
+      }
+     },
+     "canva": "A kitchen scale showing 2 kg = 2000 g and a jug showing 1 l = 1000 ml, with arrows: × 1000 going to the smaller unit and ÷ 1000 going to the bigger unit"
+    }
+   ]
+  },
+  {
+   "code": "MV5",
+   "part": "MV",
+   "title": {
+    "en": "Density, Mass and Volume",
+    "zh": "密度、质量与体积"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Density = mass ÷ volume",
+      "zh": "密度 = 质量 ÷ 体积"
+     },
+     "points": [
+      {
+       "en": "DENSITY tells you how much mass is packed into each cm³. A small block of lead is very heavy because lead is very dense.",
+       "zh": "密度告诉你每 cm³ 里装了多少质量。一小块铅很重，因为铅的密度很大。"
+      },
+      {
+       "en": "Density = mass ÷ volume. Mass = density × volume. Volume = mass ÷ density. Use the triangle: M on top, D and V underneath.",
+       "zh": "密度 = 质量 ÷ 体积。质量 = 密度 × 体积。体积 = 质量 ÷ 密度。用三角形：M 在上，D 和 V 在下。"
+      },
+      {
+       "en": "Units: mass in g, volume in cm³, so density in g/cm³. Water has density 1 g/cm³. Objects with a density less than 1 g/cm³ float on water.",
+       "zh": "单位：质量用 g，体积用 cm³，所以密度用 g/cm³。水的密度是 1 g/cm³。密度小于 1 g/cm³ 的物体浮在水上。"
+      }
+     ],
+     "remember": {
+      "en": "Cover the one you want in the M over D V triangle.",
+      "zh": "在 M 在上、D V 在下的三角形里，盖住你要求的那个。"
+     },
+     "quick": {
+      "q": "A block has mass 60 g and volume 20 cm³. Find its density.",
+      "qzh": "一块物体质量 60 g，体积 20 cm³。求密度。",
+      "options": [
+       "1/3 g/cm³",
+       "3 g/cm³",
+       "1200 g/cm³",
+       "3 g"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "Density = mass ÷ volume = 60 ÷ 20 = 3 g/cm³.",
+       "zh": "密度 = 质量 ÷ 体积 = 60 ÷ 20 = 3 g/cm³。"
+      },
+      "wrong": {
+       "1/3 g/cm³": {
+        "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+        "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+       },
+       "1200 g/cm³": {
+        "en": "Divide, do not multiply.",
+        "zh": "要除，不是乘。"
+       },
+       "3 g": {
+        "en": "Density has units g/cm³.",
+        "zh": "密度的单位是 g/cm³。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A 30 cm³ block of wood has mass 18 g. Density = 18 ÷ 30 = 0.6 g/cm³. That is less than 1, so it floats.",
+       "zh": "30 cm³ 的木块质量 18 g。密度 = 18 ÷ 30 = 0.6 g/cm³。小于 1，所以会浮起来。"
+      },
+      "more": [
+       {
+        "en": "Gold is about 19 g/cm³",
+        "zh": "金约 19 g/cm³"
+       },
+       {
+        "en": "Mass ÷ volume, never volume ÷ mass",
+        "zh": "质量 ÷ 体积，不能反过来"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Density is mass divided by volume, in g/cm³. Rearranged, mass is density times volume and volume is mass divided by density. Anything less dense than water, 1 g/cm³, floats.",
+       "zh": "密度是质量除以体积，单位 g/cm³。变形后，质量是密度乘体积，体积是质量除以密度。密度比水（1 g/cm³）小的东西会浮起来。"
+      },
+      "show": {
+       "en": "Draw the M, D, V triangle and use it to explain all three formulae.",
+       "zh": "画出 M、D、V 三角形，用它解释三个公式。"
+      }
+     },
+     "canva": "A formula triangle with M on top and D × V below, next to a lead block and a wooden block of the same size, the lead sinking and the wood floating in water"
+    }
+   ]
+  },
+  {
+   "code": "ME1",
+   "part": "ME",
+   "title": {
+    "en": "Solve 1- and 2-Step Equations",
+    "zh": "解一步和两步方程"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Do the opposite, to both sides",
+      "zh": "两边做相反的运算"
+     },
+     "points": [
+      {
+       "en": "An EQUATION has an = sign and an unknown letter. SOLVING it means finding the value of the letter that makes it true.",
+       "zh": "方程有等号和一个未知字母。解方程就是找出让它成立的字母的值。"
+      },
+      {
+       "en": "Keep it balanced: whatever you do to one side, do to the other. Use the INVERSE (opposite) operation: + ↔ −, × ↔ ÷.",
+       "zh": "保持平衡：一边做什么，另一边也做什么。用逆运算（相反的运算）：+ ↔ −，× ↔ ÷。"
+      },
+      {
+       "en": "Two steps: undo the + or − first, then undo the × or ÷. Check by putting your answer back in.",
+       "zh": "两步：先消掉加减，再消掉乘除。把答案代回去检查。"
+      }
+     ],
+     "remember": {
+      "en": "Opposite operation, both sides, + − first then × ÷.",
+      "zh": "逆运算，两边都做，先加减后乘除。"
+     },
+     "quick": {
+      "q": "Solve 3x + 5 = 20",
+      "qzh": "解方程 3x + 5 = 20",
+      "options": [
+       "x = 25/3",
+       "x = 15",
+       "x = 5",
+       "x = 5/3"
+      ],
+      "answer": 2,
+      "why": {
+       "en": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5.",
+       "zh": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5。"
+      },
+      "wrong": {
+       "x = 25/3": {
+        "en": "Undo + 5 by SUBTRACTING 5 from both sides.",
+        "zh": "用两边减 5 来消掉 + 5。"
+       },
+       "x = 15": {
+        "en": "Then divide by 3: 3x means 3 × x.",
+        "zh": "然后除以 3：3x 表示 3 × x。"
+       },
+       "x = 5/3": {
+        "en": "Do the + or − first, then divide (reverse order).",
+        "zh": "先处理加减，再除（倒过来做）。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "4x − 3 = 17. Add 3: 4x = 20. Divide by 4: x = 5. Check: 4 × 5 − 3 = 17 ✓",
+       "zh": "4x − 3 = 17。加 3：4x = 20。除以 4：x = 5。检查：4 × 5 − 3 = 17 ✓"
+      },
+      "more": [
+       {
+        "en": "Like a balance scale: keep both pans level",
+        "zh": "像天平：两边保持平衡"
+       },
+       {
+        "en": "Always check by substituting",
+        "zh": "一定要代回去检查"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "An equation is like a balance. I use the opposite operation on both sides, undoing add or subtract first and then multiply or divide, and I check my answer by putting it back in.",
+       "zh": "方程像天平。我在两边用逆运算，先消掉加减，再消掉乘除，然后把答案代回去检查。"
+      },
+      "show": {
+       "en": "Make up an equation for someone at home, then show the steps to solve it.",
+       "zh": "给家里人出一道方程，再展示解题步骤。"
+      }
+     },
+     "canva": "A balance scale with 3 x-bags and 5 cubes on one side and 20 cubes on the other, then 5 cubes removed from both sides, then shared into 3 equal groups"
+    }
+   ]
+  },
+  {
+   "code": "ME2",
+   "part": "ME",
+   "title": {
+    "en": "Harder and Fractional Equations",
+    "zh": "较难的方程和分数方程"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Brackets and fractions",
+      "zh": "括号和分数"
+     },
+     "points": [
+      {
+       "en": "Brackets: either expand first, or divide both sides by the number outside. 3(x + 2) = 21 → x + 2 = 7 → x = 5.",
+       "zh": "括号：要么先展开，要么两边除以括号外的数。3(x + 2) = 21 → x + 2 = 7 → x = 5。"
+      },
+      {
+       "en": "Fractions: x/4 means x ÷ 4, so undo it by MULTIPLYING both sides by 4. x/4 + 2 = 5 → x/4 = 3 → x = 12.",
+       "zh": "分数：x/4 表示 x ÷ 4，所以两边乘以 4 来消掉。x/4 + 2 = 5 → x/4 = 3 → x = 12。"
+      },
+      {
+       "en": "Answers can be negative or fractions. That is fine: check them in the equation.",
+       "zh": "答案可以是负数或分数。没关系：代回方程检查。"
+      }
+     ],
+     "remember": {
+      "en": "Bracket: divide or expand. Fraction: multiply.",
+      "zh": "括号：除或展开。分数：乘。"
+     },
+     "quick": {
+      "q": "Solve x/5 + 3 = 7",
+      "qzh": "解方程 x/5 + 3 = 7",
+      "options": [
+       "x = 0.8",
+       "x = 20",
+       "x = 32",
+       "x = 50"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "Subtract 3: x/5 = 4. Multiply by 5: x = 4 × 5 = 20.",
+       "zh": "减 3：x/5 = 4。乘 5：x = 4 × 5 = 20。"
+      },
+      "wrong": {
+       "x = 0.8": {
+        "en": "x/5 means x ÷ 5. To undo it, MULTIPLY by 5.",
+        "zh": "x/5 表示 x ÷ 5。要消掉它，乘以 5。"
+       },
+       "x = 32": {
+        "en": "Subtract 3 first, then multiply.",
+        "zh": "先减 3，再乘。"
+       },
+       "x = 50": {
+        "en": "Subtract 3, do not add.",
+        "zh": "要减 3，不是加。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "(x + 1)/3 = 4: multiply by 3: x + 1 = 12, so x = 11.",
+       "zh": "(x + 1)/3 = 4：乘 3：x + 1 = 12，所以 x = 11。"
+      },
+      "more": [
+       {
+        "en": "2(x − 4) = 10 → x − 4 = 5 → x = 9",
+        "zh": "2(x − 4) = 10 → x − 4 = 5 → x = 9"
+       },
+       {
+        "en": "Negative answers are allowed",
+        "zh": "答案可以是负数"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "With brackets I divide by the number outside or expand. With a fraction like x over 4 I multiply both sides by 4. The answer can be negative or a fraction, and I always check.",
+       "zh": "有括号时我除以括号外的数或者展开。有 x/4 这样的分数时，两边乘以 4。答案可以是负数或分数，我总会检查。"
+      },
+      "show": {
+       "en": "Solve 2(x + 3) = 14 two ways: expanding first, and dividing first.",
+       "zh": "用两种方法解 2(x + 3) = 14：先展开，和先除。"
+      }
+     },
+     "canva": "Two solution paths side by side for 3(x + 2) = 21: left expand then solve, right divide by 3 then solve, both arriving at x = 5"
+    }
+   ]
+  },
+  {
+   "code": "ME3",
+   "part": "ME",
+   "title": {
+    "en": "Form Equations and Unknowns on Both Sides",
+    "zh": "列方程与两边都有未知数"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Writing and solving",
+      "zh": "列式与求解"
+     },
+     "points": [
+      {
+       "en": "FORMING an equation: turn the words into algebra. 'I think of a number, double it and add 3, I get 11' → 2x + 3 = 11.",
+       "zh": "列方程：把文字变成代数。“我想一个数，乘 2 再加 3，得 11” → 2x + 3 = 11。"
+      },
+      {
+       "en": "Shapes: angles in a triangle add to 180°, perimeter adds all sides. Write the total as an equation.",
+       "zh": "图形：三角形内角和是 180°，周长是所有边相加。把总和写成方程。"
+      },
+      {
+       "en": "Unknowns on BOTH sides: subtract the SMALLER x term from both sides first. 5x + 2 = 2x + 14 → 3x + 2 = 14 → 3x = 12 → x = 4.",
+       "zh": "两边都有未知数：先两边减去较小的 x 项。5x + 2 = 2x + 14 → 3x + 2 = 14 → 3x = 12 → x = 4。"
+      }
+     ],
+     "remember": {
+      "en": "Words → equation. Both sides: remove the smaller x term first.",
+      "zh": "文字 → 方程。两边都有：先去掉较小的 x 项。"
+     },
+     "quick": {
+      "q": "Solve 5x + 2 = 2x + 14",
+      "qzh": "解方程 5x + 2 = 2x + 14",
+      "options": [
+       "x = 12/7",
+       "x = 4",
+       "x = 16/3",
+       "x = 12"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "Subtract 2x: 3x + 2 = 14. Subtract 2: 3x = 12. Divide: x = 4.",
+       "zh": "减 2x：3x + 2 = 14。减 2：3x = 12。除：x = 4。"
+      },
+      "wrong": {
+       "x = 12/7": {
+        "en": "Subtract 2x from both sides: 5x − 2x = 3x, not 7x.",
+        "zh": "两边减 2x：5x − 2x = 3x，不是 7x。"
+       },
+       "x = 16/3": {
+        "en": "Subtract 2 from both sides, do not add.",
+        "zh": "两边减 2，不是加。"
+       },
+       "x = 12": {
+        "en": "Then divide by 3.",
+        "zh": "然后除以 3。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Triangle angles x, 2x and 3x: x + 2x + 3x = 180, 6x = 180, x = 30°.",
+       "zh": "三角形的角是 x、2x 和 3x：x + 2x + 3x = 180，6x = 180，x = 30°。"
+      },
+      "more": [
+       {
+        "en": "Let x be the unknown number",
+        "zh": "设 x 为未知数"
+       },
+       {
+        "en": "Collect x terms on one side",
+        "zh": "把 x 项放到一边"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "To form an equation I write the words as algebra with an equals sign. When x is on both sides, I take away the smaller x term from both sides, then solve as usual.",
+       "zh": "列方程时我把文字写成带等号的代数式。x 在两边时，我先从两边减去较小的 x 项，再照常解。"
+      },
+      "show": {
+       "en": "Make an 'I think of a number' puzzle for someone at home, then solve it with an equation.",
+       "zh": "给家里人出一个“我想一个数”的谜题，再用方程解出来。"
+      }
+     },
+     "canva": "A balance scale with 5 x-bags and 2 cubes on the left, 2 x-bags and 14 cubes on the right; 2 x-bags removed from each side"
+    }
+   ]
+  },
+  {
+   "code": "ME4",
+   "part": "ME",
+   "title": {
+    "en": "Inequalities and Number Lines",
+    "zh": "不等式与数轴"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Greater than, less than",
+      "zh": "大于、小于"
+     },
+     "points": [
+      {
+       "en": "< less than, > greater than, ≤ less than or equal to, ≥ greater than or equal to. x > 3 means x can be ANY number bigger than 3.",
+       "zh": "< 小于，> 大于，≤ 小于或等于，≥ 大于或等于。x > 3 表示 x 可以是任何比 3 大的数。"
+      },
+      {
+       "en": "On a number line: an OPEN circle means the number is not included (< or >); a FILLED circle means it is included (≤ or ≥). The arrow shows the direction.",
+       "zh": "在数轴上：空心圆表示不包括这个数（< 或 >）；实心圆表示包括（≤ 或 ≥）。箭头表示方向。"
+      },
+      {
+       "en": "INTEGERS are whole numbers, including 0 and negatives. −2 < x ≤ 3 has integers −1, 0, 1, 2, 3.",
+       "zh": "整数是整的数，包括 0 和负数。−2 < x ≤ 3 的整数是 −1、0、1、2、3。"
+      }
+     ],
+     "remember": {
+      "en": "Line under the sign = included = filled circle.",
+      "zh": "符号下面有横线 = 包括 = 实心圆。"
+     },
+     "quick": {
+      "q": "List the integers x such that −2 < x ≤ 3.",
+      "qzh": "列出满足 −2 < x ≤ 3 的整数 x。",
+      "options": [
+       "−2, −1, 0, 1, 2, 3",
+       "−1, 0, 1, 2",
+       "−1, 1, 2, 3",
+       "−1, 0, 1, 2, 3"
+      ],
+      "answer": 3,
+      "why": {
+       "en": "< next to −2: do not include it. ≤ next to 3: include it. So: −1, 0, 1, 2, 3.",
+       "zh": "−2 旁边是 <：不包括。3 旁边是 ≤：包括。所以：−1, 0, 1, 2, 3。"
+      },
+      "wrong": {
+       "−2, −1, 0, 1, 2, 3": {
+        "en": "Check the signs: < does NOT include the end number.",
+        "zh": "注意符号：< 不包括端点。"
+       },
+       "−1, 0, 1, 2": {
+        "en": "≤ DOES include the end number.",
+        "zh": "≤ 包括端点。"
+       },
+       "−1, 1, 2, 3": {
+        "en": "Zero is an integer too, and check both ends.",
+        "zh": "0 也是整数，两端都要检查。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "x ≥ −1: filled circle at −1, arrow to the right.",
+       "zh": "x ≥ −1：在 −1 画实心圆，箭头向右。"
+      },
+      "more": [
+       {
+        "en": "The sign's open mouth faces the bigger number",
+        "zh": "符号的开口朝向较大的数"
+       },
+       {
+        "en": "Read −2 < x as 'x is more than −2'",
+        "zh": "−2 < x 读作“x 大于 −2”"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Inequalities compare: less than, greater than, and the or-equal-to versions with a line underneath. On a number line, open circle for not included, filled circle for included. Integers include zero and negatives.",
+       "zh": "不等式用来比较：小于、大于，以及下面带横线的“或等于”。在数轴上，空心圆是不包括，实心圆是包括。整数包括 0 和负数。"
+      },
+      "show": {
+       "en": "Draw a number line from −5 to 5 and show x ≤ 2 and x > −3.",
+       "zh": "画一条从 −5 到 5 的数轴，表示 x ≤ 2 和 x > −3。"
+      }
+     },
+     "canva": "Two number lines: x > 3 with an open circle at 3 and an arrow right; x ≤ −1 with a filled circle at −1 and an arrow left"
+    }
+   ]
+  },
+  {
+   "code": "ME5",
+   "part": "ME",
+   "title": {
+    "en": "Solve Inequalities",
+    "zh": "解不等式"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Solve like an equation, keep the sign",
+      "zh": "像方程一样解，保留不等号"
+     },
+     "points": [
+      {
+       "en": "Solve an inequality just like an equation: do the same to both sides. Keep the inequality sign in every line.",
+       "zh": "解不等式就像解方程：两边做同样的运算。每一行都保留不等号。"
+      },
+      {
+       "en": "3x + 4 > 19 → 3x > 15 → x > 5. The answer is a RANGE of values, not one number.",
+       "zh": "3x + 4 > 19 → 3x > 15 → x > 5。答案是一个范围，不是一个数。"
+      },
+      {
+       "en": "Unknowns on both sides: subtract the smaller x term first, as with equations. (Careful: multiplying or dividing by a NEGATIVE number flips the sign. Avoid it by moving x terms to the side where they stay positive.)",
+       "zh": "两边都有未知数：和方程一样，先减去较小的 x 项。（注意：乘或除以负数时不等号要反过来。把 x 项移到保持正的一边就能避免。）"
+      }
+     ],
+     "remember": {
+      "en": "Same steps as equations. The answer keeps the sign.",
+      "zh": "步骤和方程一样。答案保留不等号。"
+     },
+     "quick": {
+      "q": "Solve 3x + 4 > 19",
+      "qzh": "解不等式 3x + 4 > 19",
+      "options": [
+       "x > 23/3",
+       "x > 15",
+       "x > 5",
+       "x = 5"
+      ],
+      "answer": 2,
+      "why": {
+       "en": "Solve like an equation: 3x > 15, so x > 5.",
+       "zh": "像方程一样解：3x > 15，所以 x > 5。"
+      },
+      "wrong": {
+       "x > 23/3": {
+        "en": "Subtract 4 from both sides, do not add.",
+        "zh": "两边减 4，不是加。"
+       },
+       "x > 15": {
+        "en": "Then divide both sides by 3.",
+        "zh": "然后两边除以 3。"
+       },
+       "x = 5": {
+        "en": "Keep the inequality sign: the answer is a range of numbers.",
+        "zh": "保留不等号：答案是一个范围。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "2x − 1 ≤ 9 → 2x ≤ 10 → x ≤ 5. Check x = 5: 2 × 5 − 1 = 9 ≤ 9 ✓",
+       "zh": "2x − 1 ≤ 9 → 2x ≤ 10 → x ≤ 5。检查 x = 5：2 × 5 − 1 = 9 ≤ 9 ✓"
+      },
+      "more": [
+       {
+        "en": "Form: 'Lily has more than £20' → x > 20",
+        "zh": "列式：“Lily 有超过 £20” → x > 20"
+       },
+       {
+        "en": "Check with one number from your range",
+        "zh": "用范围里的一个数检查"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "I solve an inequality with the same steps as an equation and keep the sign all the way through, so the answer is a range like x greater than 5.",
+       "zh": "我用解方程的步骤解不等式，一直保留不等号，所以答案是一个范围，比如 x 大于 5。"
+      },
+      "show": {
+       "en": "Solve 4x + 2 < 18, then pick two numbers that work and one that does not.",
+       "zh": "解 4x + 2 < 18，然后选两个满足的数和一个不满足的数。"
+      }
+     },
+     "canva": "Steps for 3x + 4 > 19 written down a page with the > sign highlighted in every line, ending at x > 5 on a number line with an open circle"
     }
    ]
   }

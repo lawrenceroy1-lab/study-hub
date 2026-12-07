@@ -1,0 +1,3182 @@
+{
+ "week": "2027-02-01",
+ "title": {
+  "en": "Spring term: maths, science review and geography",
+  "zh": "春季学期：数学、科学复习和地理"
+ },
+ "message": {
+  "en": "Class days: look back at homework, learn the new Main Book pages on your own, then the class quiz. Homework days: read the pages, then the homework quiz.",
+  "zh": "上课日：回顾作业，自己学习新的主课本页面，然后做课堂小测。作业日：先读页面，再做作业小测。"
+ },
+ "days": [
+  {
+   "date": "2027-02-01",
+   "kind": "homework",
+   "title": {
+    "en": "Maths: Metric Units of Mass and Capacity",
+    "zh": "数学：质量和容量的公制单位"
+   },
+   "book": [
+    "MV4"
+   ],
+   "activities": [
+    "hw-20270201"
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "kind": "homework",
+   "title": {
+    "en": "Science review: reflection, refraction, colour and the EM spectrum",
+    "zh": "科学复习：反射、折射、颜色和电磁波谱"
+   },
+   "book": [
+    "B5",
+    "B6",
+    "B7"
+   ],
+   "activities": [
+    "hw-20270202"
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "kind": "workbook",
+   "title": {
+    "en": "Density, Mass and Volume + science review: nutrients, food tests and digestion + geography",
+    "zh": "密度、质量与体积 + 科学复习：营养素、食物检测和消化 + 地理"
+   },
+   "book": [
+    "MV5",
+    "C1",
+    "C2",
+    "GE7"
+   ],
+   "activities": [
+    "class-20270203"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "kind": "homework",
+   "title": {
+    "en": "Maths: Density, Mass and Volume",
+    "zh": "数学：密度、质量与体积"
+   },
+   "book": [
+    "MV5"
+   ],
+   "activities": [
+    "hw-20270204"
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "kind": "homework",
+   "title": {
+    "en": "Science review: nutrients, food tests and digestion",
+    "zh": "科学复习：营养素、食物检测和消化"
+   },
+   "book": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "activities": [
+    "hw-20270205"
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "kind": "homework",
+   "title": {
+    "en": "Geography: Effects of TNCs",
+    "zh": "地理：跨国公司的影响"
+   },
+   "book": [
+    "GE7"
+   ],
+   "activities": [
+    "geo-20270206"
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "kind": "workbook",
+   "title": {
+    "en": "Solve 1- and 2-Step Equations + science review: enzymes and absorption + geography",
+    "zh": "解一步和两步方程 + 科学复习：酶和吸收 + 地理"
+   },
+   "book": [
+    "ME1",
+    "C4",
+    "C5",
+    "GE8"
+   ],
+   "activities": [
+    "class-20270207"
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "hw-20270201",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Maths: Metric Units of Mass and Capacity · Homework quiz",
+    "zh": "数学：质量和容量的公制单位 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on maths: metric units of mass and capacity.",
+    "zh": "我现在能回答关于数学：质量和容量的公制单位的问题。"
+   },
+   "questions": [
+    {
+     "q": "Convert 35 cl to ml.",
+     "qzh": "把 35 cl 换算成 ml。",
+     "options": [
+      "3.5 ml",
+      "350 ml",
+      "35 ml"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 cl = 10 ml, so 35 × 10 = 350 ml.",
+      "zh": "1 cl = 10 ml，所以 35 × 10 = 350 ml。"
+     },
+     "wrong": {
+      "3.5 ml": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "35 ml": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 2050 g to kg.",
+     "qzh": "把 2050 g 换算成 kg。",
+     "options": [
+      "2050000 kg",
+      "205 kg",
+      "2050 kg",
+      "2.05 kg"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "1 kg = 1000 g, so 2050 ÷ 1000 = 2.05 kg.",
+      "zh": "1 kg = 1000 g，所以 2050 ÷ 1000 = 2.05 kg。"
+     },
+     "wrong": {
+      "2050000 kg": {
+       "en": "Going to a bigger unit, the number gets SMALLER: divide.",
+       "zh": "换成更大的单位，数字变小：要除。"
+      },
+      "205 kg": {
+       "en": "1 kg = 1000 g.",
+       "zh": "1 kg = 1000 g。"
+      },
+      "2050 kg": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 2.5 t to kg.",
+     "qzh": "把 2.5 t 换算成 kg。",
+     "options": [
+      "2500 kg",
+      "0.0025 kg",
+      "25 kg",
+      "2.5 kg"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "1 t = 1000 kg, so 2.5 × 1000 = 2500 kg.",
+      "zh": "1 t = 1000 kg，所以 2.5 × 1000 = 2500 kg。"
+     },
+     "wrong": {
+      "0.0025 kg": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "25 kg": {
+       "en": "1 t = 1000 kg.",
+       "zh": "1 t = 1000 kg。"
+      },
+      "2.5 kg": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 1.5 l to ml.",
+     "qzh": "把 1.5 l 换算成 ml。",
+     "options": [
+      "0.0015 ml",
+      "1500 ml",
+      "15 ml",
+      "1.5 ml"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 l = 1000 ml, so 1.5 × 1000 = 1500 ml.",
+      "zh": "1 l = 1000 ml，所以 1.5 × 1000 = 1500 ml。"
+     },
+     "wrong": {
+      "0.0015 ml": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "15 ml": {
+       "en": "1 l = 1000 ml.",
+       "zh": "1 l = 1000 ml。"
+      },
+      "1.5 ml": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 250 ml to l.",
+     "qzh": "把 250 ml 换算成 l。",
+     "options": [
+      "250000 l",
+      "0.25 l",
+      "25 l",
+      "250 l"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 l = 1000 ml, so 250 ÷ 1000 = 0.25 l.",
+      "zh": "1 l = 1000 ml，所以 250 ÷ 1000 = 0.25 l。"
+     },
+     "wrong": {
+      "250000 l": {
+       "en": "Going to a bigger unit, the number gets SMALLER: divide.",
+       "zh": "换成更大的单位，数字变小：要除。"
+      },
+      "25 l": {
+       "en": "1 l = 1000 ml.",
+       "zh": "1 l = 1000 ml。"
+      },
+      "250 l": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 750 g to kg.",
+     "qzh": "把 750 g 换算成 kg。",
+     "options": [
+      "0.75 kg",
+      "750000 kg",
+      "75 kg",
+      "750 kg"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "1 kg = 1000 g, so 750 ÷ 1000 = 0.75 kg.",
+      "zh": "1 kg = 1000 g，所以 750 ÷ 1000 = 0.75 kg。"
+     },
+     "wrong": {
+      "750000 kg": {
+       "en": "Going to a bigger unit, the number gets SMALLER: divide.",
+       "zh": "换成更大的单位，数字变小：要除。"
+      },
+      "75 kg": {
+       "en": "1 kg = 1000 g.",
+       "zh": "1 kg = 1000 g。"
+      },
+      "750 kg": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 4500 kg to t.",
+     "qzh": "把 4500 kg 换算成 t。",
+     "options": [
+      "4500000 t",
+      "450 t",
+      "4500 t",
+      "4.5 t"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "1 t = 1000 kg, so 4500 ÷ 1000 = 4.5 t.",
+      "zh": "1 t = 1000 kg，所以 4500 ÷ 1000 = 4.5 t。"
+     },
+     "wrong": {
+      "4500000 t": {
+       "en": "Going to a bigger unit, the number gets SMALLER: divide.",
+       "zh": "换成更大的单位，数字变小：要除。"
+      },
+      "450 t": {
+       "en": "1 t = 1000 kg.",
+       "zh": "1 t = 1000 kg。"
+      },
+      "4500 t": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 3 kg to g.",
+     "qzh": "把 3 kg 换算成 g。",
+     "options": [
+      "0.003 g",
+      "3000 g",
+      "30 g",
+      "3 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 kg = 1000 g, so 3 × 1000 = 3000 g.",
+      "zh": "1 kg = 1000 g，所以 3 × 1000 = 3000 g。"
+     },
+     "wrong": {
+      "0.003 g": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "30 g": {
+       "en": "1 kg = 1000 g.",
+       "zh": "1 kg = 1000 g。"
+      },
+      "3 g": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 0.75 l to cl.",
+     "qzh": "把 0.75 l 换算成 cl。",
+     "options": [
+      "0.0075 cl",
+      "75 cl",
+      "7.5 cl",
+      "0.75 cl"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 l = 100 cl, so 0.75 × 100 = 75 cl.",
+      "zh": "1 l = 100 cl，所以 0.75 × 100 = 75 cl。"
+     },
+     "wrong": {
+      "0.0075 cl": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "7.5 cl": {
+       "en": "1 l = 100 cl.",
+       "zh": "1 l = 100 cl。"
+      },
+      "0.75 cl": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 2.5 kg to g.",
+     "qzh": "把 2.5 kg 换算成 g。",
+     "options": [
+      "0.0025 g",
+      "2500 g",
+      "25 g",
+      "2.5 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 kg = 1000 g, so 2.5 × 1000 = 2500 g.",
+      "zh": "1 kg = 1000 g，所以 2.5 × 1000 = 2500 g。"
+     },
+     "wrong": {
+      "0.0025 g": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "25 g": {
+       "en": "1 kg = 1000 g.",
+       "zh": "1 kg = 1000 g。"
+      },
+      "2.5 g": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270202",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Science review: reflection, refraction, colour and the EM spectrum · Homework quiz",
+    "zh": "科学复习：反射、折射、颜色和电磁波谱 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on science review: reflection, refraction, colour and the em spectrum.",
+    "zh": "我现在能回答关于科学复习：反射、折射、颜色和电磁波谱的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which EM wave causes sunburn?",
+     "options": [
+      "ultraviolet",
+      "infrared",
+      "radio wave",
+      "visible light"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "UV has a higher frequency than visible light and damages skin cells.",
+      "zh": "紫外线频率比可见光高，会伤害皮肤细胞。"
+     },
+     "wrong": {
+      "infrared": {
+       "en": "Infrared is felt as HEAT (warmth from a fire). It is lower energy than visible light and does not burn skin cells like UV.",
+       "zh": "红外线让人感到热（火的温暖），能量比可见光低，不会像紫外线那样伤害皮肤细胞。"
+      },
+      "radio wave": {
+       "en": "Radio waves have very low energy and pass through us harmlessly.",
+       "zh": "无线电波能量很低，穿过我们的身体也没有害处。"
+      },
+      "visible light": {
+       "en": "Visible light lets us see. Sunburn comes from the UV just beyond violet.",
+       "zh": "可见光让我们看见东西。晒伤来自紫光外面的紫外线。"
+      }
+     },
+     "qzh": "哪种电磁波会造成晒伤？",
+     "ozh": {
+      "ultraviolet": "紫外线",
+      "infrared": "红外线",
+      "radio wave": "无线电波",
+      "visible light": "可见光"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "A wooden door is...",
+     "options": [
+      "opaque",
+      "transparent",
+      "translucent",
+      "luminous"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "No light passes: opaque.",
+      "zh": "光不能通过：不透明。"
+     },
+     "wrong": {
+      "transparent": {
+       "en": "You cannot see through a wooden door, so it is not transparent.",
+       "zh": "木门看不过去，所以不透明。"
+      },
+      "translucent": {
+       "en": "Translucent lets some light through. A wooden door lets none.",
+       "zh": "半透明会透一些光。木门一点都不透。"
+      },
+      "luminous": {
+       "en": "A door makes no light of its own.",
+       "zh": "门自己不发光。"
+      }
+     },
+     "qzh": "木门是……",
+     "ozh": {
+      "opaque": "不透明的",
+      "transparent": "透明的",
+      "translucent": "半透明的",
+      "luminous": "发光的"
+     },
+     "example": {
+      "en": "Clear window = transparent (see through clearly). Frosted bathroom glass = translucent (light through, blurry). Wooden door = opaque (no light through).",
+      "zh": "透明窗 = 透明。磨砂玻璃 = 半透明（有光但模糊）。木门 = 不透明。"
+     },
+     "img": "lyra/b4-translucent.svg"
+    },
+    {
+     "q": "Window glass is...",
+     "options": [
+      "translucent",
+      "transparent",
+      "opaque",
+      "luminous"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Light passes clearly: transparent.",
+      "zh": "光清楚地通过：透明。"
+     },
+     "wrong": {
+      "translucent": {
+       "en": "Translucent glass (frosted) is blurry. You can see clearly through a window, so it is transparent.",
+       "zh": "半透明玻璃（磨砂）看不清。窗户能看清楚，所以是透明的。"
+      },
+      "opaque": {
+       "en": "Opaque blocks all light. Light comes through a window.",
+       "zh": "不透明会挡住所有光。窗户是透光的。"
+      },
+      "luminous": {
+       "en": "Luminous means it makes its own light. Glass does not.",
+       "zh": "发光是自己发光，玻璃不会。"
+      }
+     },
+     "qzh": "窗户玻璃是……",
+     "ozh": {
+      "translucent": "半透明的",
+      "transparent": "透明的",
+      "opaque": "不透明的",
+      "luminous": "发光的"
+     },
+     "example": {
+      "en": "Clear window = transparent (see through clearly). Frosted bathroom glass = translucent (light through, blurry). Wooden door = opaque (no light through).",
+      "zh": "透明窗 = 透明。磨砂玻璃 = 半透明（有光但模糊）。木门 = 不透明。"
+     },
+     "img": "lyra/b4-translucent.svg"
+    },
+    {
+     "q": "Which can travel through a vacuum?",
+     "options": [
+      "light",
+      "sound",
+      "a water wave",
+      "a wave on a slinky"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Light is an EM wave. Sound needs a medium (B1).",
+      "zh": "光是电磁波。声音需要介质（B1）。"
+     },
+     "wrong": {
+      "sound": {
+       "en": "Sound needs particles (a medium). A vacuum has none.",
+       "zh": "声音需要粒子（介质），真空里没有。"
+      },
+      "a water wave": {
+       "en": "A water wave is a disturbance OF water, so it needs water.",
+       "zh": "水波是水的扰动，需要水。"
+      },
+      "a wave on a slinky": {
+       "en": "A slinky wave travels through the slinky's coils; it needs the slinky.",
+       "zh": "弹簧上的波要靠弹簧的圈传播，需要弹簧。"
+      }
+     },
+     "qzh": "哪个能在真空中传播？",
+     "ozh": {
+      "light": "光",
+      "sound": "声音",
+      "a water wave": "水波",
+      "a wave on a slinky": "弹簧上的波"
+     },
+     "example": {
+      "en": "Sound needs particles to pass the vibration along, so it cannot cross empty space. Light from the Sun reaches us through space, but we never hear the Sun.",
+      "zh": "声音要靠粒子传递振动，不能穿过真空。阳光能穿过太空到达地球，但我们听不到太阳。"
+     },
+     "img": "lyra/b8-emwave.svg"
+    },
+    {
+     "q": "The three primary colours of light are...",
+     "options": [
+      "red, yellow, blue",
+      "cyan, magenta, yellow",
+      "red, orange, yellow",
+      "red, green, blue"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "For LIGHT: red, green, blue. (Red, yellow, blue is for paint.)",
+      "zh": "光的三原色：红、绿、蓝。（红、黄、蓝是颜料的。）"
+     },
+     "wrong": {
+      "red, yellow, blue": {
+       "en": "Red, yellow and blue are the primary colours for PAINT, which works by absorbing light. For light we add colours, and the primaries are red, green and blue.",
+       "zh": "红、黄、蓝是颜料的三原色，颜料是靠吸收光。光是靠相加，三原色是红、绿、蓝。"
+      },
+      "cyan, magenta, yellow": {
+       "en": "These are the SECONDARY colours of light (and the ink colours in printers).",
+       "zh": "这些是光的二次色（也是打印机墨水的颜色）。"
+      },
+      "red, orange, yellow": {
+       "en": "Orange can be made by mixing other colours, so it is not a primary colour.",
+       "zh": "橙色可以由其他颜色混合出来，所以不是原色。"
+      }
+     },
+     "qzh": "光的三原色是……",
+     "ozh": {
+      "red, yellow, blue": "红、黄、蓝",
+      "cyan, magenta, yellow": "青、品红、黄",
+      "red, orange, yellow": "红、橙、黄",
+      "red, green, blue": "红、绿、蓝"
+     },
+     "example": {
+      "en": "Red + green light = yellow. Red + blue = magenta. Green + blue = cyan. All three = white.",
+      "zh": "红光 + 绿光 = 黄光。红 + 蓝 = 品红。绿 + 蓝 = 青。三种一起 = 白光。"
+     },
+     "img": "lyra/b7-mixing.svg"
+    },
+    {
+     "q": "Ships find the sea floor using...",
+     "options": [
+      "x-rays",
+      "a prism",
+      "infrared",
+      "sonar"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Sonar sends a pulse of sound down and times the ECHO. Sound travels well in water, so distance = speed × time ÷ 2 gives the depth.",
+      "zh": "声呐向下发出声音脉冲，再测回声的时间。声音在水中传得很好，距离 = 速度 × 时间 ÷ 2，就能算出深度。"
+     },
+     "wrong": {
+      "x-rays": {
+       "en": "X-rays are used to see inside bodies. They do not travel far through seawater.",
+       "zh": "X 光用来看身体内部，在海水里传不远。"
+      },
+      "a prism": {
+       "en": "A prism splits light into colours. It cannot measure depth.",
+       "zh": "棱镜把光分成各种颜色，不能测深度。"
+      },
+      "infrared": {
+       "en": "Infrared is heat radiation. It is absorbed quickly by water.",
+       "zh": "红外线是热辐射，很快就被水吸收了。"
+      }
+     },
+     "qzh": "船用……找到海底。",
+     "ozh": {
+      "x-rays": "X 光",
+      "a prism": "棱镜",
+      "infrared": "红外线",
+      "sonar": "声呐"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "X-rays can make pictures of bones because they...",
+     "options": [
+      "pass through soft tissue",
+      "are seen by the human eye",
+      "are low-frequency waves",
+      "need a medium to travel"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "X-rays pass through soft tissue, so medical images show the bones.",
+      "zh": "X 射线能穿过软组织，所以医学影像能看到骨头。"
+     },
+     "wrong": {
+      "are seen by the human eye": {
+       "en": "We cannot see X-rays. The image is made on a detector or film.",
+       "zh": "我们看不见 X 光，影像是在探测器或胶片上形成的。"
+      },
+      "are low-frequency waves": {
+       "en": "X-rays are HIGH frequency, near the top of the spectrum.",
+       "zh": "X 光是高频的，在波谱的高端附近。"
+      },
+      "need a medium to travel": {
+       "en": "X-rays are EM waves, so they need no medium.",
+       "zh": "X 光是电磁波，不需要介质。"
+      }
+     },
+     "qzh": "X 光能拍到骨头的照片，因为它们……",
+     "ozh": {
+      "pass through soft tissue": "能穿过软组织",
+      "are seen by the human eye": "人眼能看见",
+      "are low-frequency waves": "是低频的波",
+      "need a medium to travel": "需要介质才能传播"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "A dog whistle at 30,000 Hz is...",
+     "options": [
+      "infrasound",
+      "ultrasound",
+      "audible to humans",
+      "an echo"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Humans hear about 20 Hz to 20,000 Hz. 30,000 Hz is ABOVE that, and sound above our hearing is ultrasound (ultra = beyond).",
+      "zh": "人能听到约 20 Hz 到 20,000 Hz。30,000 Hz 高于这个范围，高于人类听力的是超声波（ultra = 超过）。"
+     },
+     "wrong": {
+      "infrasound": {
+       "en": "Infrasound is BELOW 20 Hz. 30,000 Hz is very high.",
+       "zh": "次声波低于 20 Hz。30,000 Hz 非常高。"
+      },
+      "audible to humans": {
+       "en": "Humans hear only up to about 20,000 Hz. That is why dogs hear the whistle and we don't.",
+       "zh": "人只能听到约 20,000 Hz。所以狗听得到哨子，我们听不到。"
+      },
+      "an echo": {
+       "en": "An echo is a reflected sound, at any frequency. The question is about how high it is.",
+       "zh": "回声是反射的声音，什么频率都可能。题目问的是有多高。"
+      }
+     },
+     "qzh": "30,000 Hz 的狗哨是……",
+     "ozh": {
+      "infrasound": "次声波",
+      "ultrasound": "超声波",
+      "audible to humans": "人能听到的",
+      "an echo": "回声"
+     },
+     "example": {
+      "en": "Frequency = waves per second. 5 waves pass you in 1 second = 5 Hz.",
+      "zh": "频率 = 每秒经过的波数。1 秒有 5 个波经过 = 5 Hz。"
+     },
+     "img": "lyra/b1-frequency.svg"
+    },
+    {
+     "q": "Which EM wave is used to cook food?",
+     "options": [
+      "radio wave",
+      "gamma ray",
+      "ultraviolet",
+      "microwave"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Microwaves: cooking, radar and satellites.",
+      "zh": "微波：烹饪、雷达和卫星。"
+     },
+     "wrong": {
+      "radio wave": {
+       "en": "Radio waves carry TV and radio signals. They do not heat food.",
+       "zh": "无线电波传送电视和广播信号，不会加热食物。"
+      },
+      "gamma ray": {
+       "en": "Gamma rays are very high energy and dangerous; they are used to kill cancer cells and sterilise equipment.",
+       "zh": "伽马射线能量很高很危险，用来杀死癌细胞和消毒器材。"
+      },
+      "ultraviolet": {
+       "en": "Ultraviolet causes sunburn and is used in security marks, not ovens.",
+       "zh": "紫外线会造成晒伤，用于防伪标记，不是用来做饭。"
+      }
+     },
+     "qzh": "哪种电磁波用来做饭？",
+     "ozh": {
+      "radio wave": "无线电波",
+      "gamma ray": "伽马射线",
+      "ultraviolet": "紫外线",
+      "microwave": "微波"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "Light rays are drawn as...",
+     "options": [
+      "straight lines with arrows",
+      "wavy lines",
+      "circles",
+      "dotted curves"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Light travels in straight lines. The arrow shows the direction.",
+      "zh": "光沿直线传播，箭头表示方向。"
+     },
+     "wrong": {
+      "wavy lines": {
+       "en": "Light is a wave, but a ray shows the PATH it travels, which is straight.",
+       "zh": "光是波，但光线表示的是它走的路线，是直的。"
+      },
+      "circles": {
+       "en": "Circles do not show a direction of travel.",
+       "zh": "圆圈不能表示传播方向。"
+      },
+      "dotted curves": {
+       "en": "Light does not curve in air. Dotted lines are only used for the normal or for virtual rays behind a mirror.",
+       "zh": "光在空气中不会弯。虚线只用来画法线或镜子后面的虚像光线。"
+      }
+     },
+     "qzh": "光线画成……",
+     "ozh": {
+      "straight lines with arrows": "带箭头的直线",
+      "wavy lines": "波浪线",
+      "circles": "圆圈",
+      "dotted curves": "虚线曲线"
+     },
+     "example": {
+      "en": "A light ray is drawn as a straight line with an arrow showing which way the light travels.",
+      "zh": "光线画成带箭头的直线，箭头表示光传播的方向。"
+     },
+     "img": "lyra/b4-lightray.svg"
+    }
+   ]
+  },
+  {
+   "id": "class-20270203",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: density, mass and volume, nutrients, food tests and digestion and geography",
+    "zh": "课堂小测：密度、质量与体积、营养素、食物检测和消化和地理"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on density, mass and volume, nutrients, food tests and digestion and geography.",
+    "zh": "我现在能回答关于密度、质量与体积、营养素、食物检测和消化和地理的问题。"
+   },
+   "questions": [
+    {
+     "q": "Not enough iron in the diet causes...",
+     "qzh": "饮食中缺铁会导致……",
+     "options": [
+      "anaemia",
+      "scurvy",
+      "obesity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "anaemia": "贫血",
+      "scurvy": "坏血病",
+      "obesity": "肥胖"
+     },
+     "why": {
+      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
+      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
+     },
+     "wrong": {
+      "scurvy": {
+       "en": "Scurvy comes from too little vitamin C.",
+       "zh": "坏血病是缺乏维生素 C 造成的。"
+      },
+      "obesity": {
+       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
+       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
+      }
+     }
+    },
+    {
+     "q": "What does stomach acid do?",
+     "qzh": "胃酸的作用是？",
+     "options": [
+      "kills germs in food",
+      "absorbs water",
+      "makes bile"
+     ],
+     "answer": 0,
+     "ozh": {
+      "kills germs in food": "杀死食物中的细菌",
+      "absorbs water": "吸收水分",
+      "makes bile": "产生胆汁"
+     },
+     "why": {
+      "en": "Hydrochloric acid in the stomach kills most bacteria in food and helps protease work.",
+      "zh": "胃里的盐酸杀死食物中的大部分细菌，并帮助蛋白酶工作。"
+     },
+     "wrong": {
+      "absorbs water": {
+       "en": "Water is absorbed in the large intestine.",
+       "zh": "水在大肠被吸收。"
+      },
+      "makes bile": {
+       "en": "Bile is made by the liver.",
+       "zh": "胆汁由肝脏产生。"
+      }
+     }
+    },
+    {
+     "q": "Which is the right order?",
+     "qzh": "哪个顺序是对的？",
+     "options": [
+      "mouth, oesophagus, stomach, small intestine",
+      "mouth, stomach, oesophagus, small intestine",
+      "mouth, oesophagus, large intestine, stomach"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mouth, oesophagus, stomach, small intestine": "口腔、食道、胃、小肠",
+      "mouth, stomach, oesophagus, small intestine": "口腔、胃、食道、小肠",
+      "mouth, oesophagus, large intestine, stomach": "口腔、食道、大肠、胃"
+     },
+     "why": {
+      "en": "The oesophagus carries food from the mouth to the stomach, then it goes to the small intestine.",
+      "zh": "食道把食物从口腔送到胃，然后到小肠。"
+     },
+     "wrong": {
+      "mouth, stomach, oesophagus, small intestine": {
+       "en": "The oesophagus must come before the stomach: it is the pipe that leads there.",
+       "zh": "食道必须在胃之前：它是通往胃的管道。"
+      },
+      "mouth, oesophagus, large intestine, stomach": {
+       "en": "The large intestine is near the end, after the small intestine.",
+       "zh": "大肠在末端，在小肠之后。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient is needed for growth and repair?",
+     "qzh": "哪种营养素用于生长和修复？",
+     "options": [
+      "protein",
+      "carbohydrate",
+      "fibre"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protein": "蛋白质",
+      "carbohydrate": "碳水化合物",
+      "fibre": "纤维"
+     },
+     "why": {
+      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
+      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
+     },
+     "wrong": {
+      "carbohydrate": {
+       "en": "Carbohydrate gives ENERGY, not growth and repair.",
+       "zh": "碳水化合物提供能量，不是生长和修复。"
+      },
+      "fibre": {
+       "en": "Fibre cannot even be digested. It helps food move through the gut.",
+       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
+      }
+     }
+    },
+    {
+     "q": "Which test shows PROTEIN?",
+     "qzh": "哪个检测能显示蛋白质？",
+     "options": [
+      "biuret test: turns purple",
+      "iodine test: turns blue-black",
+      "Benedict's test: turns brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "biuret test: turns purple": "双缩脲检测：变紫色",
+      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
+      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
+     },
+     "why": {
+      "en": "Biuret solution turns from blue to purple when protein is there.",
+      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
+     },
+     "wrong": {
+      "iodine test: turns blue-black": {
+       "en": "That is the test for starch.",
+       "zh": "那是检测淀粉的。"
+      },
+      "Benedict's test: turns brick-red": {
+       "en": "That is the test for sugar.",
+       "zh": "那是检测糖的。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient gives the body energy most quickly?",
+     "qzh": "哪种营养素最快地给身体能量？",
+     "options": [
+      "carbohydrate",
+      "protein",
+      "minerals"
+     ],
+     "answer": 0,
+     "ozh": {
+      "carbohydrate": "碳水化合物",
+      "protein": "蛋白质",
+      "minerals": "矿物质"
+     },
+     "why": {
+      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
+      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Protein is mainly for growth and repair.",
+       "zh": "蛋白质主要用于生长和修复。"
+      },
+      "minerals": {
+       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
+       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
+      }
+     }
+    },
+    {
+     "q": "A positive Benedict's test turns the solution...",
+     "qzh": "本尼迪克特检测阳性时，溶液变成……",
+     "options": [
+      "brick-red",
+      "purple",
+      "blue-black"
+     ],
+     "answer": 0,
+     "ozh": {
+      "brick-red": "砖红色",
+      "purple": "紫色",
+      "blue-black": "蓝黑色"
+     },
+     "why": {
+      "en": "Benedict's goes blue → green → yellow → brick-red as there is more sugar.",
+      "zh": "糖越多，本尼迪克特溶液从蓝 → 绿 → 黄 → 砖红。"
+     },
+     "wrong": {
+      "purple": {
+       "en": "Purple is the biuret result for protein.",
+       "zh": "紫色是双缩脲检测蛋白质的结果。"
+      },
+      "blue-black": {
+       "en": "Blue-black is the iodine result for starch.",
+       "zh": "蓝黑色是碘液检测淀粉的结果。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient stores energy and keeps the body warm?",
+     "qzh": "哪种营养素储存能量并让身体保暖？",
+     "options": [
+      "fat",
+      "vitamins",
+      "water"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fat": "脂肪",
+      "vitamins": "维生素",
+      "water": "水"
+     },
+     "why": {
+      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
+      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
+     },
+     "wrong": {
+      "vitamins": {
+       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
+       "zh": "维生素少量需要，用于保持健康，不储存能量。"
+      },
+      "water": {
+       "en": "Water gives no energy.",
+       "zh": "水不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "After the stomach, food goes to the...",
+     "qzh": "食物经过胃之后到……",
+     "options": [
+      "small intestine",
+      "large intestine",
+      "oesophagus"
+     ],
+     "answer": 0,
+     "ozh": {
+      "small intestine": "小肠",
+      "large intestine": "大肠",
+      "oesophagus": "食道"
+     },
+     "why": {
+      "en": "Stomach → small intestine. The small intestine finishes digestion and absorbs the nutrients.",
+      "zh": "胃 → 小肠。小肠完成消化并吸收营养。"
+     },
+     "wrong": {
+      "large intestine": {
+       "en": "The large intestine comes AFTER the small intestine.",
+       "zh": "大肠在小肠之后。"
+      },
+      "oesophagus": {
+       "en": "The oesophagus comes BEFORE the stomach: it carries food down from the mouth.",
+       "zh": "食道在胃之前：它把食物从口腔送下来。"
+      }
+     }
+    },
+    {
+     "q": "The removal of undigested food from the body as faeces is called...",
+     "qzh": "把未消化的食物以粪便形式排出体外叫……",
+     "options": [
+      "egestion",
+      "absorption",
+      "digestion"
+     ],
+     "answer": 0,
+     "ozh": {
+      "egestion": "排遗",
+      "absorption": "吸收",
+      "digestion": "消化"
+     },
+     "why": {
+      "en": "Egestion = undigested food leaving the body through the anus.",
+      "zh": "排遗 = 未消化的食物通过肛门离开身体。"
+     },
+     "wrong": {
+      "absorption": {
+       "en": "Absorption is digested food moving from the intestine into the blood.",
+       "zh": "吸收是消化后的食物从肠道进入血液。"
+      },
+      "digestion": {
+       "en": "Digestion is breaking food down, not removing it.",
+       "zh": "消化是分解食物，不是排出食物。"
+      }
+     }
+    },
+    {
+     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
+     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
+     "options": [
+      "vitamin C",
+      "protein",
+      "fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "vitamin C": "维生素 C",
+      "protein": "蛋白质",
+      "fat": "脂肪"
+     },
+     "why": {
+      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
+      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
+       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
+      },
+      "fat": {
+       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
+       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
+      }
+     }
+    },
+    {
+     "q": "To get a lumpy food ready for testing, you first...",
+     "qzh": "要检测有块的食物，首先……",
+     "options": [
+      "crush and dissolve it in water, then filter",
+      "heat it until it burns",
+      "add iodine to the dry food"
+     ],
+     "answer": 0,
+     "ozh": {
+      "crush and dissolve it in water, then filter": "捣碎并溶解在水中，再过滤",
+      "heat it until it burns": "加热直到烧焦",
+      "add iodine to the dry food": "直接在干食物上加碘液"
+     },
+     "why": {
+      "en": "Tests work on a solution, so crush and dissolve the food, then filter out the lumps.",
+      "zh": "检测要用溶液，所以先把食物捣碎溶解，再把块滤掉。"
+     },
+     "wrong": {
+      "heat it until it burns": {
+       "en": "Burning destroys the nutrients you want to test.",
+       "zh": "烧焦会破坏你要检测的营养素。"
+      },
+      "add iodine to the dry food": {
+       "en": "You can see colours better in a solution, and only starch is tested with iodine.",
+       "zh": "在溶液中更容易看清颜色，而且碘液只能检测淀粉。"
+      }
+     }
+    },
+    {
+     "q": "Which is a NEGATIVE impact of TNCs on the environment?",
+     "qzh": "哪个是跨国公司对环境的消极影响？",
+     "options": [
+      "factory waste polluting a river",
+      "new jobs in a factory",
+      "paying taxes to the government"
+     ],
+     "answer": 0,
+     "ozh": {
+      "factory waste polluting a river": "工厂废物污染河流",
+      "new jobs in a factory": "工厂里的新工作",
+      "paying taxes to the government": "向政府交税"
+     },
+     "why": {
+      "en": "Pollution harms rivers, wildlife and the people who use the water.",
+      "zh": "污染伤害河流、野生动物和用水的人。"
+     },
+     "wrong": {
+      "new jobs in a factory": {
+       "en": "Jobs are a positive impact on people.",
+       "zh": "就业是对人的积极影响。"
+      },
+      "paying taxes to the government": {
+       "en": "Taxes are a positive impact.",
+       "zh": "交税是积极影响。"
+      }
+     }
+    },
+    {
+     "q": "Where do most of a TNC's profits usually go?",
+     "qzh": "跨国公司的大部分利润通常去哪里？",
+     "options": [
+      "to the local school",
+      "back to the headquarters country",
+      "to the factory workers only"
+     ],
+     "answer": 1,
+     "ozh": {
+      "back to the headquarters country": "回到总部所在国",
+      "to the factory workers only": "只给工厂工人",
+      "to the local school": "给当地学校"
+     },
+     "why": {
+      "en": "Profits mostly go to the company and its owners, usually based in the headquarters country.",
+      "zh": "利润大部分归公司和股东，他们通常在总部所在国。"
+     },
+     "wrong": {
+      "to the factory workers only": {
+       "en": "Workers get wages, not most of the profit.",
+       "zh": "工人拿工资，不是大部分利润。"
+      },
+      "to the local school": {
+       "en": "Schools may get some tax money, but not most profits.",
+       "zh": "学校可能得到一些税收，但不是大部分利润。"
+      }
+     }
+    },
+    {
+     "q": "A TNC builds a new road to its factory that villagers can also use. This is an example of...",
+     "qzh": "跨国公司修了一条通往工厂的新路，村民也能用。这是……的例子",
+     "options": [
+      "job losses (negative)",
+      "investment in infrastructure (positive)",
+      "pollution (negative)"
+     ],
+     "answer": 1,
+     "ozh": {
+      "investment in infrastructure (positive)": "基础设施投资（积极）",
+      "pollution (negative)": "污染（消极）",
+      "job losses (negative)": "失业（消极）"
+     },
+     "why": {
+      "en": "Roads, power and water supplies are infrastructure. Local people benefit too, so it is positive.",
+      "zh": "道路、电力和供水是基础设施。当地人也受益，所以是积极的。"
+     },
+     "wrong": {
+      "pollution (negative)": {
+       "en": "A road for villagers is not pollution.",
+       "zh": "村民用的路不是污染。"
+      },
+      "job losses (negative)": {
+       "en": "Building a road does not take jobs away.",
+       "zh": "修路不会让人失业。"
+      }
+     }
+    },
+    {
+     "q": "In 2025, which country made 27% of adidas products?",
+     "qzh": "2025 年，哪个国家生产了阿迪达斯 27% 的产品？",
+     "options": [
+      "Vietnam",
+      "Brazil",
+      "Germany"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Vietnam": "越南",
+      "Germany": "德国",
+      "Brazil": "巴西"
+     },
+     "why": {
+      "en": "The adidas Annual Report 2025 says Vietnam made 27% of the products it sourced.",
+      "zh": "阿迪达斯 2025 年年报说越南生产了它采购产品的 27%。"
+     },
+     "wrong": {
+      "Germany": {
+       "en": "Germany is the headquarters country, not the main production country.",
+       "zh": "德国是总部所在国，不是主要生产国。"
+      },
+      "Brazil": {
+       "en": "Brazil is not named in the evidence.",
+       "zh": "证据里没有提到巴西。"
+      }
+     }
+    },
+    {
+     "q": "What is the multiplier effect?",
+     "qzh": "什么是乘数效应？",
+     "options": [
+      "a TNC moving to another country",
+      "a factory making twice as many trainers",
+      "new jobs lead to more spending, which creates even more jobs"
+     ],
+     "answer": 2,
+     "ozh": {
+      "new jobs lead to more spending, which creates even more jobs": "新工作带来更多消费，从而创造更多工作",
+      "a factory making twice as many trainers": "工厂生产两倍的运动鞋",
+      "a TNC moving to another country": "跨国公司搬到另一个国家"
+     },
+     "why": {
+      "en": "Workers spend their wages in local shops, so those shops need more staff: one change multiplies.",
+      "zh": "工人在本地商店花工资，商店就需要更多员工：一个变化被放大。"
+     },
+     "wrong": {
+      "a factory making twice as many trainers": {
+       "en": "That is just more production.",
+       "zh": "那只是生产更多。"
+      },
+      "a TNC moving to another country": {
+       "en": "That can cause job LOSSES.",
+       "zh": "那可能导致失业。"
+      }
+     }
+    },
+    {
+     "q": "A metal has density 2.7 g/cm³. Find the mass of 10 cm³ of it.",
+     "qzh": "一种金属密度 2.7 g/cm³。求 10 cm³ 的质量。",
+     "options": [
+      "100/27 g",
+      "12.7 g",
+      "27 cm³",
+      "27 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 2.7 × 10 = 27 g.",
+      "zh": "质量 = 密度 × 体积 = 2.7 × 10 = 27 g。"
+     },
+     "wrong": {
+      "100/27 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "12.7 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "27 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 54 g and volume 20 cm³. Find its density.",
+     "qzh": "一块物体质量 54 g，体积 20 cm³。求密度。",
+     "options": [
+      "2.7 g/cm³",
+      "10/27 g/cm³",
+      "1080 g/cm³",
+      "2.7 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Density = mass ÷ volume = 54 ÷ 20 = 2.7 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 54 ÷ 20 = 2.7 g/cm³。"
+     },
+     "wrong": {
+      "10/27 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "1080 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "2.7 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A metal has density 19 g/cm³. Find the mass of 3 cm³ of it.",
+     "qzh": "一种金属密度 19 g/cm³。求 3 cm³ 的质量。",
+     "options": [
+      "3/19 g",
+      "22 g",
+      "57 cm³",
+      "57 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 19 × 3 = 57 g.",
+      "zh": "质量 = 密度 × 体积 = 19 × 3 = 57 g。"
+     },
+     "wrong": {
+      "3/19 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "22 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "57 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     }
+    },
+    {
+     "q": "A liquid has density 2 g/cm³. What volume has a mass of 50 g?",
+     "qzh": "一种液体密度 2 g/cm³。质量 50 g 的体积是多少？",
+     "options": [
+      "25 cm³",
+      "100 cm³",
+      "0.04 cm³",
+      "25 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Volume = mass ÷ density = 50 ÷ 2 = 25 cm³.",
+      "zh": "体积 = 质量 ÷ 密度 = 50 ÷ 2 = 25 cm³。"
+     },
+     "wrong": {
+      "100 cm³": {
+       "en": "Volume = mass ÷ density: divide.",
+       "zh": "体积 = 质量 ÷ 密度：要除。"
+      },
+      "0.04 cm³": {
+       "en": "Divide the MASS by the density, not the other way.",
+       "zh": "用质量除以密度，不是反过来。"
+      },
+      "25 g": {
+       "en": "Volume is in cm³.",
+       "zh": "体积的单位是 cm³。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 120 g and volume 40 cm³. Find its density.",
+     "qzh": "一块物体质量 120 g，体积 40 cm³。求密度。",
+     "options": [
+      "1/3 g/cm³",
+      "4800 g/cm³",
+      "3 g/cm³",
+      "3 g"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Density = mass ÷ volume = 120 ÷ 40 = 3 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 120 ÷ 40 = 3 g/cm³。"
+     },
+     "wrong": {
+      "1/3 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "4800 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "3 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A liquid has density 0.8 g/cm³. What volume has a mass of 40 g?",
+     "qzh": "一种液体密度 0.8 g/cm³。质量 40 g 的体积是多少？",
+     "options": [
+      "32 cm³",
+      "50 cm³",
+      "0.02 cm³",
+      "50 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Volume = mass ÷ density = 40 ÷ 0.8 = 50 cm³.",
+      "zh": "体积 = 质量 ÷ 密度 = 40 ÷ 0.8 = 50 cm³。"
+     },
+     "wrong": {
+      "32 cm³": {
+       "en": "Volume = mass ÷ density: divide.",
+       "zh": "体积 = 质量 ÷ 密度：要除。"
+      },
+      "0.02 cm³": {
+       "en": "Divide the MASS by the density, not the other way.",
+       "zh": "用质量除以密度，不是反过来。"
+      },
+      "50 g": {
+       "en": "Volume is in cm³.",
+       "zh": "体积的单位是 cm³。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 60 g and volume 20 cm³. Find its density.",
+     "qzh": "一块物体质量 60 g，体积 20 cm³。求密度。",
+     "options": [
+      "1/3 g/cm³",
+      "3 g/cm³",
+      "1200 g/cm³",
+      "3 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Density = mass ÷ volume = 60 ÷ 20 = 3 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 60 ÷ 20 = 3 g/cm³。"
+     },
+     "wrong": {
+      "1/3 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "1200 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "3 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A metal has density 8 g/cm³. Find the mass of 15 cm³ of it.",
+     "qzh": "一种金属密度 8 g/cm³。求 15 cm³ 的质量。",
+     "options": [
+      "1.875 g",
+      "23 g",
+      "120 cm³",
+      "120 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 8 × 15 = 120 g.",
+      "zh": "质量 = 密度 × 体积 = 8 × 15 = 120 g。"
+     },
+     "wrong": {
+      "1.875 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "23 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "120 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270204",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Maths: Density, Mass and Volume · Homework quiz",
+    "zh": "数学：密度、质量与体积 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on maths: density, mass and volume.",
+    "zh": "我现在能回答关于数学：密度、质量与体积的问题。"
+   },
+   "questions": [
+    {
+     "q": "A block has mass 54 g and volume 20 cm³. Find its density.",
+     "qzh": "一块物体质量 54 g，体积 20 cm³。求密度。",
+     "options": [
+      "2.7 g/cm³",
+      "10/27 g/cm³",
+      "1080 g/cm³",
+      "2.7 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Density = mass ÷ volume = 54 ÷ 20 = 2.7 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 54 ÷ 20 = 2.7 g/cm³。"
+     },
+     "wrong": {
+      "10/27 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "1080 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "2.7 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A liquid has density 2 g/cm³. What volume has a mass of 50 g?",
+     "qzh": "一种液体密度 2 g/cm³。质量 50 g 的体积是多少？",
+     "options": [
+      "25 cm³",
+      "100 cm³",
+      "0.04 cm³",
+      "25 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Volume = mass ÷ density = 50 ÷ 2 = 25 cm³.",
+      "zh": "体积 = 质量 ÷ 密度 = 50 ÷ 2 = 25 cm³。"
+     },
+     "wrong": {
+      "100 cm³": {
+       "en": "Volume = mass ÷ density: divide.",
+       "zh": "体积 = 质量 ÷ 密度：要除。"
+      },
+      "0.04 cm³": {
+       "en": "Divide the MASS by the density, not the other way.",
+       "zh": "用质量除以密度，不是反过来。"
+      },
+      "25 g": {
+       "en": "Volume is in cm³.",
+       "zh": "体积的单位是 cm³。"
+      }
+     }
+    },
+    {
+     "q": "A metal has density 8 g/cm³. Find the mass of 15 cm³ of it.",
+     "qzh": "一种金属密度 8 g/cm³。求 15 cm³ 的质量。",
+     "options": [
+      "1.875 g",
+      "23 g",
+      "120 cm³",
+      "120 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 8 × 15 = 120 g.",
+      "zh": "质量 = 密度 × 体积 = 8 × 15 = 120 g。"
+     },
+     "wrong": {
+      "1.875 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "23 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "120 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 120 g and volume 40 cm³. Find its density.",
+     "qzh": "一块物体质量 120 g，体积 40 cm³。求密度。",
+     "options": [
+      "1/3 g/cm³",
+      "4800 g/cm³",
+      "3 g/cm³",
+      "3 g"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Density = mass ÷ volume = 120 ÷ 40 = 3 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 120 ÷ 40 = 3 g/cm³。"
+     },
+     "wrong": {
+      "1/3 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "4800 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "3 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A metal has density 19 g/cm³. Find the mass of 3 cm³ of it.",
+     "qzh": "一种金属密度 19 g/cm³。求 3 cm³ 的质量。",
+     "options": [
+      "3/19 g",
+      "22 g",
+      "57 cm³",
+      "57 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 19 × 3 = 57 g.",
+      "zh": "质量 = 密度 × 体积 = 19 × 3 = 57 g。"
+     },
+     "wrong": {
+      "3/19 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "22 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "57 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 45 g and volume 50 cm³. Find its density.",
+     "qzh": "一块物体质量 45 g，体积 50 cm³。求密度。",
+     "options": [
+      "10/9 g/cm³",
+      "2250 g/cm³",
+      "0.9 g/cm³",
+      "0.9 g"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Density = mass ÷ volume = 45 ÷ 50 = 0.9 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 45 ÷ 50 = 0.9 g/cm³。"
+     },
+     "wrong": {
+      "10/9 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "2250 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "0.9 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 60 g and volume 20 cm³. Find its density.",
+     "qzh": "一块物体质量 60 g，体积 20 cm³。求密度。",
+     "options": [
+      "1/3 g/cm³",
+      "3 g/cm³",
+      "1200 g/cm³",
+      "3 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Density = mass ÷ volume = 60 ÷ 20 = 3 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 60 ÷ 20 = 3 g/cm³。"
+     },
+     "wrong": {
+      "1/3 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "1200 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "3 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A metal has density 2.7 g/cm³. Find the mass of 10 cm³ of it.",
+     "qzh": "一种金属密度 2.7 g/cm³。求 10 cm³ 的质量。",
+     "options": [
+      "100/27 g",
+      "12.7 g",
+      "27 cm³",
+      "27 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 2.7 × 10 = 27 g.",
+      "zh": "质量 = 密度 × 体积 = 2.7 × 10 = 27 g。"
+     },
+     "wrong": {
+      "100/27 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "12.7 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "27 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     }
+    },
+    {
+     "q": "A liquid has density 0.8 g/cm³. What volume has a mass of 40 g?",
+     "qzh": "一种液体密度 0.8 g/cm³。质量 40 g 的体积是多少？",
+     "options": [
+      "32 cm³",
+      "50 cm³",
+      "0.02 cm³",
+      "50 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Volume = mass ÷ density = 40 ÷ 0.8 = 50 cm³.",
+      "zh": "体积 = 质量 ÷ 密度 = 40 ÷ 0.8 = 50 cm³。"
+     },
+     "wrong": {
+      "32 cm³": {
+       "en": "Volume = mass ÷ density: divide.",
+       "zh": "体积 = 质量 ÷ 密度：要除。"
+      },
+      "0.02 cm³": {
+       "en": "Divide the MASS by the density, not the other way.",
+       "zh": "用质量除以密度，不是反过来。"
+      },
+      "50 g": {
+       "en": "Volume is in cm³.",
+       "zh": "体积的单位是 cm³。"
+      }
+     }
+    },
+    {
+     "q": "Convert 1.5 l to ml.",
+     "qzh": "把 1.5 l 换算成 ml。",
+     "options": [
+      "0.0015 ml",
+      "1500 ml",
+      "15 ml",
+      "1.5 ml"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 l = 1000 ml, so 1.5 × 1000 = 1500 ml.",
+      "zh": "1 l = 1000 ml，所以 1.5 × 1000 = 1500 ml。"
+     },
+     "wrong": {
+      "0.0015 ml": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "15 ml": {
+       "en": "1 l = 1000 ml.",
+       "zh": "1 l = 1000 ml。"
+      },
+      "1.5 ml": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270205",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Science review: nutrients, food tests and digestion · Homework quiz",
+    "zh": "科学复习：营养素、食物检测和消化 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on science review: nutrients, food tests and digestion.",
+    "zh": "我现在能回答关于科学复习：营养素、食物检测和消化的问题。"
+   },
+   "questions": [
+    {
+     "q": "Fibre is...",
+     "qzh": "纤维是……",
+     "options": [
+      "the part of plant food that cannot be digested",
+      "a mineral for strong bones",
+      "a type of fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
+      "a mineral for strong bones": "对骨骼有益的矿物质",
+      "a type of fat": "一种脂肪"
+     },
+     "why": {
+      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
+      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
+     },
+     "wrong": {
+      "a mineral for strong bones": {
+       "en": "That is calcium, a mineral.",
+       "zh": "那是钙，一种矿物质。"
+      },
+      "a type of fat": {
+       "en": "Fat stores energy. Fibre gives no energy at all.",
+       "zh": "脂肪储存能量。纤维完全不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "The removal of undigested food from the body as faeces is called...",
+     "qzh": "把未消化的食物以粪便形式排出体外叫……",
+     "options": [
+      "egestion",
+      "absorption",
+      "digestion"
+     ],
+     "answer": 0,
+     "ozh": {
+      "egestion": "排遗",
+      "absorption": "吸收",
+      "digestion": "消化"
+     },
+     "why": {
+      "en": "Egestion = undigested food leaving the body through the anus.",
+      "zh": "排遗 = 未消化的食物通过肛门离开身体。"
+     },
+     "wrong": {
+      "absorption": {
+       "en": "Absorption is digested food moving from the intestine into the blood.",
+       "zh": "吸收是消化后的食物从肠道进入血液。"
+      },
+      "digestion": {
+       "en": "Digestion is breaking food down, not removing it.",
+       "zh": "消化是分解食物，不是排出食物。"
+      }
+     }
+    },
+    {
+     "q": "Which test shows PROTEIN?",
+     "qzh": "哪个检测能显示蛋白质？",
+     "options": [
+      "biuret test: turns purple",
+      "iodine test: turns blue-black",
+      "Benedict's test: turns brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "biuret test: turns purple": "双缩脲检测：变紫色",
+      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
+      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
+     },
+     "why": {
+      "en": "Biuret solution turns from blue to purple when protein is there.",
+      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
+     },
+     "wrong": {
+      "iodine test: turns blue-black": {
+       "en": "That is the test for starch.",
+       "zh": "那是检测淀粉的。"
+      },
+      "Benedict's test: turns brick-red": {
+       "en": "That is the test for sugar.",
+       "zh": "那是检测糖的。"
+      }
+     }
+    },
+    {
+     "q": "After the stomach, food goes to the...",
+     "qzh": "食物经过胃之后到……",
+     "options": [
+      "small intestine",
+      "large intestine",
+      "oesophagus"
+     ],
+     "answer": 0,
+     "ozh": {
+      "small intestine": "小肠",
+      "large intestine": "大肠",
+      "oesophagus": "食道"
+     },
+     "why": {
+      "en": "Stomach → small intestine. The small intestine finishes digestion and absorbs the nutrients.",
+      "zh": "胃 → 小肠。小肠完成消化并吸收营养。"
+     },
+     "wrong": {
+      "large intestine": {
+       "en": "The large intestine comes AFTER the small intestine.",
+       "zh": "大肠在小肠之后。"
+      },
+      "oesophagus": {
+       "en": "The oesophagus comes BEFORE the stomach: it carries food down from the mouth.",
+       "zh": "食道在胃之前：它把食物从口腔送下来。"
+      }
+     }
+    },
+    {
+     "q": "Iodine solution turns blue-black. What is in the food?",
+     "qzh": "碘液变成蓝黑色。食物里有什么？",
+     "options": [
+      "starch",
+      "sugar",
+      "protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "starch": "淀粉",
+      "sugar": "糖",
+      "protein": "蛋白质"
+     },
+     "why": {
+      "en": "Blue-black with iodine is the positive result for starch.",
+      "zh": "碘液变蓝黑色是淀粉的阳性结果。"
+     },
+     "wrong": {
+      "sugar": {
+       "en": "Sugar is tested with Benedict's solution and heat. It turns brick-red, not blue-black.",
+       "zh": "糖要用本尼迪克特溶液加热检测，会变砖红色，不是蓝黑色。"
+      },
+      "protein": {
+       "en": "Protein is tested with biuret solution. It turns purple.",
+       "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient gives the body energy most quickly?",
+     "qzh": "哪种营养素最快地给身体能量？",
+     "options": [
+      "carbohydrate",
+      "protein",
+      "minerals"
+     ],
+     "answer": 0,
+     "ozh": {
+      "carbohydrate": "碳水化合物",
+      "protein": "蛋白质",
+      "minerals": "矿物质"
+     },
+     "why": {
+      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
+      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Protein is mainly for growth and repair.",
+       "zh": "蛋白质主要用于生长和修复。"
+      },
+      "minerals": {
+       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
+       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
+      }
+     }
+    },
+    {
+     "q": "Which food test needs HEAT?",
+     "qzh": "哪个食物检测需要加热？",
+     "options": [
+      "Benedict's test for sugar",
+      "iodine test for starch",
+      "biuret test for protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Benedict's test for sugar": "本尼迪克特检测糖",
+      "iodine test for starch": "碘液检测淀粉",
+      "biuret test for protein": "双缩脲检测蛋白质"
+     },
+     "why": {
+      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
+      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
+     },
+     "wrong": {
+      "iodine test for starch": {
+       "en": "Iodine works straight away, no heating.",
+       "zh": "碘液马上起作用，不用加热。"
+      },
+      "biuret test for protein": {
+       "en": "Biuret works at room temperature: add and shake.",
+       "zh": "双缩脲在室温下就行：加入摇匀。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient stores energy and keeps the body warm?",
+     "qzh": "哪种营养素储存能量并让身体保暖？",
+     "options": [
+      "fat",
+      "vitamins",
+      "water"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fat": "脂肪",
+      "vitamins": "维生素",
+      "water": "水"
+     },
+     "why": {
+      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
+      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
+     },
+     "wrong": {
+      "vitamins": {
+       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
+       "zh": "维生素少量需要，用于保持健康，不储存能量。"
+      },
+      "water": {
+       "en": "Water gives no energy.",
+       "zh": "水不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "Which organ makes bile?",
+     "qzh": "哪个器官产生胆汁？",
+     "options": [
+      "liver",
+      "stomach",
+      "large intestine"
+     ],
+     "answer": 0,
+     "ozh": {
+      "liver": "肝脏",
+      "stomach": "胃",
+      "large intestine": "大肠"
+     },
+     "why": {
+      "en": "The liver makes bile, which helps break fat into small droplets.",
+      "zh": "肝脏产生胆汁，帮助把脂肪分成小滴。"
+     },
+     "wrong": {
+      "stomach": {
+       "en": "The stomach makes acid and protease, not bile.",
+       "zh": "胃产生胃酸和蛋白酶，不产生胆汁。"
+      },
+      "large intestine": {
+       "en": "The large intestine absorbs water. It makes no bile.",
+       "zh": "大肠吸收水分，不产生胆汁。"
+      }
+     }
+    },
+    {
+     "q": "A positive Benedict's test turns the solution...",
+     "qzh": "本尼迪克特检测阳性时，溶液变成……",
+     "options": [
+      "brick-red",
+      "purple",
+      "blue-black"
+     ],
+     "answer": 0,
+     "ozh": {
+      "brick-red": "砖红色",
+      "purple": "紫色",
+      "blue-black": "蓝黑色"
+     },
+     "why": {
+      "en": "Benedict's goes blue → green → yellow → brick-red as there is more sugar.",
+      "zh": "糖越多，本尼迪克特溶液从蓝 → 绿 → 黄 → 砖红。"
+     },
+     "wrong": {
+      "purple": {
+       "en": "Purple is the biuret result for protein.",
+       "zh": "紫色是双缩脲检测蛋白质的结果。"
+      },
+      "blue-black": {
+       "en": "Blue-black is the iodine result for starch.",
+       "zh": "蓝黑色是碘液检测淀粉的结果。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo-20270206",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🌍",
+   "title": {
+    "en": "Geography: Effects of TNCs · Homework quiz",
+    "zh": "地理：跨国公司的影响 · 作业小测"
+   },
+   "subtitle": {
+    "en": "6 questions",
+    "zh": "6 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on geography: effects of tncs.",
+    "zh": "我现在能回答关于地理：跨国公司的影响的问题。"
+   },
+   "questions": [
+    {
+     "q": "A TNC builds a new road to its factory that villagers can also use. This is an example of...",
+     "qzh": "跨国公司修了一条通往工厂的新路，村民也能用。这是……的例子",
+     "options": [
+      "job losses (negative)",
+      "investment in infrastructure (positive)",
+      "pollution (negative)"
+     ],
+     "answer": 1,
+     "ozh": {
+      "investment in infrastructure (positive)": "基础设施投资（积极）",
+      "pollution (negative)": "污染（消极）",
+      "job losses (negative)": "失业（消极）"
+     },
+     "why": {
+      "en": "Roads, power and water supplies are infrastructure. Local people benefit too, so it is positive.",
+      "zh": "道路、电力和供水是基础设施。当地人也受益，所以是积极的。"
+     },
+     "wrong": {
+      "pollution (negative)": {
+       "en": "A road for villagers is not pollution.",
+       "zh": "村民用的路不是污染。"
+      },
+      "job losses (negative)": {
+       "en": "Building a road does not take jobs away.",
+       "zh": "修路不会让人失业。"
+      }
+     }
+    },
+    {
+     "q": "What is the multiplier effect?",
+     "qzh": "什么是乘数效应？",
+     "options": [
+      "a TNC moving to another country",
+      "a factory making twice as many trainers",
+      "new jobs lead to more spending, which creates even more jobs"
+     ],
+     "answer": 2,
+     "ozh": {
+      "new jobs lead to more spending, which creates even more jobs": "新工作带来更多消费，从而创造更多工作",
+      "a factory making twice as many trainers": "工厂生产两倍的运动鞋",
+      "a TNC moving to another country": "跨国公司搬到另一个国家"
+     },
+     "why": {
+      "en": "Workers spend their wages in local shops, so those shops need more staff: one change multiplies.",
+      "zh": "工人在本地商店花工资，商店就需要更多员工：一个变化被放大。"
+     },
+     "wrong": {
+      "a factory making twice as many trainers": {
+       "en": "That is just more production.",
+       "zh": "那只是生产更多。"
+      },
+      "a TNC moving to another country": {
+       "en": "That can cause job LOSSES.",
+       "zh": "那可能导致失业。"
+      }
+     }
+    },
+    {
+     "q": "Which is a NEGATIVE impact of TNCs on the environment?",
+     "qzh": "哪个是跨国公司对环境的消极影响？",
+     "options": [
+      "factory waste polluting a river",
+      "new jobs in a factory",
+      "paying taxes to the government"
+     ],
+     "answer": 0,
+     "ozh": {
+      "factory waste polluting a river": "工厂废物污染河流",
+      "new jobs in a factory": "工厂里的新工作",
+      "paying taxes to the government": "向政府交税"
+     },
+     "why": {
+      "en": "Pollution harms rivers, wildlife and the people who use the water.",
+      "zh": "污染伤害河流、野生动物和用水的人。"
+     },
+     "wrong": {
+      "new jobs in a factory": {
+       "en": "Jobs are a positive impact on people.",
+       "zh": "就业是对人的积极影响。"
+      },
+      "paying taxes to the government": {
+       "en": "Taxes are a positive impact.",
+       "zh": "交税是积极影响。"
+      }
+     }
+    },
+    {
+     "q": "In 2025, which country made 27% of adidas products?",
+     "qzh": "2025 年，哪个国家生产了阿迪达斯 27% 的产品？",
+     "options": [
+      "Vietnam",
+      "Brazil",
+      "Germany"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Vietnam": "越南",
+      "Germany": "德国",
+      "Brazil": "巴西"
+     },
+     "why": {
+      "en": "The adidas Annual Report 2025 says Vietnam made 27% of the products it sourced.",
+      "zh": "阿迪达斯 2025 年年报说越南生产了它采购产品的 27%。"
+     },
+     "wrong": {
+      "Germany": {
+       "en": "Germany is the headquarters country, not the main production country.",
+       "zh": "德国是总部所在国，不是主要生产国。"
+      },
+      "Brazil": {
+       "en": "Brazil is not named in the evidence.",
+       "zh": "证据里没有提到巴西。"
+      }
+     }
+    },
+    {
+     "q": "Factory workers have long hours and low pay. Is this a positive or negative impact?",
+     "qzh": "工厂工人工时长、工资低。这是积极还是消极影响？",
+     "options": [
+      "negative",
+      "neither, it is a landform",
+      "positive"
+     ],
+     "answer": 0,
+     "ozh": {
+      "negative": "消极",
+      "positive": "积极",
+      "neither, it is a landform": "都不是，它是地貌"
+     },
+     "why": {
+      "en": "Long hours and low pay harm workers' health and family life.",
+      "zh": "工时长、工资低伤害工人的健康和家庭生活。"
+     },
+     "wrong": {
+      "positive": {
+       "en": "It harms the workers, so it is negative.",
+       "zh": "它伤害工人，所以是消极的。"
+      },
+      "neither, it is a landform": {
+       "en": "Landforms are river features, not working conditions.",
+       "zh": "地貌是河流特征，不是工作条件。"
+      }
+     }
+    },
+    {
+     "q": "Where do most of a TNC's profits usually go?",
+     "qzh": "跨国公司的大部分利润通常去哪里？",
+     "options": [
+      "to the local school",
+      "back to the headquarters country",
+      "to the factory workers only"
+     ],
+     "answer": 1,
+     "ozh": {
+      "back to the headquarters country": "回到总部所在国",
+      "to the factory workers only": "只给工厂工人",
+      "to the local school": "给当地学校"
+     },
+     "why": {
+      "en": "Profits mostly go to the company and its owners, usually based in the headquarters country.",
+      "zh": "利润大部分归公司和股东，他们通常在总部所在国。"
+     },
+     "wrong": {
+      "to the factory workers only": {
+       "en": "Workers get wages, not most of the profit.",
+       "zh": "工人拿工资，不是大部分利润。"
+      },
+      "to the local school": {
+       "en": "Schools may get some tax money, but not most profits.",
+       "zh": "学校可能得到一些税收，但不是大部分利润。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "class-20270207",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: solve 1- and 2-step equations, enzymes and absorption and geography",
+    "zh": "课堂小测：解一步和两步方程、酶和吸收和地理"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on solve 1- and 2-step equations, enzymes and absorption and geography.",
+    "zh": "我现在能回答关于解一步和两步方程、酶和吸收和地理的问题。"
+   },
+   "questions": [
+    {
+     "q": "Chewing food is an example of...",
+     "qzh": "咀嚼食物是……的例子",
+     "options": [
+      "mechanical digestion",
+      "chemical digestion",
+      "absorption"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mechanical digestion": "物理消化",
+      "chemical digestion": "化学消化",
+      "absorption": "吸收"
+     },
+     "why": {
+      "en": "Chewing breaks food into smaller pieces but does not change the substances: mechanical digestion.",
+      "zh": "咀嚼把食物分成小块，但不改变物质：物理消化。"
+     },
+     "wrong": {
+      "chemical digestion": {
+       "en": "Chemical digestion uses enzymes to make NEW smaller molecules. Teeth do not do that.",
+       "zh": "化学消化用酶产生新的小分子。牙齿做不到。"
+      },
+      "absorption": {
+       "en": "Absorption is food moving into the blood, in the small intestine.",
+       "zh": "吸收是食物在小肠进入血液。"
+      }
+     }
+    },
+    {
+     "q": "Fibre is...",
+     "qzh": "纤维是……",
+     "options": [
+      "the part of plant food that cannot be digested",
+      "a mineral for strong bones",
+      "a type of fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
+      "a mineral for strong bones": "对骨骼有益的矿物质",
+      "a type of fat": "一种脂肪"
+     },
+     "why": {
+      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
+      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
+     },
+     "wrong": {
+      "a mineral for strong bones": {
+       "en": "That is calcium, a mineral.",
+       "zh": "那是钙，一种矿物质。"
+      },
+      "a type of fat": {
+       "en": "Fat stores energy. Fibre gives no energy at all.",
+       "zh": "脂肪储存能量。纤维完全不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "Absorption is...",
+     "qzh": "吸收是……",
+     "options": [
+      "digested food moving from the intestine into the blood",
+      "food being chewed",
+      "waste leaving the body"
+     ],
+     "answer": 0,
+     "ozh": {
+      "digested food moving from the intestine into the blood": "消化后的食物从肠道进入血液",
+      "food being chewed": "食物被咀嚼",
+      "waste leaving the body": "废物离开身体"
+     },
+     "why": {
+      "en": "Absorption is the movement of digested food molecules from the intestine into the blood.",
+      "zh": "吸收是消化后的食物分子从肠道进入血液。"
+     },
+     "wrong": {
+      "food being chewed": {
+       "en": "That is mechanical digestion.",
+       "zh": "那是物理消化。"
+      },
+      "waste leaving the body": {
+       "en": "That is egestion.",
+       "zh": "那是排遗。"
+      }
+     }
+    },
+    {
+     "q": "Not enough iron in the diet causes...",
+     "qzh": "饮食中缺铁会导致……",
+     "options": [
+      "anaemia",
+      "scurvy",
+      "obesity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "anaemia": "贫血",
+      "scurvy": "坏血病",
+      "obesity": "肥胖"
+     },
+     "why": {
+      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
+      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
+     },
+     "wrong": {
+      "scurvy": {
+       "en": "Scurvy comes from too little vitamin C.",
+       "zh": "坏血病是缺乏维生素 C 造成的。"
+      },
+      "obesity": {
+       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
+       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
+      }
+     }
+    },
+    {
+     "q": "Which enzyme breaks down protein?",
+     "qzh": "哪种酶分解蛋白质？",
+     "options": [
+      "protease",
+      "lipase",
+      "amylase"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protease": "蛋白酶",
+      "lipase": "脂肪酶",
+      "amylase": "淀粉酶"
+     },
+     "why": {
+      "en": "PROTease works on PROTein, making amino acids.",
+      "zh": "蛋白酶作用于蛋白质，产生氨基酸。"
+     },
+     "wrong": {
+      "lipase": {
+       "en": "Lipase breaks down fats (lipids).",
+       "zh": "脂肪酶分解脂肪（脂质）。"
+      },
+      "amylase": {
+       "en": "Amylase breaks down starch.",
+       "zh": "淀粉酶分解淀粉。"
+      }
+     }
+    },
+    {
+     "q": "Why must large food molecules be digested?",
+     "qzh": "为什么大的食物分子必须被消化？",
+     "options": [
+      "they are too big to pass into the blood",
+      "they taste bad",
+      "they are poisonous"
+     ],
+     "answer": 0,
+     "ozh": {
+      "they are too big to pass into the blood": "它们太大，不能进入血液",
+      "they taste bad": "它们味道不好",
+      "they are poisonous": "它们有毒"
+     },
+     "why": {
+      "en": "Macromolecules like starch and protein are too big to pass through the gut wall. Small soluble molecules can be absorbed.",
+      "zh": "淀粉、蛋白质等大分子太大，不能通过肠壁。小的可溶分子才能被吸收。"
+     },
+     "wrong": {
+      "they taste bad": {
+       "en": "Taste has nothing to do with it: the problem is SIZE.",
+       "zh": "和味道无关：问题在于大小。"
+      },
+      "they are poisonous": {
+       "en": "Starch, protein and fat are not poisons; they are nutrients.",
+       "zh": "淀粉、蛋白质和脂肪不是毒物，是营养素。"
+      }
+     }
+    },
+    {
+     "q": "Amylase breaks down starch into...",
+     "qzh": "淀粉酶把淀粉分解成……",
+     "options": [
+      "sugars",
+      "amino acids",
+      "glycerol"
+     ],
+     "answer": 0,
+     "ozh": {
+      "sugars": "糖",
+      "amino acids": "氨基酸",
+      "glycerol": "甘油"
+     },
+     "why": {
+      "en": "Amylase is a carbohydrase: starch → sugars. It is in saliva, which is why bread tastes sweet when chewed long.",
+      "zh": "淀粉酶是碳水化合物酶：淀粉 → 糖。唾液里有它，所以面包嚼久了会变甜。"
+     },
+     "wrong": {
+      "amino acids": {
+       "en": "Amino acids come from protein.",
+       "zh": "氨基酸来自蛋白质。"
+      },
+      "glycerol": {
+       "en": "Glycerol comes from fat.",
+       "zh": "甘油来自脂肪。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient stores energy and keeps the body warm?",
+     "qzh": "哪种营养素储存能量并让身体保暖？",
+     "options": [
+      "fat",
+      "vitamins",
+      "water"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fat": "脂肪",
+      "vitamins": "维生素",
+      "water": "水"
+     },
+     "why": {
+      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
+      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
+     },
+     "wrong": {
+      "vitamins": {
+       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
+       "zh": "维生素少量需要，用于保持健康，不储存能量。"
+      },
+      "water": {
+       "en": "Water gives no energy.",
+       "zh": "水不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient gives the body energy most quickly?",
+     "qzh": "哪种营养素最快地给身体能量？",
+     "options": [
+      "carbohydrate",
+      "protein",
+      "minerals"
+     ],
+     "answer": 0,
+     "ozh": {
+      "carbohydrate": "碳水化合物",
+      "protein": "蛋白质",
+      "minerals": "矿物质"
+     },
+     "why": {
+      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
+      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Protein is mainly for growth and repair.",
+       "zh": "蛋白质主要用于生长和修复。"
+      },
+      "minerals": {
+       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
+       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
+      }
+     }
+    },
+    {
+     "q": "The large intestine mainly absorbs...",
+     "qzh": "大肠主要吸收……",
+     "options": [
+      "water",
+      "protein",
+      "starch"
+     ],
+     "answer": 0,
+     "ozh": {
+      "water": "水",
+      "protein": "蛋白质",
+      "starch": "淀粉"
+     },
+     "why": {
+      "en": "By the large intestine, nutrients are already absorbed. It takes WATER back, so faeces become solid.",
+      "zh": "到大肠时营养已被吸收。大肠吸回水分，所以粪便变成固体。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Protein is digested into amino acids and absorbed in the small intestine.",
+       "zh": "蛋白质被消化成氨基酸，在小肠被吸收。"
+      },
+      "starch": {
+       "en": "Starch is digested to sugar and absorbed in the small intestine.",
+       "zh": "淀粉被消化成糖，在小肠被吸收。"
+      }
+     }
+    },
+    {
+     "q": "An enzyme is...",
+     "qzh": "酶是……",
+     "options": [
+      "a biological catalyst that speeds up reactions",
+      "a nutrient that gives energy",
+      "a type of fibre"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a biological catalyst that speeds up reactions": "加快反应的生物催化剂",
+      "a nutrient that gives energy": "提供能量的营养素",
+      "a type of fibre": "一种纤维"
+     },
+     "why": {
+      "en": "Enzymes are biological catalysts: they speed up chemical reactions in the body and are not used up.",
+      "zh": "酶是生物催化剂：加快体内的化学反应，本身不被消耗。"
+     },
+     "wrong": {
+      "a nutrient that gives energy": {
+       "en": "That describes carbohydrate.",
+       "zh": "那是碳水化合物。"
+      },
+      "a type of fibre": {
+       "en": "Fibre cannot be digested. Enzymes DO the digesting.",
+       "zh": "纤维不能被消化。是酶在做消化。"
+      }
+     }
+    },
+    {
+     "q": "Lipase breaks down fats into...",
+     "qzh": "脂肪酶把脂肪分解成……",
+     "options": [
+      "fatty acids and glycerol",
+      "amino acids",
+      "simple sugars"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fatty acids and glycerol": "脂肪酸和甘油",
+      "amino acids": "氨基酸",
+      "simple sugars": "单糖"
+     },
+     "why": {
+      "en": "Lipase works on lipids (fats). The products are fatty acids and glycerol.",
+      "zh": "脂肪酶作用于脂质（脂肪），产物是脂肪酸和甘油。"
+     },
+     "wrong": {
+      "amino acids": {
+       "en": "Amino acids come from protein, made by protease.",
+       "zh": "氨基酸来自蛋白质，由蛋白酶分解。"
+      },
+      "simple sugars": {
+       "en": "Sugars come from carbohydrates, made by carbohydrases like amylase.",
+       "zh": "糖来自碳水化合物，由淀粉酶等碳水化合物酶分解。"
+      }
+     }
+    },
+    {
+     "q": "A company's own annual report is best for finding...",
+     "qzh": "公司自己的年报最适合查找……",
+     "options": [
+      "what its competitors think",
+      "where its products are made and how many factories it has",
+      "independent checks on its workers' pay"
+     ],
+     "answer": 1,
+     "ozh": {
+      "where its products are made and how many factories it has": "产品在哪里生产，有多少工厂",
+      "independent checks on its workers' pay": "对工人工资的独立核实",
+      "what its competitors think": "竞争对手怎么想"
+     },
+     "why": {
+      "en": "The company knows its own factories and countries, so its report is good for locations and numbers.",
+      "zh": "公司了解自己的工厂和国家，所以年报适合查地点和数字。"
+     },
+     "wrong": {
+      "independent checks on its workers' pay": {
+       "en": "That needs an INDEPENDENT report.",
+       "zh": "那需要独立报告。"
+      },
+      "what its competitors think": {
+       "en": "Its own report shows its own view, not competitors'.",
+       "zh": "它自己的报告只显示自己的观点。"
+      }
+     }
+    },
+    {
+     "q": "Why should you use an independent source, not only the company website?",
+     "qzh": "为什么要用独立来源，不能只用公司网站？",
+     "options": [
+      "company websites are always written by children",
+      "independent sources never use numbers",
+      "a company may only show the good side of itself"
+     ],
+     "answer": 2,
+     "ozh": {
+      "a company may only show the good side of itself": "公司可能只展示自己好的一面",
+      "independent sources never use numbers": "独立来源从不用数字",
+      "company websites are always written by children": "公司网站都是小孩写的"
+     },
+     "why": {
+      "en": "A company wants to look good, so an independent report helps you check its claims fairly.",
+      "zh": "公司想展示好的一面，所以独立报告帮你公平地核实它的说法。"
+     },
+     "wrong": {
+      "independent sources never use numbers": {
+       "en": "Independent reports often have numbers too.",
+       "zh": "独立报告也常有数字。"
+      },
+      "company websites are always written by children": {
+       "en": "They are written by the company, which is the point: it may be one-sided.",
+       "zh": "它们是公司写的，这正是关键：可能片面。"
+      }
+     }
+    },
+    {
+     "q": "How many sources should a case study use at least?",
+     "qzh": "案例研究至少应该用几个来源？",
+     "options": [
+      "one, the company website",
+      "none, just your opinion",
+      "two, with one from outside the company"
+     ],
+     "answer": 2,
+     "ozh": {
+      "two, with one from outside the company": "两个，其中一个来自公司以外",
+      "one, the company website": "一个，公司网站",
+      "none, just your opinion": "没有，只要你的观点"
+     },
+     "why": {
+      "en": "Two sources let you compare. One must be independent so you are not only hearing the company's side.",
+      "zh": "两个来源可以比较。一个必须是独立的，这样不只听公司一方。"
+     },
+     "wrong": {
+      "one, the company website": {
+       "en": "One company source could be one-sided.",
+       "zh": "只有公司一个来源可能片面。"
+      },
+      "none, just your opinion": {
+       "en": "A case study needs evidence.",
+       "zh": "案例研究需要证据。"
+      }
+     }
+    },
+    {
+     "q": "What must a good judgement include?",
+     "qzh": "好的判断必须包括什么？",
+     "options": [
+      "both positive and negative impacts, with evidence and a reason",
+      "only the positive impacts",
+      "only your opinion with no facts"
+     ],
+     "answer": 0,
+     "ozh": {
+      "both positive and negative impacts, with evidence and a reason": "积极和消极影响，加上证据和理由",
+      "only the positive impacts": "只有积极影响",
+      "only your opinion with no facts": "只有观点，没有事实"
+     },
+     "why": {
+      "en": "A judgement weighs both sides using evidence, then explains which side matters more.",
+      "zh": "判断用证据权衡两方面，然后解释哪一方面更重要。"
+     },
+     "wrong": {
+      "only the positive impacts": {
+       "en": "One side only is not a fair judgement.",
+       "zh": "只有一方面不是公平的判断。"
+      },
+      "only your opinion with no facts": {
+       "en": "Opinions need evidence to be convincing.",
+       "zh": "观点需要证据才有说服力。"
+      }
+     }
+    },
+    {
+     "q": "What 4 things make evidence strong?",
+     "qzh": "哪 4 样东西让证据有力？",
+     "options": [
+      "title, date, colour, picture",
+      "fact, place, year, source",
+      "opinion, feeling, guess, hope"
+     ],
+     "answer": 1,
+     "ozh": {
+      "fact, place, year, source": "事实、地点、年份、来源",
+      "title, date, colour, picture": "标题、日期、颜色、图片",
+      "opinion, feeling, guess, hope": "观点、感觉、猜测、希望"
+     },
+     "why": {
+      "en": "A fact (with a number), a named place, a year and a source make evidence specific and checkable.",
+      "zh": "事实（带数字）、具体地点、年份和来源让证据具体并可核实。"
+     },
+     "wrong": {
+      "title, date, colour, picture": {
+       "en": "These are about layout, not evidence.",
+       "zh": "这些是排版，不是证据。"
+      },
+      "opinion, feeling, guess, hope": {
+       "en": "These are not evidence at all.",
+       "zh": "这些根本不是证据。"
+      }
+     }
+    },
+    {
+     "q": "I think of a number, multiply it by 3 and add 4. The answer is 25. What is my number?",
+     "qzh": "我想一个数，乘以 3 再加 4，得 25。这个数是多少？",
+     "options": [
+      "29/3",
+      "7",
+      "21",
+      "13/3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Equation: 3x + 4 = 25. 3x = 21. x = 21 ÷ 3 = 7.",
+      "zh": "方程：3x + 4 = 25。3x = 21。x = 21 ÷ 3 = 7。"
+     },
+     "wrong": {
+      "29/3": {
+       "en": "Undo + 4 by subtracting.",
+       "zh": "用减法消掉 + 4。"
+      },
+      "21": {
+       "en": "Then divide by 3.",
+       "zh": "然后除以 3。"
+      },
+      "13/3": {
+       "en": "Undo in REVERSE order: subtract first, then divide.",
+       "zh": "倒过来做：先减，再除。"
+      }
+     }
+    },
+    {
+     "q": "Solve 7x + 5 = 47",
+     "qzh": "解方程 7x + 5 = 47",
+     "options": [
+      "x = 52/7",
+      "x = 6",
+      "x = 42",
+      "x = 12/7"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "7x + 5 = 47 → 7x = 42 → x = 42 ÷ 7 = 6.",
+      "zh": "7x + 5 = 47 → 7x = 42 → x = 42 ÷ 7 = 6。"
+     },
+     "wrong": {
+      "x = 52/7": {
+       "en": "Undo + 5 by SUBTRACTING 5 from both sides.",
+       "zh": "用两边减 5 来消掉 + 5。"
+      },
+      "x = 42": {
+       "en": "Then divide by 7: 7x means 7 × x.",
+       "zh": "然后除以 7：7x 表示 7 × x。"
+      },
+      "x = 12/7": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "Solve 3x − 8 = 10",
+     "qzh": "解方程 3x − 8 = 10",
+     "options": [
+      "x = 2/3",
+      "x = 6",
+      "x = 18",
+      "x = 34/3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "3x − 8 = 10 → 3x = 18 → x = 18 ÷ 3 = 6.",
+      "zh": "3x − 8 = 10 → 3x = 18 → x = 18 ÷ 3 = 6。"
+     },
+     "wrong": {
+      "x = 2/3": {
+       "en": "Undo − 8 by ADDING 8 to both sides.",
+       "zh": "用两边加 8 来消掉 − 8。"
+      },
+      "x = 18": {
+       "en": "Then divide by 3: 3x means 3 × x.",
+       "zh": "然后除以 3：3x 表示 3 × x。"
+      },
+      "x = 34/3": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "Solve 3x + 5 = 20",
+     "qzh": "解方程 3x + 5 = 20",
+     "options": [
+      "x = 25/3",
+      "x = 15",
+      "x = 5",
+      "x = 5/3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5.",
+      "zh": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5。"
+     },
+     "wrong": {
+      "x = 25/3": {
+       "en": "Undo + 5 by SUBTRACTING 5 from both sides.",
+       "zh": "用两边减 5 来消掉 + 5。"
+      },
+      "x = 15": {
+       "en": "Then divide by 3: 3x means 3 × x.",
+       "zh": "然后除以 3：3x 表示 3 × x。"
+      },
+      "x = 5/3": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "Solve 2x + 7 = 19",
+     "qzh": "解方程 2x + 7 = 19",
+     "options": [
+      "x = 13",
+      "x = 12",
+      "x = 6",
+      "x = 2.5"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "2x + 7 = 19 → 2x = 12 → x = 12 ÷ 2 = 6.",
+      "zh": "2x + 7 = 19 → 2x = 12 → x = 12 ÷ 2 = 6。"
+     },
+     "wrong": {
+      "x = 13": {
+       "en": "Undo + 7 by SUBTRACTING 7 from both sides.",
+       "zh": "用两边减 7 来消掉 + 7。"
+      },
+      "x = 12": {
+       "en": "Then divide by 2: 2x means 2 × x.",
+       "zh": "然后除以 2：2x 表示 2 × x。"
+      },
+      "x = 2.5": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "Solve 4x + 9 = 1",
+     "qzh": "解方程 4x + 9 = 1",
+     "options": [
+      "x = 2.5",
+      "x = −8",
+      "x = −2",
+      "x = −8.75"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "4x + 9 = 1 → 4x = −8 → x = −8 ÷ 4 = −2.",
+      "zh": "4x + 9 = 1 → 4x = −8 → x = −8 ÷ 4 = −2。"
+     },
+     "wrong": {
+      "x = 2.5": {
+       "en": "Undo + 9 by SUBTRACTING 9 from both sides.",
+       "zh": "用两边减 9 来消掉 + 9。"
+      },
+      "x = −8": {
+       "en": "Then divide by 4: 4x means 4 × x.",
+       "zh": "然后除以 4：4x 表示 4 × x。"
+      },
+      "x = −8.75": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x − 3 = 22",
+     "qzh": "解方程 5x − 3 = 22",
+     "options": [
+      "x = 3.8",
+      "x = 25",
+      "x = 5",
+      "x = 7.4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "5x − 3 = 22 → 5x = 25 → x = 25 ÷ 5 = 5.",
+      "zh": "5x − 3 = 22 → 5x = 25 → x = 25 ÷ 5 = 5。"
+     },
+     "wrong": {
+      "x = 3.8": {
+       "en": "Undo − 3 by ADDING 3 to both sides.",
+       "zh": "用两边加 3 来消掉 − 3。"
+      },
+      "x = 25": {
+       "en": "Then divide by 5: 5x means 5 × x.",
+       "zh": "然后除以 5：5x 表示 5 × x。"
+      },
+      "x = 7.4": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "I think of a number, multiply it by 5 and add 2. The answer is 37. What is my number?",
+     "qzh": "我想一个数，乘以 5 再加 2，得 37。这个数是多少？",
+     "options": [
+      "7.8",
+      "35",
+      "5.4",
+      "7"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Equation: 5x + 2 = 37. 5x = 35. x = 35 ÷ 5 = 7.",
+      "zh": "方程：5x + 2 = 37。5x = 35。x = 35 ÷ 5 = 7。"
+     },
+     "wrong": {
+      "7.8": {
+       "en": "Undo + 2 by subtracting.",
+       "zh": "用减法消掉 + 2。"
+      },
+      "35": {
+       "en": "Then divide by 5.",
+       "zh": "然后除以 5。"
+      },
+      "5.4": {
+       "en": "Undo in REVERSE order: subtract first, then divide.",
+       "zh": "倒过来做：先减，再除。"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

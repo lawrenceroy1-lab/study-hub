@@ -1,0 +1,3273 @@
+{
+ "week": "2027-02-22",
+ "title": {
+  "en": "Spring term: maths, science review and geography",
+  "zh": "春季学期：数学、科学复习和地理"
+ },
+ "message": {
+  "en": "Class days: look back at homework, learn the new Main Book pages on your own, then the class quiz. Homework days: read the pages, then the homework quiz.",
+  "zh": "上课日：回顾作业，自己学习新的主课本页面，然后做课堂小测。作业日：先读页面，再做作业小测。"
+ },
+ "days": [
+  {
+   "date": "2027-02-22",
+   "kind": "homework",
+   "title": {
+    "en": "Maths: Solve Inequalities",
+    "zh": "数学：解不等式"
+   },
+   "book": [
+    "ME5"
+   ],
+   "activities": [
+    "hw-20270222"
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "kind": "homework",
+   "title": {
+    "en": "Science review: Part B review",
+    "zh": "科学复习：B 部分复习"
+   },
+   "book": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "activities": [
+    "hw-20270223"
+   ]
+  },
+  {
+   "date": "2027-02-24",
+   "kind": "workbook",
+   "title": {
+    "en": "Area, volume and density review + science review: Parts C and D review + geography",
+    "zh": "面积、体积与密度复习 + 科学复习：C 和 D 部分复习 + 地理"
+   },
+   "book": [
+    "MV1",
+    "MV2",
+    "C1",
+    "C2",
+    "GE1"
+   ],
+   "activities": [
+    "class-20270224"
+   ]
+  },
+  {
+   "date": "2027-02-25",
+   "kind": "homework",
+   "title": {
+    "en": "Maths: area, volume and density review",
+    "zh": "数学：面积、体积与密度复习"
+   },
+   "book": [
+    "MV1",
+    "MV2",
+    "MV3",
+    "MV4",
+    "MV5"
+   ],
+   "activities": [
+    "hw-20270225"
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "kind": "homework",
+   "title": {
+    "en": "Science review: Parts C and D review",
+    "zh": "科学复习：C 和 D 部分复习"
+   },
+   "book": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "activities": [
+    "hw-20270226"
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "kind": "homework",
+   "title": {
+    "en": "Geography: geography review",
+    "zh": "地理：地理复习"
+   },
+   "book": [
+    "GE1",
+    "GE2",
+    "GE3"
+   ],
+   "activities": [
+    "geo-20270227"
+   ]
+  },
+  {
+   "date": "2027-02-28",
+   "kind": "workbook",
+   "title": {
+    "en": "Equations and inequalities review + science review: all science + geography",
+    "zh": "方程与不等式复习 + 科学复习：全部科学 + 地理"
+   },
+   "book": [
+    "ME1",
+    "ME2",
+    "A1",
+    "A2",
+    "GE1"
+   ],
+   "activities": [
+    "class-20270228"
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "hw-20270222",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Maths: Solve Inequalities · Homework quiz",
+    "zh": "数学：解不等式 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on maths: solve inequalities.",
+    "zh": "我现在能回答关于数学：解不等式的问题。"
+   },
+   "questions": [
+    {
+     "q": "Solve 3x + 7 > 8",
+     "qzh": "解不等式 3x + 7 > 8",
+     "options": [
+      "x > 5",
+      "x > 1",
+      "x > 1/3",
+      "x = 1/3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Solve like an equation: 3x > 1, so x > 1/3.",
+      "zh": "像方程一样解：3x > 1，所以 x > 1/3。"
+     },
+     "wrong": {
+      "x > 5": {
+       "en": "Subtract 7 from both sides, do not add.",
+       "zh": "两边减 7，不是加。"
+      },
+      "x > 1": {
+       "en": "Then divide both sides by 3.",
+       "zh": "然后两边除以 3。"
+      },
+      "x = 1/3": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x + 1 > 2x + 13",
+     "qzh": "解不等式 5x + 1 > 2x + 13",
+     "options": [
+      "x > 12/7",
+      "x > 14/3",
+      "x > 4",
+      "x = 4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3x + 1 > 13 → 3x > 12 → x > 4.",
+      "zh": "3x + 1 > 13 → 3x > 12 → x > 4。"
+     },
+     "wrong": {
+      "x > 12/7": {
+       "en": "Subtract 2x: 5x − 2x = 3x.",
+       "zh": "减 2x：5x − 2x = 3x。"
+      },
+      "x > 14/3": {
+       "en": "Subtract 1, do not add.",
+       "zh": "减 1，不是加。"
+      },
+      "x = 4": {
+       "en": "Keep the inequality sign.",
+       "zh": "保留不等号。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x + 2 ≤ 12",
+     "qzh": "解不等式 5x + 2 ≤ 12",
+     "options": [
+      "x ≤ 2.8",
+      "x ≤ 10",
+      "x = 2",
+      "x ≤ 2"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Solve like an equation: 5x ≤ 10, so x ≤ 2.",
+      "zh": "像方程一样解：5x ≤ 10，所以 x ≤ 2。"
+     },
+     "wrong": {
+      "x ≤ 2.8": {
+       "en": "Subtract 2 from both sides, do not add.",
+       "zh": "两边减 2，不是加。"
+      },
+      "x ≤ 10": {
+       "en": "Then divide both sides by 5.",
+       "zh": "然后两边除以 5。"
+      },
+      "x = 2": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     }
+    },
+    {
+     "q": "Solve 7x + 2 ≤ 3x + 18",
+     "qzh": "解不等式 7x + 2 ≤ 3x + 18",
+     "options": [
+      "x ≤ 1.6",
+      "x ≤ 4",
+      "x ≤ 5",
+      "x = 4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "4x + 2 ≤ 18 → 4x ≤ 16 → x ≤ 4.",
+      "zh": "4x + 2 ≤ 18 → 4x ≤ 16 → x ≤ 4。"
+     },
+     "wrong": {
+      "x ≤ 1.6": {
+       "en": "Subtract 3x: 7x − 3x = 4x.",
+       "zh": "减 3x：7x − 3x = 4x。"
+      },
+      "x ≤ 5": {
+       "en": "Subtract 2, do not add.",
+       "zh": "减 2，不是加。"
+      },
+      "x = 4": {
+       "en": "Keep the inequality sign.",
+       "zh": "保留不等号。"
+      }
+     }
+    },
+    {
+     "q": "Solve 4x + 3 ≥ 23",
+     "qzh": "解不等式 4x + 3 ≥ 23",
+     "options": [
+      "x ≥ 5",
+      "x ≥ 6.5",
+      "x ≥ 20",
+      "x = 5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Solve like an equation: 4x ≥ 20, so x ≥ 5.",
+      "zh": "像方程一样解：4x ≥ 20，所以 x ≥ 5。"
+     },
+     "wrong": {
+      "x ≥ 6.5": {
+       "en": "Subtract 3 from both sides, do not add.",
+       "zh": "两边减 3，不是加。"
+      },
+      "x ≥ 20": {
+       "en": "Then divide both sides by 4.",
+       "zh": "然后两边除以 4。"
+      },
+      "x = 5": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     }
+    },
+    {
+     "q": "Solve 3x + 4 > 19",
+     "qzh": "解不等式 3x + 4 > 19",
+     "options": [
+      "x > 23/3",
+      "x > 15",
+      "x > 5",
+      "x = 5"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Solve like an equation: 3x > 15, so x > 5.",
+      "zh": "像方程一样解：3x > 15，所以 x > 5。"
+     },
+     "wrong": {
+      "x > 23/3": {
+       "en": "Subtract 4 from both sides, do not add.",
+       "zh": "两边减 4，不是加。"
+      },
+      "x > 15": {
+       "en": "Then divide both sides by 3.",
+       "zh": "然后两边除以 3。"
+      },
+      "x = 5": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     }
+    },
+    {
+     "q": "Solve 2x + 5 < 17",
+     "qzh": "解不等式 2x + 5 < 17",
+     "options": [
+      "x < 6",
+      "x < 11",
+      "x < 12",
+      "x = 6"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Solve like an equation: 2x < 12, so x < 6.",
+      "zh": "像方程一样解：2x < 12，所以 x < 6。"
+     },
+     "wrong": {
+      "x < 11": {
+       "en": "Subtract 5 from both sides, do not add.",
+       "zh": "两边减 5，不是加。"
+      },
+      "x < 12": {
+       "en": "Then divide both sides by 2.",
+       "zh": "然后两边除以 2。"
+      },
+      "x = 6": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     }
+    },
+    {
+     "q": "Solve 6x + 4 < 4x + 1",
+     "qzh": "解不等式 6x + 4 < 4x + 1",
+     "options": [
+      "x < −0.3",
+      "x < 2.5",
+      "x = −1.5",
+      "x < −1.5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "2x + 4 < 1 → 2x < -3 → x < −1.5.",
+      "zh": "2x + 4 < 1 → 2x < -3 → x < −1.5。"
+     },
+     "wrong": {
+      "x < −0.3": {
+       "en": "Subtract 4x: 6x − 4x = 2x.",
+       "zh": "减 4x：6x − 4x = 2x。"
+      },
+      "x < 2.5": {
+       "en": "Subtract 4, do not add.",
+       "zh": "减 4，不是加。"
+      },
+      "x = −1.5": {
+       "en": "Keep the inequality sign.",
+       "zh": "保留不等号。"
+      }
+     }
+    },
+    {
+     "q": "How do you show x ≤ −1 on a number line?",
+     "qzh": "怎样在数轴上表示 x ≤ −1？",
+     "options": [
+      "a filled (solid) circle at −1 with an arrow to the left",
+      "an open (empty) circle at −1 with an arrow to the left",
+      "a filled (solid) circle at −1 with an arrow to the right",
+      "an open (empty) circle at −1 with an arrow to the right"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "≤ or ≥: 实心圆. ≤: arrow to the left.",
+      "zh": "≤ 或 ≥：实心圆。≤：箭头向左。"
+     },
+     "wrong": {
+      "an open (empty) circle at −1 with an arrow to the left": {
+       "en": "Filled circle means the number IS included (≤ or ≥).",
+       "zh": "实心圆表示包括这个数（≤ 或 ≥）。"
+      },
+      "a filled (solid) circle at −1 with an arrow to the right": {
+       "en": "x ≤ −1 means numbers smaller, so go left.",
+       "zh": "x ≤ −1 表示比它小的数，所以往左。"
+      },
+      "an open (empty) circle at −1 with an arrow to the right": {
+       "en": "Both the circle and the direction are wrong.",
+       "zh": "圆和方向都错了。"
+      }
+     }
+    },
+    {
+     "q": "How do you show x ≥ 2 on a number line?",
+     "qzh": "怎样在数轴上表示 x ≥ 2？",
+     "options": [
+      "an open (empty) circle at 2 with an arrow to the right",
+      "a filled (solid) circle at 2 with an arrow to the left",
+      "an open (empty) circle at 2 with an arrow to the left",
+      "a filled (solid) circle at 2 with an arrow to the right"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "≤ or ≥: 实心圆. ≥: arrow to the right.",
+      "zh": "≤ 或 ≥：实心圆。≥：箭头向右。"
+     },
+     "wrong": {
+      "an open (empty) circle at 2 with an arrow to the right": {
+       "en": "Filled circle means the number IS included (≤ or ≥).",
+       "zh": "实心圆表示包括这个数（≤ 或 ≥）。"
+      },
+      "a filled (solid) circle at 2 with an arrow to the left": {
+       "en": "x ≥ 2 means numbers bigger, so go right.",
+       "zh": "x ≥ 2 表示比它大的数，所以往右。"
+      },
+      "an open (empty) circle at 2 with an arrow to the left": {
+       "en": "Both the circle and the direction are wrong.",
+       "zh": "圆和方向都错了。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270223",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Science review: Part B review · Homework quiz",
+    "zh": "科学复习：B 部分复习 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on science review: part b review.",
+    "zh": "我现在能回答关于科学复习：B 部分复习的问题。"
+   },
+   "questions": [
+    {
+     "q": "In a plane mirror, your right hand looks like a left hand. This is called...",
+     "options": [
+      "refraction",
+      "laterally inverted",
+      "dispersion",
+      "absorption"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Laterally inverted = reversed left to right.",
+      "zh": "左右颠倒 = 左右反过来。"
+     },
+     "wrong": {
+      "refraction": {
+       "en": "Refraction is light bending as it enters a new material.",
+       "zh": "折射是光进入新物质时弯折。"
+      },
+      "dispersion": {
+       "en": "Dispersion is white light splitting into colours.",
+       "zh": "色散是白光分成各种颜色。"
+      },
+      "absorption": {
+       "en": "Absorption is a material taking in light.",
+       "zh": "吸收是物质把光吸进去。"
+      }
+     },
+     "qzh": "在平面镜里，你的右手看起来像左手。这叫……",
+     "ozh": {
+      "refraction": "折射",
+      "laterally inverted": "左右颠倒",
+      "dispersion": "色散",
+      "absorption": "吸收"
+     },
+     "example": {
+      "en": "Raise your right hand in a mirror: your image raises its left. Left and right swap. That is lateral inversion.",
+      "zh": "在镜子前举右手，镜中人举的是左手。左右互换 = 左右颠倒。"
+     },
+     "img": "lyra/b5-lateral.svg"
+    },
+    {
+     "q": "LOUDNESS depends on...",
+     "options": [
+      "frequency",
+      "amplitude",
+      "wavelength",
+      "pitch"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Loudness = amplitude ONLY. Taller wave = louder sound.",
+      "zh": "响度只看振幅。波越高，声音越大。"
+     },
+     "wrong": {
+      "frequency": {
+       "en": "Frequency changes PITCH (high or low), not loudness.",
+       "zh": "频率改变的是音调（高低），不是响度。"
+      },
+      "wavelength": {
+       "en": "Wavelength is linked to frequency, so it changes pitch, not loudness.",
+       "zh": "波长和频率有关，所以改变的是音调，不是响度。"
+      },
+      "pitch": {
+       "en": "Pitch is how high or low a sound is. It is separate from how loud it is.",
+       "zh": "音调是声音的高低，和响度是两回事。"
+      }
+     },
+     "qzh": "响度取决于……",
+     "ozh": {
+      "frequency": "频率",
+      "amplitude": "振幅",
+      "wavelength": "波长",
+      "pitch": "音调"
+     },
+     "example": {
+      "en": "Hit a drum harder: bigger vibration, bigger amplitude, louder sound. Loudness is measured in decibels (dB).",
+      "zh": "用力敲鼓：振动更大，振幅更大，声音更响。响度单位是分贝 (dB)。"
+     },
+     "img": "lyra/b2-loudness.svg"
+    },
+    {
+     "q": "Which EM wave has the LOWEST frequency?",
+     "options": [
+      "radio wave",
+      "gamma ray",
+      "X-ray",
+      "ultraviolet"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "EM spectrum from lowest to highest frequency: Radio, Microwave, Infrared, Visible, Ultraviolet, X-ray, Gamma. Radio waves are at the LOW end (and have the longest wavelength).",
+      "zh": "电磁波谱从低频到高频：无线电波、微波、红外线、可见光、紫外线、X 光、伽马射线。无线电波在低频端（波长最长）。"
+     },
+     "wrong": {
+      "gamma ray": {
+       "en": "Gamma rays are at the HIGHEST frequency end.",
+       "zh": "伽马射线在最高频的一端。"
+      },
+      "X-ray": {
+       "en": "X-rays are very high frequency, second only to gamma.",
+       "zh": "X 光频率很高，仅次于伽马射线。"
+      },
+      "ultraviolet": {
+       "en": "Ultraviolet is higher than visible light, near the top end.",
+       "zh": "紫外线比可见光高，接近高频端。"
+      }
+     },
+     "qzh": "哪种电磁波的频率最低？",
+     "ozh": {
+      "radio wave": "无线电波",
+      "gamma ray": "伽马射线",
+      "X-ray": "X 光",
+      "ultraviolet": "紫外线"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "Which EM wave is used to cook food?",
+     "options": [
+      "radio wave",
+      "gamma ray",
+      "ultraviolet",
+      "microwave"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Microwaves: cooking, radar and satellites.",
+      "zh": "微波：烹饪、雷达和卫星。"
+     },
+     "wrong": {
+      "radio wave": {
+       "en": "Radio waves carry TV and radio signals. They do not heat food.",
+       "zh": "无线电波传送电视和广播信号，不会加热食物。"
+      },
+      "gamma ray": {
+       "en": "Gamma rays are very high energy and dangerous; they are used to kill cancer cells and sterilise equipment.",
+       "zh": "伽马射线能量很高很危险，用来杀死癌细胞和消毒器材。"
+      },
+      "ultraviolet": {
+       "en": "Ultraviolet causes sunburn and is used in security marks, not ovens.",
+       "zh": "紫外线会造成晒伤，用于防伪标记，不是用来做饭。"
+      }
+     },
+     "qzh": "哪种电磁波用来做饭？",
+     "ozh": {
+      "radio wave": "无线电波",
+      "gamma ray": "伽马射线",
+      "ultraviolet": "紫外线",
+      "microwave": "微波"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "Amplitude is measured from...",
+     "options": [
+      "crest to trough",
+      "the rest position to the crest",
+      "crest to crest",
+      "trough to trough"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Amplitude = the biggest distance from the resting position. Crest to crest is the wavelength.",
+      "zh": "振幅 = 离开平衡位置的最大距离。波峰到波峰是波长。"
+     },
+     "wrong": {
+      "crest to trough": {
+       "en": "Crest to trough is TWICE the amplitude. Amplitude is measured from the middle (rest) line.",
+       "zh": "波峰到波谷是振幅的两倍。振幅从中间（平衡）线量起。"
+      },
+      "crest to crest": {
+       "en": "Crest to crest is the WAVELENGTH, a length along the wave, not its height.",
+       "zh": "波峰到波峰是波长，是沿着波的长度，不是高度。"
+      },
+      "trough to trough": {
+       "en": "Trough to trough is also the WAVELENGTH.",
+       "zh": "波谷到波谷也是波长。"
+      }
+     },
+     "qzh": "振幅是从……量的。",
+     "ozh": {
+      "crest to trough": "波峰到波谷",
+      "the rest position to the crest": "平衡位置到波峰",
+      "crest to crest": "波峰到波峰",
+      "trough to trough": "波谷到波谷"
+     },
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "The normal is drawn at...",
+     "options": [
+      "45° to the surface",
+      "along the surface",
+      "90° to the surface",
+      "180° to the surface"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Normal = a line at 90° to the surface.",
+      "zh": "法线 = 和表面成 90° 的线。"
+     },
+     "wrong": {
+      "45° to the surface": {
+       "en": "45° is halfway. The normal is always at a RIGHT angle (90°) to the surface.",
+       "zh": "45° 只是一半。法线总是和表面成直角（90°）。"
+      },
+      "along the surface": {
+       "en": "A line along the surface is at 0°. The normal stands straight up from it.",
+       "zh": "沿着表面的线是 0°。法线是从表面垂直竖起来的。"
+      },
+      "180° to the surface": {
+       "en": "180° is a straight line, which would lie flat along the surface again.",
+       "zh": "180° 是一条直线，又躺回表面上了。"
+      }
+     },
+     "qzh": "法线画在……",
+     "ozh": {
+      "45° to the surface": "和表面成 45°",
+      "along the surface": "沿着表面",
+      "90° to the surface": "和表面成 90°",
+      "180° to the surface": "和表面成 180°"
+     },
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "LOUDNESS depends on...",
+     "options": [
+      "frequency",
+      "amplitude",
+      "wavelength",
+      "pitch"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Loudness = amplitude ONLY. Taller wave = louder sound.",
+      "zh": "响度只看振幅。波越高，声音越大。"
+     },
+     "wrong": {
+      "frequency": {
+       "en": "Frequency changes PITCH (high or low), not loudness.",
+       "zh": "频率改变的是音调（高低），不是响度。"
+      },
+      "wavelength": {
+       "en": "Wavelength is linked to frequency, so it changes pitch, not loudness.",
+       "zh": "波长和频率有关，所以改变的是音调，不是响度。"
+      },
+      "pitch": {
+       "en": "Pitch is how high or low a sound is. It is separate from how loud it is.",
+       "zh": "音调是声音的高低，和响度是两回事。"
+      }
+     },
+     "qzh": "响度取决于……",
+     "ozh": {
+      "frequency": "频率",
+      "amplitude": "振幅",
+      "wavelength": "波长",
+      "pitch": "音调"
+     },
+     "example": {
+      "en": "Hit a drum harder: bigger vibration, bigger amplitude, louder sound. Loudness is measured in decibels (dB).",
+      "zh": "用力敲鼓：振动更大，振幅更大，声音更响。响度单位是分贝 (dB)。"
+     },
+     "img": "lyra/b2-loudness.svg"
+    },
+    {
+     "q": "A TV remote control and a thermal camera both use...",
+     "options": [
+      "infrared",
+      "ultraviolet",
+      "gamma rays",
+      "X-rays"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Infrared is linked to heat and used in thermal imaging and remote controls.",
+      "zh": "红外线和热有关，用于热成像和遥控器。"
+     },
+     "wrong": {
+      "ultraviolet": {
+       "en": "Ultraviolet causes sunburn and is used for security marks.",
+       "zh": "紫外线会晒伤，用于防伪标记。"
+      },
+      "gamma rays": {
+       "en": "Gamma rays treat cancer; they would be dangerous in a TV remote.",
+       "zh": "伽马射线用于治疗癌症，用在遥控器里会很危险。"
+      },
+      "X-rays": {
+       "en": "X-rays are for medical images of bones.",
+       "zh": "X 光用于拍骨头的医学影像。"
+      }
+     },
+     "qzh": "电视遥控器和热成像相机都用……",
+     "ozh": {
+      "infrared": "红外线",
+      "ultraviolet": "紫外线",
+      "gamma rays": "伽马射线",
+      "X-rays": "X 光"
+     },
+     "example": {
+      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
+      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
+     },
+     "img": "lyra/a8-fair.svg"
+    },
+    {
+     "q": "Red light + green light = ?",
+     "options": [
+      "cyan",
+      "yellow",
+      "magenta",
+      "white"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Adding coloured LIGHT: red + green = yellow, red + blue = magenta, green + blue = cyan, and all three = white.",
+      "zh": "光的颜色相加：红 + 绿 = 黄，红 + 蓝 = 品红，绿 + 蓝 = 青，三种都加 = 白。"
+     },
+     "wrong": {
+      "cyan": {
+       "en": "Cyan is green + BLUE.",
+       "zh": "青色是绿 + 蓝。"
+      },
+      "magenta": {
+       "en": "Magenta is red + BLUE.",
+       "zh": "品红是红 + 蓝。"
+      },
+      "white": {
+       "en": "White needs all THREE primaries: red + green + blue.",
+       "zh": "白光要三种原色都有：红 + 绿 + 蓝。"
+      }
+     },
+     "qzh": "红光 + 绿光 = ？",
+     "ozh": {
+      "cyan": "青色",
+      "yellow": "黄色",
+      "magenta": "品红色",
+      "white": "白色"
+     },
+     "example": {
+      "en": "Red + green light = yellow. Red + blue = magenta. Green + blue = cyan. All three = white.",
+      "zh": "红光 + 绿光 = 黄光。红 + 蓝 = 品红。绿 + 蓝 = 青。三种一起 = 白光。"
+     },
+     "img": "lyra/b7-mixing.svg"
+    },
+    {
+     "q": "A straw in a glass of water looks bent. This is caused by...",
+     "options": [
+      "reflection",
+      "dispersion",
+      "absorption",
+      "refraction"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Light from the straw bends (refracts) as it leaves the water and enters the air, because it speeds up. Your eyes assume light travels straight, so the straw looks broken.",
+      "zh": "从吸管来的光离开水进入空气时会弯折（折射），因为速度变快了。眼睛以为光是直线走的，所以吸管看起来断了。"
+     },
+     "wrong": {
+      "reflection": {
+       "en": "Reflection is light bouncing back. The light here passes OUT of the water and bends.",
+       "zh": "反射是光弹回来。这里的光是穿出水面并弯折。"
+      },
+      "dispersion": {
+       "en": "Dispersion splits white light into colours. The straw does not turn into a rainbow.",
+       "zh": "色散是把白光分成颜色。吸管不会变成彩虹。"
+      },
+      "absorption": {
+       "en": "Absorption takes light in. It does not make things look bent.",
+       "zh": "吸收是把光吸进去，不会让东西看起来弯。"
+      }
+     },
+     "qzh": "吸管放在水杯里看起来弯了。这是由……造成的。",
+     "ozh": {
+      "reflection": "反射",
+      "dispersion": "色散",
+      "absorption": "吸收",
+      "refraction": "折射"
+     },
+     "example": {
+      "en": "A straw in water looks bent because light speeds up as it leaves the water and changes direction. That bending is refraction.",
+      "zh": "吸管在水里看起来是弯的，因为光离开水时速度变快，方向改变。这就是折射。"
+     },
+     "img": "lyra/b6-straw.svg"
+    }
+   ]
+  },
+  {
+   "id": "class-20270224",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: area, volume and density review, Parts C and D review and geography",
+    "zh": "课堂小测：面积、体积与密度复习、C 和 D 部分复习和地理"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on area, volume and density review, parts c and d review and geography.",
+    "zh": "我现在能回答关于面积、体积与密度复习、C 和 D 部分复习和地理的问题。"
+   },
+   "questions": [
+    {
+     "q": "Reactants are found on which side of an equation?",
+     "qzh": "反应物在方程式的哪一边？",
+     "options": [
+      "left",
+      "right",
+      "both sides"
+     ],
+     "answer": 0,
+     "ozh": {
+      "left": "左边",
+      "right": "右边",
+      "both sides": "两边"
+     },
+     "why": {
+      "en": "Reactants are what you start with, written on the left of the arrow.",
+      "zh": "反应物是开始时的物质，写在箭头左边。"
+     },
+     "wrong": {
+      "right": {
+       "en": "The right side shows the products.",
+       "zh": "右边是产物。"
+      },
+      "both sides": {
+       "en": "Reactants only appear before the arrow.",
+       "zh": "反应物只出现在箭头前面。"
+      }
+     }
+    },
+    {
+     "q": "Mass number 27, atomic number 13. How many neutrons?",
+     "qzh": "质量数 27，原子序数 13。有几个中子？",
+     "options": [
+      "14",
+      "13",
+      "40"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Neutrons = 27 − 13 = 14.",
+      "zh": "中子数 = 27 − 13 = 14。"
+     },
+     "wrong": {
+      "13": {
+       "en": "13 is the protons.",
+       "zh": "13 是质子数。"
+      },
+      "40": {
+       "en": "You added 27 + 13. Subtract instead.",
+       "zh": "你算的是 27 + 13。应该减。"
+      }
+     }
+    },
+    {
+     "q": "Why must large food molecules be digested?",
+     "qzh": "为什么大的食物分子必须被消化？",
+     "options": [
+      "they are too big to pass into the blood",
+      "they taste bad",
+      "they are poisonous"
+     ],
+     "answer": 0,
+     "ozh": {
+      "they are too big to pass into the blood": "它们太大，不能进入血液",
+      "they taste bad": "它们味道不好",
+      "they are poisonous": "它们有毒"
+     },
+     "why": {
+      "en": "Macromolecules like starch and protein are too big to pass through the gut wall. Small soluble molecules can be absorbed.",
+      "zh": "淀粉、蛋白质等大分子太大，不能通过肠壁。小的可溶分子才能被吸收。"
+     },
+     "wrong": {
+      "they taste bad": {
+       "en": "Taste has nothing to do with it: the problem is SIZE.",
+       "zh": "和味道无关：问题在于大小。"
+      },
+      "they are poisonous": {
+       "en": "Starch, protein and fat are not poisons; they are nutrients.",
+       "zh": "淀粉、蛋白质和脂肪不是毒物，是营养素。"
+      }
+     }
+    },
+    {
+     "q": "Which is the right order?",
+     "qzh": "哪个顺序是对的？",
+     "options": [
+      "mouth, oesophagus, stomach, small intestine",
+      "mouth, stomach, oesophagus, small intestine",
+      "mouth, oesophagus, large intestine, stomach"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mouth, oesophagus, stomach, small intestine": "口腔、食道、胃、小肠",
+      "mouth, stomach, oesophagus, small intestine": "口腔、胃、食道、小肠",
+      "mouth, oesophagus, large intestine, stomach": "口腔、食道、大肠、胃"
+     },
+     "why": {
+      "en": "The oesophagus carries food from the mouth to the stomach, then it goes to the small intestine.",
+      "zh": "食道把食物从口腔送到胃，然后到小肠。"
+     },
+     "wrong": {
+      "mouth, stomach, oesophagus, small intestine": {
+       "en": "The oesophagus must come before the stomach: it is the pipe that leads there.",
+       "zh": "食道必须在胃之前：它是通往胃的管道。"
+      },
+      "mouth, oesophagus, large intestine, stomach": {
+       "en": "The large intestine is near the end, after the small intestine.",
+       "zh": "大肠在末端，在小肠之后。"
+      }
+     }
+    },
+    {
+     "q": "Absorption is...",
+     "qzh": "吸收是……",
+     "options": [
+      "digested food moving from the intestine into the blood",
+      "food being chewed",
+      "waste leaving the body"
+     ],
+     "answer": 0,
+     "ozh": {
+      "digested food moving from the intestine into the blood": "消化后的食物从肠道进入血液",
+      "food being chewed": "食物被咀嚼",
+      "waste leaving the body": "废物离开身体"
+     },
+     "why": {
+      "en": "Absorption is the movement of digested food molecules from the intestine into the blood.",
+      "zh": "吸收是消化后的食物分子从肠道进入血液。"
+     },
+     "wrong": {
+      "food being chewed": {
+       "en": "That is mechanical digestion.",
+       "zh": "那是物理消化。"
+      },
+      "waste leaving the body": {
+       "en": "That is egestion.",
+       "zh": "那是排遗。"
+      }
+     }
+    },
+    {
+     "q": "A neutron has...",
+     "qzh": "中子……",
+     "options": [
+      "no charge",
+      "a positive charge",
+      "a negative charge"
+     ],
+     "answer": 0,
+     "ozh": {
+      "no charge": "不带电",
+      "a positive charge": "带正电",
+      "a negative charge": "带负电"
+     },
+     "why": {
+      "en": "Neutrons are neutral: no charge.",
+      "zh": "中子是中性的：不带电。"
+     },
+     "wrong": {
+      "a positive charge": {
+       "en": "That is the proton.",
+       "zh": "那是质子。"
+      },
+      "a negative charge": {
+       "en": "That is the electron.",
+       "zh": "那是电子。"
+      }
+     }
+    },
+    {
+     "q": "To get a lumpy food ready for testing, you first...",
+     "qzh": "要检测有块的食物，首先……",
+     "options": [
+      "crush and dissolve it in water, then filter",
+      "heat it until it burns",
+      "add iodine to the dry food"
+     ],
+     "answer": 0,
+     "ozh": {
+      "crush and dissolve it in water, then filter": "捣碎并溶解在水中，再过滤",
+      "heat it until it burns": "加热直到烧焦",
+      "add iodine to the dry food": "直接在干食物上加碘液"
+     },
+     "why": {
+      "en": "Tests work on a solution, so crush and dissolve the food, then filter out the lumps.",
+      "zh": "检测要用溶液，所以先把食物捣碎溶解，再把块滤掉。"
+     },
+     "wrong": {
+      "heat it until it burns": {
+       "en": "Burning destroys the nutrients you want to test.",
+       "zh": "烧焦会破坏你要检测的营养素。"
+      },
+      "add iodine to the dry food": {
+       "en": "You can see colours better in a solution, and only starch is tested with iodine.",
+       "zh": "在溶液中更容易看清颜色，而且碘液只能检测淀粉。"
+      }
+     }
+    },
+    {
+     "q": "Which is NOT a sign of a chemical reaction?",
+     "qzh": "哪个不是化学反应的迹象？",
+     "options": [
+      "the shape changes when cut",
+      "bubbles of a new gas",
+      "a colour change"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the shape changes when cut": "切割后形状变化",
+      "bubbles of a new gas": "产生新气体的气泡",
+      "a colour change": "颜色变化"
+     },
+     "why": {
+      "en": "Cutting changes the shape but it is still the same substance: physical.",
+      "zh": "切割改变了形状，但物质不变：物理变化。"
+     },
+     "wrong": {
+      "bubbles of a new gas": {
+       "en": "A new gas means a new substance: that IS a sign.",
+       "zh": "新气体就是新物质：这是迹象。"
+      },
+      "a colour change": {
+       "en": "A colour change often means a new substance: that IS a sign.",
+       "zh": "颜色变化通常表示产生了新物质：这是迹象。"
+      }
+     }
+    },
+    {
+     "q": "Which test shows PROTEIN?",
+     "qzh": "哪个检测能显示蛋白质？",
+     "options": [
+      "biuret test: turns purple",
+      "iodine test: turns blue-black",
+      "Benedict's test: turns brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "biuret test: turns purple": "双缩脲检测：变紫色",
+      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
+      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
+     },
+     "why": {
+      "en": "Biuret solution turns from blue to purple when protein is there.",
+      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
+     },
+     "wrong": {
+      "iodine test: turns blue-black": {
+       "en": "That is the test for starch.",
+       "zh": "那是检测淀粉的。"
+      },
+      "Benedict's test: turns brick-red": {
+       "en": "That is the test for sugar.",
+       "zh": "那是检测糖的。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient stores energy and keeps the body warm?",
+     "qzh": "哪种营养素储存能量并让身体保暖？",
+     "options": [
+      "fat",
+      "vitamins",
+      "water"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fat": "脂肪",
+      "vitamins": "维生素",
+      "water": "水"
+     },
+     "why": {
+      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
+      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
+     },
+     "wrong": {
+      "vitamins": {
+       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
+       "zh": "维生素少量需要，用于保持健康，不储存能量。"
+      },
+      "water": {
+       "en": "Water gives no energy.",
+       "zh": "水不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "An atom has 11 protons. How many electrons does it have?",
+     "qzh": "一个原子有 11 个质子，它有几个电子？",
+     "options": [
+      "11",
+      "12",
+      "22"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A neutral atom has equal protons and electrons: 11.",
+      "zh": "中性原子的质子数等于电子数：11。"
+     },
+     "wrong": {
+      "12": {
+       "en": "12 is sodium's neutrons, not electrons.",
+       "zh": "12 是钠的中子数，不是电子数。"
+      },
+      "22": {
+       "en": "You doubled it. Electrons EQUAL protons.",
+       "zh": "你翻了一倍。电子数等于质子数。"
+      }
+     }
+    },
+    {
+     "q": "The removal of undigested food from the body as faeces is called...",
+     "qzh": "把未消化的食物以粪便形式排出体外叫……",
+     "options": [
+      "egestion",
+      "absorption",
+      "digestion"
+     ],
+     "answer": 0,
+     "ozh": {
+      "egestion": "排遗",
+      "absorption": "吸收",
+      "digestion": "消化"
+     },
+     "why": {
+      "en": "Egestion = undigested food leaving the body through the anus.",
+      "zh": "排遗 = 未消化的食物通过肛门离开身体。"
+     },
+     "wrong": {
+      "absorption": {
+       "en": "Absorption is digested food moving from the intestine into the blood.",
+       "zh": "吸收是消化后的食物从肠道进入血液。"
+      },
+      "digestion": {
+       "en": "Digestion is breaking food down, not removing it.",
+       "zh": "消化是分解食物，不是排出食物。"
+      }
+     }
+    },
+    {
+     "q": "What is globalisation?",
+     "qzh": "什么是全球化？",
+     "options": [
+      "countries becoming more connected through trade, travel and communication",
+      "the study of maps only",
+      "a country closing its borders"
+     ],
+     "answer": 0,
+     "ozh": {
+      "countries becoming more connected through trade, travel and communication": "国家通过贸易、旅行和通信联系更紧密",
+      "a country closing its borders": "一个国家关闭边境",
+      "the study of maps only": "只研究地图"
+     },
+     "why": {
+      "en": "Globalisation means the world is getting more connected: goods, people, money and ideas move between countries.",
+      "zh": "全球化意味着世界联系更紧密：商品、人、钱和思想在国家之间流动。"
+     },
+     "wrong": {
+      "a country closing its borders": {
+       "en": "That is the opposite: less connection.",
+       "zh": "那正相反：联系更少。"
+      },
+      "the study of maps only": {
+       "en": "That is cartography, not globalisation.",
+       "zh": "那是地图学，不是全球化。"
+      }
+     }
+    },
+    {
+     "q": "Where would you find the smallest, roundest stones?",
+     "qzh": "在哪里能找到最小最圆的石头？",
+     "options": [
+      "at the source",
+      "lower course",
+      "upper course"
+     ],
+     "answer": 1,
+     "ozh": {
+      "lower course": "下游",
+      "upper course": "上游",
+      "at the source": "源头"
+     },
+     "why": {
+      "en": "Stones knock into each other all the way down the river (attrition), so by the lower course they are small and round.",
+      "zh": "石头一路往下互相碰撞（磨蚀），所以到下游时变得又小又圆。"
+     },
+     "wrong": {
+      "upper course": {
+       "en": "Upper course stones are big and sharp: they have not travelled far.",
+       "zh": "上游的石头大而尖：还没走多远。"
+      },
+      "at the source": {
+       "en": "At the source the rocks have hardly moved.",
+       "zh": "在源头，岩石几乎没动过。"
+      }
+     }
+    },
+    {
+     "q": "What is the multiplier effect?",
+     "qzh": "什么是乘数效应？",
+     "options": [
+      "a TNC moving to another country",
+      "a factory making twice as many trainers",
+      "new jobs lead to more spending, which creates even more jobs"
+     ],
+     "answer": 2,
+     "ozh": {
+      "new jobs lead to more spending, which creates even more jobs": "新工作带来更多消费，从而创造更多工作",
+      "a factory making twice as many trainers": "工厂生产两倍的运动鞋",
+      "a TNC moving to another country": "跨国公司搬到另一个国家"
+     },
+     "why": {
+      "en": "Workers spend their wages in local shops, so those shops need more staff: one change multiplies.",
+      "zh": "工人在本地商店花工资，商店就需要更多员工：一个变化被放大。"
+     },
+     "wrong": {
+      "a factory making twice as many trainers": {
+       "en": "That is just more production.",
+       "zh": "那只是生产更多。"
+      },
+      "a TNC moving to another country": {
+       "en": "That can cause job LOSSES.",
+       "zh": "那可能导致失业。"
+      }
+     }
+    },
+    {
+     "q": "A TNC builds a new road to its factory that villagers can also use. This is an example of...",
+     "qzh": "跨国公司修了一条通往工厂的新路，村民也能用。这是……的例子",
+     "options": [
+      "job losses (negative)",
+      "investment in infrastructure (positive)",
+      "pollution (negative)"
+     ],
+     "answer": 1,
+     "ozh": {
+      "investment in infrastructure (positive)": "基础设施投资（积极）",
+      "pollution (negative)": "污染（消极）",
+      "job losses (negative)": "失业（消极）"
+     },
+     "why": {
+      "en": "Roads, power and water supplies are infrastructure. Local people benefit too, so it is positive.",
+      "zh": "道路、电力和供水是基础设施。当地人也受益，所以是积极的。"
+     },
+     "wrong": {
+      "pollution (negative)": {
+       "en": "A road for villagers is not pollution.",
+       "zh": "村民用的路不是污染。"
+      },
+      "job losses (negative)": {
+       "en": "Building a road does not take jobs away.",
+       "zh": "修路不会让人失业。"
+      }
+     }
+    },
+    {
+     "q": "A company's own annual report is best for finding...",
+     "qzh": "公司自己的年报最适合查找……",
+     "options": [
+      "what its competitors think",
+      "where its products are made and how many factories it has",
+      "independent checks on its workers' pay"
+     ],
+     "answer": 1,
+     "ozh": {
+      "where its products are made and how many factories it has": "产品在哪里生产，有多少工厂",
+      "independent checks on its workers' pay": "对工人工资的独立核实",
+      "what its competitors think": "竞争对手怎么想"
+     },
+     "why": {
+      "en": "The company knows its own factories and countries, so its report is good for locations and numbers.",
+      "zh": "公司了解自己的工厂和国家，所以年报适合查地点和数字。"
+     },
+     "wrong": {
+      "independent checks on its workers' pay": {
+       "en": "That needs an INDEPENDENT report.",
+       "zh": "那需要独立报告。"
+      },
+      "what its competitors think": {
+       "en": "Its own report shows its own view, not competitors'.",
+       "zh": "它自己的报告只显示自己的观点。"
+      }
+     }
+    },
+    {
+     "q": "An L-shape is a 15 cm by 10 cm rectangle with a 6 cm by 5 cm rectangle cut out of one corner. Find its area.",
+     "qzh": "一个 L 形是从 15 cm × 10 cm 的长方形的一个角切掉 6 cm × 5 cm 的长方形。求面积。",
+     "options": [
+      "120 cm²",
+      "150 cm²",
+      "180 cm²",
+      "50 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Big rectangle: 15 × 10 = 150 cm². Cut-out: 6 × 5 = 30 cm². Area = 150 − 30 = 120 cm².",
+      "zh": "大长方形：15 × 10 = 150 cm²。切掉：6 × 5 = 30 cm²。面积 = 150 − 30 = 120 cm²。"
+     },
+     "wrong": {
+      "150 cm²": {
+       "en": "You did not take away the cut-out piece.",
+       "zh": "你没有减去切掉的部分。"
+      },
+      "180 cm²": {
+       "en": "The piece is cut OUT, so subtract it.",
+       "zh": "那部分被切掉了，要减去。"
+      },
+      "50 cm²": {
+       "en": "That is a perimeter, not an area.",
+       "zh": "那是周长，不是面积。"
+      }
+     }
+    },
+    {
+     "q": "A trapezium has parallel sides 6 cm and 10 cm and height 5 cm. Find its area.",
+     "qzh": "梯形的平行边是 6 cm 和 10 cm，高 5 cm。求面积。",
+     "options": [
+      "40 cm²",
+      "80 cm²",
+      "300 cm²",
+      "25 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Area = (a + b) × h ÷ 2 = (6 + 10) × 5 ÷ 2 = 16 × 5 ÷ 2 = 40 cm².",
+      "zh": "面积 = (a + b) × h ÷ 2 = (6 + 10) × 5 ÷ 2 = 16 × 5 ÷ 2 = 40 cm²。"
+     },
+     "wrong": {
+      "80 cm²": {
+       "en": "You forgot to halve.",
+       "zh": "你忘了除以 2。"
+      },
+      "300 cm²": {
+       "en": "Add the parallel sides first, do not multiply all three.",
+       "zh": "先把平行边相加，不是三个数相乘。"
+      },
+      "25 cm²": {
+       "en": "Use (a + b) × h ÷ 2 with brackets.",
+       "zh": "用 (a + b) × h ÷ 2，注意括号。"
+      }
+     }
+    },
+    {
+     "q": "A parallelogram has base 9 cm, perpendicular height 4 cm and slanted side 5 cm. Find its area.",
+     "qzh": "平行四边形底 9 cm，垂直高 4 cm，斜边 5 cm。求面积。",
+     "options": [
+      "36 cm²",
+      "45 cm²",
+      "18 cm²",
+      "28 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Area = base × perpendicular height = 9 × 4 = 36 cm².",
+      "zh": "面积 = 底 × 垂直高 = 9 × 4 = 36 cm²。"
+     },
+     "wrong": {
+      "45 cm²": {
+       "en": "Use the PERPENDICULAR height, not the slanted side.",
+       "zh": "用垂直高，不是斜边。"
+      },
+      "18 cm²": {
+       "en": "Do not halve: a parallelogram is not a triangle.",
+       "zh": "不要除以 2：平行四边形不是三角形。"
+      },
+      "28 cm²": {
+       "en": "That is the perimeter.",
+       "zh": "那是周长。"
+      }
+     }
+    },
+    {
+     "q": "A liquid has density 2 g/cm³. What volume has a mass of 50 g?",
+     "qzh": "一种液体密度 2 g/cm³。质量 50 g 的体积是多少？",
+     "options": [
+      "25 cm³",
+      "100 cm³",
+      "0.04 cm³",
+      "25 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Volume = mass ÷ density = 50 ÷ 2 = 25 cm³.",
+      "zh": "体积 = 质量 ÷ 密度 = 50 ÷ 2 = 25 cm³。"
+     },
+     "wrong": {
+      "100 cm³": {
+       "en": "Volume = mass ÷ density: divide.",
+       "zh": "体积 = 质量 ÷ 密度：要除。"
+      },
+      "0.04 cm³": {
+       "en": "Divide the MASS by the density, not the other way.",
+       "zh": "用质量除以密度，不是反过来。"
+      },
+      "25 g": {
+       "en": "Volume is in cm³.",
+       "zh": "体积的单位是 cm³。"
+      }
+     }
+    },
+    {
+     "q": "An L-shape is a 12 cm by 9 cm rectangle with a 5 cm by 4 cm rectangle cut out of one corner. Find its area.",
+     "qzh": "一个 L 形是从 12 cm × 9 cm 的长方形的一个角切掉 5 cm × 4 cm 的长方形。求面积。",
+     "options": [
+      "88 cm²",
+      "108 cm²",
+      "128 cm²",
+      "42 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Big rectangle: 12 × 9 = 108 cm². Cut-out: 5 × 4 = 20 cm². Area = 108 − 20 = 88 cm².",
+      "zh": "大长方形：12 × 9 = 108 cm²。切掉：5 × 4 = 20 cm²。面积 = 108 − 20 = 88 cm²。"
+     },
+     "wrong": {
+      "108 cm²": {
+       "en": "You did not take away the cut-out piece.",
+       "zh": "你没有减去切掉的部分。"
+      },
+      "128 cm²": {
+       "en": "The piece is cut OUT, so subtract it.",
+       "zh": "那部分被切掉了，要减去。"
+      },
+      "42 cm²": {
+       "en": "That is a perimeter, not an area.",
+       "zh": "那是周长，不是面积。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 45 g and volume 50 cm³. Find its density.",
+     "qzh": "一块物体质量 45 g，体积 50 cm³。求密度。",
+     "options": [
+      "10/9 g/cm³",
+      "2250 g/cm³",
+      "0.9 g/cm³",
+      "0.9 g"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Density = mass ÷ volume = 45 ÷ 50 = 0.9 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 45 ÷ 50 = 0.9 g/cm³。"
+     },
+     "wrong": {
+      "10/9 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "2250 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "0.9 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "Find the area of a rectangle 9 cm long and 7 cm wide.",
+     "qzh": "求长 9 cm、宽 7 cm 的长方形面积。",
+     "options": [
+      "32 cm²",
+      "16 cm²",
+      "63 cm",
+      "63 cm²"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Area of a rectangle = length × width = 9 × 7 = 63 cm².",
+      "zh": "长方形面积 = 长 × 宽 = 9 × 7 = 63 cm²。"
+     },
+     "wrong": {
+      "32 cm²": {
+       "en": "That is the perimeter (adding all the sides). Area = length × width.",
+       "zh": "那是周长（把各边相加）。面积 = 长 × 宽。"
+      },
+      "16 cm²": {
+       "en": "Multiply, do not add.",
+       "zh": "要相乘，不是相加。"
+      },
+      "63 cm": {
+       "en": "Area is in SQUARE units: cm².",
+       "zh": "面积用平方单位：cm²。"
+      }
+     }
+    },
+    {
+     "q": "Find the area of a rectangle 15 cm long and 4 cm wide.",
+     "qzh": "求长 15 cm、宽 4 cm 的长方形面积。",
+     "options": [
+      "60 cm²",
+      "38 cm²",
+      "19 cm²",
+      "60 cm"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Area of a rectangle = length × width = 15 × 4 = 60 cm².",
+      "zh": "长方形面积 = 长 × 宽 = 15 × 4 = 60 cm²。"
+     },
+     "wrong": {
+      "38 cm²": {
+       "en": "That is the perimeter (adding all the sides). Area = length × width.",
+       "zh": "那是周长（把各边相加）。面积 = 长 × 宽。"
+      },
+      "19 cm²": {
+       "en": "Multiply, do not add.",
+       "zh": "要相乘，不是相加。"
+      },
+      "60 cm": {
+       "en": "Area is in SQUARE units: cm².",
+       "zh": "面积用平方单位：cm²。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270225",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Maths: area, volume and density review · Homework quiz",
+    "zh": "数学：面积、体积与密度复习 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on maths: area, volume and density review.",
+    "zh": "我现在能回答关于数学：面积、体积与密度复习的问题。"
+   },
+   "questions": [
+    {
+     "q": "Convert 250 ml to l.",
+     "qzh": "把 250 ml 换算成 l。",
+     "options": [
+      "250000 l",
+      "0.25 l",
+      "25 l",
+      "250 l"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 l = 1000 ml, so 250 ÷ 1000 = 0.25 l.",
+      "zh": "1 l = 1000 ml，所以 250 ÷ 1000 = 0.25 l。"
+     },
+     "wrong": {
+      "250000 l": {
+       "en": "Going to a bigger unit, the number gets SMALLER: divide.",
+       "zh": "换成更大的单位，数字变小：要除。"
+      },
+      "25 l": {
+       "en": "1 l = 1000 ml.",
+       "zh": "1 l = 1000 ml。"
+      },
+      "250 l": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 2.5 kg to g.",
+     "qzh": "把 2.5 kg 换算成 g。",
+     "options": [
+      "0.0025 g",
+      "2500 g",
+      "25 g",
+      "2.5 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 kg = 1000 g, so 2.5 × 1000 = 2500 g.",
+      "zh": "1 kg = 1000 g，所以 2.5 × 1000 = 2500 g。"
+     },
+     "wrong": {
+      "0.0025 g": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "25 g": {
+       "en": "1 kg = 1000 g.",
+       "zh": "1 kg = 1000 g。"
+      },
+      "2.5 g": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "A parallelogram has base 9 cm, perpendicular height 4 cm and slanted side 5 cm. Find its area.",
+     "qzh": "平行四边形底 9 cm，垂直高 4 cm，斜边 5 cm。求面积。",
+     "options": [
+      "36 cm²",
+      "45 cm²",
+      "18 cm²",
+      "28 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Area = base × perpendicular height = 9 × 4 = 36 cm².",
+      "zh": "面积 = 底 × 垂直高 = 9 × 4 = 36 cm²。"
+     },
+     "wrong": {
+      "45 cm²": {
+       "en": "Use the PERPENDICULAR height, not the slanted side.",
+       "zh": "用垂直高，不是斜边。"
+      },
+      "18 cm²": {
+       "en": "Do not halve: a parallelogram is not a triangle.",
+       "zh": "不要除以 2：平行四边形不是三角形。"
+      },
+      "28 cm²": {
+       "en": "That is the perimeter.",
+       "zh": "那是周长。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 120 g and volume 40 cm³. Find its density.",
+     "qzh": "一块物体质量 120 g，体积 40 cm³。求密度。",
+     "options": [
+      "1/3 g/cm³",
+      "4800 g/cm³",
+      "3 g/cm³",
+      "3 g"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Density = mass ÷ volume = 120 ÷ 40 = 3 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 120 ÷ 40 = 3 g/cm³。"
+     },
+     "wrong": {
+      "1/3 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "4800 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "3 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A liquid has density 2 g/cm³. What volume has a mass of 50 g?",
+     "qzh": "一种液体密度 2 g/cm³。质量 50 g 的体积是多少？",
+     "options": [
+      "25 cm³",
+      "100 cm³",
+      "0.04 cm³",
+      "25 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Volume = mass ÷ density = 50 ÷ 2 = 25 cm³.",
+      "zh": "体积 = 质量 ÷ 密度 = 50 ÷ 2 = 25 cm³。"
+     },
+     "wrong": {
+      "100 cm³": {
+       "en": "Volume = mass ÷ density: divide.",
+       "zh": "体积 = 质量 ÷ 密度：要除。"
+      },
+      "0.04 cm³": {
+       "en": "Divide the MASS by the density, not the other way.",
+       "zh": "用质量除以密度，不是反过来。"
+      },
+      "25 g": {
+       "en": "Volume is in cm³.",
+       "zh": "体积的单位是 cm³。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 45 g and volume 50 cm³. Find its density.",
+     "qzh": "一块物体质量 45 g，体积 50 cm³。求密度。",
+     "options": [
+      "10/9 g/cm³",
+      "2250 g/cm³",
+      "0.9 g/cm³",
+      "0.9 g"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Density = mass ÷ volume = 45 ÷ 50 = 0.9 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 45 ÷ 50 = 0.9 g/cm³。"
+     },
+     "wrong": {
+      "10/9 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "2250 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "0.9 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A liquid has density 0.8 g/cm³. What volume has a mass of 40 g?",
+     "qzh": "一种液体密度 0.8 g/cm³。质量 40 g 的体积是多少？",
+     "options": [
+      "32 cm³",
+      "50 cm³",
+      "0.02 cm³",
+      "50 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Volume = mass ÷ density = 40 ÷ 0.8 = 50 cm³.",
+      "zh": "体积 = 质量 ÷ 密度 = 40 ÷ 0.8 = 50 cm³。"
+     },
+     "wrong": {
+      "32 cm³": {
+       "en": "Volume = mass ÷ density: divide.",
+       "zh": "体积 = 质量 ÷ 密度：要除。"
+      },
+      "0.02 cm³": {
+       "en": "Divide the MASS by the density, not the other way.",
+       "zh": "用质量除以密度，不是反过来。"
+      },
+      "50 g": {
+       "en": "Volume is in cm³.",
+       "zh": "体积的单位是 cm³。"
+      }
+     }
+    },
+    {
+     "q": "A trapezium has parallel sides 6 cm and 10 cm and height 5 cm. Find its area.",
+     "qzh": "梯形的平行边是 6 cm 和 10 cm，高 5 cm。求面积。",
+     "options": [
+      "40 cm²",
+      "80 cm²",
+      "300 cm²",
+      "25 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Area = (a + b) × h ÷ 2 = (6 + 10) × 5 ÷ 2 = 16 × 5 ÷ 2 = 40 cm².",
+      "zh": "面积 = (a + b) × h ÷ 2 = (6 + 10) × 5 ÷ 2 = 16 × 5 ÷ 2 = 40 cm²。"
+     },
+     "wrong": {
+      "80 cm²": {
+       "en": "You forgot to halve.",
+       "zh": "你忘了除以 2。"
+      },
+      "300 cm²": {
+       "en": "Add the parallel sides first, do not multiply all three.",
+       "zh": "先把平行边相加，不是三个数相乘。"
+      },
+      "25 cm²": {
+       "en": "Use (a + b) × h ÷ 2 with brackets.",
+       "zh": "用 (a + b) × h ÷ 2，注意括号。"
+      }
+     }
+    },
+    {
+     "q": "Convert 1.5 l to ml.",
+     "qzh": "把 1.5 l 换算成 ml。",
+     "options": [
+      "0.0015 ml",
+      "1500 ml",
+      "15 ml",
+      "1.5 ml"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 l = 1000 ml, so 1.5 × 1000 = 1500 ml.",
+      "zh": "1 l = 1000 ml，所以 1.5 × 1000 = 1500 ml。"
+     },
+     "wrong": {
+      "0.0015 ml": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "15 ml": {
+       "en": "1 l = 1000 ml.",
+       "zh": "1 l = 1000 ml。"
+      },
+      "1.5 ml": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "An L-shape is a 15 cm by 10 cm rectangle with a 6 cm by 5 cm rectangle cut out of one corner. Find its area.",
+     "qzh": "一个 L 形是从 15 cm × 10 cm 的长方形的一个角切掉 6 cm × 5 cm 的长方形。求面积。",
+     "options": [
+      "120 cm²",
+      "150 cm²",
+      "180 cm²",
+      "50 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Big rectangle: 15 × 10 = 150 cm². Cut-out: 6 × 5 = 30 cm². Area = 150 − 30 = 120 cm².",
+      "zh": "大长方形：15 × 10 = 150 cm²。切掉：6 × 5 = 30 cm²。面积 = 150 − 30 = 120 cm²。"
+     },
+     "wrong": {
+      "150 cm²": {
+       "en": "You did not take away the cut-out piece.",
+       "zh": "你没有减去切掉的部分。"
+      },
+      "180 cm²": {
+       "en": "The piece is cut OUT, so subtract it.",
+       "zh": "那部分被切掉了，要减去。"
+      },
+      "50 cm²": {
+       "en": "That is a perimeter, not an area.",
+       "zh": "那是周长，不是面积。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270226",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Science review: Parts C and D review · Homework quiz",
+    "zh": "科学复习：C 和 D 部分复习 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on science review: parts c and d review.",
+    "zh": "我现在能回答关于科学复习：C 和 D 部分复习的问题。"
+   },
+   "questions": [
+    {
+     "q": "12 g of carbon burns with 32 g of oxygen. What mass of carbon dioxide is made?",
+     "qzh": "12 g 碳和 32 g 氧燃烧，生成多少克二氧化碳？",
+     "options": [
+      "44 g",
+      "20 g",
+      "32 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Mass is conserved: 12 + 32 = 44 g.",
+      "zh": "质量守恒：12 + 32 = 44 g。"
+     },
+     "wrong": {
+      "20 g": {
+       "en": "You subtracted (32 − 12). Atoms are added together, never taken away.",
+       "zh": "你用了减法（32 − 12）。原子是加在一起的，不会减少。"
+      },
+      "32 g": {
+       "en": "That is only the oxygen. The carbon atoms are in the product too.",
+       "zh": "那只是氧的质量。碳原子也在产物里。"
+      }
+     }
+    },
+    {
+     "q": "When balancing, you are allowed to change...",
+     "qzh": "配平时，可以改……",
+     "options": [
+      "the big numbers in front of formulae",
+      "the small numbers in formulae",
+      "the names of the substances"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the big numbers in front of formulae": "化学式前面的大数字",
+      "the small numbers in formulae": "化学式里的小数字",
+      "the names of the substances": "物质的名称"
+     },
+     "why": {
+      "en": "Only the coefficients change. Changing small numbers would make a different substance.",
+      "zh": "只能改系数。改小数字就变成另一种物质了。"
+     },
+     "wrong": {
+      "the small numbers in formulae": {
+       "en": "H₂O is water but H₂O₂ is hydrogen peroxide: changing small numbers changes the substance.",
+       "zh": "H₂O 是水，H₂O₂ 是过氧化氢：改小数字就改变了物质。"
+      },
+      "the names of the substances": {
+       "en": "The substances are fixed by the experiment. You only change how many.",
+       "zh": "物质由实验决定，只能改数量。"
+      }
+     }
+    },
+    {
+     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
+     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
+     "options": [
+      "vitamin C",
+      "protein",
+      "fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "vitamin C": "维生素 C",
+      "protein": "蛋白质",
+      "fat": "脂肪"
+     },
+     "why": {
+      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
+      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
+       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
+      },
+      "fat": {
+       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
+       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient gives the body energy most quickly?",
+     "qzh": "哪种营养素最快地给身体能量？",
+     "options": [
+      "carbohydrate",
+      "protein",
+      "minerals"
+     ],
+     "answer": 0,
+     "ozh": {
+      "carbohydrate": "碳水化合物",
+      "protein": "蛋白质",
+      "minerals": "矿物质"
+     },
+     "why": {
+      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
+      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Protein is mainly for growth and repair.",
+       "zh": "蛋白质主要用于生长和修复。"
+      },
+      "minerals": {
+       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
+       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
+      }
+     }
+    },
+    {
+     "q": "In: methane + oxygen → carbon dioxide + water, what are the products?",
+     "qzh": "在 甲烷 + 氧气 → 二氧化碳 + 水 中，产物是什么？",
+     "options": [
+      "carbon dioxide and water",
+      "methane and oxygen",
+      "methane and water"
+     ],
+     "answer": 0,
+     "ozh": {
+      "carbon dioxide and water": "二氧化碳和水",
+      "methane and oxygen": "甲烷和氧气",
+      "methane and water": "甲烷和水"
+     },
+     "why": {
+      "en": "Products are on the right of the arrow: carbon dioxide and water.",
+      "zh": "产物在箭头右边：二氧化碳和水。"
+     },
+     "wrong": {
+      "methane and oxygen": {
+       "en": "Those are on the LEFT: they are the reactants.",
+       "zh": "那些在左边：它们是反应物。"
+      },
+      "methane and water": {
+       "en": "This mixes one reactant with one product.",
+       "zh": "这里把一个反应物和一个产物混在一起了。"
+      }
+     }
+    },
+    {
+     "q": "Which is a chemical reaction?",
+     "qzh": "哪个是化学反应？",
+     "options": [
+      "toasting bread",
+      "melting an ice cube",
+      "dissolving sugar in tea"
+     ],
+     "answer": 0,
+     "ozh": {
+      "toasting bread": "烤面包",
+      "melting an ice cube": "冰块融化",
+      "dissolving sugar in tea": "糖溶解在茶里"
+     },
+     "why": {
+      "en": "Toast turns from white to brown and smells different: a new substance is made and you cannot untoast it.",
+      "zh": "面包从白变棕，气味也变了：产生了新物质，而且不能变回去。"
+     },
+     "wrong": {
+      "melting an ice cube": {
+       "en": "Melting is a change of state. It is still water and can freeze again: physical.",
+       "zh": "熔化是状态变化。还是水，能再冻起来：物理变化。"
+      },
+      "dissolving sugar in tea": {
+       "en": "The sugar is still sugar, just spread out. Boil the tea away and the sugar is left: physical.",
+       "zh": "糖还是糖，只是分散了。把茶煮干，糖会留下：物理变化。"
+      }
+     }
+    },
+    {
+     "q": "An enzyme is...",
+     "qzh": "酶是……",
+     "options": [
+      "a biological catalyst that speeds up reactions",
+      "a nutrient that gives energy",
+      "a type of fibre"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a biological catalyst that speeds up reactions": "加快反应的生物催化剂",
+      "a nutrient that gives energy": "提供能量的营养素",
+      "a type of fibre": "一种纤维"
+     },
+     "why": {
+      "en": "Enzymes are biological catalysts: they speed up chemical reactions in the body and are not used up.",
+      "zh": "酶是生物催化剂：加快体内的化学反应，本身不被消耗。"
+     },
+     "wrong": {
+      "a nutrient that gives energy": {
+       "en": "That describes carbohydrate.",
+       "zh": "那是碳水化合物。"
+      },
+      "a type of fibre": {
+       "en": "Fibre cannot be digested. Enzymes DO the digesting.",
+       "zh": "纤维不能被消化。是酶在做消化。"
+      }
+     }
+    },
+    {
+     "q": "Conservation of mass means...",
+     "qzh": "质量守恒是指……",
+     "options": [
+      "the total mass before and after a reaction is the same",
+      "mass always goes up in a reaction",
+      "gases have no mass"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the total mass before and after a reaction is the same": "反应前后的总质量相同",
+      "mass always goes up in a reaction": "反应中质量总是增加",
+      "gases have no mass": "气体没有质量"
+     },
+     "why": {
+      "en": "Atoms are rearranged, not made or destroyed, so total mass stays the same.",
+      "zh": "原子重新排列，不产生也不消失，所以总质量不变。"
+     },
+     "wrong": {
+      "mass always goes up in a reaction": {
+       "en": "It only SEEMS to go up when a gas from the air joins in. The total is still the same.",
+       "zh": "只有空气中的气体参与时才看起来增加了，总量还是一样。"
+      },
+      "gases have no mass": {
+       "en": "Gases are made of atoms, so they do have mass.",
+       "zh": "气体由原子组成，所以有质量。"
+      }
+     }
+    },
+    {
+     "q": "Is N₂ + H₂ → 2NH₃ balanced?",
+     "qzh": "N₂ + H₂ → 2NH₃ 配平了吗？",
+     "options": [
+      "no: hydrogen is 2 on the left, 6 on the right",
+      "yes",
+      "no: nitrogen is 1 on the left"
+     ],
+     "answer": 0,
+     "ozh": {
+      "no: hydrogen is 2 on the left, 6 on the right": "没有：氢左边 2 个，右边 6 个",
+      "yes": "是",
+      "no: nitrogen is 1 on the left": "没有：氮左边 1 个"
+     },
+     "why": {
+      "en": "N: 2 and 2, fine. H: left 2, right 2 × 3 = 6. Not balanced. (It needs 3H₂.)",
+      "zh": "N：2 和 2，没问题。H：左边 2，右边 2 × 3 = 6。没配平。（需要 3H₂。）"
+     },
+     "wrong": {
+      "yes": {
+       "en": "Count hydrogen: 2 on the left, 6 on the right.",
+       "zh": "数氢：左边 2 个，右边 6 个。"
+      },
+      "no: nitrogen is 1 on the left": {
+       "en": "N₂ has 2 nitrogen atoms, and 2NH₃ also has 2. Nitrogen is fine.",
+       "zh": "N₂ 有 2 个氮原子，2NH₃ 也有 2 个。氮没问题。"
+      }
+     }
+    },
+    {
+     "q": "Where are protons and neutrons found?",
+     "qzh": "质子和中子在哪里？",
+     "options": [
+      "in the nucleus",
+      "in the electron shells",
+      "outside the atom"
+     ],
+     "answer": 0,
+     "ozh": {
+      "in the nucleus": "在原子核里",
+      "in the electron shells": "在电子层里",
+      "outside the atom": "在原子外面"
+     },
+     "why": {
+      "en": "Protons and neutrons are packed together in the nucleus at the centre.",
+      "zh": "质子和中子紧密地聚在中心的原子核里。"
+     },
+     "wrong": {
+      "in the electron shells": {
+       "en": "Only electrons are in the shells.",
+       "zh": "只有电子在电子层里。"
+      },
+      "outside the atom": {
+       "en": "They are part of the atom, right in the middle.",
+       "zh": "它们是原子的一部分，就在正中间。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo-20270227",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🌍",
+   "title": {
+    "en": "Geography: geography review · Homework quiz",
+    "zh": "地理：地理复习 · 作业小测"
+   },
+   "subtitle": {
+    "en": "6 questions",
+    "zh": "6 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on geography: geography review.",
+    "zh": "我现在能回答关于地理：地理复习的问题。"
+   },
+   "questions": [
+    {
+     "q": "What does discharge mean?",
+     "qzh": "流量是什么意思？",
+     "options": [
+      "the width of the river",
+      "the speed of the fastest fish",
+      "the amount of water flowing past a point each second"
+     ],
+     "answer": 2,
+     "ozh": {
+      "the amount of water flowing past a point each second": "每秒流过某点的水量",
+      "the speed of the fastest fish": "最快的鱼的速度",
+      "the width of the river": "河的宽度"
+     },
+     "why": {
+      "en": "Discharge is the volume of water passing a point each second. It increases downstream as tributaries add water.",
+      "zh": "流量是每秒流过某一点的水的体积。越往下游支流越多，流量越大。"
+     },
+     "wrong": {
+      "the speed of the fastest fish": {
+       "en": "That is nothing to do with rivers in geography.",
+       "zh": "这和地理里的河流无关。"
+      },
+      "the width of the river": {
+       "en": "Width is only one part. Discharge is the amount of water.",
+       "zh": "宽度只是一部分。流量是水量。"
+      }
+     }
+    },
+    {
+     "q": "Rocks carried by the river scrape against the river bed like sandpaper. Which process is this?",
+     "qzh": "河水带着的石头像砂纸一样刮擦河床。这是哪种过程？",
+     "options": [
+      "attrition",
+      "abrasion",
+      "solution"
+     ],
+     "answer": 1,
+     "ozh": {
+      "abrasion": "刮擦",
+      "attrition": "碰撞磨圆",
+      "solution": "溶蚀"
+     },
+     "why": {
+      "en": "Abrasion: the load rubs against the bed and banks and wears them away.",
+      "zh": "刮擦：负载摩擦河床和河岸，把它们磨掉。"
+     },
+     "wrong": {
+      "attrition": {
+       "en": "Attrition is rocks hitting each other, not the bed.",
+       "zh": "碰撞是石头互撞，不是擦河床。"
+      },
+      "solution": {
+       "en": "Solution is dissolving rock.",
+       "zh": "溶蚀是溶解岩石。"
+      }
+     }
+    },
+    {
+     "q": "What is a supply chain?",
+     "qzh": "什么是供应链？",
+     "options": [
+      "a chain used to lock a factory",
+      "a list of shops in one city",
+      "all the steps and places from raw materials to the customer"
+     ],
+     "answer": 2,
+     "ozh": {
+      "all the steps and places from raw materials to the customer": "从原材料到顾客的所有步骤和地点",
+      "a chain used to lock a factory": "锁工厂的链子",
+      "a list of shops in one city": "一个城市的商店名单"
+     },
+     "why": {
+      "en": "A supply chain links raw materials, factories, transport and shops until the product reaches the customer.",
+      "zh": "供应链把原材料、工厂、运输和商店连起来，直到产品到达顾客手中。"
+     },
+     "wrong": {
+      "a chain used to lock a factory": {
+       "en": "It is not a real chain. It is a series of steps.",
+       "zh": "不是真的链子，是一系列步骤。"
+      },
+      "a list of shops in one city": {
+       "en": "Shops are only the last step.",
+       "zh": "商店只是最后一步。"
+      }
+     }
+    },
+    {
+     "q": "How does an oxbow lake finally form?",
+     "qzh": "牛轭湖最后是怎样形成的？",
+     "options": [
+      "a waterfall collapses",
+      "a flood cuts through the neck and deposition seals off the old loop",
+      "the river freezes in winter"
+     ],
+     "answer": 1,
+     "ozh": {
+      "a flood cuts through the neck and deposition seals off the old loop": "洪水冲断曲流颈，沉积封住旧弯道",
+      "a waterfall collapses": "瀑布崩塌",
+      "the river freezes in winter": "河流冬天结冰"
+     },
+     "why": {
+      "en": "The neck of the meander is cut through in a flood. The river takes the short, straight path and deposition blocks off the old bend.",
+      "zh": "洪水冲断曲流颈。河流走又短又直的新路，沉积把旧弯道堵上。"
+     },
+     "wrong": {
+      "a waterfall collapses": {
+       "en": "Waterfalls are in the upper course and form gorges, not lakes.",
+       "zh": "瀑布在上游，形成峡谷，不是湖。"
+      },
+      "the river freezes in winter": {
+       "en": "Freezing does not make oxbow lakes.",
+       "zh": "结冰不会形成牛轭湖。"
+      }
+     }
+    },
+    {
+     "q": "What is the watershed?",
+     "qzh": "什么是分水岭？",
+     "options": [
+      "a lake at the end of a river",
+      "the high edge of a drainage basin",
+      "the place where a river starts"
+     ],
+     "answer": 1,
+     "ozh": {
+      "the high edge of a drainage basin": "流域的高地边缘",
+      "the place where a river starts": "河流开始的地方",
+      "a lake at the end of a river": "河流末端的湖"
+     },
+     "why": {
+      "en": "The watershed is the high ground that separates one drainage basin from another. Rain on each side flows to a different river.",
+      "zh": "分水岭是把一个流域和另一个流域分开的高地。两边的雨流向不同的河。"
+     },
+     "wrong": {
+      "the place where a river starts": {
+       "en": "That is the source. The watershed is the edge of the whole basin.",
+       "zh": "那是源头。分水岭是整个流域的边缘。"
+      },
+      "a lake at the end of a river": {
+       "en": "A river ends at its mouth.",
+       "zh": "河流在河口结束。"
+      }
+     }
+    },
+    {
+     "q": "The force of the water hits the bank and pushes air into cracks. Which erosion process is this?",
+     "qzh": "水的力量撞击河岸，把空气压进裂缝。这是哪种侵蚀过程？",
+     "options": [
+      "hydraulic action",
+      "saltation",
+      "attrition"
+     ],
+     "answer": 0,
+     "ozh": {
+      "hydraulic action": "水力作用",
+      "attrition": "碰撞磨圆",
+      "saltation": "跃移"
+     },
+     "why": {
+      "en": "Hydraulic action is the power of the water itself. Air squeezed into cracks makes them bigger.",
+      "zh": "水力作用就是水本身的力量。被压进裂缝的空气让裂缝变大。"
+     },
+     "wrong": {
+      "attrition": {
+       "en": "Attrition is rocks hitting each other.",
+       "zh": "碰撞是石头互相撞击。"
+      },
+      "saltation": {
+       "en": "Saltation is a way of TRANSPORTING, not eroding.",
+       "zh": "跃移是搬运方式，不是侵蚀。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "class-20270228",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: equations and inequalities review, all science and geography",
+    "zh": "课堂小测：方程与不等式复习、全部科学和地理"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on equations and inequalities review, all science and geography.",
+    "zh": "我现在能回答关于方程与不等式复习、全部科学和地理的问题。"
+   },
+   "questions": [
+    {
+     "q": "Sodium chloride (NaCl) is a...",
+     "options": [
+      "element",
+      "compound",
+      "mixture",
+      "molecule"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A compound is two or more DIFFERENT elements chemically joined in a fixed ratio. NaCl has two capital letters (Na, Cl), so two elements, joined 1 : 1.",
+      "zh": "化合物是两种或更多不同的元素按固定比例化学结合。NaCl 有两个大写字母（Na、Cl），是两种元素，按 1 : 1 结合。"
+     },
+     "wrong": {
+      "element": {
+       "en": "An element has only ONE capital letter in its formula. NaCl has two: Na and Cl.",
+       "zh": "单质的化学式只有一个大写字母。NaCl 有两个：Na 和 Cl。"
+      },
+      "mixture": {
+       "en": "A mixture is not joined and has no formula. NaCl has a formula, so the atoms are joined.",
+       "zh": "混合物没有结合，也没有化学式。NaCl 有化学式，所以原子是结合的。"
+      },
+      "molecule": {
+       "en": "A molecule is just two or more atoms joined. It is not one of the three kinds of substance (element, compound, mixture). Always name the kind of substance.",
+       "zh": "分子只是两个或更多原子连在一起，不是三种物质类型（单质、化合物、混合物）之一。要写出物质的类型。"
+      }
+     },
+     "qzh": "氯化钠（NaCl）是一种……",
+     "ozh": {
+      "element": "单质（元素）",
+      "compound": "化合物",
+      "mixture": "混合物",
+      "molecule": "分子"
+     },
+     "example": {
+      "en": "Metal first, then the non-metal ending in -ide: sodium + chlorine → sodium chloride. Iron + sulfur → iron sulfide.",
+      "zh": "金属在前，非金属改成 -ide：钠 + 氯 → 氯化钠。铁 + 硫 → 硫化铁。"
+     },
+     "img": "lyra/a5-ide.svg"
+    },
+    {
+     "q": "Light rays are drawn as...",
+     "options": [
+      "straight lines with arrows",
+      "wavy lines",
+      "circles",
+      "dotted curves"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Light travels in straight lines. The arrow shows the direction.",
+      "zh": "光沿直线传播，箭头表示方向。"
+     },
+     "wrong": {
+      "wavy lines": {
+       "en": "Light is a wave, but a ray shows the PATH it travels, which is straight.",
+       "zh": "光是波，但光线表示的是它走的路线，是直的。"
+      },
+      "circles": {
+       "en": "Circles do not show a direction of travel.",
+       "zh": "圆圈不能表示传播方向。"
+      },
+      "dotted curves": {
+       "en": "Light does not curve in air. Dotted lines are only used for the normal or for virtual rays behind a mirror.",
+       "zh": "光在空气中不会弯。虚线只用来画法线或镜子后面的虚像光线。"
+      }
+     },
+     "qzh": "光线画成……",
+     "ozh": {
+      "straight lines with arrows": "带箭头的直线",
+      "wavy lines": "波浪线",
+      "circles": "圆圈",
+      "dotted curves": "虚线曲线"
+     },
+     "example": {
+      "en": "A light ray is drawn as a straight line with an arrow showing which way the light travels.",
+      "zh": "光线画成带箭头的直线，箭头表示光传播的方向。"
+     },
+     "img": "lyra/b4-lightray.svg"
+    },
+    {
+     "q": "Which is a PHYSICAL change?",
+     "options": [
+      "paper burning",
+      "ice melting",
+      "iron rusting",
+      "an egg cooking"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A physical change makes NO new substance and can be reversed. Melted ice is still water and can be frozen again.",
+      "zh": "物理变化不产生新物质，可以逆转。融化的冰还是水，可以再冻起来。"
+     },
+     "wrong": {
+      "paper burning": {
+       "en": "Burning makes new substances (ash, smoke, gases): chemical.",
+       "zh": "燃烧产生新物质（灰、烟、气体）：化学变化。"
+      },
+      "iron rusting": {
+       "en": "Rust (iron oxide) is a new substance made when iron joins with oxygen: chemical.",
+       "zh": "铁锈（氧化铁）是铁和氧结合产生的新物质：化学变化。"
+      },
+      "an egg cooking": {
+       "en": "Cooking changes the egg's proteins for good and cannot be undone: chemical.",
+       "zh": "煮熟会永久改变蛋白质，不能逆转：化学变化。"
+      }
+     },
+     "qzh": "哪个是物理变化？",
+     "ozh": {
+      "paper burning": "纸燃烧",
+      "ice melting": "冰融化",
+      "iron rusting": "铁生锈",
+      "an egg cooking": "煮鸡蛋"
+     },
+     "example": {
+      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
+      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
+     },
+     "img": "lyra/a6-chemical.svg"
+    },
+    {
+     "q": "Which wave vibrates at 90° to the way it travels?",
+     "options": [
+      "longitudinal wave",
+      "transverse wave",
+      "sound wave",
+      "echo"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "\"Transverse\" means across. In a transverse wave the particles vibrate at 90° (up and down) to the direction the wave travels, like a Mexican wave or ripples on water.",
+      "zh": "transverse 是“横向”。横波的粒子振动方向和波的传播方向成 90°（上下），像人浪或水波。"
+     },
+     "wrong": {
+      "longitudinal wave": {
+       "en": "In a longitudinal wave, particles vibrate ALONG (parallel to) the direction of travel, not at 90°.",
+       "zh": "纵波的粒子是沿着（平行于）传播方向振动，不是 90°。"
+      },
+      "sound wave": {
+       "en": "Sound is LONGITUDINAL: its particles move back and forth along the direction of travel.",
+       "zh": "声波是纵波：粒子沿传播方向前后振动。"
+      },
+      "echo": {
+       "en": "An echo is a reflected sound, so it is also longitudinal.",
+       "zh": "回声是反射的声音，所以也是纵波。"
+      }
+     },
+     "qzh": "哪种波的振动方向和传播方向成 90°？",
+     "ozh": {
+      "longitudinal wave": "纵波",
+      "transverse wave": "横波",
+      "sound wave": "声波",
+      "echo": "回声"
+     },
+     "example": {
+      "en": "Shake a rope up and down: the wave goes along but the rope moves up and down (transverse, 90°). Push a slinky: coils move the same way the wave goes (longitudinal, like sound).",
+      "zh": "上下抖绳子：波向前走，绳子上下动（横波，90°）。推弹簧：线圈和波同方向动（纵波，像声音）。"
+     },
+     "img": "lyra/b1-transverse.svg"
+    },
+    {
+     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
+     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
+     "options": [
+      "vitamin C",
+      "protein",
+      "fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "vitamin C": "维生素 C",
+      "protein": "蛋白质",
+      "fat": "脂肪"
+     },
+     "why": {
+      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
+      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
+       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
+      },
+      "fat": {
+       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
+       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
+      }
+     }
+    },
+    {
+     "q": "Sound with a frequency HIGHER than 20,000 Hz is called...",
+     "options": [
+      "infrasound",
+      "ultrasound",
+      "an echo",
+      "sonar"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Ultra = beyond. Ultrasound is above human hearing. Infrasound is below 20 Hz.",
+      "zh": "ultra = 超过。超声波高于人类听力范围，次声波低于 20 赫兹。"
+     },
+     "wrong": {
+      "infrasound": {
+       "en": "Infra = below. Infrasound is BELOW 20 Hz (elephants use it).",
+       "zh": "infra = 在下面。次声波是低于 20 Hz 的（大象会用）。"
+      },
+      "an echo": {
+       "en": "An echo is a sound that bounces back off a surface. It can be any frequency.",
+       "zh": "回声是碰到表面反弹回来的声音，可以是任何频率。"
+      },
+      "sonar": {
+       "en": "Sonar is a USE of sound waves (often ultrasound) to find objects, not the name of the frequency range.",
+       "zh": "声呐是利用声波（常是超声波）找东西的技术，不是频率范围的名字。"
+      }
+     },
+     "qzh": "频率高于 20,000 Hz 的声音叫……",
+     "ozh": {
+      "infrasound": "次声波",
+      "ultrasound": "超声波",
+      "an echo": "回声",
+      "sonar": "声呐"
+     },
+     "example": {
+      "en": "Humans hear from 20 Hz to 20 000 Hz. A dog whistle is higher than 20 000 Hz, so dogs hear it and we do not.",
+      "zh": "人能听到 20 Hz 到 20 000 Hz。狗哨高于 20 000 Hz，狗能听到，我们听不到。"
+     },
+     "img": "lyra/b2-audible.svg"
+    },
+    {
+     "q": "zinc + sulfur → ?",
+     "options": [
+      "zinc sulfate",
+      "zinc sulfide",
+      "sulfur zinc",
+      "zincur"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Metal first, then sulfur → sulfide. No oxygen, so not \"-ate\".",
+      "zh": "先写金属，sulfur 变 sulfide。没有氧，所以不是 \"-ate\"。"
+     },
+     "wrong": {
+      "zinc sulfate": {
+       "en": "-ate means oxygen is ALSO in it (sulfate = sulfur + oxygen). Only zinc and sulfur reacted, so -ide.",
+       "zh": "-ate 表示里面还有氧（sulfate = 硫 + 氧）。只有锌和硫反应，所以用 -ide。"
+      },
+      "sulfur zinc": {
+       "en": "The metal comes FIRST, and the non-metal ending changes to -ide.",
+       "zh": "金属在前，非金属的词尾改成 -ide。"
+      },
+      "zincur": {
+       "en": "Chemical names are never squashed together like this. Metal name, then non-metal with -ide.",
+       "zh": "化学名称不会这样拼在一起。金属名称，再加非金属 -ide。"
+      }
+     },
+     "qzh": "锌 + 硫 → ?（选正确的英文名称）",
+     "ozh": {
+      "zinc sulfate": "",
+      "zinc sulfide": "",
+      "sulfur zinc": "",
+      "zincur": ""
+     },
+     "example": {
+      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
+      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
+     },
+     "img": "lyra/a5-equations.svg"
+    },
+    {
+     "q": "A dog whistle at 30,000 Hz is...",
+     "options": [
+      "infrasound",
+      "ultrasound",
+      "audible to humans",
+      "an echo"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Humans hear about 20 Hz to 20,000 Hz. 30,000 Hz is ABOVE that, and sound above our hearing is ultrasound (ultra = beyond).",
+      "zh": "人能听到约 20 Hz 到 20,000 Hz。30,000 Hz 高于这个范围，高于人类听力的是超声波（ultra = 超过）。"
+     },
+     "wrong": {
+      "infrasound": {
+       "en": "Infrasound is BELOW 20 Hz. 30,000 Hz is very high.",
+       "zh": "次声波低于 20 Hz。30,000 Hz 非常高。"
+      },
+      "audible to humans": {
+       "en": "Humans hear only up to about 20,000 Hz. That is why dogs hear the whistle and we don't.",
+       "zh": "人只能听到约 20,000 Hz。所以狗听得到哨子，我们听不到。"
+      },
+      "an echo": {
+       "en": "An echo is a reflected sound, at any frequency. The question is about how high it is.",
+       "zh": "回声是反射的声音，什么频率都可能。题目问的是有多高。"
+      }
+     },
+     "qzh": "30,000 Hz 的狗哨是……",
+     "ozh": {
+      "infrasound": "次声波",
+      "ultrasound": "超声波",
+      "audible to humans": "人能听到的",
+      "an echo": "回声"
+     },
+     "example": {
+      "en": "Frequency = waves per second. 5 waves pass you in 1 second = 5 Hz.",
+      "zh": "频率 = 每秒经过的波数。1 秒有 5 个波经过 = 5 Hz。"
+     },
+     "img": "lyra/b1-frequency.svg"
+    },
+    {
+     "q": "How many atoms are in 3 molecules of CO₂?",
+     "options": [
+      "9",
+      "6",
+      "5",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "One CO₂ has 1 carbon + 2 oxygens = 3 atoms. Three molecules: 3 × 3 = 9 atoms.",
+      "zh": "一个 CO₂ 有 1 个碳 + 2 个氧 = 3 个原子。三个分子：3 × 3 = 9 个原子。"
+     },
+     "wrong": {
+      "6": {
+       "en": "6 is only the OXYGEN atoms (3 × 2). Add the 3 carbons too.",
+       "zh": "6 只是氧原子（3 × 2），还要加上 3 个碳。"
+      },
+      "5": {
+       "en": "5 is 3 + 2, adding instead of multiplying. Each of the 3 molecules has 3 atoms.",
+       "zh": "5 是 3 + 2，加了而没有乘。3 个分子每个有 3 个原子。"
+      },
+      "3": {
+       "en": "3 is the atoms in ONE molecule, or the number of molecules. There are 3 molecules of 3 atoms.",
+       "zh": "3 是一个分子的原子数，或者是分子数。这里是 3 个分子，每个 3 个原子。"
+      }
+     },
+     "qzh": "3 个 CO₂ 分子里有几个原子？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "Ratio of carbon : oxygen in CO₂?",
+     "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "3 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Read the formula: CO₂ = 1 carbon (no number means 1) and 2 oxygens. Write the ratio in the same order as the question: carbon : oxygen = 1 : 2.",
+      "zh": "看化学式：CO₂ = 1 个碳（没写数字就是 1）和 2 个氧。按题目的顺序写比：碳 : 氧 = 1 : 2。"
+     },
+     "wrong": {
+      "2 : 1": {
+       "en": "This is oxygen : carbon, the wrong order. The question asks carbon first.",
+       "zh": "这是氧 : 碳，顺序反了。题目要碳在前。"
+      },
+      "1 : 1": {
+       "en": "That would be CO (carbon monoxide). The small 2 means two oxygens.",
+       "zh": "那是 CO（一氧化碳）。小的 2 表示两个氧。"
+      },
+      "3 : 1": {
+       "en": "There are 3 atoms in TOTAL, but the ratio compares carbon (1) with oxygen (2).",
+       "zh": "总共有 3 个原子，但比是碳（1）比氧（2）。"
+      }
+     },
+     "qzh": "CO₂ 里碳 : 氧的比是多少？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "Is N₂ + H₂ → 2NH₃ balanced?",
+     "qzh": "N₂ + H₂ → 2NH₃ 配平了吗？",
+     "options": [
+      "no: hydrogen is 2 on the left, 6 on the right",
+      "yes",
+      "no: nitrogen is 1 on the left"
+     ],
+     "answer": 0,
+     "ozh": {
+      "no: hydrogen is 2 on the left, 6 on the right": "没有：氢左边 2 个，右边 6 个",
+      "yes": "是",
+      "no: nitrogen is 1 on the left": "没有：氮左边 1 个"
+     },
+     "why": {
+      "en": "N: 2 and 2, fine. H: left 2, right 2 × 3 = 6. Not balanced. (It needs 3H₂.)",
+      "zh": "N：2 和 2，没问题。H：左边 2，右边 2 × 3 = 6。没配平。（需要 3H₂。）"
+     },
+     "wrong": {
+      "yes": {
+       "en": "Count hydrogen: 2 on the left, 6 on the right.",
+       "zh": "数氢：左边 2 个，右边 6 个。"
+      },
+      "no: nitrogen is 1 on the left": {
+       "en": "N₂ has 2 nitrogen atoms, and 2NH₃ also has 2. Nitrogen is fine.",
+       "zh": "N₂ 有 2 个氮原子，2NH₃ 也有 2 个。氮没问题。"
+      }
+     }
+    },
+    {
+     "q": "Why can sound NOT travel through space?",
+     "options": [
+      "Space is too cold.",
+      "Space is a vacuum with no particles.",
+      "Sound is too slow.",
+      "Space is too dark."
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Sound needs a medium (particles) to vibrate. A vacuum has no particles.",
+      "zh": "声音需要介质（粒子）来振动。真空里没有粒子。"
+     },
+     "wrong": {
+      "Space is too cold.": {
+       "en": "Temperature is not the reason. Sound needs particles to pass the vibration on, and a vacuum has none.",
+       "zh": "原因不是温度。声音要靠粒子传递振动，真空里没有粒子。"
+      },
+      "Sound is too slow.": {
+       "en": "Speed does not matter. With no particles, sound cannot travel at ANY speed.",
+       "zh": "速度不是问题。没有粒子，声音根本没法传播。"
+      },
+      "Space is too dark.": {
+       "en": "Darkness is about light, not sound. Light CAN cross space; sound cannot.",
+       "zh": "黑暗跟光有关，跟声音无关。光能穿过太空，声音不能。"
+      }
+     },
+     "qzh": "为什么声音不能在太空中传播？",
+     "ozh": {
+      "Space is too cold.": "太空太冷了。",
+      "Space is a vacuum with no particles.": "太空是真空，没有粒子。",
+      "Sound is too slow.": "声音太慢了。",
+      "Space is too dark.": "太空太黑了。"
+     },
+     "example": {
+      "en": "Sound needs particles to pass the vibration along, so it cannot cross empty space. Light from the Sun reaches us through space, but we never hear the Sun.",
+      "zh": "声音要靠粒子传递振动，不能穿过真空。阳光能穿过太空到达地球，但我们听不到太阳。"
+     },
+     "img": "lyra/b8-emwave.svg"
+    },
+    {
+     "q": "Where would you find the smallest, roundest stones?",
+     "qzh": "在哪里能找到最小最圆的石头？",
+     "options": [
+      "at the source",
+      "lower course",
+      "upper course"
+     ],
+     "answer": 1,
+     "ozh": {
+      "lower course": "下游",
+      "upper course": "上游",
+      "at the source": "源头"
+     },
+     "why": {
+      "en": "Stones knock into each other all the way down the river (attrition), so by the lower course they are small and round.",
+      "zh": "石头一路往下互相碰撞（磨蚀），所以到下游时变得又小又圆。"
+     },
+     "wrong": {
+      "upper course": {
+       "en": "Upper course stones are big and sharp: they have not travelled far.",
+       "zh": "上游的石头大而尖：还没走多远。"
+      },
+      "at the source": {
+       "en": "At the source the rocks have hardly moved.",
+       "zh": "在源头，岩石几乎没动过。"
+      }
+     }
+    },
+    {
+     "q": "Put in order: A overhang collapses, B soft rock is eroded, C waterfall retreats.",
+     "qzh": "排序：A 悬岩崩塌，B 软岩被侵蚀，C 瀑布后退。",
+     "options": [
+      "B, A, C",
+      "A, B, C",
+      "C, A, B"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "First the soft rock erodes (B), then the unsupported overhang collapses (A), so the waterfall moves back (C).",
+      "zh": "先软岩被侵蚀（B），然后失去支撑的悬岩崩塌（A），所以瀑布后退（C）。"
+     },
+     "wrong": {
+      "A, B, C": {
+       "en": "The overhang cannot collapse before the soft rock under it is eroded.",
+       "zh": "下面的软岩没被侵蚀前，悬岩不会崩塌。"
+      },
+      "C, A, B": {
+       "en": "Retreat is the RESULT, so it comes last.",
+       "zh": "后退是结果，所以在最后。"
+      }
+     }
+    },
+    {
+     "q": "A TNC moves its factory to a cheaper country. What is the impact on the first town?",
+     "qzh": "一家跨国公司把工厂搬到更便宜的国家。对原来的镇有什么影响？",
+     "options": [
+      "the river gets cleaner because of new pipes",
+      "workers lose their jobs",
+      "more jobs are created"
+     ],
+     "answer": 1,
+     "ozh": {
+      "workers lose their jobs": "工人失业",
+      "more jobs are created": "创造更多工作",
+      "the river gets cleaner because of new pipes": "因为新管道河流变干净"
+     },
+     "why": {
+      "en": "When a factory leaves, the people working there lose their jobs, and local shops lose customers too.",
+      "zh": "工厂搬走后，在那里工作的人失业，当地商店也失去顾客。"
+     },
+     "wrong": {
+      "more jobs are created": {
+       "en": "Jobs are created in the NEW country, not the first town.",
+       "zh": "新工作在新国家，不是原来的镇。"
+      },
+      "the river gets cleaner because of new pipes": {
+       "en": "Moving away does not build new pipes.",
+       "zh": "搬走不会修新管道。"
+      }
+     }
+    },
+    {
+     "q": "A company's own annual report is best for finding...",
+     "qzh": "公司自己的年报最适合查找……",
+     "options": [
+      "what its competitors think",
+      "where its products are made and how many factories it has",
+      "independent checks on its workers' pay"
+     ],
+     "answer": 1,
+     "ozh": {
+      "where its products are made and how many factories it has": "产品在哪里生产，有多少工厂",
+      "independent checks on its workers' pay": "对工人工资的独立核实",
+      "what its competitors think": "竞争对手怎么想"
+     },
+     "why": {
+      "en": "The company knows its own factories and countries, so its report is good for locations and numbers.",
+      "zh": "公司了解自己的工厂和国家，所以年报适合查地点和数字。"
+     },
+     "wrong": {
+      "independent checks on its workers' pay": {
+       "en": "That needs an INDEPENDENT report.",
+       "zh": "那需要独立报告。"
+      },
+      "what its competitors think": {
+       "en": "Its own report shows its own view, not competitors'.",
+       "zh": "它自己的报告只显示自己的观点。"
+      }
+     }
+    },
+    {
+     "q": "How does an oxbow lake finally form?",
+     "qzh": "牛轭湖最后是怎样形成的？",
+     "options": [
+      "a waterfall collapses",
+      "a flood cuts through the neck and deposition seals off the old loop",
+      "the river freezes in winter"
+     ],
+     "answer": 1,
+     "ozh": {
+      "a flood cuts through the neck and deposition seals off the old loop": "洪水冲断曲流颈，沉积封住旧弯道",
+      "a waterfall collapses": "瀑布崩塌",
+      "the river freezes in winter": "河流冬天结冰"
+     },
+     "why": {
+      "en": "The neck of the meander is cut through in a flood. The river takes the short, straight path and deposition blocks off the old bend.",
+      "zh": "洪水冲断曲流颈。河流走又短又直的新路，沉积把旧弯道堵上。"
+     },
+     "wrong": {
+      "a waterfall collapses": {
+       "en": "Waterfalls are in the upper course and form gorges, not lakes.",
+       "zh": "瀑布在上游，形成峡谷，不是湖。"
+      },
+      "the river freezes in winter": {
+       "en": "Freezing does not make oxbow lakes.",
+       "zh": "结冰不会形成牛轭湖。"
+      }
+     }
+    },
+    {
+     "q": "Solve 4x + 9 = 1",
+     "qzh": "解方程 4x + 9 = 1",
+     "options": [
+      "x = 2.5",
+      "x = −8",
+      "x = −2",
+      "x = −8.75"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "4x + 9 = 1 → 4x = −8 → x = −8 ÷ 4 = −2.",
+      "zh": "4x + 9 = 1 → 4x = −8 → x = −8 ÷ 4 = −2。"
+     },
+     "wrong": {
+      "x = 2.5": {
+       "en": "Undo + 9 by SUBTRACTING 9 from both sides.",
+       "zh": "用两边减 9 来消掉 + 9。"
+      },
+      "x = −8": {
+       "en": "Then divide by 4: 4x means 4 × x.",
+       "zh": "然后除以 4：4x 表示 4 × x。"
+      },
+      "x = −8.75": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "List the integers x such that −3 ≤ x < 2.",
+     "qzh": "列出满足 −3 ≤ x < 2 的整数 x。",
+     "options": [
+      "−3, −2, −1, 0, 1, 2",
+      "−2, −1, 0, 1",
+      "−3, −2, −1, 1",
+      "−3, −2, −1, 0, 1"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "≤ next to −3: include it. < next to 2: do not include it. So: −3, −2, −1, 0, 1.",
+      "zh": "−3 旁边是 ≤：包括。2 旁边是 <：不包括。所以：−3, −2, −1, 0, 1。"
+     },
+     "wrong": {
+      "−3, −2, −1, 0, 1, 2": {
+       "en": "Check the signs: < does NOT include the end number.",
+       "zh": "注意符号：< 不包括端点。"
+      },
+      "−2, −1, 0, 1": {
+       "en": "≤ DOES include the end number.",
+       "zh": "≤ 包括端点。"
+      },
+      "−3, −2, −1, 1": {
+       "en": "Zero is an integer too, and check both ends.",
+       "zh": "0 也是整数，两端都要检查。"
+      }
+     }
+    },
+    {
+     "q": "Solve 6x + 1 = 4",
+     "qzh": "解方程 6x + 1 = 4",
+     "options": [
+      "x = 5/6",
+      "x = 0.5",
+      "x = 3",
+      "x = −1/3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "6x + 1 = 4 → 6x = 3 → x = 3 ÷ 6 = 0.5.",
+      "zh": "6x + 1 = 4 → 6x = 3 → x = 3 ÷ 6 = 0.5。"
+     },
+     "wrong": {
+      "x = 5/6": {
+       "en": "Undo + 1 by SUBTRACTING 1 from both sides.",
+       "zh": "用两边减 1 来消掉 + 1。"
+      },
+      "x = 3": {
+       "en": "Then divide by 6: 6x means 6 × x.",
+       "zh": "然后除以 6：6x 表示 6 × x。"
+      },
+      "x = −1/3": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x + 2 ≤ 12",
+     "qzh": "解不等式 5x + 2 ≤ 12",
+     "options": [
+      "x ≤ 2.8",
+      "x ≤ 10",
+      "x = 2",
+      "x ≤ 2"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Solve like an equation: 5x ≤ 10, so x ≤ 2.",
+      "zh": "像方程一样解：5x ≤ 10，所以 x ≤ 2。"
+     },
+     "wrong": {
+      "x ≤ 2.8": {
+       "en": "Subtract 2 from both sides, do not add.",
+       "zh": "两边减 2，不是加。"
+      },
+      "x ≤ 10": {
+       "en": "Then divide both sides by 5.",
+       "zh": "然后两边除以 5。"
+      },
+      "x = 2": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     }
+    },
+    {
+     "q": "How do you show x < −4 on a number line?",
+     "qzh": "怎样在数轴上表示 x < −4？",
+     "options": [
+      "a filled (solid) circle at −4 with an arrow to the left",
+      "an open (empty) circle at −4 with an arrow to the right",
+      "an open (empty) circle at −4 with an arrow to the left",
+      "a filled (solid) circle at −4 with an arrow to the right"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "< or >: 空心圆. <: arrow to the left.",
+      "zh": "< 或 >：空心圆。<：箭头向左。"
+     },
+     "wrong": {
+      "a filled (solid) circle at −4 with an arrow to the left": {
+       "en": "Open circle means the number is NOT included (< or >).",
+       "zh": "空心圆表示不包括这个数（< 或 >）。"
+      },
+      "an open (empty) circle at −4 with an arrow to the right": {
+       "en": "x < −4 means numbers smaller, so go left.",
+       "zh": "x < −4 表示比它小的数，所以往左。"
+      },
+      "a filled (solid) circle at −4 with an arrow to the right": {
+       "en": "Both the circle and the direction are wrong.",
+       "zh": "圆和方向都错了。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x + 1 > 2x + 13",
+     "qzh": "解不等式 5x + 1 > 2x + 13",
+     "options": [
+      "x > 12/7",
+      "x > 14/3",
+      "x > 4",
+      "x = 4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3x + 1 > 13 → 3x > 12 → x > 4.",
+      "zh": "3x + 1 > 13 → 3x > 12 → x > 4。"
+     },
+     "wrong": {
+      "x > 12/7": {
+       "en": "Subtract 2x: 5x − 2x = 3x.",
+       "zh": "减 2x：5x − 2x = 3x。"
+      },
+      "x > 14/3": {
+       "en": "Subtract 1, do not add.",
+       "zh": "减 1，不是加。"
+      },
+      "x = 4": {
+       "en": "Keep the inequality sign.",
+       "zh": "保留不等号。"
+      }
+     }
+    },
+    {
+     "q": "Solve 3x + 5 = 20",
+     "qzh": "解方程 3x + 5 = 20",
+     "options": [
+      "x = 25/3",
+      "x = 15",
+      "x = 5",
+      "x = 5/3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5.",
+      "zh": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5。"
+     },
+     "wrong": {
+      "x = 25/3": {
+       "en": "Undo + 5 by SUBTRACTING 5 from both sides.",
+       "zh": "用两边减 5 来消掉 + 5。"
+      },
+      "x = 15": {
+       "en": "Then divide by 3: 3x means 3 × x.",
+       "zh": "然后除以 3：3x 表示 3 × x。"
+      },
+      "x = 5/3": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "A rectangle has sides (x + 3) cm and (x + 5) cm. Its perimeter is 40 cm. Find x.",
+     "qzh": "长方形的边长是 (x + 3) cm 和 (x + 5) cm，周长 40 cm。求 x。",
+     "options": [
+      "x = 16",
+      "x = 10",
+      "x = 12",
+      "x = 6"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Perimeter: 2(x + 3) + 2(x + 5) = 4x + 16 = 40. 4x = 24. x = 6.",
+      "zh": "周长：2(x + 3) + 2(x + 5) = 4x + 16 = 40。4x = 24。x = 6。"
+     },
+     "wrong": {
+      "x = 16": {
+       "en": "The perimeter has FOUR sides: 2 of each.",
+       "zh": "周长有四条边：每种两条。"
+      },
+      "x = 10": {
+       "en": "Take away the numbers first: 2 × 3 + 2 × 5 = 16.",
+       "zh": "先减去数字：2 × 3 + 2 × 5 = 16。"
+      },
+      "x = 12": {
+       "en": "There are four x's, not two.",
+       "zh": "有四个 x，不是两个。"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
