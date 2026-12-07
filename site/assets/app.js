@@ -270,7 +270,7 @@
         hwIds: hw.map(function (a) { return a.id; }),
         pages: hw.map(function (a) {
           return { title: a.title, items: a.questions.map(function (q) {
-            return { q: q.q, qzh: q.qzh, ozh: q.ozh, context: q.context, options: q.options, answer: q.answer, right: q.options[q.answer], why: q.why, wrong: q.wrong };
+            return { q: q.q, qzh: q.qzh, ozh: q.ozh, context: q.context, clue: q.clue, options: q.options, answer: q.answer, right: q.options[q.answer], why: q.why, wrong: q.wrong };
           }) };
         }) });
     });
@@ -478,6 +478,8 @@
       q.example ? h('div', { class: 'why-ex' }, h('b', null, '💡 ' + L('Example: ', '例子：')), bi(q.example, true)) : null,
       q.img ? picFig(q.img) : null);
   }
+  /* 7 Dec 2026: a clue picture shown WITH the question (e.g. a map to read coordinates from) */
+  function clueFig(src) { var u = '../assets/img/' + src + '?v=' + IMGV; return h('figure', { class: 'slide-img pic-map clue-fig' }, h('div', { class: 'clue-head' }, '🗺️ ' + L('Clue map: use it to answer', '线索地图：用它来答题')), h('a', { href: u, target: '_blank', rel: 'noopener' }, h('img', { src: u, alt: '', loading: 'lazy' })), h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。'))); }
   /* a picture that explains (only ever shown AFTER the answer: card backs and why boxes) */
   function picFig(src) { var u = '../assets/img/' + src + '?v=' + IMGV, big = /\/map-/.test(src); return h('figure', { class: 'slide-img' + (big ? ' pic-map' : ' pic-small') }, h('a', { href: u, target: '_blank', rel: 'noopener' }, h('img', { src: u, alt: '', loading: 'lazy' })), big ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null); }
   function hwWrong(a, st) {
@@ -1163,7 +1165,7 @@
         h('div', { class: 'rv-qhead' }, h('span', { class: 'wn' }, String(i + 1)),
           h('span', { class: 'rv-mark' }, ok ? '✅ ' + L('Right', '对') : unknown ? '❌ ' + L('You got this wrong', '这题你做错了') : pick == null ? '⚪ ' + L('No answer', '没有作答') : '❌ ' + L('Wrong', '错')),
           it.secs ? h('small', { class: 'muted' }, '⏱️ ' + fmtTime(it.secs)) : null, it.label ? h('small', { class: 'muted' }, it.label) : null),
-        q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null,
+        q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null, q.clue ? clueFig(q.clue) : null,
         h('div', { class: 'rv-qtext' }, QT(q)),
         h('ul', { class: 'rv-opts' }, q.options.map(function (o, j) {
           var mine = pick === j, right = j === q.answer, cls = mine && right ? 'mine right' : mine ? 'mine wrong' : right ? 'right' : '';
@@ -1977,7 +1979,7 @@
           timed ? h('span', null, '⭐ ' + st.points + ' ' + T('points')) : h('span', null, '✅ ' + st.correct),
           timed && st.streak > 1 ? h('span', null, '🔥 ' + T('streak') + ' ' + st.streak) : null),
         timed ? bar : h('div', { class: 'progress' }, h('div', { style: 'width:' + (100 * Object.keys(st.ans).length / st.qs.length) + '%' })),
-        q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null,
+        q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null, q.clue ? clueFig(q.clue) : null,
         h('div', { class: 'box q' }, QT(q)),
         h('div', { class: 'answers' }, btns), fb));
       if (st.ans[i] != null) return result(st.ans[i]);
@@ -2509,7 +2511,7 @@
       add(area, h('div', { class: 'card' },
         strip,
         h('div', { class: 'stats' }, h('span', null, (i + 1) + ' / ' + qs.length), clock, count),
-        q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null,
+        q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null, q.clue ? clueFig(q.clue) : null,
         h('div', { class: 'box q' }, QT(q)),
         h('div', { class: 'answers' }, btns),
         h('div', { class: 'row', style: 'justify-content:space-between;margin-top:16px' },
@@ -3052,7 +3054,7 @@
       /\/map-/.test(im.src) ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null,
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '13';
+  var IMGV = '14';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex) {
     if (!ex) return null;
@@ -3887,7 +3889,7 @@
             h('div', { class: 'rv-qhead' }, h('span', { class: 'wn' }, String(i + 1)),
               h('span', { class: 'rv-mark' }, ok ? '✅ ' + L('Right', '对') : pick == null ? '⚪ ' + L('No answer', '没有作答') : '❌ ' + L('Wrong', '错')),
               t.time[i] != null ? h('small', { class: 'muted' }, '⏱️ ' + fmtTime(t.time[i])) : null),
-            q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null,
+            q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null, q.clue ? clueFig(q.clue) : null,
             h('div', { class: 'rv-qtext' }, QT(q)),
             h('ul', { class: 'rv-opts' }, q.options.map(function (o, j) {
               var mine = pick === j, right = j === q.answer, cls = mine && right ? 'mine right' : mine ? 'mine wrong' : right ? 'right' : '';
