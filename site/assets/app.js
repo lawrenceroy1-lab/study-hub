@@ -197,11 +197,11 @@
   var TEACHER_NAME = 'LAWRENCE';
   function loginName() { return S.student.loginName || S.student.name.toUpperCase(); }
   function whoName() { return S.who === 'roy' ? TEACHER_NAME : loginName(); }
-  function record(activity, week, score, total, seconds, missed, wrongItems) {
+  function record(activity, week, score, total, seconds, missed, wrongItems, codes) {
     var log = lsGet(key('results'), []);
     var rid0 = Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
     log.unshift({ id: rid0, time: localTime(), who: whoName(), week: week, activity: activity, score: score, total: total,
-      seconds: Math.round(seconds || 0), wrong: wrongItems || null, missed: wrongItems ? null : (missed || []) });
+      seconds: Math.round(seconds || 0), wrong: wrongItems || null, missed: wrongItems ? null : (missed || []), codes: codes || null });
     lsSet(key('results'), log.slice(0, 300));
     var q = lsGet(QKEY, []), rid = rid0;
     q.push({
@@ -308,8 +308,8 @@
     if (!NAV) return;
     clear(NAV);
     /* Three small groups so the menu is easy to scan: My work, Learn, Extra. */
-    var st = S.student, items = [['g', 'My work', '我的功课'], ['today', '#/', '🏠', 'Today', '今天'], ['homework', '#/homework', '📝', 'Homework', '作业'],
-      ['review', '#/review', '📋', 'Homework Review', '作业讲评'], ['class', '#/class', '👩‍🏫', 'Class with Roy', '和 Roy 上课'],
+    var st = S.student, items = [['g', 'My work', '我的功课'], ['today', '#/', '🏠', 'Today', '今天'], ['results', '#/results', '📊', 'My results', '我的成绩'],
+      ['homework', '#/homework', '📝', 'Homework', '作业'], ['class', '#/class', '👩‍🏫', 'Class with Roy', '和 Roy 上课'],
       ['calendar', '#/calendar', '📅', 'Calendar', '日历']];
     /* School Review papers: the school's own review questions as daily quizzes. */
     if (st.reviewPapers && st.reviewPapers.length) { items.push(['g', 'School Review', '学校复习卷']); st.reviewPapers.forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '📋', x.en, x.zh]); }); }
@@ -318,7 +318,7 @@
     if (st.mainBook) items.push(['book', '#/book', '📖', 'Main Book', '主课本']);
     if (st.schoolHomework) items.push(['school', '#/school', '🏫', 'School homework', '学校作业']);
     if (st.library) items.push(['library', '#/library', '📚', 'Library', '资料库']);
-    items.push(['g', 'Extra', '更多'], ['results', '#/results', '📊', 'My results', '我的成绩']);
+    items.push(['g', 'Extra', '更多']);
     items.push(['practice', '#/practice', '🎯', 'More practice', '更多练习'], ['drawings', '#/drawings', '🎨', 'My drawings', '我的画']);
     items.forEach(function (it) {
       if (it[0] === 'g') { NAV.appendChild(h('div', { class: 'nav-group' }, it[1] + ' · ' + it[2])); return; }
@@ -386,7 +386,8 @@
     if (parts[0] === 'homework') return renderDayList('homework');
     if (parts[0] === 'class') return renderDayList('class');
     if (parts[0] === 'calendar') return renderDayList('all');
-    if (parts[0] === 'review') return parts[3] ? renderTry(parts[1], parts[2], +parts[3]) : renderTryList();
+    if (parts[0] === 'review') return parts[3] ? renderTry(parts[1], parts[2], +parts[3]) : renderResults();   /* Homework Review is now inside My results */
+    if (parts[0] === 'res') return renderRes(parts);
     if (parts[0] === 'results' || parts[0] === 'log') return renderResults();
     if (parts[0] === 'practice') return renderPractice();
     if (parts[0] === 'words') return renderWords();
@@ -1056,53 +1057,153 @@
   }
 
   /* ---------------- My results ---------------- */
-  /* My results (7 Dec 2026): EVERY score in one place, from every device (the score sheet) plus this device:
-     review quizzes, homework, class quizzes, games and school homework, grouped by day, newest first. */
+  /* My results (7 Dec 2026): EVERYTHING she does in one place, from every device (score sheet + this device), by day,
+     newest first: homework (every try), review papers, class quizzes, games, Main Book quick questions and
+     "Did you understand?" checks, school jobs. Each line opens the full answers: her answer, right or wrong, the right answer and why. */
+  function codesOf(r) {
+    var src = r.codes || r.missed || [];
+    var txt = Array.isArray(src) ? src.join(', ') : String(r.missedText || src || '');
+    if (!Array.isArray(src) || !src.length) txt = String(r.missedText || '');
+    var ans = {}, time = {}, aid = '', m, re = /#(\d+):(\d+|-)(ok|x) (\d+)s/g;
+    while ((m = re.exec(txt))) { ans[+m[1] - 1] = m[2] === '-' ? null : +m[2]; time[+m[1] - 1] = +m[4]; }
+    m = /aid:([^,\s]+)/.exec(txt); if (m) aid = m[1];
+    return { ans: ans, time: time, aid: aid, n: Object.keys(ans).length };
+  }
+  function allResultRows() {
+    var rows = [], seen = {};
+    function push(r) {
+      if (/^Homework review /.test(r.activity)) return;
+      var k = r.id ? 'id:' + r.id : r.time + '|' + r.activity + '|' + r.score;
+      if (seen[k]) return; seen[k] = 1; rows.push(r);
+    }
+    lsGet(key('results'), []).forEach(function (r) { if (!/LAWRENCE/i.test(r.who || '')) push({ time: r.time, week: r.week, activity: r.activity, score: r.score, total: r.total, secs: r.seconds || 0, wrong: r.wrong, missed: r.missed, codes: r.codes, id: r.id || '' }); });
+    (REMOTE.all || []).forEach(push);
+    (REMOTE.und || []).forEach(function (u) { push({ time: u.when, week: 'understand', activity: u.act, score: u.ok ? 1 : 0, total: 1, secs: 0, id: '' }); });
+    rows.sort(function (x, y) { return String(x.time) < String(y.time) ? 1 : -1; });
+    return rows;
+  }
   function renderResults() {
     S.nav = 'results'; setNav('results');
     var body = h('div', null, h('p', { class: 'muted' }, '…'));
     show(h('div', { class: 'page-head' }, h('h1', null, E('My results', '我的成绩')),
-      h('p', { class: 'muted' }, E('Every quiz, review, homework and game, from every device, newest first.', '所有小测、复习、作业和游戏的成绩（所有设备），最新的在上面。'))), body);
-    var allP = allDays();
+      h('p', { class: 'muted' }, E('Everything you do: homework, reviews, quizzes, games and the Main Book. Newest on top. Tap a line to see every answer, the right answer and why.',
+        '你做的所有练习：作业、复习、小测、游戏和主课本。最新的在上面。点一行看每道题、正确答案和原因。'))), body);
     function paint(all) {
       var revTitles = {}, weeks = {};
       all.forEach(function (x) { weeks[x.w.week] = x.w; });
-      (S.student.reviewPapers || []).forEach(function (p) { var w = weeks[p.week], a = w && actById(w, p.id); if (a) revTitles[typeof a.title === 'string' ? a.title : (a.title || {}).en] = 1; });
-      var rows = [], seen = {};
-      function push(r) {
-        if (r.week === 'understand' || /^Homework review /.test(r.activity)) return;
-        var k = r.id ? 'id:' + r.id : r.time + '|' + r.activity + '|' + r.score;
-        if (seen[k]) return; seen[k] = 1; rows.push(r);
+      (S.student.reviewPapers || []).forEach(function (p) { var w = weeks[p.week], a = w && actById(w, p.id); if (a) revTitles[enText(a.title)] = 1; });
+      function findAct(week, aid, title) {
+        var w = weeks[week]; if (!w) return null;
+        return (aid && actById(w, aid)) || (w.activities || []).filter(function (x) { return enText(x.title) === title; })[0] || null;
       }
-      lsGet(key('results'), []).forEach(function (r) { if (!/LAWRENCE/i.test(r.who || '')) push({ time: r.time, week: r.week, activity: r.activity, score: r.score, total: r.total, secs: r.secs || 0, wrong: r.wrong, missed: r.missed, id: r.id || '' }); });
-      (REMOTE.all || []).forEach(push);
-      rows.sort(function (a, b) { return String(a.time) < String(b.time) ? 1 : -1; });
+      var raw = allResultRows(), lines = [], grp = {};
+      /* Main Book: one line per chapter per day (quick questions together, "did you understand" together) */
+      raw.forEach(function (r) {
+        var day = String(r.time).slice(0, 10), m;
+        if (r.week === 'book' && (m = /^Main Book (\S+): quick questions$/.exec(r.activity))) {
+          var k = day + '|q|' + m[1];
+          if (!grp[k]) { grp[k] = { time: r.time, kind: 'book', title: L('Main Book ' + m[1] + ': quick questions', '主课本 ' + m[1] + '：快问快答'), score: 0, total: 0, href: '#/res/book/' + m[1] + '/' + day }; lines.push(grp[k]); }
+          grp[k].score += r.score; grp[k].total += 1; return;
+        }
+        if (r.week === 'understand' && (m = /^Understood: (\S+) · (.*)$/.exec(r.activity))) {
+          var k2 = day + '|u|' + m[1];
+          if (!grp[k2]) { grp[k2] = { time: r.time, kind: 'book', title: L('Main Book ' + m[1] + ': did I understand?', '主课本 ' + m[1] + '：听懂了吗？'), score: 0, total: 0, no: [], pages: {} }; lines.push(grp[k2]); }
+          var g2 = grp[k2]; if (g2.pages[m[2]]) return; g2.pages[m[2]] = 1;
+          g2.total += 1; g2.score += r.score; if (!r.score) g2.no.push(m[2]); return;
+        }
+        var title = String(r.activity), kind = revTitles[title] ? 'rev' : /^Homework: /.test(title) ? 'hw' : r.week === 'school' ? 'sch' : /^Words sheet/.test(title) ? 'sch' : 'q';
+        var line = { time: r.time, kind: kind, title: title.replace(/^Homework: /, '').replace(/^School homework done: /, ''), score: r.score, total: r.total, secs: r.secs };
+        var c = codesOf(r);
+        if (kind === 'hw') {
+          var a = findAct(r.week, c.aid, title.replace(/^Homework: /, ''));
+          if (a) { var tries = hwTries(r.week, a), n = -1; tries.forEach(function (t, j) { if (r.id && t.id === r.id) n = j; });
+            if (n < 0) tries.forEach(function (t, j) { if (n < 0 && String(t.when) === String(r.time) && t.right === r.score) n = j; });
+            if (n >= 0) line.href = tryHref(r.week, a.id, n + 1); }
+        } else if (c.n && r.id) line.href = '#/res/q/' + r.week + '/' + (c.aid || '-') + '/' + r.id;
+        if (!line.href && kind !== 'sch') {
+          var miss = r.wrong ? r.wrong.map(function (x) { return enText(x.q) + ' (' + L('right: ', '正确：') + enText(x.right) + ')'; }).join(' · ') : (r.missed || []).filter(function (x) { return !/^#|^aid:/.test(x); }).join(', ') || String(r.missedText || '').replace(/#\d+:\S+ \d+s,? ?|aid:\S+/g, '');
+          if (miss) line.miss = miss;
+        }
+        lines.push(line);
+      });
       clear(body);
-      if (!rows.length) return add(body, h('div', { class: 'card' }, L('No scores yet.', '还没有成绩。')));
-      var kinds = { rev: ['⭐', L('Review', '复习')], hw: ['🏠', L('Homework', '作业')], sch: ['🏫', L('School', '学校')], q: ['📝', L('Quiz', '小测')] };
-      function kindOf(r) { return revTitles[r.activity] ? 'rev' : /^Homework: /.test(r.activity) ? 'hw' : r.week === 'school' ? 'sch' : 'q'; }
-      function mmss(n) { n = +n || 0; return n ? Math.floor(n / 60) + ':' + ('0' + n % 60).slice(-2) : ''; }
+      if (!lines.length) return add(body, h('div', { class: 'card' }, L('Nothing yet. Do a quiz and it will show here.', '还没有。做一个小测，就会出现在这里。')));
+      var kinds = { rev: ['⭐', L('Review', '复习')], hw: ['🏠', L('Homework', '作业')], sch: ['🏫', L('School', '学校')], q: ['📝', L('Quiz', '小测')], book: ['📖', L('Main Book', '主课本')] };
       var byDay = {}, days = [];
-      rows.forEach(function (r) { var d = String(r.time).slice(0, 10); if (!byDay[d]) { byDay[d] = []; days.push(d); } byDay[d].push(r); });
+      lines.forEach(function (r) { var d = String(r.time).slice(0, 10); if (!byDay[d]) { byDay[d] = []; days.push(d); } byDay[d].push(r); });
       days.forEach(function (d, n) {
         var f = h('details', { class: 'card fold-card res-day' }, h('summary', null, h('span', null, /^\d{4}-\d{2}-\d{2}$/.test(d) ? dayLabel(d) : d), h('span', { class: 'fold-n' }, String(byDay[d].length))),
           byDay[d].map(function (r) {
-            var k = kindOf(r), pct = r.total ? Math.round(100 * r.score / r.total) : 0, sch = k === 'sch';
-            var title = String(r.activity).replace(/^Homework: /, '').replace(/^School homework done: /, '');
-            var miss = r.wrong ? (r.wrong.length ? r.wrong.length + ' ' + L('questions', '题') : '') : (r.missed || []).join(', ') || (k === 'hw' ? '' : r.missedText || '');
-            var detail = miss ? h('div', { class: 'res-detail hidden small' }, h('b', null, L('Missed: ', '错的：')), miss) : null;
-            var line = h(detail ? 'button' : 'div', { class: 'res-line', onclick: detail ? function () { detail.classList.toggle('hidden'); } : null },
-              h('span', { class: 'rl-time' }, String(r.time).slice(11, 16)),
-              h('span', { class: 'rl-kind rl-' + k }, kinds[k][0] + ' ' + kinds[k][1]),
-              h('span', { class: 'rl-title' }, title),
-              h('span', { class: 'rl-secs' }, mmss(r.secs)),
-              sch ? h('span', { class: 'rl-score ok' }, '✅') : h('span', { class: 'rl-score ' + (pct >= 80 ? 'ok' : pct >= 50 ? 'mid' : 'low') }, r.score + ' / ' + r.total));
+            var pct = r.total ? Math.round(100 * r.score / r.total) : 0, done = r.kind === 'sch';
+            var detail = r.no && r.no.length ? h('div', { class: 'res-detail hidden small' }, h('b', null, L('Tapped "No": ', '点了"不是"：')), r.no.join(' · '))
+              : r.miss ? h('div', { class: 'res-detail hidden small' }, h('b', null, L('Missed: ', '错的：')), r.miss) : null;
+            var parts = [h('span', { class: 'rl-time' }, String(r.time).slice(11, 16)),
+              h('span', { class: 'rl-kind rl-' + r.kind }, kinds[r.kind][0] + ' ' + kinds[r.kind][1]),
+              h('span', { class: 'rl-title' }, r.title),
+              h('span', { class: 'rl-secs' }, r.secs ? fmtTime(r.secs) : ''),
+              done ? h('span', { class: 'rl-score ok' }, '✅') : h('span', { class: 'rl-score ' + (pct >= 80 ? 'ok' : pct >= 50 ? 'mid' : 'low') }, r.score + ' / ' + r.total + (r.href ? ' ›' : ''))];
+            var line = r.href ? h('a', { class: 'res-line', href: r.href }, parts)
+              : h(detail ? 'button' : 'div', { class: 'res-line', onclick: detail ? function () { detail.classList.toggle('hidden'); } : null }, parts);
             return h('div', { class: 'res-item' }, line, detail);
           }));
-        f.open = n < 2; add(body, f);
+        f.open = n < 3; add(body, f);
       });
     }
-    allP.then(function (all) { paint(all); loadRemote(true).then(function () { if (body.isConnected) paint(all); }); }).catch(renderError);
+    allDays().then(function (all) { paint(all); loadRemote(true).then(function () { if (body.isConnected) paint(all); }); }).catch(renderError);
+  }
+  /* One quiz try (or one day of Main Book quick questions) as a full page: every question, her answer, right or wrong, the right answer, why. */
+  function answerCards(items) {
+    return items.map(function (it, i) {
+      var q = it.q, pick = it.pick, ok = pick === q.answer;
+      return h('div', { class: 'card rv-q ' + (ok ? 'ok' : 'bad') },
+        h('div', { class: 'rv-qhead' }, h('span', { class: 'wn' }, String(i + 1)),
+          h('span', { class: 'rv-mark' }, ok ? '✅ ' + L('Right', '对') : pick == null ? '⚪ ' + L('No answer', '没有作答') : '❌ ' + L('Wrong', '错')),
+          it.secs ? h('small', { class: 'muted' }, '⏱️ ' + fmtTime(it.secs)) : null, it.label ? h('small', { class: 'muted' }, it.label) : null),
+        q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null,
+        h('div', { class: 'rv-qtext' }, QT(q)),
+        h('ul', { class: 'rv-opts' }, q.options.map(function (o, j) {
+          var mine = pick === j, right = j === q.answer, cls = mine && right ? 'mine right' : mine ? 'mine wrong' : right ? 'right' : '';
+          var tag = mine && right ? '✅ ' + L('Your answer. Right!', '你的答案，答对了！') : mine ? '❌ ' + L('Your answer. This is wrong.', '你的答案，这是错的。') : right ? '✅ ' + L('Right answer', '正确答案') : null;
+          return h('li', { class: cls }, h('span', { class: 'rv-letter' }, String.fromCharCode(65 + j)), h('span', { class: 'rv-otext' }, OT(q, o)), tag ? h('span', { class: 'rv-tag' }, tag) : null);
+        })),
+        whyBox(q, pick == null ? null : q.options[pick]));
+    });
+  }
+  function renderRes(parts) {
+    S.nav = 'results'; setNav('results');
+    show(backLink('#/results'), h('p', { class: 'muted' }, '…'));
+    var head = function (kindEn, kindZh, title, when, right, total, secs) {
+      return h('div', { class: 'card rv-head' }, h('div', { class: 'plan-kind' }, E(kindEn, kindZh)), h('h1', null, title),
+        h('div', { class: 'rv-facts' }, h('span', null, '🕒 ' + niceWhen(when)), secs ? h('span', null, '⏱️ ' + L('Time taken: ', '用时：') + fmtTime(secs)) : null),
+        h('div', { class: 'rv-score' }, h('b', { class: 'bigscore' }, right + ' / ' + total), h('span', null, '✅ ' + right + ' ' + L('right', '对') + '   ❌ ' + (total - right) + ' ' + L('wrong', '错'))),
+        h('div', { class: 'row noprint' }, h('button', { class: 'btn ghost', onclick: function () { window.print(); } }, '🖨️ ' + L('Save as PDF', '存为 PDF'))));
+    };
+    loadRemote(false).then(function () {
+      var rows = allResultRows();
+      if (parts[1] === 'book') {
+        var code = parts[2], day = parts[3];
+        return loadBook().then(function (b) {
+          var ch = (b.chapters || []).filter(function (c) { return c.code === code; })[0]; if (!ch) return renderError();
+          var first = {}, items = [], when = '';
+          rows.slice().reverse().forEach(function (r) {
+            if (r.week !== 'book' || r.activity !== 'Main Book ' + code + ': quick questions' || String(r.time).slice(0, 10) !== day) return;
+            var c = codesOf(r); Object.keys(c.ans).forEach(function (k) { if (!(k in first)) { first[k] = c.ans[k]; when = when || r.time; } });
+          });
+          Object.keys(first).sort(function (x, y) { return x - y; }).forEach(function (k) { var sl = ch.slides[+k]; if (sl && sl.quick) items.push({ q: sl.quick, pick: first[k], label: L('Page ', '第 ') + (+k + 1) + L('', ' 页') + ': ' + tx(sl.title) }); });
+          var right = items.filter(function (it) { return it.pick === it.q.answer; }).length;
+          show(h('div', { class: 'noprint' }, backLink('#/results')), head('Main Book: quick questions (first answer)', '主课本：快问快答（第一次的答案）', code + ' · ' + tx(ch.title), when, right, items.length, 0), answerCards(items));
+        });
+      }
+      var week = parts[2], aid = parts[3], rid = parts[4];
+      var r = rows.filter(function (x) { return x.id === rid; })[0]; if (!r) return renderError();
+      return loadWeek(week).then(function (w) {
+        var c = codesOf(r), a = actById(w, aid !== '-' ? aid : c.aid) || (w.activities || []).filter(function (x) { return enText(x.title) === r.activity; })[0];
+        if (!a || !a.questions) return renderError();
+        var items = Object.keys(c.ans).sort(function (x, y) { return x - y; }).map(function (k) { return { q: a.questions[+k], pick: c.ans[k], secs: c.time[k] }; }).filter(function (it) { return it.q; });
+        show(h('div', { class: 'noprint' }, backLink('#/results')), head('Quiz review', '小测讲评', tx(a.title), r.time, r.score, r.total, r.secs), answerCards(items),
+          h('div', { class: 'row noprint' }, h('a', { class: 'btn', href: '#/w/' + week + '/' + a.id }, '🔁 ' + L('Try again', '再做一次'))));
+      });
+    }).catch(renderError);
   }
 
   /* ---------------- More practice ---------------- */
@@ -1900,7 +2001,11 @@
           var picked = st.ans[k], oi = picked == null || picked < 0 ? null : st.order[k][picked];
           if (oi !== q.answer) wrongItems.push({ q: q.q, img: q.img, qzh: q.qzh, ozh: q.ozh, your: oi == null ? null : q.options[oi], right: q.options[q.answer], why: q.why, wrongWhy: oi == null || !q.wrong ? undefined : q.wrong[q.options[oi]] });
         });
-        record(ctx.en, ctx.week, st.correct, qs.length, (Date.now() - st.t0) / 1000, missed, wrongItems);
+        /* 7 Dec 2026: every answer goes to the score sheet too, so My results can show the whole quiz on any device */
+        var codes = qs.map(function (q, k) { var picked = st.ans[k], oi = picked == null || picked < 0 ? '-' : st.order[k][picked];
+          return '#' + (a.questions.indexOf(q) + 1) + ':' + oi + (oi === q.answer ? 'ok' : 'x') + ' ' + Math.round(st.used[k] || 0) + 's'; });
+        codes.push('aid:' + a.id);
+        record(ctx.en, ctx.week, st.correct, qs.length, (Date.now() - st.t0) / 1000, missed.concat(codes), wrongItems, codes);
       }
       clear(area);
       add(area, h('div', { class: 'card center' },
@@ -2761,7 +2866,7 @@
   /* ⚡ Quick question in the middle of a lesson page: tap A or B, see right away. Not scored. */
   /* Right = every button turns green. Wrong = every button turns red. No mixed colours. */
   function allColour(btns, ok) { btns.forEach(function (b) { b.disabled = true; b.classList.add(ok ? 'right' : 'picked-wrong'); }); }
-  function quickBox(q) {
+  function quickBox(q, code, slideNo) {
     /* Study mode: a wrong answer can be tried again (no need to leave the page). Right answer: all green + why. */
     var fb = h('div'), tries = 0, btns;
     function reset() { clear(fb); btns.forEach(function (b) { b.disabled = false; b.classList.remove('right', 'picked-wrong'); }); }
@@ -2773,6 +2878,7 @@
       return h('button', { class: 'ansbtn c' + (k % 4), onclick: function () {
         if (this.disabled) return;
         var ok = k === q.answer; tries++;
+        if (tries === 1 && code) { var cd = ['#' + slideNo + ':' + k + (ok ? 'ok' : 'x') + ' 0s', 'aid:' + code]; record('Main Book ' + code + ': quick questions', 'book', ok ? 1 : 0, 1, 0, cd, null, cd); }
         allColour(btns, ok); clear(fb);
         if (ok) return add(fb, h('div', { class: 'box ans pop' }, h('div', { class: 'praise' }, '✅ ' + praise()), whyBox(q, q.options[k], 'why-box')));
         var ww = q.wrongWhy || (q.wrong ? q.wrong[q.options[k]] : null);
@@ -2977,7 +3083,7 @@
         slideExample(s.example),
         slideFun(s.fun),
         pad,
-        s.quick ? quickBox(s.quick) : null,
+        s.quick ? quickBox(s.quick, a.code, i + 1) : null,
         h('div', { class: 'row', style: 'justify-content:space-between;margin-top:18px' },
           h('button', { class: 'btn ghost big', disabled: i === 0, onclick: function () { go(i - 1); } }, T('prev')),
           i < slides.length - 1 ? h('button', { class: 'btn big', onclick: function () { go(i + 1); } }, T('next'))
@@ -3714,8 +3820,8 @@
   }
   /* One try as a single page: every question, every option, her answer marked right or wrong, the right answer, why. */
   function renderTry(week, aid, n) {
-    S.nav = 'review'; setNav('review');
-    show(backLink('#/review'), h('p', { class: 'muted' }, '…'));
+    S.nav = 'results'; setNav('results');
+    show(backLink('#/results'), h('p', { class: 'muted' }, '…'));
     loadWeek(week).then(function (w) {
       var a = actById(w, aid);
       if (!a) return renderError();
@@ -3728,7 +3834,7 @@
         n < tries.length ? h('a', { class: 'btn ghost', href: tryHref(week, aid, n + 1) }, L('Try ', '第 ') + (n + 1) + L('', ' 次') + ' ›') : null,
         h('button', { class: 'btn ghost', onclick: function () { window.print(); } }, '🖨️ ' + L('Save as PDF', '存为 PDF')),
         h('a', { class: 'btn', href: '#/w/' + week + '/' + aid }, '🔁 ' + L('Try again', '再做一次'))); };
-      show(h('div', { class: 'noprint' }, backLink('#/review')),
+      show(h('div', { class: 'noprint' }, backLink('#/results')),
         h('div', { class: 'card rv-head' },
           h('div', { class: 'plan-kind' }, E('Homework Review', '作业讲评')),
           h('h1', null, tx(a.title)),
