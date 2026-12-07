@@ -33,15 +33,18 @@
    "date": "2026-12-22",
    "kind": "homework",
    "title": {
-    "en": "Reading temperature data",
-    "zh": "读懂温度数据"
+    "en": "Reading temperature data + Expressions",
+    "zh": "读懂温度数据 + 代数式"
    },
    "book": [
-    "A7"
+    "A7",
+    "MA1",
+    "MA2"
    ],
    "activities": [
     "science-1222-task",
-    "science-1222-practice"
+    "science-1222-practice",
+    "hw-20261222"
    ],
    "message": {
     "en": "Do the written task before the short quiz.",
@@ -52,15 +55,19 @@
    "date": "2026-12-23",
    "kind": "workbook",
    "title": {
-    "en": "Data and fair tests",
-    "zh": "数据与公平实验"
+    "en": "Enzymes and substitution",
+    "zh": "酶与代入"
    },
    "book": [
-    "A8"
+    "A8",
+    "C4",
+    "MA3",
+    "MA4"
    ],
    "activities": [
     "science-1223-task",
-    "science-1223-practice"
+    "science-1223-practice",
+    "class-20261223"
    ],
    "message": {
     "en": "Review previous mistakes together, then do the written task and practice.",
@@ -90,15 +97,18 @@
    "date": "2026-12-25",
    "kind": "homework",
    "title": {
-    "en": "Explaining colour under coloured light",
-    "zh": "解释彩色光下的颜色"
+    "en": "Explaining colour under coloured light + Substitution and brackets",
+    "zh": "解释彩色光下的颜色 + 代入与括号"
    },
    "book": [
-    "B7"
+    "B7",
+    "MA3",
+    "MA4"
    ],
    "activities": [
     "science-1225-task",
-    "science-1225-practice"
+    "science-1225-practice",
+    "hw-20261225"
    ],
    "message": {
     "en": "Do the written task before the short quiz.",
@@ -129,19 +139,23 @@
    "date": "2026-12-27",
    "kind": "workbook",
    "title": {
-    "en": "Mixed science checkpoint",
-    "zh": "科学综合检查"
+    "en": "Absorption and factorising",
+    "zh": "吸收与因式分解"
    },
    "book": [
     "A4",
     "B1",
     "B2",
     "B5",
-    "B8"
+    "B8",
+    "C5",
+    "MA5",
+    "MA6"
    ],
    "activities": [
     "science-1227-task",
-    "science-1227-practice"
+    "science-1227-practice",
+    "class-20261227"
    ],
    "message": {
     "en": "Review previous mistakes together, then do the written task and practice.",
@@ -1629,6 +1643,2308 @@
     "en": "I can now explain my reasoning about mixed science checkpoint.",
     "zh": "我现在能用科学词汇解释自己的思路。"
    }
+  },
+  {
+   "id": "class-20261223",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: enzymes and substitution",
+    "zh": "课堂小测：酶与代入"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on enzymes and substitution.",
+    "zh": "我现在能回答关于酶与代入的问题。"
+   },
+   "questions": [
+    {
+     "q": "Amylase breaks down starch into...",
+     "qzh": "淀粉酶把淀粉分解成……",
+     "options": [
+      "sugars",
+      "amino acids",
+      "glycerol"
+     ],
+     "answer": 0,
+     "ozh": {
+      "sugars": "糖",
+      "amino acids": "氨基酸",
+      "glycerol": "甘油"
+     },
+     "why": {
+      "en": "Amylase is a carbohydrase: starch → sugars. It is in saliva, which is why bread tastes sweet when chewed long.",
+      "zh": "淀粉酶是碳水化合物酶：淀粉 → 糖。唾液里有它，所以面包嚼久了会变甜。"
+     },
+     "wrong": {
+      "amino acids": {
+       "en": "Amino acids come from protein.",
+       "zh": "氨基酸来自蛋白质。"
+      },
+      "glycerol": {
+       "en": "Glycerol comes from fat.",
+       "zh": "甘油来自脂肪。"
+      }
+     }
+    },
+    {
+     "q": "Chewing food is an example of...",
+     "qzh": "咀嚼食物是……的例子",
+     "options": [
+      "mechanical digestion",
+      "chemical digestion",
+      "absorption"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mechanical digestion": "物理消化",
+      "chemical digestion": "化学消化",
+      "absorption": "吸收"
+     },
+     "why": {
+      "en": "Chewing breaks food into smaller pieces but does not change the substances: mechanical digestion.",
+      "zh": "咀嚼把食物分成小块，但不改变物质：物理消化。"
+     },
+     "wrong": {
+      "chemical digestion": {
+       "en": "Chemical digestion uses enzymes to make NEW smaller molecules. Teeth do not do that.",
+       "zh": "化学消化用酶产生新的小分子。牙齿做不到。"
+      },
+      "absorption": {
+       "en": "Absorption is food moving into the blood, in the small intestine.",
+       "zh": "吸收是食物在小肠进入血液。"
+      }
+     }
+    },
+    {
+     "q": "Which enzyme breaks down protein?",
+     "qzh": "哪种酶分解蛋白质？",
+     "options": [
+      "protease",
+      "lipase",
+      "amylase"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protease": "蛋白酶",
+      "lipase": "脂肪酶",
+      "amylase": "淀粉酶"
+     },
+     "why": {
+      "en": "PROTease works on PROTein, making amino acids.",
+      "zh": "蛋白酶作用于蛋白质，产生氨基酸。"
+     },
+     "wrong": {
+      "lipase": {
+       "en": "Lipase breaks down fats (lipids).",
+       "zh": "脂肪酶分解脂肪（脂质）。"
+      },
+      "amylase": {
+       "en": "Amylase breaks down starch.",
+       "zh": "淀粉酶分解淀粉。"
+      }
+     }
+    },
+    {
+     "q": "Lipase breaks down fats into...",
+     "qzh": "脂肪酶把脂肪分解成……",
+     "options": [
+      "fatty acids and glycerol",
+      "amino acids",
+      "simple sugars"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fatty acids and glycerol": "脂肪酸和甘油",
+      "amino acids": "氨基酸",
+      "simple sugars": "单糖"
+     },
+     "why": {
+      "en": "Lipase works on lipids (fats). The products are fatty acids and glycerol.",
+      "zh": "脂肪酶作用于脂质（脂肪），产物是脂肪酸和甘油。"
+     },
+     "wrong": {
+      "amino acids": {
+       "en": "Amino acids come from protein, made by protease.",
+       "zh": "氨基酸来自蛋白质，由蛋白酶分解。"
+      },
+      "simple sugars": {
+       "en": "Sugars come from carbohydrates, made by carbohydrases like amylase.",
+       "zh": "糖来自碳水化合物，由淀粉酶等碳水化合物酶分解。"
+      }
+     }
+    },
+    {
+     "q": "Why must large food molecules be digested?",
+     "qzh": "为什么大的食物分子必须被消化？",
+     "options": [
+      "they are too big to pass into the blood",
+      "they taste bad",
+      "they are poisonous"
+     ],
+     "answer": 0,
+     "ozh": {
+      "they are too big to pass into the blood": "它们太大，不能进入血液",
+      "they taste bad": "它们味道不好",
+      "they are poisonous": "它们有毒"
+     },
+     "why": {
+      "en": "Macromolecules like starch and protein are too big to pass through the gut wall. Small soluble molecules can be absorbed.",
+      "zh": "淀粉、蛋白质等大分子太大，不能通过肠壁。小的可溶分子才能被吸收。"
+     },
+     "wrong": {
+      "they taste bad": {
+       "en": "Taste has nothing to do with it: the problem is SIZE.",
+       "zh": "和味道无关：问题在于大小。"
+      },
+      "they are poisonous": {
+       "en": "Starch, protein and fat are not poisons; they are nutrients.",
+       "zh": "淀粉、蛋白质和脂肪不是毒物，是营养素。"
+      }
+     }
+    },
+    {
+     "q": "An enzyme is...",
+     "qzh": "酶是……",
+     "options": [
+      "a biological catalyst that speeds up reactions",
+      "a nutrient that gives energy",
+      "a type of fibre"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a biological catalyst that speeds up reactions": "加快反应的生物催化剂",
+      "a nutrient that gives energy": "提供能量的营养素",
+      "a type of fibre": "一种纤维"
+     },
+     "why": {
+      "en": "Enzymes are biological catalysts: they speed up chemical reactions in the body and are not used up.",
+      "zh": "酶是生物催化剂：加快体内的化学反应，本身不被消耗。"
+     },
+     "wrong": {
+      "a nutrient that gives energy": {
+       "en": "That describes carbohydrate.",
+       "zh": "那是碳水化合物。"
+      },
+      "a type of fibre": {
+       "en": "Fibre cannot be digested. Enzymes DO the digesting.",
+       "zh": "纤维不能被消化。是酶在做消化。"
+      }
+     }
+    },
+    {
+     "q": "In a fair test, the variables you keep the SAME are the...",
+     "options": [
+      "independent variable",
+      "dependent variable",
+      "results",
+      "control variables"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "C-M-S: Change one, Measure one, keep the rest the Same (control).",
+      "zh": "C-M-S：改变一个，测量一个，其他保持不变（控制变量）。"
+     },
+     "wrong": {
+      "independent variable": {
+       "en": "The independent variable is the ONE thing you CHANGE.",
+       "zh": "自变量是你改变的那一样。"
+      },
+      "dependent variable": {
+       "en": "The dependent variable is what you MEASURE.",
+       "zh": "因变量是你测量的东西。"
+      },
+      "results": {
+       "en": "Results are the measurements you record, not variables you hold steady.",
+       "zh": "结果是记录的测量值，不是保持不变的变量。"
+      }
+     },
+     "qzh": "在公平测试里，保持不变的变量叫……",
+     "ozh": {
+      "independent variable": "自变量",
+      "dependent variable": "因变量",
+      "results": "结果",
+      "control variables": "控制变量"
+     },
+     "example": {
+      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
+      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
+     },
+     "img": "lyra/a8-fair.svg"
+    },
+    {
+     "q": "Which TWO words apply to nitrogen (N₂)?",
+     "options": [
+      "gas, compound",
+      "gas, element",
+      "solid, mixture",
+      "liquid, element"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "N₂ has only ONE capital letter (N), so only one kind of atom: an element. Nitrogen boils at about −196 °C, far below room temperature, so it is a gas (it makes up 78% of air).",
+      "zh": "N₂ 只有一个大写字母（N），只有一种原子：单质。氮气的沸点约 −196 °C，远低于室温，所以是气体（占空气的 78%）。"
+     },
+     "wrong": {
+      "gas, compound": {
+       "en": "Gas is right, but a compound needs two DIFFERENT elements. N₂ is only nitrogen.",
+       "zh": "气体对了，但化合物需要两种不同元素。N₂ 只有氮。"
+      },
+      "solid, mixture": {
+       "en": "Nitrogen is a gas at room temperature, and N₂ is one pure substance, not a mixture.",
+       "zh": "氮在室温下是气体，N₂ 是一种纯净物，不是混合物。"
+      },
+      "liquid, element": {
+       "en": "Element is right, but nitrogen is a GAS at room temperature. It is only liquid below −196 °C.",
+       "zh": "单质对了，但氮在室温下是气体，只有低于 −196 °C 才是液体。"
+      }
+     },
+     "qzh": "哪两个词适用于氮气（N₂）？",
+     "ozh": {
+      "gas, compound": "气体，化合物",
+      "gas, element": "气体，单质",
+      "solid, mixture": "固体，混合物",
+      "liquid, element": "液体，单质"
+     },
+     "example": {
+      "en": "Oxygen gas is O₂: two atoms joined (diatomic), but still one element. Helium is He: single atoms (monatomic).",
+      "zh": "氧气是 O₂：两个原子连在一起（双原子），仍是单质。氦是 He：单个原子（单原子）。"
+     },
+     "img": "lyra/a5-mono-di.svg"
+    },
+    {
+     "q": "A magnet is moved over iron sulfide (after heating iron and sulfur). What happens?",
+     "options": [
+      "the magnet cannot pull the iron out",
+      "the iron sticks to the magnet",
+      "the sulfur sticks to the magnet",
+      "it turns back into iron and sulfur"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Iron sulfide is a compound: the iron is chemically joined.",
+      "zh": "硫化亚铁是化合物：铁已经化学结合了。"
+     },
+     "wrong": {
+      "the iron sticks to the magnet": {
+       "en": "In iron sulfide the iron is chemically joined to sulfur. The new compound is not magnetic.",
+       "zh": "硫化亚铁里的铁和硫化学结合了，新的化合物没有磁性。"
+      },
+      "the sulfur sticks to the magnet": {
+       "en": "Sulfur is never magnetic, joined or not.",
+       "zh": "硫从来没有磁性，结合与否都一样。"
+      },
+      "it turns back into iron and sulfur": {
+       "en": "A magnet cannot undo a chemical reaction. Separating a compound needs another chemical reaction.",
+       "zh": "磁铁不能逆转化学反应。分开化合物需要另一个化学反应。"
+      }
+     },
+     "qzh": "把磁铁移到硫化亚铁上面（铁和硫加热之后）。会发生什么？",
+     "ozh": {
+      "the magnet cannot pull the iron out": "磁铁吸不出铁",
+      "the iron sticks to the magnet": "铁粘到磁铁上",
+      "the sulfur sticks to the magnet": "硫粘到磁铁上",
+      "it turns back into iron and sulfur": "它变回铁和硫"
+     },
+     "example": {
+      "en": "Iron + sulfur just mixed: a magnet still pulls the iron out. After heating they join into iron sulfide, a new compound, and the magnet no longer picks it up.",
+      "zh": "铁和硫只是混合时，磁铁能把铁吸出来。加热后变成硫化铁（新的化合物），磁铁就吸不动了。"
+     },
+     "img": "lyra/a6-iron-sulfur.svg"
+    },
+    {
+     "q": "Which statement is TRUE?",
+     "options": [
+      "Most metals are magnetic.",
+      "There are 2 liquid elements at room temperature.",
+      "Most elements are non-metals.",
+      "There are about 1000 elements."
+     ],
+     "answer": 1,
+     "why": {
+      "en": "At room temperature only 2 elements are liquids: mercury (a metal) and bromine (a non-metal). Every other element is a solid or a gas.",
+      "zh": "室温下只有 2 种元素是液体：汞（金属）和溴（非金属）。其他元素都是固体或气体。"
+     },
+     "wrong": {
+      "Most elements are non-metals.": {
+       "en": "About three quarters of the elements are METALS (the whole left and middle of the periodic table).",
+       "zh": "大约四分之三的元素是金属（周期表的左边和中间）。"
+      },
+      "Most metals are magnetic.": {
+       "en": "Only iron, nickel and cobalt are magnetic. Most metals (copper, gold, aluminium) are not.",
+       "zh": "只有铁、镍、钴有磁性。大多数金属（铜、金、铝）没有。"
+      },
+      "There are about 1000 elements.": {
+       "en": "There are about 118 known elements, not 1000.",
+       "zh": "已知的元素约 118 种，不是 1000 种。"
+      }
+     },
+     "qzh": "哪一句是对的？",
+     "ozh": {
+      "Most metals are magnetic.": "大多数元素是非金属。",
+      "There are 2 liquid elements at room temperature.": "室温下有 2 种液态元素。",
+      "Most elements are non-metals.": "大多数金属有磁性。",
+      "There are about 1000 elements.": "大约有 1000 种元素。"
+     },
+     "example": {
+      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
+      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
+     },
+     "img": "lyra/a7-rule.svg"
+    },
+    {
+     "q": "Brass is a...",
+     "options": [
+      "element",
+      "compound",
+      "mixture",
+      "molecule"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Brass is an ALLOY: copper and zinc melted and mixed together, but not chemically joined, and the amounts can vary. Alloys are mixtures.",
+      "zh": "黄铜是合金：铜和锌熔化后混在一起，但没有化学结合，而且比例可以变化。合金是混合物。"
+     },
+     "wrong": {
+      "element": {
+       "en": "Brass contains TWO elements (copper and zinc), so it is not an element.",
+       "zh": "黄铜有两种元素（铜和锌），所以不是单质。"
+      },
+      "compound": {
+       "en": "A compound has a fixed formula. Brass can have different amounts of copper and zinc, so it is not a compound.",
+       "zh": "化合物有固定的化学式。黄铜里铜和锌的比例可以不同，所以不是化合物。"
+      },
+      "molecule": {
+       "en": "A molecule is just two or more atoms joined. It is not one of the three kinds of substance (element, compound, mixture). Always name the kind of substance.",
+       "zh": "分子只是两个或更多原子连在一起，不是三种物质类型（单质、化合物、混合物）之一。要写出物质的类型。"
+      }
+     },
+     "qzh": "黄铜是一种……",
+     "ozh": {
+      "element": "单质（元素）",
+      "compound": "化合物",
+      "mixture": "混合物",
+      "molecule": "分子"
+     },
+     "example": {
+      "en": "Steel = iron + a little carbon, mixed not joined. An alloy is a mixture, and it is often stronger than the pure metal.",
+      "zh": "钢 = 铁 + 少量碳，是混合不是化合。合金是混合物，常常比纯金属更坚固。"
+     },
+     "img": "lyra/a2-alloy.svg"
+    },
+    {
+     "q": "How many OXYGEN atoms are in 6 molecules of CO₂?",
+     "options": [
+      "2",
+      "6",
+      "12",
+      "18"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Each CO₂ molecule has 2 oxygen atoms. 6 molecules × 2 oxygens each = 12 oxygen atoms.",
+      "zh": "每个 CO₂ 分子有 2 个氧原子。6 个分子 × 每个 2 个氧 = 12 个氧原子。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 is the oxygens in ONE molecule. There are 6 molecules.",
+       "zh": "2 是一个分子里的氧。这里有 6 个分子。"
+      },
+      "6": {
+       "en": "6 is the number of molecules. Each one has 2 oxygens, so multiply.",
+       "zh": "6 是分子数。每个有 2 个氧，要相乘。"
+      },
+      "18": {
+       "en": "18 is 6 × 3, counting ALL the atoms (C and O). The question asks only for oxygen.",
+       "zh": "18 是 6 × 3，把所有原子（C 和 O）都算了。题目只问氧。"
+      }
+     },
+     "qzh": "6 个 CO₂ 分子里有几个氧原子？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "Ratio of carbon : oxygen in CO₂?",
+     "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "3 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Read the formula: CO₂ = 1 carbon (no number means 1) and 2 oxygens. Write the ratio in the same order as the question: carbon : oxygen = 1 : 2.",
+      "zh": "看化学式：CO₂ = 1 个碳（没写数字就是 1）和 2 个氧。按题目的顺序写比：碳 : 氧 = 1 : 2。"
+     },
+     "wrong": {
+      "2 : 1": {
+       "en": "This is oxygen : carbon, the wrong order. The question asks carbon first.",
+       "zh": "这是氧 : 碳，顺序反了。题目要碳在前。"
+      },
+      "1 : 1": {
+       "en": "That would be CO (carbon monoxide). The small 2 means two oxygens.",
+       "zh": "那是 CO（一氧化碳）。小的 2 表示两个氧。"
+      },
+      "3 : 1": {
+       "en": "There are 3 atoms in TOTAL, but the ratio compares carbon (1) with oxygen (2).",
+       "zh": "总共有 3 个原子，但比是碳（1）比氧（2）。"
+      }
+     },
+     "qzh": "CO₂ 里碳 : 氧的比是多少？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "Bubbles of a new gas appear when two liquids are mixed. This is a sign of a...",
+     "options": [
+      "chemical change",
+      "physical change",
+      "melting point",
+      "fair test"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A new gas appearing means a NEW substance was made, which is the sign of a chemical change. (Other signs: colour change, heat or light given out, a new solid.)",
+      "zh": "出现新的气体表示生成了新物质，这是化学变化的标志。（其他标志：颜色变化、放热或发光、生成新固体。）"
+     },
+     "wrong": {
+      "physical change": {
+       "en": "A physical change makes no new substance. New gas bubbles mean something new was made.",
+       "zh": "物理变化不产生新物质。新的气泡表示有新东西生成。"
+      },
+      "melting point": {
+       "en": "Melting point is a temperature, not a sign of a reaction.",
+       "zh": "熔点是一个温度，不是反应的标志。"
+      },
+      "fair test": {
+       "en": "A fair test is a way of planning an experiment, not something you observe.",
+       "zh": "公平测试是设计实验的方法，不是观察到的现象。"
+      }
+     },
+     "qzh": "两种液体混合时冒出了新气体的气泡。这是……的标志。",
+     "ozh": {
+      "chemical change": "化学变化",
+      "physical change": "物理变化",
+      "melting point": "熔点",
+      "fair test": "公平测试"
+     },
+     "example": {
+      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
+      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
+     },
+     "img": "lyra/a6-chemical.svg"
+    },
+    {
+     "q": "Simplify the ratio 6 : 9.",
+     "options": [
+      "3 : 2",
+      "2 : 3",
+      "1 : 3",
+      "6 : 3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Simplify a ratio by dividing BOTH sides by the same number, the biggest that goes into both (the HCF). 3 goes into 6 and 9: 6 ÷ 3 = 2, 9 ÷ 3 = 3, so 2 : 3.",
+      "zh": "化简比要把两边除以同一个数，用能同时整除的最大数（最大公因数）。3 能整除 6 和 9：6 ÷ 3 = 2，9 ÷ 3 = 3，所以是 2 : 3。"
+     },
+     "wrong": {
+      "3 : 2": {
+       "en": "This swaps the order. The 6 came first, so its part (2) comes first.",
+       "zh": "这把顺序换了。6 在前面，所以它的 2 在前面。"
+      },
+      "1 : 3": {
+       "en": "1 : 3 is the same as 3 : 9, not 6 : 9. Both sides must be divided by the same number.",
+       "zh": "1 : 3 等于 3 : 9，不等于 6 : 9。两边要除以同一个数。"
+      },
+      "6 : 3": {
+       "en": "Only the 9 was divided. Divide BOTH sides by 3.",
+       "zh": "只除了 9。两边都要除以 3。"
+      }
+     },
+     "qzh": "化简比 6 : 9。"
+    },
+    {
+     "q": "Expand 5(2x − 3)",
+     "qzh": "展开 5(2x − 3)",
+     "options": [
+      "10x − 3",
+      "7x + 2",
+      "10x − 15",
+      "10x + 15"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "5 × 2x = 10x and 5 × −3 = −15. Answer: 10x − 15.",
+      "zh": "5 × 2x = 10x，5 × −3 = −15。答案：10x − 15。"
+     },
+     "wrong": {
+      "10x − 3": {
+       "en": "Multiply EVERY term in the bracket by 5, including −3.",
+       "zh": "括号里的每一项都要乘 5，包括 −3。"
+      },
+      "7x + 2": {
+       "en": "Expanding means multiplying, not adding.",
+       "zh": "展开是乘，不是加。"
+      },
+      "10x + 15": {
+       "en": "Check the sign: 5 × −3 = −15.",
+       "zh": "检查符号：5 × −3 = −15。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of 3x − 5 when x = −1",
+     "qzh": "当 x = −1 时，求 3x − 5 的值",
+     "options": [
+      "−2",
+      "8",
+      "−8",
+      "−3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3 × (−1) = −3, then −3 − 5 = −8.",
+      "zh": "3 × (−1) = −3，然后 −3 − 5 = −8。"
+     },
+     "wrong": {
+      "−2": {
+       "en": "Keep the negative sign of x when you multiply.",
+       "zh": "乘的时候要保留 x 的负号。"
+      },
+      "8": {
+       "en": "3x means 3 × x, not the digits side by side.",
+       "zh": "3x 表示 3 × x，不是把数字并排写。"
+      },
+      "−3": {
+       "en": "3x means 3 × x, not 3 + x.",
+       "zh": "3x 表示 3 × x，不是 3 + x。"
+      }
+     }
+    },
+    {
+     "q": "Expand −2(x − 5)",
+     "qzh": "展开 −2(x − 5)",
+     "options": [
+      "−2x + 10",
+      "−2x − 5",
+      "−x − 7",
+      "−2x − 10"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "−2 × x = −2x and −2 × −5 = 10. Answer: −2x + 10.",
+      "zh": "−2 × x = −2x，−2 × −5 = 10。答案：−2x + 10。"
+     },
+     "wrong": {
+      "−2x − 5": {
+       "en": "Multiply EVERY term in the bracket by −2, including −5.",
+       "zh": "括号里的每一项都要乘 −2，包括 −5。"
+      },
+      "−x − 7": {
+       "en": "Expanding means multiplying, not adding.",
+       "zh": "展开是乘，不是加。"
+      },
+      "−2x − 10": {
+       "en": "Check the sign: −2 × −5 = 10.",
+       "zh": "检查符号：−2 × −5 = 10。"
+      }
+     }
+    },
+    {
+     "q": "Expand 4(3x + 2)",
+     "qzh": "展开 4(3x + 2)",
+     "options": [
+      "12x + 2",
+      "7x + 6",
+      "12x − 8",
+      "12x + 8"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "4 × 3x = 12x and 4 × 2 = 8. Answer: 12x + 8.",
+      "zh": "4 × 3x = 12x，4 × 2 = 8。答案：12x + 8。"
+     },
+     "wrong": {
+      "12x + 2": {
+       "en": "Multiply EVERY term in the bracket by 4, including 2.",
+       "zh": "括号里的每一项都要乘 4，包括 2。"
+      },
+      "7x + 6": {
+       "en": "Expanding means multiplying, not adding.",
+       "zh": "展开是乘，不是加。"
+      },
+      "12x − 8": {
+       "en": "Check the sign: 4 × 2 = 8.",
+       "zh": "检查符号：4 × 2 = 8。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of −2x + 7 when x = 3",
+     "qzh": "当 x = 3 时，求 −2x + 7 的值",
+     "options": [
+      "−16",
+      "1",
+      "8"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "−2 × (3) = −6, then −6 + 7 = 1.",
+      "zh": "−2 × (3) = −6，然后 −6 + 7 = 1。"
+     },
+     "wrong": {
+      "−16": {
+       "en": "−2x means −2 × x, not the digits side by side.",
+       "zh": "−2x 表示 −2 × x，不是把数字并排写。"
+      },
+      "8": {
+       "en": "−2x means −2 × x, not −2 + x.",
+       "zh": "−2x 表示 −2 × x，不是 −2 + x。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of 4x + 3 when x = −2",
+     "qzh": "当 x = −2 时，求 4x + 3 的值",
+     "options": [
+      "−5",
+      "11",
+      "5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "4 × (−2) = −8, then −8 + 3 = −5.",
+      "zh": "4 × (−2) = −8，然后 −8 + 3 = −5。"
+     },
+     "wrong": {
+      "11": {
+       "en": "Keep the negative sign of x when you multiply.",
+       "zh": "乘的时候要保留 x 的负号。"
+      },
+      "5": {
+       "en": "4x means 4 × x, not 4 + x.",
+       "zh": "4x 表示 4 × x，不是 4 + x。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of 5x + 1 when x = −3",
+     "qzh": "当 x = −3 时，求 5x + 1 的值",
+     "options": [
+      "16",
+      "−14",
+      "14",
+      "3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "5 × (−3) = −15, then −15 + 1 = −14.",
+      "zh": "5 × (−3) = −15，然后 −15 + 1 = −14。"
+     },
+     "wrong": {
+      "16": {
+       "en": "Keep the negative sign of x when you multiply.",
+       "zh": "乘的时候要保留 x 的负号。"
+      },
+      "14": {
+       "en": "5x means 5 × x, not the digits side by side.",
+       "zh": "5x 表示 5 × x，不是把数字并排写。"
+      },
+      "3": {
+       "en": "5x means 5 × x, not 5 + x.",
+       "zh": "5x 表示 5 × x，不是 5 + x。"
+      }
+     }
+    },
+    {
+     "q": "Expand −3(2x + 1)",
+     "qzh": "展开 −3(2x + 1)",
+     "options": [
+      "−6x + 1",
+      "−x − 2",
+      "−6x + 3",
+      "−6x − 3"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "−3 × 2x = −6x and −3 × 1 = −3. Answer: −6x − 3.",
+      "zh": "−3 × 2x = −6x，−3 × 1 = −3。答案：−6x − 3。"
+     },
+     "wrong": {
+      "−6x + 1": {
+       "en": "Multiply EVERY term in the bracket by −3, including 1.",
+       "zh": "括号里的每一项都要乘 −3，包括 1。"
+      },
+      "−x − 2": {
+       "en": "Expanding means multiplying, not adding.",
+       "zh": "展开是乘，不是加。"
+      },
+      "−6x + 3": {
+       "en": "Check the sign: −3 × 1 = −3.",
+       "zh": "检查符号：−3 × 1 = −3。"
+      }
+     }
+    },
+    {
+     "q": "Expand 3(x + 4)",
+     "qzh": "展开 3(x + 4)",
+     "options": [
+      "3x + 12",
+      "3x + 4",
+      "4x + 7",
+      "3x − 12"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3 × x = 3x and 3 × 4 = 12. Answer: 3x + 12.",
+      "zh": "3 × x = 3x，3 × 4 = 12。答案：3x + 12。"
+     },
+     "wrong": {
+      "3x + 4": {
+       "en": "Multiply EVERY term in the bracket by 3, including 4.",
+       "zh": "括号里的每一项都要乘 3，包括 4。"
+      },
+      "4x + 7": {
+       "en": "Expanding means multiplying, not adding.",
+       "zh": "展开是乘，不是加。"
+      },
+      "3x − 12": {
+       "en": "Check the sign: 3 × 4 = 12.",
+       "zh": "检查符号：3 × 4 = 12。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of x² + 2 when x = −3",
+     "qzh": "当 x = −3 时，求 x² + 2 的值",
+     "options": [
+      "−7",
+      "11",
+      "−4",
+      "7"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(−3)² = 9, then 9 + 2 = 11.",
+      "zh": "(−3)² = 9，然后 9 + 2 = 11。"
+     },
+     "wrong": {
+      "−7": {
+       "en": "(−3)² = (−3) × (−3) = 9. A negative times a negative is positive.",
+       "zh": "(−3)² = (−3) × (−3) = 9。负负得正。"
+      },
+      "−4": {
+       "en": "x² means x × x, not 2 × x.",
+       "zh": "x² 表示 x × x，不是 2 × x。"
+      },
+      "7": {
+       "en": "Add 2, do not subtract it.",
+       "zh": "要加 2，不是减。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "class-20261227",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: absorption and factorising",
+    "zh": "课堂小测：吸收与因式分解"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on absorption and factorising.",
+    "zh": "我现在能回答关于吸收与因式分解的问题。"
+   },
+   "questions": [
+    {
+     "q": "After absorption, the blood carries the food molecules to...",
+     "qzh": "吸收以后，血液把食物分子运到……",
+     "options": [
+      "every cell in the body",
+      "the large intestine",
+      "the mouth"
+     ],
+     "answer": 0,
+     "ozh": {
+      "every cell in the body": "身体的每个细胞",
+      "the large intestine": "大肠",
+      "the mouth": "口腔"
+     },
+     "why": {
+      "en": "Blood delivers sugars, amino acids and other nutrients to every cell for energy, growth and repair.",
+      "zh": "血液把糖、氨基酸等营养送到每个细胞，用于能量、生长和修复。"
+     },
+     "wrong": {
+      "the large intestine": {
+       "en": "The large intestine is part of the gut, not where nutrients are used.",
+       "zh": "大肠是消化道的一部分，不是使用营养的地方。"
+      },
+      "the mouth": {
+       "en": "The mouth is the start of digestion, not where nutrients are delivered.",
+       "zh": "口腔是消化的开始，不是营养送达的地方。"
+      }
+     }
+    },
+    {
+     "q": "Which feature of a villus helps absorption?",
+     "qzh": "绒毛的哪个特点有助于吸收？",
+     "options": [
+      "a wall only one cell thick",
+      "a thick muscle wall",
+      "a covering of hair"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a wall only one cell thick": "只有一个细胞厚的壁",
+      "a thick muscle wall": "很厚的肌肉壁",
+      "a covering of hair": "覆盖着毛发"
+     },
+     "why": {
+      "en": "A very thin wall means molecules have only a short distance to travel into the blood.",
+      "zh": "壁很薄，分子进入血液的距离很短。"
+     },
+     "wrong": {
+      "a thick muscle wall": {
+       "en": "A thick wall would SLOW absorption: a longer distance to cross.",
+       "zh": "厚壁会减慢吸收：要穿过的距离更长。"
+      },
+      "a covering of hair": {
+       "en": "Villi are not hair. They are folds of the lining full of blood vessels.",
+       "zh": "绒毛不是毛发，是充满血管的内壁褶皱。"
+      }
+     }
+    },
+    {
+     "q": "Absorption is...",
+     "qzh": "吸收是……",
+     "options": [
+      "digested food moving from the intestine into the blood",
+      "food being chewed",
+      "waste leaving the body"
+     ],
+     "answer": 0,
+     "ozh": {
+      "digested food moving from the intestine into the blood": "消化后的食物从肠道进入血液",
+      "food being chewed": "食物被咀嚼",
+      "waste leaving the body": "废物离开身体"
+     },
+     "why": {
+      "en": "Absorption is the movement of digested food molecules from the intestine into the blood.",
+      "zh": "吸收是消化后的食物分子从肠道进入血液。"
+     },
+     "wrong": {
+      "food being chewed": {
+       "en": "That is mechanical digestion.",
+       "zh": "那是物理消化。"
+      },
+      "waste leaving the body": {
+       "en": "That is egestion.",
+       "zh": "那是排遗。"
+      }
+     }
+    },
+    {
+     "q": "Why does the small intestine have villi?",
+     "qzh": "小肠为什么有绒毛？",
+     "options": [
+      "to give a big surface area for absorption",
+      "to chew the food",
+      "to make bile"
+     ],
+     "answer": 0,
+     "ozh": {
+      "to give a big surface area for absorption": "提供大的吸收表面积",
+      "to chew the food": "咀嚼食物",
+      "to make bile": "产生胆汁"
+     },
+     "why": {
+      "en": "More surface area means more digested food can pass into the blood at the same time.",
+      "zh": "表面积越大，同一时间能有越多消化后的食物进入血液。"
+     },
+     "wrong": {
+      "to chew the food": {
+       "en": "Chewing is done by teeth in the mouth.",
+       "zh": "咀嚼是口腔里的牙齿做的。"
+      },
+      "to make bile": {
+       "en": "Bile is made by the liver.",
+       "zh": "胆汁由肝脏产生。"
+      }
+     }
+    },
+    {
+     "q": "The large intestine mainly absorbs...",
+     "qzh": "大肠主要吸收……",
+     "options": [
+      "water",
+      "protein",
+      "starch"
+     ],
+     "answer": 0,
+     "ozh": {
+      "water": "水",
+      "protein": "蛋白质",
+      "starch": "淀粉"
+     },
+     "why": {
+      "en": "By the large intestine, nutrients are already absorbed. It takes WATER back, so faeces become solid.",
+      "zh": "到大肠时营养已被吸收。大肠吸回水分，所以粪便变成固体。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Protein is digested into amino acids and absorbed in the small intestine.",
+       "zh": "蛋白质被消化成氨基酸，在小肠被吸收。"
+      },
+      "starch": {
+       "en": "Starch is digested to sugar and absorbed in the small intestine.",
+       "zh": "淀粉被消化成糖，在小肠被吸收。"
+      }
+     }
+    },
+    {
+     "q": "50 waves pass a point in 2 seconds. What is the frequency?",
+     "options": [
+      "25 Hz",
+      "100 Hz",
+      "52 Hz",
+      "48 Hz"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Frequency = number of waves ÷ time in seconds. 50 ÷ 2 = 25 waves every second = 25 Hz (hertz means waves per second).",
+      "zh": "频率 = 波的数量 ÷ 时间（秒）。50 ÷ 2 = 每秒 25 个波 = 25 Hz（赫兹就是每秒几个波）。"
+     },
+     "wrong": {
+      "100 Hz": {
+       "en": "100 is 50 × 2: it multiplied by the time. Frequency is per second, so divide by the time.",
+       "zh": "100 是 50 × 2，乘了时间。频率是每秒多少，要除以时间。"
+      },
+      "52 Hz": {
+       "en": "52 is 50 + 2. The formula divides waves by time.",
+       "zh": "52 是 50 + 2。公式是波数除以时间。"
+      },
+      "48 Hz": {
+       "en": "48 is 50 − 2. The formula divides waves by time.",
+       "zh": "48 是 50 − 2。公式是波数除以时间。"
+      }
+     },
+     "qzh": "2 秒内有 50 个波经过一个点。频率是多少？",
+     "example": {
+      "en": "Frequency = waves per second. 5 waves pass you in 1 second = 5 Hz.",
+      "zh": "频率 = 每秒经过的波数。1 秒有 5 个波经过 = 5 Hz。"
+     },
+     "img": "lyra/b1-frequency.svg"
+    },
+    {
+     "q": "The angle between the incident ray and the normal is the...",
+     "options": [
+      "angle of reflection",
+      "right angle",
+      "angle of incidence",
+      "angle of refraction"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Incident ray + normal = angle of incidence.",
+      "zh": "入射光线和法线 = 入射角。"
+     },
+     "wrong": {
+      "angle of reflection": {
+       "en": "The angle of reflection is between the REFLECTED ray and the normal.",
+       "zh": "反射角是反射光线和法线之间的角。"
+      },
+      "right angle": {
+       "en": "A right angle is the 90° between the normal and the mirror, not the angle of the ray.",
+       "zh": "直角是法线和镜面之间的 90°，不是光线的角。"
+      },
+      "angle of refraction": {
+       "en": "Refraction is light BENDING into a new material. Its angle is between the refracted ray and the normal.",
+       "zh": "折射是光进入新物质时弯折，折射角是折射光线和法线之间的角。"
+      }
+     },
+     "qzh": "入射光线和法线之间的角叫……",
+     "ozh": {
+      "angle of reflection": "反射角",
+      "right angle": "直角",
+      "angle of incidence": "入射角",
+      "angle of refraction": "折射角"
+     },
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "LOUDNESS depends on...",
+     "options": [
+      "frequency",
+      "amplitude",
+      "wavelength",
+      "pitch"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Loudness = amplitude ONLY. Taller wave = louder sound.",
+      "zh": "响度只看振幅。波越高，声音越大。"
+     },
+     "wrong": {
+      "frequency": {
+       "en": "Frequency changes PITCH (high or low), not loudness.",
+       "zh": "频率改变的是音调（高低），不是响度。"
+      },
+      "wavelength": {
+       "en": "Wavelength is linked to frequency, so it changes pitch, not loudness.",
+       "zh": "波长和频率有关，所以改变的是音调，不是响度。"
+      },
+      "pitch": {
+       "en": "Pitch is how high or low a sound is. It is separate from how loud it is.",
+       "zh": "音调是声音的高低，和响度是两回事。"
+      }
+     },
+     "qzh": "响度取决于……",
+     "ozh": {
+      "frequency": "频率",
+      "amplitude": "振幅",
+      "wavelength": "波长",
+      "pitch": "音调"
+     },
+     "example": {
+      "en": "Hit a drum harder: bigger vibration, bigger amplitude, louder sound. Loudness is measured in decibels (dB).",
+      "zh": "用力敲鼓：振动更大，振幅更大，声音更响。响度单位是分贝 (dB)。"
+     },
+     "img": "lyra/b2-loudness.svg"
+    },
+    {
+     "q": "Two or more elements chemically joined make a...",
+     "options": [
+      "compound",
+      "mixture",
+      "solution",
+      "pure element"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "When two or more elements are CHEMICALLY joined, they make a new substance with a fixed formula and new properties: a compound.",
+      "zh": "两种或更多元素化学结合，就生成有固定化学式和新性质的新物质：化合物。"
+     },
+     "wrong": {
+      "mixture": {
+       "en": "In a mixture the substances are NOT joined and can be separated easily.",
+       "zh": "混合物里的物质没有结合，容易分开。"
+      },
+      "solution": {
+       "en": "A solution is a mixture: something dissolved, not chemically joined.",
+       "zh": "溶液是混合物：东西溶进去，没有化学结合。"
+      },
+      "pure element": {
+       "en": "An element has only ONE type of atom. Joining two elements gives something new.",
+       "zh": "单质只有一种原子。两种元素结合会变成新东西。"
+      }
+     },
+     "qzh": "两种或更多元素化学结合形成……",
+     "ozh": {
+      "compound": "化合物",
+      "mixture": "混合物",
+      "solution": "溶液",
+      "pure element": "纯单质"
+     },
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     },
+     "img": "lyra/a2-sort.svg"
+    },
+    {
+     "q": "PITCH depends on...",
+     "options": [
+      "frequency",
+      "amplitude",
+      "speed",
+      "the medium"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Pitch = frequency ONLY. More waves each second = higher pitch.",
+      "zh": "音调只看频率。每秒波越多，音调越高。"
+     },
+     "wrong": {
+      "amplitude": {
+       "en": "Amplitude changes LOUDNESS, not pitch. A loud low note and a quiet low note have the same pitch.",
+       "zh": "振幅改变的是响度，不是音调。大声的低音和小声的低音音调一样。"
+      },
+      "speed": {
+       "en": "Sound travels at the same speed in air whatever its pitch (about 340 m/s).",
+       "zh": "不管音调高低，声音在空气中的速度都一样（约 340 m/s）。"
+      },
+      "the medium": {
+       "en": "The medium changes the SPEED of sound, not its pitch.",
+       "zh": "介质改变的是声速，不是音调。"
+      }
+     },
+     "qzh": "音调取决于……",
+     "ozh": {
+      "frequency": "频率",
+      "amplitude": "振幅",
+      "speed": "速度",
+      "the medium": "介质"
+     },
+     "example": {
+      "en": "A short guitar string vibrates fast: high frequency, high pitch. A long thick string vibrates slowly: low pitch.",
+      "zh": "短琴弦振动快：频率高，音调高。长粗琴弦振动慢：音调低。"
+     },
+     "img": "lyra/b2-pitch.svg"
+    },
+    {
+     "q": "Amplitude is measured from the ___ to the crest.",
+     "options": [
+      "rest position",
+      "next crest",
+      "trough",
+      "source"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Amplitude is the biggest distance a point moves away from its rest (middle) position, so measure from the rest line up to the crest.",
+      "zh": "振幅是一个点离开平衡（中间）位置的最大距离，所以从平衡线量到波峰。"
+     },
+     "wrong": {
+      "next crest": {
+       "en": "Crest to next crest is the WAVELENGTH.",
+       "zh": "波峰到下一个波峰是波长。"
+      },
+      "trough": {
+       "en": "Trough to crest is TWICE the amplitude.",
+       "zh": "波谷到波峰是振幅的两倍。"
+      },
+      "source": {
+       "en": "The source is where the wave started, not a point on the wave.",
+       "zh": "波源是波开始的地方，不是波上的点。"
+      }
+     },
+     "qzh": "振幅是从 ___ 量到波峰。",
+     "ozh": {
+      "rest position": "平衡位置",
+      "next crest": "下一个波峰",
+      "trough": "波谷",
+      "source": "波源"
+     },
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "Ionising radiation is dangerous because it...",
+     "options": [
+      "removes electrons from atoms and can damage cells and DNA",
+      "is too quiet to hear",
+      "cannot travel through a vacuum",
+      "is always visible"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "It has enough energy to remove electrons from atoms, which can damage cells and DNA.",
+      "zh": "它的能量足以从原子中移走电子，会伤害细胞和 DNA。"
+     },
+     "wrong": {
+      "is too quiet to hear": {
+       "en": "Radiation is not sound at all. Its danger is energy hitting cells.",
+       "zh": "辐射根本不是声音，危险在于能量打到细胞上。"
+      },
+      "cannot travel through a vacuum": {
+       "en": "All EM waves CAN cross a vacuum. That is not the danger.",
+       "zh": "所有电磁波都能穿过真空，这不是危险所在。"
+      },
+      "is always visible": {
+       "en": "Ionising radiation (UV, X-ray, gamma) is INVISIBLE, which makes it more dangerous.",
+       "zh": "电离辐射（紫外线、X 光、伽马射线）是看不见的，所以更危险。"
+      }
+     },
+     "qzh": "电离辐射很危险，因为它……",
+     "ozh": {
+      "removes electrons from atoms and can damage cells and DNA": "能把电子从原子里打出来，会伤害细胞和 DNA",
+      "is too quiet to hear": "太小声听不到",
+      "cannot travel through a vacuum": "不能在真空中传播",
+      "is always visible": "总是看得见"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "Humans can hear about...",
+     "options": [
+      "20 Hz to 20,000 Hz",
+      "2 Hz to 200 Hz",
+      "200 Hz to 2,000 Hz",
+      "20,000 Hz to 200,000 Hz"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The human audible range is about 20 Hz to 20,000 Hz.",
+      "zh": "人类的可听范围大约是 20 到 20,000 赫兹。"
+     },
+     "wrong": {
+      "2 Hz to 200 Hz": {
+       "en": "This misses almost all of human hearing. We can hear up to about 20,000 Hz.",
+       "zh": "这几乎漏掉了人类听力的全部。我们能听到大约 20,000 Hz。"
+      },
+      "200 Hz to 2,000 Hz": {
+       "en": "This range is too small. Humans hear from about 20 Hz to 20,000 Hz.",
+       "zh": "这个范围太小了。人类能听到约 20 Hz 到 20,000 Hz。"
+      },
+      "20,000 Hz to 200,000 Hz": {
+       "en": "Above 20,000 Hz is ULTRASOUND, which humans cannot hear (bats and dolphins can).",
+       "zh": "20,000 Hz 以上是超声波，人听不到（蝙蝠和海豚能听到）。"
+      }
+     },
+     "qzh": "人能听到的范围大约是……",
+     "example": {
+      "en": "Humans hear from 20 Hz to 20 000 Hz. A dog whistle is higher than 20 000 Hz, so dogs hear it and we do not.",
+      "zh": "人能听到 20 Hz 到 20 000 Hz。狗哨高于 20 000 Hz，狗能听到，我们听不到。"
+     },
+     "img": "lyra/b2-audible.svg"
+    },
+    {
+     "q": "5 complete waves pass a point every second. The frequency is...",
+     "options": [
+      "1/5 Hz",
+      "5 Hz",
+      "5 dB",
+      "50 Hz"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Frequency = waves per second. 5 per second = 5 Hz.",
+      "zh": "频率 = 每秒的波数。每秒 5 个 = 5 Hz。"
+     },
+     "wrong": {
+      "1/5 Hz": {
+       "en": "1/5 Hz would be one wave every 5 seconds. Here 5 waves pass EVERY second.",
+       "zh": "1/5 Hz 是 5 秒一个波。这里是每秒 5 个波。"
+      },
+      "5 dB": {
+       "en": "Decibels measure LOUDNESS, not frequency. Frequency is in hertz (Hz).",
+       "zh": "分贝测的是响度，不是频率。频率的单位是赫兹（Hz）。"
+      },
+      "50 Hz": {
+       "en": "50 Hz would be 50 waves every second. There are only 5.",
+       "zh": "50 Hz 是每秒 50 个波。这里只有 5 个。"
+      }
+     },
+     "qzh": "每秒有 5 个完整的波经过一个点。频率是……",
+     "example": {
+      "en": "Frequency = waves per second. 5 waves pass you in 1 second = 5 Hz.",
+      "zh": "频率 = 每秒经过的波数。1 秒有 5 个波经过 = 5 Hz。"
+     },
+     "img": "lyra/b1-frequency.svg"
+    },
+    {
+     "q": "Writing looks back to front in a plane mirror. The image is...",
+     "options": [
+      "laterally inverted",
+      "refracted",
+      "dispersed",
+      "absorbed"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A plane mirror reflects each point straight back, so left and right swap over: the image is laterally inverted (lateral = side). That is why AMBULANCE is written backwards on the front of ambulances.",
+      "zh": "平面镜把每个点直直反射回来，所以左右对调：像是左右颠倒的（lateral = 侧面）。所以救护车前面的 AMBULANCE 是反着写的。"
+     },
+     "wrong": {
+      "refracted": {
+       "en": "Refraction is light bending as it passes INTO a new material, not bouncing off a mirror.",
+       "zh": "折射是光进入新物质时弯折，不是从镜子上反弹。"
+      },
+      "dispersed": {
+       "en": "Dispersion is white light splitting into colours.",
+       "zh": "色散是白光分成颜色。"
+      },
+      "absorbed": {
+       "en": "If the light were absorbed, you would see no image at all.",
+       "zh": "如果光被吸收了，就根本看不到像。"
+      }
+     },
+     "qzh": "在平面镜里，字看起来是反的。这个像是……",
+     "ozh": {
+      "laterally inverted": "左右颠倒的",
+      "refracted": "折射的",
+      "dispersed": "色散的",
+      "absorbed": "被吸收的"
+     },
+     "example": {
+      "en": "Raise your right hand in a mirror: your image raises its left. Left and right swap. That is lateral inversion.",
+      "zh": "在镜子前举右手，镜中人举的是左手。左右互换 = 左右颠倒。"
+     },
+     "img": "lyra/b5-lateral.svg"
+    },
+    {
+     "q": "Factorise fully 12x − 6",
+     "qzh": "完全因式分解 12x − 6",
+     "options": [
+      "2(6x − 3)",
+      "6(2x + 1)",
+      "6(2x − 1)",
+      "6x(2 − 1)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The HCF of 12 and 6 is 6. 12x ÷ 6 = 2x, −6 ÷ 6 = −1. Check: 6 × (2x − 1) = 12x − 6.",
+      "zh": "12 和 6 的最大公因数是 6。12x ÷ 6 = 2x，−6 ÷ 6 = −1。检查：6 × (2x − 1) = 12x − 6。"
+     },
+     "wrong": {
+      "2(6x − 3)": {
+       "en": "Not fully factorised: 3 still goes into both terms. Use the HIGHEST common factor, 6.",
+       "zh": "没有完全提取：两项还都能被 3 整除。要用最大公因数 6。"
+      },
+      "6(2x + 1)": {
+       "en": "Expand to check: the sign of the second term has changed.",
+       "zh": "展开检查一下：第二项的符号变了。"
+      },
+      "6x(2 − 1)": {
+       "en": "x is not in both terms, so x cannot go outside the bracket.",
+       "zh": "x 不在两项中都有，所以不能提到括号外。"
+      }
+     }
+    },
+    {
+     "q": "Factorise fully 6x + 9",
+     "qzh": "完全因式分解 6x + 9",
+     "options": [
+      "3(2x + 3)",
+      "3(2x − 3)",
+      "3x(2 + 3)"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The HCF of 6 and 9 is 3. 6x ÷ 3 = 2x, 9 ÷ 3 = 3. Check: 3 × (2x + 3) = 6x + 9.",
+      "zh": "6 和 9 的最大公因数是 3。6x ÷ 3 = 2x，9 ÷ 3 = 3。检查：3 × (2x + 3) = 6x + 9。"
+     },
+     "wrong": {
+      "3(2x − 3)": {
+       "en": "Expand to check: the sign of the second term has changed.",
+       "zh": "展开检查一下：第二项的符号变了。"
+      },
+      "3x(2 + 3)": {
+       "en": "x is not in both terms, so x cannot go outside the bracket.",
+       "zh": "x 不在两项中都有，所以不能提到括号外。"
+      }
+     }
+    },
+    {
+     "q": "Expand (x + 2)(x + 5)",
+     "qzh": "展开 (x + 2)(x + 5)",
+     "options": [
+      "x² + 10",
+      "x² + 10x + 7",
+      "2x + 7",
+      "x² + 7x + 10"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "x × x = x², x × 5 = 5x, 2 × x = 2x, 2 × 5 = 10. Collect: x² + 7x + 10.",
+      "zh": "x × x = x²，x × 5 = 5x，2 × x = 2x，2 × 5 = 10。合并：x² + 7x + 10。"
+     },
+     "wrong": {
+      "x² + 10": {
+       "en": "You missed the middle terms. Multiply every term by every term (4 multiplications).",
+       "zh": "你漏了中间项。每一项都要乘每一项（共 4 次乘法）。"
+      },
+      "x² + 10x + 7": {
+       "en": "The x term comes from ADDING, the number from MULTIPLYING.",
+       "zh": "x 项来自相加，常数来自相乘。"
+      },
+      "2x + 7": {
+       "en": "x × x = x², not 2x.",
+       "zh": "x × x = x²，不是 2x。"
+      }
+     }
+    },
+    {
+     "q": "Factorise x² + 6x + 5",
+     "qzh": "因式分解 x² + 6x + 5",
+     "options": [
+      "(x − 1)(x − 5)",
+      "(x + 5)(x + 1)",
+      "(x + 1)(x + 5)",
+      "(x + 6)(x + 1)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Find two numbers that multiply to 5 and add to 6: 1 and 5. So (x + 1)(x + 5).",
+      "zh": "找两个数，相乘得 5，相加得 6：1 和 5。所以是 (x + 1)(x + 5)。"
+     },
+     "wrong": {
+      "(x − 1)(x − 5)": {
+       "en": "Expand to check: the signs are the wrong way round.",
+       "zh": "展开检查：符号反了。"
+      },
+      "(x + 5)(x + 1)": {
+       "en": "The two numbers must MULTIPLY to 5 AND ADD to 6.",
+       "zh": "两个数必须相乘得 5，并且相加得 6。"
+      },
+      "(x + 6)(x + 1)": {
+       "en": "Check: 6 × 1 = 6, not 5.",
+       "zh": "检查：6 × 1 = 6，不是 5。"
+      }
+     }
+    },
+    {
+     "q": "Factorise fully 12x + 8",
+     "qzh": "完全因式分解 12x + 8",
+     "options": [
+      "2(6x + 4)",
+      "4(3x − 2)",
+      "4x(3 + 2)",
+      "4(3x + 2)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The HCF of 12 and 8 is 4. 12x ÷ 4 = 3x, 8 ÷ 4 = 2. Check: 4 × (3x + 2) = 12x + 8.",
+      "zh": "12 和 8 的最大公因数是 4。12x ÷ 4 = 3x，8 ÷ 4 = 2。检查：4 × (3x + 2) = 12x + 8。"
+     },
+     "wrong": {
+      "2(6x + 4)": {
+       "en": "Not fully factorised: 2 still goes into both terms. Use the HIGHEST common factor, 4.",
+       "zh": "没有完全提取：两项还都能被 2 整除。要用最大公因数 4。"
+      },
+      "4(3x − 2)": {
+       "en": "Expand to check: the sign of the second term has changed.",
+       "zh": "展开检查一下：第二项的符号变了。"
+      },
+      "4x(3 + 2)": {
+       "en": "x is not in both terms, so x cannot go outside the bracket.",
+       "zh": "x 不在两项中都有，所以不能提到括号外。"
+      }
+     }
+    },
+    {
+     "q": "Factorise fully 8x − 24",
+     "qzh": "完全因式分解 8x − 24",
+     "options": [
+      "8(x − 3)",
+      "2(4x − 12)",
+      "8(x + 3)",
+      "8x(1 − 3)"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The HCF of 8 and 24 is 8. 8x ÷ 8 = x, −24 ÷ 8 = −3. Check: 8 × (x − 3) = 8x − 24.",
+      "zh": "8 和 24 的最大公因数是 8。8x ÷ 8 = x，−24 ÷ 8 = −3。检查：8 × (x − 3) = 8x − 24。"
+     },
+     "wrong": {
+      "2(4x − 12)": {
+       "en": "Not fully factorised: 4 still goes into both terms. Use the HIGHEST common factor, 8.",
+       "zh": "没有完全提取：两项还都能被 4 整除。要用最大公因数 8。"
+      },
+      "8(x + 3)": {
+       "en": "Expand to check: the sign of the second term has changed.",
+       "zh": "展开检查一下：第二项的符号变了。"
+      },
+      "8x(1 − 3)": {
+       "en": "x is not in both terms, so x cannot go outside the bracket.",
+       "zh": "x 不在两项中都有，所以不能提到括号外。"
+      }
+     }
+    },
+    {
+     "q": "Factorise x² + 5x + 6",
+     "qzh": "因式分解 x² + 5x + 6",
+     "options": [
+      "(x − 2)(x − 3)",
+      "(x + 6)(x + 1)",
+      "(x + 2)(x + 3)",
+      "(x + 5)(x + 1)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Find two numbers that multiply to 6 and add to 5: 2 and 3. So (x + 2)(x + 3).",
+      "zh": "找两个数，相乘得 6，相加得 5：2 和 3。所以是 (x + 2)(x + 3)。"
+     },
+     "wrong": {
+      "(x − 2)(x − 3)": {
+       "en": "Expand to check: the signs are the wrong way round.",
+       "zh": "展开检查：符号反了。"
+      },
+      "(x + 6)(x + 1)": {
+       "en": "The two numbers must MULTIPLY to 6 AND ADD to 5.",
+       "zh": "两个数必须相乘得 6，并且相加得 5。"
+      },
+      "(x + 5)(x + 1)": {
+       "en": "Check: 5 × 1 = 5, not 6.",
+       "zh": "检查：5 × 1 = 5，不是 6。"
+      }
+     }
+    },
+    {
+     "q": "Expand (x + 3)(x + 4)",
+     "qzh": "展开 (x + 3)(x + 4)",
+     "options": [
+      "x² + 7x + 12",
+      "x² + 12",
+      "x² + 12x + 7",
+      "2x + 7"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "x × x = x², x × 4 = 4x, 3 × x = 3x, 3 × 4 = 12. Collect: x² + 7x + 12.",
+      "zh": "x × x = x²，x × 4 = 4x，3 × x = 3x，3 × 4 = 12。合并：x² + 7x + 12。"
+     },
+     "wrong": {
+      "x² + 12": {
+       "en": "You missed the middle terms. Multiply every term by every term (4 multiplications).",
+       "zh": "你漏了中间项。每一项都要乘每一项（共 4 次乘法）。"
+      },
+      "x² + 12x + 7": {
+       "en": "The x term comes from ADDING, the number from MULTIPLYING.",
+       "zh": "x 项来自相加，常数来自相乘。"
+      },
+      "2x + 7": {
+       "en": "x × x = x², not 2x.",
+       "zh": "x × x = x²，不是 2x。"
+      }
+     }
+    },
+    {
+     "q": "Expand (x − 1)(x + 6)",
+     "qzh": "展开 (x − 1)(x + 6)",
+     "options": [
+      "x² + 5x − 6",
+      "x² − 6",
+      "x² − 6x + 5",
+      "2x + 5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "x × x = x², x × 6 = 6x, −1 × x = −x, −1 × 6 = −6. Collect: x² + 5x − 6.",
+      "zh": "x × x = x²，x × 6 = 6x，−1 × x = −x，−1 × 6 = −6。合并：x² + 5x − 6。"
+     },
+     "wrong": {
+      "x² − 6": {
+       "en": "You missed the middle terms. Multiply every term by every term (4 multiplications).",
+       "zh": "你漏了中间项。每一项都要乘每一项（共 4 次乘法）。"
+      },
+      "x² − 6x + 5": {
+       "en": "The x term comes from ADDING, the number from MULTIPLYING.",
+       "zh": "x 项来自相加，常数来自相乘。"
+      },
+      "2x + 5": {
+       "en": "x × x = x², not 2x.",
+       "zh": "x × x = x²，不是 2x。"
+      }
+     }
+    },
+    {
+     "q": "Factorise fully 5x + 20",
+     "qzh": "完全因式分解 5x + 20",
+     "options": [
+      "5(x + 4)",
+      "5(x − 4)",
+      "5x(1 + 4)"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The HCF of 5 and 20 is 5. 5x ÷ 5 = x, 20 ÷ 5 = 4. Check: 5 × (x + 4) = 5x + 20.",
+      "zh": "5 和 20 的最大公因数是 5。5x ÷ 5 = x，20 ÷ 5 = 4。检查：5 × (x + 4) = 5x + 20。"
+     },
+     "wrong": {
+      "5(x − 4)": {
+       "en": "Expand to check: the sign of the second term has changed.",
+       "zh": "展开检查一下：第二项的符号变了。"
+      },
+      "5x(1 + 4)": {
+       "en": "x is not in both terms, so x cannot go outside the bracket.",
+       "zh": "x 不在两项中都有，所以不能提到括号外。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20261222",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Expressions · Homework quiz",
+    "zh": "代数式 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on expressions.",
+    "zh": "我现在能回答关于代数式的问题。"
+   },
+   "questions": [
+    {
+     "q": "What is 5n + 2n?",
+     "qzh": "5n + 2n 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "An expression has no = sign, like 3x + 2.",
+      "zh": "代数式没有等号，比如 3x + 2。"
+     },
+     "wrong": {
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "What is 4y − 3?",
+     "qzh": "4y − 3 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "An expression has no = sign, like 3x + 2.",
+      "zh": "代数式没有等号，比如 3x + 2。"
+     },
+     "wrong": {
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "What is 2x + 1 = 7?",
+     "qzh": "2x + 1 = 7 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 1,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+      "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "What is 3(x + 2) ≡ 3x + 6?",
+     "qzh": "3(x + 2) ≡ 3x + 6 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 3,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+      "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 3x + 4y − x + 2y",
+     "qzh": "化简 3x + 4y − x + 2y",
+     "options": [
+      "8xy",
+      "2x + 8y",
+      "4x + 6y",
+      "2x + 6y"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Collect like terms: x terms 3 + −1 = 2, y terms 4 + 2 = 6. Answer: 2x + 6y.",
+      "zh": "合并同类项：x 项 3 + −1 = 2，y 项 4 + 2 = 6。答案：2x + 6y。"
+     },
+     "wrong": {
+      "8xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "2x + 8y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "4x + 6y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 4x + 2y − 6x + y",
+     "qzh": "化简 4x + 2y − 6x + y",
+     "options": [
+      "xy",
+      "−2x + 3y",
+      "−2x + 5y",
+      "10x + 3y"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Collect like terms: x terms 4 + −6 = −2, y terms 2 + 1 = 3. Answer: −2x + 3y.",
+      "zh": "合并同类项：x 项 4 + −6 = −2，y 项 2 + 1 = 3。答案：−2x + 3y。"
+     },
+     "wrong": {
+      "xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "−2x + 5y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "10x + 3y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 7x − y − 3x − 4y",
+     "qzh": "化简 7x − y − 3x − 4y",
+     "options": [
+      "−xy",
+      "4x + 3y",
+      "4x − 5y",
+      "10x − 5y"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Collect like terms: x terms 7 + −3 = 4, y terms −1 + −4 = −5. Answer: 4x − 5y.",
+      "zh": "合并同类项：x 项 7 + −3 = 4，y 项 −1 + −4 = −5。答案：4x − 5y。"
+     },
+     "wrong": {
+      "−xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "4x + 3y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "10x − 5y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "What is v = u + at?",
+     "qzh": "v = u + at 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 2,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "A formula links different quantities, like A = l × w for area.",
+      "zh": "公式连接不同的量，比如面积 A = l × w。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "What is A = l × w?",
+     "qzh": "A = l × w 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 2,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "A formula links different quantities, like A = l × w for area.",
+      "zh": "公式连接不同的量，比如面积 A = l × w。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "Simplify −2x + 5y + 6x − 3y",
+     "qzh": "化简 −2x + 5y + 6x − 3y",
+     "options": [
+      "4x + 2y",
+      "6xy",
+      "4x + 8y",
+      "−8x + 2y"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Collect like terms: x terms −2 + 6 = 4, y terms 5 + −3 = 2. Answer: 4x + 2y.",
+      "zh": "合并同类项：x 项 −2 + 6 = 4，y 项 5 + −3 = 2。答案：4x + 2y。"
+     },
+     "wrong": {
+      "6xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "4x + 8y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "−8x + 2y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20261225",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Substitution and brackets · Homework quiz",
+    "zh": "代入与括号 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on substitution and brackets.",
+    "zh": "我现在能回答关于代入与括号的问题。"
+   },
+   "questions": [
+    {
+     "q": "Work out the value of x² + 1 when x = −4",
+     "qzh": "当 x = −4 时，求 x² + 1 的值",
+     "options": [
+      "−15",
+      "17",
+      "−7",
+      "15"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(−4)² = 16, then 16 + 1 = 17.",
+      "zh": "(−4)² = 16，然后 16 + 1 = 17。"
+     },
+     "wrong": {
+      "−15": {
+       "en": "(−4)² = (−4) × (−4) = 16. A negative times a negative is positive.",
+       "zh": "(−4)² = (−4) × (−4) = 16。负负得正。"
+      },
+      "−7": {
+       "en": "x² means x × x, not 2 × x.",
+       "zh": "x² 表示 x × x，不是 2 × x。"
+      },
+      "15": {
+       "en": "Add 1, do not subtract it.",
+       "zh": "要加 1，不是减。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of x² + 2 when x = −3",
+     "qzh": "当 x = −3 时，求 x² + 2 的值",
+     "options": [
+      "−7",
+      "11",
+      "−4",
+      "7"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(−3)² = 9, then 9 + 2 = 11.",
+      "zh": "(−3)² = 9，然后 9 + 2 = 11。"
+     },
+     "wrong": {
+      "−7": {
+       "en": "(−3)² = (−3) × (−3) = 9. A negative times a negative is positive.",
+       "zh": "(−3)² = (−3) × (−3) = 9。负负得正。"
+      },
+      "−4": {
+       "en": "x² means x × x, not 2 × x.",
+       "zh": "x² 表示 x × x，不是 2 × x。"
+      },
+      "7": {
+       "en": "Add 2, do not subtract it.",
+       "zh": "要加 2，不是减。"
+      }
+     }
+    },
+    {
+     "q": "Expand 3(x + 4)",
+     "qzh": "展开 3(x + 4)",
+     "options": [
+      "3x + 12",
+      "3x + 4",
+      "4x + 7",
+      "3x − 12"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3 × x = 3x and 3 × 4 = 12. Answer: 3x + 12.",
+      "zh": "3 × x = 3x，3 × 4 = 12。答案：3x + 12。"
+     },
+     "wrong": {
+      "3x + 4": {
+       "en": "Multiply EVERY term in the bracket by 3, including 4.",
+       "zh": "括号里的每一项都要乘 3，包括 4。"
+      },
+      "4x + 7": {
+       "en": "Expanding means multiplying, not adding.",
+       "zh": "展开是乘，不是加。"
+      },
+      "3x − 12": {
+       "en": "Check the sign: 3 × 4 = 12.",
+       "zh": "检查符号：3 × 4 = 12。"
+      }
+     }
+    },
+    {
+     "q": "Expand 5(2x − 3)",
+     "qzh": "展开 5(2x − 3)",
+     "options": [
+      "10x − 3",
+      "7x + 2",
+      "10x − 15",
+      "10x + 15"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "5 × 2x = 10x and 5 × −3 = −15. Answer: 10x − 15.",
+      "zh": "5 × 2x = 10x，5 × −3 = −15。答案：10x − 15。"
+     },
+     "wrong": {
+      "10x − 3": {
+       "en": "Multiply EVERY term in the bracket by 5, including −3.",
+       "zh": "括号里的每一项都要乘 5，包括 −3。"
+      },
+      "7x + 2": {
+       "en": "Expanding means multiplying, not adding.",
+       "zh": "展开是乘，不是加。"
+      },
+      "10x + 15": {
+       "en": "Check the sign: 5 × −3 = −15.",
+       "zh": "检查符号：5 × −3 = −15。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of 3x − 5 when x = −1",
+     "qzh": "当 x = −1 时，求 3x − 5 的值",
+     "options": [
+      "−2",
+      "8",
+      "−8",
+      "−3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3 × (−1) = −3, then −3 − 5 = −8.",
+      "zh": "3 × (−1) = −3，然后 −3 − 5 = −8。"
+     },
+     "wrong": {
+      "−2": {
+       "en": "Keep the negative sign of x when you multiply.",
+       "zh": "乘的时候要保留 x 的负号。"
+      },
+      "8": {
+       "en": "3x means 3 × x, not the digits side by side.",
+       "zh": "3x 表示 3 × x，不是把数字并排写。"
+      },
+      "−3": {
+       "en": "3x means 3 × x, not 3 + x.",
+       "zh": "3x 表示 3 × x，不是 3 + x。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of x² + 3 when x = 5",
+     "qzh": "当 x = 5 时，求 x² + 3 的值",
+     "options": [
+      "28",
+      "−22",
+      "13",
+      "22"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "(5)² = 25, then 25 + 3 = 28.",
+      "zh": "(5)² = 25，然后 25 + 3 = 28。"
+     },
+     "wrong": {
+      "−22": {
+       "en": "(5)² = (5) × (5) = 25. A negative times a negative is positive.",
+       "zh": "(5)² = (5) × (5) = 25。负负得正。"
+      },
+      "13": {
+       "en": "x² means x × x, not 2 × x.",
+       "zh": "x² 表示 x × x，不是 2 × x。"
+      },
+      "22": {
+       "en": "Add 3, do not subtract it.",
+       "zh": "要加 3，不是减。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of 5x + 1 when x = −3",
+     "qzh": "当 x = −3 时，求 5x + 1 的值",
+     "options": [
+      "16",
+      "−14",
+      "14",
+      "3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "5 × (−3) = −15, then −15 + 1 = −14.",
+      "zh": "5 × (−3) = −15，然后 −15 + 1 = −14。"
+     },
+     "wrong": {
+      "16": {
+       "en": "Keep the negative sign of x when you multiply.",
+       "zh": "乘的时候要保留 x 的负号。"
+      },
+      "14": {
+       "en": "5x means 5 × x, not the digits side by side.",
+       "zh": "5x 表示 5 × x，不是把数字并排写。"
+      },
+      "3": {
+       "en": "5x means 5 × x, not 5 + x.",
+       "zh": "5x 表示 5 × x，不是 5 + x。"
+      }
+     }
+    },
+    {
+     "q": "Expand −3(2x + 1)",
+     "qzh": "展开 −3(2x + 1)",
+     "options": [
+      "−6x + 1",
+      "−x − 2",
+      "−6x + 3",
+      "−6x − 3"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "−3 × 2x = −6x and −3 × 1 = −3. Answer: −6x − 3.",
+      "zh": "−3 × 2x = −6x，−3 × 1 = −3。答案：−6x − 3。"
+     },
+     "wrong": {
+      "−6x + 1": {
+       "en": "Multiply EVERY term in the bracket by −3, including 1.",
+       "zh": "括号里的每一项都要乘 −3，包括 1。"
+      },
+      "−x − 2": {
+       "en": "Expanding means multiplying, not adding.",
+       "zh": "展开是乘，不是加。"
+      },
+      "−6x + 3": {
+       "en": "Check the sign: −3 × 1 = −3.",
+       "zh": "检查符号：−3 × 1 = −3。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of 4x + 3 when x = −2",
+     "qzh": "当 x = −2 时，求 4x + 3 的值",
+     "options": [
+      "−5",
+      "11",
+      "5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "4 × (−2) = −8, then −8 + 3 = −5.",
+      "zh": "4 × (−2) = −8，然后 −8 + 3 = −5。"
+     },
+     "wrong": {
+      "11": {
+       "en": "Keep the negative sign of x when you multiply.",
+       "zh": "乘的时候要保留 x 的负号。"
+      },
+      "5": {
+       "en": "4x means 4 × x, not 4 + x.",
+       "zh": "4x 表示 4 × x，不是 4 + x。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of −2x + 7 when x = 3",
+     "qzh": "当 x = 3 时，求 −2x + 7 的值",
+     "options": [
+      "−16",
+      "1",
+      "8"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "−2 × (3) = −6, then −6 + 7 = 1.",
+      "zh": "−2 × (3) = −6，然后 −6 + 7 = 1。"
+     },
+     "wrong": {
+      "−16": {
+       "en": "−2x means −2 × x, not the digits side by side.",
+       "zh": "−2x 表示 −2 × x，不是把数字并排写。"
+      },
+      "8": {
+       "en": "−2x means −2 × x, not −2 + x.",
+       "zh": "−2x 表示 −2 × x，不是 −2 + x。"
+      }
+     }
+    }
+   ]
   }
  ]
 }

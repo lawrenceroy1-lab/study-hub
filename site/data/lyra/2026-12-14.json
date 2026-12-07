@@ -32,15 +32,18 @@
    "date": "2026-12-15",
    "kind": "homework",
    "title": {
-    "en": "Pitch and loudness",
-    "zh": "音调与响度"
+    "en": "Pitch and loudness + Ratio",
+    "zh": "音调与响度 + 比"
    },
    "book": [
-    "B2"
+    "B2",
+    "MR1",
+    "MR2"
    ],
    "activities": [
     "science-1215-task",
-    "science-1215-practice"
+    "science-1215-practice",
+    "hw-20261215"
    ],
    "message": {
     "en": "Do the written task before the short quiz.",
@@ -51,16 +54,20 @@
    "date": "2026-12-16",
    "kind": "workbook",
    "title": {
-    "en": "Hearing and echoes",
-    "zh": "听觉与回声"
+    "en": "Food tests, sound and ratio",
+    "zh": "食物检测、声音与比"
    },
    "book": [
     "B2",
-    "B3"
+    "B3",
+    "C2",
+    "MR3",
+    "MR4"
    ],
    "activities": [
     "science-1216-task",
-    "science-1216-practice"
+    "science-1216-practice",
+    "class-20261216"
    ],
    "message": {
     "en": "Review previous mistakes together, then do the written task and practice.",
@@ -90,15 +97,18 @@
    "date": "2026-12-18",
    "kind": "homework",
    "title": {
-    "en": "Reflection diagrams",
-    "zh": "反射光路图"
+    "en": "Reflection diagrams + Simplifying ratios",
+    "zh": "反射光路图 + 化简比"
    },
    "book": [
-    "B5"
+    "B5",
+    "MR3",
+    "MR4"
    ],
    "activities": [
     "science-1218-task",
-    "science-1218-practice"
+    "science-1218-practice",
+    "hw-20261218"
    ],
    "message": {
     "en": "Do the written task before the short quiz.",
@@ -129,19 +139,23 @@
    "date": "2026-12-20",
    "kind": "workbook",
    "title": {
-    "en": "Light and sound comparisons",
-    "zh": "光与声音对比"
+    "en": "Digestion, light and algebra",
+    "zh": "消化、光与代数"
    },
    "book": [
     "B1",
     "B4",
     "B5",
     "B6",
-    "B8"
+    "B8",
+    "C3",
+    "MA1",
+    "MA2"
    ],
    "activities": [
     "science-1220-task",
-    "science-1220-practice"
+    "science-1220-practice",
+    "class-20261220"
    ],
    "message": {
     "en": "Review previous mistakes together, then do the written task and practice.",
@@ -1633,6 +1647,2308 @@
     "en": "I can now explain my reasoning about light and sound comparisons.",
     "zh": "我现在能用科学词汇解释自己的思路。"
    }
+  },
+  {
+   "id": "class-20261216",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: food tests, sound and ratio",
+    "zh": "课堂小测：食物检测、声音与比"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on food tests, sound and ratio.",
+    "zh": "我现在能回答关于食物检测、声音与比的问题。"
+   },
+   "questions": [
+    {
+     "q": "A positive Benedict's test turns the solution...",
+     "qzh": "本尼迪克特检测阳性时，溶液变成……",
+     "options": [
+      "brick-red",
+      "purple",
+      "blue-black"
+     ],
+     "answer": 0,
+     "ozh": {
+      "brick-red": "砖红色",
+      "purple": "紫色",
+      "blue-black": "蓝黑色"
+     },
+     "why": {
+      "en": "Benedict's goes blue → green → yellow → brick-red as there is more sugar.",
+      "zh": "糖越多，本尼迪克特溶液从蓝 → 绿 → 黄 → 砖红。"
+     },
+     "wrong": {
+      "purple": {
+       "en": "Purple is the biuret result for protein.",
+       "zh": "紫色是双缩脲检测蛋白质的结果。"
+      },
+      "blue-black": {
+       "en": "Blue-black is the iodine result for starch.",
+       "zh": "蓝黑色是碘液检测淀粉的结果。"
+      }
+     }
+    },
+    {
+     "q": "Which food test needs HEAT?",
+     "qzh": "哪个食物检测需要加热？",
+     "options": [
+      "Benedict's test for sugar",
+      "iodine test for starch",
+      "biuret test for protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Benedict's test for sugar": "本尼迪克特检测糖",
+      "iodine test for starch": "碘液检测淀粉",
+      "biuret test for protein": "双缩脲检测蛋白质"
+     },
+     "why": {
+      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
+      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
+     },
+     "wrong": {
+      "iodine test for starch": {
+       "en": "Iodine works straight away, no heating.",
+       "zh": "碘液马上起作用，不用加热。"
+      },
+      "biuret test for protein": {
+       "en": "Biuret works at room temperature: add and shake.",
+       "zh": "双缩脲在室温下就行：加入摇匀。"
+      }
+     }
+    },
+    {
+     "q": "Which test shows PROTEIN?",
+     "qzh": "哪个检测能显示蛋白质？",
+     "options": [
+      "biuret test: turns purple",
+      "iodine test: turns blue-black",
+      "Benedict's test: turns brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "biuret test: turns purple": "双缩脲检测：变紫色",
+      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
+      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
+     },
+     "why": {
+      "en": "Biuret solution turns from blue to purple when protein is there.",
+      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
+     },
+     "wrong": {
+      "iodine test: turns blue-black": {
+       "en": "That is the test for starch.",
+       "zh": "那是检测淀粉的。"
+      },
+      "Benedict's test: turns brick-red": {
+       "en": "That is the test for sugar.",
+       "zh": "那是检测糖的。"
+      }
+     }
+    },
+    {
+     "q": "Rice is tested with iodine. What colour do you expect?",
+     "qzh": "用碘液检测米饭，你预计是什么颜色？",
+     "options": [
+      "blue-black",
+      "orange-brown",
+      "brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "blue-black": "蓝黑色",
+      "orange-brown": "橙棕色",
+      "brick-red": "砖红色"
+     },
+     "why": {
+      "en": "Rice is full of starch, so iodine turns blue-black.",
+      "zh": "米饭富含淀粉，所以碘液变蓝黑色。"
+     },
+     "wrong": {
+      "orange-brown": {
+       "en": "Orange-brown is iodine's own colour: it means NO starch. Rice has lots of starch.",
+       "zh": "橙棕色是碘液本来的颜色，表示没有淀粉。米饭有很多淀粉。"
+      },
+      "brick-red": {
+       "en": "Brick-red is Benedict's with sugar, not iodine.",
+       "zh": "砖红色是本尼迪克特遇糖，不是碘液。"
+      }
+     }
+    },
+    {
+     "q": "To get a lumpy food ready for testing, you first...",
+     "qzh": "要检测有块的食物，首先……",
+     "options": [
+      "crush and dissolve it in water, then filter",
+      "heat it until it burns",
+      "add iodine to the dry food"
+     ],
+     "answer": 0,
+     "ozh": {
+      "crush and dissolve it in water, then filter": "捣碎并溶解在水中，再过滤",
+      "heat it until it burns": "加热直到烧焦",
+      "add iodine to the dry food": "直接在干食物上加碘液"
+     },
+     "why": {
+      "en": "Tests work on a solution, so crush and dissolve the food, then filter out the lumps.",
+      "zh": "检测要用溶液，所以先把食物捣碎溶解，再把块滤掉。"
+     },
+     "wrong": {
+      "heat it until it burns": {
+       "en": "Burning destroys the nutrients you want to test.",
+       "zh": "烧焦会破坏你要检测的营养素。"
+      },
+      "add iodine to the dry food": {
+       "en": "You can see colours better in a solution, and only starch is tested with iodine.",
+       "zh": "在溶液中更容易看清颜色，而且碘液只能检测淀粉。"
+      }
+     }
+    },
+    {
+     "q": "Iodine solution turns blue-black. What is in the food?",
+     "qzh": "碘液变成蓝黑色。食物里有什么？",
+     "options": [
+      "starch",
+      "sugar",
+      "protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "starch": "淀粉",
+      "sugar": "糖",
+      "protein": "蛋白质"
+     },
+     "why": {
+      "en": "Blue-black with iodine is the positive result for starch.",
+      "zh": "碘液变蓝黑色是淀粉的阳性结果。"
+     },
+     "wrong": {
+      "sugar": {
+       "en": "Sugar is tested with Benedict's solution and heat. It turns brick-red, not blue-black.",
+       "zh": "糖要用本尼迪克特溶液加热检测，会变砖红色，不是蓝黑色。"
+      },
+      "protein": {
+       "en": "Protein is tested with biuret solution. It turns purple.",
+       "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
+      }
+     }
+    },
+    {
+     "q": "Amplitude is measured from...",
+     "options": [
+      "crest to trough",
+      "the rest position to the crest",
+      "crest to crest",
+      "trough to trough"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Amplitude = the biggest distance from the resting position. Crest to crest is the wavelength.",
+      "zh": "振幅 = 离开平衡位置的最大距离。波峰到波峰是波长。"
+     },
+     "wrong": {
+      "crest to trough": {
+       "en": "Crest to trough is TWICE the amplitude. Amplitude is measured from the middle (rest) line.",
+       "zh": "波峰到波谷是振幅的两倍。振幅从中间（平衡）线量起。"
+      },
+      "crest to crest": {
+       "en": "Crest to crest is the WAVELENGTH, a length along the wave, not its height.",
+       "zh": "波峰到波峰是波长，是沿着波的长度，不是高度。"
+      },
+      "trough to trough": {
+       "en": "Trough to trough is also the WAVELENGTH.",
+       "zh": "波谷到波谷也是波长。"
+      }
+     },
+     "qzh": "振幅是从……量的。",
+     "ozh": {
+      "crest to trough": "波峰到波谷",
+      "the rest position to the crest": "平衡位置到波峰",
+      "crest to crest": "波峰到波峰",
+      "trough to trough": "波谷到波谷"
+     },
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "PITCH depends on...",
+     "options": [
+      "frequency",
+      "amplitude",
+      "speed",
+      "the medium"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Pitch = frequency ONLY. More waves each second = higher pitch.",
+      "zh": "音调只看频率。每秒波越多，音调越高。"
+     },
+     "wrong": {
+      "amplitude": {
+       "en": "Amplitude changes LOUDNESS, not pitch. A loud low note and a quiet low note have the same pitch.",
+       "zh": "振幅改变的是响度，不是音调。大声的低音和小声的低音音调一样。"
+      },
+      "speed": {
+       "en": "Sound travels at the same speed in air whatever its pitch (about 340 m/s).",
+       "zh": "不管音调高低，声音在空气中的速度都一样（约 340 m/s）。"
+      },
+      "the medium": {
+       "en": "The medium changes the SPEED of sound, not its pitch.",
+       "zh": "介质改变的是声速，不是音调。"
+      }
+     },
+     "qzh": "音调取决于……",
+     "ozh": {
+      "frequency": "频率",
+      "amplitude": "振幅",
+      "speed": "速度",
+      "the medium": "介质"
+     },
+     "example": {
+      "en": "A short guitar string vibrates fast: high frequency, high pitch. A long thick string vibrates slowly: low pitch.",
+      "zh": "短琴弦振动快：频率高，音调高。长粗琴弦振动慢：音调低。"
+     },
+     "img": "lyra/b2-pitch.svg"
+    },
+    {
+     "q": "Loudness is related to the...",
+     "options": [
+      "frequency",
+      "wavelength",
+      "pitch",
+      "amplitude"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Loudness depends ONLY on amplitude: bigger vibrations carry more energy and sound louder.",
+      "zh": "响度只取决于振幅：振动越大，能量越多，声音越响。"
+     },
+     "wrong": {
+      "frequency": {
+       "en": "Frequency changes pitch, not loudness.",
+       "zh": "频率改变音调，不是响度。"
+      },
+      "wavelength": {
+       "en": "Wavelength is linked to pitch, not loudness.",
+       "zh": "波长和音调有关，不是响度。"
+      },
+      "pitch": {
+       "en": "Pitch is high or low, not loud or quiet.",
+       "zh": "音调是高低，不是大小声。"
+      }
+     },
+     "qzh": "响度和……有关。",
+     "ozh": {
+      "frequency": "频率",
+      "wavelength": "波长",
+      "pitch": "音调",
+      "amplitude": "振幅"
+     },
+     "example": {
+      "en": "Hit a drum harder: bigger vibration, bigger amplitude, louder sound. Loudness is measured in decibels (dB).",
+      "zh": "用力敲鼓：振动更大，振幅更大，声音更响。响度单位是分贝 (dB)。"
+     },
+     "img": "lyra/b2-loudness.svg"
+    },
+    {
+     "q": "A higher frequency gives a...",
+     "options": [
+      "higher pitch",
+      "louder sound",
+      "quieter sound",
+      "lower pitch"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Pitch depends on frequency: more vibrations each second = a higher note.",
+      "zh": "音调取决于频率：每秒振动越多，音越高。"
+     },
+     "wrong": {
+      "louder sound": {
+       "en": "Loudness depends on AMPLITUDE, not frequency.",
+       "zh": "响度取决于振幅，不是频率。"
+      },
+      "quieter sound": {
+       "en": "Frequency does not change loudness; amplitude does.",
+       "zh": "频率不改变响度，振幅才会。"
+      },
+      "lower pitch": {
+       "en": "Higher frequency gives a HIGHER pitch, not lower.",
+       "zh": "频率越高，音调越高，不是越低。"
+      }
+     },
+     "qzh": "频率越高，……",
+     "ozh": {
+      "higher pitch": "音调越高",
+      "louder sound": "声音越响",
+      "quieter sound": "声音越小",
+      "lower pitch": "音调越低"
+     },
+     "example": {
+      "en": "Frequency = waves per second. 5 waves pass you in 1 second = 5 Hz.",
+      "zh": "频率 = 每秒经过的波数。1 秒有 5 个波经过 = 5 Hz。"
+     },
+     "img": "lyra/b1-frequency.svg"
+    },
+    {
+     "q": "Which is the correct order as sound travels into the ear?",
+     "options": [
+      "pinna, auditory canal, eardrum, ossicles, cochlea, auditory nerve",
+      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve",
+      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve",
+      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Collect, carry, vibrate, amplify, convert, send to the brain.",
+      "zh": "收集、传送、振动、放大、转换、送到大脑。"
+     },
+     "wrong": {
+      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve": {
+       "en": "Sound enters at the PINNA first, then travels down the canal to the eardrum.",
+       "zh": "声音先进入耳廓，再沿耳道到鼓膜。"
+      },
+      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve": {
+       "en": "The canal comes BEFORE the eardrum (it leads to it), and the ossicles come before the cochlea.",
+       "zh": "耳道在鼓膜前面（通向鼓膜），听小骨在耳蜗前面。"
+      },
+      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna": {
+       "en": "This is the right list but backwards, from the brain outwards.",
+       "zh": "顺序对，但反过来了，是从大脑往外。"
+      }
+     },
+     "qzh": "声音进入耳朵的正确顺序是哪个？",
+     "ozh": {
+      "pinna, auditory canal, eardrum, ossicles, cochlea, auditory nerve": "耳廓、耳道、鼓膜、听小骨、耳蜗、听神经",
+      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve": "鼓膜、耳廓、耳蜗、听小骨、耳道、听神经",
+      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve": "耳廓、鼓膜、耳道、耳蜗、听小骨、听神经",
+      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna": "听神经、耳蜗、听小骨、鼓膜、耳道、耳廓"
+     },
+     "example": {
+      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
+      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
+     },
+     "img": "lyra/b3-ear.svg"
+    },
+    {
+     "q": "The human audible range is about...",
+     "options": [
+      "20 Hz to 20,000 Hz",
+      "0 Hz to 100 Hz",
+      "20 dB to 200 dB",
+      "200 Hz to 2,000 Hz"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Humans can hear sounds from about 20 Hz (a very low rumble) to about 20,000 Hz (a very high whistle).",
+      "zh": "人能听到约 20 Hz（很低的隆隆声）到约 20,000 Hz（很高的哨声）的声音。"
+     },
+     "wrong": {
+      "0 Hz to 100 Hz": {
+       "en": "This is far too low and too narrow. We hear up to about 20,000 Hz.",
+       "zh": "这太低也太窄了。我们能听到约 20,000 Hz。"
+      },
+      "20 dB to 200 dB": {
+       "en": "dB measures LOUDNESS. The audible range is about frequency, in Hz.",
+       "zh": "dB 测的是响度。可听范围讲的是频率，用 Hz。"
+      },
+      "200 Hz to 2,000 Hz": {
+       "en": "This range is too narrow. It misses the lowest and highest sounds we hear.",
+       "zh": "这个范围太窄，漏掉了我们能听到的最低和最高的声音。"
+      }
+     },
+     "qzh": "人能听到的范围大约是……",
+     "example": {
+      "en": "Humans hear from 20 Hz to 20 000 Hz. A dog whistle is higher than 20 000 Hz, so dogs hear it and we do not.",
+      "zh": "人能听到 20 Hz 到 20 000 Hz。狗哨高于 20 000 Hz，狗能听到，我们听不到。"
+     },
+     "img": "lyra/b2-audible.svg"
+    },
+    {
+     "q": "Which part of the ear turns vibrations into electrical signals?",
+     "options": [
+      "cochlea",
+      "eardrum",
+      "pinna",
+      "ossicles"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The cochlea converts vibrations into electrical signals.",
+      "zh": "耳蜗把振动变成电信号。"
+     },
+     "wrong": {
+      "eardrum": {
+       "en": "The eardrum VIBRATES when sound hits it, but it does not make electrical signals.",
+       "zh": "鼓膜被声音打到会振动，但不会产生电信号。"
+      },
+      "pinna": {
+       "en": "The pinna is the outer ear flap. It only collects sound.",
+       "zh": "耳廓是外耳，只负责收集声音。"
+      },
+      "ossicles": {
+       "en": "The ossicles are tiny bones that pass on and AMPLIFY the vibration. The cochlea changes it into signals.",
+       "zh": "听小骨是把振动传过去并放大的小骨头。耳蜗才把它变成信号。"
+      }
+     },
+     "qzh": "耳朵的哪个部分把振动变成电信号？",
+     "ozh": {
+      "cochlea": "耳蜗",
+      "eardrum": "鼓膜",
+      "pinna": "耳廓",
+      "ossicles": "听小骨"
+     },
+     "example": {
+      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
+      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
+     },
+     "img": "lyra/b3-ear.svg"
+    },
+    {
+     "q": "Pitch depends on the...",
+     "options": [
+      "amplitude",
+      "frequency",
+      "decibels",
+      "medium"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Pitch depends ONLY on frequency: more vibrations per second = higher note.",
+      "zh": "音调只取决于频率：每秒振动越多，音越高。"
+     },
+     "wrong": {
+      "amplitude": {
+       "en": "Amplitude changes loudness, not pitch.",
+       "zh": "振幅改变响度，不是音调。"
+      },
+      "decibels": {
+       "en": "Decibels measure loudness, not pitch.",
+       "zh": "分贝测量响度，不是音调。"
+      },
+      "medium": {
+       "en": "The medium changes how fast sound travels, not its pitch.",
+       "zh": "介质改变声速，不是音调。"
+      }
+     },
+     "qzh": "音调取决于……",
+     "ozh": {
+      "amplitude": "振幅",
+      "frequency": "频率",
+      "decibels": "分贝",
+      "medium": "介质"
+     },
+     "example": {
+      "en": "A short guitar string vibrates fast: high frequency, high pitch. A long thick string vibrates slowly: low pitch.",
+      "zh": "短琴弦振动快：频率高，音调高。长粗琴弦振动慢：音调低。"
+     },
+     "img": "lyra/b2-pitch.svg"
+    },
+    {
+     "q": "Humans can hear about...",
+     "options": [
+      "20 Hz to 20,000 Hz",
+      "2 Hz to 200 Hz",
+      "200 Hz to 2,000 Hz",
+      "20,000 Hz to 200,000 Hz"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The human audible range is about 20 Hz to 20,000 Hz.",
+      "zh": "人类的可听范围大约是 20 到 20,000 赫兹。"
+     },
+     "wrong": {
+      "2 Hz to 200 Hz": {
+       "en": "This misses almost all of human hearing. We can hear up to about 20,000 Hz.",
+       "zh": "这几乎漏掉了人类听力的全部。我们能听到大约 20,000 Hz。"
+      },
+      "200 Hz to 2,000 Hz": {
+       "en": "This range is too small. Humans hear from about 20 Hz to 20,000 Hz.",
+       "zh": "这个范围太小了。人类能听到约 20 Hz 到 20,000 Hz。"
+      },
+      "20,000 Hz to 200,000 Hz": {
+       "en": "Above 20,000 Hz is ULTRASOUND, which humans cannot hear (bats and dolphins can).",
+       "zh": "20,000 Hz 以上是超声波，人听不到（蝙蝠和海豚能听到）。"
+      }
+     },
+     "qzh": "人能听到的范围大约是……",
+     "example": {
+      "en": "Humans hear from 20 Hz to 20 000 Hz. A dog whistle is higher than 20 000 Hz, so dogs hear it and we do not.",
+      "zh": "人能听到 20 Hz 到 20 000 Hz。狗哨高于 20 000 Hz，狗能听到，我们听不到。"
+     },
+     "img": "lyra/b2-audible.svg"
+    },
+    {
+     "q": "Simplify 16 : 24",
+     "qzh": "化简 16 : 24",
+     "options": [
+      "8 : 12",
+      "2 : 3",
+      "3 : 2",
+      "8 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The highest common factor of 16 and 24 is 8. 16 ÷ 8 = 2, 24 ÷ 8 = 3. So 2 : 3.",
+      "zh": "16 和 24 的最大公因数是 8。16 ÷ 8 = 2，24 ÷ 8 = 3。所以是 2 : 3。"
+     },
+     "wrong": {
+      "8 : 12": {
+       "en": "Good start, but it can be simplified more: both still divide by 4.",
+       "zh": "开头对了，但还能再化简：两个数还能被 4 整除。"
+      },
+      "3 : 2": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "8 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Share £500 between squash and water in the ratio 1 : 4. How much does squash get?",
+     "qzh": "把 £500 按 1 : 4 分给 squash 和 water。squash 得多少？",
+     "options": [
+      "£100",
+      "£400",
+      "£500"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Total parts: 1 + 4 = 5. One part: £500 ÷ 5 = £100. squash: 1 × £100 = £100.",
+      "zh": "总份数：1 + 4 = 5。一份：£500 ÷ 5 = £100。squash：1 × £100 = £100。"
+     },
+     "wrong": {
+      "£400": {
+       "en": "That is water's share. The question asks for squash.",
+       "zh": "那是 water 的份额。题目问的是 squash。"
+      },
+      "£500": {
+       "en": "Divide by the TOTAL number of parts, 5, not by 1.",
+       "zh": "要除以总份数 5，不是 1。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 25 : 100",
+     "qzh": "化简 25 : 100",
+     "options": [
+      "1 : 4",
+      "5 : 20",
+      "4 : 1",
+      "75 : 1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The highest common factor of 25 and 100 is 25. 25 ÷ 25 = 1, 100 ÷ 25 = 4. So 1 : 4.",
+      "zh": "25 和 100 的最大公因数是 25。25 ÷ 25 = 1，100 ÷ 25 = 4。所以是 1 : 4。"
+     },
+     "wrong": {
+      "5 : 20": {
+       "en": "Good start, but it can be simplified more: both still divide by 5.",
+       "zh": "开头对了，但还能再化简：两个数还能被 5 整除。"
+      },
+      "4 : 1": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "75 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 3 : 5. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 3 : 5。男生占全班的几分之几？",
+     "options": [
+      "3/5",
+      "5/8",
+      "1/3",
+      "3/8"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 3 + 5 = 8 parts in total, and 3 are boys: 3/8.",
+      "zh": "一共 3 + 5 = 8 份，男生占 3 份：3/8。"
+     },
+     "wrong": {
+      "3/5": {
+       "en": "3/5 compares boys to GIRLS. A fraction of the class needs the TOTAL (8) on the bottom.",
+       "zh": "3/5 是男生比女生。占全班的分数，分母要用总数（8）。"
+      },
+      "5/8": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/3": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 12 : 18",
+     "qzh": "化简 12 : 18",
+     "options": [
+      "6 : 9",
+      "2 : 3",
+      "3 : 2",
+      "6 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The highest common factor of 12 and 18 is 6. 12 ÷ 6 = 2, 18 ÷ 6 = 3. So 2 : 3.",
+      "zh": "12 和 18 的最大公因数是 6。12 ÷ 6 = 2，18 ÷ 6 = 3。所以是 2 : 3。"
+     },
+     "wrong": {
+      "6 : 9": {
+       "en": "Good start, but it can be simplified more: both still divide by 3.",
+       "zh": "开头对了，但还能再化简：两个数还能被 3 整除。"
+      },
+      "3 : 2": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "6 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Write 2 : 9 in the form 1 : n",
+     "qzh": "把 2 : 9 写成 1 : n 的形式",
+     "options": [
+      "1 : 7",
+      "1 : 0.222",
+      "1 : 4.5",
+      "2 : 1"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Divide both by 2: 2 ÷ 2 = 1, 9 ÷ 2 = 4.5.",
+      "zh": "两个数都除以 2：2 ÷ 2 = 1，9 ÷ 2 = 4.5。"
+     },
+     "wrong": {
+      "1 : 7": {
+       "en": "Divide both numbers by the first number. Do not subtract.",
+       "zh": "两个数都除以第一个数，不要相减。"
+      },
+      "1 : 0.222": {
+       "en": "You divided 2 by 9. Divide 9 by 2 instead.",
+       "zh": "你算的是 2 ÷ 9。应该是 9 ÷ 2。"
+      },
+      "2 : 1": {
+       "en": "That is the form n : 1. The question asks for 1 : n.",
+       "zh": "那是 n : 1 的形式。题目要 1 : n。"
+      }
+     }
+    },
+    {
+     "q": "Write 4 : 10 in the form 1 : n",
+     "qzh": "把 4 : 10 写成 1 : n 的形式",
+     "options": [
+      "1 : 2.5",
+      "1 : 6",
+      "1 : 0.4",
+      "4 : 1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Divide both by 4: 4 ÷ 4 = 1, 10 ÷ 4 = 2.5.",
+      "zh": "两个数都除以 4：4 ÷ 4 = 1，10 ÷ 4 = 2.5。"
+     },
+     "wrong": {
+      "1 : 6": {
+       "en": "Divide both numbers by the first number. Do not subtract.",
+       "zh": "两个数都除以第一个数，不要相减。"
+      },
+      "1 : 0.4": {
+       "en": "You divided 4 by 10. Divide 10 by 4 instead.",
+       "zh": "你算的是 4 ÷ 10。应该是 10 ÷ 4。"
+      },
+      "4 : 1": {
+       "en": "That is the form n : 1. The question asks for 1 : n.",
+       "zh": "那是 n : 1 的形式。题目要 1 : n。"
+      }
+     }
+    },
+    {
+     "q": "Write 5 : 12 in the form 1 : n",
+     "qzh": "把 5 : 12 写成 1 : n 的形式",
+     "options": [
+      "1 : 7",
+      "1 : 2.4",
+      "1 : 0.416",
+      "5 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Divide both by 5: 5 ÷ 5 = 1, 12 ÷ 5 = 2.4.",
+      "zh": "两个数都除以 5：5 ÷ 5 = 1，12 ÷ 5 = 2.4。"
+     },
+     "wrong": {
+      "1 : 7": {
+       "en": "Divide both numbers by the first number. Do not subtract.",
+       "zh": "两个数都除以第一个数，不要相减。"
+      },
+      "1 : 0.416": {
+       "en": "You divided 5 by 12. Divide 12 by 5 instead.",
+       "zh": "你算的是 5 ÷ 12。应该是 12 ÷ 5。"
+      },
+      "5 : 1": {
+       "en": "That is the form n : 1. The question asks for 1 : n.",
+       "zh": "那是 n : 1 的形式。题目要 1 : n。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 20 : 45",
+     "qzh": "化简 20 : 45",
+     "options": [
+      "9 : 4",
+      "4 : 9",
+      "25 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The highest common factor of 20 and 45 is 5. 20 ÷ 5 = 4, 45 ÷ 5 = 9. So 4 : 9.",
+      "zh": "20 和 45 的最大公因数是 5。20 ÷ 5 = 4，45 ÷ 5 = 9。所以是 4 : 9。"
+     },
+     "wrong": {
+      "9 : 4": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "25 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 36 : 48",
+     "qzh": "化简 36 : 48",
+     "options": [
+      "18 : 24",
+      "4 : 3",
+      "3 : 4",
+      "12 : 1"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The highest common factor of 36 and 48 is 12. 36 ÷ 12 = 3, 48 ÷ 12 = 4. So 3 : 4.",
+      "zh": "36 和 48 的最大公因数是 12。36 ÷ 12 = 3，48 ÷ 12 = 4。所以是 3 : 4。"
+     },
+     "wrong": {
+      "18 : 24": {
+       "en": "Good start, but it can be simplified more: both still divide by 6.",
+       "zh": "开头对了，但还能再化简：两个数还能被 6 整除。"
+      },
+      "4 : 3": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "12 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "class-20261220",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: digestion, light and algebra",
+    "zh": "课堂小测：消化、光与代数"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on digestion, light and algebra.",
+    "zh": "我现在能回答关于消化、光与代数的问题。"
+   },
+   "questions": [
+    {
+     "q": "Where are most nutrients absorbed into the blood?",
+     "qzh": "大部分营养在哪里被吸收进血液？",
+     "options": [
+      "small intestine",
+      "large intestine",
+      "stomach"
+     ],
+     "answer": 0,
+     "ozh": {
+      "small intestine": "小肠",
+      "large intestine": "大肠",
+      "stomach": "胃"
+     },
+     "why": {
+      "en": "The small intestine is long and lined with villi, so digested food passes into the blood there.",
+      "zh": "小肠很长，内壁有绒毛，消化后的食物在那里进入血液。"
+     },
+     "wrong": {
+      "large intestine": {
+       "en": "The large intestine mainly absorbs WATER.",
+       "zh": "大肠主要吸收水分。"
+      },
+      "stomach": {
+       "en": "The stomach churns and starts digesting protein, but absorbs very little.",
+       "zh": "胃搅拌并开始消化蛋白质，但吸收很少。"
+      }
+     }
+    },
+    {
+     "q": "Which organ makes bile?",
+     "qzh": "哪个器官产生胆汁？",
+     "options": [
+      "liver",
+      "stomach",
+      "large intestine"
+     ],
+     "answer": 0,
+     "ozh": {
+      "liver": "肝脏",
+      "stomach": "胃",
+      "large intestine": "大肠"
+     },
+     "why": {
+      "en": "The liver makes bile, which helps break fat into small droplets.",
+      "zh": "肝脏产生胆汁，帮助把脂肪分成小滴。"
+     },
+     "wrong": {
+      "stomach": {
+       "en": "The stomach makes acid and protease, not bile.",
+       "zh": "胃产生胃酸和蛋白酶，不产生胆汁。"
+      },
+      "large intestine": {
+       "en": "The large intestine absorbs water. It makes no bile.",
+       "zh": "大肠吸收水分，不产生胆汁。"
+      }
+     }
+    },
+    {
+     "q": "What does stomach acid do?",
+     "qzh": "胃酸的作用是？",
+     "options": [
+      "kills germs in food",
+      "absorbs water",
+      "makes bile"
+     ],
+     "answer": 0,
+     "ozh": {
+      "kills germs in food": "杀死食物中的细菌",
+      "absorbs water": "吸收水分",
+      "makes bile": "产生胆汁"
+     },
+     "why": {
+      "en": "Hydrochloric acid in the stomach kills most bacteria in food and helps protease work.",
+      "zh": "胃里的盐酸杀死食物中的大部分细菌，并帮助蛋白酶工作。"
+     },
+     "wrong": {
+      "absorbs water": {
+       "en": "Water is absorbed in the large intestine.",
+       "zh": "水在大肠被吸收。"
+      },
+      "makes bile": {
+       "en": "Bile is made by the liver.",
+       "zh": "胆汁由肝脏产生。"
+      }
+     }
+    },
+    {
+     "q": "The removal of undigested food from the body as faeces is called...",
+     "qzh": "把未消化的食物以粪便形式排出体外叫……",
+     "options": [
+      "egestion",
+      "absorption",
+      "digestion"
+     ],
+     "answer": 0,
+     "ozh": {
+      "egestion": "排遗",
+      "absorption": "吸收",
+      "digestion": "消化"
+     },
+     "why": {
+      "en": "Egestion = undigested food leaving the body through the anus.",
+      "zh": "排遗 = 未消化的食物通过肛门离开身体。"
+     },
+     "wrong": {
+      "absorption": {
+       "en": "Absorption is digested food moving from the intestine into the blood.",
+       "zh": "吸收是消化后的食物从肠道进入血液。"
+      },
+      "digestion": {
+       "en": "Digestion is breaking food down, not removing it.",
+       "zh": "消化是分解食物，不是排出食物。"
+      }
+     }
+    },
+    {
+     "q": "Which is the right order?",
+     "qzh": "哪个顺序是对的？",
+     "options": [
+      "mouth, oesophagus, stomach, small intestine",
+      "mouth, stomach, oesophagus, small intestine",
+      "mouth, oesophagus, large intestine, stomach"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mouth, oesophagus, stomach, small intestine": "口腔、食道、胃、小肠",
+      "mouth, stomach, oesophagus, small intestine": "口腔、胃、食道、小肠",
+      "mouth, oesophagus, large intestine, stomach": "口腔、食道、大肠、胃"
+     },
+     "why": {
+      "en": "The oesophagus carries food from the mouth to the stomach, then it goes to the small intestine.",
+      "zh": "食道把食物从口腔送到胃，然后到小肠。"
+     },
+     "wrong": {
+      "mouth, stomach, oesophagus, small intestine": {
+       "en": "The oesophagus must come before the stomach: it is the pipe that leads there.",
+       "zh": "食道必须在胃之前：它是通往胃的管道。"
+      },
+      "mouth, oesophagus, large intestine, stomach": {
+       "en": "The large intestine is near the end, after the small intestine.",
+       "zh": "大肠在末端，在小肠之后。"
+      }
+     }
+    },
+    {
+     "q": "After the stomach, food goes to the...",
+     "qzh": "食物经过胃之后到……",
+     "options": [
+      "small intestine",
+      "large intestine",
+      "oesophagus"
+     ],
+     "answer": 0,
+     "ozh": {
+      "small intestine": "小肠",
+      "large intestine": "大肠",
+      "oesophagus": "食道"
+     },
+     "why": {
+      "en": "Stomach → small intestine. The small intestine finishes digestion and absorbs the nutrients.",
+      "zh": "胃 → 小肠。小肠完成消化并吸收营养。"
+     },
+     "wrong": {
+      "large intestine": {
+       "en": "The large intestine comes AFTER the small intestine.",
+       "zh": "大肠在小肠之后。"
+      },
+      "oesophagus": {
+       "en": "The oesophagus comes BEFORE the stomach: it carries food down from the mouth.",
+       "zh": "食道在胃之前：它把食物从口腔送下来。"
+      }
+     }
+    },
+    {
+     "q": "The ray that bounces OFF the mirror is the...",
+     "options": [
+      "reflected ray",
+      "incident ray",
+      "normal",
+      "refracted ray"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Incident = going in. Reflected = bouncing off.",
+      "zh": "入射 = 射进来；反射 = 弹出去。"
+     },
+     "wrong": {
+      "incident ray": {
+       "en": "The incident ray is the one going IN, towards the mirror.",
+       "zh": "入射光线是射向镜子的那条。"
+      },
+      "normal": {
+       "en": "The normal is the 90° construction line, not a ray of light.",
+       "zh": "法线是画出来的 90° 辅助线，不是光线。"
+      },
+      "refracted ray": {
+       "en": "A refracted ray goes INTO a new material and bends, like into glass or water.",
+       "zh": "折射光线是进入新物质时弯折的光线，比如进入玻璃或水。"
+      }
+     },
+     "qzh": "从镜子上反弹回来的光线叫……",
+     "ozh": {
+      "reflected ray": "反射光线",
+      "incident ray": "入射光线",
+      "normal": "法线",
+      "refracted ray": "折射光线"
+     },
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "The angle between the incident ray and the normal is the...",
+     "options": [
+      "angle of reflection",
+      "right angle",
+      "angle of incidence",
+      "angle of refraction"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Incident ray + normal = angle of incidence.",
+      "zh": "入射光线和法线 = 入射角。"
+     },
+     "wrong": {
+      "angle of reflection": {
+       "en": "The angle of reflection is between the REFLECTED ray and the normal.",
+       "zh": "反射角是反射光线和法线之间的角。"
+      },
+      "right angle": {
+       "en": "A right angle is the 90° between the normal and the mirror, not the angle of the ray.",
+       "zh": "直角是法线和镜面之间的 90°，不是光线的角。"
+      },
+      "angle of refraction": {
+       "en": "Refraction is light BENDING into a new material. Its angle is between the refracted ray and the normal.",
+       "zh": "折射是光进入新物质时弯折，折射角是折射光线和法线之间的角。"
+      }
+     },
+     "qzh": "入射光线和法线之间的角叫……",
+     "ozh": {
+      "angle of reflection": "反射角",
+      "right angle": "直角",
+      "angle of incidence": "入射角",
+      "angle of refraction": "折射角"
+     },
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "Which part of the ear turns vibrations into electrical signals?",
+     "options": [
+      "cochlea",
+      "eardrum",
+      "pinna",
+      "ossicles"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The cochlea converts vibrations into electrical signals.",
+      "zh": "耳蜗把振动变成电信号。"
+     },
+     "wrong": {
+      "eardrum": {
+       "en": "The eardrum VIBRATES when sound hits it, but it does not make electrical signals.",
+       "zh": "鼓膜被声音打到会振动，但不会产生电信号。"
+      },
+      "pinna": {
+       "en": "The pinna is the outer ear flap. It only collects sound.",
+       "zh": "耳廓是外耳，只负责收集声音。"
+      },
+      "ossicles": {
+       "en": "The ossicles are tiny bones that pass on and AMPLIFY the vibration. The cochlea changes it into signals.",
+       "zh": "听小骨是把振动传过去并放大的小骨头。耳蜗才把它变成信号。"
+      }
+     },
+     "qzh": "耳朵的哪个部分把振动变成电信号？",
+     "ozh": {
+      "cochlea": "耳蜗",
+      "eardrum": "鼓膜",
+      "pinna": "耳廓",
+      "ossicles": "听小骨"
+     },
+     "example": {
+      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
+      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
+     },
+     "img": "lyra/b3-ear.svg"
+    },
+    {
+     "q": "Why can sound NOT travel through space?",
+     "options": [
+      "Space is too cold.",
+      "Space is a vacuum with no particles.",
+      "Sound is too slow.",
+      "Space is too dark."
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Sound needs a medium (particles) to vibrate. A vacuum has no particles.",
+      "zh": "声音需要介质（粒子）来振动。真空里没有粒子。"
+     },
+     "wrong": {
+      "Space is too cold.": {
+       "en": "Temperature is not the reason. Sound needs particles to pass the vibration on, and a vacuum has none.",
+       "zh": "原因不是温度。声音要靠粒子传递振动，真空里没有粒子。"
+      },
+      "Sound is too slow.": {
+       "en": "Speed does not matter. With no particles, sound cannot travel at ANY speed.",
+       "zh": "速度不是问题。没有粒子，声音根本没法传播。"
+      },
+      "Space is too dark.": {
+       "en": "Darkness is about light, not sound. Light CAN cross space; sound cannot.",
+       "zh": "黑暗跟光有关，跟声音无关。光能穿过太空，声音不能。"
+      }
+     },
+     "qzh": "为什么声音不能在太空中传播？",
+     "ozh": {
+      "Space is too cold.": "太空太冷了。",
+      "Space is a vacuum with no particles.": "太空是真空，没有粒子。",
+      "Sound is too slow.": "声音太慢了。",
+      "Space is too dark.": "太空太黑了。"
+     },
+     "example": {
+      "en": "Sound needs particles to pass the vibration along, so it cannot cross empty space. Light from the Sun reaches us through space, but we never hear the Sun.",
+      "zh": "声音要靠粒子传递振动，不能穿过真空。阳光能穿过太空到达地球，但我们听不到太阳。"
+     },
+     "img": "lyra/b8-emwave.svg"
+    },
+    {
+     "q": "Which is LUMINOUS?",
+     "options": [
+      "the Moon",
+      "a mirror",
+      "a lit torch",
+      "a white wall"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "It makes its own light.",
+      "zh": "它自己发光。"
+     },
+     "wrong": {
+      "the Moon": {
+       "en": "The Moon only REFLECTS sunlight, so it is non-luminous.",
+       "zh": "月亮只是反射阳光，所以不是光源。"
+      },
+      "a mirror": {
+       "en": "A mirror only reflects light from other things.",
+       "zh": "镜子只反射别的东西的光。"
+      },
+      "a white wall": {
+       "en": "A white wall reflects a lot of light but makes none itself.",
+       "zh": "白墙反射很多光，但自己不发光。"
+      }
+     },
+     "qzh": "哪个会自己发光？",
+     "ozh": {
+      "the Moon": "月亮",
+      "a mirror": "镜子",
+      "a lit torch": "开着的手电筒",
+      "a white wall": "白墙"
+     },
+     "example": {
+      "en": "The Sun and a lamp make their own light (luminous). The Moon and this page only reflect light (non-luminous).",
+      "zh": "太阳和台灯自己发光（发光体）。月亮和书页只是反射光（非发光体）。"
+     },
+     "img": "lyra/b4-luminous.svg"
+    },
+    {
+     "q": "A dog whistle at 30,000 Hz is...",
+     "options": [
+      "infrasound",
+      "ultrasound",
+      "audible to humans",
+      "an echo"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Humans hear about 20 Hz to 20,000 Hz. 30,000 Hz is ABOVE that, and sound above our hearing is ultrasound (ultra = beyond).",
+      "zh": "人能听到约 20 Hz 到 20,000 Hz。30,000 Hz 高于这个范围，高于人类听力的是超声波（ultra = 超过）。"
+     },
+     "wrong": {
+      "infrasound": {
+       "en": "Infrasound is BELOW 20 Hz. 30,000 Hz is very high.",
+       "zh": "次声波低于 20 Hz。30,000 Hz 非常高。"
+      },
+      "audible to humans": {
+       "en": "Humans hear only up to about 20,000 Hz. That is why dogs hear the whistle and we don't.",
+       "zh": "人只能听到约 20,000 Hz。所以狗听得到哨子，我们听不到。"
+      },
+      "an echo": {
+       "en": "An echo is a reflected sound, at any frequency. The question is about how high it is.",
+       "zh": "回声是反射的声音，什么频率都可能。题目问的是有多高。"
+      }
+     },
+     "qzh": "30,000 Hz 的狗哨是……",
+     "ozh": {
+      "infrasound": "次声波",
+      "ultrasound": "超声波",
+      "audible to humans": "人能听到的",
+      "an echo": "回声"
+     },
+     "example": {
+      "en": "Frequency = waves per second. 5 waves pass you in 1 second = 5 Hz.",
+      "zh": "频率 = 每秒经过的波数。1 秒有 5 个波经过 = 5 Hz。"
+     },
+     "img": "lyra/b1-frequency.svg"
+    },
+    {
+     "q": "The normal is a line drawn at ___ to the surface.",
+     "options": [
+      "90°",
+      "45°",
+      "180°",
+      "0°"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The normal is an imaginary line at 90° to the surface.",
+      "zh": "法线是和表面成 90° 的假想线。"
+     },
+     "wrong": {
+      "45°": {
+       "en": "45° is halfway. The normal is always at a RIGHT angle (90°) to the surface.",
+       "zh": "45° 只是一半。法线总是和表面成直角（90°）。"
+      },
+      "180°": {
+       "en": "180° is a straight line, which would lie flat along the surface again.",
+       "zh": "180° 是一条直线，又躺回表面上了。"
+      },
+      "0°": {
+       "en": "0° would lie flat along the surface. The normal stands straight up at 90°.",
+       "zh": "0° 是平躺在表面上。法线是 90° 竖起来的。"
+      }
+     },
+     "qzh": "法线是和表面成 ___ 的线。",
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "The angle of incidence is 35°. The angle of reflection is...",
+     "options": [
+      "35°",
+      "55°",
+      "70°",
+      "145°"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Angle of incidence = angle of reflection.",
+      "zh": "入射角 = 反射角。"
+     },
+     "wrong": {
+      "55°": {
+       "en": "55° is 90° − 35°, the angle from the mirror surface. Both angles are measured from the normal, so they are equal.",
+       "zh": "55° 是 90° − 35°，是从镜面量的角。两个角都从法线量，所以相等。"
+      },
+      "70°": {
+       "en": "70° is 35° + 35°, the whole angle between the two rays. Each ray alone makes 35° with the normal.",
+       "zh": "70° 是 35° + 35°，是两条光线之间的总角度。每条光线和法线各成 35°。"
+      },
+      "145°": {
+       "en": "145° is 180° − 35°. The law of reflection says the two angles are EQUAL.",
+       "zh": "145° 是 180° − 35°。反射定律说两个角相等。"
+      }
+     },
+     "qzh": "入射角是 35°。反射角是……",
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "X-rays are used for medical images because they...",
+     "options": [
+      "cook food",
+      "cause sunburn",
+      "pass through soft tissue",
+      "carry radio shows"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "X-rays pass through soft tissue but not bone.",
+      "zh": "X 射线能穿过软组织，但穿不过骨头。"
+     },
+     "wrong": {
+      "cook food": {
+       "en": "Cooking food is MICROWAVES.",
+       "zh": "做饭用的是微波。"
+      },
+      "cause sunburn": {
+       "en": "Sunburn is caused by ULTRAVIOLET.",
+       "zh": "晒伤是紫外线造成的。"
+      },
+      "carry radio shows": {
+       "en": "Radio shows use RADIO waves.",
+       "zh": "广播节目用无线电波。"
+      }
+     },
+     "qzh": "X 光用于医学影像，因为它们……",
+     "ozh": {
+      "cook food": "能做饭",
+      "cause sunburn": "会造成晒伤",
+      "pass through soft tissue": "能穿过软组织",
+      "carry radio shows": "能传送广播节目"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "What is 5n + 2n?",
+     "qzh": "5n + 2n 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "An expression has no = sign, like 3x + 2.",
+      "zh": "代数式没有等号，比如 3x + 2。"
+     },
+     "wrong": {
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 4x + 2y − 6x + y",
+     "qzh": "化简 4x + 2y − 6x + y",
+     "options": [
+      "xy",
+      "−2x + 3y",
+      "−2x + 5y",
+      "10x + 3y"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Collect like terms: x terms 4 + −6 = −2, y terms 2 + 1 = 3. Answer: −2x + 3y.",
+      "zh": "合并同类项：x 项 4 + −6 = −2，y 项 2 + 1 = 3。答案：−2x + 3y。"
+     },
+     "wrong": {
+      "xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "−2x + 5y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "10x + 3y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "Simplify −2x + 5y + 6x − 3y",
+     "qzh": "化简 −2x + 5y + 6x − 3y",
+     "options": [
+      "4x + 2y",
+      "6xy",
+      "4x + 8y",
+      "−8x + 2y"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Collect like terms: x terms −2 + 6 = 4, y terms 5 + −3 = 2. Answer: 4x + 2y.",
+      "zh": "合并同类项：x 项 −2 + 6 = 4，y 项 5 + −3 = 2。答案：4x + 2y。"
+     },
+     "wrong": {
+      "6xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "4x + 8y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "−8x + 2y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "What is 4y − 3?",
+     "qzh": "4y − 3 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "An expression has no = sign, like 3x + 2.",
+      "zh": "代数式没有等号，比如 3x + 2。"
+     },
+     "wrong": {
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "What is A = l × w?",
+     "qzh": "A = l × w 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 2,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "A formula links different quantities, like A = l × w for area.",
+      "zh": "公式连接不同的量，比如面积 A = l × w。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "What is 2x + 1 = 7?",
+     "qzh": "2x + 1 = 7 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 1,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+      "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 7x − y − 3x − 4y",
+     "qzh": "化简 7x − y − 3x − 4y",
+     "options": [
+      "−xy",
+      "4x + 3y",
+      "4x − 5y",
+      "10x − 5y"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Collect like terms: x terms 7 + −3 = 4, y terms −1 + −4 = −5. Answer: 4x − 5y.",
+      "zh": "合并同类项：x 项 7 + −3 = 4，y 项 −1 + −4 = −5。答案：4x − 5y。"
+     },
+     "wrong": {
+      "−xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "4x + 3y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "10x − 5y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "What is v = u + at?",
+     "qzh": "v = u + at 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 2,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "A formula links different quantities, like A = l × w for area.",
+      "zh": "公式连接不同的量，比如面积 A = l × w。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 3x + 4y − x + 2y",
+     "qzh": "化简 3x + 4y − x + 2y",
+     "options": [
+      "8xy",
+      "2x + 8y",
+      "4x + 6y",
+      "2x + 6y"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Collect like terms: x terms 3 + −1 = 2, y terms 4 + 2 = 6. Answer: 2x + 6y.",
+      "zh": "合并同类项：x 项 3 + −1 = 2，y 项 4 + 2 = 6。答案：2x + 6y。"
+     },
+     "wrong": {
+      "8xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "2x + 8y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "4x + 6y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 5x − 2y + x + 6y",
+     "qzh": "化简 5x − 2y + x + 6y",
+     "options": [
+      "10xy",
+      "6x + 6y",
+      "6x + 4y",
+      "4x + 4y"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Collect like terms: x terms 5 + 1 = 6, y terms −2 + 6 = 4. Answer: 6x + 4y.",
+      "zh": "合并同类项：x 项 5 + 1 = 6，y 项 −2 + 6 = 4。答案：6x + 4y。"
+     },
+     "wrong": {
+      "10xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "6x + 6y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "4x + 4y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20261215",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Ratio · Homework quiz",
+    "zh": "比 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on ratio.",
+    "zh": "我现在能回答关于比的问题。"
+   },
+   "questions": [
+    {
+     "q": "Share £24 between Lily and Tom in the ratio 1 : 2. How much does Lily get?",
+     "qzh": "把 £24 按 1 : 2 分给 Lily 和 Tom。Lily 得多少？",
+     "options": [
+      "£8",
+      "£16",
+      "£24"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Total parts: 1 + 2 = 3. One part: £24 ÷ 3 = £8. Lily: 1 × £8 = £8.",
+      "zh": "总份数：1 + 2 = 3。一份：£24 ÷ 3 = £8。Lily：1 × £8 = £8。"
+     },
+     "wrong": {
+      "£16": {
+       "en": "That is Tom's share. The question asks for Lily.",
+       "zh": "那是 Tom 的份额。题目问的是 Lily。"
+      },
+      "£24": {
+       "en": "Divide by the TOTAL number of parts, 3, not by 1.",
+       "zh": "要除以总份数 3，不是 1。"
+      }
+     }
+    },
+    {
+     "q": "Red and blue beads are in the ratio 3 : 7. There are 20 more blue beads than red. How many beads altogether?",
+     "qzh": "红珠和蓝珠的比是 3 : 7。蓝珠比红珠多 20 颗。一共多少颗？",
+     "options": [
+      "200",
+      "35",
+      "30",
+      "50"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Difference = 7 − 3 = 4 parts = 20. One part = 20 ÷ 4 = 5. Total = 10 parts = 10 × 5 = 50.",
+      "zh": "差 = 7 − 3 = 4 份 = 20。一份 = 20 ÷ 4 = 5。总数 = 10 份 = 10 × 5 = 50。"
+     },
+     "wrong": {
+      "200": {
+       "en": "The difference is 4 parts, not 1 part. One part = 20 ÷ 4.",
+       "zh": "差是 4 份，不是 1 份。一份 = 20 ÷ 4。"
+      },
+      "35": {
+       "en": "That is only the blue beads.",
+       "zh": "那只是蓝珠的数量。"
+      },
+      "30": {
+       "en": "Do not add the ratio numbers to the beads. Find one part first.",
+       "zh": "不要把比的数字和珠子数相加。先求一份。"
+      }
+     }
+    },
+    {
+     "q": "Share £72 between Sophie and Tom in the ratio 5 : 7. How much does Sophie get?",
+     "qzh": "把 £72 按 5 : 7 分给 Sophie 和 Tom。Sophie 得多少？",
+     "options": [
+      "£6",
+      "£42",
+      "£30",
+      "£36"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Total parts: 5 + 7 = 12. One part: £72 ÷ 12 = £6. Sophie: 5 × £6 = £30.",
+      "zh": "总份数：5 + 7 = 12。一份：£72 ÷ 12 = £6。Sophie：5 × £6 = £30。"
+     },
+     "wrong": {
+      "£6": {
+       "en": "£6 is ONE part. Sophie has 5 parts: 5 × £6.",
+       "zh": "£6 是一份。Sophie 有 5 份：5 × £6。"
+      },
+      "£42": {
+       "en": "That is Tom's share. The question asks for Sophie.",
+       "zh": "那是 Tom 的份额。题目问的是 Sophie。"
+      },
+      "£36": {
+       "en": "Count the parts again.",
+       "zh": "再数一数份数。"
+      }
+     }
+    },
+    {
+     "q": "Share £40 between Lily and Tom in the ratio 3 : 5. How much does Lily get?",
+     "qzh": "把 £40 按 3 : 5 分给 Lily 和 Tom。Lily 得多少？",
+     "options": [
+      "£5",
+      "£25",
+      "£15",
+      "£20"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Total parts: 3 + 5 = 8. One part: £40 ÷ 8 = £5. Lily: 3 × £5 = £15.",
+      "zh": "总份数：3 + 5 = 8。一份：£40 ÷ 8 = £5。Lily：3 × £5 = £15。"
+     },
+     "wrong": {
+      "£5": {
+       "en": "£5 is ONE part. Lily has 3 parts: 3 × £5.",
+       "zh": "£5 是一份。Lily 有 3 份：3 × £5。"
+      },
+      "£25": {
+       "en": "That is Tom's share. The question asks for Lily.",
+       "zh": "那是 Tom 的份额。题目问的是 Lily。"
+      },
+      "£20": {
+       "en": "Count the parts again.",
+       "zh": "再数一数份数。"
+      }
+     }
+    },
+    {
+     "q": "Red and blue beads are in the ratio 1 : 4. There are 12 more blue beads than red. How many beads altogether?",
+     "qzh": "红珠和蓝珠的比是 1 : 4。蓝珠比红珠多 12 颗。一共多少颗？",
+     "options": [
+      "20",
+      "60",
+      "16",
+      "17"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Difference = 4 − 1 = 3 parts = 12. One part = 12 ÷ 3 = 4. Total = 5 parts = 5 × 4 = 20.",
+      "zh": "差 = 4 − 1 = 3 份 = 12。一份 = 12 ÷ 3 = 4。总数 = 5 份 = 5 × 4 = 20。"
+     },
+     "wrong": {
+      "60": {
+       "en": "The difference is 3 parts, not 1 part. One part = 12 ÷ 3.",
+       "zh": "差是 3 份，不是 1 份。一份 = 12 ÷ 3。"
+      },
+      "16": {
+       "en": "That is only the blue beads.",
+       "zh": "那只是蓝珠的数量。"
+      },
+      "17": {
+       "en": "Do not add the ratio numbers to the beads. Find one part first.",
+       "zh": "不要把比的数字和珠子数相加。先求一份。"
+      }
+     }
+    },
+    {
+     "q": "Sweets are shared in the ratio 2 : 7. The first person gets 10. How many does the second person get?",
+     "qzh": "糖果按 2 : 7 分。第一个人得到 10 颗。第二个人得到多少颗？",
+     "options": [
+      "35",
+      "17",
+      "45",
+      "70"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "One part: 10 ÷ 2 = 5. Second person: 7 × 5 = 35.",
+      "zh": "一份：10 ÷ 2 = 5。第二个人：7 × 5 = 35。"
+     },
+     "wrong": {
+      "17": {
+       "en": "You added 7. Find one part first: 10 ÷ 2 = 5.",
+       "zh": "你加了 7。先求一份：10 ÷ 2 = 5。"
+      },
+      "45": {
+       "en": "That is the TOTAL. The question asks for the second person only.",
+       "zh": "那是总数。题目只问第二个人。"
+      },
+      "70": {
+       "en": "You multiplied 10 by 7. Find one part first: 10 ÷ 2.",
+       "zh": "你用 10 乘了 7。先求一份：10 ÷ 2。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 4 : 7. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 4 : 7。男生占全班的几分之几？",
+     "options": [
+      "4/7",
+      "7/11",
+      "1/4",
+      "4/11"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 4 + 7 = 11 parts in total, and 4 are boys: 4/11.",
+      "zh": "一共 4 + 7 = 11 份，男生占 4 份：4/11。"
+     },
+     "wrong": {
+      "4/7": {
+       "en": "4/7 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
+       "zh": "4/7 是男生比女生。占全班的分数，分母要用总数（11）。"
+      },
+      "7/11": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/4": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Sweets are shared in the ratio 3 : 4. The first person gets 18. How many does the second person get?",
+     "qzh": "糖果按 3 : 4 分。第一个人得到 18 颗。第二个人得到多少颗？",
+     "options": [
+      "22",
+      "42",
+      "24",
+      "72"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "One part: 18 ÷ 3 = 6. Second person: 4 × 6 = 24.",
+      "zh": "一份：18 ÷ 3 = 6。第二个人：4 × 6 = 24。"
+     },
+     "wrong": {
+      "22": {
+       "en": "You added 4. Find one part first: 18 ÷ 3 = 6.",
+       "zh": "你加了 4。先求一份：18 ÷ 3 = 6。"
+      },
+      "42": {
+       "en": "That is the TOTAL. The question asks for the second person only.",
+       "zh": "那是总数。题目只问第二个人。"
+      },
+      "72": {
+       "en": "You multiplied 18 by 4. Find one part first: 18 ÷ 3.",
+       "zh": "你用 18 乘了 4。先求一份：18 ÷ 3。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 1 : 4. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 1 : 4。男生占全班的几分之几？",
+     "options": [
+      "1/4",
+      "4/5",
+      "1/1",
+      "1/5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 1 + 4 = 5 parts in total, and 1 are boys: 1/5.",
+      "zh": "一共 1 + 4 = 5 份，男生占 1 份：1/5。"
+     },
+     "wrong": {
+      "1/4": {
+       "en": "1/4 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
+       "zh": "1/4 是男生比女生。占全班的分数，分母要用总数（5）。"
+      },
+      "4/5": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/1": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 5 : 6. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 5 : 6。男生占全班的几分之几？",
+     "options": [
+      "5/6",
+      "5/11",
+      "6/11",
+      "1/5"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "There are 5 + 6 = 11 parts in total, and 5 are boys: 5/11.",
+      "zh": "一共 5 + 6 = 11 份，男生占 5 份：5/11。"
+     },
+     "wrong": {
+      "5/6": {
+       "en": "5/6 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
+       "zh": "5/6 是男生比女生。占全班的分数，分母要用总数（11）。"
+      },
+      "6/11": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/5": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20261218",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🏠",
+   "title": {
+    "en": "Simplifying ratios · Homework quiz",
+    "zh": "化简比 · 作业小测"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer.",
+    "zh": "先读主课本页面，再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on simplifying ratios.",
+    "zh": "我现在能回答关于化简比的问题。"
+   },
+   "questions": [
+    {
+     "q": "Simplify 36 : 48",
+     "qzh": "化简 36 : 48",
+     "options": [
+      "18 : 24",
+      "4 : 3",
+      "3 : 4",
+      "12 : 1"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The highest common factor of 36 and 48 is 12. 36 ÷ 12 = 3, 48 ÷ 12 = 4. So 3 : 4.",
+      "zh": "36 和 48 的最大公因数是 12。36 ÷ 12 = 3，48 ÷ 12 = 4。所以是 3 : 4。"
+     },
+     "wrong": {
+      "18 : 24": {
+       "en": "Good start, but it can be simplified more: both still divide by 6.",
+       "zh": "开头对了，但还能再化简：两个数还能被 6 整除。"
+      },
+      "4 : 3": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "12 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Sweets are shared in the ratio 1 : 4. The first person gets 100. How many does the second person get?",
+     "qzh": "糖果按 1 : 4 分。第一个人得到 100 颗。第二个人得到多少颗？",
+     "options": [
+      "400",
+      "104",
+      "500"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "One part: 100 ÷ 1 = 100. Second person: 4 × 100 = 400.",
+      "zh": "一份：100 ÷ 1 = 100。第二个人：4 × 100 = 400。"
+     },
+     "wrong": {
+      "104": {
+       "en": "You added 4. Find one part first: 100 ÷ 1 = 100.",
+       "zh": "你加了 4。先求一份：100 ÷ 1 = 100。"
+      },
+      "500": {
+       "en": "That is the TOTAL. The question asks for the second person only.",
+       "zh": "那是总数。题目只问第二个人。"
+      }
+     }
+    },
+    {
+     "q": "Share £500 between squash and water in the ratio 1 : 4. How much does squash get?",
+     "qzh": "把 £500 按 1 : 4 分给 squash 和 water。squash 得多少？",
+     "options": [
+      "£100",
+      "£400",
+      "£500"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Total parts: 1 + 4 = 5. One part: £500 ÷ 5 = £100. squash: 1 × £100 = £100.",
+      "zh": "总份数：1 + 4 = 5。一份：£500 ÷ 5 = £100。squash：1 × £100 = £100。"
+     },
+     "wrong": {
+      "£400": {
+       "en": "That is water's share. The question asks for squash.",
+       "zh": "那是 water 的份额。题目问的是 squash。"
+      },
+      "£500": {
+       "en": "Divide by the TOTAL number of parts, 5, not by 1.",
+       "zh": "要除以总份数 5，不是 1。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 25 : 100",
+     "qzh": "化简 25 : 100",
+     "options": [
+      "1 : 4",
+      "5 : 20",
+      "4 : 1",
+      "75 : 1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The highest common factor of 25 and 100 is 25. 25 ÷ 25 = 1, 100 ÷ 25 = 4. So 1 : 4.",
+      "zh": "25 和 100 的最大公因数是 25。25 ÷ 25 = 1，100 ÷ 25 = 4。所以是 1 : 4。"
+     },
+     "wrong": {
+      "5 : 20": {
+       "en": "Good start, but it can be simplified more: both still divide by 5.",
+       "zh": "开头对了，但还能再化简：两个数还能被 5 整除。"
+      },
+      "4 : 1": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "75 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Write 4 : 10 in the form 1 : n",
+     "qzh": "把 4 : 10 写成 1 : n 的形式",
+     "options": [
+      "1 : 2.5",
+      "1 : 6",
+      "1 : 0.4",
+      "4 : 1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Divide both by 4: 4 ÷ 4 = 1, 10 ÷ 4 = 2.5.",
+      "zh": "两个数都除以 4：4 ÷ 4 = 1，10 ÷ 4 = 2.5。"
+     },
+     "wrong": {
+      "1 : 6": {
+       "en": "Divide both numbers by the first number. Do not subtract.",
+       "zh": "两个数都除以第一个数，不要相减。"
+      },
+      "1 : 0.4": {
+       "en": "You divided 4 by 10. Divide 10 by 4 instead.",
+       "zh": "你算的是 4 ÷ 10。应该是 10 ÷ 4。"
+      },
+      "4 : 1": {
+       "en": "That is the form n : 1. The question asks for 1 : n.",
+       "zh": "那是 n : 1 的形式。题目要 1 : n。"
+      }
+     }
+    },
+    {
+     "q": "Write 2 : 9 in the form 1 : n",
+     "qzh": "把 2 : 9 写成 1 : n 的形式",
+     "options": [
+      "1 : 7",
+      "1 : 0.222",
+      "1 : 4.5",
+      "2 : 1"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Divide both by 2: 2 ÷ 2 = 1, 9 ÷ 2 = 4.5.",
+      "zh": "两个数都除以 2：2 ÷ 2 = 1，9 ÷ 2 = 4.5。"
+     },
+     "wrong": {
+      "1 : 7": {
+       "en": "Divide both numbers by the first number. Do not subtract.",
+       "zh": "两个数都除以第一个数，不要相减。"
+      },
+      "1 : 0.222": {
+       "en": "You divided 2 by 9. Divide 9 by 2 instead.",
+       "zh": "你算的是 2 ÷ 9。应该是 9 ÷ 2。"
+      },
+      "2 : 1": {
+       "en": "That is the form n : 1. The question asks for 1 : n.",
+       "zh": "那是 n : 1 的形式。题目要 1 : n。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 20 : 45",
+     "qzh": "化简 20 : 45",
+     "options": [
+      "9 : 4",
+      "4 : 9",
+      "25 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The highest common factor of 20 and 45 is 5. 20 ÷ 5 = 4, 45 ÷ 5 = 9. So 4 : 9.",
+      "zh": "20 和 45 的最大公因数是 5。20 ÷ 5 = 4，45 ÷ 5 = 9。所以是 4 : 9。"
+     },
+     "wrong": {
+      "9 : 4": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "25 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 16 : 24",
+     "qzh": "化简 16 : 24",
+     "options": [
+      "8 : 12",
+      "2 : 3",
+      "3 : 2",
+      "8 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The highest common factor of 16 and 24 is 8. 16 ÷ 8 = 2, 24 ÷ 8 = 3. So 2 : 3.",
+      "zh": "16 和 24 的最大公因数是 8。16 ÷ 8 = 2，24 ÷ 8 = 3。所以是 2 : 3。"
+     },
+     "wrong": {
+      "8 : 12": {
+       "en": "Good start, but it can be simplified more: both still divide by 4.",
+       "zh": "开头对了，但还能再化简：两个数还能被 4 整除。"
+      },
+      "3 : 2": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "8 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 7 : 2. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 7 : 2。男生占全班的几分之几？",
+     "options": [
+      "7/2",
+      "2/9",
+      "1/7",
+      "7/9"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 7 + 2 = 9 parts in total, and 7 are boys: 7/9.",
+      "zh": "一共 7 + 2 = 9 份，男生占 7 份：7/9。"
+     },
+     "wrong": {
+      "7/2": {
+       "en": "7/2 compares boys to GIRLS. A fraction of the class needs the TOTAL (9) on the bottom.",
+       "zh": "7/2 是男生比女生。占全班的分数，分母要用总数（9）。"
+      },
+      "2/9": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/7": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 12 : 18",
+     "qzh": "化简 12 : 18",
+     "options": [
+      "6 : 9",
+      "2 : 3",
+      "3 : 2",
+      "6 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The highest common factor of 12 and 18 is 6. 12 ÷ 6 = 2, 18 ÷ 6 = 3. So 2 : 3.",
+      "zh": "12 和 18 的最大公因数是 6。12 ÷ 6 = 2，18 ÷ 6 = 3。所以是 2 : 3。"
+     },
+     "wrong": {
+      "6 : 9": {
+       "en": "Good start, but it can be simplified more: both still divide by 3.",
+       "zh": "开头对了，但还能再化简：两个数还能被 3 整除。"
+      },
+      "3 : 2": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "6 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    }
+   ]
   }
  ]
 }

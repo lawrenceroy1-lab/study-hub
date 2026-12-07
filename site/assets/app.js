@@ -879,15 +879,7 @@
       return h('span', null, (a.icon || ICONS[a.type] || '⭐') + ' ' + (/^\d+\./.test(en) ? '' : (n + 1) + '. '), bi(title));
     };
     var book = (d.book || []).map(function (c) { var a = link('#/book/' + c, '📖 ' + c); a.onclick = function () { S.returnTo = { hash: location.hash, label: dayName(d) + ': ' + dayLabel(d.date) }; }; return a; });
-    var steps = [];
-    if (d.school && d.school.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('School homework with Roy\'s help: learn how, then copy onto your school paper', '学校作业（Roy 老师的帮助）：先学怎么做，再抄到学校作业纸上')),
-      h('div', { class: 'step-links' }, d.school.map(function (x) { return link('#/school/' + x.id, '🏫 ' + tx(x), 'go'); }))));
-    if (wwA) steps.push(h('li', null, h('div', { class: 'step-t' }, (wwA.sheetDays ? E('Words day: write your words sheet, then type the words and sentences', '单词日：写单词练习纸，然后打字练单词和句子') : E('Every day: Words of the Week (sheet, typing, sentences)', '每天：本周单词（练习纸、打字、句子）'))),
-      h('div', { class: 'step-links' }, link('#/w/' + w.week + '/' + wwA.id, '🔤 ' + L('My words', '我的单词'), 'go'))));
-    if (hw) {
-      if (book.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Read the Main Book', '读主课本')), h('div', { class: 'step-links' }, book)));
-      if (practice.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Practise (optional)', '练习（自选）')),
-        h('div', { class: 'step-links' }, practice.map(function (a, n) { return link('#/w/' + w.week + '/' + a.id, numbered(a, n)); }))));
+    function quizSteps(cls) {
       var lastTry = null;
       quizzes.forEach(function (a) {
         var tries = hwTries(w.week, a), last = tries[tries.length - 1], n = (a.questions || []).length;
@@ -897,12 +889,31 @@
         else btns.push(link(tryHref(w.week, a.id, tries.length), '✅ ' + L('Done', '完成') + ' · ' + last.right + ' / ' + last.total + ' · ' + L('see every answer', '看每道题'), 'done'),
           link(href, '🔁 ' + L('Try again', '再做一次')));
         if (last) lastTry = tryHref(w.week, a.id, tries.length);
-        steps.push(h('li', null, h('div', { class: 'step-t' }, E('Homework quiz: ' + n + ' questions. Try it as many times as you like.', '作业小测：' + n + ' 道题。可以做很多次。')),
+        steps.push(h('li', null, h('div', { class: 'step-t' }, (cls ? E('Class quiz: ' + n + ' questions. The ones you get wrong come back at the end.', '课堂小测：' + n + ' 道题。做错的题最后会再出现。') : E('Homework quiz: ' + n + ' questions. Try it as many times as you like.', '作业小测：' + n + ' 道题。可以做很多次。'))),
           h('div', { class: 'step-links' }, btns)));
       });
       if (quizzes.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Review: look at every answer and the right answers', '讲评：看每道题和正确答案')),
         h('div', { class: 'step-links' }, lastTry ? link(lastTry, '📋 ' + L('Open my Homework Review', '打开我的作业讲评'), 'go')
           : h('span', { class: 'muted small' }, L('Opens after you finish the quiz.', '做完小测后打开。')))));
+    }
+    var steps = [];
+    if (d.school && d.school.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('School homework with Roy\'s help: learn how, then copy onto your school paper', '学校作业（Roy 老师的帮助）：先学怎么做，再抄到学校作业纸上')),
+      h('div', { class: 'step-links' }, d.school.map(function (x) { return link('#/school/' + x.id, '🏫 ' + tx(x), 'go'); }))));
+    if (wwA) steps.push(h('li', null, h('div', { class: 'step-t' }, (wwA.sheetDays ? E('Words day: write your words sheet, then type the words and sentences', '单词日：写单词练习纸，然后打字练单词和句子') : E('Every day: Words of the Week (sheet, typing, sentences)', '每天：本周单词（练习纸、打字、句子）'))),
+      h('div', { class: 'step-links' }, link('#/w/' + w.week + '/' + wwA.id, '🔤 ' + L('My words', '我的单词'), 'go'))));
+    if (hw) {
+      if (book.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Read the Main Book', '读主课本')), h('div', { class: 'step-links' }, book)));
+      if (practice.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Practise (optional)', '练习（自选）')),
+        h('div', { class: 'step-links' }, practice.map(function (a, n) { return link('#/w/' + w.week + '/' + a.id, numbered(a, n)); }))));
+      quizSteps(false);
+    } else if (quizzes.length) {
+      /* 7 Dec 2026 class format: look back, learn on your own (ask Roy when stuck), class quiz, review */
+      steps.push(h('li', null, h('div', { class: 'step-t' }, E('Look back: last class and your homework mistakes, with Roy', '回顾：上节课和作业错题，和 Roy 一起')),
+        h('div', { class: 'step-links' }, link('#/review', '📋 ' + L('Open Homework Review', '打开作业讲评'), 'go'))));
+      if (book.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Learn: go through these Main Book pages on your own. Ask Roy when something is not clear.', '学习：自己看这些主课本页面。有不明白的就问 Roy。')), h('div', { class: 'step-links' }, book)));
+      if (practice.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Practise (optional)', '练习（自选）')),
+        h('div', { class: 'step-links' }, practice.map(function (a, n) { return link('#/w/' + w.week + '/' + a.id, numbered(a, n)); }))));
+      quizSteps(true);
     } else {
       if (book.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Learn with Roy: Main Book', '和 Roy 一起学：主课本')), h('div', { class: 'step-links' }, book)));
       if (acts.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Class practice with Roy', '和 Roy 一起练习')),
@@ -2487,6 +2498,7 @@
       clear(area);
       var last = tries[tries.length - 1];
       add(area, h('div', { class: 'card center' },
+        a.classQuiz ? h('div', { class: 'box teach', style: 'text-align:left' }, bi({ en: 'Class quiz. Answer every question on your own first, then press Submit. The ones you get wrong come back at the end, and then we look at every answer together.', zh: '课堂小测。先自己答完每一题，再按“提交”。做错的题最后会再出现，然后我们一起看每道题。' })) :
         h('div', { class: 'box teach', style: 'text-align:left' }, bi({ en: 'You can do this homework as many times as you like. Every try is timed. When you press Submit, the try is saved in 📋 Homework Review with every question, your answer and the right answer.',
           zh: '这份作业可以做很多次。每次都会计时。按“提交”后，这一次会保存在“📋 作业讲评”里，有每道题、你的答案和正确答案。' })),
         last ? h('p', { class: 'muted' }, L('Tries so far: ', '已做次数：') + tries.length + '  ·  ' + L('Last try: ', '上一次：') + last.when + '  ·  ' + last.right + ' / ' + last.total + '  ·  ⏱️ ' + fmtTime(last.secs)) : null,
@@ -2529,21 +2541,62 @@
       detail.unshift('try ' + tries.length);
       if (t.backs) detail.push('went back ' + t.backs + 'x');
       detail.push('aid:' + a.id);
-      t.id = record('Homework: ' + ctx.en, ctx.week, t.right, t.total, t.secs, detail, hwWrong(a, t));
+      t.id = record((a.classQuiz ? 'Class quiz: ' : 'Homework: ') + ctx.en, ctx.week, t.right, t.total, t.secs, detail, hwWrong(a, t));
       var mine = lsGet(K.tries, []); mine.push(t); lsSet(K.tries, mine);
       tries = hwTries(ctx.week, a);
       done(t);
     }
     function done(t) {
       clear(area); window.scrollTo(0, 0);
-      add(area, h('div', { class: 'card center' }, h('h2', null, '✅ ' + L('Homework submitted', '作业已提交')),
+      add(area, h('div', { class: 'card center' }, h('h2', null, '✅ ' + (a.classQuiz ? L('Quiz submitted', '小测已提交') : L('Homework submitted', '作业已提交'))),
         h('div', { class: 'bigscore' }, t.right + ' / ' + t.total),
         h('p', { class: 'praise' }, t.right === t.total ? praise() : L('Well done for finishing! Now look at every answer in Homework Review.', '完成了，真棒！现在去作业讲评看看每道题。')),
         h('p', { class: 'muted small' }, L('Try ', '第 ') + tries.length + L('', ' 次') + '  ·  ' + t.when + '  ·  ⏱️ ' + fmtTime(t.secs)),
+        t.right < t.total ? h('div', { class: 'box teach', style: 'text-align:left' }, bi({ en: 'Now try the ones you got wrong again. Each one explains itself after you answer.', zh: '现在把做错的题再做一遍。每题答完都会有讲解。' })) : null,
         h('div', { class: 'row center' },
-          h('a', { class: 'btn big', href: tryHref(ctx.week, a.id, tries.length) }, '📋 ' + L('See every answer', '看每道题的答案')),
+          t.right < t.total ? h('button', { class: 'btn big green', onclick: function () { retryWrong(t); } }, '🔁 ' + L('Try my wrong ones again (' + (t.total - t.right) + ')', '再做错题（' + (t.total - t.right) + '）')) : null,
+          h('a', { class: 'btn ' + (t.right < t.total ? 'ghost' : 'big'), href: tryHref(ctx.week, a.id, tries.length) }, '📋 ' + L('See every answer', '看每道题的答案')),
           h('button', { class: 'btn ghost', onclick: begin }, '🔁 ' + L('Try again', '再做一次')),
           h('a', { class: 'btn ghost', href: (ctx && ctx.back) || '#/' }, (ctx && ctx.back && ctx.back !== '#/') ? L('Back to this day', '回到这一天') : L('Back to Today', '回到今天')))));
+    }
+    /* 7 Dec 2026: after a try, the wrong ones come back one by one (with the why) until every one is right */
+    function retryWrong(t) {
+      var queue = qs.map(function (q, n) { return n; }).filter(function (n) { return t.ans[n] !== qs[n].answer; });
+      var total = queue.length, firstGo = 0, tries2 = 0, seen = {};
+      function one() {
+        clear(area); window.scrollTo(0, 0);
+        if (!queue.length) {
+          record('Wrong ones again: ' + ctx.en, ctx.week, firstGo, total, 0, ['aid:' + a.id, 'answers given ' + tries2], []);
+          add(area, h('div', { class: 'card center' }, h('h2', null, '🌟 ' + L('All fixed!', '全部改对了！')),
+            h('p', { class: 'praise' }, L('You got every wrong one right in the end. ', '错题最后全都做对了。') + praise()),
+            h('p', { class: 'muted' }, L('Right the first time this round: ', '这一轮一次就对：') + firstGo + ' / ' + total),
+            h('div', { class: 'row center' },
+              h('a', { class: 'btn big', href: tryHref(ctx.week, a.id, tries.length) }, '📋 ' + L('See every answer', '看每道题的答案')),
+              h('a', { class: 'btn ghost', href: (ctx && ctx.back) || '#/' }, L('Back', '返回')))));
+          return;
+        }
+        var n = queue[0], q = qs[n], fb = h('div', null), done1 = false;
+        var btns = q.options.map(function (o, j) {
+          return h('button', { class: 'ansbtn c' + (j % 4), onclick: function () {
+            if (done1) return; done1 = true; tries2++;
+            var ok = j === q.answer; allColour(btns, ok);
+            queue.shift();
+            if (ok) { if (!seen[n]) firstGo++; } else { seen[n] = 1; queue.push(n); }
+            add(fb, h('div', { class: 'box ' + (ok ? 'ans pop' : 'bad') },
+              h('div', { class: ok ? 'praise' : 'oops' }, ok ? '⭐ ' + praise() : T('notQuite') + ' ' + L('It will come back at the end.', '它会在最后再出现。')),
+              !ok ? h('div', { class: 'q-text' }, '✅ ', OT(q, q.options[q.answer])) : null,
+              whyBox(q, q.options[j], 'why-box')),
+              h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: one }, queue.length ? T('next') : T('finish'))));
+            fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          } }, h('span', { class: 'shape' }, SHAPES[j % 4]), h('span', null, OT(q, o)));
+        });
+        add(area, h('div', { class: 'card' },
+          h('div', { class: 'stats' }, h('span', null, '🔁 ' + L('Wrong ones again', '再做错题')), h('span', null, L('Left: ', '还剩：') + queue.length)),
+          q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null, q.clue ? clueFig(q.clue) : null,
+          h('div', { class: 'box q' }, QT(q)),
+          h('div', { class: 'answers' }, btns), fb));
+      }
+      one();
     }
   };
 
