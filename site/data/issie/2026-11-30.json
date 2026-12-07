@@ -193,7 +193,8 @@
     "tq-mapdrill",
     "sci-cards",
     "health-cards",
-    "mid-eng"
+    "mid-eng",
+    "class-20261207"
    ],
    "book": [
     "W15",
@@ -25417,6 +25418,837 @@
     "zh": "我会做数学复习卷的题。"
    },
    "count": 15
+  },
+  {
+   "id": "class-20261207",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: Maths: expressions and equations + science review + ASEAN + health + English usage",
+    "zh": "课堂小测：数学：式子与方程 + 科学复习 + 东盟 + 健康 + 英语用法"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on maths: expressions and equations + science review + asean + health + english usage.",
+    "zh": "我现在能回答关于数学：式子与方程 + 科学复习 + 东盟 + 健康 + 英语用法的问题。"
+   },
+   "questions": [
+    {
+     "id": "7.9-0",
+     "level": "basic",
+     "q": "Which is equivalent to 4(x + 2)?",
+     "qzh": "哪个等于 4(x + 2)？",
+     "options": [
+      "4x + 2",
+      "8x",
+      "x + 8",
+      "4x + 8"
+     ],
+     "ozh": {
+      "4x + 2": "",
+      "8x": "",
+      "x + 8": "",
+      "4x + 8": ""
+     },
+     "answer": 3,
+     "why": {
+      "en": "4(x + 2) = 4x + 8.",
+      "zh": "4(x + 2) = 4x + 8。"
+     },
+     "wrong": {
+      "4x + 2": {
+       "en": "4 × 2 = 8.",
+       "zh": "4 × 2 = 8。"
+      },
+      "x + 8": {
+       "en": "x must be × 4.",
+       "zh": "x 要乘 4。"
+      },
+      "8x": {
+       "en": "4x and 8 are unlike terms.",
+       "zh": "4x 和 8 不能合并。"
+      }
+     },
+     "hints": [
+      {
+       "en": "Multiply 4 by both terms.",
+       "zh": "4 乘两项。"
+      },
+      {
+       "en": "4 × x and 4 × 2.",
+       "zh": "4 × x 和 4 × 2。"
+      }
+     ]
+    },
+    {
+     "q": "Simplify (8x + 5x)",
+     "qzh": "化简 (8x + 5x)",
+     "options": [
+      "13x",
+      "13",
+      "40x"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "8 + 5 = 13. Answer: 13x.",
+      "zh": "8 + 5 = 13。答案：13x。"
+     },
+     "wrong": {
+      "13": {
+       "en": "Keep the x.",
+       "zh": "要保留 x。"
+      },
+      "40x": {
+       "en": "Add the coefficients, do not multiply.",
+       "zh": "系数相加，不要乘。"
+      }
+     },
+     "img": "issie/m3-like-terms.svg"
+    },
+    {
+     "id": "8.9-5",
+     "level": "basic",
+     "q": "Write: k is fewer than 20",
+     "qzh": "写出：k 少于 20",
+     "options": [
+      "k ≥ 20",
+      "k < 20",
+      "k ≤ 20",
+      "k > 20"
+     ],
+     "ozh": {
+      "k ≥ 20": "",
+      "k < 20": "",
+      "k ≤ 20": "",
+      "k > 20": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "Fewer than 20: k < 20.",
+      "zh": "少于 20：k < 20。"
+     },
+     "wrong": {
+      "k ≤ 20": {
+       "en": "Fewer than does not include 20.",
+       "zh": "少于不包括 20。"
+      },
+      "k > 20": {
+       "en": "Fewer means less.",
+       "zh": "少于是小于。"
+      },
+      "k ≥ 20": {
+       "en": "That means 20 or more.",
+       "zh": "那是 20 或更多。"
+      }
+     }
+    },
+    {
+     "q": "To plot the point (2, 6), you go...",
+     "options": [
+      "2 across, then 6 up",
+      "6 across, then 2 up",
+      "2 up, then 6 across",
+      "8 across"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "In a point (x, y), the FIRST number is x: go across. The SECOND number is y: go up. Think \"walk to the lift, then go up\": 2 across, then 6 up.",
+      "zh": "点 (x, y) 里第一个数是 x：横着走。第二个数是 y：往上走。想成“先走到电梯，再上楼”：先往右 2，再往上 6。"
+     },
+     "wrong": {
+      "6 across, then 2 up": {
+       "en": "This swaps the numbers. That is the point (6, 2), a different place.",
+       "zh": "这把两个数换了，那是点 (6, 2)，是另一个位置。"
+      },
+      "2 up, then 6 across": {
+       "en": "Across always comes first. Going up first plots (6, 2) instead.",
+       "zh": "一定先横着走。先往上会画成 (6, 2)。"
+      },
+      "8 across": {
+       "en": "2 + 6 = 8, but you never add the two numbers. They give two separate directions.",
+       "zh": "2 + 6 = 8，但两个数不能相加，它们是两个不同的方向。"
+      }
+     },
+     "qzh": "要画点 (2, 6)，你要……",
+     "ozh": {
+      "2 across, then 6 up": "先往右 2，再往上 6",
+      "6 across, then 2 up": "先往右 6，再往上 2",
+      "2 up, then 6 across": "先往上 2，再往右 6",
+      "8 across": "往右 8"
+     }
+    },
+    {
+     "id": "7.3-0",
+     "level": "misconception",
+     "q": "Write: 8 less than n",
+     "qzh": "写出：比 n 少 8",
+     "options": [
+      "8n",
+      "8 − n",
+      "n − 8",
+      "n + 8"
+     ],
+     "ozh": {
+      "8n": "",
+      "8 − n": "",
+      "n − 8": "",
+      "n + 8": ""
+     },
+     "answer": 2,
+     "why": {
+      "en": "8 less than n means start with n and take away 8: n − 8.",
+      "zh": "比 n 少 8：从 n 开始减 8：n − 8。"
+     },
+     "wrong": {
+      "8 − n": {
+       "en": "'Less than' flips the order: take 8 away FROM n.",
+       "zh": "less than 会反转顺序：从 n 里减去 8。"
+      },
+      "8n": {
+       "en": "8n means 8 × n.",
+       "zh": "8n 是 8 × n。"
+      },
+      "n + 8": {
+       "en": "Less means subtract, not add.",
+       "zh": "少是减，不是加。"
+      }
+     },
+     "hints": [
+      {
+       "en": "Which number do we start with?",
+       "zh": "从哪个数开始？"
+      },
+      {
+       "en": "Start with n, then subtract 8.",
+       "zh": "从 n 开始，再减 8。"
+      }
+     ]
+    },
+    {
+     "q": "If x = 4, x² + 1 = ?",
+     "options": [
+      "9",
+      "17"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Put 4 in for x and do the exponent first: x² = 4 × 4 = 16, then 16 + 1 = 17.",
+      "zh": "把 x 换成 4，先算指数：x² = 4 × 4 = 16，再 16 + 1 = 17。"
+     },
+     "wrong": {
+      "9": {
+       "en": "9 uses 4 × 2 = 8 for x². But x² means x × x = 4 × 4 = 16.",
+       "zh": "9 是把 x² 算成 4 × 2 = 8。但 x² 是 x × x = 4 × 4 = 16。"
+      }
+     },
+     "qzh": "如果 x = 4，x² + 1 等于多少？"
+    },
+    {
+     "id": "8.4-3",
+     "level": "apply",
+     "q": "n − 2.5 = 4. n = ?",
+     "qzh": "n − 2.5 = 4，n = ?",
+     "options": [
+      "1.5",
+      "6.5",
+      "10",
+      "4"
+     ],
+     "ozh": {
+      "1.5": "",
+      "6.5": "",
+      "10": "",
+      "4": ""
+     },
+     "answer": 1,
+     "why": {
+      "en": "n = 4 + 2.5 = 6.5. Check: 6.5 − 2.5 = 4.",
+      "zh": "n = 4 + 2.5 = 6.5。"
+     },
+     "wrong": {
+      "1.5": {
+       "en": "Undo − 2.5 by adding 2.5.",
+       "zh": "加 2.5 抵消。"
+      },
+      "10": {
+       "en": "Add, do not multiply.",
+       "zh": "加，不是乘。"
+      },
+      "4": {
+       "en": "4 is the answer after subtracting.",
+       "zh": "4 是减后的结果。"
+      }
+     }
+    },
+    {
+     "q": "About how much of the air is oxygen?",
+     "qzh": "空气中大约多少是氧气？",
+     "options": [
+      "21%",
+      "78%",
+      "1%",
+      "50%"
+     ],
+     "ozh": {
+      "21%": "21%",
+      "78%": "78%",
+      "1%": "1%",
+      "50%": "50%"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Oxygen is about 21% of the air. Nitrogen is about 78%.",
+      "zh": "氧气约占 21%，氮气约占 78%。"
+     },
+     "wrong": {
+      "78%": {
+       "en": "78% is nitrogen, the most common gas.",
+       "zh": "78% 是氮气，最多的气体。"
+      },
+      "1%": {
+       "en": "About 1% is argon and other gases.",
+       "zh": "约 1% 是氩气等其他气体。"
+      },
+      "50%": {
+       "en": "No gas is half the air. Nitrogen 78%, oxygen 21%.",
+       "zh": "没有气体占一半：氮气 78%，氧气 21%。"
+      }
+     },
+     "img": "issie/w10-gases.svg"
+    },
+    {
+     "q": "Which tool measures temperature, and in which unit?",
+     "qzh": "哪种工具测量温度？单位是什么？",
+     "options": [
+      "thermometer, °C",
+      "barometer, mb",
+      "hygrometer, %",
+      "anemometer, km/h"
+     ],
+     "ozh": {
+      "thermometer, °C": "温度计，°C",
+      "barometer, mb": "气压计，mb",
+      "hygrometer, %": "湿度计，%",
+      "anemometer, km/h": "风速计，km/h"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A thermometer measures temperature in degrees Celsius (°C).",
+      "zh": "温度计测量温度，单位是摄氏度（°C）。"
+     },
+     "wrong": {
+      "barometer, mb": {
+       "en": "A barometer measures air PRESSURE in millibars, not temperature.",
+       "zh": "气压计测量气压，单位是毫巴，不是温度。"
+      },
+      "hygrometer, %": {
+       "en": "A hygrometer measures HUMIDITY (water in the air) in percent.",
+       "zh": "湿度计测量湿度（空气中的水汽），单位是百分比。"
+      },
+      "anemometer, km/h": {
+       "en": "An anemometer measures WIND SPEED in km/h.",
+       "zh": "风速计测量风速，单位是 km/h。"
+      }
+     },
+     "img": "issie/w11-station.svg"
+    },
+    {
+     "q": "Weather is today. Climate is...",
+     "options": [
+      "the usual weather over many years",
+      "next week's weather"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Climate = many years.",
+      "zh": "气候 = 很多年。"
+     },
+     "wrong": {
+      "next week's weather": {
+       "en": "Next week's weather is still weather, just a forecast. Climate is the pattern over 30 years or more.",
+       "zh": "下周的天气还是天气，只是预报。气候是 30 年以上的规律。"
+      }
+     },
+     "qzh": "天气是今天的。气候是……",
+     "ozh": {
+      "the usual weather over many years": "很多年通常的天气",
+      "next week's weather": "下周的天气"
+     },
+     "img": "issie/w1-weather-climate.svg"
+    },
+    {
+     "q": "A hurricane and a tornado both...",
+     "options": [
+      "form over warm oceans",
+      "last for weeks",
+      "spin around low air pressure",
+      "are hundreds of km wide"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Both spin around a low-pressure centre. Only hurricanes form over oceans and last long.",
+      "zh": "两者都围着低气压中心旋转。只有飓风在海上形成、持续很久。"
+     },
+     "wrong": {
+      "form over warm oceans": {
+       "en": "Only hurricanes form over warm oceans. Tornadoes form over LAND.",
+       "zh": "只有飓风在温暖的海上形成。龙卷风在陆地上形成。"
+      },
+      "last for weeks": {
+       "en": "Hurricanes can last weeks, but tornadoes last only minutes.",
+       "zh": "飓风能持续几周，但龙卷风只有几分钟。"
+      },
+      "are hundreds of km wide": {
+       "en": "Hurricanes are hundreds of km wide, but tornadoes are usually less than 1 km.",
+       "zh": "飓风有几百公里宽，但龙卷风通常不到 1 公里。"
+      }
+     },
+     "qzh": "飓风和龙卷风都……",
+     "ozh": {
+      "form over warm oceans": "在温暖的海上形成",
+      "last for weeks": "持续几个星期",
+      "spin around low air pressure": "绕着低气压旋转",
+      "are hundreds of km wide": "有几百公里宽"
+     },
+     "img": "issie/w14-compare.svg"
+    },
+    {
+     "q": "Which tool measures air pressure?",
+     "qzh": "哪种工具测量气压？",
+     "options": [
+      "barometer",
+      "thermometer",
+      "hygrometer",
+      "anemometer"
+     ],
+     "ozh": {
+      "barometer": "气压计",
+      "thermometer": "温度计",
+      "hygrometer": "湿度计",
+      "anemometer": "风速计"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A barometer measures air pressure, in millibars (mb) or hPa.",
+      "zh": "气压计测量气压，单位是毫巴或百帕。"
+     },
+     "wrong": {
+      "thermometer": {
+       "en": "A thermometer measures temperature.",
+       "zh": "温度计测温度。"
+      },
+      "hygrometer": {
+       "en": "A hygrometer measures humidity.",
+       "zh": "湿度计测湿度。"
+      },
+      "anemometer": {
+       "en": "An anemometer measures wind speed.",
+       "zh": "风速计测风速。"
+      }
+     },
+     "img": "issie/w11-pressure.svg"
+    },
+    {
+     "q": "The Sun warms Earth across empty space. This is...",
+     "qzh": "太阳隔着太空温暖地球，这是……",
+     "options": [
+      "radiation",
+      "conduction",
+      "convection",
+      "condensation"
+     ],
+     "ozh": {
+      "radiation": "辐射",
+      "conduction": "传导",
+      "convection": "对流",
+      "condensation": "凝结"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Radiation can travel through empty space as rays. Nothing needs to touch.",
+      "zh": "辐射能以射线穿过太空，不需要接触。"
+     },
+     "wrong": {
+      "conduction": {
+       "en": "Conduction needs touching. Space is empty.",
+       "zh": "传导需要接触，太空是空的。"
+      },
+      "convection": {
+       "en": "Convection needs a moving liquid or gas. Space has none.",
+       "zh": "对流需要流动的液体或气体，太空没有。"
+      },
+      "condensation": {
+       "en": "Condensation is gas turning to liquid.",
+       "zh": "凝结是气体变液体。"
+      }
+     },
+     "img": "issie/w12-radiation.svg"
+    },
+    {
+     "q": "Pho is from which country?",
+     "qzh": "Pho（越南河粉，传统食物）来自哪个国家？",
+     "options": [
+      "Vietnam",
+      "Thailand",
+      "Myanmar",
+      "Laos (Lao PDR)"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Pho is from Vietnam.",
+      "zh": "Pho（越南河粉）来自越南。"
+     },
+     "wrong": {
+      "Thailand": {
+       "en": "Thailand has Pad Thai, not Pho.",
+       "zh": "泰国有 Pad Thai，不是 Pho（越南河粉）。"
+      },
+      "Myanmar": {
+       "en": "Myanmar has Mohinga, not Pho.",
+       "zh": "缅甸有 Mohinga，不是 Pho（越南河粉）。"
+      },
+      "Laos (Lao PDR)": {
+       "en": "Pho is from Vietnam, not Laos (Lao PDR).",
+       "zh": "Pho（越南河粉）来自越南，不是老挝。"
+      }
+     },
+     "ozh": {
+      "Vietnam": "越南",
+      "Thailand": "泰国",
+      "Myanmar": "缅甸",
+      "Laos (Lao PDR)": "老挝"
+     }
+    },
+    {
+     "q": "Sort it out: \"Longyi\" goes under which category?",
+     "qzh": "分类：“Longyi”属于哪一类？",
+     "options": [
+      "Traditional Clothing",
+      "Traditional Food",
+      "Currency",
+      "Religion"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Longyi: Traditional Clothing.",
+      "zh": "Longyi：传统服装。"
+     },
+     "wrong": {
+      "Traditional Food": {
+       "en": "Longyi is traditional clothing, not a traditional food.",
+       "zh": "Longyi 是传统服装，不是传统食物。"
+      },
+      "Currency": {
+       "en": "Longyi is traditional clothing, not a currency.",
+       "zh": "Longyi 是传统服装，不是货币。"
+      },
+      "Religion": {
+       "en": "Longyi is traditional clothing, not a religion.",
+       "zh": "Longyi 是传统服装，不是宗教。"
+      }
+     },
+     "ozh": {
+      "Traditional Clothing": "传统服装",
+      "Traditional Food": "传统食物",
+      "Currency": "货币",
+      "Religion": "宗教"
+     },
+     "img": "issie/ss4-sort.svg"
+    },
+    {
+     "q": "Fact checker: \"Indonesia is famous for the Shwedagon Pagoda.\" Choose the correct sentence.",
+     "qzh": "事实检查：“印度尼西亚以仰光大金寺闻名。”选出正确的句子。",
+     "options": [
+      "Myanmar is famous for the Shwedagon Pagoda.",
+      "CORRECT as it is"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Myanmar is famous for the Shwedagon Pagoda.",
+      "zh": "缅甸以仰光大金寺闻名。"
+     },
+     "wrong": {
+      "CORRECT as it is": {
+       "en": "It has a mistake. Myanmar is famous for the Shwedagon Pagoda.",
+       "zh": "这句有错。缅甸以仰光大金寺闻名。"
+      }
+     },
+     "ozh": {
+      "Myanmar is famous for the Shwedagon Pagoda.": "缅甸以仰光大金寺闻名。",
+      "CORRECT as it is": "原句正确"
+     }
+    },
+    {
+     "q": "Malaysia is made of two parts. What are they?",
+     "qzh": "马来西亚由哪两部分组成？",
+     "options": [
+      "West (Peninsular) Malaysia and East Malaysia",
+      "North Malaysia and South Malaysia",
+      "Malaysia and Singapore",
+      "Borneo and Sumatra"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "West (Peninsular) Malaysia borders Thailand and Singapore. East Malaysia borders Indonesia and Brunei.",
+      "zh": "西马（半岛）与泰国和新加坡相邻。东马与印度尼西亚和文莱相邻。"
+     },
+     "wrong": {
+      "North Malaysia and South Malaysia": {
+       "en": "The two parts are WEST and EAST, with sea between them.",
+       "zh": "两部分是西马和东马，中间隔着海。"
+      },
+      "Malaysia and Singapore": {
+       "en": "Singapore is its own country.",
+       "zh": "新加坡是一个独立的国家。"
+      },
+      "Borneo and Sumatra": {
+       "en": "Sumatra is part of Indonesia. East Malaysia is on Borneo, but the two parts are called West and East Malaysia.",
+       "zh": "苏门答腊属于印度尼西亚。东马在婆罗洲上，但两部分叫西马和东马。"
+      }
+     },
+     "ozh": {
+      "West (Peninsular) Malaysia and East Malaysia": "西马（半岛）和东马",
+      "North Malaysia and South Malaysia": "北马和南马",
+      "Malaysia and Singapore": "马来西亚和新加坡",
+      "Borneo and Sumatra": "婆罗洲和苏门答腊"
+     }
+    },
+    {
+     "q": "What is the name of the agreement that started ASEAN?",
+     "qzh": "成立东盟的协议叫什么？",
+     "options": [
+      "the Bangkok Declaration",
+      "the Jakarta Declaration",
+      "the SEA Games",
+      "the Mekong Agreement"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The Bangkok Declaration (1967) started ASEAN. It was signed in Bangkok, Thailand.",
+      "zh": "《曼谷宣言》（1967 年）成立了东盟，在泰国曼谷签署。"
+     },
+     "wrong": {
+      "the Jakarta Declaration": {
+       "en": "Jakarta is where the ASEAN Secretariat (office) is, not where ASEAN started.",
+       "zh": "雅加达是东盟秘书处（办公室）所在地，不是东盟成立的地方。"
+      },
+      "the SEA Games": {
+       "en": "The SEA Games are a sports event.",
+       "zh": "东南亚运动会是体育比赛。"
+      },
+      "the Mekong Agreement": {
+       "en": "This is not the ASEAN agreement.",
+       "zh": "这不是成立东盟的协议。"
+      }
+     },
+     "ozh": {
+      "the Bangkok Declaration": "《曼谷宣言》",
+      "the Jakarta Declaration": "《雅加达宣言》",
+      "the SEA Games": "东南亚运动会",
+      "the Mekong Agreement": "《湄公河协议》"
+     }
+    },
+    {
+     "q": "Who am I? I am famous for Angkor Wat and celebrate Khmer New Year.",
+     "qzh": "我是谁？我以吴哥窟闻名，庆祝高棉新年。",
+     "options": [
+      "Cambodia",
+      "Thailand",
+      "Laos (Lao PDR)"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The clues match Cambodia. Cambodia: Angkor Wat, Khmer New Year, Riel, capital Phnom Penh.",
+      "zh": "线索说的是Cambodia。柬埔寨：吴哥窟、高棉新年、瑞尔、首都金边。"
+     },
+     "wrong": {
+      "Thailand": {
+       "en": "Not Thailand. Thailand: Songkran, Pad Thai, Baht, capital Bangkok.",
+       "zh": "不是 Thailand。泰国：宋干节、泰式炒河粉、泰铢、首都曼谷。"
+      },
+      "Laos (Lao PDR)": {
+       "en": "Not Laos (Lao PDR). Laos: landlocked (no sea), capital Vientiane, Patuxai.",
+       "zh": "不是 Laos (Lao PDR)。老挝：内陆国（没有海）、首都万象、凯旋门。"
+      }
+     },
+     "ozh": {
+      "Cambodia": "柬埔寨",
+      "Thailand": "泰国",
+      "Laos (Lao PDR)": "老挝"
+     },
+     "img": "issie/ss-card-cambodia.svg"
+    },
+    {
+     "q": "Which is a possible sign of TB?",
+     "qzh": "下面哪个可能是肺结核的症状？",
+     "options": [
+      "coughing that continues for several weeks",
+      "a short sneeze once",
+      "itchy feet",
+      "feeling sleepy after lunch"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Signs in the lesson: coughing for several weeks, chest pain, and in serious cases phlegm with blood.",
+      "zh": "课上的症状：咳嗽好几个星期、胸痛，严重时痰里带血。"
+     },
+     "wrong": {
+      "a short sneeze once": {
+       "en": "One sneeze is normal. TB coughing lasts for WEEKS.",
+       "zh": "打一个喷嚏很正常。肺结核的咳嗽持续好几个星期。"
+      },
+      "itchy feet": {
+       "en": "Itchy feet are not a TB sign.",
+       "zh": "脚痒不是肺结核症状。"
+      },
+      "feeling sleepy after lunch": {
+       "en": "That is normal, not a TB sign.",
+       "zh": "那很正常，不是肺结核症状。"
+      }
+     },
+     "ozh": {
+      "coughing that continues for several weeks": "连续咳嗽好几个星期",
+      "a short sneeze once": "打一个短喷嚏",
+      "itchy feet": "脚痒",
+      "feeling sleepy after lunch": "午饭后想睡觉"
+     }
+    },
+    {
+     "q": "Who is a trusted adult?",
+     "qzh": "谁是可信任的大人？",
+     "options": [
+      "a parent, guardian or teacher",
+      "a stranger with a nice smile",
+      "someone you met online",
+      "anyone who gives you gifts"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Trusted adults: parent, guardian, teacher, an older responsible family member.",
+      "zh": "可信任的大人：父母、监护人、老师、年长可靠的家人。"
+     },
+     "wrong": {
+      "a stranger with a nice smile": {
+       "en": "Appearance does not prove safety.",
+       "zh": "外表不能证明安全。"
+      },
+      "someone you met online": {
+       "en": "You do not really know them.",
+       "zh": "你并不真的认识他们。"
+      },
+      "anyone who gives you gifts": {
+       "en": "Do not accept suspicious gifts.",
+       "zh": "不要接受可疑的礼物。"
+      }
+     },
+     "ozh": {
+      "a parent, guardian or teacher": "父母、监护人或老师",
+      "a stranger with a nice smile": "笑容好看的陌生人",
+      "someone you met online": "网上认识的人",
+      "anyone who gives you gifts": "任何送你礼物的人"
+     }
+    },
+    {
+     "q": "Why can a quarry be dangerous?",
+     "qzh": "为什么采石场会危险？",
+     "options": [
+      "It can suddenly become very deep",
+      "It is always too hot"
+     ],
+     "ozh": {
+      "It can suddenly become very deep": "会突然变得很深",
+      "It is always too hot": "总是太热"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The bottom can drop suddenly.",
+      "zh": "水底会突然变深。"
+     },
+     "wrong": {
+      "It is always too hot": {
+       "en": "The danger is sudden depth.",
+       "zh": "危险是突然变深。"
+      }
+     }
+    },
+    {
+     "q": "Sophie gave the book to ___.",
+     "options": [
+      "he",
+      "him"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "\"To\" is a preposition, and after a preposition we use an OBJECT pronoun: me, him, her, us, them. So: to him.",
+      "zh": "to 是介词，介词后面用宾格代词：me、him、her、us、them。所以是 to him。"
+     },
+     "wrong": {
+      "he": {
+       "en": "\"He\" is a SUBJECT pronoun, for the one doing the action (He reads). After \"to\" it must be him.",
+       "zh": "he 是主格，用于做动作的人（He reads）。to 后面要用 him。"
+      }
+     },
+     "qzh": "Sophie 把书给了 ___。（选 him 或 he）",
+     "ozh": {
+      "him": ""
+     }
+    },
+    {
+     "q": "Which is correct on a flyer?",
+     "options": [
+      "There will be fewer queues this year.",
+      "There will be less queues this year."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Queues can be COUNTED (one queue, two queues), and countable things take \"fewer\".",
+      "zh": "队伍可以数（one queue、two queues），可数的东西用 fewer。"
+     },
+     "wrong": {
+      "There will be less queues this year.": {
+       "en": "\"Less\" is for things you cannot count, like time or water. Queues can be counted, so fewer.",
+       "zh": "less 用于不能数的东西，比如时间、水。队伍可以数，所以用 fewer。"
+      }
+     },
+     "qzh": "传单上哪一句是正确的？",
+     "ozh": {
+      "There will be fewer queues this year.": "",
+      "There will be less queues this year.": ""
+     }
+    },
+    {
+     "q": "___ and I walked to school.",
+     "options": [
+      "He",
+      "Him"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The gap is part of the SUBJECT, the people doing the walking. Subjects take subject pronouns (I, he, she, we, they). Cover \"and I\": He walked to school.",
+      "zh": "空格是主语的一部分，是走路的人。主语用主格代词（I、he、she、we、they）。遮住 and I：He walked to school。"
+     },
+     "wrong": {
+      "Him": {
+       "en": "\"Him\" is an OBJECT pronoun (I saw him). Cover \"and I\": \"Him walked to school\" sounds wrong.",
+       "zh": "him 是宾格（I saw him）。遮住 and I：Him walked to school 听起来不对。"
+      }
+     },
+     "qzh": "___ 和我一起走路去学校。（选 He 或 Him）",
+     "ozh": {
+      "Him": ""
+     },
+     "img": "issie/e4-subject.svg"
+    }
+   ]
   }
  ]
 }

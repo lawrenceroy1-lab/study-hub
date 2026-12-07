@@ -4186,6 +4186,2415 @@
     "zh": "我完成了全部 50 道模拟题。"
    },
    "timed": false
+  },
+  {
+   "id": "class-20261208",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: Fractions",
+    "zh": "课堂小测：分数"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on fractions.",
+    "zh": "我现在能回答关于分数的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which is the same as 2/7 ÷ 3/5?",
+     "options": [
+      "2/7 × 5/3",
+      "7/2 × 3/5",
+      "2/7 × 3/5",
+      "7/2 × 5/3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep the first fraction, change ÷ to ×, flip only the second: 2/7 × 5/3.",
+      "zh": "第一个分数不变，÷ 变 ×，只把第二个倒过来：2/7 × 5/3。"
+     },
+     "wrong": {
+      "7/2 × 3/5": {
+       "en": "This flips the FIRST fraction and not the second. Keep the first, flip the second.",
+       "zh": "这倒了第一个分数，没倒第二个。第一个不变，倒第二个。"
+      },
+      "2/7 × 3/5": {
+       "en": "This changes ÷ to × but forgets to flip 3/5.",
+       "zh": "这把 ÷ 变成了 ×，但忘了把 3/5 倒过来。"
+      },
+      "7/2 × 5/3": {
+       "en": "This flips BOTH fractions. Only the second one is flipped.",
+       "zh": "这把两个分数都倒了。只倒第二个。"
+      }
+     },
+     "qzh": "哪一个和 2/7 ÷ 3/5 一样？",
+     "example": {
+      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
+      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
+     },
+     "img": "daisy/m4-divide.jpg"
+    },
+    {
+     "q": "3/4 × 4/5 = ?",
+     "options": [
+      "7/9",
+      "3/5",
+      "4/5",
+      "12/9"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Top × top = 3 × 4 = 12, bottom × bottom = 4 × 5 = 20, so 12/20. Simplify (÷ 4): 3/5.",
+      "zh": "分子 3 × 4 = 12，分母 4 × 5 = 20，得 12/20。约分（÷ 4）：3/5。"
+     },
+     "wrong": {
+      "7/9": {
+       "en": "Multiply fractions straight across: top × top, bottom × bottom. Never add them.",
+       "zh": "分数相乘直接横着乘：分子乘分子，分母乘分母。不能相加。"
+      },
+      "4/5": {
+       "en": "4/5 is just the second fraction. You must multiply BOTH fractions.",
+       "zh": "4/5 只是第二个分数。两个分数都要乘。"
+      },
+      "12/9": {
+       "en": "12/9 multiplies the tops but ADDS the bottoms (4 + 5). Bottoms must be multiplied: 20.",
+       "zh": "12/9 分子乘了，分母却加了（4 + 5）。分母要相乘：20。"
+      }
+     },
+     "qzh": "3/4 × 4/5 = ？",
+     "example": {
+      "en": "2/3 × 3/4: top × top = 6, bottom × bottom = 12. 6/12 = 1/2.",
+      "zh": "2/3 × 3/4：分子乘分子 = 6，分母乘分母 = 12，6/12 = 1/2。"
+     },
+     "img": "daisy/m4-multiply.jpg"
+    },
+    {
+     "q": "1/2 ÷ 4 = ?",
+     "qzh": "1/2 ÷ 4 = ？",
+     "options": [
+      "1/8",
+      "2",
+      "8"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep, Change, Flip: 1/2 × 1/4 = 1/8 = 1/8.",
+      "zh": "不变、变号、倒过来：1/2 × 1/4 = 1/8。"
+     },
+     "wrong": {
+      "2": {
+       "en": "You multiplied without flipping. Keep, Change, Flip.",
+       "zh": "没有倒过来就乘了。不变、变号、倒过来。"
+      },
+      "8": {
+       "en": "You flipped the FIRST number. Flip only the second one.",
+       "zh": "你把第一个数倒过来了，只倒第二个。"
+      }
+     },
+     "example": {
+      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
+      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
+     },
+     "img": "daisy/m4-divide.jpg"
+    },
+    {
+     "q": "1 1/3 × 1/2 = ?",
+     "qzh": "1 1/3 × 1/2 = ？",
+     "options": [
+      "1 5/6",
+      "2/3",
+      "5/6"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Step 1: 1 1/3 = 4/3. Step 2: 4/3 × 1/2 = 4/6. Step 3: simplify: 4/6 = 2/3.",
+      "zh": "第 1 步：1 1/3 = 4/3。第 2 步：4/3 × 1/2 = 4/6。第 3 步：化简：4/6 = 2/3。"
+     },
+     "wrong": {
+      "5/6": {
+       "en": "5/6 is the trap: only the whole number part was multiplied, so part of the answer is lost. Change 1 1/3 to 4/3 first, then multiply.",
+       "zh": "5/6 是陷阱：只乘了整数部分，漏掉了一部分。先把 1 1/3 变成 4/3，再相乘。"
+      },
+      "1 5/6": {
+       "en": "1 5/6 is what you get if you ADD. The sign is ×, so multiply: 4/3 × 1/2 = 4/6.",
+       "zh": "1 5/6 是相加得到的。符号是 ×，要相乘：4/3 × 1/2 = 4/6。"
+      }
+     },
+     "example": {
+      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
+      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
+     },
+     "img": "daisy/m5-steps.svg"
+    },
+    {
+     "q": "Lily drinks 3/4 of a 1/2 litre bottle of juice. How much does she drink?",
+     "options": [
+      "3/8 L",
+      "4/6 L",
+      "1/4 L",
+      "5/4 L"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Of means ×: 3/4 × 1/2 = 3/8 L.",
+      "zh": "of 就是 ×：3/4 × 1/2 = 3/8 升。"
+     },
+     "wrong": {
+      "4/6 L": {
+       "en": "4/6 adds the tops and the bottoms. \"Of\" means MULTIPLY.",
+       "zh": "4/6 是分子分母都相加了。of 表示乘。"
+      },
+      "1/4 L": {
+       "en": "1/4 is 3/4 − 1/2, subtracting. \"Of\" means multiply.",
+       "zh": "1/4 是 3/4 − 1/2，减了。of 表示乘。"
+      },
+      "5/4 L": {
+       "en": "5/4 is 3/4 + 1/2, adding. She drinks PART of half a litre, so it must be less than 1/2 L.",
+       "zh": "5/4 是 3/4 + 1/2，加了。她只喝了半升的一部分，一定少于 1/2 升。"
+      }
+     },
+     "qzh": "Lily 喝了一瓶 1/2 升果汁的 3/4。她喝了多少？",
+     "example": {
+      "en": "\"of\" means ×. 1/2 of 10 = 1/2 × 10 = 10/2 = 5.",
+      "zh": "\"of\" 表示乘。10 的 1/2 = 1/2 × 10 = 5。"
+     },
+     "img": "daisy/m4-of.jpg"
+    },
+    {
+     "q": "What is 1/4 of 20 sweets?",
+     "options": [
+      "4 sweets",
+      "16 sweets",
+      "5 sweets",
+      "80 sweets"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "1/4 of 20 means share 20 into 4 equal groups: 20 ÷ 4 = 5 sweets.",
+      "zh": "20 的 1/4 是把 20 平均分成 4 份：20 ÷ 4 = 5 颗。"
+     },
+     "wrong": {
+      "4 sweets": {
+       "en": "4 is the number of groups, not the size of one group.",
+       "zh": "4 是份数，不是一份的大小。"
+      },
+      "16 sweets": {
+       "en": "16 is 20 − 4. \"Of\" means multiply, so 1/4 × 20 = 20 ÷ 4.",
+       "zh": "16 是 20 − 4。of 表示乘，1/4 × 20 = 20 ÷ 4。"
+      },
+      "80 sweets": {
+       "en": "80 is 20 × 4. A quarter of 20 must be LESS than 20.",
+       "zh": "80 是 20 × 4。20 的四分之一一定比 20 小。"
+      }
+     },
+     "qzh": "20 颗糖的 1/4 是多少？",
+     "ozh": {
+      "4 sweets": "4 颗",
+      "16 sweets": "16 颗",
+      "5 sweets": "5 颗",
+      "80 sweets": "80 颗"
+     },
+     "example": {
+      "en": "\"of\" means ×. 1/2 of 10 = 1/2 × 10 = 10/2 = 5.",
+      "zh": "\"of\" 表示乘。10 的 1/2 = 1/2 × 10 = 5。"
+     },
+     "img": "daisy/m4-of.jpg"
+    },
+    {
+     "q": "1 1/2 ÷ 3/4 = ?",
+     "options": [
+      "1 1/8",
+      "1/2",
+      "2",
+      "4/3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Change to improper fractions, then Keep, Change, Flip: 3/2 × 4/3 = 2.",
+      "zh": "先变成假分数，再 Keep、Change、Flip：3/2 × 4/3 = 2。"
+     },
+     "wrong": {
+      "1 1/8": {
+       "en": "1 1/8 is 1 1/2 × 3/4: it multiplied without flipping. Keep, Change, Flip.",
+       "zh": "1 1/8 是 1 1/2 × 3/4，没有倒过来就乘了。要 Keep、Change、Flip。"
+      },
+      "1/2": {
+       "en": "1/2 flips the FIRST number. Keep the first, flip the second.",
+       "zh": "1/2 是倒了第一个数。第一个不变，倒第二个。"
+      },
+      "4/3": {
+       "en": "Dividing by a number smaller than 1 makes the answer BIGGER than 1 1/2, but 4/3 is smaller. Check: 4/3 × 3/4 = 1, not 1 1/2.",
+       "zh": "除以小于 1 的数，答案会比 1 1/2 大，但 4/3 更小。检查：4/3 × 3/4 = 1，不是 1 1/2。"
+      }
+     },
+     "qzh": "1 1/2 ÷ 3/4 = ？",
+     "example": {
+      "en": "1 1/2 ÷ 1/4 = 3/2 ÷ 1/4 = 3/2 × 4/1 = 12/2 = 6. Change to improper, keep-change-flip, simplify.",
+      "zh": "1 1/2 ÷ 1/4 = 3/2 × 4/1 = 12/2 = 6。先变假分数，不变-变号-颠倒，再约分。"
+     },
+     "img": "daisy/m6-steps.svg"
+    },
+    {
+     "q": "6 ÷ 2/3 = ?",
+     "options": [
+      "9",
+      "4",
+      "1/9",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Change to improper fractions, then Keep, Change, Flip: 6/1 × 3/2 = 9.",
+      "zh": "先变成假分数，再 Keep、Change、Flip：6/1 × 3/2 = 9。"
+     },
+     "wrong": {
+      "4": {
+       "en": "4 is 6 × 2/3: it multiplied without flipping. Keep, Change, Flip.",
+       "zh": "4 是 6 × 2/3，没有倒过来就乘了。要 Keep、Change、Flip。"
+      },
+      "1/9": {
+       "en": "1/9 flips the FIRST number. Keep the first, flip the second.",
+       "zh": "1/9 是倒了第一个数。第一个不变，倒第二个。"
+      },
+      "3": {
+       "en": "Dividing by a number smaller than 1 makes the answer BIGGER than 6, but 3 is smaller. Check: 3 × 2/3 = 2, not 6.",
+       "zh": "除以小于 1 的数，答案会比 6 大，但 3 更小。检查：3 × 2/3 = 2，不是 6。"
+      }
+     },
+     "qzh": "6 ÷ 2/3 = ？",
+     "example": {
+      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
+      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
+     },
+     "img": "daisy/m4-divide.jpg"
+    },
+    {
+     "q": "A swimming pool lane is 25 m. James swims 2 1/2 lengths. How far?",
+     "qzh": "泳道 25 米，James 游 2 1/2 个来回长度，游了多远？",
+     "options": [
+      "62 1/2 m",
+      "50 m",
+      "10 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "25 × 5/2 = 125/2 = 62 1/2 m.",
+      "zh": "25 × 5/2 = 125/2 = 62 1/2 米。"
+     },
+     "wrong": {
+      "50 m": {
+       "en": "You forgot the 1/2 length.",
+       "zh": "忘了那半个长度。"
+      },
+      "10 m": {
+       "en": "Multiply, do not divide.",
+       "zh": "要乘，不是除。"
+      }
+     },
+     "example": {
+      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
+      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
+     },
+     "img": "daisy/m5-steps.svg"
+    },
+    {
+     "q": "1 1/2 × 2 2/3 = ?",
+     "options": [
+      "4",
+      "2 1/3",
+      "3 1/3",
+      "2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Change mixed numbers to improper fractions first: 3/2 × 8/3. Multiply tops and bottoms: 24/6 = 4.",
+      "zh": "先把带分数变成假分数：3/2 × 8/3。分子乘分子、分母乘分母：24/6 = 4。"
+     },
+     "wrong": {
+      "2 1/3": {
+       "en": "2 1/3 multiplies the whole numbers and the fractions separately. Change to improper fractions first: the answer is 4.",
+       "zh": "2 1/3 是把整数和分数分开乘了。要先变成假分数：答案是 4。"
+      },
+      "3 1/3": {
+       "en": "3 1/3 is too small. Change to improper fractions and multiply: 3/2 × 8/3 = 4, not 3 1/3.",
+       "zh": "3 1/3 太小了。先变成假分数再乘：3/2 × 8/3 = 4，不是 3 1/3。"
+      },
+      "2": {
+       "en": "2 is too small. Change to improper fractions and multiply: 3/2 × 8/3 = 4, not 2.",
+       "zh": "2 太小了。先变成假分数再乘：3/2 × 8/3 = 4，不是 2。"
+      }
+     },
+     "qzh": "1 1/2 × 2 2/3 = ？",
+     "example": {
+      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
+      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
+     },
+     "img": "daisy/m5-steps.svg"
+    },
+    {
+     "q": "1 1/4 × 2/5 = ?",
+     "options": [
+      "2/5",
+      "1 1/10",
+      "1/2",
+      "5/8"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Change mixed numbers to improper fractions first: 5/4 × 2/5. Multiply tops and bottoms: 10/20 = 1/2.",
+      "zh": "先把带分数变成假分数：5/4 × 2/5。分子乘分子、分母乘分母：10/20 = 1/2。"
+     },
+     "wrong": {
+      "2/5": {
+       "en": "2/5 is too small. Change to improper fractions and multiply: 5/4 × 2/5 = 1/2, not 2/5.",
+       "zh": "2/5 太小了。先变成假分数再乘：5/4 × 2/5 = 1/2，不是 2/5。"
+      },
+      "1 1/10": {
+       "en": "1 1/10 is too big. Change to improper fractions and multiply: 5/4 × 2/5 = 1/2, not 1 1/10.",
+       "zh": "1 1/10 太大了。先变成假分数再乘：5/4 × 2/5 = 1/2，不是 1 1/10。"
+      },
+      "5/8": {
+       "en": "5/8 is too big. Change to improper fractions and multiply: 5/4 × 2/5 = 1/2, not 5/8.",
+       "zh": "5/8 太大了。先变成假分数再乘：5/4 × 2/5 = 1/2，不是 5/8。"
+      }
+     },
+     "qzh": "1 1/4 × 2/5 = ？",
+     "example": {
+      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
+      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
+     },
+     "img": "daisy/m5-steps.svg"
+    },
+    {
+     "q": "3 friends share 3/4 kg of sweets equally. How much does each get?",
+     "options": [
+      "1/4 kg",
+      "9/4 kg",
+      "1/3 kg",
+      "1 kg"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Shared equally = DIVIDE: 3/4 ÷ 3 = 3/4 × 1/3 = 3/12 = 1/4 kg each.",
+      "zh": "平均分就用除法：3/4 ÷ 3 = 3/4 × 1/3 = 3/12 = 1/4 千克。"
+     },
+     "wrong": {
+      "9/4 kg": {
+       "en": "9/4 is 3/4 × 3: it multiplied. Sharing makes each part SMALLER, so divide.",
+       "zh": "9/4 是 3/4 × 3，乘了。分东西每份会变小，要用除法。"
+      },
+      "1/3 kg": {
+       "en": "1/3 is \"one of three people\", not the amount. Check: 3 × 1/3 = 1 kg, but there is only 3/4 kg.",
+       "zh": "1/3 是“三个人中的一个”，不是数量。检查：3 × 1/3 = 1 千克，但只有 3/4 千克。"
+      },
+      "1 kg": {
+       "en": "1 kg is MORE than all the sweets (3/4 kg). Each share must be smaller than the whole.",
+       "zh": "1 千克比全部糖果（3/4 千克）还多。每份一定比总数小。"
+      }
+     },
+     "qzh": "3 个朋友平分 3/4 千克糖果。每人分到多少？",
+     "example": {
+      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
+      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
+     },
+     "img": "daisy/m4-divide.jpg"
+    },
+    {
+     "q": "A pool is 25 m long. Emma swims 2 1/2 lengths. How far does she swim?",
+     "options": [
+      "62 1/2 m",
+      "50 1/2 m",
+      "10 m",
+      "27 1/2 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "2 1/2 lengths of 25 m = multiply: 25/1 × 5/2 = 125/2 = 62 1/2 m.",
+      "zh": "游 2 1/2 个 25 米就用乘：25/1 × 5/2 = 125/2 = 62 1/2 米。"
+     },
+     "wrong": {
+      "50 1/2 m": {
+       "en": "50 1/2 multiplies 25 × 2 and just adds the 1/2. Half a length is 12 1/2 m: 50 + 12 1/2.",
+       "zh": "50 1/2 是 25 × 2 再加上 1/2。半个泳道是 12 1/2 米：50 + 12 1/2。"
+      },
+      "10 m": {
+       "en": "10 is 25 ÷ 2 1/2: it divides. Swimming more lengths means multiply.",
+       "zh": "10 是 25 ÷ 2 1/2，除了。游好几个来回要用乘。"
+      },
+      "27 1/2 m": {
+       "en": "27 1/2 is 25 + 2 1/2: it adds instead of multiplying.",
+       "zh": "27 1/2 是 25 + 2 1/2，加了而不是乘。"
+      }
+     },
+     "qzh": "泳池长 25 米。Emma 游了 2 1/2 个泳池长。她游了多远？",
+     "example": {
+      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
+      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
+     },
+     "img": "daisy/m5-steps.svg"
+    },
+    {
+     "q": "Change 1 3/8 to an improper fraction.",
+     "options": [
+      "4/8",
+      "11/8",
+      "13/8",
+      "8/11"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Whole × bottom, then add the top: 1 × 8 = 8, 8 + 3 = 11. Keep the bottom: 11/8.",
+      "zh": "整数乘分母，再加分子：1 × 8 = 8，8 + 3 = 11。分母不变：11/8。"
+     },
+     "wrong": {
+      "4/8": {
+       "en": "4/8 adds 1 + 3. The whole number must be MULTIPLIED by 8.",
+       "zh": "4/8 是 1 + 3。整数要乘 8。"
+      },
+      "13/8": {
+       "en": "13/8 adds 1 + 8 + 3 + 1. The rule is 1 × 8 + 3 = 11.",
+       "zh": "13/8 算错了。规则是 1 × 8 + 3 = 11。"
+      },
+      "8/11": {
+       "en": "8/11 is the right answer upside down. The bottom stays 8.",
+       "zh": "8/11 是正确答案倒过来了。分母还是 8。"
+      }
+     },
+     "qzh": "把 1 3/8 变成假分数。",
+     "example": {
+      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
+      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
+     },
+     "img": "daisy/m5-steps.svg"
+    },
+    {
+     "q": "2 1/4 ÷ 3/4 = ?",
+     "options": [
+      "1 11/16",
+      "3",
+      "1/3",
+      "2"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Change to improper fractions, then Keep, Change, Flip: 9/4 × 4/3 = 3.",
+      "zh": "先变成假分数，再 Keep、Change、Flip：9/4 × 4/3 = 3。"
+     },
+     "wrong": {
+      "1 11/16": {
+       "en": "1 11/16 is 2 1/4 × 3/4: it multiplied without flipping. Keep, Change, Flip.",
+       "zh": "1 11/16 是 2 1/4 × 3/4，没有倒过来就乘了。要 Keep、Change、Flip。"
+      },
+      "1/3": {
+       "en": "1/3 flips the FIRST number. Keep the first, flip the second.",
+       "zh": "1/3 是倒了第一个数。第一个不变，倒第二个。"
+      },
+      "2": {
+       "en": "Dividing by a number smaller than 1 makes the answer BIGGER than 2 1/4, but 2 is smaller. Check: 2 × 3/4 = 1 1/2, not 2 1/4.",
+       "zh": "除以小于 1 的数，答案会比 2 1/4 大，但 2 更小。检查：2 × 3/4 = 1 1/2，不是 2 1/4。"
+      }
+     },
+     "qzh": "2 1/4 ÷ 3/4 = ？",
+     "example": {
+      "en": "1 1/2 ÷ 1/4 = 3/2 ÷ 1/4 = 3/2 × 4/1 = 12/2 = 6. Change to improper, keep-change-flip, simplify.",
+      "zh": "1 1/2 ÷ 1/4 = 3/2 × 4/1 = 12/2 = 6。先变假分数，不变-变号-颠倒，再约分。"
+     },
+     "img": "daisy/m6-steps.svg"
+    },
+    {
+     "q": "3 × 1/4 = ?",
+     "qzh": "3 × 1/4 = ？",
+     "options": [
+      "3/4",
+      "3 1/4",
+      "1 1/4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3/1 × 1/4 = 3/4 = 3/4.",
+      "zh": "3/1 × 1/4 = 3/4 = 3/4。"
+     },
+     "wrong": {
+      "3 1/4": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "1 1/4": {
+       "en": "Check: multiply tops, multiply bottoms, then simplify.",
+       "zh": "检查：分子乘分子，分母乘分母，再化简。"
+      }
+     },
+     "example": {
+      "en": "2/3 × 3/4: top × top = 6, bottom × bottom = 12. 6/12 = 1/2.",
+      "zh": "2/3 × 3/4：分子乘分子 = 6，分母乘分母 = 12，6/12 = 1/2。"
+     },
+     "img": "daisy/m4-multiply.jpg"
+    },
+    {
+     "q": "3 1/2 × 1 1/7 = ?",
+     "qzh": "3 1/2 × 1 1/7 = ？",
+     "options": [
+      "4",
+      "4 9/14",
+      "3 1/14"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "7/2 × 8/7 = 56/14 = 4.",
+      "zh": "7/2 × 8/7 = 56/14 = 4。"
+     },
+     "wrong": {
+      "4 9/14": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "3 1/14": {
+       "en": "Trap: multiply whole numbers and fractions separately does not work. Change to improper fractions first.",
+       "zh": "陷阱：整数和分数分开乘不对，先变假分数。"
+      }
+     },
+     "example": {
+      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
+      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
+     },
+     "img": "daisy/m5-steps.svg"
+    },
+    {
+     "q": "A bottle holds 2 litres. Each glass holds 1/4 litre. How many glasses can you fill?",
+     "options": [
+      "1/2",
+      "6",
+      "8",
+      "4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "\"How many 1/4 in 2?\" = divide: 2 ÷ 1/4 = 2 × 4 = 8 glasses. (Each litre fills 4 glasses.)",
+      "zh": "“2 里面有几个 1/4”就是除：2 ÷ 1/4 = 2 × 4 = 8 杯。（每升装 4 杯。）"
+     },
+     "wrong": {
+      "1/2": {
+       "en": "1/2 is 2 × 1/4: it multiplied. You cannot fill half a glass as the answer to \"how many glasses\".",
+       "zh": "1/2 是 2 × 1/4，乘了。“能装几杯”不会是半杯。"
+      },
+      "6": {
+       "en": "Check: 6 × 1/4 = 1 1/2 litres, but the bottle has 2 litres.",
+       "zh": "检查：6 × 1/4 = 1 1/2 升，但瓶子有 2 升。"
+      },
+      "4": {
+       "en": "4 glasses is only 1 litre (4 × 1/4). There are 2 litres.",
+       "zh": "4 杯只有 1 升（4 × 1/4）。这里有 2 升。"
+      }
+     },
+     "qzh": "一个瓶子装 2 升，每个杯子装 1/4 升。能装满几杯？"
+    },
+    {
+     "q": "3 1/3 ÷ 2/3 = ?",
+     "options": [
+      "2 2/9",
+      "5",
+      "1 1/5",
+      "6"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Change to improper fractions, then Keep, Change, Flip: 10/3 × 3/2 = 5.",
+      "zh": "先变成假分数，再 Keep、Change、Flip：10/3 × 3/2 = 5。"
+     },
+     "wrong": {
+      "2 2/9": {
+       "en": "2 2/9 is 3 1/3 × 2/3: it multiplied without flipping. Keep, Change, Flip.",
+       "zh": "2 2/9 是 3 1/3 × 2/3，没有倒过来就乘了。要 Keep、Change、Flip。"
+      },
+      "1 1/5": {
+       "en": "Dividing by a number smaller than 1 makes the answer BIGGER than 3 1/3, but 1 1/5 is smaller. Check: 1 1/5 × 2/3 = 4/5, not 3 1/3.",
+       "zh": "除以小于 1 的数，答案会比 3 1/3 大，但 1 1/5 更小。检查：1 1/5 × 2/3 = 4/5，不是 3 1/3。"
+      },
+      "6": {
+       "en": "Check by multiplying back: 6 × 2/3 = 4, not 3 1/3.",
+       "zh": "乘回去检查：6 × 2/3 = 4，不是 3 1/3。"
+      }
+     },
+     "qzh": "3 1/3 ÷ 2/3 = ？",
+     "example": {
+      "en": "1 1/2 ÷ 1/4 = 3/2 ÷ 1/4 = 3/2 × 4/1 = 12/2 = 6. Change to improper, keep-change-flip, simplify.",
+      "zh": "1 1/2 ÷ 1/4 = 3/2 × 4/1 = 12/2 = 6。先变假分数，不变-变号-颠倒，再约分。"
+     },
+     "img": "daisy/m6-steps.svg"
+    },
+    {
+     "q": "1/2 ÷ 1/4 = ?",
+     "options": [
+      "2/8",
+      "1/2",
+      "2",
+      "1/8"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Keep, Change, Flip: 1/2 ÷ 1/4 = 1/2 × 4/1 = 4/2 = 2. Check: how many quarters fit in a half? 2.",
+      "zh": "Keep、Change、Flip：1/2 ÷ 1/4 = 1/2 × 4/1 = 4/2 = 2。检查：半个里面有几个四分之一？2 个。"
+     },
+     "wrong": {
+      "2/8": {
+       "en": "Dividing by a fraction smaller than 1 makes the answer BIGGER than 1/2. 2/8 is smaller. To divide by a fraction, KEEP the first, CHANGE ÷ to ×, FLIP the second (Keep, Change, Flip).",
+       "zh": "除以小于 1 的分数，答案会比 1/2 大。2/8 更小了。除以一个分数：第一个不变，÷ 变 ×，第二个倒过来（Keep、Change、Flip）。"
+      },
+      "1/2": {
+       "en": "1/2 is the number we started with. Dividing by 1/4 changes it.",
+       "zh": "1/2 是开始的数。除以 1/4 会改变它。"
+      },
+      "1/8": {
+       "en": "1/8 is 1/2 × 1/4: it multiplied without flipping. To divide by a fraction, KEEP the first, CHANGE ÷ to ×, FLIP the second (Keep, Change, Flip).",
+       "zh": "1/8 是 1/2 × 1/4，没有倒过来就乘了。除以一个分数：第一个不变，÷ 变 ×，第二个倒过来（Keep、Change、Flip）。"
+      }
+     },
+     "qzh": "1/2 ÷ 1/4 = ？",
+     "example": {
+      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
+      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
+     },
+     "img": "daisy/m4-divide.jpg"
+    },
+    {
+     "q": "In 3/4, the 4 is the...",
+     "options": [
+      "denominator",
+      "numerator"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Bottom = denominator: how many equal parts.",
+      "zh": "下面是分母：分成几等份。"
+     },
+     "wrong": {
+      "numerator": {
+       "en": "The numerator is the TOP number (3), how many parts you have. The bottom is the denominator.",
+       "zh": "分子是上面的数（3），表示有几份。下面的是分母。"
+      }
+     },
+     "qzh": "在 3/4 里，4 是……",
+     "ozh": {
+      "denominator": "分母",
+      "numerator": "分子"
+     }
+    },
+    {
+     "q": "\"1/2 of 10\" means...",
+     "options": [
+      "1/2 × 10",
+      "1/2 + 10"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Of means ×. 1/2 × 10 = 5.",
+      "zh": "of 就是 ×。1/2 × 10 = 5。"
+     },
+     "wrong": {
+      "1/2 + 10": {
+       "en": "\"Of\" means MULTIPLY, not add. Half of 10 is 5, not 10 1/2.",
+       "zh": "of 表示乘，不是加。10 的一半是 5，不是 10 1/2。"
+      }
+     },
+     "qzh": "“10 的 1/2”的意思是……"
+    },
+    {
+     "q": "2 1/2 × 2 = ?",
+     "options": [
+      "4 1/2",
+      "5"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Change mixed numbers to improper fractions first: 5/2 × 2/1. Multiply tops and bottoms: 10/2 = 5.",
+      "zh": "先把带分数变成假分数：5/2 × 2/1。分子乘分子、分母乘分母：10/2 = 5。"
+     },
+     "wrong": {
+      "4 1/2": {
+       "en": "4 1/2 multiplies only the whole number 2 by 2 and forgets to multiply the 1/2 too. Change to improper fractions: 5/2 × 2/1 = 5.",
+       "zh": "4 1/2 只把整数 2 乘了 2，忘了 1/2 也要乘。要先变成假分数：5/2 × 2/1 = 5。"
+      }
+     },
+     "qzh": "2 1/2 × 2 = ？"
+    },
+    {
+     "q": "What is 2/3 of 9 stickers?",
+     "options": [
+      "3 stickers",
+      "18 stickers",
+      "6 stickers",
+      "27 stickers"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "2/3 × 9: 9 ÷ 3 = 3, then 3 × 2 = 6 stickers.",
+      "zh": "2/3 × 9：9 ÷ 3 = 3，再 3 × 2 = 6 张贴纸。"
+     },
+     "wrong": {
+      "3 stickers": {
+       "en": "3 is only 1/3 of 9. We need 2 thirds: 3 × 2 = 6.",
+       "zh": "3 只是 9 的 1/3。我们要 2 个三分之一：3 × 2 = 6。"
+      },
+      "18 stickers": {
+       "en": "18 is 2 × 9, which forgets to divide by 3. A fraction of 9 must be LESS than 9.",
+       "zh": "18 是 2 × 9，忘了除以 3。9 的几分之几一定比 9 小。"
+      },
+      "27 stickers": {
+       "en": "27 is 3 × 9. A fraction of 9 stickers must be less than 9.",
+       "zh": "27 是 3 × 9。9 张的几分之几一定少于 9 张。"
+      }
+     },
+     "qzh": "9 张贴纸的 2/3 是多少？",
+     "ozh": {
+      "3 stickers": "3 张",
+      "18 stickers": "18 张",
+      "6 stickers": "6 张",
+      "27 stickers": "27 张"
+     },
+     "example": {
+      "en": "\"of\" means ×. 1/2 of 10 = 1/2 × 10 = 10/2 = 5.",
+      "zh": "\"of\" 表示乘。10 的 1/2 = 1/2 × 10 = 5。"
+     },
+     "img": "daisy/m4-of.jpg"
+    },
+    {
+     "q": "4 × 1/3 = ?",
+     "options": [
+      "5/3",
+      "1/12",
+      "1 1/3",
+      "4/12"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Write 4 as 4/1. Then 4 × 1 = 4 and 1 × 3 = 3, so 4/3. 4/3 is 3/3 + 1/3 = 1 1/3.",
+      "zh": "把 4 写成 4/1。4 × 1 = 4，1 × 3 = 3，得 4/3。4/3 = 3/3 + 1/3 = 1 1/3。"
+     },
+     "wrong": {
+      "5/3": {
+       "en": "5/3 adds 4 + 1. A whole number times a fraction multiplies the top: 4 × 1 = 4.",
+       "zh": "5/3 是 4 + 1。整数乘分数要乘分子：4 × 1 = 4。"
+      },
+      "1/12": {
+       "en": "1/12 multiplies the BOTTOM by 4. 4 = 4/1, so the 4 multiplies the top.",
+       "zh": "1/12 是把分母乘了 4。4 = 4/1，所以 4 乘的是分子。"
+      },
+      "4/12": {
+       "en": "4/12 multiplies the top AND the bottom by 4, which keeps the same value (1/3). Only the top gets × 4.",
+       "zh": "4/12 是分子分母都乘 4，值没变（1/3）。只有分子乘 4。"
+      }
+     },
+     "qzh": "4 × 1/3 = ？",
+     "example": {
+      "en": "2/3 × 3/4: top × top = 6, bottom × bottom = 12. 6/12 = 1/2.",
+      "zh": "2/3 × 3/4：分子乘分子 = 6，分母乘分母 = 12，6/12 = 1/2。"
+     },
+     "img": "daisy/m4-multiply.jpg"
+    }
+   ]
+  },
+  {
+   "id": "class-20261210",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: Grammar + context clues + point of view",
+    "zh": "课堂小测：语法 + 上下文线索 + 视角"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on grammar + context clues + point of view.",
+    "zh": "我现在能回答关于语法 + 上下文线索 + 视角的问题。"
+   },
+   "questions": [
+    {
+     "q": "What is the past tense of \"begin\"?",
+     "qzh": "begin 的过去式是什么？",
+     "options": [
+      "began",
+      "beginned",
+      "begined"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "begin is irregular: begin → began.",
+      "zh": "begin 是不规则动词：began。"
+     },
+     "wrong": {
+      "beginned": {
+       "en": "Irregular verbs do not use -ed.",
+       "zh": "不规则动词不加 -ed。"
+      },
+      "begined": {
+       "en": "Irregular verbs do not use -ed.",
+       "zh": "不规则动词不加 -ed。"
+      }
+     },
+     "example": {
+      "en": "walk → walked, try → tried (y changes to i), snap → snapped (double the last letter).",
+      "zh": "walk → walked，try → tried（y 变 i），snap → snapped（双写最后一个字母）。"
+     },
+     "img": "daisy/e8-w8-past.jpg"
+    },
+    {
+     "q": "fiction : untrue :: nonfiction : ___",
+     "qzh": "虚构 : 不真实 :: 非虚构 : ___",
+     "options": [
+      "true",
+      "book",
+      "false"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "non = not. Nonfiction is the opposite of fiction, so it is true.",
+      "zh": "非虚构 = 真实的。"
+     },
+     "wrong": {
+      "book": {
+       "en": "Both can be books. We need its meaning.",
+       "zh": "两个都可以是书。"
+      },
+      "false": {
+       "en": "false means untrue. That is fiction.",
+       "zh": "false 是虚构的意思。"
+      }
+     }
+    },
+    {
+     "q": "\"What is it's meaning?\" Which word is wrong?",
+     "qzh": "哪个词错了？",
+     "options": [
+      "it's (should be its)",
+      "What",
+      "meaning"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "its = belongs to it. it's = it is. \"What is it is meaning?\" does not make sense.",
+      "zh": "its = 它的；it's = it is。"
+     },
+     "wrong": {
+      "What": {
+       "en": "What is correct.",
+       "zh": "What 没错。"
+      },
+      "meaning": {
+       "en": "meaning is correct.",
+       "zh": "meaning 没错。"
+      }
+     }
+    },
+    {
+     "q": "\"Maths is Tina's Achilles heel.\" Meaning?",
+     "qzh": "这句话是什么意思？",
+     "options": [
+      "Maths is her weak spot",
+      "Maths hurts her foot",
+      "Maths is her best subject"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Achilles was strong everywhere except his heel. Achilles heel = weak spot.",
+      "zh": "阿喀琉斯之踵 = 弱点。"
+     },
+     "wrong": {
+      "Maths hurts her foot": {
+       "en": "Do not take it literally.",
+       "zh": "不要按字面理解。"
+      },
+      "Maths is her best subject": {
+       "en": "It is the opposite: her weak spot.",
+       "zh": "正相反，是弱点。"
+      }
+     }
+    },
+    {
+     "q": "Choose the best fix: Emma loves K-pop she dances every day.",
+     "options": [
+      "Emma loves K-pop, she dances every day.",
+      "Emma loves K-pop. She dances every day.",
+      "Emma loves K-pop she. Dances every day.",
+      "emma loves K-pop. she dances every day."
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Fix a run-on by ending the first sentence with a full stop and starting the next with a CAPITAL letter: Emma loves K-pop. She dances every day.",
+      "zh": "改连写句：第一句用句号结束，下一句用大写字母开头：Emma loves K-pop. She dances every day."
+     },
+     "wrong": {
+      "Emma loves K-pop, she dances every day.": {
+       "en": "This joins two complete sentences with only a comma. A comma alone cannot join two sentences: that is a comma splice, a kind of run-on.",
+       "zh": "这只用逗号连接两个完整的句子。逗号不能单独连接两个句子：这叫逗号粘连，也是连写句。"
+      },
+      "Emma loves K-pop she. Dances every day.": {
+       "en": "The full stop is in the wrong place. \"She\" belongs to the second sentence; \"Dances every day\" has no subject.",
+       "zh": "句号放错了。She 属于第二句；Dances every day 没有主语。"
+      },
+      "emma loves K-pop. she dances every day.": {
+       "en": "The full stop is right, but every sentence and every name must start with a CAPITAL letter: Emma, She.",
+       "zh": "句号对了，但每个句子和名字都要大写开头：Emma、She。"
+      }
+     },
+     "qzh": "选最好的改法：Emma loves K-pop she dances every day.",
+     "ozh": {
+      "Emma loves K-pop, she dances every day.": "",
+      "Emma loves K-pop. She dances every day.": "",
+      "Emma loves K-pop she. Dances every day.": "",
+      "emma loves K-pop. she dances every day.": ""
+     }
+    },
+    {
+     "q": "Which is correct?",
+     "qzh": "哪个正确？",
+     "options": [
+      "I'm going to borrow my friend's black dress.",
+      "Im going to borrow my friends black dress.",
+      "I'm going to borrow my friends' black dress"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "friend's = belongs to one friend (apostrophe before s). End with a full stop.",
+      "zh": "一个朋友的：friend's。"
+     },
+     "wrong": {
+      "Im going to borrow my friends black dress.": {
+       "en": "Needs I'm and friend's.",
+       "zh": "要 I'm 和 friend's。"
+      },
+      "I'm going to borrow my friends' black dress": {
+       "en": "One friend: friend's. And no full stop.",
+       "zh": "一个朋友用 friend's，还缺句号。"
+      }
+     }
+    },
+    {
+     "q": "Add -tion to make a real word.",
+     "qzh": "加 -tion 变成真正的单词",
+     "options": [
+      "protect → protection",
+      "happy → happytion",
+      "happy → happition"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "protect + tion = protection. happy does not take -tion.",
+      "zh": "protect + tion = protection。"
+     },
+     "wrong": {
+      "happy → happytion": {
+       "en": "happy does not take -tion (happiness).",
+       "zh": "happy 不加 -tion。"
+      },
+      "happy → happition": {
+       "en": "Not a real word.",
+       "zh": "不是真的单词。"
+      }
+     },
+     "example": {
+      "en": "act + ion = action. decorate + ion = decoration (drop the e). An -ion word names a thing (noun).",
+      "zh": "act + ion = action。decorate → decoration（去掉 e）。-ion 词是名词。"
+     },
+     "img": "daisy/e5-suffix.svg"
+    },
+    {
+     "q": "\"She opened Pandora's box.\" Meaning?",
+     "qzh": "这句话是什么意思？",
+     "options": [
+      "she started a lot of trouble",
+      "she opened a present",
+      "she found treasure"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Pandora opened a box and let out all the troubles of the world.",
+      "zh": "潘多拉打开盒子放出了麻烦。"
+     },
+     "wrong": {
+      "she opened a present": {
+       "en": "It means trouble, not a gift.",
+       "zh": "意思是麻烦。"
+      },
+      "she found treasure": {
+       "en": "It means trouble, not treasure.",
+       "zh": "意思是麻烦。"
+      }
+     }
+    },
+    {
+     "q": "Which part of a speech is this?\n\"Have you ever tried to cook something and made a big mess?\"",
+     "options": [
+      "Introduction",
+      "Beginning",
+      "Middle",
+      "End"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The introduction comes first and grabs the audience's attention, often with a question to the listener.",
+      "zh": "引言在最前面，用来吸引听众注意，常用一个问听众的问题。"
+     },
+     "wrong": {
+      "Beginning": {
+       "en": "The beginning of the story tells WHEN and WHERE it happened. A question to the audience comes before that.",
+       "zh": "故事的开头讲什么时候、在哪里。问听众的问题在这之前。"
+      },
+      "Middle": {
+       "en": "The middle is the exciting problem or surprise.",
+       "zh": "中间是精彩的问题或意外。"
+      },
+      "End": {
+       "en": "The end tells how the story finished.",
+       "zh": "结尾讲故事怎样结束。"
+      }
+     },
+     "qzh": "这是演讲的哪一部分？\n“你有没有试过做饭，结果弄得一团糟？”",
+     "ozh": {
+      "Introduction": "引言",
+      "Beginning": "开头",
+      "Middle": "中间",
+      "End": "结尾"
+     }
+    },
+    {
+     "q": "Write a complete predicate: \"The angry driver ___\"",
+     "qzh": "写一个完整谓语",
+     "options": [
+      "honked his horn loudly.",
+      "in the red car.",
+      "angry and tired."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A predicate needs a verb: honked.",
+      "zh": "谓语要有动词：honked。"
+     },
+     "wrong": {
+      "in the red car.": {
+       "en": "No verb. It does not say what he DID.",
+       "zh": "没有动词。"
+      },
+      "angry and tired.": {
+       "en": "No action verb. What did he do?",
+       "zh": "没有动作。"
+      }
+     },
+     "example": {
+      "en": "\"The dog barked loudly.\" Complete predicate = everything after the subject: barked loudly.",
+      "zh": "\"The dog barked loudly.\" 完整谓语 = 主语后面的全部：barked loudly。"
+     },
+     "img": "daisy/e8-w11-subject.jpg"
+    },
+    {
+     "q": "ladder : climb :: towel : ___",
+     "qzh": "梯子 : 爬 :: 毛巾 : ___",
+     "options": [
+      "dry",
+      "wet",
+      "bathroom"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Object : what it does. A ladder helps you climb. A towel helps you dry.",
+      "zh": "物品 : 用途。毛巾用来擦干。"
+     },
+     "wrong": {
+      "wet": {
+       "en": "A towel does not make you wet. Use what it DOES.",
+       "zh": "毛巾不是让你变湿。"
+      },
+      "bathroom": {
+       "en": "A bathroom is WHERE it is, not what it does.",
+       "zh": "浴室是地方，不是用途。"
+      }
+     }
+    },
+    {
+     "q": "Which part of a speech is this?\n\"It was Chinese New Year, and I was in Grandma's kitchen.\"",
+     "options": [
+      "Introduction",
+      "Beginning",
+      "Middle",
+      "Conclusion"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "It tells WHEN and WHERE. That is the beginning.",
+      "zh": "它讲了时间和地点，这是开始。"
+     },
+     "wrong": {
+      "Introduction": {
+       "en": "The introduction grabs attention, often with a question. This sentence sets the time and place.",
+       "zh": "引言用问题等方式吸引注意。这句交代时间和地点。"
+      },
+      "Middle": {
+       "en": "The middle is a problem or surprise. Nothing has happened yet here.",
+       "zh": "中间是问题或意外。这里还什么都没发生。"
+      },
+      "Conclusion": {
+       "en": "The conclusion says what you learned, at the very end.",
+       "zh": "结论在最后，说你学到了什么。"
+      }
+     },
+     "qzh": "这是演讲的哪一部分？\n“那是春节，我在奶奶的厨房里。”",
+     "ozh": {
+      "Introduction": "引言",
+      "Beginning": "开头",
+      "Middle": "中间",
+      "Conclusion": "结论"
+     }
+    },
+    {
+     "q": "\"Jenn and Mike are siblings.\" Do we need a comma before \"and\"?",
+     "qzh": "and 前要逗号吗？",
+     "options": [
+      "No, it joins two subjects",
+      "Yes, always",
+      "Yes, after Mike"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Joining two subjects (Jenn and Mike) needs no comma.",
+      "zh": "连接两个主语不用逗号。"
+     },
+     "wrong": {
+      "Yes, always": {
+       "en": "Only when it joins two full sentences.",
+       "zh": "只有连接两个完整句子才用。"
+      },
+      "Yes, after Mike": {
+       "en": "No comma is needed here.",
+       "zh": "这里不用逗号。"
+      }
+     },
+     "example": {
+      "en": "Two sentences + comma + joining word: \"I was tired, so I went to bed.\" FANBOYS = for, and, nor, but, or, yet, so.",
+      "zh": "两个句子 + 逗号 + 连接词：\"I was tired, so I went to bed.\" FANBOYS = for, and, nor, but, or, yet, so。"
+     },
+     "img": "daisy/e4-fanboys.svg"
+    },
+    {
+     "q": "It was raining. We stayed inside. Which is the best compound sentence?",
+     "qzh": "哪个是最好的复合句？",
+     "options": [
+      "It was raining, so we stayed inside.",
+      "It was raining, but we stayed inside.",
+      "It was raining or we stayed inside."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Staying inside is the RESULT of the rain, so use \"so\".",
+      "zh": "待在屋里是下雨的结果，所以用 so。"
+     },
+     "wrong": {
+      "It was raining, but we stayed inside.": {
+       "en": "\"but\" shows something different or surprising. Staying in is not surprising.",
+       "zh": "but 表示转折，待在屋里不意外。"
+      },
+      "It was raining or we stayed inside.": {
+       "en": "\"or\" means a choice, and it needs a comma.",
+       "zh": "or 表示选择，而且要加逗号。"
+      }
+     }
+    },
+    {
+     "q": "Which sentence uses the comma correctly?",
+     "qzh": "哪句逗号用对了？",
+     "options": [
+      "I was tired, so I went to bed.",
+      "I like cats, and dogs.",
+      "Tom, and Lily are friends."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Two full sentences are joined with \"so\", so a comma goes before it.",
+      "zh": "两个完整句子用 so 连接，so 前加逗号。"
+     },
+     "wrong": {
+      "I like cats, and dogs.": {
+       "en": "\"dogs\" is just a word, not a sentence, so no comma.",
+       "zh": "dogs 只是一个词，不是句子，不加逗号。"
+      },
+      "Tom, and Lily are friends.": {
+       "en": "Two subjects joined by and need no comma.",
+       "zh": "两个主语用 and 连接，不加逗号。"
+      }
+     }
+    },
+    {
+     "q": "The old map was FRAGILE, so we held it carefully so it would not tear.\nFRAGILE means...",
+     "options": [
+      "very heavy",
+      "brand new",
+      "easy to break or damage",
+      "colourful"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Clue: held it carefully so it would not tear.",
+      "zh": "线索：小心拿着，免得撕破。"
+     },
+     "wrong": {
+      "very heavy": {
+       "en": "Heavy things are not easy to tear. You hold it carefully because it could break.",
+       "zh": "重的东西不容易撕破。小心拿着是因为它容易坏。"
+      },
+      "brand new": {
+       "en": "New maps are strong. The clue says it is OLD and might tear.",
+       "zh": "新地图很结实。线索说它很旧，容易撕破。"
+      },
+      "colourful": {
+       "en": "Colour has nothing to do with tearing.",
+       "zh": "颜色和撕破没有关系。"
+      }
+     },
+     "qzh": "这张旧地图很 FRAGILE，我们小心地拿着，免得撕破。\nFRAGILE 的意思是……",
+     "ozh": {
+      "very heavy": "很重",
+      "brand new": "全新的",
+      "easy to break or damage": "容易坏、容易破",
+      "colourful": "彩色的"
+     },
+     "example": {
+      "en": "\"The puppy was tiny, so small it fit in my hand.\" The words after the comma tell you tiny = very small.",
+      "zh": "\"The puppy was tiny, so small it fit in my hand.\" 逗号后的话告诉你 tiny = 很小。"
+     },
+     "img": "daisy/r6-context.svg"
+    },
+    {
+     "q": "Which clue word tells you an opposite is coming?",
+     "options": [
+      "but",
+      "such as"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "But = opposite. Such as = examples.",
+      "zh": "but = 相反；such as = 举例。"
+     },
+     "wrong": {
+      "such as": {
+       "en": "\"Such as\" gives EXAMPLES, not an opposite.",
+       "zh": "such as 引出例子，不是相反的意思。"
+      }
+     },
+     "qzh": "哪个线索词告诉你后面是相反的意思？",
+     "ozh": {
+      "but": "but（但是）",
+      "such as": "such as（比如）"
+     }
+    },
+    {
+     "q": "At the festival, the streets were PACKED. There was no room to move.\nPACKED means...",
+     "options": [
+      "very full of people",
+      "empty",
+      "wet",
+      "quiet"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Clue: there was no room to move.",
+      "zh": "线索：没有地方可以动。"
+     },
+     "wrong": {
+      "empty": {
+       "en": "Empty streets would have lots of room. \"No room to move\" means full.",
+       "zh": "空的街道会有很多空间。no room to move 表示很满。"
+      },
+      "wet": {
+       "en": "Wet is about water. The clue is about having no room.",
+       "zh": "wet 跟水有关。线索是没有空间。"
+      },
+      "quiet": {
+       "en": "A crowded festival is usually noisy, and the clue is about space.",
+       "zh": "拥挤的节日通常很吵，线索讲的是空间。"
+      }
+     },
+     "qzh": "节日的时候，街上很 PACKED，挤得动不了。\nPACKED 的意思是……",
+     "ozh": {
+      "very full of people": "挤满了人",
+      "empty": "空的",
+      "wet": "湿的",
+      "quiet": "安静"
+     },
+     "example": {
+      "en": "\"The puppy was tiny, so small it fit in my hand.\" The words after the comma tell you tiny = very small.",
+      "zh": "\"The puppy was tiny, so small it fit in my hand.\" 逗号后的话告诉你 tiny = 很小。"
+     },
+     "img": "daisy/r6-context.svg"
+    },
+    {
+     "q": "\"The room was silent. It was so quiet you could hear a pin drop.\" Silent means...",
+     "options": [
+      "very messy",
+      "very quiet"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The next sentence says \"so quiet\": that is the same meaning.",
+      "zh": "下一句说 so quiet（很安静），意思一样。"
+     },
+     "wrong": {
+      "very messy": {
+       "en": "Messy is about being untidy. The clue says \"so quiet\", which is about sound.",
+       "zh": "messy 是乱。线索说 so quiet，是关于声音的。"
+      }
+     },
+     "qzh": "“房间很 silent。安静得连针掉下来都听得到。”silent 的意思是……",
+     "ozh": {
+      "very messy": "很乱",
+      "very quiet": "很安静"
+     }
+    },
+    {
+     "q": "After two hours of swimming, Lily was FAMISHED. She ate three bowls of noodles!\nFAMISHED means...",
+     "options": [
+      "very tired",
+      "very cold",
+      "very happy",
+      "very hungry"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Clue: she ate three bowls of noodles.",
+      "zh": "线索：她吃了三碗面。"
+     },
+     "wrong": {
+      "very tired": {
+       "en": "Swimming can make you tired, but the clue is that she ATE three bowls. That shows hunger.",
+       "zh": "游泳会累，但线索是她吃了三碗，说明是饿。"
+      },
+      "very cold": {
+       "en": "Being cold does not explain eating three bowls of noodles.",
+       "zh": "冷不能解释吃了三碗面。"
+      },
+      "very happy": {
+       "en": "The clue is about food, not about feelings.",
+       "zh": "线索是关于吃的，不是感受。"
+      }
+     },
+     "qzh": "游了两个小时泳后，Lily 感到 FAMISHED。她吃了三碗面！\nFAMISHED 的意思是……",
+     "ozh": {
+      "very tired": "很累",
+      "very cold": "很冷",
+      "very happy": "很开心",
+      "very hungry": "很饿"
+     },
+     "example": {
+      "en": "\"The puppy was tiny, so small it fit in my hand.\" The words after the comma tell you tiny = very small.",
+      "zh": "\"The puppy was tiny, so small it fit in my hand.\" 逗号后的话告诉你 tiny = 很小。"
+     },
+     "img": "daisy/r6-context.svg"
+    },
+    {
+     "q": "Sophie says, \"Shopping for new pens is the best day ever!\" What is her perspective on stationery shopping?",
+     "options": [
+      "She thinks it is boring.",
+      "She loves it."
+     ],
+     "answer": 1,
+     "why": {
+      "en": "\"The best day ever\" shows she loves it.",
+      "zh": "\"The best day ever\"（最棒的一天）说明她很喜欢。"
+     },
+     "wrong": {
+      "She thinks it is boring.": {
+       "en": "Nobody calls a boring day \"the best day ever\". Her words show she loves it.",
+       "zh": "没有人会把无聊的一天说成 the best day ever。她的话说明她很喜欢。"
+      }
+     },
+     "qzh": "Sophie 说：“买新笔是最棒的一天！”她对买文具的看法是什么？",
+     "ozh": {
+      "She thinks it is boring.": "她觉得很无聊。",
+      "She loves it.": "她很喜欢。"
+     }
+    },
+    {
+     "q": "Two characters see the same rain in different ways. They have different...",
+     "options": [
+      "narrators",
+      "perspectives"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "How a character sees something = perspective.",
+      "zh": "人物怎样看一件事 = 看法。"
+     },
+     "wrong": {
+      "narrators": {
+       "en": "The narrator is who TELLS the story. Seeing the rain differently is about each character's perspective.",
+       "zh": "叙述者是讲故事的人。对下雨看法不同是每个人物的视角。"
+      }
+     },
+     "qzh": "两个人物对同一场雨有不同的看法。他们有不同的……",
+     "ozh": {
+      "narrators": "叙述者",
+      "perspectives": "视角（看法）"
+     }
+    },
+    {
+     "q": "Have you ever visited a Thai temple? You must take off your shoes first.\nWhat is the point of view?",
+     "options": [
+      "First person",
+      "Second person",
+      "Third person",
+      "No narrator"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Clue words: you, your. The narrator talks to the reader. That is second person.",
+      "zh": "线索词：you、your，叙述者在对读者说话，是第二人称。"
+     },
+     "wrong": {
+      "First person": {
+       "en": "First person uses I, me, my, we, our OUTSIDE the speech marks: the narrator is in the story. These words are not there.",
+       "zh": "第一人称在引号外用 I、me、my、we、our：叙述者在故事里。这里没有这些词。"
+      },
+      "Third person": {
+       "en": "Third person uses names and he, she, they. Here the narrator uses I/we or talks to you instead.",
+       "zh": "第三人称用名字和 he、she、they。这里叙述者用的是 I/we 或在对“你”说话。"
+      },
+      "No narrator": {
+       "en": "Every story has a narrator, the voice telling it. The clue words show which point of view it is.",
+       "zh": "每个故事都有叙述者，就是讲故事的声音。线索词告诉你是哪种人称。"
+      }
+     },
+     "qzh": "你去过泰国的寺庙吗？你必须先脱鞋。\n这是第几人称？",
+     "ozh": {
+      "First person": "第一人称",
+      "Second person": "第二人称",
+      "Third person": "第三人称",
+      "No narrator": "没有叙述者"
+     },
+     "example": {
+      "en": "First person uses I and me. Third person uses he, she and they. Omniscient knows what everyone thinks.",
+      "zh": "第一人称用 I、me。第三人称用 he、she、they。全知视角知道每个人的想法。"
+     },
+     "img": "daisy/r2-cover.svg"
+    },
+    {
+     "q": "James was bitten by a dog once. Now he is scared of the new puppy. What shapes his perspective?",
+     "options": [
+      "his past experience",
+      "the weather"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Something that happened to him before changes how he sees dogs now.",
+      "zh": "他以前的经历改变了他现在怎样看狗。"
+     },
+     "wrong": {
+      "the weather": {
+       "en": "The weather has nothing to do with dogs. His past experience (being bitten) changed how he sees dogs.",
+       "zh": "天气和狗没有关系。他过去的经历（被咬）改变了他对狗的看法。"
+      }
+     },
+     "qzh": "James 以前被狗咬过。现在他害怕新来的小狗。是什么影响了他的看法？",
+     "ozh": {
+      "his past experience": "他过去的经历",
+      "the weather": "天气"
+     }
+    },
+    {
+     "q": "We packed our swimming bags and ran to catch the school bus.\nWhat is the point of view?",
+     "options": [
+      "First person",
+      "Second person",
+      "Third person",
+      "No narrator"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Look at the pronouns OUTSIDE speech marks. \"We\" and \"our\" mean the narrator is one of the people in the story. A narrator inside the story who says I/we = first person.",
+      "zh": "看引号外的代词。we 和 our 表示叙述者是故事里的人。故事里的人用 I/we 讲故事 = 第一人称。"
+     },
+     "wrong": {
+      "Second person": {
+       "en": "Second person talks to YOU, the reader (you, your). This story does not talk to the reader.",
+       "zh": "第二人称是对读者“你”说话（you、your）。这个故事没有对读者说话。"
+      },
+      "Third person": {
+       "en": "Third person uses names and he, she, they. Here the narrator uses I/we or talks to you instead.",
+       "zh": "第三人称用名字和 he、she、they。这里叙述者用的是 I/we 或在对“你”说话。"
+      },
+      "No narrator": {
+       "en": "Every story has a narrator, the voice telling it. The clue words show which point of view it is.",
+       "zh": "每个故事都有叙述者，就是讲故事的声音。线索词告诉你是哪种人称。"
+      }
+     },
+     "qzh": "我们收拾好游泳包，跑去赶校车。\n这是第几人称？",
+     "ozh": {
+      "First person": "第一人称",
+      "Second person": "第二人称",
+      "Third person": "第三人称",
+      "No narrator": "没有叙述者"
+     },
+     "example": {
+      "en": "First person uses I and me. Third person uses he, she and they. Omniscient knows what everyone thinks.",
+      "zh": "第一人称用 I、me。第三人称用 he、she、they。全知视角知道每个人的想法。"
+     },
+     "img": "daisy/r2-cover.svg"
+    }
+   ]
+  },
+  {
+   "id": "class-20261213",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🎯",
+   "title": {
+    "en": "Class quiz: Story writing + point of view + fractions",
+    "zh": "课堂小测：故事写作 + 视角 + 分数"
+   },
+   "subtitle": {
+    "en": "25 questions",
+    "zh": "25 道题"
+   },
+   "intro": {
+    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on story writing + point of view + fractions.",
+    "zh": "我现在能回答关于故事写作 + 视角 + 分数的问题。"
+   },
+   "questions": [
+    {
+     "q": "\"Their puppy ran away into the forest.\" This is the...",
+     "options": [
+      "problem",
+      "setting",
+      "solution",
+      "characters"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Something goes wrong = problem.",
+      "zh": "出了问题 = 问题。"
+     },
+     "wrong": {
+      "setting": {
+       "en": "The setting is where and when.",
+       "zh": "背景是在哪里、什么时候。"
+      },
+      "solution": {
+       "en": "The puppy has not been found yet, so nothing is fixed.",
+       "zh": "小狗还没找到，所以还没解决。"
+      },
+      "characters": {
+       "en": "Characters are who is in the story.",
+       "zh": "人物是故事里的“谁”。"
+      }
+     },
+     "qzh": "“他们的小狗跑进了森林。”这是故事的……",
+     "ozh": {
+      "problem": "问题",
+      "setting": "背景",
+      "solution": "解决办法",
+      "characters": "人物"
+     }
+    },
+    {
+     "q": "Which sentence SHOWS a feeling best?",
+     "options": [
+      "She was scared.",
+      "She was a girl.",
+      "It was Monday.",
+      "Her hands shook as she opened the letter."
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Showing (shaking hands) paints a picture. Telling (\"scared\") does not.",
+      "zh": "“手在发抖”能让人看到画面，只说“害怕”不行。"
+     },
+     "wrong": {
+      "She was scared.": {
+       "en": "This TELLS the feeling with one word. Showing describes what her body does so we can picture it.",
+       "zh": "这是用一个词直接说出感受。展示是描写她的身体在做什么，让我们想象得到。"
+      },
+      "She was a girl.": {
+       "en": "This gives no feeling at all.",
+       "zh": "这根本没有感受。"
+      },
+      "It was Monday.": {
+       "en": "This is the time, not a feeling.",
+       "zh": "这是时间，不是感受。"
+      }
+     },
+     "qzh": "哪一句最能“展示”出感受？",
+     "ozh": {
+      "She was scared.": "她很害怕。",
+      "She was a girl.": "她是个女孩。",
+      "It was Monday.": "那天是星期一。",
+      "Her hands shook as she opened the letter.": "她打开信的时候手在发抖。"
+     }
+    },
+    {
+     "q": "Which is the best attention grabber?",
+     "options": [
+      "Have you ever lost something very special?",
+      "My speech is about a day."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A question makes the audience think about their own life, so they want to listen.",
+      "zh": "问题让听众想到自己的经历，所以他们想听下去。"
+     },
+     "wrong": {
+      "My speech is about a day.": {
+       "en": "This just states the topic. It does not make the audience curious or think about themselves.",
+       "zh": "这只是说出题目，不会让听众好奇或联想到自己。"
+      }
+     },
+     "qzh": "哪一句最能吸引注意？",
+     "ozh": {
+      "Have you ever lost something very special?": "你有没有丢过很特别的东西？",
+      "My speech is about a day.": "我的演讲是关于某一天的。"
+     }
+    },
+    {
+     "q": "\"Tom and his little sister Lily\" are the...",
+     "options": [
+      "setting",
+      "problem",
+      "solution",
+      "characters"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Who = characters.",
+      "zh": "谁 = 人物。"
+     },
+     "wrong": {
+      "setting": {
+       "en": "The setting is WHERE and WHEN, not who.",
+       "zh": "背景是在哪里、什么时候，不是谁。"
+      },
+      "problem": {
+       "en": "The problem is what goes WRONG.",
+       "zh": "问题是出了什么错。"
+      },
+      "solution": {
+       "en": "The solution is how the problem gets FIXED.",
+       "zh": "解决办法是问题怎样被解决。"
+      }
+     },
+     "qzh": "“Tom 和他的妹妹 Lily”是故事的……",
+     "ozh": {
+      "setting": "背景",
+      "problem": "问题",
+      "solution": "解决办法",
+      "characters": "人物"
+     }
+    },
+    {
+     "q": "Which is a FICTION story?",
+     "options": [
+      "How to make fried rice",
+      "My trip to the dentist yesterday",
+      "The life of a real scientist",
+      "A dragon who is scared of the dark"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Fiction = made up. Dragons are not real!",
+      "zh": "虚构 = 编的。龙不是真的！"
+     },
+     "wrong": {
+      "How to make fried rice": {
+       "en": "Instructions are NON-fiction: real and true.",
+       "zh": "做法说明是非虚构的：真实的。"
+      },
+      "My trip to the dentist yesterday": {
+       "en": "A real trip is a true recount: non-fiction.",
+       "zh": "真实的旅程是真事记叙：非虚构。"
+      },
+      "The life of a real scientist": {
+       "en": "A real person's life is a biography: non-fiction.",
+       "zh": "真人的一生是传记：非虚构。"
+      }
+     },
+     "qzh": "哪一个是虚构（fiction）的故事？",
+     "ozh": {
+      "How to make fried rice": "怎样做炒饭",
+      "My trip to the dentist yesterday": "我昨天去看牙医",
+      "The life of a real scientist": "一位真实科学家的一生",
+      "A dragon who is scared of the dark": "一条怕黑的龙"
+     }
+    },
+    {
+     "q": "Which time word tells the audience a problem or surprise is coming?",
+     "options": [
+      "Suddenly",
+      "Finally"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Suddenly = something happens fast and unexpected.",
+      "zh": "Suddenly（突然）= 一件意想不到的事很快发生。"
+     },
+     "wrong": {
+      "Finally": {
+       "en": "\"Finally\" shows the END is coming, not a surprise.",
+       "zh": "finally 表示快结束了，不是意外。"
+      }
+     },
+     "qzh": "哪个时间词告诉听众问题或意外要来了？",
+     "ozh": {
+      "Suddenly": "Suddenly（突然）",
+      "Finally": "Finally（最后）"
+     }
+    },
+    {
+     "q": "A fictional narrative is...",
+     "options": [
+      "a true diary",
+      "a made-up story"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Fiction = made up.",
+      "zh": "fiction = 编出来的。"
+     },
+     "wrong": {
+      "a true diary": {
+       "en": "A true diary is NON-fiction. Fiction is made up.",
+       "zh": "真实的日记是非虚构的。虚构是编出来的。"
+      }
+     },
+     "qzh": "虚构的叙事是……",
+     "ozh": {
+      "a true diary": "一本真实的日记",
+      "a made-up story": "一个编出来的故事"
+     }
+    },
+    {
+     "q": "\"At a busy night market in winter\" is the...",
+     "options": [
+      "problem",
+      "setting"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Where and when = setting.",
+      "zh": "在哪里、什么时候 = 背景。"
+     },
+     "wrong": {
+      "problem": {
+       "en": "The problem is what goes wrong. \"Where and when\" is the setting.",
+       "zh": "问题是出了什么错。“在哪里、什么时候”是背景。"
+      }
+     },
+     "qzh": "“冬天一个热闹的夜市”是故事的……",
+     "ozh": {
+      "problem": "问题",
+      "setting": "背景"
+     }
+    },
+    {
+     "q": "A theme has...",
+     "options": [
+      "the main character's name",
+      "no names"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A theme is a life lesson for everyone, so no names.",
+      "zh": "主题是给每个人的道理，所以不写名字。"
+     },
+     "wrong": {
+      "the main character's name": {
+       "en": "A name makes it about one story. A theme is a lesson for EVERYONE, so it has no names.",
+       "zh": "有名字就只是讲这个故事。主题是给所有人的道理，所以没有名字。"
+      }
+     },
+     "qzh": "主题里……",
+     "ozh": {
+      "the main character's name": "有主角的名字",
+      "no names": "没有名字"
+     }
+    },
+    {
+     "q": "The swimmers dived into the pool. The crowd clapped and cheered.\nWhich kind of third person is it?",
+     "options": [
+      "Third person objective",
+      "Third person limited",
+      "Third person omniscient",
+      "First person"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Only actions, no feelings. Like a camera. That is objective.",
+      "zh": "只有动作，没有感受，像摄像机，所以是客观。"
+     },
+     "wrong": {
+      "Third person limited": {
+       "en": "Limited means we know the feelings of only ONE character.",
+       "zh": "有限视角是只知道一个人物的感受。"
+      },
+      "Third person omniscient": {
+       "en": "Omniscient means we know the feelings of EVERYONE (omni = all).",
+       "zh": "全知视角是知道每个人的感受（omni = 全部）。"
+      },
+      "First person": {
+       "en": "First person would use I or we outside the speech marks. This story uses names and he, she, they.",
+       "zh": "第一人称会在引号外用 I 或 we。这个故事用的是名字和 he、she、they。"
+      }
+     },
+     "qzh": "游泳运动员跳进泳池。观众拍手欢呼。\n这是哪一种第三人称？",
+     "ozh": {
+      "Third person objective": "第三人称客观视角",
+      "Third person limited": "第三人称有限视角",
+      "Third person omniscient": "第三人称全知视角",
+      "First person": "第一人称"
+     },
+     "example": {
+      "en": "First person uses I and me. Third person uses he, she and they. Omniscient knows what everyone thinks.",
+      "zh": "第一人称用 I、me。第三人称用 he、she、they。全知视角知道每个人的想法。"
+     },
+     "img": "daisy/r2-cover.svg"
+    },
+    {
+     "q": "Sophie bought a photo card of her favourite singer. She smiled all the way home.\nWhat is the point of view?",
+     "options": [
+      "First person",
+      "Second person",
+      "Third person",
+      "No narrator"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The narrator is NOT in the story; they tell us about someone else using a name and she/her. Name + he/she/they = third person.",
+      "zh": "叙述者不在故事里，用名字和 she/her 讲别人的事。名字 + he/she/they = 第三人称。"
+     },
+     "wrong": {
+      "First person": {
+       "en": "First person uses I, me, my, we, our OUTSIDE the speech marks: the narrator is in the story. These words are not there.",
+       "zh": "第一人称在引号外用 I、me、my、we、our：叙述者在故事里。这里没有这些词。"
+      },
+      "Second person": {
+       "en": "Second person talks to YOU, the reader (you, your). This story does not talk to the reader.",
+       "zh": "第二人称是对读者“你”说话（you、your）。这个故事没有对读者说话。"
+      },
+      "No narrator": {
+       "en": "Every story has a narrator, the voice telling it. The clue words show which point of view it is.",
+       "zh": "每个故事都有叙述者，就是讲故事的声音。线索词告诉你是哪种人称。"
+      }
+     },
+     "qzh": "Sophie 买了一张她最喜欢的歌手的小卡。她一路笑着回家。\n这是第几人称？",
+     "ozh": {
+      "First person": "第一人称",
+      "Second person": "第二人称",
+      "Third person": "第三人称",
+      "No narrator": "没有叙述者"
+     },
+     "example": {
+      "en": "First person uses I and me. Third person uses he, she and they. Omniscient knows what everyone thinks.",
+      "zh": "第一人称用 I、me。第三人称用 he、she、they。全知视角知道每个人的想法。"
+     },
+     "img": "daisy/r2-cover.svg"
+    },
+    {
+     "q": "Have you ever eaten durian? You will never forget the smell!\nWhat is the point of view?",
+     "options": [
+      "First person",
+      "Second person",
+      "Third person",
+      "No narrator"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The narrator speaks straight to the reader with \"you\" (Have YOU ever...?). Talking to the reader = second person.",
+      "zh": "叙述者直接用 you 对读者说话（Have YOU ever...?）。对读者说话 = 第二人称。"
+     },
+     "wrong": {
+      "First person": {
+       "en": "First person uses I, me, my, we, our OUTSIDE the speech marks: the narrator is in the story. These words are not there.",
+       "zh": "第一人称在引号外用 I、me、my、we、our：叙述者在故事里。这里没有这些词。"
+      },
+      "Third person": {
+       "en": "Third person uses names and he, she, they. Here the narrator uses I/we or talks to you instead.",
+       "zh": "第三人称用名字和 he、she、they。这里叙述者用的是 I/we 或在对“你”说话。"
+      },
+      "No narrator": {
+       "en": "Every story has a narrator, the voice telling it. The clue words show which point of view it is.",
+       "zh": "每个故事都有叙述者，就是讲故事的声音。线索词告诉你是哪种人称。"
+      }
+     },
+     "qzh": "你吃过榴莲吗？你永远忘不了那个味道！\n这是第几人称？",
+     "ozh": {
+      "First person": "第一人称",
+      "Second person": "第二人称",
+      "Third person": "第三人称",
+      "No narrator": "没有叙述者"
+     },
+     "example": {
+      "en": "First person uses I and me. Third person uses he, she and they. Omniscient knows what everyone thinks.",
+      "zh": "第一人称用 I、me。第三人称用 he、she、they。全知视角知道每个人的想法。"
+     },
+     "img": "daisy/r2-cover.svg"
+    },
+    {
+     "q": "\"She smiled at her friends.\" Which point of view?",
+     "options": [
+      "second person",
+      "third person"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "He, she, they and names = third person.",
+      "zh": "he、she、they 和名字 = 第三人称。"
+     },
+     "wrong": {
+      "second person": {
+       "en": "Second person talks to YOU. \"She\" is someone else, so third person.",
+       "zh": "第二人称是对“你”说话。she 是别人，所以是第三人称。"
+      }
+     },
+     "qzh": "“她对朋友们笑了。”是第几人称？",
+     "ozh": {
+      "second person": "第二人称",
+      "third person": "第三人称"
+     }
+    },
+    {
+     "q": "Lily wanted to sing on stage, but she was scared her voice would shake.\nWhich kind of third person is it?",
+     "options": [
+      "Third person objective",
+      "Third person limited",
+      "Third person omniscient",
+      "First person"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "We know the feelings of ONE person: Lily. That is limited.",
+      "zh": "我们只知道一个人（Lily）的感受，所以是有限。"
+     },
+     "wrong": {
+      "Third person objective": {
+       "en": "Objective is like a camera: we only SEE what people do, and we know nobody's feelings.",
+       "zh": "客观视角像摄像机：只看到人们做什么，不知道任何人的感受。"
+      },
+      "Third person omniscient": {
+       "en": "Omniscient means we know the feelings of EVERYONE (omni = all).",
+       "zh": "全知视角是知道每个人的感受（omni = 全部）。"
+      },
+      "First person": {
+       "en": "First person would use I or we outside the speech marks. This story uses names and he, she, they.",
+       "zh": "第一人称会在引号外用 I 或 we。这个故事用的是名字和 he、she、they。"
+      }
+     },
+     "qzh": "Lily 想上台唱歌，但她怕自己的声音会发抖。\n这是哪一种第三人称？",
+     "ozh": {
+      "Third person objective": "第三人称客观视角",
+      "Third person limited": "第三人称有限视角",
+      "Third person omniscient": "第三人称全知视角",
+      "First person": "第一人称"
+     },
+     "example": {
+      "en": "First person uses I and me. Third person uses he, she and they. Omniscient knows what everyone thinks.",
+      "zh": "第一人称用 I、me。第三人称用 he、she、they。全知视角知道每个人的想法。"
+     },
+     "img": "daisy/r2-cover.svg"
+    },
+    {
+     "q": "\"I ran to the bus.\" Which point of view?",
+     "options": [
+      "first person",
+      "third person"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "I, me, my, we = first person.",
+      "zh": "I、me、my、we = 第一人称。"
+     },
+     "wrong": {
+      "third person": {
+       "en": "Third person uses he, she, they or names. \"I\" means the narrator is in the story: first person.",
+       "zh": "第三人称用 he、she、they 或名字。I 表示叙述者在故事里：第一人称。"
+      }
+     },
+     "qzh": "“我跑去赶公交车。”是第几人称？",
+     "ozh": {
+      "first person": "第一人称",
+      "third person": "第三人称"
+     }
+    },
+    {
+     "q": "Sophie was nervous about the test, and Lily was worried about her too. Their teacher felt sure they would both do well.\nWhich kind of third person is it?",
+     "options": [
+      "Third person objective",
+      "Third person limited",
+      "Third person omniscient",
+      "First person"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "We know the feelings of Sophie, Lily AND the teacher. All of them = omniscient.",
+      "zh": "我们知道 Sophie、Lily 和老师的感受。所有人 = 全知。"
+     },
+     "wrong": {
+      "Third person objective": {
+       "en": "Objective is like a camera: we only SEE what people do, and we know nobody's feelings.",
+       "zh": "客观视角像摄像机：只看到人们做什么，不知道任何人的感受。"
+      },
+      "Third person limited": {
+       "en": "Limited means we know the feelings of only ONE character.",
+       "zh": "有限视角是只知道一个人物的感受。"
+      },
+      "First person": {
+       "en": "First person would use I or we outside the speech marks. This story uses names and he, she, they.",
+       "zh": "第一人称会在引号外用 I 或 we。这个故事用的是名字和 he、she、they。"
+      }
+     },
+     "qzh": "Sophie 担心考试，Lily 也替她担心。她们的老师相信她们俩都会考好。\n这是哪一种第三人称？",
+     "ozh": {
+      "Third person objective": "第三人称客观视角",
+      "Third person limited": "第三人称有限视角",
+      "Third person omniscient": "第三人称全知视角",
+      "First person": "第一人称"
+     },
+     "example": {
+      "en": "First person uses I and me. Third person uses he, she and they. Omniscient knows what everyone thinks.",
+      "zh": "第一人称用 I、me。第三人称用 he、she、they。全知视角知道每个人的想法。"
+     },
+     "img": "daisy/r2-cover.svg"
+    },
+    {
+     "q": "It rains all day. Daisy is sad because her swimming lesson is cancelled. Farmer Tom is happy because his plants need water.\nThis shows that the two characters have different...",
+     "options": [
+      "themes",
+      "perspectives",
+      "narrators",
+      "dialogues"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "They see the SAME rain in different ways. HOW a character sees something is perspective.",
+      "zh": "他们看同一场雨的感受不同。人物怎样看一件事就是“看法”。"
+     },
+     "wrong": {
+      "themes": {
+       "en": "A theme is a life lesson for everyone. This is about how each character SEES the rain.",
+       "zh": "主题是给所有人的人生道理。这里讲的是每个人物怎样看待下雨。"
+      },
+      "narrators": {
+       "en": "The narrator is who tells the story. There is one narrator here; the two characters just feel differently.",
+       "zh": "叙述者是讲故事的人。这里只有一个叙述者，两个人物只是感受不同。"
+      },
+      "dialogues": {
+       "en": "Dialogue is people talking with speech marks. Nobody is talking here.",
+       "zh": "对话是人物说话，有引号。这里没有人说话。"
+      }
+     },
+     "qzh": "下了一整天雨。Daisy 很难过，因为游泳课取消了。农夫 Tom 很开心，因为他的植物需要水。\n这说明两个人物有不同的……",
+     "ozh": {
+      "themes": "主题",
+      "perspectives": "视角（看法）",
+      "narrators": "叙述者",
+      "dialogues": "对话"
+     }
+    },
+    {
+     "q": "4/5 ÷ 2/3 = ?",
+     "options": [
+      "8/15",
+      "2/3",
+      "6/10",
+      "1 1/5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Keep, Change, Flip: 4/5 × 3/2 = 12/10 = 6/5 = 1 1/5. Check: dividing by 2/3 (less than 1) makes the answer BIGGER than 4/5.",
+      "zh": "Keep、Change、Flip：4/5 × 3/2 = 12/10 = 6/5 = 1 1/5。检查：除以 2/3（小于 1）会让答案比 4/5 大。"
+     },
+     "wrong": {
+      "8/15": {
+       "en": "8/15 is 4/5 × 2/3: it multiplied without flipping. To divide by a fraction, KEEP the first, CHANGE ÷ to ×, FLIP the second (Keep, Change, Flip).",
+       "zh": "8/15 是 4/5 × 2/3，没倒过来就乘了。除以一个分数：第一个不变，÷ 变 ×，第二个倒过来（Keep、Change、Flip）。"
+      },
+      "2/3": {
+       "en": "2/3 is just the second fraction, not the answer.",
+       "zh": "2/3 只是第二个分数，不是答案。"
+      },
+      "6/10": {
+       "en": "6/10 is smaller than 4/5, but dividing by 2/3 must give a BIGGER answer. 12/10 was halved by mistake.",
+       "zh": "6/10 比 4/5 小，但除以 2/3 答案一定更大。是把 12/10 错误地减半了。"
+      }
+     },
+     "qzh": "4/5 ÷ 2/3 = ？",
+     "example": {
+      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
+      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
+     },
+     "img": "daisy/m4-divide.jpg"
+    },
+    {
+     "q": "3/4 × 2/9 = ?",
+     "qzh": "3/4 × 2/9 = ？",
+     "options": [
+      "1/6",
+      "35/36",
+      "2/3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3/4 × 2/9 = 6/36 = 1/6.",
+      "zh": "3/4 × 2/9 = 6/36 = 1/6。"
+     },
+     "wrong": {
+      "35/36": {
+       "en": "That is ADDING. The sign is ×.",
+       "zh": "这是相加，符号是 ×。"
+      },
+      "2/3": {
+       "en": "Check: multiply tops, multiply bottoms, then simplify.",
+       "zh": "检查：分子乘分子，分母乘分母，再化简。"
+      }
+     },
+     "example": {
+      "en": "2/3 × 3/4: top × top = 6, bottom × bottom = 12. 6/12 = 1/2.",
+      "zh": "2/3 × 3/4：分子乘分子 = 6，分母乘分母 = 12，6/12 = 1/2。"
+     },
+     "img": "daisy/m4-multiply.jpg"
+    },
+    {
+     "q": "Which word problem needs DIVIDING?",
+     "options": [
+      "How many 1/3 cups are in 2 cups?",
+      "What is 1/2 of 6?",
+      "She runs 1/4 km each day for 3 days.",
+      "What is 2/3 of 9?"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "\"How many ... in ...\" = divide. \"Of\" and \"each day for\" = multiply.",
+      "zh": "“……里有几个” = 除法；of 和“每天……共几天” = 乘法。"
+     },
+     "wrong": {
+      "What is 1/2 of 6?": {
+       "en": "\"Of\" means MULTIPLY: 1/2 × 6.",
+       "zh": "of 表示乘：1/2 × 6。"
+      },
+      "She runs 1/4 km each day for 3 days.": {
+       "en": "The same amount each day for 3 days means MULTIPLY: 1/4 × 3.",
+       "zh": "3 天每天一样多就用乘：1/4 × 3。"
+      },
+      "What is 2/3 of 9?": {
+       "en": "\"Of\" means MULTIPLY: 2/3 × 9.",
+       "zh": "of 表示乘：2/3 × 9。"
+      }
+     },
+     "qzh": "哪一道应用题要用除法？",
+     "ozh": {
+      "How many 1/3 cups are in 2 cups?": "2 杯里有几个 1/3 杯？",
+      "What is 1/2 of 6?": "6 的 1/2 是多少？",
+      "She runs 1/4 km each day for 3 days.": "她每天跑 1/4 公里，跑了 3 天。",
+      "What is 2/3 of 9?": "9 的 2/3 是多少？"
+     },
+     "example": {
+      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
+      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
+     },
+     "img": "daisy/m4-divide.jpg"
+    },
+    {
+     "q": "Lily has 3/4 of a pizza. She eats 2/3 of it. How much of a whole pizza did she eat?",
+     "options": [
+      "1/2 of a pizza",
+      "1 1/8 of a pizza",
+      "1/12 of a pizza",
+      "5/7 of a pizza"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "\"Of\" means multiply: 2/3 × 3/4 = 6/12 = 1/2 of a pizza.",
+      "zh": "of 表示乘：2/3 × 3/4 = 6/12 = 1/2 个披萨。"
+     },
+     "wrong": {
+      "1 1/8 of a pizza": {
+       "en": "1 1/8 is more than a whole pizza, but she only had 3/4.",
+       "zh": "1 1/8 比一整个披萨还多，但她只有 3/4。"
+      },
+      "1/12 of a pizza": {
+       "en": "1/12 is 3/4 − 2/3: it subtracts. \"Of\" means multiply.",
+       "zh": "1/12 是 3/4 − 2/3，减了。of 表示乘。"
+      },
+      "5/7 of a pizza": {
+       "en": "5/7 adds the tops and bottoms. \"Of\" means multiply.",
+       "zh": "5/7 是分子分母相加了。of 表示乘。"
+      }
+     },
+     "qzh": "Lily 有 3/4 个披萨，她吃了其中的 2/3。她吃了整个披萨的多少？",
+     "ozh": {
+      "1/2 of a pizza": "1/2 个披萨",
+      "1 1/8 of a pizza": "1 1/8 个披萨",
+      "1/12 of a pizza": "1/12 个披萨",
+      "5/7 of a pizza": "5/7 个披萨"
+     },
+     "example": {
+      "en": "\"of\" means ×. 1/2 of 10 = 1/2 × 10 = 10/2 = 5.",
+      "zh": "\"of\" 表示乘。10 的 1/2 = 1/2 × 10 = 5。"
+     },
+     "img": "daisy/m4-of.jpg"
+    },
+    {
+     "q": "1/2 × 1/4 = ?",
+     "options": [
+      "2/8",
+      "2/6",
+      "1/8",
+      "1/6"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Multiply straight across: top × top = 1 × 1 = 1, bottom × bottom = 2 × 4 = 8. So 1/8. (Half of a quarter is an eighth.)",
+      "zh": "直接横着乘：分子 1 × 1 = 1，分母 2 × 4 = 8。所以是 1/8。（四分之一的一半是八分之一。）"
+     },
+     "wrong": {
+      "2/8": {
+       "en": "2/8 adds the tops (1 + 1). The tops must be MULTIPLIED: 1 × 1 = 1.",
+       "zh": "2/8 是把分子相加（1 + 1）。分子要相乘：1 × 1 = 1。"
+      },
+      "2/6": {
+       "en": "Multiply fractions straight across: top × top, bottom × bottom. Never add them.",
+       "zh": "分数相乘直接横着乘：分子乘分子，分母乘分母。不能相加。"
+      },
+      "1/6": {
+       "en": "1/6 adds the bottoms (2 + 4). The bottoms must be MULTIPLIED: 2 × 4 = 8.",
+       "zh": "1/6 是把分母相加（2 + 4）。分母要相乘：2 × 4 = 8。"
+      }
+     },
+     "qzh": "1/2 × 1/4 = ？",
+     "example": {
+      "en": "2/3 × 3/4: top × top = 6, bottom × bottom = 12. 6/12 = 1/2.",
+      "zh": "2/3 × 3/4：分子乘分子 = 6，分母乘分母 = 12，6/12 = 1/2。"
+     },
+     "img": "daisy/m4-multiply.jpg"
+    },
+    {
+     "q": "Change 2 2/5 to an improper fraction.",
+     "options": [
+      "9/5",
+      "10/5",
+      "4/5",
+      "12/5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Whole × bottom, then add the top: 2 × 5 = 10, 10 + 2 = 12. So 12/5.",
+      "zh": "整数乘分母，再加分子：2 × 5 = 10，10 + 2 = 12。所以是 12/5。"
+     },
+     "wrong": {
+      "9/5": {
+       "en": "9/5 adds 2 + 2 + 5. The whole number must be MULTIPLIED by 5.",
+       "zh": "9/5 是 2 + 2 + 5。整数要乘 5。"
+      },
+      "10/5": {
+       "en": "10/5 forgets to add the 2 on top: 10 + 2 = 12.",
+       "zh": "10/5 忘了加分子 2：10 + 2 = 12。"
+      },
+      "4/5": {
+       "en": "4/5 is less than 1, but 2 2/5 is more than 2.",
+       "zh": "4/5 小于 1，但 2 2/5 比 2 大。"
+      }
+     },
+     "qzh": "把 2 2/5 变成假分数。",
+     "example": {
+      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
+      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
+     },
+     "img": "daisy/m5-steps.svg"
+    },
+    {
+     "q": "3/4 × 2/3 = ?",
+     "options": [
+      "1/2",
+      "5/7",
+      "6/7",
+      "5/12"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Multiply straight across: 3 × 2 = 6 and 4 × 3 = 12, so 6/12. Simplify (÷ 6): 1/2.",
+      "zh": "直接横着乘：3 × 2 = 6，4 × 3 = 12，得 6/12。约分（÷ 6）：1/2。"
+     },
+     "wrong": {
+      "5/7": {
+       "en": "Multiply fractions straight across: top × top, bottom × bottom. Never add them.",
+       "zh": "分数相乘直接横着乘：分子乘分子，分母乘分母。不能相加。"
+      },
+      "6/7": {
+       "en": "6/7 multiplies the tops but ADDS the bottoms (4 + 3). Bottoms must be multiplied: 12.",
+       "zh": "6/7 分子乘了，分母却加了（4 + 3）。分母要相乘：12。"
+      },
+      "5/12": {
+       "en": "5/12 adds the tops (3 + 2). Tops must be multiplied: 6.",
+       "zh": "5/12 是分子相加（3 + 2）。分子要相乘：6。"
+      }
+     },
+     "qzh": "3/4 × 2/3 = ？",
+     "example": {
+      "en": "2/3 × 3/4: top × top = 6, bottom × bottom = 12. 6/12 = 1/2.",
+      "zh": "2/3 × 3/4：分子乘分子 = 6，分母乘分母 = 12，6/12 = 1/2。"
+     },
+     "img": "daisy/m4-multiply.jpg"
+    },
+    {
+     "q": "1 1/2 × 1 1/2 = ?",
+     "options": [
+      "1 1/4",
+      "2",
+      "3",
+      "2 1/4"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Change mixed numbers to improper fractions first: 3/2 × 3/2. Multiply tops and bottoms: 9/4 = 2 1/4.",
+      "zh": "先把带分数变成假分数：3/2 × 3/2。分子乘分子、分母乘分母：9/4 = 2 1/4。"
+     },
+     "wrong": {
+      "1 1/4": {
+       "en": "1 1/4 multiplies the whole numbers and the fractions separately. Change to improper fractions first: the answer is 2 1/4.",
+       "zh": "1 1/4 是把整数和分数分开乘了。要先变成假分数：答案是 2 1/4。"
+      },
+      "2": {
+       "en": "2 multiplies only the whole number 1 by 1 1/2 and forgets to multiply the 1/2 too. Change to improper fractions: 3/2 × 3/2 = 2 1/4.",
+       "zh": "2 只把整数 1 乘了 1 1/2，忘了 1/2 也要乘。要先变成假分数：3/2 × 3/2 = 2 1/4。"
+      },
+      "3": {
+       "en": "3 is 1 1/2 + 1 1/2: it adds instead of multiplying.",
+       "zh": "3 是 1 1/2 + 1 1/2，加了而不是乘。"
+      }
+     },
+     "qzh": "1 1/2 × 1 1/2 = ？",
+     "example": {
+      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
+      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
+     },
+     "img": "daisy/m5-steps.svg"
+    }
+   ]
   }
  ],
  "days": [
@@ -4204,7 +6613,7 @@
    "activities": [
     "ch4-review",
     "ch4-mock",
-    "gram-a"
+    "class-20261208"
    ],
    "message": {
     "en": "Class with Roy. Chapter 4 Review, then Practice Test Part 1 (25 questions) with working on paper. Grammar Practice A if there is time.",
@@ -4261,7 +6670,8 @@
    "activities": [
     "gram-b",
     "ctx-clues",
-    "g-cards"
+    "g-cards",
+    "class-20261210"
    ],
    "message": {
     "en": "Maths test at school today. Class with Roy: Grammar Practice B, Context Clues Practice, then the Grammar Test Cards.",
@@ -4333,7 +6743,9 @@
     "en": "Class with Roy: we finish your Fictional Narrative final draft together.",
     "zh": "和 Roy 上课：一起完成你的虚构故事定稿。"
    },
-   "activities": [],
+   "activities": [
+    "class-20261213"
+   ],
    "school": [
     {
      "id": "narrative",
