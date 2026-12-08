@@ -1,546 +1,551 @@
 {
  "week": "2027-02-08",
  "title": {
-  "en": "Spring term: maths, science review and geography",
-  "zh": "春季学期：数学、科学复习和地理"
+  "en": "Science, maths and geography: one book and one quiz for each subject",
+  "zh": "科学、数学和地理：每科一本书、一个小测"
  },
  "message": {
-  "en": "Class days: look back at homework, learn the new Main Book pages on your own, then the class quiz. Homework days: read the pages, then the homework quiz.",
-  "zh": "上课日：回顾作业，自己学习新的主课本页面，然后做课堂小测。作业日：先读页面，再做作业小测。"
+  "en": "Class days: look back at homework, then for each subject read its own book pages (each chapter ends with a check quiz and Did you understand?) and do that subject's quiz. Homework days: one subject, its pages, then its quiz.",
+  "zh": "上课日：先回顾作业，然后每一科读自己课本的页面（每章最后有检查小测和“你听懂了吗？”），再做这一科的小测。作业日：一科，先读页面，再做小测。"
  },
  "days": [
   {
    "date": "2027-02-08",
    "kind": "homework",
    "title": {
-    "en": "Maths: Solve 1- and 2-Step Equations",
-    "zh": "数学：解一步和两步方程"
+    "en": "Maths: Line Symmetry; Rotational Symmetry",
+    "zh": "数学：轴对称；旋转对称"
    },
    "book": [
-    "ME1"
+    "MS1",
+    "MS2"
    ],
    "activities": [
-    "hw-20270208"
+    "hw-20270208-maths"
    ]
   },
   {
    "date": "2027-02-09",
    "kind": "homework",
    "title": {
-    "en": "Science review: enzymes and absorption",
-    "zh": "科学复习：酶和吸收"
+    "en": "Science: Nutrients and a Balanced Diet; Food Tests",
+    "zh": "科学：营养素与均衡饮食；食物检测"
    },
    "book": [
-    "C4",
-    "C5",
-    "C1"
+    "C1",
+    "C2"
    ],
    "activities": [
-    "hw-20270209"
+    "hw-20270209-science"
    ]
   },
   {
    "date": "2027-02-10",
    "kind": "workbook",
    "title": {
-    "en": "Harder and Fractional Equations + science review: chemical reactions and equations + geography",
-    "zh": "较难的方程和分数方程 + 科学复习：化学反应和方程式 + 地理"
+    "en": "Maths review: Reflect a Shape in a Horizontal or Vertical Line; Reflect a Shape in a Diagonal Line + Science review: The Digestive System; Mechanical and Chemical Digestion: Enzymes",
+    "zh": "数学复习：沿水平线或竖直线反射图形；沿斜线反射图形 + 科学复习：消化系统；物理消化与化学消化：酶"
    },
    "book": [
-    "ME2",
-    "D1",
-    "D2",
-    "GE1"
+    "MS3",
+    "MS4",
+    "C3",
+    "C4"
    ],
    "activities": [
-    "class-20270210"
+    "class-20270210-maths",
+    "class-20270210-science"
    ]
   },
   {
    "date": "2027-02-11",
    "kind": "homework",
    "title": {
-    "en": "Maths: Harder and Fractional Equations",
-    "zh": "数学：较难的方程和分数方程"
+    "en": "Maths: Reflect a Shape in a Horizontal or Vertical Line; Reflect a Shape in a Diagonal Line",
+    "zh": "数学：沿水平线或竖直线反射图形；沿斜线反射图形"
    },
    "book": [
-    "ME2"
+    "MS3",
+    "MS4"
    ],
    "activities": [
-    "hw-20270211"
+    "hw-20270211-maths"
    ]
   },
   {
    "date": "2027-02-12",
    "kind": "homework",
    "title": {
-    "en": "Science review: chemical reactions and equations",
-    "zh": "科学复习：化学反应和方程式"
+    "en": "Science: The Digestive System; Mechanical and Chemical Digestion: Enzymes",
+    "zh": "科学：消化系统；物理消化与化学消化：酶"
    },
    "book": [
-    "D1",
-    "D2",
-    "D3"
+    "C3",
+    "C4"
    ],
    "activities": [
-    "hw-20270212"
-   ]
-  },
-  {
-   "date": "2027-02-13",
-   "kind": "homework",
-   "title": {
-    "en": "Geography: geography review",
-    "zh": "地理：地理复习"
-   },
-   "book": [
-    "GE1",
-    "GE2",
-    "GE3"
-   ],
-   "activities": [
-    "geo-20270213"
+    "hw-20270212-science"
    ]
   },
   {
    "date": "2027-02-14",
    "kind": "workbook",
    "title": {
-    "en": "Form Equations and Unknowns on Both Sides + science review: atoms, metals and non-metals + geography",
-    "zh": "列方程与两边都有未知数 + 科学复习：原子、金属和非金属 + 地理"
+    "en": "Maths review: Reflect a Shape Using the Equation of a Line; Describe a Reflection + Science review: Absorption: Villi and the Blood; Signs of a Chemical Reaction",
+    "zh": "数学复习：用直线方程反射图形；描述一个反射 + 科学复习：吸收：绒毛和血液；化学反应的迹象"
    },
    "book": [
-    "ME3",
-    "D4",
-    "D5",
-    "GE5"
+    "MS5",
+    "MS6",
+    "C5",
+    "D1"
    ],
    "activities": [
-    "class-20270214"
+    "class-20270214-maths",
+    "class-20270214-science"
    ]
   }
  ],
  "activities": [
   {
-   "id": "hw-20270208",
+   "id": "hw-20270208-maths",
    "type": "hwquiz",
    "timed": false,
-   "icon": "🏠",
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MS",
    "title": {
-    "en": "Maths: Solve 1- and 2-Step Equations · Homework quiz",
-    "zh": "数学：解一步和两步方程 · 作业小测"
+    "en": "Maths homework · MS1, MS2",
+    "zh": "数学作业 · MS1, MS2"
    },
    "subtitle": {
     "en": "10 questions",
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Main Book pages first, then answer.",
-    "zh": "先读主课本页面，再答题。"
+    "en": "Read the Maths Book pages first (MS1, MS2), then answer.",
+    "zh": "先读数学课本页面（MS1, MS2），再答题。"
    },
    "canNow": {
-    "en": "I can now answer questions on maths: solve 1- and 2-step equations.",
-    "zh": "我现在能回答关于数学：解一步和两步方程的问题。"
+    "en": "I can now answer questions on line symmetry; rotational symmetry.",
+    "zh": "我现在能回答关于轴对称；旋转对称的问题。"
    },
    "questions": [
     {
-     "q": "I think of a number, multiply it by 3 and add 4. The answer is 25. What is my number?",
-     "qzh": "我想一个数，乘以 3 再加 4，得 25。这个数是多少？",
+     "q": "How many lines of symmetry does a parallelogram have?",
+     "qzh": "平行四边形有几条对称轴？",
      "options": [
-      "29/3",
-      "7",
-      "21",
-      "13/3"
+      "0",
+      "1",
+      "2",
+      "4"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
-      "en": "Equation: 3x + 4 = 25. 3x = 21. x = 21 ÷ 3 = 7.",
-      "zh": "方程：3x + 4 = 25。3x = 21。x = 21 ÷ 3 = 7。"
+      "en": "A parallelogram has 0 lines of symmetry. No fold makes the halves match, not even the diagonals.",
+      "zh": "平行四边形有 0 条对称轴。怎么折两半都不重合，对角线也不行。"
      },
      "wrong": {
-      "29/3": {
-       "en": "Undo + 4 by subtracting.",
-       "zh": "用减法消掉 + 4。"
+      "1": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       },
-      "21": {
-       "en": "Then divide by 3.",
-       "zh": "然后除以 3。"
+      "2": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       },
-      "13/3": {
-       "en": "Undo in REVERSE order: subtract first, then divide.",
-       "zh": "倒过来做：先减，再除。"
+      "4": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       }
-     }
-    },
-    {
-     "q": "Solve 3x − 8 = 10",
-     "qzh": "解方程 3x − 8 = 10",
-     "options": [
-      "x = 2/3",
-      "x = 6",
-      "x = 18",
-      "x = 34/3"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "3x − 8 = 10 → 3x = 18 → x = 18 ÷ 3 = 6.",
-      "zh": "3x − 8 = 10 → 3x = 18 → x = 18 ÷ 3 = 6。"
      },
-     "wrong": {
-      "x = 2/3": {
-       "en": "Undo − 8 by ADDING 8 to both sides.",
-       "zh": "用两边加 8 来消掉 − 8。"
-      },
-      "x = 18": {
-       "en": "Then divide by 3: 3x means 3 × x.",
-       "zh": "然后除以 3：3x 表示 3 × x。"
-      },
-      "x = 34/3": {
-       "en": "Do the + or − first, then divide (reverse order).",
-       "zh": "先处理加减，再除（倒过来做）。"
-      }
-     }
+     "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "Solve 5x − 3 = 22",
-     "qzh": "解方程 5x − 3 = 22",
+     "q": "How many lines of symmetry does a rectangle have?",
+     "qzh": "长方形有几条对称轴？",
      "options": [
-      "x = 3.8",
-      "x = 25",
-      "x = 5",
-      "x = 7.4"
+      "1",
+      "3",
+      "2",
+      "4"
      ],
      "answer": 2,
      "why": {
-      "en": "5x − 3 = 22 → 5x = 25 → x = 25 ÷ 5 = 5.",
-      "zh": "5x − 3 = 22 → 5x = 25 → x = 25 ÷ 5 = 5。"
+      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
+      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
      },
      "wrong": {
-      "x = 3.8": {
-       "en": "Undo − 3 by ADDING 3 to both sides.",
-       "zh": "用两边加 3 来消掉 − 3。"
+      "1": {
+       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
+       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
       },
-      "x = 25": {
-       "en": "Then divide by 5: 5x means 5 × x.",
-       "zh": "然后除以 5：5x 表示 5 × x。"
+      "3": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       },
-      "x = 7.4": {
-       "en": "Do the + or − first, then divide (reverse order).",
-       "zh": "先处理加减，再除（倒过来做）。"
+      "4": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       }
-     }
-    },
-    {
-     "q": "Solve 7x + 5 = 47",
-     "qzh": "解方程 7x + 5 = 47",
-     "options": [
-      "x = 52/7",
-      "x = 6",
-      "x = 42",
-      "x = 12/7"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "7x + 5 = 47 → 7x = 42 → x = 42 ÷ 7 = 6.",
-      "zh": "7x + 5 = 47 → 7x = 42 → x = 42 ÷ 7 = 6。"
      },
-     "wrong": {
-      "x = 52/7": {
-       "en": "Undo + 5 by SUBTRACTING 5 from both sides.",
-       "zh": "用两边减 5 来消掉 + 5。"
-      },
-      "x = 42": {
-       "en": "Then divide by 7: 7x means 7 × x.",
-       "zh": "然后除以 7：7x 表示 7 × x。"
-      },
-      "x = 12/7": {
-       "en": "Do the + or − first, then divide (reverse order).",
-       "zh": "先处理加减，再除（倒过来做）。"
-      }
-     }
+     "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "I think of a number, multiply it by 5 and add 2. The answer is 37. What is my number?",
-     "qzh": "我想一个数，乘以 5 再加 2，得 37。这个数是多少？",
+     "q": "Reflect the point (−4, 1) in the y-axis. Where does it go?",
+     "qzh": "把点 (−4, 1) 沿y 轴反射。它到哪里？",
      "options": [
-      "7.8",
-      "35",
-      "5.4",
-      "7"
+      "(−4, −1)",
+      "(3, 1)",
+      "(4, −1)",
+      "(4, 1)"
      ],
      "answer": 3,
      "why": {
-      "en": "Equation: 5x + 2 = 37. 5x = 35. x = 35 ÷ 5 = 7.",
-      "zh": "方程：5x + 2 = 37。5x = 35。x = 35 ÷ 5 = 7。"
+      "en": "(−4, 1) is 4 squares left of the y-axis, so the image is 4 right of it: x = 4. The y stays 1. Answer: (4, 1).",
+      "zh": "(−4, 1) 在 the y-axis 的左边 4 格，所以像在它的右边 4 格：x = 4。y 不变，还是 1。答案：(4, 1)。"
      },
      "wrong": {
-      "7.8": {
-       "en": "Undo + 2 by subtracting.",
-       "zh": "用减法消掉 + 2。"
+      "(−4, −1)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for the y-axis.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 the y-axis。"
       },
-      "35": {
-       "en": "Then divide by 5.",
-       "zh": "然后除以 5。"
+      "(3, 1)": {
+       "en": "Count the squares from the point to the y-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the y-axis 的格数。像必须在另一边相同的距离。"
       },
-      "5.4": {
-       "en": "Undo in REVERSE order: subtract first, then divide.",
-       "zh": "倒过来做：先减，再除。"
+      "(4, −1)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
       }
-     }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
     },
     {
-     "q": "Solve 2x + 7 = 19",
-     "qzh": "解方程 2x + 7 = 19",
+     "q": "Reflect the point (5, 1) in x = 2. Where does it go?",
+     "qzh": "把点 (5, 1) 沿直线 x = 2反射。它到哪里？",
      "options": [
-      "x = 13",
-      "x = 12",
-      "x = 6",
-      "x = 2.5"
+      "(−5, 1)",
+      "(5, 3)",
+      "(−1, 1)",
+      "(0, 1)"
      ],
      "answer": 2,
      "why": {
-      "en": "2x + 7 = 19 → 2x = 12 → x = 12 ÷ 2 = 6.",
-      "zh": "2x + 7 = 19 → 2x = 12 → x = 12 ÷ 2 = 6。"
+      "en": "(5, 1) is 3 squares right of x = 2, so the image is 3 left of it: x = −1. The y stays 1. Answer: (−1, 1).",
+      "zh": "(5, 1) 在 x = 2 的右边 3 格，所以像在它的左边 3 格：x = −1。y 不变，还是 1。答案：(−1, 1)。"
      },
      "wrong": {
-      "x = 13": {
-       "en": "Undo + 7 by SUBTRACTING 7 from both sides.",
-       "zh": "用两边减 7 来消掉 + 7。"
+      "(−5, 1)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = 2.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = 2。"
       },
-      "x = 12": {
-       "en": "Then divide by 2: 2x means 2 × x.",
-       "zh": "然后除以 2：2x 表示 2 × x。"
+      "(5, 3)": {
+       "en": "In a vertical line like x = 2 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = 2 中反射，y 不变，只有 x 变。"
       },
-      "x = 2.5": {
-       "en": "Do the + or − first, then divide (reverse order).",
-       "zh": "先处理加减，再除（倒过来做）。"
+      "(0, 1)": {
+       "en": "Count the squares from the point to x = 2 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = 2 的格数。像必须在另一边相同的距离。"
       }
-     }
-    },
-    {
-     "q": "Solve 3x + 5 = 20",
-     "qzh": "解方程 3x + 5 = 20",
-     "options": [
-      "x = 25/3",
-      "x = 15",
-      "x = 5",
-      "x = 5/3"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5.",
-      "zh": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5。"
      },
-     "wrong": {
-      "x = 25/3": {
-       "en": "Undo + 5 by SUBTRACTING 5 from both sides.",
-       "zh": "用两边减 5 来消掉 + 5。"
-      },
-      "x = 15": {
-       "en": "Then divide by 3: 3x means 3 × x.",
-       "zh": "然后除以 3：3x 表示 3 × x。"
-      },
-      "x = 5/3": {
-       "en": "Do the + or − first, then divide (reverse order).",
-       "zh": "先处理加减，再除（倒过来做）。"
-      }
-     }
-    },
-    {
-     "q": "Solve 6x + 1 = 4",
-     "qzh": "解方程 6x + 1 = 4",
-     "options": [
-      "x = 5/6",
-      "x = 0.5",
-      "x = 3",
-      "x = −1/3"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "6x + 1 = 4 → 6x = 3 → x = 3 ÷ 6 = 0.5.",
-      "zh": "6x + 1 = 4 → 6x = 3 → x = 3 ÷ 6 = 0.5。"
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
      },
-     "wrong": {
-      "x = 5/6": {
-       "en": "Undo + 1 by SUBTRACTING 1 from both sides.",
-       "zh": "用两边减 1 来消掉 + 1。"
-      },
-      "x = 3": {
-       "en": "Then divide by 6: 6x means 6 × x.",
-       "zh": "然后除以 6：6x 表示 6 × x。"
-      },
-      "x = −1/3": {
-       "en": "Do the + or − first, then divide (reverse order).",
-       "zh": "先处理加减，再除（倒过来做）。"
-      }
-     }
+     "img": "lyra/ms5-rules.svg"
     },
     {
-     "q": "Solve 4x + 9 = 1",
-     "qzh": "解方程 4x + 9 = 1",
+     "q": "What is the order of rotational symmetry of a regular hexagon?",
+     "qzh": "正六边形的旋转对称阶数是多少？",
      "options": [
-      "x = 2.5",
-      "x = −8",
-      "x = −2",
-      "x = −8.75"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "4x + 9 = 1 → 4x = −8 → x = −8 ÷ 4 = −2.",
-      "zh": "4x + 9 = 1 → 4x = −8 → x = −8 ÷ 4 = −2。"
-     },
-     "wrong": {
-      "x = 2.5": {
-       "en": "Undo + 9 by SUBTRACTING 9 from both sides.",
-       "zh": "用两边减 9 来消掉 + 9。"
-      },
-      "x = −8": {
-       "en": "Then divide by 4: 4x means 4 × x.",
-       "zh": "然后除以 4：4x 表示 4 × x。"
-      },
-      "x = −8.75": {
-       "en": "Do the + or − first, then divide (reverse order).",
-       "zh": "先处理加减，再除（倒过来做）。"
-      }
-     }
-    },
-    {
-     "q": "An L-shape is a 14 cm by 8 cm rectangle with a 5 cm by 3 cm rectangle cut out of one corner. Find its area.",
-     "qzh": "一个 L 形是从 14 cm × 8 cm 的长方形的一个角切掉 5 cm × 3 cm 的长方形。求面积。",
-     "options": [
-      "112 cm²",
-      "127 cm²",
-      "44 cm²",
-      "97 cm²"
+      "0",
+      "4",
+      "3",
+      "6"
      ],
      "answer": 3,
      "why": {
-      "en": "Big rectangle: 14 × 8 = 112 cm². Cut-out: 5 × 3 = 15 cm². Area = 112 − 15 = 97 cm².",
-      "zh": "大长方形：14 × 8 = 112 cm²。切掉：5 × 3 = 15 cm²。面积 = 112 − 15 = 97 cm²。"
+      "en": "A regular hexagon matches every 60°: 6 times in a full turn, order 6.",
+      "zh": "正六边形每 60° 重合一次：一整圈 6 次，6 阶。"
      },
      "wrong": {
-      "112 cm²": {
-       "en": "You did not take away the cut-out piece.",
-       "zh": "你没有减去切掉的部分。"
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
       },
-      "127 cm²": {
-       "en": "The piece is cut OUT, so subtract it.",
-       "zh": "那部分被切掉了，要减去。"
+      "4": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 6.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：6 次。"
       },
-      "44 cm²": {
-       "en": "That is a perimeter, not an area.",
-       "zh": "那是周长，不是面积。"
+      "3": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 6.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：6 次。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "Reflect the point (−3, 4) in x = −1. Where does it go?",
+     "qzh": "把点 (−3, 4) 沿直线 x = −1反射。它到哪里？",
+     "options": [
+      "(3, 4)",
+      "(−3, −6)",
+      "(1, 4)",
+      "(0, 4)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "(−3, 4) is 2 squares left of x = −1, so the image is 2 right of it: x = 1. The y stays 4. Answer: (1, 4).",
+      "zh": "(−3, 4) 在 x = −1 的左边 2 格，所以像在它的右边 2 格：x = 1。y 不变，还是 4。答案：(1, 4)。"
+     },
+     "wrong": {
+      "(3, 4)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = −1.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = −1。"
+      },
+      "(−3, −6)": {
+       "en": "In a vertical line like x = −1 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = −1 中反射，y 不变，只有 x 变。"
+      },
+      "(0, 4)": {
+       "en": "Count the squares from the point to x = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = −1 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "Reflect the point (−4, 1) in the y-axis. Where does it go?",
+     "qzh": "把点 (−4, 1) 沿y 轴反射。它到哪里？",
+     "options": [
+      "(−4, −1)",
+      "(3, 1)",
+      "(4, −1)",
+      "(4, 1)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "(−4, 1) is 4 squares left of the y-axis, so the image is 4 right of it: x = 4. The y stays 1. Answer: (4, 1).",
+      "zh": "(−4, 1) 在 the y-axis 的左边 4 格，所以像在它的右边 4 格：x = 4。y 不变，还是 1。答案：(4, 1)。"
+     },
+     "wrong": {
+      "(−4, −1)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for the y-axis.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 the y-axis。"
+      },
+      "(3, 1)": {
+       "en": "Count the squares from the point to the y-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the y-axis 的格数。像必须在另一边相同的距离。"
+      },
+      "(4, −1)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "A corner of shape A is at (−4, −3). The matching corner of shape B is at (2, −3). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−4, −3)，图形 B 的对应顶点在 (2, −3)。A 是沿哪条线反射的？",
+     "options": [
+      "x = 6",
+      "y = −1",
+      "x = 0",
+      "x = −1"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1. So the line is x = −1. Full answer: Shape A has been reflected in the line x = −1 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。所以是 x = −1。完整答案：Shape A has been reflected in the line x = −1 to give shape B。"
+     },
+     "wrong": {
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "y = −1": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      },
+      "x = 0": {
+       "en": "Close, but check the halfway point again: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1.",
+       "zh": "接近了，再算一次中点：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "How many lines of symmetry does a parallelogram have?",
+     "qzh": "平行四边形有几条对称轴？",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A parallelogram has 0 lines of symmetry. No fold makes the halves match, not even the diagonals.",
+      "zh": "平行四边形有 0 条对称轴。怎么折两半都不重合，对角线也不行。"
+     },
+     "wrong": {
+      "1": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      },
+      "2": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      },
+      "4": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      }
+     },
+     "img": "lyra/ms1-lines.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of a regular hexagon?",
+     "qzh": "正六边形的旋转对称阶数是多少？",
+     "options": [
+      "6",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A regular hexagon has 6 equal sides. It matches every 60°, so 6 times in a full turn.",
+      "zh": "正六边形有 6 条相等的边，每转 60° 重合一次，一整圈 6 次。"
+     },
+     "wrong": {
+      "3": {
+       "en": "3 is the order of an equilateral triangle. A regular hexagon has 6 sides, so order 6.",
+       "zh": "3 是等边三角形的阶数。正六边形有 6 条边，所以是 6 阶。"
       }
      }
     }
    ]
   },
   {
-   "id": "hw-20270209",
+   "id": "hw-20270209-science",
    "type": "hwquiz",
    "timed": false,
-   "icon": "🏠",
+   "icon": "🔬",
+   "subject": "science",
+   "part": "C",
    "title": {
-    "en": "Science review: enzymes and absorption · Homework quiz",
-    "zh": "科学复习：酶和吸收 · 作业小测"
+    "en": "Science homework · C1, C2",
+    "zh": "科学作业 · C1, C2"
    },
    "subtitle": {
     "en": "10 questions",
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Main Book pages first, then answer.",
-    "zh": "先读主课本页面，再答题。"
+    "en": "Read the Science Book pages first (C1, C2), then answer.",
+    "zh": "先读科学课本页面（C1, C2），再答题。"
    },
    "canNow": {
-    "en": "I can now answer questions on science review: enzymes and absorption.",
-    "zh": "我现在能回答关于科学复习：酶和吸收的问题。"
+    "en": "I can now answer questions on nutrients and a balanced diet; food tests.",
+    "zh": "我现在能回答关于营养素与均衡饮食；食物检测的问题。"
    },
    "questions": [
     {
-     "q": "Not enough iron in the diet causes...",
-     "qzh": "饮食中缺铁会导致……",
+     "q": "Iodine solution turns blue-black. What is in the food?",
+     "qzh": "碘液变成蓝黑色。食物里有什么？",
      "options": [
-      "anaemia",
-      "scurvy",
-      "obesity"
+      "starch",
+      "sugar",
+      "protein"
      ],
      "answer": 0,
      "ozh": {
-      "anaemia": "贫血",
-      "scurvy": "坏血病",
-      "obesity": "肥胖"
+      "starch": "淀粉",
+      "sugar": "糖",
+      "protein": "蛋白质"
      },
      "why": {
-      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
-      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
+      "en": "Blue-black with iodine is the positive result for starch.",
+      "zh": "碘液变蓝黑色是淀粉的阳性结果。"
      },
      "wrong": {
-      "scurvy": {
-       "en": "Scurvy comes from too little vitamin C.",
-       "zh": "坏血病是缺乏维生素 C 造成的。"
+      "sugar": {
+       "en": "Sugar is tested with Benedict's solution and heat. It turns brick-red, not blue-black.",
+       "zh": "糖要用本尼迪克特溶液加热检测，会变砖红色，不是蓝黑色。"
       },
-      "obesity": {
-       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
-       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
-      }
-     }
-    },
-    {
-     "q": "Which nutrient gives the body energy most quickly?",
-     "qzh": "哪种营养素最快地给身体能量？",
-     "options": [
-      "carbohydrate",
-      "protein",
-      "minerals"
-     ],
-     "answer": 0,
-     "ozh": {
-      "carbohydrate": "碳水化合物",
-      "protein": "蛋白质",
-      "minerals": "矿物质"
-     },
-     "why": {
-      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
-      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
-     },
-     "wrong": {
       "protein": {
-       "en": "Protein is mainly for growth and repair.",
-       "zh": "蛋白质主要用于生长和修复。"
-      },
-      "minerals": {
-       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
-       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
+       "en": "Protein is tested with biuret solution. It turns purple.",
+       "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
       }
      }
     },
     {
-     "q": "Which enzyme breaks down protein?",
-     "qzh": "哪种酶分解蛋白质？",
+     "q": "A positive Benedict's test turns the solution...",
+     "qzh": "本尼迪克特检测阳性时，溶液变成……",
      "options": [
-      "protease",
-      "lipase",
-      "amylase"
+      "brick-red",
+      "purple",
+      "blue-black"
      ],
      "answer": 0,
      "ozh": {
-      "protease": "蛋白酶",
-      "lipase": "脂肪酶",
-      "amylase": "淀粉酶"
+      "brick-red": "砖红色",
+      "purple": "紫色",
+      "blue-black": "蓝黑色"
      },
      "why": {
-      "en": "PROTease works on PROTein, making amino acids.",
-      "zh": "蛋白酶作用于蛋白质，产生氨基酸。"
+      "en": "Benedict's goes blue → green → yellow → brick-red as there is more sugar.",
+      "zh": "糖越多，本尼迪克特溶液从蓝 → 绿 → 黄 → 砖红。"
      },
      "wrong": {
-      "lipase": {
-       "en": "Lipase breaks down fats (lipids).",
-       "zh": "脂肪酶分解脂肪（脂质）。"
+      "purple": {
+       "en": "Purple is the biuret result for protein.",
+       "zh": "紫色是双缩脲检测蛋白质的结果。"
       },
-      "amylase": {
-       "en": "Amylase breaks down starch.",
-       "zh": "淀粉酶分解淀粉。"
+      "blue-black": {
+       "en": "Blue-black is the iodine result for starch.",
+       "zh": "蓝黑色是碘液检测淀粉的结果。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient stores energy and keeps the body warm?",
+     "qzh": "哪种营养素储存能量并让身体保暖？",
+     "options": [
+      "fat",
+      "vitamins",
+      "water"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fat": "脂肪",
+      "vitamins": "维生素",
+      "water": "水"
+     },
+     "why": {
+      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
+      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
+     },
+     "wrong": {
+      "vitamins": {
+       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
+       "zh": "维生素少量需要，用于保持健康，不储存能量。"
+      },
+      "water": {
+       "en": "Water gives no energy.",
+       "zh": "水不提供能量。"
       }
      }
     },
@@ -574,118 +579,89 @@
      }
     },
     {
-     "q": "Absorption is...",
-     "qzh": "吸收是……",
+     "q": "Which test shows PROTEIN?",
+     "qzh": "哪个检测能显示蛋白质？",
      "options": [
-      "digested food moving from the intestine into the blood",
-      "food being chewed",
-      "waste leaving the body"
+      "biuret test: turns purple",
+      "iodine test: turns blue-black",
+      "Benedict's test: turns brick-red"
      ],
      "answer": 0,
      "ozh": {
-      "digested food moving from the intestine into the blood": "消化后的食物从肠道进入血液",
-      "food being chewed": "食物被咀嚼",
-      "waste leaving the body": "废物离开身体"
+      "biuret test: turns purple": "双缩脲检测：变紫色",
+      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
+      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
      },
      "why": {
-      "en": "Absorption is the movement of digested food molecules from the intestine into the blood.",
-      "zh": "吸收是消化后的食物分子从肠道进入血液。"
+      "en": "Biuret solution turns from blue to purple when protein is there.",
+      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
      },
      "wrong": {
-      "food being chewed": {
-       "en": "That is mechanical digestion.",
-       "zh": "那是物理消化。"
+      "iodine test: turns blue-black": {
+       "en": "That is the test for starch.",
+       "zh": "那是检测淀粉的。"
       },
-      "waste leaving the body": {
-       "en": "That is egestion.",
-       "zh": "那是排遗。"
+      "Benedict's test: turns brick-red": {
+       "en": "That is the test for sugar.",
+       "zh": "那是检测糖的。"
       }
      }
     },
     {
-     "q": "The large intestine mainly absorbs...",
-     "qzh": "大肠主要吸收……",
+     "q": "Rice is tested with iodine. What colour do you expect?",
+     "qzh": "用碘液检测米饭，你预计是什么颜色？",
      "options": [
-      "water",
-      "protein",
-      "starch"
+      "blue-black",
+      "orange-brown",
+      "brick-red"
      ],
      "answer": 0,
      "ozh": {
-      "water": "水",
-      "protein": "蛋白质",
-      "starch": "淀粉"
+      "blue-black": "蓝黑色",
+      "orange-brown": "橙棕色",
+      "brick-red": "砖红色"
      },
      "why": {
-      "en": "By the large intestine, nutrients are already absorbed. It takes WATER back, so faeces become solid.",
-      "zh": "到大肠时营养已被吸收。大肠吸回水分，所以粪便变成固体。"
+      "en": "Rice is full of starch, so iodine turns blue-black.",
+      "zh": "米饭富含淀粉，所以碘液变蓝黑色。"
      },
      "wrong": {
-      "protein": {
-       "en": "Protein is digested into amino acids and absorbed in the small intestine.",
-       "zh": "蛋白质被消化成氨基酸，在小肠被吸收。"
+      "orange-brown": {
+       "en": "Orange-brown is iodine's own colour: it means NO starch. Rice has lots of starch.",
+       "zh": "橙棕色是碘液本来的颜色，表示没有淀粉。米饭有很多淀粉。"
       },
-      "starch": {
-       "en": "Starch is digested to sugar and absorbed in the small intestine.",
-       "zh": "淀粉被消化成糖，在小肠被吸收。"
+      "brick-red": {
+       "en": "Brick-red is Benedict's with sugar, not iodine.",
+       "zh": "砖红色是本尼迪克特遇糖，不是碘液。"
       }
      }
     },
     {
-     "q": "Why does the small intestine have villi?",
-     "qzh": "小肠为什么有绒毛？",
+     "q": "To get a lumpy food ready for testing, you first...",
+     "qzh": "要检测有块的食物，首先……",
      "options": [
-      "to give a big surface area for absorption",
-      "to chew the food",
-      "to make bile"
+      "crush and dissolve it in water, then filter",
+      "heat it until it burns",
+      "add iodine to the dry food"
      ],
      "answer": 0,
      "ozh": {
-      "to give a big surface area for absorption": "提供大的吸收表面积",
-      "to chew the food": "咀嚼食物",
-      "to make bile": "产生胆汁"
+      "crush and dissolve it in water, then filter": "捣碎并溶解在水中，再过滤",
+      "heat it until it burns": "加热直到烧焦",
+      "add iodine to the dry food": "直接在干食物上加碘液"
      },
      "why": {
-      "en": "More surface area means more digested food can pass into the blood at the same time.",
-      "zh": "表面积越大，同一时间能有越多消化后的食物进入血液。"
+      "en": "Tests work on a solution, so crush and dissolve the food, then filter out the lumps.",
+      "zh": "检测要用溶液，所以先把食物捣碎溶解，再把块滤掉。"
      },
      "wrong": {
-      "to chew the food": {
-       "en": "Chewing is done by teeth in the mouth.",
-       "zh": "咀嚼是口腔里的牙齿做的。"
+      "heat it until it burns": {
+       "en": "Burning destroys the nutrients you want to test.",
+       "zh": "烧焦会破坏你要检测的营养素。"
       },
-      "to make bile": {
-       "en": "Bile is made by the liver.",
-       "zh": "胆汁由肝脏产生。"
-      }
-     }
-    },
-    {
-     "q": "Chewing food is an example of...",
-     "qzh": "咀嚼食物是……的例子",
-     "options": [
-      "mechanical digestion",
-      "chemical digestion",
-      "absorption"
-     ],
-     "answer": 0,
-     "ozh": {
-      "mechanical digestion": "物理消化",
-      "chemical digestion": "化学消化",
-      "absorption": "吸收"
-     },
-     "why": {
-      "en": "Chewing breaks food into smaller pieces but does not change the substances: mechanical digestion.",
-      "zh": "咀嚼把食物分成小块，但不改变物质：物理消化。"
-     },
-     "wrong": {
-      "chemical digestion": {
-       "en": "Chemical digestion uses enzymes to make NEW smaller molecules. Teeth do not do that.",
-       "zh": "化学消化用酶产生新的小分子。牙齿做不到。"
-      },
-      "absorption": {
-       "en": "Absorption is food moving into the blood, in the small intestine.",
-       "zh": "吸收是食物在小肠进入血液。"
+      "add iodine to the dry food": {
+       "en": "You can see colours better in a solution, and only starch is tested with iodine.",
+       "zh": "在溶液中更容易看清颜色，而且碘液只能检测淀粉。"
       }
      }
     },
@@ -719,6 +695,655 @@
      }
     },
     {
+     "q": "Which nutrient is needed for growth and repair?",
+     "qzh": "哪种营养素用于生长和修复？",
+     "options": [
+      "protein",
+      "carbohydrate",
+      "fibre"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protein": "蛋白质",
+      "carbohydrate": "碳水化合物",
+      "fibre": "纤维"
+     },
+     "why": {
+      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
+      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
+     },
+     "wrong": {
+      "carbohydrate": {
+       "en": "Carbohydrate gives ENERGY, not growth and repair.",
+       "zh": "碳水化合物提供能量，不是生长和修复。"
+      },
+      "fibre": {
+       "en": "Fibre cannot even be digested. It helps food move through the gut.",
+       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
+      }
+     }
+    },
+    {
+     "q": "Which food test needs HEAT?",
+     "qzh": "哪个食物检测需要加热？",
+     "options": [
+      "Benedict's test for sugar",
+      "iodine test for starch",
+      "biuret test for protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Benedict's test for sugar": "本尼迪克特检测糖",
+      "iodine test for starch": "碘液检测淀粉",
+      "biuret test for protein": "双缩脲检测蛋白质"
+     },
+     "why": {
+      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
+      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
+     },
+     "wrong": {
+      "iodine test for starch": {
+       "en": "Iodine works straight away, no heating.",
+       "zh": "碘液马上起作用，不用加热。"
+      },
+      "biuret test for protein": {
+       "en": "Biuret works at room temperature: add and shake.",
+       "zh": "双缩脲在室温下就行：加入摇匀。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "class-20270210-maths",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MS",
+   "title": {
+    "en": "Maths class quiz · MS3, MS4",
+    "zh": "数学课堂小测 · MS3, MS4"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Only maths (MS3, MS4) in this quiz. Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "这个小测只有数学（MS3, MS4）。先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on reflect a shape in a horizontal or vertical line; reflect a shape in a diagonal line.",
+    "zh": "我现在能回答关于沿水平线或竖直线反射图形；沿斜线反射图形的问题。"
+   },
+   "questions": [
+    {
+     "q": "How many lines of symmetry does a square have?",
+     "qzh": "正方形有几条对称轴？",
+     "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "A square has 4 lines of symmetry: across, down, and both diagonals.",
+      "zh": "正方形有 4 条对称轴：横、竖，还有两条对角线。"
+     },
+     "wrong": {
+      "2": {
+       "en": "Too few. Look again: the square has 4 lines where both halves match.",
+       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
+      },
+      "3": {
+       "en": "Too few. Look again: the square has 4 lines where both halves match.",
+       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
+      },
+      "5": {
+       "en": "Too many. Fold the square along each line you counted: only 4 folds work.",
+       "zh": "太多了。沿你数的每条线对折正方形：只有 4 条能完全重合。"
+      }
+     },
+     "img": "lyra/ms1-lines.svg"
+    },
+    {
+     "q": "A corner of shape A is at (−3, 1). The matching corner of shape B is at (−3, −5). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−3, 1)，图形 B 的对应顶点在 (−3, −5)。A 是沿哪条线反射的？",
+     "options": [
+      "y = −2",
+      "y = 6",
+      "x = −2",
+      "y = −1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
+     },
+     "wrong": {
+      "y = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
+      },
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
+     "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
+     "options": [
+      "(1, −3)",
+      "(1, −5)",
+      "(−3, 3)",
+      "(1, −4)"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
+      "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
+     },
+     "wrong": {
+      "(1, −3)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = −1.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = −1。"
+      },
+      "(−3, 3)": {
+       "en": "In a horizontal line like y = −1 the x never changes. Only y moves.",
+       "zh": "在水平的线 y = −1 中反射，x 不变，只有 y 变。"
+      },
+      "(1, −4)": {
+       "en": "Count the squares from the point to y = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 y = −1 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
+     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
+     "options": [
+      "(−3, 2)",
+      "(3, −1)",
+      "(−3, −2)",
+      "(3, −2)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
+      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
+     },
+     "wrong": {
+      "(−3, 2)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
+      },
+      "(3, −1)": {
+       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
+      },
+      "(−3, −2)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of a square?",
+     "qzh": "正方形的旋转对称阶数是多少？",
+     "options": [
+      "3",
+      "8",
+      "4",
+      "0"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A square matches at 90°, 180°, 270° and 360°: order 4.",
+      "zh": "正方形在 90°、180°、270°、360° 重合：4 阶。"
+     },
+     "wrong": {
+      "3": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 4.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：4 次。"
+      },
+      "8": {
+       "en": "Too many. Turn the square slowly through 360°: it only matches its outline 4 times.",
+       "zh": "太多了。把正方形慢慢转一整圈：它只重合 4 次。"
+      },
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "How many lines of symmetry does an equilateral triangle have?",
+     "qzh": "等边三角形有几条对称轴？",
+     "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "An equilateral triangle has 3 lines: one from each corner to the middle of the opposite side.",
+      "zh": "等边三角形有 3 条：每个顶点到对边中点各一条。"
+     },
+     "wrong": {
+      "2": {
+       "en": "Too few. Look again: the equilateral triangle has 3 lines where both halves match.",
+       "zh": "太少了。再看看：等边三角形有 3 条线能让两半完全重合。"
+      },
+      "4": {
+       "en": "Too many. Fold the equilateral triangle along each line you counted: only 3 folds work.",
+       "zh": "太多了。沿你数的每条线对折等边三角形：只有 3 条能完全重合。"
+      },
+      "5": {
+       "en": "Too many. Fold the equilateral triangle along each line you counted: only 3 folds work.",
+       "zh": "太多了。沿你数的每条线对折等边三角形：只有 3 条能完全重合。"
+      }
+     },
+     "img": "lyra/ms1-lines.svg"
+    },
+    {
+     "q": "A corner is 4 squares ABOVE a horizontal mirror line. Where is its image?",
+     "qzh": "一个顶点在水平镜面线上方 4 格。它的像在哪？",
+     "options": [
+      "4 squares below the line",
+      "4 squares to the right"
+     ],
+     "answer": 0,
+     "ozh": {
+      "4 squares below the line": "线下方 4 格",
+      "4 squares to the right": "右边 4 格"
+     },
+     "why": {
+      "en": "For a horizontal line, the point moves straight down: the same 4 squares on the other side.",
+      "zh": "水平线反射，点竖直往下走：在另一边同样 4 格。"
+     },
+     "wrong": {
+      "4 squares to the right": {
+       "en": "Moving right is for a vertical line. For a horizontal line the point moves up or down.",
+       "zh": "向右走是竖直线的情况。水平线反射是上下走。"
+      }
+     }
+    },
+    {
+     "q": "Reflect the point (2, 5) in y = x. Where does it go?",
+     "qzh": "把点 (2, 5) 沿直线 y = x反射。它到哪里？",
+     "options": [
+      "(−5, −2)",
+      "(−2, 5)",
+      "(2, −5)",
+      "(5, 2)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "In y = x the two numbers swap places: (2, 5) → (5, 2).",
+      "zh": "沿 y = x 反射，两个数交换位置：(2, 5) → (5, 2)。"
+     },
+     "wrong": {
+      "(−5, −2)": {
+       "en": "This swaps and changes both signs. That is only for the line y = −x.",
+       "zh": "这是交换并都变号，只适用于直线 y = −x。"
+      },
+      "(−2, 5)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for y = x.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 y = x。"
+      },
+      "(2, −5)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = x.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = x。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of a parallelogram?",
+     "qzh": "平行四边形的旋转对称阶数是多少？",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A parallelogram matches at 180° and 360°: order 2. It has rotational symmetry but no lines of symmetry.",
+      "zh": "平行四边形在 180° 和 360° 重合：2 阶。它有旋转对称，但没有对称轴。"
+     },
+     "wrong": {
+      "1": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 2.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：2 次。"
+      },
+      "3": {
+       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
+       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
+      },
+      "4": {
+       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
+       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "A corner of shape A is at (1, 4). The matching corner of shape B is at (7, 4). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (1, 4)，图形 B 的对应顶点在 (7, 4)。A 是沿哪条线反射的？",
+     "options": [
+      "x = 6",
+      "x = 4",
+      "y = 4",
+      "x = 5"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (1 + 7) ÷ 2 = 8 ÷ 2 = 4. So the line is x = 4. Full answer: Shape A has been reflected in the line x = 4 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。所以是 x = 4。完整答案：Shape A has been reflected in the line x = 4 to give shape B。"
+     },
+     "wrong": {
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "y = 4": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      },
+      "x = 5": {
+       "en": "Close, but check the halfway point again: (1 + 7) ÷ 2 = 8 ÷ 2 = 4.",
+       "zh": "接近了，再算一次中点：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    }
+   ]
+  },
+  {
+   "id": "class-20270210-science",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "C",
+   "title": {
+    "en": "Science class quiz · C3, C4",
+    "zh": "科学课堂小测 · C3, C4"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Only science (C3, C4) in this quiz. Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "这个小测只有科学（C3, C4）。先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on the digestive system; mechanical and chemical digestion: enzymes.",
+    "zh": "我现在能回答关于消化系统；物理消化与化学消化：酶的问题。"
+   },
+   "questions": [
+    {
+     "q": "The removal of undigested food from the body as faeces is called...",
+     "qzh": "把未消化的食物以粪便形式排出体外叫……",
+     "options": [
+      "egestion",
+      "absorption",
+      "digestion"
+     ],
+     "answer": 0,
+     "ozh": {
+      "egestion": "排遗",
+      "absorption": "吸收",
+      "digestion": "消化"
+     },
+     "why": {
+      "en": "Egestion = undigested food leaving the body through the anus.",
+      "zh": "排遗 = 未消化的食物通过肛门离开身体。"
+     },
+     "wrong": {
+      "absorption": {
+       "en": "Absorption is digested food moving from the intestine into the blood.",
+       "zh": "吸收是消化后的食物从肠道进入血液。"
+      },
+      "digestion": {
+       "en": "Digestion is breaking food down, not removing it.",
+       "zh": "消化是分解食物，不是排出食物。"
+      }
+     }
+    },
+    {
+     "q": "Chewing food is an example of...",
+     "qzh": "咀嚼食物是……的例子",
+     "options": [
+      "mechanical digestion",
+      "chemical digestion",
+      "absorption"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mechanical digestion": "物理消化",
+      "chemical digestion": "化学消化",
+      "absorption": "吸收"
+     },
+     "why": {
+      "en": "Chewing breaks food into smaller pieces but does not change the substances: mechanical digestion.",
+      "zh": "咀嚼把食物分成小块，但不改变物质：物理消化。"
+     },
+     "wrong": {
+      "chemical digestion": {
+       "en": "Chemical digestion uses enzymes to make NEW smaller molecules. Teeth do not do that.",
+       "zh": "化学消化用酶产生新的小分子。牙齿做不到。"
+      },
+      "absorption": {
+       "en": "Absorption is food moving into the blood, in the small intestine.",
+       "zh": "吸收是食物在小肠进入血液。"
+      }
+     }
+    },
+    {
+     "q": "Which is the right order?",
+     "qzh": "哪个顺序是对的？",
+     "options": [
+      "mouth, oesophagus, stomach, small intestine",
+      "mouth, stomach, oesophagus, small intestine",
+      "mouth, oesophagus, large intestine, stomach"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mouth, oesophagus, stomach, small intestine": "口腔、食道、胃、小肠",
+      "mouth, stomach, oesophagus, small intestine": "口腔、胃、食道、小肠",
+      "mouth, oesophagus, large intestine, stomach": "口腔、食道、大肠、胃"
+     },
+     "why": {
+      "en": "The oesophagus carries food from the mouth to the stomach, then it goes to the small intestine.",
+      "zh": "食道把食物从口腔送到胃，然后到小肠。"
+     },
+     "wrong": {
+      "mouth, stomach, oesophagus, small intestine": {
+       "en": "The oesophagus must come before the stomach: it is the pipe that leads there.",
+       "zh": "食道必须在胃之前：它是通往胃的管道。"
+      },
+      "mouth, oesophagus, large intestine, stomach": {
+       "en": "The large intestine is near the end, after the small intestine.",
+       "zh": "大肠在末端，在小肠之后。"
+      }
+     }
+    },
+    {
+     "q": "Which organ makes bile?",
+     "qzh": "哪个器官产生胆汁？",
+     "options": [
+      "liver",
+      "stomach",
+      "large intestine"
+     ],
+     "answer": 0,
+     "ozh": {
+      "liver": "肝脏",
+      "stomach": "胃",
+      "large intestine": "大肠"
+     },
+     "why": {
+      "en": "The liver makes bile, which helps break fat into small droplets.",
+      "zh": "肝脏产生胆汁，帮助把脂肪分成小滴。"
+     },
+     "wrong": {
+      "stomach": {
+       "en": "The stomach makes acid and protease, not bile.",
+       "zh": "胃产生胃酸和蛋白酶，不产生胆汁。"
+      },
+      "large intestine": {
+       "en": "The large intestine absorbs water. It makes no bile.",
+       "zh": "大肠吸收水分，不产生胆汁。"
+      }
+     }
+    },
+    {
+     "q": "Which enzyme breaks down protein?",
+     "qzh": "哪种酶分解蛋白质？",
+     "options": [
+      "protease",
+      "lipase",
+      "amylase"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protease": "蛋白酶",
+      "lipase": "脂肪酶",
+      "amylase": "淀粉酶"
+     },
+     "why": {
+      "en": "PROTease works on PROTein, making amino acids.",
+      "zh": "蛋白酶作用于蛋白质，产生氨基酸。"
+     },
+     "wrong": {
+      "lipase": {
+       "en": "Lipase breaks down fats (lipids).",
+       "zh": "脂肪酶分解脂肪（脂质）。"
+      },
+      "amylase": {
+       "en": "Amylase breaks down starch.",
+       "zh": "淀粉酶分解淀粉。"
+      }
+     }
+    },
+    {
+     "q": "An enzyme is...",
+     "qzh": "酶是……",
+     "options": [
+      "a biological catalyst that speeds up reactions",
+      "a nutrient that gives energy",
+      "a type of fibre"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a biological catalyst that speeds up reactions": "加快反应的生物催化剂",
+      "a nutrient that gives energy": "提供能量的营养素",
+      "a type of fibre": "一种纤维"
+     },
+     "why": {
+      "en": "Enzymes are biological catalysts: they speed up chemical reactions in the body and are not used up.",
+      "zh": "酶是生物催化剂：加快体内的化学反应，本身不被消耗。"
+     },
+     "wrong": {
+      "a nutrient that gives energy": {
+       "en": "That describes carbohydrate.",
+       "zh": "那是碳水化合物。"
+      },
+      "a type of fibre": {
+       "en": "Fibre cannot be digested. Enzymes DO the digesting.",
+       "zh": "纤维不能被消化。是酶在做消化。"
+      }
+     }
+    },
+    {
+     "q": "Where are most nutrients absorbed into the blood?",
+     "qzh": "大部分营养在哪里被吸收进血液？",
+     "options": [
+      "small intestine",
+      "large intestine",
+      "stomach"
+     ],
+     "answer": 0,
+     "ozh": {
+      "small intestine": "小肠",
+      "large intestine": "大肠",
+      "stomach": "胃"
+     },
+     "why": {
+      "en": "The small intestine is long and lined with villi, so digested food passes into the blood there.",
+      "zh": "小肠很长，内壁有绒毛，消化后的食物在那里进入血液。"
+     },
+     "wrong": {
+      "large intestine": {
+       "en": "The large intestine mainly absorbs WATER.",
+       "zh": "大肠主要吸收水分。"
+      },
+      "stomach": {
+       "en": "The stomach churns and starts digesting protein, but absorbs very little.",
+       "zh": "胃搅拌并开始消化蛋白质，但吸收很少。"
+      }
+     }
+    },
+    {
+     "q": "Why must large food molecules be digested?",
+     "qzh": "为什么大的食物分子必须被消化？",
+     "options": [
+      "they are too big to pass into the blood",
+      "they taste bad",
+      "they are poisonous"
+     ],
+     "answer": 0,
+     "ozh": {
+      "they are too big to pass into the blood": "它们太大，不能进入血液",
+      "they taste bad": "它们味道不好",
+      "they are poisonous": "它们有毒"
+     },
+     "why": {
+      "en": "Macromolecules like starch and protein are too big to pass through the gut wall. Small soluble molecules can be absorbed.",
+      "zh": "淀粉、蛋白质等大分子太大，不能通过肠壁。小的可溶分子才能被吸收。"
+     },
+     "wrong": {
+      "they taste bad": {
+       "en": "Taste has nothing to do with it: the problem is SIZE.",
+       "zh": "和味道无关：问题在于大小。"
+      },
+      "they are poisonous": {
+       "en": "Starch, protein and fat are not poisons; they are nutrients.",
+       "zh": "淀粉、蛋白质和脂肪不是毒物，是营养素。"
+      }
+     }
+    },
+    {
      "q": "Amylase breaks down starch into...",
      "qzh": "淀粉酶把淀粉分解成……",
      "options": [
@@ -746,1070 +1371,1078 @@
        "zh": "甘油来自脂肪。"
       }
      }
+    },
+    {
+     "q": "What does stomach acid do?",
+     "qzh": "胃酸的作用是？",
+     "options": [
+      "kills germs in food",
+      "absorbs water",
+      "makes bile"
+     ],
+     "answer": 0,
+     "ozh": {
+      "kills germs in food": "杀死食物中的细菌",
+      "absorbs water": "吸收水分",
+      "makes bile": "产生胆汁"
+     },
+     "why": {
+      "en": "Hydrochloric acid in the stomach kills most bacteria in food and helps protease work.",
+      "zh": "胃里的盐酸杀死食物中的大部分细菌，并帮助蛋白酶工作。"
+     },
+     "wrong": {
+      "absorbs water": {
+       "en": "Water is absorbed in the large intestine.",
+       "zh": "水在大肠被吸收。"
+      },
+      "makes bile": {
+       "en": "Bile is made by the liver.",
+       "zh": "胆汁由肝脏产生。"
+      }
+     }
     }
    ]
   },
   {
-   "id": "class-20270210",
+   "id": "hw-20270211-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MS",
+   "title": {
+    "en": "Maths homework · MS3, MS4",
+    "zh": "数学作业 · MS3, MS4"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MS3, MS4), then answer.",
+    "zh": "先读数学课本页面（MS3, MS4），再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on reflect a shape in a horizontal or vertical line; reflect a shape in a diagonal line.",
+    "zh": "我现在能回答关于沿水平线或竖直线反射图形；沿斜线反射图形的问题。"
+   },
+   "questions": [
+    {
+     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
+     "options": [
+      "y = 10",
+      "y = −2",
+      "x = −2",
+      "y = −1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
+     },
+     "wrong": {
+      "y = 10": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
+      },
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of an isosceles triangle?",
+     "qzh": "等腰三角形的旋转对称阶数是多少？",
+     "options": [
+      "0",
+      "2",
+      "1",
+      "4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "An isosceles triangle only matches at 360°: order 1, which means no rotational symmetry.",
+      "zh": "等腰三角形只在 360° 重合：1 阶，也就是没有旋转对称。"
+     },
+     "wrong": {
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
+      },
+      "2": {
+       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
+       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
+      },
+      "4": {
+       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
+       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "Reflect the point (5, 1) in x = 2. Where does it go?",
+     "qzh": "把点 (5, 1) 沿直线 x = 2反射。它到哪里？",
+     "options": [
+      "(−5, 1)",
+      "(5, 3)",
+      "(−1, 1)",
+      "(0, 1)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "(5, 1) is 3 squares right of x = 2, so the image is 3 left of it: x = −1. The y stays 1. Answer: (−1, 1).",
+      "zh": "(5, 1) 在 x = 2 的右边 3 格，所以像在它的左边 3 格：x = −1。y 不变，还是 1。答案：(−1, 1)。"
+     },
+     "wrong": {
+      "(−5, 1)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = 2.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = 2。"
+      },
+      "(5, 3)": {
+       "en": "In a vertical line like x = 2 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = 2 中反射，y 不变，只有 x 变。"
+      },
+      "(0, 1)": {
+       "en": "Count the squares from the point to x = 2 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = 2 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "Reflect the point (−3, 4) in x = −1. Where does it go?",
+     "qzh": "把点 (−3, 4) 沿直线 x = −1反射。它到哪里？",
+     "options": [
+      "(3, 4)",
+      "(−3, −6)",
+      "(1, 4)",
+      "(0, 4)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "(−3, 4) is 2 squares left of x = −1, so the image is 2 right of it: x = 1. The y stays 4. Answer: (1, 4).",
+      "zh": "(−3, 4) 在 x = −1 的左边 2 格，所以像在它的右边 2 格：x = 1。y 不变，还是 4。答案：(1, 4)。"
+     },
+     "wrong": {
+      "(3, 4)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = −1.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = −1。"
+      },
+      "(−3, −6)": {
+       "en": "In a vertical line like x = −1 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = −1 中反射，y 不变，只有 x 变。"
+      },
+      "(0, 4)": {
+       "en": "Count the squares from the point to x = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = −1 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "Reflect the point (−3, 4) in x = −1. Where does it go?",
+     "qzh": "把点 (−3, 4) 沿直线 x = −1反射。它到哪里？",
+     "options": [
+      "(3, 4)",
+      "(−3, −6)",
+      "(1, 4)",
+      "(0, 4)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "(−3, 4) is 2 squares left of x = −1, so the image is 2 right of it: x = 1. The y stays 4. Answer: (1, 4).",
+      "zh": "(−3, 4) 在 x = −1 的左边 2 格，所以像在它的右边 2 格：x = 1。y 不变，还是 4。答案：(1, 4)。"
+     },
+     "wrong": {
+      "(3, 4)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = −1.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = −1。"
+      },
+      "(−3, −6)": {
+       "en": "In a vertical line like x = −1 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = −1 中反射，y 不变，只有 x 变。"
+      },
+      "(0, 4)": {
+       "en": "Count the squares from the point to x = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = −1 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "When reflecting in a diagonal line, a corner moves...",
+     "qzh": "沿斜线反射时，顶点……",
+     "options": [
+      "diagonally, at a right angle to the line",
+      "straight across, left or right"
+     ],
+     "answer": 0,
+     "ozh": {
+      "diagonally, at a right angle to the line": "斜着走，与线垂直",
+      "straight across, left or right": "横着走，向左或向右"
+     },
+     "why": {
+      "en": "The path from a point to its image always crosses the mirror at a right angle. For a diagonal mirror, that path is diagonal too.",
+      "zh": "点到像的路径总是和镜面线成直角。镜面线是斜的，所以路径也是斜的。"
+     },
+     "wrong": {
+      "straight across, left or right": {
+       "en": "Straight across only works for a vertical mirror line. A diagonal line needs a diagonal move.",
+       "zh": "横着走只适用于竖直镜面线。斜线要斜着走。"
+      }
+     }
+    },
+    {
+     "q": "How many lines of symmetry does a rectangle have?",
+     "qzh": "长方形有几条对称轴？",
+     "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
+      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
+     },
+     "wrong": {
+      "1": {
+       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
+       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
+      },
+      "3": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      },
+      "4": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      }
+     },
+     "img": "lyra/ms1-lines.svg"
+    },
+    {
+     "q": "A corner of shape A is at (−4, −3). The matching corner of shape B is at (2, −3). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−4, −3)，图形 B 的对应顶点在 (2, −3)。A 是沿哪条线反射的？",
+     "options": [
+      "x = 6",
+      "y = −1",
+      "x = 0",
+      "x = −1"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1. So the line is x = −1. Full answer: Shape A has been reflected in the line x = −1 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。所以是 x = −1。完整答案：Shape A has been reflected in the line x = −1 to give shape B。"
+     },
+     "wrong": {
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "y = −1": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      },
+      "x = 0": {
+       "en": "Close, but check the halfway point again: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1.",
+       "zh": "接近了，再算一次中点：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of an isosceles triangle?",
+     "qzh": "等腰三角形的旋转对称阶数是多少？",
+     "options": [
+      "0",
+      "2",
+      "1",
+      "4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "An isosceles triangle only matches at 360°: order 1, which means no rotational symmetry.",
+      "zh": "等腰三角形只在 360° 重合：1 阶，也就是没有旋转对称。"
+     },
+     "wrong": {
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
+      },
+      "2": {
+       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
+       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
+      },
+      "4": {
+       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
+       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "How many lines of symmetry does a rectangle have?",
+     "qzh": "长方形有几条对称轴？",
+     "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
+      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
+     },
+     "wrong": {
+      "1": {
+       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
+       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
+      },
+      "3": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      },
+      "4": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      }
+     },
+     "img": "lyra/ms1-lines.svg"
+    }
+   ]
+  },
+  {
+   "id": "hw-20270212-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "C",
+   "title": {
+    "en": "Science homework · C3, C4",
+    "zh": "科学作业 · C3, C4"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (C3, C4), then answer.",
+    "zh": "先读科学课本页面（C3, C4），再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on the digestive system; mechanical and chemical digestion: enzymes.",
+    "zh": "我现在能回答关于消化系统；物理消化与化学消化：酶的问题。"
+   },
+   "questions": [
+    {
+     "q": "After the stomach, food goes to the...",
+     "qzh": "食物经过胃之后到……",
+     "options": [
+      "small intestine",
+      "large intestine",
+      "oesophagus"
+     ],
+     "answer": 0,
+     "ozh": {
+      "small intestine": "小肠",
+      "large intestine": "大肠",
+      "oesophagus": "食道"
+     },
+     "why": {
+      "en": "Stomach → small intestine. The small intestine finishes digestion and absorbs the nutrients.",
+      "zh": "胃 → 小肠。小肠完成消化并吸收营养。"
+     },
+     "wrong": {
+      "large intestine": {
+       "en": "The large intestine comes AFTER the small intestine.",
+       "zh": "大肠在小肠之后。"
+      },
+      "oesophagus": {
+       "en": "The oesophagus comes BEFORE the stomach: it carries food down from the mouth.",
+       "zh": "食道在胃之前：它把食物从口腔送下来。"
+      }
+     }
+    },
+    {
+     "q": "Lipase breaks down fats into...",
+     "qzh": "脂肪酶把脂肪分解成……",
+     "options": [
+      "fatty acids and glycerol",
+      "amino acids",
+      "simple sugars"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fatty acids and glycerol": "脂肪酸和甘油",
+      "amino acids": "氨基酸",
+      "simple sugars": "单糖"
+     },
+     "why": {
+      "en": "Lipase works on lipids (fats). The products are fatty acids and glycerol.",
+      "zh": "脂肪酶作用于脂质（脂肪），产物是脂肪酸和甘油。"
+     },
+     "wrong": {
+      "amino acids": {
+       "en": "Amino acids come from protein, made by protease.",
+       "zh": "氨基酸来自蛋白质，由蛋白酶分解。"
+      },
+      "simple sugars": {
+       "en": "Sugars come from carbohydrates, made by carbohydrases like amylase.",
+       "zh": "糖来自碳水化合物，由淀粉酶等碳水化合物酶分解。"
+      }
+     }
+    },
+    {
+     "q": "Where are most nutrients absorbed into the blood?",
+     "qzh": "大部分营养在哪里被吸收进血液？",
+     "options": [
+      "small intestine",
+      "large intestine",
+      "stomach"
+     ],
+     "answer": 0,
+     "ozh": {
+      "small intestine": "小肠",
+      "large intestine": "大肠",
+      "stomach": "胃"
+     },
+     "why": {
+      "en": "The small intestine is long and lined with villi, so digested food passes into the blood there.",
+      "zh": "小肠很长，内壁有绒毛，消化后的食物在那里进入血液。"
+     },
+     "wrong": {
+      "large intestine": {
+       "en": "The large intestine mainly absorbs WATER.",
+       "zh": "大肠主要吸收水分。"
+      },
+      "stomach": {
+       "en": "The stomach churns and starts digesting protein, but absorbs very little.",
+       "zh": "胃搅拌并开始消化蛋白质，但吸收很少。"
+      }
+     }
+    },
+    {
+     "q": "Why must large food molecules be digested?",
+     "qzh": "为什么大的食物分子必须被消化？",
+     "options": [
+      "they are too big to pass into the blood",
+      "they taste bad",
+      "they are poisonous"
+     ],
+     "answer": 0,
+     "ozh": {
+      "they are too big to pass into the blood": "它们太大，不能进入血液",
+      "they taste bad": "它们味道不好",
+      "they are poisonous": "它们有毒"
+     },
+     "why": {
+      "en": "Macromolecules like starch and protein are too big to pass through the gut wall. Small soluble molecules can be absorbed.",
+      "zh": "淀粉、蛋白质等大分子太大，不能通过肠壁。小的可溶分子才能被吸收。"
+     },
+     "wrong": {
+      "they taste bad": {
+       "en": "Taste has nothing to do with it: the problem is SIZE.",
+       "zh": "和味道无关：问题在于大小。"
+      },
+      "they are poisonous": {
+       "en": "Starch, protein and fat are not poisons; they are nutrients.",
+       "zh": "淀粉、蛋白质和脂肪不是毒物，是营养素。"
+      }
+     }
+    },
+    {
+     "q": "What does stomach acid do?",
+     "qzh": "胃酸的作用是？",
+     "options": [
+      "kills germs in food",
+      "absorbs water",
+      "makes bile"
+     ],
+     "answer": 0,
+     "ozh": {
+      "kills germs in food": "杀死食物中的细菌",
+      "absorbs water": "吸收水分",
+      "makes bile": "产生胆汁"
+     },
+     "why": {
+      "en": "Hydrochloric acid in the stomach kills most bacteria in food and helps protease work.",
+      "zh": "胃里的盐酸杀死食物中的大部分细菌，并帮助蛋白酶工作。"
+     },
+     "wrong": {
+      "absorbs water": {
+       "en": "Water is absorbed in the large intestine.",
+       "zh": "水在大肠被吸收。"
+      },
+      "makes bile": {
+       "en": "Bile is made by the liver.",
+       "zh": "胆汁由肝脏产生。"
+      }
+     }
+    },
+    {
+     "q": "Which is the right order?",
+     "qzh": "哪个顺序是对的？",
+     "options": [
+      "mouth, oesophagus, stomach, small intestine",
+      "mouth, stomach, oesophagus, small intestine",
+      "mouth, oesophagus, large intestine, stomach"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mouth, oesophagus, stomach, small intestine": "口腔、食道、胃、小肠",
+      "mouth, stomach, oesophagus, small intestine": "口腔、胃、食道、小肠",
+      "mouth, oesophagus, large intestine, stomach": "口腔、食道、大肠、胃"
+     },
+     "why": {
+      "en": "The oesophagus carries food from the mouth to the stomach, then it goes to the small intestine.",
+      "zh": "食道把食物从口腔送到胃，然后到小肠。"
+     },
+     "wrong": {
+      "mouth, stomach, oesophagus, small intestine": {
+       "en": "The oesophagus must come before the stomach: it is the pipe that leads there.",
+       "zh": "食道必须在胃之前：它是通往胃的管道。"
+      },
+      "mouth, oesophagus, large intestine, stomach": {
+       "en": "The large intestine is near the end, after the small intestine.",
+       "zh": "大肠在末端，在小肠之后。"
+      }
+     }
+    },
+    {
+     "q": "Amylase breaks down starch into...",
+     "qzh": "淀粉酶把淀粉分解成……",
+     "options": [
+      "sugars",
+      "amino acids",
+      "glycerol"
+     ],
+     "answer": 0,
+     "ozh": {
+      "sugars": "糖",
+      "amino acids": "氨基酸",
+      "glycerol": "甘油"
+     },
+     "why": {
+      "en": "Amylase is a carbohydrase: starch → sugars. It is in saliva, which is why bread tastes sweet when chewed long.",
+      "zh": "淀粉酶是碳水化合物酶：淀粉 → 糖。唾液里有它，所以面包嚼久了会变甜。"
+     },
+     "wrong": {
+      "amino acids": {
+       "en": "Amino acids come from protein.",
+       "zh": "氨基酸来自蛋白质。"
+      },
+      "glycerol": {
+       "en": "Glycerol comes from fat.",
+       "zh": "甘油来自脂肪。"
+      }
+     }
+    },
+    {
+     "q": "Which organ makes bile?",
+     "qzh": "哪个器官产生胆汁？",
+     "options": [
+      "liver",
+      "stomach",
+      "large intestine"
+     ],
+     "answer": 0,
+     "ozh": {
+      "liver": "肝脏",
+      "stomach": "胃",
+      "large intestine": "大肠"
+     },
+     "why": {
+      "en": "The liver makes bile, which helps break fat into small droplets.",
+      "zh": "肝脏产生胆汁，帮助把脂肪分成小滴。"
+     },
+     "wrong": {
+      "stomach": {
+       "en": "The stomach makes acid and protease, not bile.",
+       "zh": "胃产生胃酸和蛋白酶，不产生胆汁。"
+      },
+      "large intestine": {
+       "en": "The large intestine absorbs water. It makes no bile.",
+       "zh": "大肠吸收水分，不产生胆汁。"
+      }
+     }
+    },
+    {
+     "q": "Chewing food is an example of...",
+     "qzh": "咀嚼食物是……的例子",
+     "options": [
+      "mechanical digestion",
+      "chemical digestion",
+      "absorption"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mechanical digestion": "物理消化",
+      "chemical digestion": "化学消化",
+      "absorption": "吸收"
+     },
+     "why": {
+      "en": "Chewing breaks food into smaller pieces but does not change the substances: mechanical digestion.",
+      "zh": "咀嚼把食物分成小块，但不改变物质：物理消化。"
+     },
+     "wrong": {
+      "chemical digestion": {
+       "en": "Chemical digestion uses enzymes to make NEW smaller molecules. Teeth do not do that.",
+       "zh": "化学消化用酶产生新的小分子。牙齿做不到。"
+      },
+      "absorption": {
+       "en": "Absorption is food moving into the blood, in the small intestine.",
+       "zh": "吸收是食物在小肠进入血液。"
+      }
+     }
+    },
+    {
+     "q": "Which enzyme breaks down protein?",
+     "qzh": "哪种酶分解蛋白质？",
+     "options": [
+      "protease",
+      "lipase",
+      "amylase"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protease": "蛋白酶",
+      "lipase": "脂肪酶",
+      "amylase": "淀粉酶"
+     },
+     "why": {
+      "en": "PROTease works on PROTein, making amino acids.",
+      "zh": "蛋白酶作用于蛋白质，产生氨基酸。"
+     },
+     "wrong": {
+      "lipase": {
+       "en": "Lipase breaks down fats (lipids).",
+       "zh": "脂肪酶分解脂肪（脂质）。"
+      },
+      "amylase": {
+       "en": "Amylase breaks down starch.",
+       "zh": "淀粉酶分解淀粉。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "class-20270214-maths",
    "type": "hwquiz",
    "classQuiz": true,
    "timed": false,
-   "icon": "🎯",
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MS",
    "title": {
-    "en": "Class quiz: harder and fractional equations, chemical reactions and equations and geography",
-    "zh": "课堂小测：较难的方程和分数方程、化学反应和方程式和地理"
+    "en": "Maths class quiz · MS5, MS6",
+    "zh": "数学课堂小测 · MS5, MS6"
    },
    "subtitle": {
-    "en": "25 questions",
-    "zh": "25 道题"
+    "en": "10 questions",
+    "zh": "10 道题"
    },
    "intro": {
-    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
-    "zh": "先自己答完每一题。做错的题最后会再出现。"
+    "en": "Only maths (MS5, MS6) in this quiz. Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "这个小测只有数学（MS5, MS6）。先自己答完每一题。做错的题最后会再出现。"
    },
    "canNow": {
-    "en": "I can now answer questions on harder and fractional equations, chemical reactions and equations and geography.",
-    "zh": "我现在能回答关于较难的方程和分数方程、化学反应和方程式和地理的问题。"
+    "en": "I can now answer questions on reflect a shape using the equation of a line; describe a reflection.",
+    "zh": "我现在能回答关于用直线方程反射图形；描述一个反射的问题。"
    },
    "questions": [
     {
-     "q": "Which is balanced?",
-     "qzh": "哪个是配平的？",
+     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
+     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
      "options": [
-      "2Mg + O₂ → 2MgO",
-      "Mg + O₂ → MgO",
-      "Mg + O₂ → MgO₂"
+      "(−3, 2)",
+      "(3, −1)",
+      "(−3, −2)",
+      "(3, −2)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
+      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
+     },
+     "wrong": {
+      "(−3, 2)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
+      },
+      "(3, −1)": {
+       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
+      },
+      "(−3, −2)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "How many lines of symmetry does a parallelogram have?",
+     "qzh": "平行四边形有几条对称轴？",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "4"
      ],
      "answer": 0,
      "why": {
-      "en": "Left: 2 Mg, 2 O. Right: 2MgO = 2 Mg, 2 O. Same on both sides.",
-      "zh": "左边：2 个 Mg、2 个 O。右边：2MgO = 2 个 Mg、2 个 O。两边相同。"
+      "en": "A parallelogram has 0 lines of symmetry. No fold makes the halves match, not even the diagonals.",
+      "zh": "平行四边形有 0 条对称轴。怎么折两半都不重合，对角线也不行。"
      },
      "wrong": {
-      "Mg + O₂ → MgO": {
-       "en": "2 oxygen on the left but only 1 on the right: not balanced.",
-       "zh": "左边 2 个氧，右边只有 1 个：没有配平。"
+      "1": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       },
-      "Mg + O₂ → MgO₂": {
-       "en": "This changes the formula of magnesium oxide. You may only change the big numbers in front.",
-       "zh": "这改了氧化镁的化学式。只能改前面的大数字。"
+      "2": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      },
+      "4": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       }
-     }
+     },
+     "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "Which is NOT a sign of a chemical reaction?",
-     "qzh": "哪个不是化学反应的迹象？",
+     "q": "What is the order of rotational symmetry of a square?",
+     "qzh": "正方形的旋转对称阶数是多少？",
      "options": [
-      "the shape changes when cut",
-      "bubbles of a new gas",
-      "a colour change"
+      "3",
+      "8",
+      "4",
+      "0"
      ],
-     "answer": 0,
-     "ozh": {
-      "the shape changes when cut": "切割后形状变化",
-      "bubbles of a new gas": "产生新气体的气泡",
-      "a colour change": "颜色变化"
-     },
+     "answer": 2,
      "why": {
-      "en": "Cutting changes the shape but it is still the same substance: physical.",
-      "zh": "切割改变了形状，但物质不变：物理变化。"
+      "en": "A square matches at 90°, 180°, 270° and 360°: order 4.",
+      "zh": "正方形在 90°、180°、270°、360° 重合：4 阶。"
      },
      "wrong": {
-      "bubbles of a new gas": {
-       "en": "A new gas means a new substance: that IS a sign.",
-       "zh": "新气体就是新物质：这是迹象。"
+      "3": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 4.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：4 次。"
       },
-      "a colour change": {
-       "en": "A colour change often means a new substance: that IS a sign.",
-       "zh": "颜色变化通常表示产生了新物质：这是迹象。"
+      "8": {
+       "en": "Too many. Turn the square slowly through 360°: it only matches its outline 4 times.",
+       "zh": "太多了。把正方形慢慢转一整圈：它只重合 4 次。"
+      },
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
       }
-     }
+     },
+     "img": "lyra/ms2-orders.svg"
     },
     {
-     "q": "Is N₂ + H₂ → 2NH₃ balanced?",
-     "qzh": "N₂ + H₂ → 2NH₃ 配平了吗？",
+     "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
+     "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
      "options": [
-      "no: hydrogen is 2 on the left, 6 on the right",
-      "yes",
-      "no: nitrogen is 1 on the left"
+      "(1, −3)",
+      "(1, −5)",
+      "(−3, 3)",
+      "(1, −4)"
      ],
-     "answer": 0,
-     "ozh": {
-      "no: hydrogen is 2 on the left, 6 on the right": "没有：氢左边 2 个，右边 6 个",
-      "yes": "是",
-      "no: nitrogen is 1 on the left": "没有：氮左边 1 个"
-     },
+     "answer": 1,
      "why": {
-      "en": "N: 2 and 2, fine. H: left 2, right 2 × 3 = 6. Not balanced. (It needs 3H₂.)",
-      "zh": "N：2 和 2，没问题。H：左边 2，右边 2 × 3 = 6。没配平。（需要 3H₂。）"
+      "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
+      "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
      },
      "wrong": {
-      "yes": {
-       "en": "Count hydrogen: 2 on the left, 6 on the right.",
-       "zh": "数氢：左边 2 个，右边 6 个。"
+      "(1, −3)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = −1.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = −1。"
       },
-      "no: nitrogen is 1 on the left": {
-       "en": "N₂ has 2 nitrogen atoms, and 2NH₃ also has 2. Nitrogen is fine.",
-       "zh": "N₂ 有 2 个氮原子，2NH₃ 也有 2 个。氮没问题。"
+      "(−3, 3)": {
+       "en": "In a horizontal line like y = −1 the x never changes. Only y moves.",
+       "zh": "在水平的线 y = −1 中反射，x 不变，只有 y 变。"
+      },
+      "(1, −4)": {
+       "en": "Count the squares from the point to y = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 y = −1 的格数。像必须在另一边相同的距离。"
       }
-     }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
     },
     {
-     "q": "Conservation of mass means...",
-     "qzh": "质量守恒是指……",
+     "q": "How many lines of symmetry does a parallelogram have?",
+     "qzh": "平行四边形有几条对称轴？",
      "options": [
-      "the total mass before and after a reaction is the same",
-      "mass always goes up in a reaction",
-      "gases have no mass"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the total mass before and after a reaction is the same": "反应前后的总质量相同",
-      "mass always goes up in a reaction": "反应中质量总是增加",
-      "gases have no mass": "气体没有质量"
-     },
-     "why": {
-      "en": "Atoms are rearranged, not made or destroyed, so total mass stays the same.",
-      "zh": "原子重新排列，不产生也不消失，所以总质量不变。"
-     },
-     "wrong": {
-      "mass always goes up in a reaction": {
-       "en": "It only SEEMS to go up when a gas from the air joins in. The total is still the same.",
-       "zh": "只有空气中的气体参与时才看起来增加了，总量还是一样。"
-      },
-      "gases have no mass": {
-       "en": "Gases are made of atoms, so they do have mass.",
-       "zh": "气体由原子组成，所以有质量。"
-      }
-     }
-    },
-    {
-     "q": "Magnesium 2.4 g makes 4.0 g of magnesium oxide. What mass of oxygen joined?",
-     "qzh": "2.4 g 镁生成 4.0 g 氧化镁。结合了多少克氧？",
-     "options": [
-      "1.6 g",
-      "6.4 g",
-      "4.0 g"
+      "0",
+      "1",
+      "2",
+      "4"
      ],
      "answer": 0,
      "why": {
-      "en": "Oxygen = 4.0 − 2.4 = 1.6 g.",
-      "zh": "氧 = 4.0 − 2.4 = 1.6 g。"
+      "en": "A parallelogram has 0 lines of symmetry. No fold makes the halves match, not even the diagonals.",
+      "zh": "平行四边形有 0 条对称轴。怎么折两半都不重合，对角线也不行。"
      },
      "wrong": {
-      "6.4 g": {
-       "en": "You added 4.0 + 2.4. The 4.0 g already includes the magnesium, so subtract.",
-       "zh": "你算的是 4.0 + 2.4。4.0 g 已经包含镁，所以要减。"
+      "1": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       },
-      "4.0 g": {
-       "en": "4.0 g is the whole product, magnesium and oxygen together.",
-       "zh": "4.0 g 是整个产物，镁和氧加在一起。"
+      "2": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      },
+      "4": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       }
-     }
+     },
+     "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "Magnesium is put in acid. It fizzes and the tube gets warm. This is...",
-     "qzh": "把镁放进酸里，冒泡并且试管变热。这是……",
+     "q": "What is the order of rotational symmetry of a parallelogram?",
+     "qzh": "平行四边形的旋转对称阶数是多少？",
      "options": [
-      "a chemical reaction",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A parallelogram matches at 180° and 360°: order 2. It has rotational symmetry but no lines of symmetry.",
+      "zh": "平行四边形在 180° 和 360° 重合：2 阶。它有旋转对称，但没有对称轴。"
+     },
+     "wrong": {
+      "1": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 2.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：2 次。"
+      },
+      "3": {
+       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
+       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
+      },
+      "4": {
+       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
+       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of a parallelogram?",
+     "qzh": "平行四边形的旋转对称阶数是多少？",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A parallelogram matches at 180° and 360°: order 2. It has rotational symmetry but no lines of symmetry.",
+      "zh": "平行四边形在 180° 和 360° 重合：2 阶。它有旋转对称，但没有对称轴。"
+     },
+     "wrong": {
+      "1": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 2.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：2 次。"
+      },
+      "3": {
+       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
+       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
+      },
+      "4": {
+       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
+       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "Reflect the point (2, 5) in y = x. Where does it go?",
+     "qzh": "把点 (2, 5) 沿直线 y = x反射。它到哪里？",
+     "options": [
+      "(−5, −2)",
+      "(−2, 5)",
+      "(2, −5)",
+      "(5, 2)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "In y = x the two numbers swap places: (2, 5) → (5, 2).",
+      "zh": "沿 y = x 反射，两个数交换位置：(2, 5) → (5, 2)。"
+     },
+     "wrong": {
+      "(−5, −2)": {
+       "en": "This swaps and changes both signs. That is only for the line y = −x.",
+       "zh": "这是交换并都变号，只适用于直线 y = −x。"
+      },
+      "(−2, 5)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for y = x.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 y = x。"
+      },
+      "(2, −5)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = x.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = x。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of a regular hexagon?",
+     "qzh": "正六边形的旋转对称阶数是多少？",
+     "options": [
+      "0",
+      "4",
+      "3",
+      "6"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "A regular hexagon matches every 60°: 6 times in a full turn, order 6.",
+      "zh": "正六边形每 60° 重合一次：一整圈 6 次，6 阶。"
+     },
+     "wrong": {
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
+      },
+      "4": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 6.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：6 次。"
+      },
+      "3": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 6.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：6 次。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "A corner of shape A is at (−3, 1). The matching corner of shape B is at (−3, −5). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−3, 1)，图形 B 的对应顶点在 (−3, −5)。A 是沿哪条线反射的？",
+     "options": [
+      "y = −2",
+      "y = 6",
+      "x = −2",
+      "y = −1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
+     },
+     "wrong": {
+      "y = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
+      },
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    }
+   ]
+  },
+  {
+   "id": "class-20270214-science",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "C",
+   "title": {
+    "en": "Science class quiz · C5, D1",
+    "zh": "科学课堂小测 · C5, D1"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Only science (C5, D1) in this quiz. Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "这个小测只有科学（C5, D1）。先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on absorption: villi and the blood; signs of a chemical reaction.",
+    "zh": "我现在能回答关于吸收：绒毛和血液；化学反应的迹象的问题。"
+   },
+   "questions": [
+    {
+     "q": "Milk going sour is...",
+     "qzh": "牛奶变酸是……",
+     "options": [
+      "a chemical change",
       "a physical change",
-      "dissolving"
+      "a change of state"
      ],
      "answer": 0,
      "ozh": {
-      "a chemical reaction": "化学反应",
+      "a chemical change": "化学变化",
       "a physical change": "物理变化",
-      "dissolving": "溶解"
+      "a change of state": "状态变化"
      },
      "why": {
-      "en": "Two signs at once: bubbles of a new gas (hydrogen) and a temperature rise. A new substance is made.",
-      "zh": "同时有两个迹象：新气体（氢气）的气泡和温度升高。产生了新物质。"
+      "en": "Sour milk smells different and becomes lumpy: new substances are made and it cannot go back.",
+      "zh": "变酸的牛奶气味不同并结块：产生了新物质，不能变回去。"
      },
      "wrong": {
       "a physical change": {
-       "en": "Physical changes make no new gas. These bubbles are a NEW gas.",
-       "zh": "物理变化不产生新气体。这些气泡是新的气体。"
+       "en": "You cannot turn sour milk back into fresh milk, and it smells different: chemical.",
+       "zh": "酸奶变不回鲜奶，而且气味不同：化学变化。"
       },
-      "dissolving": {
-       "en": "Dissolving makes no bubbles of new gas and no heat like this. The magnesium is being changed.",
-       "zh": "溶解不会产生新气体的气泡和这样的热量。镁正在变成别的物质。"
+      "a change of state": {
+       "en": "Changes of state are melting, boiling, freezing, condensing. Milk is still a liquid.",
+       "zh": "状态变化是熔化、沸腾、凝固、凝结。牛奶还是液体。"
       }
      }
     },
-    {
-     "q": "Zinc + sulfur → zinc sulfide. The reactants are...",
-     "qzh": "锌 + 硫 → 硫化锌。反应物是……",
-     "options": [
-      "zinc and sulfur",
-      "zinc sulfide",
-      "zinc and zinc sulfide"
-     ],
-     "answer": 0,
-     "ozh": {
-      "zinc and sulfur": "锌和硫",
-      "zinc sulfide": "硫化锌",
-      "zinc and zinc sulfide": "锌和硫化锌"
-     },
-     "why": {
-      "en": "Reactants are on the left: zinc and sulfur.",
-      "zh": "反应物在左边：锌和硫。"
-     },
-     "wrong": {
-      "zinc sulfide": {
-       "en": "Zinc sulfide is made, so it is the product.",
-       "zh": "硫化锌是生成的，所以是产物。"
-      },
-      "zinc and zinc sulfide": {
-       "en": "Zinc sulfide is on the right: it is a product.",
-       "zh": "硫化锌在右边：它是产物。"
-      }
-     }
-    },
-    {
-     "q": "In 5O₂, the 5 is called the...",
-     "qzh": "在 5O₂ 中，5 叫做……",
-     "options": [
-      "coefficient",
-      "subscript",
-      "product"
-     ],
-     "answer": 0,
-     "ozh": {
-      "coefficient": "系数",
-      "subscript": "下标",
-      "product": "产物"
-     },
-     "why": {
-      "en": "The big number in front of a formula is the coefficient: 5 molecules.",
-      "zh": "化学式前面的大数字是系数：5 个分子。"
-     },
-     "wrong": {
-      "subscript": {
-       "en": "The subscript is the SMALL 2 after the O.",
-       "zh": "下标是 O 后面的小 2。"
-      },
-      "product": {
-       "en": "Product is a substance made in a reaction, not a number.",
-       "zh": "产物是反应生成的物质，不是一个数字。"
-      }
-     }
-    },
-    {
-     "q": "How many hydrogen atoms are in 2H₂O?",
-     "qzh": "2H₂O 中有几个氢原子？",
-     "options": [
-      "4",
-      "2",
-      "3"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "2 molecules × 2 hydrogen atoms = 4.",
-      "zh": "2 个分子 × 2 个氢原子 = 4。"
-     },
-     "wrong": {
-      "2": {
-       "en": "That is only one molecule's hydrogen. There are 2 molecules.",
-       "zh": "那只是一个分子的氢，一共有 2 个分子。"
-      },
-      "3": {
-       "en": "3 is the total atoms in ONE water molecule.",
-       "zh": "3 是一个水分子的总原子数。"
-      }
-     }
-    },
-    {
-     "q": "How many oxygen atoms are in 3CO₂?",
-     "qzh": "3CO₂ 中有几个氧原子？",
-     "options": [
-      "6",
-      "3",
-      "5"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "3 molecules × 2 oxygen atoms each = 6 oxygen atoms.",
-      "zh": "3 个分子 × 每个 2 个氧原子 = 6 个氧原子。"
-     },
-     "wrong": {
-      "3": {
-       "en": "3 is the number of molecules. Each one has 2 oxygen atoms.",
-       "zh": "3 是分子个数，每个分子有 2 个氧原子。"
-      },
-      "5": {
-       "en": "You added 3 + 2. Multiply instead: 3 × 2 = 6.",
-       "zh": "你算的是 3 + 2。应该相乘：3 × 2 = 6。"
-      }
-     }
-    },
-    {
-     "q": "In: methane + oxygen → carbon dioxide + water, what are the products?",
-     "qzh": "在 甲烷 + 氧气 → 二氧化碳 + 水 中，产物是什么？",
-     "options": [
-      "carbon dioxide and water",
-      "methane and oxygen",
-      "methane and water"
-     ],
-     "answer": 0,
-     "ozh": {
-      "carbon dioxide and water": "二氧化碳和水",
-      "methane and oxygen": "甲烷和氧气",
-      "methane and water": "甲烷和水"
-     },
-     "why": {
-      "en": "Products are on the right of the arrow: carbon dioxide and water.",
-      "zh": "产物在箭头右边：二氧化碳和水。"
-     },
-     "wrong": {
-      "methane and oxygen": {
-       "en": "Those are on the LEFT: they are the reactants.",
-       "zh": "那些在左边：它们是反应物。"
-      },
-      "methane and water": {
-       "en": "This mixes one reactant with one product.",
-       "zh": "这里把一个反应物和一个产物混在一起了。"
-      }
-     }
-    },
-    {
-     "q": "When balancing, you are allowed to change...",
-     "qzh": "配平时，可以改……",
-     "options": [
-      "the big numbers in front of formulae",
-      "the small numbers in formulae",
-      "the names of the substances"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the big numbers in front of formulae": "化学式前面的大数字",
-      "the small numbers in formulae": "化学式里的小数字",
-      "the names of the substances": "物质的名称"
-     },
-     "why": {
-      "en": "Only the coefficients change. Changing small numbers would make a different substance.",
-      "zh": "只能改系数。改小数字就变成另一种物质了。"
-     },
-     "wrong": {
-      "the small numbers in formulae": {
-       "en": "H₂O is water but H₂O₂ is hydrogen peroxide: changing small numbers changes the substance.",
-       "zh": "H₂O 是水，H₂O₂ 是过氧化氢：改小数字就改变了物质。"
-      },
-      "the names of the substances": {
-       "en": "The substances are fixed by the experiment. You only change how many.",
-       "zh": "物质由实验决定，只能改数量。"
-      }
-     }
-    },
-    {
-     "q": "What does discharge mean?",
-     "qzh": "流量是什么意思？",
-     "options": [
-      "the width of the river",
-      "the speed of the fastest fish",
-      "the amount of water flowing past a point each second"
-     ],
-     "answer": 2,
-     "ozh": {
-      "the amount of water flowing past a point each second": "每秒流过某点的水量",
-      "the speed of the fastest fish": "最快的鱼的速度",
-      "the width of the river": "河的宽度"
-     },
-     "why": {
-      "en": "Discharge is the volume of water passing a point each second. It increases downstream as tributaries add water.",
-      "zh": "流量是每秒流过某一点的水的体积。越往下游支流越多，流量越大。"
-     },
-     "wrong": {
-      "the speed of the fastest fish": {
-       "en": "That is nothing to do with rivers in geography.",
-       "zh": "这和地理里的河流无关。"
-      },
-      "the width of the river": {
-       "en": "Width is only one part. Discharge is the amount of water.",
-       "zh": "宽度只是一部分。流量是水量。"
-      }
-     }
-    },
-    {
-     "q": "What is a drainage basin?",
-     "qzh": "什么是流域？",
-     "options": [
-      "the area of land drained by a river and its tributaries",
-      "the high land between two rivers",
-      "the deepest part of a river"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the area of land drained by a river and its tributaries": "河流及其支流收集雨水的土地",
-      "the high land between two rivers": "两条河之间的高地",
-      "the deepest part of a river": "河流最深的部分"
-     },
-     "why": {
-      "en": "All the rain that falls in a drainage basin ends up in that river or its tributaries.",
-      "zh": "落在流域里的雨最终都流进这条河或它的支流。"
-     },
-     "wrong": {
-      "the high land between two rivers": {
-       "en": "That is the watershed, the edge of the basin.",
-       "zh": "那是分水岭，流域的边缘。"
-      },
-      "the deepest part of a river": {
-       "en": "That is not a geography term for the basin.",
-       "zh": "那不是流域的意思。"
-      }
-     }
-    },
-    {
-     "q": "Why does river water often look brown after heavy rain?",
-     "qzh": "为什么大雨后河水常常是棕色的？",
-     "options": [
-      "the water has dissolved the fish",
-      "lots of silt and clay carried in suspension",
-      "the river is carrying boulders by traction"
-     ],
-     "answer": 1,
-     "ozh": {
-      "lots of silt and clay carried in suspension": "大量悬移的粉砂和黏土",
-      "the river is carrying boulders by traction": "河流在推移大石头",
-      "the water has dissolved the fish": "水把鱼溶解了"
-     },
-     "why": {
-      "en": "Fast flood water picks up fine soil and carries it floating in the water: suspension.",
-      "zh": "湍急的洪水卷起细土，让它浮在水里：悬移。"
-     },
-     "wrong": {
-      "the river is carrying boulders by traction": {
-       "en": "Boulders roll on the bed. They do not colour the water.",
-       "zh": "大石头在河底滚，不会让水变色。"
-      },
-      "the water has dissolved the fish": {
-       "en": "Rivers do not dissolve fish!",
-       "zh": "河水不会溶解鱼！"
-      }
-     }
-    },
-    {
-     "q": "What is an estuary?",
-     "qzh": "什么是河口湾？",
-     "options": [
-      "the mouth of a river where fresh water mixes with tidal sea water",
-      "a lake left by a meander",
-      "the edge of a drainage basin"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the mouth of a river where fresh water mixes with tidal sea water": "淡水与潮汐海水混合的河口",
-      "a lake left by a meander": "曲流留下的湖",
-      "the edge of a drainage basin": "流域的边缘"
-     },
-     "why": {
-      "en": "At an estuary the river meets the sea, and the tide goes in and out, mixing fresh and salt water.",
-      "zh": "在河口湾，河流与大海相接，潮水涨落，淡水和咸水混合。"
-     },
-     "wrong": {
-      "a lake left by a meander": {
-       "en": "That is an oxbow lake.",
-       "zh": "那是牛轭湖。"
-      },
-      "the edge of a drainage basin": {
-       "en": "That is the watershed.",
-       "zh": "那是分水岭。"
-      }
-     }
-    },
-    {
-     "q": "Put in order: A overhang collapses, B soft rock is eroded, C waterfall retreats.",
-     "qzh": "排序：A 悬岩崩塌，B 软岩被侵蚀，C 瀑布后退。",
-     "options": [
-      "B, A, C",
-      "A, B, C",
-      "C, A, B"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "First the soft rock erodes (B), then the unsupported overhang collapses (A), so the waterfall moves back (C).",
-      "zh": "先软岩被侵蚀（B），然后失去支撑的悬岩崩塌（A），所以瀑布后退（C）。"
-     },
-     "wrong": {
-      "A, B, C": {
-       "en": "The overhang cannot collapse before the soft rock under it is eroded.",
-       "zh": "下面的软岩没被侵蚀前，悬岩不会崩塌。"
-      },
-      "C, A, B": {
-       "en": "Retreat is the RESULT, so it comes last.",
-       "zh": "后退是结果，所以在最后。"
-      }
-     }
-    },
-    {
-     "q": "Solve 3(x + 2) = 21",
-     "qzh": "解方程 3(x + 2) = 21",
-     "options": [
-      "x = 5",
-      "x = 19/3",
-      "x = 9",
-      "x = 19"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Divide by 3: x + 2 = 7. Subtract 2: x = 5.",
-      "zh": "两边除以 3：x + 2 = 7。减 2：x = 5。"
-     },
-     "wrong": {
-      "x = 19/3": {
-       "en": "Expand first: 3(x + 2) = 3x + 6, not 3x + 2.",
-       "zh": "先展开：3(x + 2) = 3x + 6，不是 3x + 2。"
-      },
-      "x = 9": {
-       "en": "Subtract 2, do not add it.",
-       "zh": "要减 2，不是加。"
-      },
-      "x = 19": {
-       "en": "You also need to divide by 3.",
-       "zh": "还要除以 3。"
-      }
-     }
-    },
-    {
-     "q": "Solve x/3 + 5 = 9",
-     "qzh": "解方程 x/3 + 5 = 9",
-     "options": [
-      "x = 4/3",
-      "x = 22",
-      "x = 42",
-      "x = 12"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Subtract 5: x/3 = 4. Multiply by 3: x = 4 × 3 = 12.",
-      "zh": "减 5：x/3 = 4。乘 3：x = 4 × 3 = 12。"
-     },
-     "wrong": {
-      "x = 4/3": {
-       "en": "x/3 means x ÷ 3. To undo it, MULTIPLY by 3.",
-       "zh": "x/3 表示 x ÷ 3。要消掉它，乘以 3。"
-      },
-      "x = 22": {
-       "en": "Subtract 5 first, then multiply.",
-       "zh": "先减 5，再乘。"
-      },
-      "x = 42": {
-       "en": "Subtract 5, do not add.",
-       "zh": "要减 5，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Solve 5(x + 1) = 40",
-     "qzh": "解方程 5(x + 1) = 40",
-     "options": [
-      "x = 7.8",
-      "x = 9",
-      "x = 7",
-      "x = 39"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Divide by 5: x + 1 = 8. Subtract 1: x = 7.",
-      "zh": "两边除以 5：x + 1 = 8。减 1：x = 7。"
-     },
-     "wrong": {
-      "x = 7.8": {
-       "en": "Expand first: 5(x + 1) = 5x + 5, not 5x + 1.",
-       "zh": "先展开：5(x + 1) = 5x + 5，不是 5x + 1。"
-      },
-      "x = 9": {
-       "en": "Subtract 1, do not add it.",
-       "zh": "要减 1，不是加。"
-      },
-      "x = 39": {
-       "en": "You also need to divide by 5.",
-       "zh": "还要除以 5。"
-      }
-     }
-    },
-    {
-     "q": "Solve 4x + 3 = 4",
-     "qzh": "解方程 4x + 3 = 4",
-     "options": [
-      "x = 1.75",
-      "x = 1",
-      "x = 0.25",
-      "x = −2"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "4x + 3 = 4 → 4x = 1 → x = 1 ÷ 4 = 0.25.",
-      "zh": "4x + 3 = 4 → 4x = 1 → x = 1 ÷ 4 = 0.25。"
-     },
-     "wrong": {
-      "x = 1.75": {
-       "en": "Undo + 3 by SUBTRACTING 3 from both sides.",
-       "zh": "用两边减 3 来消掉 + 3。"
-      },
-      "x = 1": {
-       "en": "Then divide by 4: 4x means 4 × x.",
-       "zh": "然后除以 4：4x 表示 4 × x。"
-      },
-      "x = −2": {
-       "en": "Do the + or − first, then divide (reverse order).",
-       "zh": "先处理加减，再除（倒过来做）。"
-      }
-     }
-    },
-    {
-     "q": "Solve x/6 + 1 = 3",
-     "qzh": "解方程 x/6 + 1 = 3",
-     "options": [
-      "x = 1/3",
-      "x = 12",
-      "x = 17",
-      "x = 24"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Subtract 1: x/6 = 2. Multiply by 6: x = 2 × 6 = 12.",
-      "zh": "减 1：x/6 = 2。乘 6：x = 2 × 6 = 12。"
-     },
-     "wrong": {
-      "x = 1/3": {
-       "en": "x/6 means x ÷ 6. To undo it, MULTIPLY by 6.",
-       "zh": "x/6 表示 x ÷ 6。要消掉它，乘以 6。"
-      },
-      "x = 17": {
-       "en": "Subtract 1 first, then multiply.",
-       "zh": "先减 1，再乘。"
-      },
-      "x = 24": {
-       "en": "Subtract 1, do not add.",
-       "zh": "要减 1，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Solve 4(x + 5) = 12",
-     "qzh": "解方程 4(x + 5) = 12",
-     "options": [
-      "x = 1.75",
-      "x = 8",
-      "x = 7",
-      "x = −2"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Divide by 4: x + 5 = 3. Subtract 5: x = −2.",
-      "zh": "两边除以 4：x + 5 = 3。减 5：x = −2。"
-     },
-     "wrong": {
-      "x = 1.75": {
-       "en": "Expand first: 4(x + 5) = 4x + 20, not 4x + 5.",
-       "zh": "先展开：4(x + 5) = 4x + 20，不是 4x + 5。"
-      },
-      "x = 8": {
-       "en": "Subtract 5, do not add it.",
-       "zh": "要减 5，不是加。"
-      },
-      "x = 7": {
-       "en": "You also need to divide by 4.",
-       "zh": "还要除以 4。"
-      }
-     }
-    },
-    {
-     "q": "Solve x/4 + 2 = 5",
-     "qzh": "解方程 x/4 + 2 = 5",
-     "options": [
-      "x = 0.75",
-      "x = 12",
-      "x = 18",
-      "x = 28"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Subtract 2: x/4 = 3. Multiply by 4: x = 3 × 4 = 12.",
-      "zh": "减 2：x/4 = 3。乘 4：x = 3 × 4 = 12。"
-     },
-     "wrong": {
-      "x = 0.75": {
-       "en": "x/4 means x ÷ 4. To undo it, MULTIPLY by 4.",
-       "zh": "x/4 表示 x ÷ 4。要消掉它，乘以 4。"
-      },
-      "x = 18": {
-       "en": "Subtract 2 first, then multiply.",
-       "zh": "先减 2，再乘。"
-      },
-      "x = 28": {
-       "en": "Subtract 2, do not add.",
-       "zh": "要减 2，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Solve 2(x + 6) = 9",
-     "qzh": "解方程 2(x + 6) = 9",
-     "options": [
-      "x = 1.5",
-      "x = 10.5",
-      "x = −1.5",
-      "x = 3"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Divide by 2: x + 6 = 4.5. Subtract 6: x = −1.5.",
-      "zh": "两边除以 2：x + 6 = 4.5。减 6：x = −1.5。"
-     },
-     "wrong": {
-      "x = 1.5": {
-       "en": "Expand first: 2(x + 6) = 2x + 12, not 2x + 6.",
-       "zh": "先展开：2(x + 6) = 2x + 12，不是 2x + 6。"
-      },
-      "x = 10.5": {
-       "en": "Subtract 6, do not add it.",
-       "zh": "要减 6，不是加。"
-      },
-      "x = 3": {
-       "en": "You also need to divide by 2.",
-       "zh": "还要除以 2。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270211",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🏠",
-   "title": {
-    "en": "Maths: Harder and Fractional Equations · Homework quiz",
-    "zh": "数学：较难的方程和分数方程 · 作业小测"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Main Book pages first, then answer.",
-    "zh": "先读主课本页面，再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on maths: harder and fractional equations.",
-    "zh": "我现在能回答关于数学：较难的方程和分数方程的问题。"
-   },
-   "questions": [
-    {
-     "q": "Solve x/4 + 2 = 5",
-     "qzh": "解方程 x/4 + 2 = 5",
-     "options": [
-      "x = 0.75",
-      "x = 12",
-      "x = 18",
-      "x = 28"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Subtract 2: x/4 = 3. Multiply by 4: x = 3 × 4 = 12.",
-      "zh": "减 2：x/4 = 3。乘 4：x = 3 × 4 = 12。"
-     },
-     "wrong": {
-      "x = 0.75": {
-       "en": "x/4 means x ÷ 4. To undo it, MULTIPLY by 4.",
-       "zh": "x/4 表示 x ÷ 4。要消掉它，乘以 4。"
-      },
-      "x = 18": {
-       "en": "Subtract 2 first, then multiply.",
-       "zh": "先减 2，再乘。"
-      },
-      "x = 28": {
-       "en": "Subtract 2, do not add.",
-       "zh": "要减 2，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Solve x/6 + 1 = 3",
-     "qzh": "解方程 x/6 + 1 = 3",
-     "options": [
-      "x = 1/3",
-      "x = 12",
-      "x = 17",
-      "x = 24"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Subtract 1: x/6 = 2. Multiply by 6: x = 2 × 6 = 12.",
-      "zh": "减 1：x/6 = 2。乘 6：x = 2 × 6 = 12。"
-     },
-     "wrong": {
-      "x = 1/3": {
-       "en": "x/6 means x ÷ 6. To undo it, MULTIPLY by 6.",
-       "zh": "x/6 表示 x ÷ 6。要消掉它，乘以 6。"
-      },
-      "x = 17": {
-       "en": "Subtract 1 first, then multiply.",
-       "zh": "先减 1，再乘。"
-      },
-      "x = 24": {
-       "en": "Subtract 1, do not add.",
-       "zh": "要减 1，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Solve 4x + 3 = 4",
-     "qzh": "解方程 4x + 3 = 4",
-     "options": [
-      "x = 1.75",
-      "x = 1",
-      "x = 0.25",
-      "x = −2"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "4x + 3 = 4 → 4x = 1 → x = 1 ÷ 4 = 0.25.",
-      "zh": "4x + 3 = 4 → 4x = 1 → x = 1 ÷ 4 = 0.25。"
-     },
-     "wrong": {
-      "x = 1.75": {
-       "en": "Undo + 3 by SUBTRACTING 3 from both sides.",
-       "zh": "用两边减 3 来消掉 + 3。"
-      },
-      "x = 1": {
-       "en": "Then divide by 4: 4x means 4 × x.",
-       "zh": "然后除以 4：4x 表示 4 × x。"
-      },
-      "x = −2": {
-       "en": "Do the + or − first, then divide (reverse order).",
-       "zh": "先处理加减，再除（倒过来做）。"
-      }
-     }
-    },
-    {
-     "q": "Solve x/5 + 3 = 7",
-     "qzh": "解方程 x/5 + 3 = 7",
-     "options": [
-      "x = 0.8",
-      "x = 20",
-      "x = 32",
-      "x = 50"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Subtract 3: x/5 = 4. Multiply by 5: x = 4 × 5 = 20.",
-      "zh": "减 3：x/5 = 4。乘 5：x = 4 × 5 = 20。"
-     },
-     "wrong": {
-      "x = 0.8": {
-       "en": "x/5 means x ÷ 5. To undo it, MULTIPLY by 5.",
-       "zh": "x/5 表示 x ÷ 5。要消掉它，乘以 5。"
-      },
-      "x = 32": {
-       "en": "Subtract 3 first, then multiply.",
-       "zh": "先减 3，再乘。"
-      },
-      "x = 50": {
-       "en": "Subtract 3, do not add.",
-       "zh": "要减 3，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Solve 4(x + 5) = 12",
-     "qzh": "解方程 4(x + 5) = 12",
-     "options": [
-      "x = 1.75",
-      "x = 8",
-      "x = 7",
-      "x = −2"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Divide by 4: x + 5 = 3. Subtract 5: x = −2.",
-      "zh": "两边除以 4：x + 5 = 3。减 5：x = −2。"
-     },
-     "wrong": {
-      "x = 1.75": {
-       "en": "Expand first: 4(x + 5) = 4x + 20, not 4x + 5.",
-       "zh": "先展开：4(x + 5) = 4x + 20，不是 4x + 5。"
-      },
-      "x = 8": {
-       "en": "Subtract 5, do not add it.",
-       "zh": "要减 5，不是加。"
-      },
-      "x = 7": {
-       "en": "You also need to divide by 4.",
-       "zh": "还要除以 4。"
-      }
-     }
-    },
-    {
-     "q": "Solve x/3 + 5 = 9",
-     "qzh": "解方程 x/3 + 5 = 9",
-     "options": [
-      "x = 4/3",
-      "x = 22",
-      "x = 42",
-      "x = 12"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Subtract 5: x/3 = 4. Multiply by 3: x = 4 × 3 = 12.",
-      "zh": "减 5：x/3 = 4。乘 3：x = 4 × 3 = 12。"
-     },
-     "wrong": {
-      "x = 4/3": {
-       "en": "x/3 means x ÷ 3. To undo it, MULTIPLY by 3.",
-       "zh": "x/3 表示 x ÷ 3。要消掉它，乘以 3。"
-      },
-      "x = 22": {
-       "en": "Subtract 5 first, then multiply.",
-       "zh": "先减 5，再乘。"
-      },
-      "x = 42": {
-       "en": "Subtract 5, do not add.",
-       "zh": "要减 5，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Solve 5(x + 1) = 40",
-     "qzh": "解方程 5(x + 1) = 40",
-     "options": [
-      "x = 7.8",
-      "x = 9",
-      "x = 7",
-      "x = 39"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Divide by 5: x + 1 = 8. Subtract 1: x = 7.",
-      "zh": "两边除以 5：x + 1 = 8。减 1：x = 7。"
-     },
-     "wrong": {
-      "x = 7.8": {
-       "en": "Expand first: 5(x + 1) = 5x + 5, not 5x + 1.",
-       "zh": "先展开：5(x + 1) = 5x + 5，不是 5x + 1。"
-      },
-      "x = 9": {
-       "en": "Subtract 1, do not add it.",
-       "zh": "要减 1，不是加。"
-      },
-      "x = 39": {
-       "en": "You also need to divide by 5.",
-       "zh": "还要除以 5。"
-      }
-     }
-    },
-    {
-     "q": "Solve 3(x + 2) = 21",
-     "qzh": "解方程 3(x + 2) = 21",
-     "options": [
-      "x = 5",
-      "x = 19/3",
-      "x = 9",
-      "x = 19"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Divide by 3: x + 2 = 7. Subtract 2: x = 5.",
-      "zh": "两边除以 3：x + 2 = 7。减 2：x = 5。"
-     },
-     "wrong": {
-      "x = 19/3": {
-       "en": "Expand first: 3(x + 2) = 3x + 6, not 3x + 2.",
-       "zh": "先展开：3(x + 2) = 3x + 6，不是 3x + 2。"
-      },
-      "x = 9": {
-       "en": "Subtract 2, do not add it.",
-       "zh": "要减 2，不是加。"
-      },
-      "x = 19": {
-       "en": "You also need to divide by 3.",
-       "zh": "还要除以 3。"
-      }
-     }
-    },
-    {
-     "q": "Solve 2(x + 6) = 9",
-     "qzh": "解方程 2(x + 6) = 9",
-     "options": [
-      "x = 1.5",
-      "x = 10.5",
-      "x = −1.5",
-      "x = 3"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Divide by 2: x + 6 = 4.5. Subtract 6: x = −1.5.",
-      "zh": "两边除以 2：x + 6 = 4.5。减 6：x = −1.5。"
-     },
-     "wrong": {
-      "x = 1.5": {
-       "en": "Expand first: 2(x + 6) = 2x + 12, not 2x + 6.",
-       "zh": "先展开：2(x + 6) = 2x + 12，不是 2x + 6。"
-      },
-      "x = 10.5": {
-       "en": "Subtract 6, do not add it.",
-       "zh": "要减 6，不是加。"
-      },
-      "x = 3": {
-       "en": "You also need to divide by 2.",
-       "zh": "还要除以 2。"
-      }
-     }
-    },
-    {
-     "q": "I think of a number, multiply it by 3 and add 4. The answer is 25. What is my number?",
-     "qzh": "我想一个数，乘以 3 再加 4，得 25。这个数是多少？",
-     "options": [
-      "29/3",
-      "7",
-      "21",
-      "13/3"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Equation: 3x + 4 = 25. 3x = 21. x = 21 ÷ 3 = 7.",
-      "zh": "方程：3x + 4 = 25。3x = 21。x = 21 ÷ 3 = 7。"
-     },
-     "wrong": {
-      "29/3": {
-       "en": "Undo + 4 by subtracting.",
-       "zh": "用减法消掉 + 4。"
-      },
-      "21": {
-       "en": "Then divide by 3.",
-       "zh": "然后除以 3。"
-      },
-      "13/3": {
-       "en": "Undo in REVERSE order: subtract first, then divide.",
-       "zh": "倒过来做：先减，再除。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270212",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🏠",
-   "title": {
-    "en": "Science review: chemical reactions and equations · Homework quiz",
-    "zh": "科学复习：化学反应和方程式 · 作业小测"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Main Book pages first, then answer.",
-    "zh": "先读主课本页面，再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on science review: chemical reactions and equations.",
-    "zh": "我现在能回答关于科学复习：化学反应和方程式的问题。"
-   },
-   "questions": [
     {
      "q": "A solid that forms when two solutions are mixed is called...",
      "qzh": "两种溶液混合时形成的固体叫……",
@@ -1840,49 +2473,31 @@
      }
     },
     {
-     "q": "Which is balanced?",
-     "qzh": "哪个是配平的？",
+     "q": "Which feature of a villus helps absorption?",
+     "qzh": "绒毛的哪个特点有助于吸收？",
      "options": [
-      "2Mg + O₂ → 2MgO",
-      "Mg + O₂ → MgO",
-      "Mg + O₂ → MgO₂"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Left: 2 Mg, 2 O. Right: 2MgO = 2 Mg, 2 O. Same on both sides.",
-      "zh": "左边：2 个 Mg、2 个 O。右边：2MgO = 2 个 Mg、2 个 O。两边相同。"
-     },
-     "wrong": {
-      "Mg + O₂ → MgO": {
-       "en": "2 oxygen on the left but only 1 on the right: not balanced.",
-       "zh": "左边 2 个氧，右边只有 1 个：没有配平。"
-      },
-      "Mg + O₂ → MgO₂": {
-       "en": "This changes the formula of magnesium oxide. You may only change the big numbers in front.",
-       "zh": "这改了氧化镁的化学式。只能改前面的大数字。"
-      }
-     }
-    },
-    {
-     "q": "True or false: all chemical reactions can easily be reversed.",
-     "qzh": "判断：所有化学反应都容易逆转。",
-     "options": [
-      "false",
-      "true"
+      "a wall only one cell thick",
+      "a thick muscle wall",
+      "a covering of hair"
      ],
      "answer": 0,
      "ozh": {
-      "false": "错",
-      "true": "对"
+      "a wall only one cell thick": "只有一个细胞厚的壁",
+      "a thick muscle wall": "很厚的肌肉壁",
+      "a covering of hair": "覆盖着毛发"
      },
      "why": {
-      "en": "False. Most chemical reactions are irreversible: the atoms have rearranged into new products.",
-      "zh": "错。大多数化学反应是不可逆的：原子已重新排列成新产物。"
+      "en": "A very thin wall means molecules have only a short distance to travel into the blood.",
+      "zh": "壁很薄，分子进入血液的距离很短。"
      },
      "wrong": {
-      "true": {
-       "en": "Try un-burning a match or un-cooking an egg: you cannot.",
-       "zh": "试试把烧过的火柴或煮熟的鸡蛋变回去：做不到。"
+      "a thick muscle wall": {
+       "en": "A thick wall would SLOW absorption: a longer distance to cross.",
+       "zh": "厚壁会减慢吸收：要穿过的距离更长。"
+      },
+      "a covering of hair": {
+       "en": "Villi are not hair. They are folds of the lining full of blood vessels.",
+       "zh": "绒毛不是毛发，是充满血管的内壁褶皱。"
       }
      }
     },
@@ -1916,26 +2531,60 @@
      }
     },
     {
-     "q": "How many oxygen atoms are in 3CO₂?",
-     "qzh": "3CO₂ 中有几个氧原子？",
+     "q": "Absorption is...",
+     "qzh": "吸收是……",
      "options": [
-      "6",
-      "3",
-      "5"
+      "digested food moving from the intestine into the blood",
+      "food being chewed",
+      "waste leaving the body"
      ],
      "answer": 0,
+     "ozh": {
+      "digested food moving from the intestine into the blood": "消化后的食物从肠道进入血液",
+      "food being chewed": "食物被咀嚼",
+      "waste leaving the body": "废物离开身体"
+     },
      "why": {
-      "en": "3 molecules × 2 oxygen atoms each = 6 oxygen atoms.",
-      "zh": "3 个分子 × 每个 2 个氧原子 = 6 个氧原子。"
+      "en": "Absorption is the movement of digested food molecules from the intestine into the blood.",
+      "zh": "吸收是消化后的食物分子从肠道进入血液。"
      },
      "wrong": {
-      "3": {
-       "en": "3 is the number of molecules. Each one has 2 oxygen atoms.",
-       "zh": "3 是分子个数，每个分子有 2 个氧原子。"
+      "food being chewed": {
+       "en": "That is mechanical digestion.",
+       "zh": "那是物理消化。"
       },
-      "5": {
-       "en": "You added 3 + 2. Multiply instead: 3 × 2 = 6.",
-       "zh": "你算的是 3 + 2。应该相乘：3 × 2 = 6。"
+      "waste leaving the body": {
+       "en": "That is egestion.",
+       "zh": "那是排遗。"
+      }
+     }
+    },
+    {
+     "q": "After absorption, the blood carries the food molecules to...",
+     "qzh": "吸收以后，血液把食物分子运到……",
+     "options": [
+      "every cell in the body",
+      "the large intestine",
+      "the mouth"
+     ],
+     "answer": 0,
+     "ozh": {
+      "every cell in the body": "身体的每个细胞",
+      "the large intestine": "大肠",
+      "the mouth": "口腔"
+     },
+     "why": {
+      "en": "Blood delivers sugars, amino acids and other nutrients to every cell for energy, growth and repair.",
+      "zh": "血液把糖、氨基酸等营养送到每个细胞，用于能量、生长和修复。"
+     },
+     "wrong": {
+      "the large intestine": {
+       "en": "The large intestine is part of the gut, not where nutrients are used.",
+       "zh": "大肠是消化道的一部分，不是使用营养的地方。"
+      },
+      "the mouth": {
+       "en": "The mouth is the start of digestion, not where nutrients are delivered.",
+       "zh": "口腔是消化的开始，不是营养送达的地方。"
       }
      }
     },
@@ -1969,6 +2618,58 @@
      }
     },
     {
+     "q": "True or false: all chemical reactions can easily be reversed.",
+     "qzh": "判断：所有化学反应都容易逆转。",
+     "options": [
+      "false",
+      "true"
+     ],
+     "answer": 0,
+     "ozh": {
+      "false": "错",
+      "true": "对"
+     },
+     "why": {
+      "en": "False. Most chemical reactions are irreversible: the atoms have rearranged into new products.",
+      "zh": "错。大多数化学反应是不可逆的：原子已重新排列成新产物。"
+     },
+     "wrong": {
+      "true": {
+       "en": "Try un-burning a match or un-cooking an egg: you cannot.",
+       "zh": "试试把烧过的火柴或煮熟的鸡蛋变回去：做不到。"
+      }
+     }
+    },
+    {
+     "q": "The large intestine mainly absorbs...",
+     "qzh": "大肠主要吸收……",
+     "options": [
+      "water",
+      "protein",
+      "starch"
+     ],
+     "answer": 0,
+     "ozh": {
+      "water": "水",
+      "protein": "蛋白质",
+      "starch": "淀粉"
+     },
+     "why": {
+      "en": "By the large intestine, nutrients are already absorbed. It takes WATER back, so faeces become solid.",
+      "zh": "到大肠时营养已被吸收。大肠吸回水分，所以粪便变成固体。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Protein is digested into amino acids and absorbed in the small intestine.",
+       "zh": "蛋白质被消化成氨基酸，在小肠被吸收。"
+      },
+      "starch": {
+       "en": "Starch is digested to sugar and absorbed in the small intestine.",
+       "zh": "淀粉被消化成糖，在小肠被吸收。"
+      }
+     }
+    },
+    {
      "q": "Which is NOT a sign of a chemical reaction?",
      "qzh": "哪个不是化学反应的迹象？",
      "options": [
@@ -1994,1021 +2695,6 @@
       "a colour change": {
        "en": "A colour change often means a new substance: that IS a sign.",
        "zh": "颜色变化通常表示产生了新物质：这是迹象。"
-      }
-     }
-    },
-    {
-     "q": "How many hydrogen atoms are in 2H₂O?",
-     "qzh": "2H₂O 中有几个氢原子？",
-     "options": [
-      "4",
-      "2",
-      "3"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "2 molecules × 2 hydrogen atoms = 4.",
-      "zh": "2 个分子 × 2 个氢原子 = 4。"
-     },
-     "wrong": {
-      "2": {
-       "en": "That is only one molecule's hydrogen. There are 2 molecules.",
-       "zh": "那只是一个分子的氢，一共有 2 个分子。"
-      },
-      "3": {
-       "en": "3 is the total atoms in ONE water molecule.",
-       "zh": "3 是一个水分子的总原子数。"
-      }
-     }
-    },
-    {
-     "q": "Is N₂ + H₂ → 2NH₃ balanced?",
-     "qzh": "N₂ + H₂ → 2NH₃ 配平了吗？",
-     "options": [
-      "no: hydrogen is 2 on the left, 6 on the right",
-      "yes",
-      "no: nitrogen is 1 on the left"
-     ],
-     "answer": 0,
-     "ozh": {
-      "no: hydrogen is 2 on the left, 6 on the right": "没有：氢左边 2 个，右边 6 个",
-      "yes": "是",
-      "no: nitrogen is 1 on the left": "没有：氮左边 1 个"
-     },
-     "why": {
-      "en": "N: 2 and 2, fine. H: left 2, right 2 × 3 = 6. Not balanced. (It needs 3H₂.)",
-      "zh": "N：2 和 2，没问题。H：左边 2，右边 2 × 3 = 6。没配平。（需要 3H₂。）"
-     },
-     "wrong": {
-      "yes": {
-       "en": "Count hydrogen: 2 on the left, 6 on the right.",
-       "zh": "数氢：左边 2 个，右边 6 个。"
-      },
-      "no: nitrogen is 1 on the left": {
-       "en": "N₂ has 2 nitrogen atoms, and 2NH₃ also has 2. Nitrogen is fine.",
-       "zh": "N₂ 有 2 个氮原子，2NH₃ 也有 2 个。氮没问题。"
-      }
-     }
-    },
-    {
-     "q": "In: methane + oxygen → carbon dioxide + water, what are the products?",
-     "qzh": "在 甲烷 + 氧气 → 二氧化碳 + 水 中，产物是什么？",
-     "options": [
-      "carbon dioxide and water",
-      "methane and oxygen",
-      "methane and water"
-     ],
-     "answer": 0,
-     "ozh": {
-      "carbon dioxide and water": "二氧化碳和水",
-      "methane and oxygen": "甲烷和氧气",
-      "methane and water": "甲烷和水"
-     },
-     "why": {
-      "en": "Products are on the right of the arrow: carbon dioxide and water.",
-      "zh": "产物在箭头右边：二氧化碳和水。"
-     },
-     "wrong": {
-      "methane and oxygen": {
-       "en": "Those are on the LEFT: they are the reactants.",
-       "zh": "那些在左边：它们是反应物。"
-      },
-      "methane and water": {
-       "en": "This mixes one reactant with one product.",
-       "zh": "这里把一个反应物和一个产物混在一起了。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "geo-20270213",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🌍",
-   "title": {
-    "en": "Geography: geography review · Homework quiz",
-    "zh": "地理：地理复习 · 作业小测"
-   },
-   "subtitle": {
-    "en": "6 questions",
-    "zh": "6 道题"
-   },
-   "intro": {
-    "en": "Read the Main Book pages first, then answer.",
-    "zh": "先读主课本页面，再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on geography: geography review.",
-    "zh": "我现在能回答关于地理：地理复习的问题。"
-   },
-   "questions": [
-    {
-     "q": "Why does the overhang at a waterfall collapse?",
-     "qzh": "瀑布的悬岩为什么会崩塌？",
-     "options": [
-      "fish push it over",
-      "the hard rock dissolves in the rain",
-      "the soft rock underneath has been eroded, so nothing supports it"
-     ],
-     "answer": 2,
-     "ozh": {
-      "the soft rock underneath has been eroded, so nothing supports it": "下面的软岩被侵蚀了，没有支撑",
-      "the hard rock dissolves in the rain": "硬岩被雨溶解",
-      "fish push it over": "鱼把它推倒"
-     },
-     "why": {
-      "en": "Undercutting removes the soft rock below. The hard rock is left hanging with no support, so it falls.",
-      "zh": "掏空作用去掉了下面的软岩。硬岩悬空没有支撑，就会掉下来。"
-     },
-     "wrong": {
-      "the hard rock dissolves in the rain": {
-       "en": "Hard rock is resistant. It falls because it is undercut.",
-       "zh": "硬岩耐侵蚀。它掉下来是因为被掏空。"
-      },
-      "fish push it over": {
-       "en": "Fish do not move rocks!",
-       "zh": "鱼不会推石头！"
-      }
-     }
-    },
-    {
-     "q": "Where is the river channel widest and deepest?",
-     "qzh": "河道在哪里最宽最深？",
-     "options": [
-      "at the source",
-      "lower course",
-      "upper course"
-     ],
-     "answer": 1,
-     "ozh": {
-      "lower course": "下游",
-      "upper course": "上游",
-      "at the source": "源头"
-     },
-     "why": {
-      "en": "Tributaries keep adding water as the river flows down, so near the mouth (lower course) the channel is widest and deepest.",
-      "zh": "河流往下流时支流不断加入水，所以靠近河口（下游）的河道最宽最深。"
-     },
-     "wrong": {
-      "upper course": {
-       "en": "The upper course is narrow and shallow, with big rocks.",
-       "zh": "上游窄而浅，有大石头。"
-      },
-      "at the source": {
-       "en": "At the source the river is only a tiny stream.",
-       "zh": "在源头，河流只是一条小溪。"
-      }
-     }
-    },
-    {
-     "q": "Why does a river deposit its load?",
-     "qzh": "河流为什么会沉积负载？",
-     "options": [
-      "the water gets colder",
-      "it speeds up after rain",
-      "it slows down and loses energy"
-     ],
-     "answer": 2,
-     "ozh": {
-      "it slows down and loses energy": "它变慢、失去能量",
-      "it speeds up after rain": "下雨后它变快",
-      "the water gets colder": "水变冷了"
-     },
-     "why": {
-      "en": "A slower river has less energy, so it cannot carry as much and drops the heaviest load first.",
-      "zh": "河流变慢就失去能量，带不动那么多，先放下最重的负载。"
-     },
-     "wrong": {
-      "it speeds up after rain": {
-       "en": "Faster water has MORE energy, so it carries more and erodes more.",
-       "zh": "水更快就有更多能量，搬运更多、侵蚀更多。"
-      },
-      "the water gets colder": {
-       "en": "Temperature is not the reason. Speed and energy are.",
-       "zh": "原因不是温度，是速度和能量。"
-      }
-     }
-    },
-    {
-     "q": "Which erosion process works best on limestone and chalk?",
-     "qzh": "哪种侵蚀过程对石灰岩和白垩最有效？",
-     "options": [
-      "solution",
-      "deposition",
-      "traction"
-     ],
-     "answer": 0,
-     "ozh": {
-      "solution": "溶蚀",
-      "traction": "推移",
-      "deposition": "沉积"
-     },
-     "why": {
-      "en": "Limestone and chalk slowly dissolve in slightly acidic river water: solution.",
-      "zh": "石灰岩和白垩在略带酸性的河水里慢慢溶解：溶蚀。"
-     },
-     "wrong": {
-      "traction": {
-       "en": "Traction is rolling boulders, a type of transport.",
-       "zh": "推移是滚动大石头，是一种搬运。"
-      },
-      "deposition": {
-       "en": "Deposition is dropping load, not eroding.",
-       "zh": "沉积是放下负载，不是侵蚀。"
-      }
-     }
-    },
-    {
-     "q": "Where would you find a river cliff?",
-     "qzh": "在哪里能找到河岸崖？",
-     "options": [
-      "on the outside of a meander",
-      "at the source",
-      "on the inside of a meander"
-     ],
-     "answer": 0,
-     "ozh": {
-      "on the outside of a meander": "曲流外侧",
-      "on the inside of a meander": "曲流内侧",
-      "at the source": "源头"
-     },
-     "why": {
-      "en": "The fast water on the outside of the bend erodes the bank into a steep cliff.",
-      "zh": "弯道外侧的快速水流把河岸侵蚀成陡崖。"
-     },
-     "wrong": {
-      "on the inside of a meander": {
-       "en": "The inside has a gentle slip-off slope.",
-       "zh": "内侧是平缓的滑走坡。"
-      },
-      "at the source": {
-       "en": "Meanders are not found at the source.",
-       "zh": "源头没有曲流。"
-      }
-     }
-    },
-    {
-     "q": "Large boulders rolled along the river bed are moved by...",
-     "qzh": "沿河床滚动的大石头靠……移动",
-     "options": [
-      "traction",
-      "solution",
-      "suspension"
-     ],
-     "answer": 0,
-     "ozh": {
-      "traction": "推移",
-      "suspension": "悬移",
-      "solution": "溶移"
-     },
-     "why": {
-      "en": "Traction is the rolling of the biggest, heaviest load along the bed.",
-      "zh": "推移是最大最重的负载沿河床滚动。"
-     },
-     "wrong": {
-      "suspension": {
-       "en": "Suspension is for tiny particles floating in the water.",
-       "zh": "悬移是细小颗粒浮在水里。"
-      },
-      "solution": {
-       "en": "Solution is for dissolved minerals.",
-       "zh": "溶移是溶解的矿物质。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "class-20270214",
-   "type": "hwquiz",
-   "classQuiz": true,
-   "timed": false,
-   "icon": "🎯",
-   "title": {
-    "en": "Class quiz: form equations and unknowns on both sides, atoms, metals and non-metals and geography",
-    "zh": "课堂小测：列方程与两边都有未知数、原子、金属和非金属和地理"
-   },
-   "subtitle": {
-    "en": "25 questions",
-    "zh": "25 道题"
-   },
-   "intro": {
-    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
-    "zh": "先自己答完每一题。做错的题最后会再出现。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on form equations and unknowns on both sides, atoms, metals and non-metals and geography.",
-    "zh": "我现在能回答关于列方程与两边都有未知数、原子、金属和非金属和地理的问题。"
-   },
-   "questions": [
-    {
-     "q": "An atom has 8 protons. Which element is it?",
-     "qzh": "一个原子有 8 个质子。它是什么元素？",
-     "options": [
-      "oxygen",
-      "carbon",
-      "it depends on the neutrons"
-     ],
-     "answer": 0,
-     "ozh": {
-      "oxygen": "氧",
-      "carbon": "碳",
-      "it depends on the neutrons": "取决于中子"
-     },
-     "why": {
-      "en": "Atomic number 8 = oxygen. The number of protons decides the element.",
-      "zh": "原子序数 8 = 氧。质子数决定元素。"
-     },
-     "wrong": {
-      "carbon": {
-       "en": "Carbon has 6 protons.",
-       "zh": "碳有 6 个质子。"
-      },
-      "it depends on the neutrons": {
-       "en": "Neutrons change the mass, not which element it is.",
-       "zh": "中子改变质量，不改变是哪种元素。"
-      }
-     }
-    },
-    {
-     "q": "A neutron has...",
-     "qzh": "中子……",
-     "options": [
-      "no charge",
-      "a positive charge",
-      "a negative charge"
-     ],
-     "answer": 0,
-     "ozh": {
-      "no charge": "不带电",
-      "a positive charge": "带正电",
-      "a negative charge": "带负电"
-     },
-     "why": {
-      "en": "Neutrons are neutral: no charge.",
-      "zh": "中子是中性的：不带电。"
-     },
-     "wrong": {
-      "a positive charge": {
-       "en": "That is the proton.",
-       "zh": "那是质子。"
-      },
-      "a negative charge": {
-       "en": "That is the electron.",
-       "zh": "那是电子。"
-      }
-     }
-    },
-    {
-     "q": "Sulfur shatters when hit with a hammer. This property is called...",
-     "qzh": "硫被锤子敲时会碎。这个性质叫……",
-     "options": [
-      "brittle",
-      "malleable",
-      "ductile"
-     ],
-     "answer": 0,
-     "ozh": {
-      "brittle": "脆",
-      "malleable": "可锻",
-      "ductile": "可拉丝"
-     },
-     "why": {
-      "en": "Brittle means it breaks or shatters easily. Most solid non-metals are brittle.",
-      "zh": "脆是指容易破碎。大多数固体非金属都很脆。"
-     },
-     "wrong": {
-      "malleable": {
-       "en": "Malleable is the opposite: it changes shape WITHOUT breaking, like metals.",
-       "zh": "可锻正好相反：改变形状而不破碎，像金属。"
-      },
-      "ductile": {
-       "en": "Ductile means it can be pulled into wires.",
-       "zh": "可拉丝是指能拉成丝。"
-      }
-     }
-    },
-    {
-     "q": "Copper is used for electrical wires because it is...",
-     "qzh": "铜用来做电线是因为它……",
-     "options": [
-      "a good electrical conductor and ductile",
-      "brittle",
-      "a good thermal insulator"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a good electrical conductor and ductile": "导电性好且可拉丝",
-      "brittle": "脆",
-      "a good thermal insulator": "隔热性好"
-     },
-     "why": {
-      "en": "Wires need electricity to flow (conductor) and the metal must be pulled into thin strands (ductile).",
-      "zh": "电线需要电能流过（导体），金属要能拉成细丝（可拉丝）。"
-     },
-     "wrong": {
-      "brittle": {
-       "en": "Brittle things snap. A wire must bend without breaking.",
-       "zh": "脆的东西会断。电线要能弯而不断。"
-      },
-      "a good thermal insulator": {
-       "en": "Metals are good CONDUCTORS of heat, not insulators.",
-       "zh": "金属是热的良导体，不是绝缘体。"
-      }
-     }
-    },
-    {
-     "q": "Mass number 27, atomic number 13. How many neutrons?",
-     "qzh": "质量数 27，原子序数 13。有几个中子？",
-     "options": [
-      "14",
-      "13",
-      "40"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Neutrons = 27 − 13 = 14.",
-      "zh": "中子数 = 27 − 13 = 14。"
-     },
-     "wrong": {
-      "13": {
-       "en": "13 is the protons.",
-       "zh": "13 是质子数。"
-      },
-      "40": {
-       "en": "You added 27 + 13. Subtract instead.",
-       "zh": "你算的是 27 + 13。应该减。"
-      }
-     }
-    },
-    {
-     "q": "An atom has 11 protons. How many electrons does it have?",
-     "qzh": "一个原子有 11 个质子，它有几个电子？",
-     "options": [
-      "11",
-      "12",
-      "22"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A neutral atom has equal protons and electrons: 11.",
-      "zh": "中性原子的质子数等于电子数：11。"
-     },
-     "wrong": {
-      "12": {
-       "en": "12 is sodium's neutrons, not electrons.",
-       "zh": "12 是钠的中子数，不是电子数。"
-      },
-      "22": {
-       "en": "You doubled it. Electrons EQUAL protons.",
-       "zh": "你翻了一倍。电子数等于质子数。"
-      }
-     }
-    },
-    {
-     "q": "Which is monatomic?",
-     "qzh": "哪个是单原子的？",
-     "options": [
-      "argon (Ar)",
-      "oxygen (O₂)",
-      "water (H₂O)"
-     ],
-     "answer": 0,
-     "ozh": {
-      "argon (Ar)": "氩 (Ar)",
-      "oxygen (O₂)": "氧气 (O₂)",
-      "water (H₂O)": "水 (H₂O)"
-     },
-     "why": {
-      "en": "Argon exists as single atoms, not joined to anything: monatomic.",
-      "zh": "氩以单个原子存在，不与任何东西相连：单原子。"
-     },
-     "wrong": {
-      "oxygen (O₂)": {
-       "en": "O₂ is two oxygen atoms joined: a molecule.",
-       "zh": "O₂ 是两个氧原子相连：一个分子。"
-      },
-      "water (H₂O)": {
-       "en": "Water is a compound molecule of 3 atoms.",
-       "zh": "水是由 3 个原子组成的化合物分子。"
-      }
-     }
-    },
-    {
-     "q": "Which particle has a negative charge?",
-     "qzh": "哪种粒子带负电？",
-     "options": [
-      "electron",
-      "proton",
-      "neutron"
-     ],
-     "answer": 0,
-     "ozh": {
-      "electron": "电子",
-      "proton": "质子",
-      "neutron": "中子"
-     },
-     "why": {
-      "en": "Electrons are negative and move around the nucleus.",
-      "zh": "电子带负电，在原子核外运动。"
-     },
-     "wrong": {
-      "proton": {
-       "en": "Protons are POSITIVE.",
-       "zh": "质子带正电。"
-      },
-      "neutron": {
-       "en": "Neutrons are NEUTRAL: no charge.",
-       "zh": "中子是中性的：不带电。"
-      }
-     }
-    },
-    {
-     "q": "A saucepan is made of metal because metal is a good...",
-     "qzh": "锅用金属做是因为金属是良好的……",
-     "options": [
-      "thermal conductor",
-      "electrical insulator",
-      "brittle material"
-     ],
-     "answer": 0,
-     "ozh": {
-      "thermal conductor": "热导体",
-      "electrical insulator": "电绝缘体",
-      "brittle material": "脆的材料"
-     },
-     "why": {
-      "en": "Heat must pass from the flame through the pan into the food: a thermal conductor.",
-      "zh": "热要从火通过锅传到食物：热导体。"
-     },
-     "wrong": {
-      "electrical insulator": {
-       "en": "Metals conduct electricity; and cooking needs HEAT to pass, not electricity.",
-       "zh": "金属导电；而且做饭需要的是导热，不是电。"
-      },
-      "brittle material": {
-       "en": "A brittle pan would crack. Metals are malleable and strong.",
-       "zh": "脆的锅会裂。金属可锻且坚固。"
-      }
-     }
-    },
-    {
-     "q": "Malleable means...",
-     "qzh": "可锻的意思是……",
-     "options": [
-      "can be hammered into shape without breaking",
-      "can be pulled into wires",
-      "breaks easily"
-     ],
-     "answer": 0,
-     "ozh": {
-      "can be hammered into shape without breaking": "能锤打成形而不破碎",
-      "can be pulled into wires": "能拉成丝",
-      "breaks easily": "容易破碎"
-     },
-     "why": {
-      "en": "Malleable: hammered into shape without breaking, like aluminium foil.",
-      "zh": "可锻：锤打成形而不破碎，比如铝箔。"
-     },
-     "wrong": {
-      "can be pulled into wires": {
-       "en": "That is ductile.",
-       "zh": "那是可拉丝。"
-      },
-      "breaks easily": {
-       "en": "That is brittle, the opposite.",
-       "zh": "那是脆，正好相反。"
-      }
-     }
-    },
-    {
-     "q": "Which non-metal conducts electricity?",
-     "qzh": "哪种非金属能导电？",
-     "options": [
-      "graphite (carbon)",
-      "sulfur",
-      "oxygen"
-     ],
-     "answer": 0,
-     "ozh": {
-      "graphite (carbon)": "石墨（碳）",
-      "sulfur": "硫",
-      "oxygen": "氧"
-     },
-     "why": {
-      "en": "Graphite is the special non-metal that conducts. It is used in pencils and electrodes.",
-      "zh": "石墨是能导电的特殊非金属，用于铅笔和电极。"
-     },
-     "wrong": {
-      "sulfur": {
-       "en": "Sulfur is an insulator.",
-       "zh": "硫是绝缘体。"
-      },
-      "oxygen": {
-       "en": "Oxygen gas is an insulator.",
-       "zh": "氧气是绝缘体。"
-      }
-     }
-    },
-    {
-     "q": "Where are protons and neutrons found?",
-     "qzh": "质子和中子在哪里？",
-     "options": [
-      "in the nucleus",
-      "in the electron shells",
-      "outside the atom"
-     ],
-     "answer": 0,
-     "ozh": {
-      "in the nucleus": "在原子核里",
-      "in the electron shells": "在电子层里",
-      "outside the atom": "在原子外面"
-     },
-     "why": {
-      "en": "Protons and neutrons are packed together in the nucleus at the centre.",
-      "zh": "质子和中子紧密地聚在中心的原子核里。"
-     },
-     "wrong": {
-      "in the electron shells": {
-       "en": "Only electrons are in the shells.",
-       "zh": "只有电子在电子层里。"
-      },
-      "outside the atom": {
-       "en": "They are part of the atom, right in the middle.",
-       "zh": "它们是原子的一部分，就在正中间。"
-      }
-     }
-    },
-    {
-     "q": "What is a TNC?",
-     "qzh": "什么是跨国公司（TNC）？",
-     "options": [
-      "a company that operates in more than one country",
-      "a company that only sells in one town",
-      "a government department"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a company that operates in more than one country": "在多个国家经营的公司",
-      "a company that only sells in one town": "只在一个镇卖东西的公司",
-      "a government department": "政府部门"
-     },
-     "why": {
-      "en": "Transnational means across nations: a TNC works in many countries.",
-      "zh": "跨国就是跨越国家：跨国公司在很多国家经营。"
-     },
-     "wrong": {
-      "a company that only sells in one town": {
-       "en": "That is a local business.",
-       "zh": "那是本地企业。"
-      },
-      "a government department": {
-       "en": "TNCs are private companies, not governments.",
-       "zh": "跨国公司是私人公司，不是政府。"
-      }
-     }
-    },
-    {
-     "q": "Which sentence starter introduces the OTHER side of the argument?",
-     "qzh": "哪个句子开头引出论点的另一方面？",
-     "options": [
-      "For example, ...",
-      "One benefit is ...",
-      "However, ..."
-     ],
-     "answer": 2,
-     "why": {
-      "en": "'However' signals a contrast: now you are looking at the other side.",
-      "zh": "“然而”表示转折：现在你在看另一方面。"
-     },
-     "wrong": {
-      "For example, ...": {
-       "en": "'For example' adds evidence to the SAME point.",
-       "zh": "“例如”给同一个观点加证据。"
-      },
-      "One benefit is ...": {
-       "en": "That starts a positive point, not the other side.",
-       "zh": "那是开始一个积极观点，不是另一方面。"
-      }
-     }
-    },
-    {
-     "q": "In which country is Toyota's headquarters?",
-     "qzh": "丰田的总部在哪个国家？",
-     "options": [
-      "Germany",
-      "USA",
-      "Japan"
-     ],
-     "answer": 2,
-     "ozh": {
-      "Japan": "日本",
-      "USA": "美国",
-      "Germany": "德国"
-     },
-     "why": {
-      "en": "Toyota is a Japanese car company, with factories in many other countries.",
-      "zh": "丰田是日本汽车公司，在很多其他国家有工厂。"
-     },
-     "wrong": {
-      "USA": {
-       "en": "Nike, Apple and Coca-Cola are based in the USA, not Toyota.",
-       "zh": "耐克、苹果和可口可乐总部在美国，丰田不是。"
-      },
-      "Germany": {
-       "en": "Adidas is German. Toyota is Japanese.",
-       "zh": "阿迪达斯是德国的，丰田是日本的。"
-      }
-     }
-    },
-    {
-     "q": "Which of these is SOFT engineering?",
-     "qzh": "哪个是软工程？",
-     "options": [
-      "building a dam",
-      "planting trees in the drainage basin",
-      "building a concrete flood wall"
-     ],
-     "answer": 1,
-     "ozh": {
-      "planting trees in the drainage basin": "在流域里植树",
-      "building a dam": "建大坝",
-      "building a concrete flood wall": "建水泥防洪墙"
-     },
-     "why": {
-      "en": "Planting trees works with nature: the trees take in rainwater and slow it down before it reaches the river.",
-      "zh": "植树是顺应自然：树木吸收雨水，让雨水慢一点流进河里。"
-     },
-     "wrong": {
-      "building a dam": {
-       "en": "A dam is a big built structure: hard engineering.",
-       "zh": "大坝是大型建筑：硬工程。"
-      },
-      "building a concrete flood wall": {
-       "en": "A concrete wall is hard engineering.",
-       "zh": "水泥防洪墙是硬工程。"
-      }
-     }
-    },
-    {
-     "q": "A town builds higher concrete embankments along its river. This is...",
-     "qzh": "一个镇沿河建了更高的水泥堤岸。这是……",
-     "options": [
-      "hard engineering",
-      "soft engineering",
-      "deposition"
-     ],
-     "answer": 0,
-     "ozh": {
-      "hard engineering": "硬工程",
-      "soft engineering": "软工程",
-      "deposition": "沉积"
-     },
-     "why": {
-      "en": "Embankments are big built structures, so they are hard engineering.",
-      "zh": "堤岸是大型建筑，所以是硬工程。"
-     },
-     "wrong": {
-      "soft engineering": {
-       "en": "Soft engineering works with nature, like planting trees.",
-       "zh": "软工程是顺应自然，比如植树。"
-      },
-      "deposition": {
-       "en": "Deposition is a river process, not a defence.",
-       "zh": "沉积是河流过程，不是防洪措施。"
-      }
-     }
-    },
-    {
-     "q": "I think of a number, multiply it by 4 and add 7. The answer is 31. What is my number?",
-     "qzh": "我想一个数，乘以 4 再加 7，得 31。这个数是多少？",
-     "options": [
-      "6",
-      "9.5",
-      "24",
-      "0.75"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Equation: 4x + 7 = 31. 4x = 24. x = 24 ÷ 4 = 6.",
-      "zh": "方程：4x + 7 = 31。4x = 24。x = 24 ÷ 4 = 6。"
-     },
-     "wrong": {
-      "9.5": {
-       "en": "Undo + 7 by subtracting.",
-       "zh": "用减法消掉 + 7。"
-      },
-      "24": {
-       "en": "Then divide by 4.",
-       "zh": "然后除以 4。"
-      },
-      "0.75": {
-       "en": "Undo in REVERSE order: subtract first, then divide.",
-       "zh": "倒过来做：先减，再除。"
-      }
-     }
-    },
-    {
-     "q": "A rectangle has sides (x + 1) cm and (x + 4) cm. Its perimeter is 26 cm. Find x.",
-     "qzh": "长方形的边长是 (x + 1) cm 和 (x + 4) cm，周长 26 cm。求 x。",
-     "options": [
-      "x = 4",
-      "x = 10.5",
-      "x = 6.5",
-      "x = 8"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Perimeter: 2(x + 1) + 2(x + 4) = 4x + 10 = 26. 4x = 16. x = 4.",
-      "zh": "周长：2(x + 1) + 2(x + 4) = 4x + 10 = 26。4x = 16。x = 4。"
-     },
-     "wrong": {
-      "x = 10.5": {
-       "en": "The perimeter has FOUR sides: 2 of each.",
-       "zh": "周长有四条边：每种两条。"
-      },
-      "x = 6.5": {
-       "en": "Take away the numbers first: 2 × 1 + 2 × 4 = 10.",
-       "zh": "先减去数字：2 × 1 + 2 × 4 = 10。"
-      },
-      "x = 8": {
-       "en": "There are four x's, not two.",
-       "zh": "有四个 x，不是两个。"
-      }
-     }
-    },
-    {
-     "q": "A rectangle has sides (x + 3) cm and (x + 5) cm. Its perimeter is 40 cm. Find x.",
-     "qzh": "长方形的边长是 (x + 3) cm 和 (x + 5) cm，周长 40 cm。求 x。",
-     "options": [
-      "x = 16",
-      "x = 10",
-      "x = 12",
-      "x = 6"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Perimeter: 2(x + 3) + 2(x + 5) = 4x + 16 = 40. 4x = 24. x = 6.",
-      "zh": "周长：2(x + 3) + 2(x + 5) = 4x + 16 = 40。4x = 24。x = 6。"
-     },
-     "wrong": {
-      "x = 16": {
-       "en": "The perimeter has FOUR sides: 2 of each.",
-       "zh": "周长有四条边：每种两条。"
-      },
-      "x = 10": {
-       "en": "Take away the numbers first: 2 × 3 + 2 × 5 = 16.",
-       "zh": "先减去数字：2 × 3 + 2 × 5 = 16。"
-      },
-      "x = 12": {
-       "en": "There are four x's, not two.",
-       "zh": "有四个 x，不是两个。"
-      }
-     }
-    },
-    {
-     "q": "Solve 6x + 1 = 2x + 21",
-     "qzh": "解方程 6x + 1 = 2x + 21",
-     "options": [
-      "x = 2.5",
-      "x = 5.5",
-      "x = 20",
-      "x = 5"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Subtract 2x: 4x + 1 = 21. Subtract 1: 4x = 20. Divide: x = 5.",
-      "zh": "减 2x：4x + 1 = 21。减 1：4x = 20。除：x = 5。"
-     },
-     "wrong": {
-      "x = 2.5": {
-       "en": "Subtract 2x from both sides: 6x − 2x = 4x, not 8x.",
-       "zh": "两边减 2x：6x − 2x = 4x，不是 8x。"
-      },
-      "x = 5.5": {
-       "en": "Subtract 1 from both sides, do not add.",
-       "zh": "两边减 1，不是加。"
-      },
-      "x = 20": {
-       "en": "Then divide by 4.",
-       "zh": "然后除以 4。"
-      }
-     }
-    },
-    {
-     "q": "A rectangle has sides (x + 2) cm and (x + 6) cm. Its perimeter is 36 cm. Find x.",
-     "qzh": "长方形的边长是 (x + 2) cm 和 (x + 6) cm，周长 36 cm。求 x。",
-     "options": [
-      "x = 14",
-      "x = 9",
-      "x = 5",
-      "x = 10"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Perimeter: 2(x + 2) + 2(x + 6) = 4x + 16 = 36. 4x = 20. x = 5.",
-      "zh": "周长：2(x + 2) + 2(x + 6) = 4x + 16 = 36。4x = 20。x = 5。"
-     },
-     "wrong": {
-      "x = 14": {
-       "en": "The perimeter has FOUR sides: 2 of each.",
-       "zh": "周长有四条边：每种两条。"
-      },
-      "x = 9": {
-       "en": "Take away the numbers first: 2 × 2 + 2 × 6 = 16.",
-       "zh": "先减去数字：2 × 2 + 2 × 6 = 16。"
-      },
-      "x = 10": {
-       "en": "There are four x's, not two.",
-       "zh": "有四个 x，不是两个。"
-      }
-     }
-    },
-    {
-     "q": "Solve 5x + 2 = 2x + 14",
-     "qzh": "解方程 5x + 2 = 2x + 14",
-     "options": [
-      "x = 12/7",
-      "x = 4",
-      "x = 16/3",
-      "x = 12"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Subtract 2x: 3x + 2 = 14. Subtract 2: 3x = 12. Divide: x = 4.",
-      "zh": "减 2x：3x + 2 = 14。减 2：3x = 12。除：x = 4。"
-     },
-     "wrong": {
-      "x = 12/7": {
-       "en": "Subtract 2x from both sides: 5x − 2x = 3x, not 7x.",
-       "zh": "两边减 2x：5x − 2x = 3x，不是 7x。"
-      },
-      "x = 16/3": {
-       "en": "Subtract 2 from both sides, do not add.",
-       "zh": "两边减 2，不是加。"
-      },
-      "x = 12": {
-       "en": "Then divide by 3.",
-       "zh": "然后除以 3。"
-      }
-     }
-    },
-    {
-     "q": "Solve 7x + 3 = 4x + 18",
-     "qzh": "解方程 7x + 3 = 4x + 18",
-     "options": [
-      "x = 15/11",
-      "x = 7",
-      "x = 5",
-      "x = 15"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Subtract 4x: 3x + 3 = 18. Subtract 3: 3x = 15. Divide: x = 5.",
-      "zh": "减 4x：3x + 3 = 18。减 3：3x = 15。除：x = 5。"
-     },
-     "wrong": {
-      "x = 15/11": {
-       "en": "Subtract 4x from both sides: 7x − 4x = 3x, not 11x.",
-       "zh": "两边减 4x：7x − 4x = 3x，不是 11x。"
-      },
-      "x = 7": {
-       "en": "Subtract 3 from both sides, do not add.",
-       "zh": "两边减 3，不是加。"
-      },
-      "x = 15": {
-       "en": "Then divide by 3.",
-       "zh": "然后除以 3。"
-      }
-     }
-    },
-    {
-     "q": "Solve 5x + 8 = 3x + 2",
-     "qzh": "解方程 5x + 8 = 3x + 2",
-     "options": [
-      "x = −0.75",
-      "x = 5",
-      "x = −3",
-      "x = −6"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Subtract 3x: 2x + 8 = 2. Subtract 8: 2x = -6. Divide: x = −3.",
-      "zh": "减 3x：2x + 8 = 2。减 8：2x = -6。除：x = −3。"
-     },
-     "wrong": {
-      "x = −0.75": {
-       "en": "Subtract 3x from both sides: 5x − 3x = 2x, not 8x.",
-       "zh": "两边减 3x：5x − 3x = 2x，不是 8x。"
-      },
-      "x = 5": {
-       "en": "Subtract 8 from both sides, do not add.",
-       "zh": "两边减 8，不是加。"
-      },
-      "x = −6": {
-       "en": "Then divide by 2.",
-       "zh": "然后除以 2。"
       }
      }
     }

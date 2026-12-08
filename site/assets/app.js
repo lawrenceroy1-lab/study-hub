@@ -315,7 +315,8 @@
     if (st.reviewPapers && st.reviewPapers.length) { items.push(['g', 'School Review', '学校复习卷']); st.reviewPapers.forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '📋', x.en, x.zh]); }); }
     items.push(['g', 'Learn', '学习'], ['words', '#/words', '🔤', 'Words of the Week', '本周单词'], ['subjects', '#/subject', '🗂️', 'Subjects', '科目']);
     (st.important || []).forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '⭐', x.en, x.zh]); });
-    if (st.mainBook) items.push(['book', '#/book', '📖', 'Main Book', '主课本']);
+    if (st.mainBook && splitBooks()) splitBooks().forEach(function (sb) { items.push(['book-' + sb.id, '#/book/' + sb.id, sb.icon || '📖', sb.book.en, sb.book.zh]); });
+    else if (st.mainBook) items.push(['book', '#/book', '📖', 'Main Book', '主课本']);
     if (st.schoolHomework) items.push(['school', '#/school', '🏫', 'School homework', '学校作业']);
     if (st.library) items.push(['library', '#/library', '📚', 'Library', '资料库']);
     items.push(['g', 'Extra', '更多']);
@@ -724,7 +725,7 @@
      Every answer goes to the score sheet (week "understand"); a No shows on Roy's next class day page. */
   function understandBox(code, slides) {
     var store = key('und_' + code), saved = lsGet(store, {});
-    var pages = slides.map(function (p, k) { return { p: p, k: k }; }).filter(function (x) { return !x.p.check && !x.p.draw; });
+    var pages = slides.map(function (p, k) { return { p: p, k: k }; }).filter(function (x) { return !x.p.check && !x.p.draw && !x.p.isCheck; });
     return h('div', null,
       h('div', { class: 'box teach' }, E('Be honest! For each page, tap ✅ Yes if you understood it, or ❓ No if it is still hard. Roy will go over every No with you in your next class.',
         '要诚实哦！每一页，听懂了就点 ✅ 是，还觉得难就点 ❓ 不是。下次上课 Roy 老师会和你一起再讲每一个“不是”。')),
@@ -879,8 +880,44 @@
       return h('span', null, (a.icon || ICONS[a.type] || '⭐') + ' ' + (/^\d+\./.test(en) ? '' : (n + 1) + '. '), bi(title));
     };
     var book = (d.book || []).map(function (c) { var a = link('#/book/' + c, '📖 ' + c); a.onclick = function () { S.returnTo = { hash: location.hash, label: dayName(d) + ': ' + dayLabel(d.date) }; }; return a; });
+    var lastTry = null;
+    function quizBtns(a) {
+      var tries = hwTries(w.week, a), last = tries[tries.length - 1];
+      var draft = lsGet(hwKeys(w.week, a.id).draft, null), href = '#/w/' + w.week + '/' + a.id, btns = [];
+      var nm = tx(a.title).split(' · ')[0];
+      if (draft) btns.push(link(href, '▶️ ' + L('Continue', '继续') + ': ' + nm, 'go'));
+      else if (!last) btns.push(link(href, '▶️ ' + L('Start', '开始') + ': ' + nm, 'go'));
+      else btns.push(link(tryHref(w.week, a.id, tries.length), '✅ ' + nm + ' · ' + last.right + ' / ' + last.total + ' · ' + L('see every answer', '看每道题'), 'done'),
+        link(href, '🔁 ' + L('Try again', '再做一次')));
+      if (last) lastTry = tryHref(w.week, a.id, tries.length);
+      return btns;
+    }
+    /* Separate subjects (bookSplit): one step per subject = its own book pages, then its own quiz. Nothing is mixed. */
+    var bsplit = splitBooks() && quizzes.some(function (a) { return a.subject; }) ? splitBooks() : null;
+    function subjectSteps(cls) {
+      var used = {};
+      bsplit.forEach(function (sb) {
+        var codes = (d.book || []).filter(function (c) { return bookFor(c) === sb; }), qs = quizzes.filter(function (a) { return a.subject === sb.id; });
+        if (!codes.length && !qs.length) return;
+        qs.forEach(function (a) { used[a.id] = 1; });
+        var n = qs.reduce(function (t, a) { return t + (a.questions || []).length; }, 0);
+        var bl = codes.map(function (c) { var a = link('#/book/' + c, (sb.icon || '📖') + ' ' + tx(sb.book) + ' ' + c); a.onclick = function () { S.returnTo = { hash: location.hash, label: dayName(d) + ': ' + dayLabel(d.date) }; }; return a; });
+        steps.push(h('li', null, h('div', { class: 'step-t' }, (sb.icon || '') + ' ', E(sb.title.en + ': ' + (codes.length ? 'read the ' + sb.book.en + ' pages (each chapter ends with a check quiz and "Did you understand?")' + (qs.length ? ', then ' : '') : '') + (qs.length ? 'the ' + sb.title.en + ' quiz: ' + n + ' questions.' + (cls ? ' The ones you get wrong come back at the end.' : ' Try it as many times as you like.') : ''),
+            sb.title.zh + '：' + (codes.length ? '读' + sb.book.zh + '页面（每章最后有检查小测和“你听懂了吗？”）' + (qs.length ? '，然后' : '') : '') + (qs.length ? '做' + sb.title.zh + '小测：' + n + ' 道题。' + (cls ? '做错的题最后会再出现。' : '可以做很多次。') : ''))),
+          h('div', { class: 'step-links' }, bl.concat.apply(bl, qs.map(quizBtns)))));
+      });
+      var rest = quizzes.filter(function (a) { return !used[a.id]; });
+      rest.forEach(function (a) { steps.push(h('li', null, h('div', { class: 'step-t' }, bi(a.title)), h('div', { class: 'step-links' }, quizBtns(a)))); });
+      if (practice.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Extra practice (optional)', '额外练习（自选）')),
+        h('div', { class: 'step-links' }, practice.map(function (a, n) { return link('#/w/' + w.week + '/' + a.id, numbered(a, n)); }))));
+      reviewStep();
+    }
+    function reviewStep() {
+      if (quizzes.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Review: look at every answer and the right answers', '讲评：看每道题和正确答案')),
+        h('div', { class: 'step-links' }, lastTry ? link(lastTry, '📋 ' + L('Open my Homework Review', '打开我的作业讲评'), 'go')
+          : h('span', { class: 'muted small' }, L('Opens after you finish the quiz.', '做完小测后打开。')))));
+    }
     function quizSteps(cls) {
-      var lastTry = null;
       quizzes.forEach(function (a) {
         var tries = hwTries(w.week, a), last = tries[tries.length - 1], n = (a.questions || []).length;
         var draft = lsGet(hwKeys(w.week, a.id).draft, null), href = '#/w/' + w.week + '/' + a.id, btns = [];
@@ -892,16 +929,18 @@
         steps.push(h('li', null, h('div', { class: 'step-t' }, (cls ? E('Class quiz: ' + n + ' questions. The ones you get wrong come back at the end.', '课堂小测：' + n + ' 道题。做错的题最后会再出现。') : E('Homework quiz: ' + n + ' questions. Try it as many times as you like.', '作业小测：' + n + ' 道题。可以做很多次。'))),
           h('div', { class: 'step-links' }, btns)));
       });
-      if (quizzes.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Review: look at every answer and the right answers', '讲评：看每道题和正确答案')),
-        h('div', { class: 'step-links' }, lastTry ? link(lastTry, '📋 ' + L('Open my Homework Review', '打开我的作业讲评'), 'go')
-          : h('span', { class: 'muted small' }, L('Opens after you finish the quiz.', '做完小测后打开。')))));
+      reviewStep();
     }
     var steps = [];
     if (d.school && d.school.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('School homework with Roy\'s help: learn how, then copy onto your school paper', '学校作业（Roy 老师的帮助）：先学怎么做，再抄到学校作业纸上')),
       h('div', { class: 'step-links' }, d.school.map(function (x) { return link('#/school/' + x.id, '🏫 ' + tx(x), 'go'); }))));
     if (wwA) steps.push(h('li', null, h('div', { class: 'step-t' }, (wwA.sheetDays ? E('Words day: write your words sheet, then type the words and sentences', '单词日：写单词练习纸，然后打字练单词和句子') : E('Every day: Words of the Week (sheet, typing, sentences)', '每天：本周单词（练习纸、打字、句子）'))),
       h('div', { class: 'step-links' }, link('#/w/' + w.week + '/' + wwA.id, '🔤 ' + L('My words', '我的单词'), 'go'))));
-    if (hw) {
+    if (bsplit) {
+      if (!hw) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Look back: last class and your homework mistakes, with Roy', '回顾：上节课和作业错题，和 Roy 一起')),
+        h('div', { class: 'step-links' }, link('#/review', '📋 ' + L('Open Homework Review', '打开作业讲评'), 'go'))));
+      subjectSteps(!hw);
+    } else if (hw) {
       if (book.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Read the Main Book', '读主课本')), h('div', { class: 'step-links' }, book)));
       if (practice.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Practise (optional)', '练习（自选）')),
         h('div', { class: 'step-links' }, practice.map(function (a, n) { return link('#/w/' + w.week + '/' + a.id, numbered(a, n)); }))));
@@ -1310,8 +1349,13 @@
       h('span', { class: 'ftext' }, h('span', { class: 'ftitle' }, L('Main Book', '主课本')), h('span', { class: 'fsub' }, L('Learn every key word, step by step', '一步一步学会每个关键词')))) : null;
     var schoolBtn = S.student.schoolHomework ? h('a', { class: 'feature school', href: '#/school' }, h('span', { class: 'fico' }, '🏫'),
       h('span', { class: 'ftext' }, h('span', { class: 'ftitle' }, L('School Homework', '学校作业')), h('span', { class: 'fsub' }, L('Learn it together, then copy onto paper', '一起学，再抄到作业纸上')))) : null;
+    /* Separate books per subject: one big book button per subject, no extra subject row. */
+    if (S.student.mainBook && splitBooks()) bookBtn = splitBooks().map(function (sb) {
+      return h('a', { class: 'feature book', href: '#/book/' + sb.id }, h('span', { class: 'fico' }, sb.icon || '📖'),
+        h('span', { class: 'ftext' }, h('span', { class: 'ftitle' }, tx(sb.book)), h('span', { class: 'fsub' }, L('Pages, then a check quiz', '先读页面，再做检查小测'))));
+    });
     /* Students with "subjects" in student.json get one big button per subject first. */
-    var subjects = S.student.subjects ? h('div', { class: 'subject-row' }, S.student.subjects.map(function (sb) {
+    var subjects = S.student.subjects && !splitBooks() ? h('div', { class: 'subject-row' }, S.student.subjects.map(function (sb) {
       return h('a', { class: 'feature subject', href: '#/subject/' + sb.id }, h('span', { class: 'fico' }, sb.icon || '📚'),
         h('span', { class: 'ftext' }, h('span', { class: 'ftitle' }, tx(sb.title)), sb.sub ? h('span', { class: 'fsub' }, tx(sb.sub)) : null));
     })) : null;
@@ -2967,7 +3011,7 @@
       } }, h('span', { class: 'shape' }, SHAPES[k % 4]), h('span', null, OT(q, q.options[k])));
     });
     return h('div', { class: 'quick' }, h('div', { class: 'quick-head' }, '⚡ ' + L('Quick question!', '快问快答！')),
-      h('div', { class: 'box q' }, bi(q.q, true)), h('div', { class: 'answers two' }, btns), fb);
+      h('div', { class: 'box q' }, typeof q.q === 'string' ? QT(q) : bi(q.q, true)), q.img ? picFig(q.img) : null, h('div', { class: 'answers two' }, btns), fb);
   }
   /* ✏️ Drawing pad for Apple Pencil, finger or mouse. Saved on this device. The book picture stays hidden until she has tried. */
   /* ---------- Saved drawings: kept on this device, shown in 🎨 My drawings, can be sent to Roy ---------- */
@@ -3217,26 +3261,55 @@
   /* =========== MAIN BOOK: one book, chapters by code, not dated =========== */
   var BOOK = null;
   function loadBook() { return BOOK ? Promise.resolve(BOOK) : getJSON(DATA + 'mainbook.json').then(function (b) { BOOK = b; return b; }); }
+  /* Separate books per subject (8 Dec 2026): student.json "bookSplit": true + "subjects" [{id, icon, title, book, parts}].
+     Maths stays in the Maths Book, science in the Science Book, and so on. */
+  function splitBooks() { return S.student.bookSplit && S.student.subjects && S.student.subjects.length ? S.student.subjects : null; }
+  function bookFor(code) { var bs = splitBooks(), p = codePart(code); return bs ? bs.filter(function (sb) { return subjParts(sb).indexOf(p) >= 0; })[0] || null : null; }
   function renderBook(code) {
     show(backLink(), h('p', { class: 'muted' }, '…'));
     loadBook().then(function (b) {
+      CODE_PART = CODE_PART || {}; b.chapters.forEach(function (c) { CODE_PART[c.code] = c.part; });
+      var bs = splitBooks(), sbk = bs && code ? bs.filter(function (x) { return x.id === code; })[0] : null;
+      if (sbk) {
+        setNav('book-' + sbk.id);
+        var ps = subjParts(sbk);
+        return show(backLink(), h('h1', null, (sbk.icon || '📖') + ' ' + tx(sbk.book)),
+          h('div', { class: 'box teach' }, E('Read one chapter at a time. Each chapter ends with a short check quiz and a "Did you understand?" page.', '一次读一章。每章最后有一个检查小测和“你听懂了吗？”页面。')),
+          b.parts.filter(function (pt) { return ps.indexOf(pt.id) >= 0; }).map(function (pt) {
+            return h('div', null, h('h2', { class: 'section-title' }, tx(pt.title)),
+              b.chapters.filter(function (c) { return c.part === pt.id; }).map(function (c) {
+                var soon = !c.slides || !c.slides.length;
+                return h(soon ? 'div' : 'a', { class: 'list-link' + (soon ? ' muted' : ''), href: soon ? null : '#/book/' + c.code },
+                  h('span', null, c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : c.slides.length + ' ' + L('pages', '页') + (c.check && c.check.length ? ' + ' + L('check quiz', '检查小测') : '') + ' →'));
+              }));
+          }));
+      }
+      if (!code && bs) {
+        return show(backLink(), h('h1', null, '📖 ' + L('My books', '我的课本')),
+          h('div', { class: 'card list' }, bs.map(function (sb) {
+            return h('a', { class: 'list-link', href: '#/book/' + sb.id }, h('span', null, (sb.icon || '📖') + ' ' + tx(sb.book)), h('span', { class: 'small' }, '→'));
+          })));
+      }
       if (code) {
         var ch = b.chapters.filter(function (c) { return c.code === code; })[0];
         if (!ch) return renderError();
         var area = h('div');
         var ret = S.returnTo, pv0 = prevPage();
         if (pv0 && /\/day\//.test(pv0) && (!ret || ret.hash !== pv0)) ret = { hash: pv0, label: L('that day', '那一天') };
-        show(ret ? h('a', { class: 'back', href: ret.hash }, '← ' + L('Back to', '回到') + ': ' + ret.label) : backLink('#/book'), h('h1', null, '📖 ' + ch.code + ' ' + tx(ch.title)),
+        show(ret ? h('a', { class: 'back', href: ret.hash }, '← ' + L('Back to', '回到') + ': ' + ret.label) : backLink(bookFor(ch.code) ? '#/book/' + bookFor(ch.code).id : '#/book'), h('h1', null, (bookFor(ch.code) ? (bookFor(ch.code).icon || '📖') + ' ' + tx(bookFor(ch.code).book) + ' · ' : '📖 ') + ch.code + ' ' + tx(ch.title)),
           h('div', { class: 'row' }, h('button', { class: 'btn ghost', onclick: function () { shareLink(location.href, 'Main Book ' + ch.code); } }, '🔗 ' + L('Share', '分享'))), area);
-        var ready = b.chapters.filter(function (c) { return c.slides && c.slides.length; }), at = ready.indexOf(ch);
+        var mine = bookFor(ch.code), home = mine ? '#/book/' + mine.id : '#/book';
+        if (mine) setNav('book-' + mine.id);
+        var ready = b.chapters.filter(function (c) { return c.slides && c.slides.length && (!mine || subjParts(mine).indexOf(c.part) >= 0); }), at = ready.indexOf(ch);
         var pv = ready[at - 1], nx = ready[at + 1];
-        return ACT.lesson({ slides: ch.slides.concat([{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }]), canNow: ch.canNow, code: ch.code }, { back: ret ? ret.hash : nx ? '#/book/' + nx.code : '#/book', week: 'book', en: 'Main Book ' + ch.code,
-          doneText: ret ? { en: 'Done! Back to ' + ret.label, zh: '完成！回到 ' + ret.label } : nx ? { en: 'Done! Next chapter: ' + nx.code, zh: '完成！下一章：' + nx.code } : { en: 'Done! Back to the Main Book', zh: '完成！回到主课本' },
+        var chk = (ch.check || []).map(function (q, k, all) { return { icon: '📝', isCheck: true, title: { en: 'Check quiz: question ' + (k + 1) + ' of ' + all.length, zh: '检查小测：第 ' + (k + 1) + ' 题，共 ' + all.length + ' 题' }, quick: q }; });
+        return ACT.lesson({ slides: ch.slides.concat(chk, [{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }]), canNow: ch.canNow, code: ch.code }, { back: ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code,
+          doneText: ret ? { en: 'Done! Back to ' + ret.label, zh: '完成！回到 ' + ret.label } : nx ? { en: 'Done! Next chapter: ' + nx.code, zh: '完成！下一章：' + nx.code } : mine ? { en: 'Done! Back to the ' + mine.book.en, zh: '完成！回到' + mine.book.zh } : { en: 'Done! Back to the Main Book', zh: '完成！回到主课本' },
           panelExtra: function () {
             return h('div', { class: 'pp-chapters' },
               pv ? h('a', { class: 'pp-ch', href: '#/book/' + pv.code }, '← ' + pv.code + ' ' + tx(pv.title)) : null,
               nx ? h('a', { class: 'pp-ch', href: '#/book/' + nx.code }, nx.code + ' ' + tx(nx.title) + ' →') : null,
-              h('a', { class: 'pp-ch', href: '#/book' }, '📖 ' + L('All chapters', '全部章节')));
+              h('a', { class: 'pp-ch', href: home }, '📖 ' + L('All chapters', '全部章节')));
           } }, area);
       }
       show(backLink(), h('h1', null, '📖 ' + L('Main Book', '主课本')),

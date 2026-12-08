@@ -1,12 +1,12 @@
 {
  "week": "2026-12-07",
  "title": {
-  "en": "Science revision and exam skills",
-  "zh": "科学复习与答题技巧"
+  "en": "Science, maths and geography: one book and one quiz for each subject",
+  "zh": "科学、数学和地理：每科一本书、一个小测"
  },
  "message": {
-  "en": "Start with the written or drawing task, then do the practice questions.",
-  "zh": "先完成书写或绘图任务，再做练习题。"
+  "en": "Class days: look back at homework, then for each subject read its own book pages (each chapter ends with a check quiz and Did you understand?) and do that subject's quiz. Homework days: one subject, its pages, then its quiz.",
+  "zh": "上课日：先回顾作业，然后每一科读自己课本的页面（每章最后有检查小测和“你听懂了吗？”），再做这一科的小测。作业日：一科，先读页面，再做小测。"
  },
  "days": [
   {
@@ -53,111 +53,74 @@
    "date": "2026-12-09",
    "kind": "workbook",
    "title": {
-    "en": "Formulae, naming and symmetry",
-    "zh": "化学式、命名与对称"
+    "en": "Maths: Line Symmetry; Rotational Symmetry; Reflect a Shape in a Horizontal or Vertical Line + Science review: Chemical Symbols and Formulae; Word Equations and Naming Compounds",
+    "zh": "数学：轴对称；旋转对称；沿水平线或竖直线反射图形 + 科学复习：化学符号和化学式；文字方程式和化合物命名"
    },
    "book": [
-    "A4",
-    "A5",
     "MS1",
     "MS2",
     "MS3",
-    "MS4",
-    "MS5",
-    "MS6"
+    "A4",
+    "A5"
    ],
    "activities": [
-    "science-1209-task",
-    "science-1209-practice",
-    "maths-b6-practice",
-    "class-20261209"
-   ],
-   "message": {
-    "en": "Review previous mistakes together, then do the written task and practice.",
-    "zh": "先一起讲评之前的错题，再完成书写任务和练习。"
-   }
+    "class-20261209-maths",
+    "class-20261209-science",
+    "maths-b6-practice"
+   ]
   },
   {
    "date": "2026-12-10",
    "kind": "homework",
    "title": {
-    "en": "Physical and chemical changes",
-    "zh": "物理变化与化学变化"
+    "en": "Maths: Line Symmetry; Rotational Symmetry; Reflect a Shape in a Horizontal or Vertical Line",
+    "zh": "数学：轴对称；旋转对称；沿水平线或竖直线反射图形"
    },
    "book": [
-    "A6"
+    "MS1",
+    "MS2",
+    "MS3"
    ],
    "activities": [
-    "science-1210-task",
-    "science-1210-practice"
-   ],
-   "message": {
-    "en": "Do the written task before the short quiz.",
-    "zh": "先完成书写任务，再做小测。"
-   }
+    "hw-20261210-maths"
+   ]
   },
   {
    "date": "2026-12-11",
    "kind": "homework",
    "title": {
-    "en": "States and temperature",
-    "zh": "物态与温度"
+    "en": "Science: Chemical Symbols and Formulae; Word Equations and Naming Compounds",
+    "zh": "科学：化学符号和化学式；文字方程式和化合物命名"
    },
    "book": [
-    "A7"
+    "A4",
+    "A5"
    ],
    "activities": [
-    "science-1211-task",
-    "science-1211-practice"
-   ],
-   "message": {
-    "en": "Do the written task before the short quiz.",
-    "zh": "先完成书写任务，再做小测。"
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "kind": "homework",
-   "title": {
-    "en": "Planning a fair test",
-    "zh": "设计公平实验"
-   },
-   "book": [
-    "A8"
-   ],
-   "activities": [
-    "science-1212-task",
-    "science-1212-practice"
-   ],
-   "message": {
-    "en": "Do the written task before the short quiz.",
-    "zh": "先完成书写任务，再做小测。"
-   }
+    "hw-20261211-science",
+    "science-1209-task",
+    "science-1221-task"
+   ]
   },
   {
    "date": "2026-12-13",
    "kind": "workbook",
    "title": {
-    "en": "Changes, nutrients and ratio",
-    "zh": "变化、营养素与比"
+    "en": "Maths: Reflect a Shape in a Diagonal Line; Reflect a Shape Using the Equation of a Line; Describe a Reflection + Science: Nutrients and a Balanced Diet + Geography: The River Journey",
+    "zh": "数学：沿斜线反射图形；用直线方程反射图形；描述一个反射 + 科学：营养素与均衡饮食 + 地理：河流的旅程"
    },
    "book": [
-    "A6",
-    "A7",
-    "A8",
+    "MS4",
+    "MS5",
+    "MS6",
     "C1",
-    "MR1",
-    "MR2"
+    "GE1"
    ],
    "activities": [
-    "science-1213-task",
-    "science-1213-practice",
-    "class-20261213"
-   ],
-   "message": {
-    "en": "Review previous mistakes together, then do the written task and practice.",
-    "zh": "先一起讲评之前的错题，再完成书写任务和练习。"
-   }
+    "class-20261213-maths",
+    "class-20261213-science",
+    "class-20261213-geography"
+   ]
   }
  ],
  "activities": [
@@ -574,172 +537,542 @@
    }
   },
   {
-   "id": "science-1209-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Formulae and naming · Write or draw",
-    "zh": "化学式与命名 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Formulae and naming",
-      "zh": "化学式与命名"
-     },
-     "q": "Count the atoms in three molecules of NH₃. Then write the word equation for iron reacting with sulfur.",
-     "qzh": "数出 3 个 NH₃ 分子里的原子总数，然后写出铁与硫反应的文字方程式。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "3 × (1 + 3) = 12 atoms. Iron + sulfur → iron sulfide.",
-       "zh": "3 × (1 + 3) = 12 个原子。铁 + 硫 → 硫化铁。"
-      }
-     ],
-     "answer": "3 × (1 + 3) = 12 atoms. Iron + sulfur → iron sulfide.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about formulae and naming.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   }
-  },
-  {
-   "id": "science-1209-practice",
-   "type": "quiz",
+   "id": "class-20261209-maths",
+   "type": "hwquiz",
+   "classQuiz": true,
    "timed": false,
-   "icon": "📝",
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MS",
    "title": {
-    "en": "Formulae and naming · Practice",
-    "zh": "化学式与命名 · 练习"
+    "en": "Maths class quiz · MS1, MS2, MS3",
+    "zh": "数学课堂小测 · MS1, MS2, MS3"
    },
    "subtitle": {
-    "en": "4 questions",
-    "zh": "4 道题"
+    "en": "15 questions",
+    "zh": "15 道题"
    },
    "intro": {
-    "en": "Choose an answer and read the explanation.",
-    "zh": "选择答案，然后阅读解析。"
+    "en": "Only maths (MS1, MS2, MS3) in this quiz. Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "这个小测只有数学（MS1, MS2, MS3）。先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on line symmetry; rotational symmetry; reflect a shape in a horizontal or vertical line.",
+    "zh": "我现在能回答关于轴对称；旋转对称；沿水平线或竖直线反射图形的问题。"
    },
    "questions": [
     {
-     "q": "How many atoms are in ONE molecule of H₂SO₄?",
+     "q": "A corner of shape A is at (−4, −3). The matching corner of shape B is at (2, −3). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−4, −3)，图形 B 的对应顶点在 (2, −3)。A 是沿哪条线反射的？",
      "options": [
-      "7",
-      "6",
-      "4",
-      "3"
+      "x = 6",
+      "y = −1",
+      "x = 0",
+      "x = −1"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
-      "en": "Add up every small number (no number means 1): H₂ = 2, S = 1, O₄ = 4. 2 + 1 + 4 = 7 atoms.",
-      "zh": "把所有小数字加起来（没写数字就是 1）：H₂ = 2，S = 1，O₄ = 4。2 + 1 + 4 = 7 个原子。"
+      "en": "The mirror line is halfway between matching corners: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1. So the line is x = −1. Full answer: Shape A has been reflected in the line x = −1 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。所以是 x = −1。完整答案：Shape A has been reflected in the line x = −1 to give shape B。"
      },
      "wrong": {
-      "6": {
-       "en": "6 forgets the S, which counts as 1 even though no number is written.",
-       "zh": "6 漏了 S，没写数字也算 1 个。"
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "y = −1": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      },
+      "x = 0": {
+       "en": "Close, but check the halfway point again: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1.",
+       "zh": "接近了，再算一次中点：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of a square?",
+     "qzh": "正方形的旋转对称阶数是多少？",
+     "options": [
+      "3",
+      "8",
+      "4",
+      "0"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A square matches at 90°, 180°, 270° and 360°: order 4.",
+      "zh": "正方形在 90°、180°、270°、360° 重合：4 阶。"
+     },
+     "wrong": {
+      "3": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 4.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：4 次。"
+      },
+      "8": {
+       "en": "Too many. Turn the square slowly through 360°: it only matches its outline 4 times.",
+       "zh": "太多了。把正方形慢慢转一整圈：它只重合 4 次。"
+      },
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "A rectangle fits its outline at 180° and at 360°. What is its order?",
+     "qzh": "长方形在 180° 和 360° 与轮廓重合。它是几阶？",
+     "options": [
+      "1",
+      "2"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "2 matches in one full turn, so the order is 2.",
+      "zh": "转一整圈重合 2 次，所以是 2 阶。"
+     },
+     "wrong": {
+      "1": {
+       "en": "You may have only counted 180°. The match at 360° (back to the start) counts too.",
+       "zh": "你可能只数了 180°。转回起点（360°）那次也要算。"
+      }
+     }
+    },
+    {
+     "q": "What is the order of rotational symmetry of a parallelogram?",
+     "qzh": "平行四边形的旋转对称阶数是多少？",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A parallelogram matches at 180° and 360°: order 2. It has rotational symmetry but no lines of symmetry.",
+      "zh": "平行四边形在 180° 和 360° 重合：2 阶。它有旋转对称，但没有对称轴。"
+     },
+     "wrong": {
+      "1": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 2.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：2 次。"
+      },
+      "3": {
+       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
+       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
       },
       "4": {
-       "en": "4 counts only the oxygens.",
-       "zh": "4 只数了氧。"
-      },
-      "3": {
-       "en": "3 counts the number of different ELEMENTS (H, S, O), not atoms.",
-       "zh": "3 是元素种类数（H、S、O），不是原子数。"
+       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
+       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
       }
      },
-     "qzh": "一个 H₂SO₄ 分子里有几个原子？",
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
-     },
-     "img": "lyra/a4-count-many.svg"
+     "img": "lyra/ms2-orders.svg"
     },
     {
-     "q": "How many atoms are in 3 molecules of CO₂?",
+     "q": "A corner of shape A is at (−4, −3). The matching corner of shape B is at (2, −3). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−4, −3)，图形 B 的对应顶点在 (2, −3)。A 是沿哪条线反射的？",
      "options": [
-      "9",
-      "6",
-      "5",
-      "3"
+      "x = 6",
+      "y = −1",
+      "x = 0",
+      "x = −1"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1. So the line is x = −1. Full answer: Shape A has been reflected in the line x = −1 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。所以是 x = −1。完整答案：Shape A has been reflected in the line x = −1 to give shape B。"
+     },
+     "wrong": {
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "y = −1": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      },
+      "x = 0": {
+       "en": "Close, but check the halfway point again: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1.",
+       "zh": "接近了，再算一次中点：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "Reflect the point (3, 2) in y = −x. Where does it go?",
+     "qzh": "把点 (3, 2) 沿直线 y = −x反射。它到哪里？",
+     "options": [
+      "(2, 3)",
+      "(−3, −2)",
+      "(−2, 3)",
+      "(−2, −3)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "In y = −x the two numbers swap AND both change sign: (3, 2) → (−2, −3).",
+      "zh": "沿 y = −x 反射，两个数交换，并且都变号：(3, 2) → (−2, −3)。"
+     },
+     "wrong": {
+      "(2, 3)": {
+       "en": "This swaps the numbers. Swapping is only for the line y = x.",
+       "zh": "这是交换两个数，只适用于直线 y = x。"
+      },
+      "(−3, −2)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      },
+      "(−2, 3)": {
+       "en": "Check the rule for y = −x in the table: this is not it.",
+       "zh": "再看一下表里 y = −x 的规律：不是这样。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "How many lines of symmetry does a rectangle have?",
+     "qzh": "长方形有几条对称轴？",
+     "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
+      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
+     },
+     "wrong": {
+      "1": {
+       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
+       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
+      },
+      "3": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      },
+      "4": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      }
+     },
+     "img": "lyra/ms1-lines.svg"
+    },
+    {
+     "q": "Reflect the point (−4, 1) in the y-axis. Where does it go?",
+     "qzh": "把点 (−4, 1) 沿y 轴反射。它到哪里？",
+     "options": [
+      "(−4, −1)",
+      "(3, 1)",
+      "(4, −1)",
+      "(4, 1)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "(−4, 1) is 4 squares left of the y-axis, so the image is 4 right of it: x = 4. The y stays 1. Answer: (4, 1).",
+      "zh": "(−4, 1) 在 the y-axis 的左边 4 格，所以像在它的右边 4 格：x = 4。y 不变，还是 1。答案：(4, 1)。"
+     },
+     "wrong": {
+      "(−4, −1)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for the y-axis.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 the y-axis。"
+      },
+      "(3, 1)": {
+       "en": "Count the squares from the point to the y-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the y-axis 的格数。像必须在另一边相同的距离。"
+      },
+      "(4, −1)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "A corner of shape A is at (−3, 1). The matching corner of shape B is at (−3, −5). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−3, 1)，图形 B 的对应顶点在 (−3, −5)。A 是沿哪条线反射的？",
+     "options": [
+      "y = −2",
+      "y = 6",
+      "x = −2",
+      "y = −1"
      ],
      "answer": 0,
      "why": {
-      "en": "One CO₂ has 1 carbon + 2 oxygens = 3 atoms. Three molecules: 3 × 3 = 9 atoms.",
-      "zh": "一个 CO₂ 有 1 个碳 + 2 个氧 = 3 个原子。三个分子：3 × 3 = 9 个原子。"
+      "en": "The mirror line is halfway between matching corners: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
      },
      "wrong": {
-      "6": {
-       "en": "6 is only the OXYGEN atoms (3 × 2). Add the 3 carbons too.",
-       "zh": "6 只是氧原子（3 × 2），还要加上 3 个碳。"
+      "y = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
       },
-      "5": {
-       "en": "5 is 3 + 2, adding instead of multiplying. Each of the 3 molecules has 3 atoms.",
-       "zh": "5 是 3 + 2，加了而没有乘。3 个分子每个有 3 个原子。"
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
       },
-      "3": {
-       "en": "3 is the atoms in ONE molecule, or the number of molecules. There are 3 molecules of 3 atoms.",
-       "zh": "3 是一个分子的原子数，或者是分子数。这里是 3 个分子，每个 3 个原子。"
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。"
       }
      },
-     "qzh": "3 个 CO₂ 分子里有几个原子？",
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
-     },
-     "img": "lyra/a4-count-many.svg"
+     "img": "lyra/ms6-describe.svg"
     },
     {
-     "q": "Sodium + chlorine → ?",
+     "q": "Reflect the point (5, 1) in x = 2. Where does it go?",
+     "qzh": "把点 (5, 1) 沿直线 x = 2反射。它到哪里？",
      "options": [
-      "sodium chloride",
-      "sodium chlorine",
-      "chlorine sodide",
-      "sodium chlorate"
+      "(−5, 1)",
+      "(5, 3)",
+      "(−1, 1)",
+      "(0, 1)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "(5, 1) is 3 squares right of x = 2, so the image is 3 left of it: x = −1. The y stays 1. Answer: (−1, 1).",
+      "zh": "(5, 1) 在 x = 2 的右边 3 格，所以像在它的左边 3 格：x = −1。y 不变，还是 1。答案：(−1, 1)。"
+     },
+     "wrong": {
+      "(−5, 1)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = 2.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = 2。"
+      },
+      "(5, 3)": {
+       "en": "In a vertical line like x = 2 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = 2 中反射，y 不变，只有 x 变。"
+      },
+      "(0, 1)": {
+       "en": "Count the squares from the point to x = 2 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = 2 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "Reflect the point (−4, 1) in the y-axis. Where does it go?",
+     "qzh": "把点 (−4, 1) 沿y 轴反射。它到哪里？",
+     "options": [
+      "(−4, −1)",
+      "(3, 1)",
+      "(4, −1)",
+      "(4, 1)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "(−4, 1) is 4 squares left of the y-axis, so the image is 4 right of it: x = 4. The y stays 1. Answer: (4, 1).",
+      "zh": "(−4, 1) 在 the y-axis 的左边 4 格，所以像在它的右边 4 格：x = 4。y 不变，还是 1。答案：(4, 1)。"
+     },
+     "wrong": {
+      "(−4, −1)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for the y-axis.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 the y-axis。"
+      },
+      "(3, 1)": {
+       "en": "Count the squares from the point to the y-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the y-axis 的格数。像必须在另一边相同的距离。"
+      },
+      "(4, −1)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of a parallelogram?",
+     "qzh": "平行四边形的旋转对称阶数是多少？",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A parallelogram matches at 180° and 360°: order 2. It has rotational symmetry but no lines of symmetry.",
+      "zh": "平行四边形在 180° 和 360° 重合：2 阶。它有旋转对称，但没有对称轴。"
+     },
+     "wrong": {
+      "1": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 2.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：2 次。"
+      },
+      "3": {
+       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
+       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
+      },
+      "4": {
+       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
+       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
+     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
+     "options": [
+      "(−3, 2)",
+      "(3, −1)",
+      "(−3, −2)",
+      "(3, −2)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
+      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
+     },
+     "wrong": {
+      "(−3, 2)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
+      },
+      "(3, −1)": {
+       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
+      },
+      "(−3, −2)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "A corner of shape A is at (−3, 1). The matching corner of shape B is at (−3, −5). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−3, 1)，图形 B 的对应顶点在 (−3, −5)。A 是沿哪条线反射的？",
+     "options": [
+      "y = −2",
+      "y = 6",
+      "x = −2",
+      "y = −1"
      ],
      "answer": 0,
      "why": {
-      "en": "Metal + non-metal: keep the metal name first and change the non-metal ending to -IDE. Chlorine → chloride, so sodium chloride (table salt).",
-      "zh": "金属 + 非金属：金属名称在前不变，非金属词尾改成 -ide。chlorine → chloride，所以是 sodium chloride（食盐）。"
+      "en": "The mirror line is halfway between matching corners: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
      },
      "wrong": {
-      "sodium chlorine": {
-       "en": "The non-metal must change its ending: chlorine → chloride.",
-       "zh": "非金属要改词尾：chlorine → chloride。"
+      "y = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
       },
-      "chlorine sodide": {
-       "en": "The METAL comes first and keeps its name; only the non-metal gets -ide.",
-       "zh": "金属在前、名称不变；只有非金属加 -ide。"
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
       },
-      "sodium chlorate": {
-       "en": "-ate means oxygen is also in it. Only sodium and chlorine reacted, so -ide.",
-       "zh": "-ate 表示里面还有氧。只有钠和氯反应，所以用 -ide。"
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。"
       }
      },
-     "qzh": "钠 + 氯 → ?（选正确的英文名称）",
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
+     "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
+     "options": [
+      "(1, −3)",
+      "(1, −5)",
+      "(−3, 3)",
+      "(1, −4)"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
+      "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
+     },
+     "wrong": {
+      "(1, −3)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = −1.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = −1。"
+      },
+      "(−3, 3)": {
+       "en": "In a horizontal line like y = −1 the x never changes. Only y moves.",
+       "zh": "在水平的线 y = −1 中反射，x 不变，只有 y 变。"
+      },
+      "(1, −4)": {
+       "en": "Count the squares from the point to y = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 y = −1 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    }
+   ]
+  },
+  {
+   "id": "class-20261209-science",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "A",
+   "title": {
+    "en": "Science class quiz · A4, A5",
+    "zh": "科学课堂小测 · A4, A5"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Only science (A4, A5) in this quiz. Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "这个小测只有科学（A4, A5）。先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on chemical symbols and formulae; word equations and naming compounds.",
+    "zh": "我现在能回答关于化学符号和化学式；文字方程式和化合物命名的问题。"
+   },
+   "questions": [
+    {
+     "q": "CO₂ is called carbon...",
+     "options": [
+      "monoxide",
+      "dioxide"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "CO₂ has 2 oxygens. The prefix for 2 is di-: carbon DIoxide.",
+      "zh": "CO₂ 有 2 个氧。表示 2 的前缀是 di-：carbon dioxide（二氧化碳）。"
+     },
+     "wrong": {
+      "monoxide": {
+       "en": "Mono = 1. Carbon monoxide is CO, with only one oxygen.",
+       "zh": "mono = 1。一氧化碳是 CO，只有一个氧。"
+      }
+     },
+     "qzh": "CO₂ 叫 carbon……（二氧化碳）",
      "ozh": {
-      "sodium chloride": "",
-      "sodium chlorine": "",
-      "chlorine sodide": "",
-      "sodium chlorate": ""
-     },
-     "example": {
-      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
-      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
-     },
-     "img": "lyra/a5-equations.svg"
+      "monoxide": "",
+      "dioxide": ""
+     }
     },
     {
      "q": "SO₂ is called...",
@@ -780,828 +1113,245 @@
       "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
      },
      "img": "lyra/a4-count-many.svg"
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about formulae and naming.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   }
-  },
-  {
-   "id": "science-1210-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Physical and chemical changes · Write or draw",
-    "zh": "物理变化与化学变化 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Physical and chemical changes",
-      "zh": "物理变化与化学变化"
-     },
-     "q": "Explain why melting wax and burning wax are different kinds of change.",
-     "qzh": "解释为什么蜡熔化和蜡燃烧属于不同种类的变化。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "Melting is physical because no new substance forms. Burning is chemical because new substances form.",
-       "zh": "熔化是物理变化，因为没有生成新物质。燃烧是化学变化，因为生成了新物质。"
-      }
-     ],
-     "answer": "Melting is physical because no new substance forms. Burning is chemical because new substances form.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about physical and chemical changes.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   }
-  },
-  {
-   "id": "science-1210-practice",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📝",
-   "title": {
-    "en": "Physical and chemical changes · Practice",
-    "zh": "物理变化与化学变化 · 练习"
-   },
-   "subtitle": {
-    "en": "4 questions",
-    "zh": "4 道题"
-   },
-   "intro": {
-    "en": "Choose an answer and read the explanation.",
-    "zh": "选择答案，然后阅读解析。"
-   },
-   "questions": [
-    {
-     "q": "Which is a chemical change?",
-     "options": [
-      "burning paper",
-      "ice melting",
-      "sugar dissolving",
-      "water boiling"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A chemical change makes a NEW substance and cannot easily be reversed. Burning paper makes ash, smoke and gases, and you cannot turn them back into paper.",
-      "zh": "化学变化产生新物质，不容易逆转。烧纸会产生灰、烟和气体，没法变回纸。"
-     },
-     "wrong": {
-      "ice melting": {
-       "en": "Melting is a change of STATE. It is still water and can freeze again: physical.",
-       "zh": "熔化是状态变化，还是水，可以再冻起来：物理变化。"
-      },
-      "sugar dissolving": {
-       "en": "The sugar is still there (the water tastes sweet) and you can get it back by evaporating: physical.",
-       "zh": "糖还在（水是甜的），蒸发后可以拿回来：物理变化。"
-      },
-      "water boiling": {
-       "en": "Boiling is a change of STATE: steam is still water and can condense back.",
-       "zh": "沸腾是状态变化：水蒸气还是水，可以凝结回来。"
-      }
-     },
-     "qzh": "哪个是化学变化？",
-     "ozh": {
-      "burning paper": "烧纸",
-      "ice melting": "冰融化",
-      "sugar dissolving": "糖溶解",
-      "water boiling": "水沸腾"
-     },
-     "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
-     },
-     "img": "lyra/a6-chemical.svg"
     },
     {
-     "q": "Bubbles of a new gas appear when two liquids are mixed. This is a sign of a...",
+     "q": "Ratio of carbon : oxygen in CO₂?",
      "options": [
-      "chemical change",
-      "physical change",
-      "melting point",
-      "fair test"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A new gas appearing means a NEW substance was made, which is the sign of a chemical change. (Other signs: colour change, heat or light given out, a new solid.)",
-      "zh": "出现新的气体表示生成了新物质，这是化学变化的标志。（其他标志：颜色变化、放热或发光、生成新固体。）"
-     },
-     "wrong": {
-      "physical change": {
-       "en": "A physical change makes no new substance. New gas bubbles mean something new was made.",
-       "zh": "物理变化不产生新物质。新的气泡表示有新东西生成。"
-      },
-      "melting point": {
-       "en": "Melting point is a temperature, not a sign of a reaction.",
-       "zh": "熔点是一个温度，不是反应的标志。"
-      },
-      "fair test": {
-       "en": "A fair test is a way of planning an experiment, not something you observe.",
-       "zh": "公平测试是设计实验的方法，不是观察到的现象。"
-      }
-     },
-     "qzh": "两种液体混合时冒出了新气体的气泡。这是……的标志。",
-     "ozh": {
-      "chemical change": "化学变化",
-      "physical change": "物理变化",
-      "melting point": "熔点",
-      "fair test": "公平测试"
-     },
-     "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
-     },
-     "img": "lyra/a6-chemical.svg"
-    },
-    {
-     "q": "Which is a PHYSICAL change?",
-     "options": [
-      "paper burning",
-      "ice melting",
-      "iron rusting",
-      "an egg cooking"
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "3 : 1"
      ],
      "answer": 1,
      "why": {
-      "en": "A physical change makes NO new substance and can be reversed. Melted ice is still water and can be frozen again.",
-      "zh": "物理变化不产生新物质，可以逆转。融化的冰还是水，可以再冻起来。"
+      "en": "Read the formula: CO₂ = 1 carbon (no number means 1) and 2 oxygens. Write the ratio in the same order as the question: carbon : oxygen = 1 : 2.",
+      "zh": "看化学式：CO₂ = 1 个碳（没写数字就是 1）和 2 个氧。按题目的顺序写比：碳 : 氧 = 1 : 2。"
      },
      "wrong": {
-      "paper burning": {
-       "en": "Burning makes new substances (ash, smoke, gases): chemical.",
-       "zh": "燃烧产生新物质（灰、烟、气体）：化学变化。"
+      "2 : 1": {
+       "en": "This is oxygen : carbon, the wrong order. The question asks carbon first.",
+       "zh": "这是氧 : 碳，顺序反了。题目要碳在前。"
       },
-      "iron rusting": {
-       "en": "Rust (iron oxide) is a new substance made when iron joins with oxygen: chemical.",
-       "zh": "铁锈（氧化铁）是铁和氧结合产生的新物质：化学变化。"
+      "1 : 1": {
+       "en": "That would be CO (carbon monoxide). The small 2 means two oxygens.",
+       "zh": "那是 CO（一氧化碳）。小的 2 表示两个氧。"
       },
-      "an egg cooking": {
-       "en": "Cooking changes the egg's proteins for good and cannot be undone: chemical.",
-       "zh": "煮熟会永久改变蛋白质，不能逆转：化学变化。"
+      "3 : 1": {
+       "en": "There are 3 atoms in TOTAL, but the ratio compares carbon (1) with oxygen (2).",
+       "zh": "总共有 3 个原子，但比是碳（1）比氧（2）。"
       }
      },
-     "qzh": "哪个是物理变化？",
-     "ozh": {
-      "paper burning": "纸燃烧",
-      "ice melting": "冰融化",
-      "iron rusting": "铁生锈",
-      "an egg cooking": "煮鸡蛋"
-     },
+     "qzh": "CO₂ 里碳 : 氧的比是多少？",
      "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
      },
-     "img": "lyra/a6-chemical.svg"
+     "img": "lyra/a4-count-many.svg"
     },
     {
-     "q": "What does a magnet show about the iron + sulfur MIXTURE and iron SULFIDE?",
+     "q": "In magnesium + oxygen → magnesium oxide, the product is...",
      "options": [
-      "It pulls iron out of both.",
-      "It pulls iron out of the mixture, but not out of iron sulfide.",
-      "It cannot pull iron out of either.",
-      "It pulls the sulfur out."
+      "magnesium oxide",
+      "oxygen"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Products are what is MADE, written on the right of the arrow. Magnesium oxide is on the right.",
+      "zh": "生成物是生成的东西，写在箭头右边。氧化镁在右边。"
+     },
+     "wrong": {
+      "oxygen": {
+       "en": "Oxygen is on the LEFT: it is a reactant, something you start with.",
+       "zh": "氧在左边：是反应物，是开始时就有的。"
+      }
+     },
+     "qzh": "在“镁 + 氧 → 氧化镁”里，生成物是……",
+     "ozh": {
+      "magnesium oxide": "氧化镁",
+      "oxygen": "氧"
+     }
+    },
+    {
+     "q": "How many hydrogen atoms are in 3H₂O?",
+     "options": [
+      "6",
+      "5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The big 3 means 3 molecules. Each H₂O has 2 hydrogens, so 3 × 2 = 6 hydrogen atoms.",
+      "zh": "大的 3 表示 3 个分子。每个 H₂O 有 2 个氢，所以 3 × 2 = 6 个氢原子。"
+     },
+     "wrong": {
+      "5": {
+       "en": "5 is 3 + 2, adding. There are 3 molecules with 2 hydrogens EACH, so multiply.",
+       "zh": "5 是 3 + 2，加了。3 个分子每个有 2 个氢，要相乘。"
+      }
+     },
+     "qzh": "3H₂O 里有几个氢原子？"
+    },
+    {
+     "q": "How many atoms are in ONE molecule of H₂O?",
+     "options": [
+      "2",
+      "3"
      ],
      "answer": 1,
      "why": {
-      "en": "In the mixture the iron is not joined, so the magnet pulls it out. In iron sulfide the iron is joined to sulfur, so it is a new substance.",
-      "zh": "混合物里的铁没有结合，磁铁能吸出来。硫化亚铁里的铁和硫结合了，是新物质，吸不出来。"
+      "en": "H₂O = 2 hydrogens + 1 oxygen (no number means 1). 2 + 1 = 3 atoms.",
+      "zh": "H₂O = 2 个氢 + 1 个氧（没写数字就是 1）。2 + 1 = 3 个原子。"
      },
      "wrong": {
-      "It pulls iron out of both.": {
-       "en": "In iron sulfide the iron is chemically JOINED to sulfur. Iron sulfide is a new substance and is not magnetic.",
-       "zh": "硫化亚铁里的铁和硫是化学结合的。硫化亚铁是新物质，没有磁性。"
-      },
-      "It cannot pull iron out of either.": {
-       "en": "In the mixture the iron is free (not joined), so the magnet CAN pull it out.",
-       "zh": "混合物里的铁是自由的（没有结合），所以磁铁可以吸出来。"
-      },
-      "It pulls the sulfur out.": {
-       "en": "Sulfur is not magnetic. Only the iron is.",
-       "zh": "硫没有磁性，只有铁有。"
+      "2": {
+       "en": "2 counts only the hydrogens, or the number of elements. Add the 1 oxygen.",
+       "zh": "2 只数了氢，或者是元素种类数。还要加 1 个氧。"
       }
      },
-     "qzh": "关于铁和硫的混合物以及硫化亚铁，磁铁能说明什么？",
-     "ozh": {
-      "It pulls iron out of both.": "两种里的铁都能吸出来。",
-      "It pulls iron out of the mixture, but not out of iron sulfide.": "能把混合物里的铁吸出来，但吸不出硫化亚铁里的铁。",
-      "It cannot pull iron out of either.": "两种里的铁都吸不出来。",
-      "It pulls the sulfur out.": "能把硫吸出来。"
-     },
-     "example": {
-      "en": "Iron + sulfur just mixed: a magnet still pulls the iron out. After heating they join into iron sulfide, a new compound, and the magnet no longer picks it up.",
-      "zh": "铁和硫只是混合时，磁铁能把铁吸出来。加热后变成硫化铁（新的化合物），磁铁就吸不动了。"
-     },
-     "img": "lyra/a6-iron-sulfur.svg"
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about physical and chemical changes.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   }
-  },
-  {
-   "id": "science-1211-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "States and temperature · Write or draw",
-    "zh": "物态与温度 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "States and temperature",
-      "zh": "物态与温度"
-     },
-     "q": "A substance melts at twelve degrees Celsius and boils at sixty-one degrees Celsius. What state is it at thirty degrees Celsius? Explain.",
-     "qzh": "一种物质的熔点是 12°C，沸点是 61°C。它在 30°C 时是什么状态？请解释。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "Liquid. 30°C is above its melting point but below its boiling point.",
-       "zh": "液态。30°C 高于熔点，但低于沸点。"
-      }
-     ],
-     "answer": "Liquid. 30°C is above its melting point but below its boiling point.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about states and temperature.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   }
-  },
-  {
-   "id": "science-1211-practice",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📝",
-   "title": {
-    "en": "States and temperature · Practice",
-    "zh": "物态与温度 · 练习"
-   },
-   "subtitle": {
-    "en": "4 questions",
-    "zh": "4 道题"
-   },
-   "intro": {
-    "en": "Choose an answer and read the explanation.",
-    "zh": "选择答案，然后阅读解析。"
-   },
-   "questions": [
-    {
-     "q": "In a liquid, the particles are...",
-     "options": [
-      "touching but random, and they slide",
-      "in neat rows, only wiggling",
-      "far apart and moving fast",
-      "not moving at all"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Solid = neat rows. Liquid = touching, random, sliding. Gas = far apart.",
-      "zh": "固体 = 整齐排列。液体 = 挨着、随机、滑动。气体 = 离得很远。"
-     },
-     "wrong": {
-      "in neat rows, only wiggling": {
-       "en": "Neat rows that only vibrate describes a SOLID.",
-       "zh": "整齐排列、只能振动的是固体。"
-      },
-      "far apart and moving fast": {
-       "en": "Far apart and fast describes a GAS.",
-       "zh": "离得远、运动快的是气体。"
-      },
-      "not moving at all": {
-       "en": "Particles are ALWAYS moving, even in a solid (they vibrate).",
-       "zh": "粒子一直在运动，就算在固体里也在振动。"
-      }
-     },
-     "qzh": "在液体里，粒子……",
-     "ozh": {
-      "touching but random, and they slide": "互相接触但杂乱，能滑动",
-      "in neat rows, only wiggling": "整齐排列，只能振动",
-      "far apart and moving fast": "离得很远，运动很快",
-      "not moving at all": "完全不动"
-     },
-     "example": {
-      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
-      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
-     },
-     "img": "lyra/a1-particles.svg"
+     "qzh": "一个 H₂O 分子里有几个原子？"
     },
     {
-     "q": "Gas turning into a liquid is called...",
+     "q": "How many atoms are in 3 molecules of CO₂?",
      "options": [
-      "condensing",
-      "freezing",
-      "melting",
-      "boiling"
+      "9",
+      "6",
+      "5",
+      "3"
      ],
      "answer": 0,
      "why": {
-      "en": "Gas → liquid = condensing.",
-      "zh": "气体 → 液体 = 冷凝。"
+      "en": "One CO₂ has 1 carbon + 2 oxygens = 3 atoms. Three molecules: 3 × 3 = 9 atoms.",
+      "zh": "一个 CO₂ 有 1 个碳 + 2 个氧 = 3 个原子。三个分子：3 × 3 = 9 个原子。"
      },
      "wrong": {
-      "freezing": {
-       "en": "Freezing is liquid → solid.",
-       "zh": "凝固是液体 → 固体。"
+      "6": {
+       "en": "6 is only the OXYGEN atoms (3 × 2). Add the 3 carbons too.",
+       "zh": "6 只是氧原子（3 × 2），还要加上 3 个碳。"
       },
-      "melting": {
-       "en": "Melting is solid → liquid.",
-       "zh": "熔化是固体 → 液体。"
+      "5": {
+       "en": "5 is 3 + 2, adding instead of multiplying. Each of the 3 molecules has 3 atoms.",
+       "zh": "5 是 3 + 2，加了而没有乘。3 个分子每个有 3 个原子。"
       },
-      "boiling": {
-       "en": "Boiling is liquid → gas, the opposite.",
-       "zh": "沸腾是液体 → 气体，正相反。"
+      "3": {
+       "en": "3 is the atoms in ONE molecule, or the number of molecules. There are 3 molecules of 3 atoms.",
+       "zh": "3 是一个分子的原子数，或者是分子数。这里是 3 个分子，每个 3 个原子。"
       }
      },
-     "qzh": "气体变成液体叫……",
-     "ozh": {
-      "condensing": "凝结",
-      "freezing": "凝固",
-      "melting": "熔化",
-      "boiling": "沸腾"
-     },
+     "qzh": "3 个 CO₂ 分子里有几个原子？",
      "example": {
-      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
-      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
      },
-     "img": "lyra/a1-particles.svg"
+     "img": "lyra/a4-count-many.svg"
     },
     {
-     "q": "Mercury melts at -39 °C and boils at 357 °C. At 20 °C, mercury is a...",
+     "q": "How many OXYGEN atoms are in 6 molecules of CO₂?",
      "options": [
-      "liquid",
-      "solid",
-      "gas",
-      "mixture"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "20 is hotter than -39 but colder than 357, so it is between: liquid.",
-      "zh": "20 比 -39 热，比 357 冷，在两者之间：液体。"
-     },
-     "wrong": {
-      "solid": {
-       "en": "Mercury is only solid BELOW −39 °C. 20 °C is warmer than that, so it has melted.",
-       "zh": "汞只有低于 −39 °C 才是固体。20 °C 比这暖，已经熔化了。"
-      },
-      "gas": {
-       "en": "Mercury only becomes a gas above 357 °C. 20 °C is far below that.",
-       "zh": "汞要高于 357 °C 才变成气体。20 °C 远低于此。"
-      },
-      "mixture": {
-       "en": "Mercury is an element (Hg). The question asks about its STATE.",
-       "zh": "汞是单质（Hg）。题目问的是状态。"
-      }
-     },
-     "qzh": "汞在 -39 °C 熔化，在 357 °C 沸腾。在 20 °C 时汞是……",
-     "ozh": {
-      "liquid": "液体",
-      "solid": "固体",
-      "gas": "气体",
-      "mixture": "混合物"
-     },
-     "example": {
-      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
-      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
-     },
-     "img": "lyra/a7-rule.svg"
-    },
-    {
-     "q": "Which temperature is the coldest?",
-     "options": [
-      "-40 °C",
-      "-5 °C",
-      "0 °C",
-      "12 °C"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "On a number line, the further LEFT a number is, the smaller (colder) it is. −40 is furthest left: −40 < −5 < 0 < 12.",
-      "zh": "数轴上越往左越小（越冷）。−40 在最左边：−40 < −5 < 0 < 12。"
-     },
-     "wrong": {
-      "-5 °C": {
-       "en": "−5 °C is below freezing, but −40 is 35 degrees colder.",
-       "zh": "−5 °C 低于冰点，但 −40 °C 还要冷 35 度。"
-      },
-      "0 °C": {
-       "en": "0 °C is warmer than any negative temperature.",
-       "zh": "0 °C 比任何负温度都暖。"
-      },
-      "12 °C": {
-       "en": "12 °C is above zero, the warmest here.",
-       "zh": "12 °C 在零度以上，是这里最暖的。"
-      }
-     },
-     "qzh": "哪个温度最冷？",
-     "example": {
-      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
-      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
-     },
-     "img": "lyra/a7-rule.svg"
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about states and temperature.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   }
-  },
-  {
-   "id": "science-1212-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Planning a fair test · Write or draw",
-    "zh": "设计公平实验 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Planning a fair test",
-      "zh": "设计公平实验"
-     },
-     "q": "You test how water temperature affects the time sugar takes to dissolve. What do you change, what do you measure, and what do you keep the same?",
-     "qzh": "研究水温如何影响糖溶解所需时间。改变什么、测量什么、保持什么不变？",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "Change water temperature. Measure the time to dissolve. Keep the amount of sugar and the volume of water the same.",
-       "zh": "改变水温，测量溶解所需时间，保持糖的用量和水的体积不变。"
-      }
-     ],
-     "answer": "Change water temperature. Measure the time to dissolve. Keep the amount of sugar and the volume of water the same.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about planning a fair test.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   }
-  },
-  {
-   "id": "science-1212-practice",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📝",
-   "title": {
-    "en": "Planning a fair test · Practice",
-    "zh": "设计公平实验 · 练习"
-   },
-   "subtitle": {
-    "en": "2 questions",
-    "zh": "2 道题"
-   },
-   "intro": {
-    "en": "Choose an answer and read the explanation.",
-    "zh": "选择答案，然后阅读解析。"
-   },
-   "questions": [
-    {
-     "q": "In the metal-heating test, what is the ONE thing you change?",
-     "options": [
-      "the type of metal",
-      "the mass after heating",
-      "the colour of the flame",
-      "the change in mass"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A fair test changes only ONE thing, the independent variable, so you know that thing caused the result. Here you change the TYPE of metal and keep everything else the same.",
-      "zh": "公平测试只改变一样东西（自变量），这样才知道结果是它造成的。这里改变的是金属的种类，其他都保持不变。"
-     },
-     "wrong": {
-      "the mass after heating": {
-       "en": "The mass after heating is what you MEASURE (the dependent variable), the result.",
-       "zh": "加热后的质量是你测量的东西（因变量），是结果。"
-      },
-      "the colour of the flame": {
-       "en": "The flame is not what is being tested, and changing it would make the test unfair.",
-       "zh": "火焰不是要测试的东西，改变它会让测试不公平。"
-      },
-      "the change in mass": {
-       "en": "The change in mass is the RESULT you work out, not something you choose.",
-       "zh": "质量变化是你算出来的结果，不是你选的。"
-      }
-     },
-     "qzh": "在加热金属的实验里，你只改变的那一样是什么？",
-     "ozh": {
-      "the type of metal": "金属的种类",
-      "the mass after heating": "加热后的质量",
-      "the colour of the flame": "火焰的颜色",
-      "the change in mass": "质量的变化"
-     },
-     "example": {
-      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
-      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
-     },
-     "img": "lyra/a8-fair.svg"
-    },
-    {
-     "q": "In a fair test, the variables you keep the SAME are the...",
-     "options": [
-      "independent variable",
-      "dependent variable",
-      "results",
-      "control variables"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "C-M-S: Change one, Measure one, keep the rest the Same (control).",
-      "zh": "C-M-S：改变一个，测量一个，其他保持不变（控制变量）。"
-     },
-     "wrong": {
-      "independent variable": {
-       "en": "The independent variable is the ONE thing you CHANGE.",
-       "zh": "自变量是你改变的那一样。"
-      },
-      "dependent variable": {
-       "en": "The dependent variable is what you MEASURE.",
-       "zh": "因变量是你测量的东西。"
-      },
-      "results": {
-       "en": "Results are the measurements you record, not variables you hold steady.",
-       "zh": "结果是记录的测量值，不是保持不变的变量。"
-      }
-     },
-     "qzh": "在公平测试里，保持不变的变量叫……",
-     "ozh": {
-      "independent variable": "自变量",
-      "dependent variable": "因变量",
-      "results": "结果",
-      "control variables": "控制变量"
-     },
-     "example": {
-      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
-      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
-     },
-     "img": "lyra/a8-fair.svg"
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about planning a fair test.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   }
-  },
-  {
-   "id": "science-1213-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Chemistry exam skills · Write or draw",
-    "zh": "化学答题技巧 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Chemistry exam skills",
-      "zh": "化学答题技巧"
-     },
-     "q": "A student says boiling makes a new substance. Correct the claim and explain what happens to the particles.",
-     "qzh": "有学生说沸腾会生成新物质。纠正说法，并解释粒子发生了什么变化。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "Boiling is a physical change. The particles are still the same substance, but they move farther apart as it becomes a gas.",
-       "zh": "沸腾是物理变化。粒子仍属于同一种物质，但变成气体时粒子间距变大。"
-      }
-     ],
-     "answer": "Boiling is a physical change. The particles are still the same substance, but they move farther apart as it becomes a gas.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about chemistry exam skills.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   }
-  },
-  {
-   "id": "science-1213-practice",
-   "type": "quiz",
-   "timed": false,
-   "icon": "📝",
-   "title": {
-    "en": "Chemistry exam skills · Practice",
-    "zh": "化学答题技巧 · 练习"
-   },
-   "subtitle": {
-    "en": "4 questions",
-    "zh": "4 道题"
-   },
-   "intro": {
-    "en": "Choose an answer and read the explanation.",
-    "zh": "选择答案，然后阅读解析。"
-   },
-   "questions": [
-    {
-     "q": "Which is a CHEMICAL change?",
-     "options": [
-      "melting ice",
-      "dissolving sugar",
-      "burning paper",
-      "cutting paper"
+      "2",
+      "6",
+      "12",
+      "18"
      ],
      "answer": 2,
      "why": {
-      "en": "A chemical change makes a NEW substance and cannot easily be reversed. Burning paper makes ash, smoke and gases, and you cannot turn them back into paper.",
-      "zh": "化学变化产生新物质，不容易逆转。烧纸会产生灰、烟和气体，没法变回纸。"
+      "en": "Each CO₂ molecule has 2 oxygen atoms. 6 molecules × 2 oxygens each = 12 oxygen atoms.",
+      "zh": "每个 CO₂ 分子有 2 个氧原子。6 个分子 × 每个 2 个氧 = 12 个氧原子。"
      },
      "wrong": {
-      "melting ice": {
-       "en": "Melting is a change of STATE. It is still water and can freeze again: physical.",
-       "zh": "熔化是状态变化，还是水，可以再冻起来：物理变化。"
+      "2": {
+       "en": "2 is the oxygens in ONE molecule. There are 6 molecules.",
+       "zh": "2 是一个分子里的氧。这里有 6 个分子。"
       },
-      "dissolving sugar": {
-       "en": "The sugar is still there (the water tastes sweet) and you can get it back by evaporating: physical.",
-       "zh": "糖还在（水是甜的），蒸发后可以拿回来：物理变化。"
+      "6": {
+       "en": "6 is the number of molecules. Each one has 2 oxygens, so multiply.",
+       "zh": "6 是分子数。每个有 2 个氧，要相乘。"
       },
-      "cutting paper": {
-       "en": "Cut paper is still paper, just smaller pieces: physical.",
-       "zh": "剪开的纸还是纸，只是变小了：物理变化。"
+      "18": {
+       "en": "18 is 6 × 3, counting ALL the atoms (C and O). The question asks only for oxygen.",
+       "zh": "18 是 6 × 3，把所有原子（C 和 O）都算了。题目只问氧。"
       }
      },
-     "qzh": "哪个是化学变化？",
-     "ozh": {
-      "melting ice": "冰融化",
-      "dissolving sugar": "糖溶解",
-      "burning paper": "烧纸",
-      "cutting paper": "剪纸"
-     },
+     "qzh": "6 个 CO₂ 分子里有几个氧原子？",
      "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
      },
-     "img": "lyra/a6-chemical.svg"
+     "img": "lyra/a4-count-many.svg"
     },
     {
-     "q": "Mass before a reaction = 10 g. Mass after (nothing escapes) = ?",
+     "q": "zinc + sulfur → ?",
      "options": [
-      "10 g",
-      "less than 10 g",
-      "more than 10 g",
-      "0 g"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Conservation of mass: atoms are never made or destroyed in a reaction, only rearranged. If nothing escapes, the mass stays the same: 10 g.",
-      "zh": "质量守恒：反应中原子不会产生也不会消失，只是重新组合。没有东西跑掉，质量就不变：10 克。"
-     },
-     "wrong": {
-      "less than 10 g": {
-       "en": "Mass only goes down if something (like a gas) ESCAPES. The question says nothing escapes.",
-       "zh": "只有东西（比如气体）跑掉，质量才会下降。题目说没有东西跑掉。"
-      },
-      "more than 10 g": {
-       "en": "Mass only goes up if something is ADDED from outside (like oxygen from the air). Nothing was added.",
-       "zh": "只有从外面加进东西（比如空气中的氧），质量才会上升。这里没有加。"
-      },
-      "0 g": {
-       "en": "The atoms are still all there, just joined differently.",
-       "zh": "原子都还在，只是连接方式变了。"
-      }
-     },
-     "qzh": "反应前质量 = 10 g。反应后（没有东西跑掉）= ？",
-     "ozh": {
-      "less than 10 g": "少于 10 g",
-      "more than 10 g": "多于 10 g"
-     },
-     "example": {
-      "en": "Iron + sulfur: 7 g + 4 g makes 11 g of iron sulfide. No atoms are lost, so total mass stays the same.",
-      "zh": "7 g 铁 + 4 g 硫 = 11 g 硫化铁。原子没有消失，总质量不变。"
-     },
-     "img": "lyra/a6-mass.svg"
-    },
-    {
-     "q": "Liquid → solid is called...",
-     "options": [
-      "melting",
-      "freezing",
-      "boiling",
-      "condensing"
+      "zinc sulfate",
+      "zinc sulfide",
+      "sulfur zinc",
+      "zincur"
      ],
      "answer": 1,
      "why": {
-      "en": "Cooling a liquid until it turns solid: freezing.",
-      "zh": "液体冷却变成固体：凝固。"
+      "en": "Metal first, then sulfur → sulfide. No oxygen, so not \"-ate\".",
+      "zh": "先写金属，sulfur 变 sulfide。没有氧，所以不是 \"-ate\"。"
      },
      "wrong": {
-      "melting": {
-       "en": "Melting is the opposite: solid → liquid.",
-       "zh": "熔化正相反：固体 → 液体。"
+      "zinc sulfate": {
+       "en": "-ate means oxygen is ALSO in it (sulfate = sulfur + oxygen). Only zinc and sulfur reacted, so -ide.",
+       "zh": "-ate 表示里面还有氧（sulfate = 硫 + 氧）。只有锌和硫反应，所以用 -ide。"
       },
-      "boiling": {
-       "en": "Boiling is liquid → gas.",
-       "zh": "沸腾是液体 → 气体。"
+      "sulfur zinc": {
+       "en": "The metal comes FIRST, and the non-metal ending changes to -ide.",
+       "zh": "金属在前，非金属的词尾改成 -ide。"
       },
-      "condensing": {
-       "en": "Condensing is gas → liquid.",
-       "zh": "凝结是气体 → 液体。"
+      "zincur": {
+       "en": "Chemical names are never squashed together like this. Metal name, then non-metal with -ide.",
+       "zh": "化学名称不会这样拼在一起。金属名称，再加非金属 -ide。"
       }
      },
-     "qzh": "液体 → 固体叫……",
+     "qzh": "锌 + 硫 → ?（选正确的英文名称）",
      "ozh": {
-      "melting": "熔化",
-      "freezing": "凝固",
-      "boiling": "沸腾",
-      "condensing": "凝结"
+      "zinc sulfate": "",
+      "zinc sulfide": "",
+      "sulfur zinc": "",
+      "zincur": ""
      },
      "example": {
-      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
-      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
+      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
+      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
      },
-     "img": "lyra/a1-particles.svg"
+     "img": "lyra/a5-equations.svg"
     },
     {
-     "q": "A substance melts at -10 °C and boils at 80 °C. At 20 °C it is a...",
+     "q": "How many atoms are in ONE molecule of H₂SO₄?",
      "options": [
-      "solid",
-      "gas",
-      "liquid",
-      "mixture"
+      "7",
+      "6",
+      "4",
+      "3"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
-      "en": "20 is above -10 (melted) and below 80 (not boiled): liquid.",
-      "zh": "20 高于 -10（已熔化），低于 80（没沸腾）：液体。"
+      "en": "Add up every small number (no number means 1): H₂ = 2, S = 1, O₄ = 4. 2 + 1 + 4 = 7 atoms.",
+      "zh": "把所有小数字加起来（没写数字就是 1）：H₂ = 2，S = 1，O₄ = 4。2 + 1 + 4 = 7 个原子。"
      },
      "wrong": {
-      "solid": {
-       "en": "It would be solid BELOW −10 °C. 20 °C is above its melting point.",
-       "zh": "低于 −10 °C 才是固体。20 °C 高于熔点。"
+      "6": {
+       "en": "6 forgets the S, which counts as 1 even though no number is written.",
+       "zh": "6 漏了 S，没写数字也算 1 个。"
       },
-      "gas": {
-       "en": "It would be a gas ABOVE 80 °C. 20 °C is below its boiling point.",
-       "zh": "高于 80 °C 才是气体。20 °C 低于沸点。"
+      "4": {
+       "en": "4 counts only the oxygens.",
+       "zh": "4 只数了氧。"
       },
-      "mixture": {
-       "en": "Mixture is about what a substance is made of, not its state. The question asks the state.",
-       "zh": "混合物讲的是组成，不是状态。题目问的是状态。"
+      "3": {
+       "en": "3 counts the number of different ELEMENTS (H, S, O), not atoms.",
+       "zh": "3 是元素种类数（H、S、O），不是原子数。"
       }
      },
-     "qzh": "一种物质在 -10 °C 熔化，在 80 °C 沸腾。在 20 °C 时它是……",
-     "ozh": {
-      "solid": "固体",
-      "gas": "气体",
-      "liquid": "液体",
-      "mixture": "混合物"
-     },
+     "qzh": "一个 H₂SO₄ 分子里有几个原子？",
      "example": {
-      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
-      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
      },
-     "img": "lyra/a7-rule.svg"
+     "img": "lyra/a4-count-many.svg"
     }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about chemistry exam skills.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   }
+   ]
   },
   {
    "id": "maths-b6-practice",
@@ -2258,645 +2008,119 @@
      },
      "img": "lyra/ms6-describe.svg"
     }
-   ]
+   ],
+   "subject": "maths"
   },
   {
-   "id": "class-20261209",
+   "id": "hw-20261210-maths",
    "type": "hwquiz",
-   "classQuiz": true,
    "timed": false,
-   "icon": "🎯",
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MS",
    "title": {
-    "en": "Class quiz: formulae, naming and symmetry",
-    "zh": "课堂小测：化学式、命名与对称"
+    "en": "Maths homework · MS1, MS2, MS3",
+    "zh": "数学作业 · MS1, MS2, MS3"
    },
    "subtitle": {
-    "en": "25 questions",
-    "zh": "25 道题"
+    "en": "10 questions",
+    "zh": "10 道题"
    },
    "intro": {
-    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
-    "zh": "先自己答完每一题。做错的题最后会再出现。"
+    "en": "Read the Maths Book pages first (MS1, MS2, MS3), then answer.",
+    "zh": "先读数学课本页面（MS1, MS2, MS3），再答题。"
    },
    "canNow": {
-    "en": "I can now answer questions on formulae, naming and symmetry.",
-    "zh": "我现在能回答关于化学式、命名与对称的问题。"
+    "en": "I can now answer questions on line symmetry; rotational symmetry; reflect a shape in a horizontal or vertical line.",
+    "zh": "我现在能回答关于轴对称；旋转对称；沿水平线或竖直线反射图形的问题。"
    },
    "questions": [
     {
-     "q": "Iron sulfide is a...",
+     "q": "How many lines of symmetry does a square have?",
+     "qzh": "正方形有几条对称轴？",
      "options": [
-      "metallic element",
-      "mixture",
-      "non-metallic element",
-      "compound"
+      "2",
+      "3",
+      "5",
+      "4"
      ],
      "answer": 3,
      "why": {
-      "en": "Iron and sulfur are chemically joined, so iron sulfide is a compound. Sulfur by itself is a non-metallic element.",
-      "zh": "铁和硫化学结合，所以硫化亚铁是化合物。硫本身是非金属元素。"
+      "en": "A square has 4 lines of symmetry: across, down, and both diagonals.",
+      "zh": "正方形有 4 条对称轴：横、竖，还有两条对角线。"
      },
      "wrong": {
-      "metallic element": {
-       "en": "Iron alone is a metallic element, but iron sulfide has TWO elements joined.",
-       "zh": "单独的铁是金属单质，但硫化亚铁有两种元素结合。"
+      "2": {
+       "en": "Too few. Look again: the square has 4 lines where both halves match.",
+       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
       },
-      "mixture": {
-       "en": "Before heating it was a mixture. After the reaction the atoms are joined, so a magnet cannot separate them.",
-       "zh": "加热前是混合物。反应后原子结合了，磁铁分不开。"
+      "3": {
+       "en": "Too few. Look again: the square has 4 lines where both halves match.",
+       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
       },
-      "non-metallic element": {
-       "en": "Sulfur alone is a non-metallic element, but iron sulfide has iron joined to it.",
-       "zh": "单独的硫是非金属单质，但硫化亚铁里还结合了铁。"
+      "5": {
+       "en": "Too many. Fold the square along each line you counted: only 4 folds work.",
+       "zh": "太多了。沿你数的每条线对折正方形：只有 4 条能完全重合。"
       }
      },
-     "qzh": "硫化亚铁是一种……",
-     "ozh": {
-      "metallic element": "金属单质",
-      "mixture": "混合物",
-      "non-metallic element": "非金属单质",
-      "compound": "化合物"
-     },
-     "example": {
-      "en": "Iron + sulfur just mixed: a magnet still pulls the iron out. After heating they join into iron sulfide, a new compound, and the magnet no longer picks it up.",
-      "zh": "铁和硫只是混合时，磁铁能把铁吸出来。加热后变成硫化铁（新的化合物），磁铁就吸不动了。"
-     },
-     "img": "lyra/a6-iron-sulfur.svg"
+     "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "Which two words apply to copper sulfate?",
+     "q": "How many lines of symmetry does a square have?",
+     "qzh": "正方形有几条对称轴？",
      "options": [
-      "gas, compound",
-      "solid, mixture",
-      "gas, element",
-      "solid, compound"
+      "2",
+      "3",
+      "5",
+      "4"
      ],
      "answer": 3,
      "why": {
-      "en": "Copper sulfate is blue crystals (solid), made of copper, sulfur and oxygen joined (compound).",
-      "zh": "硫酸铜是蓝色晶体（固体），由铜、硫、氧结合而成（化合物）。"
+      "en": "A square has 4 lines of symmetry: across, down, and both diagonals.",
+      "zh": "正方形有 4 条对称轴：横、竖，还有两条对角线。"
      },
      "wrong": {
-      "gas, compound": {
-       "en": "Compound is right, but copper sulfate is blue CRYSTALS, a solid at room temperature.",
-       "zh": "化合物对了，但硫酸铜是蓝色晶体，室温下是固体。"
+      "2": {
+       "en": "Too few. Look again: the square has 4 lines where both halves match.",
+       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
       },
-      "solid, mixture": {
-       "en": "Solid is right, but copper, sulfur and oxygen are chemically JOINED with a formula (CuSO₄), so it is a compound.",
-       "zh": "固体对了，但铜、硫、氧是化学结合的，有化学式（CuSO₄），所以是化合物。"
+      "3": {
+       "en": "Too few. Look again: the square has 4 lines where both halves match.",
+       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
       },
-      "gas, element": {
-       "en": "Copper sulfate is a solid, and it has three elements joined, so it is not an element.",
-       "zh": "硫酸铜是固体，而且有三种元素结合，不是单质。"
+      "5": {
+       "en": "Too many. Fold the square along each line you counted: only 4 folds work.",
+       "zh": "太多了。沿你数的每条线对折正方形：只有 4 条能完全重合。"
       }
      },
-     "qzh": "哪两个词适用于硫酸铜？",
-     "ozh": {
-      "gas, compound": "气体，化合物",
-      "solid, mixture": "固体，混合物",
-      "gas, element": "气体，单质",
-      "solid, compound": "固体，化合物"
-     },
-     "example": {
-      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
-      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
-     },
-     "img": "lyra/a1-particles.svg"
+     "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "The angle between the incident ray and the normal is the...",
+     "q": "Reflect the point (4, −1) in y = 1. Where does it go?",
+     "qzh": "把点 (4, −1) 沿直线 y = 1反射。它到哪里？",
      "options": [
-      "angle of reflection",
-      "right angle",
-      "angle of incidence",
-      "angle of refraction"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Incident ray + normal = angle of incidence.",
-      "zh": "入射光线和法线 = 入射角。"
-     },
-     "wrong": {
-      "angle of reflection": {
-       "en": "The angle of reflection is between the REFLECTED ray and the normal.",
-       "zh": "反射角是反射光线和法线之间的角。"
-      },
-      "right angle": {
-       "en": "A right angle is the 90° between the normal and the mirror, not the angle of the ray.",
-       "zh": "直角是法线和镜面之间的 90°，不是光线的角。"
-      },
-      "angle of refraction": {
-       "en": "Refraction is light BENDING into a new material. Its angle is between the refracted ray and the normal.",
-       "zh": "折射是光进入新物质时弯折，折射角是折射光线和法线之间的角。"
-      }
-     },
-     "qzh": "入射光线和法线之间的角叫……",
-     "ozh": {
-      "angle of reflection": "反射角",
-      "right angle": "直角",
-      "angle of incidence": "入射角",
-      "angle of refraction": "折射角"
-     },
-     "example": {
-      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
-      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
-     },
-     "img": "lyra/b5-normal.svg"
-    },
-    {
-     "q": "A particle diagram shows two kinds of particle, each made of only one kind of atom. This is a...",
-     "options": [
-      "mixture of two elements",
-      "compound",
-      "mixture of two compounds",
-      "pure element"
+      "(4, 3)",
+      "(4, 1)",
+      "(−2, −1)",
+      "(4, 2)"
      ],
      "answer": 0,
      "why": {
-      "en": "Two kinds of particle = mixture. Each particle one kind of atom = elements.",
-      "zh": "两种粒子 = 混合物。每个粒子只有一种原子 = 元素。"
+      "en": "(4, −1) is 2 squares below y = 1, so the image is 2 above it: y = 3. The x stays 4. Answer: (4, 3).",
+      "zh": "(4, −1) 在 y = 1 的下方 2 格，所以像在它的上方 2 格：y = 3。x 不变，还是 4。答案：(4, 3)。"
      },
      "wrong": {
-      "compound": {
-       "en": "In a compound the different atoms are JOINED in each particle. Here each particle has only one kind of atom.",
-       "zh": "化合物的每个粒子里不同的原子是结合的。这里每个粒子只有一种原子。"
+      "(4, 1)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = 1.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = 1。"
       },
-      "mixture of two compounds": {
-       "en": "A compound particle has DIFFERENT atoms joined. These particles each have one kind of atom, so they are elements.",
-       "zh": "化合物粒子里有不同的原子结合。这些粒子每个只有一种原子，所以是单质。"
+      "(−2, −1)": {
+       "en": "In a horizontal line like y = 1 the x never changes. Only y moves.",
+       "zh": "在水平的线 y = 1 中反射，x 不变，只有 y 变。"
       },
-      "pure element": {
-       "en": "A pure element has only ONE kind of particle. Here there are two kinds.",
-       "zh": "纯单质只有一种粒子。这里有两种。"
-      }
-     },
-     "qzh": "一张粒子图有两种粒子，每种都只由一种原子组成。这是……",
-     "ozh": {
-      "mixture of two elements": "两种单质的混合物",
-      "compound": "化合物",
-      "mixture of two compounds": "两种化合物的混合物",
-      "pure element": "纯单质"
-     },
-     "example": {
-      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
-      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
-     },
-     "img": "lyra/a2-sort.svg"
-    },
-    {
-     "q": "Which is a CHEMICAL change?",
-     "options": [
-      "melting ice",
-      "dissolving sugar",
-      "burning paper",
-      "cutting paper"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "A chemical change makes a NEW substance and cannot easily be reversed. Burning paper makes ash, smoke and gases, and you cannot turn them back into paper.",
-      "zh": "化学变化产生新物质，不容易逆转。烧纸会产生灰、烟和气体，没法变回纸。"
-     },
-     "wrong": {
-      "melting ice": {
-       "en": "Melting is a change of STATE. It is still water and can freeze again: physical.",
-       "zh": "熔化是状态变化，还是水，可以再冻起来：物理变化。"
-      },
-      "dissolving sugar": {
-       "en": "The sugar is still there (the water tastes sweet) and you can get it back by evaporating: physical.",
-       "zh": "糖还在（水是甜的），蒸发后可以拿回来：物理变化。"
-      },
-      "cutting paper": {
-       "en": "Cut paper is still paper, just smaller pieces: physical.",
-       "zh": "剪开的纸还是纸，只是变小了：物理变化。"
-      }
-     },
-     "qzh": "哪个是化学变化？",
-     "ozh": {
-      "melting ice": "冰融化",
-      "dissolving sugar": "糖溶解",
-      "burning paper": "烧纸",
-      "cutting paper": "剪纸"
-     },
-     "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
-     },
-     "img": "lyra/a6-chemical.svg"
-    },
-    {
-     "q": "zinc + sulfur → ?",
-     "options": [
-      "zinc sulfate",
-      "zinc sulfide",
-      "sulfur zinc",
-      "zincur"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Metal first, then sulfur → sulfide. No oxygen, so not \"-ate\".",
-      "zh": "先写金属，sulfur 变 sulfide。没有氧，所以不是 \"-ate\"。"
-     },
-     "wrong": {
-      "zinc sulfate": {
-       "en": "-ate means oxygen is ALSO in it (sulfate = sulfur + oxygen). Only zinc and sulfur reacted, so -ide.",
-       "zh": "-ate 表示里面还有氧（sulfate = 硫 + 氧）。只有锌和硫反应，所以用 -ide。"
-      },
-      "sulfur zinc": {
-       "en": "The metal comes FIRST, and the non-metal ending changes to -ide.",
-       "zh": "金属在前，非金属的词尾改成 -ide。"
-      },
-      "zincur": {
-       "en": "Chemical names are never squashed together like this. Metal name, then non-metal with -ide.",
-       "zh": "化学名称不会这样拼在一起。金属名称，再加非金属 -ide。"
-      }
-     },
-     "qzh": "锌 + 硫 → ?（选正确的英文名称）",
-     "ozh": {
-      "zinc sulfate": "",
-      "zinc sulfide": "",
-      "sulfur zinc": "",
-      "zincur": ""
-     },
-     "example": {
-      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
-      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
-     },
-     "img": "lyra/a5-equations.svg"
-    },
-    {
-     "q": "James had 2.0 g iron and got 2.8 g iron sulfide. Why?",
-     "options": [
-      "The heat added mass",
-      "Sulfur atoms joined onto the iron",
-      "The scale was wrong",
-      "Iron got bigger"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The 0.8 g extra is the sulfur that joined. Atoms are never lost or made.",
-      "zh": "多出来的0.8克是结合进去的硫。原子不会消失也不会凭空出现。"
-     },
-     "wrong": {
-      "The heat added mass": {
-       "en": "Heat is energy, not matter. It has no mass to add.",
-       "zh": "热是能量，不是物质，不会增加质量。"
-      },
-      "The scale was wrong": {
-       "en": "The extra 0.8 g is exactly what we expect: the sulfur that joined. No need to blame the scale.",
-       "zh": "多出的 0.8 克正是我们预期的：结合上去的硫。不用怪秤。"
-      },
-      "Iron got bigger": {
-       "en": "Getting bigger does not add mass. Atoms are never made from nothing; the extra atoms are sulfur.",
-       "zh": "变大不会增加质量。原子不会凭空产生，多出来的原子是硫。"
-      }
-     },
-     "qzh": "James 用了 2.0 g 铁，得到 2.8 g 硫化亚铁。为什么？",
-     "ozh": {
-      "The heat added mass": "加热增加了质量",
-      "Sulfur atoms joined onto the iron": "硫原子结合到了铁上",
-      "The scale was wrong": "秤坏了",
-      "Iron got bigger": "铁变大了"
-     },
-     "example": {
-      "en": "Iron + sulfur just mixed: a magnet still pulls the iron out. After heating they join into iron sulfide, a new compound, and the magnet no longer picks it up.",
-      "zh": "铁和硫只是混合时，磁铁能把铁吸出来。加热后变成硫化铁（新的化合物），磁铁就吸不动了。"
-     },
-     "img": "lyra/a6-iron-sulfur.svg"
-    },
-    {
-     "q": "In iron + sulfur → iron sulfide, the reactants are...",
-     "options": [
-      "iron and sulfur",
-      "iron sulfide",
-      "sulfur only",
-      "iron sulfide and iron"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Reactants are what you start with, on the left.",
-      "zh": "反应物是开始时的物质，在左边。"
-     },
-     "wrong": {
-      "iron sulfide": {
-       "en": "Iron sulfide is the PRODUCT, on the right of the arrow.",
-       "zh": "硫化亚铁是生成物，在箭头右边。"
-      },
-      "sulfur only": {
-       "en": "Both substances on the left are reactants: iron AND sulfur.",
-       "zh": "左边的两种物质都是反应物：铁和硫。"
-      },
-      "iron sulfide and iron": {
-       "en": "Iron sulfide is made, not started with, so it is not a reactant.",
-       "zh": "硫化亚铁是生成的，不是开始就有的，所以不是反应物。"
-      }
-     },
-     "qzh": "在“铁 + 硫 → 硫化亚铁”里，反应物是……",
-     "ozh": {
-      "iron and sulfur": "铁和硫",
-      "iron sulfide": "硫化亚铁",
-      "sulfur only": "只有硫",
-      "iron sulfide and iron": "硫化亚铁和铁"
-     },
-     "example": {
-      "en": "Iron + sulfur just mixed: a magnet still pulls the iron out. After heating they join into iron sulfide, a new compound, and the magnet no longer picks it up.",
-      "zh": "铁和硫只是混合时，磁铁能把铁吸出来。加热后变成硫化铁（新的化合物），磁铁就吸不动了。"
-     },
-     "img": "lyra/a6-iron-sulfur.svg"
-    },
-    {
-     "q": "Which is a COMPOUND?",
-     "options": [
-      "CO₂",
-      "O₂",
-      "N₂",
-      "Cu"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A compound has two or more DIFFERENT elements chemically joined. CO₂ has two capital letters (C and O), so it is a compound.",
-      "zh": "化合物是两种或更多不同元素化学结合。CO₂ 有两个大写字母（C 和 O），所以是化合物。"
-     },
-     "wrong": {
-      "O₂": {
-       "en": "O₂ is two atoms of the SAME element, so it is an element.",
-       "zh": "O₂ 是两个同种原子，是单质。"
-      },
-      "N₂": {
-       "en": "N₂ is two atoms of the SAME element, so it is an element.",
-       "zh": "N₂ 是两个同种原子，是单质。"
-      },
-      "Cu": {
-       "en": "Cu (copper) has one capital letter: an element.",
-       "zh": "Cu（铜）只有一个大写字母：单质。"
-      }
-     },
-     "qzh": "哪个是化合物？",
-     "example": {
-      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
-      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
-     },
-     "img": "lyra/a2-sort.svg"
-    },
-    {
-     "q": "In iron + sulfur → iron sulfide, the reactants are...",
-     "options": [
-      "iron and sulfur",
-      "iron sulfide",
-      "sulfur only",
-      "iron sulfide and iron"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Reactants are what you start with, on the left.",
-      "zh": "反应物是开始时的物质，在左边。"
-     },
-     "wrong": {
-      "iron sulfide": {
-       "en": "Iron sulfide is the PRODUCT, on the right of the arrow.",
-       "zh": "硫化亚铁是生成物，在箭头右边。"
-      },
-      "sulfur only": {
-       "en": "Both substances on the left are reactants: iron AND sulfur.",
-       "zh": "左边的两种物质都是反应物：铁和硫。"
-      },
-      "iron sulfide and iron": {
-       "en": "Iron sulfide is made, not started with, so it is not a reactant.",
-       "zh": "硫化亚铁是生成的，不是开始就有的，所以不是反应物。"
-      }
-     },
-     "qzh": "在“铁 + 硫 → 硫化亚铁”里，反应物是……",
-     "ozh": {
-      "iron and sulfur": "铁和硫",
-      "iron sulfide": "硫化亚铁",
-      "sulfur only": "只有硫",
-      "iron sulfide and iron": "硫化亚铁和铁"
-     },
-     "example": {
-      "en": "Iron + sulfur just mixed: a magnet still pulls the iron out. After heating they join into iron sulfide, a new compound, and the magnet no longer picks it up.",
-      "zh": "铁和硫只是混合时，磁铁能把铁吸出来。加热后变成硫化铁（新的化合物），磁铁就吸不动了。"
-     },
-     "img": "lyra/a6-iron-sulfur.svg"
-    },
-    {
-     "q": "magnesium + oxygen → ?",
-     "options": [
-      "magnesium oxide",
-      "magnesium oxygenide",
-      "magnesium dioxide",
-      "oxygen magnesium"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Metal + oxygen → metal OXIDE. Keep the metal name first and change oxygen to oxide. MgO has one oxygen, so no prefix: magnesium oxide.",
-      "zh": "金属 + 氧 → 金属氧化物。金属名称在前，oxygen 改成 oxide。MgO 只有一个氧，不加前缀：magnesium oxide（氧化镁）。"
-     },
-     "wrong": {
-      "magnesium oxygenide": {
-       "en": "Oxygen's -ide form is \"oxide\", not \"oxygenide\".",
-       "zh": "oxygen 加 -ide 的形式是 oxide，不是 oxygenide。"
-      },
-      "magnesium dioxide": {
-       "en": "Di- means 2 oxygens. Magnesium oxide (MgO) has only one.",
-       "zh": "di- 表示 2 个氧。氧化镁（MgO）只有一个。"
-      },
-      "oxygen magnesium": {
-       "en": "The metal comes FIRST, and oxygen changes to oxide at the end.",
-       "zh": "金属在前，oxygen 在后面改成 oxide。"
-      }
-     },
-     "qzh": "镁 + 氧 → ?（选正确的英文名称）",
-     "ozh": {
-      "magnesium oxide": "",
-      "magnesium oxygenide": "",
-      "magnesium dioxide": "",
-      "oxygen magnesium": ""
-     },
-     "example": {
-      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
-      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
-     },
-     "img": "lyra/a5-equations.svg"
-    },
-    {
-     "q": "Which of these is a compound?",
-     "options": [
-      "carbon monoxide",
-      "magnesium",
-      "bromine",
-      "brass"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Carbon monoxide (CO) has two different elements joined. Magnesium and bromine are elements. Brass is a mixture.",
-      "zh": "一氧化碳 (CO) 有两种不同的元素结合。镁和溴是元素。黄铜是混合物。"
-     },
-     "wrong": {
-      "magnesium": {
-       "en": "Magnesium (Mg) has one kind of atom, so it is an element.",
-       "zh": "镁（Mg）只有一种原子，是单质。"
-      },
-      "bromine": {
-       "en": "Bromine (Br₂) has one kind of atom, so it is an element.",
-       "zh": "溴（Br₂）只有一种原子，是单质。"
-      },
-      "brass": {
-       "en": "Brass is copper and zinc mixed, not joined: a mixture (an alloy).",
-       "zh": "黄铜是铜和锌混合，没有结合：混合物（合金）。"
-      }
-     },
-     "qzh": "下面哪个是化合物？",
-     "ozh": {
-      "carbon monoxide": "一氧化碳",
-      "magnesium": "镁",
-      "bromine": "溴",
-      "brass": "黄铜"
-     },
-     "example": {
-      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
-      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
-     },
-     "img": "lyra/a2-sort.svg"
-    },
-    {
-     "q": "A particle diagram shows two kinds of particle, each made of only one kind of atom. This is a...",
-     "options": [
-      "mixture of two elements",
-      "compound",
-      "mixture of two compounds",
-      "pure element"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Two kinds of particle = mixture. Each particle one kind of atom = elements.",
-      "zh": "两种粒子 = 混合物。每个粒子只有一种原子 = 元素。"
-     },
-     "wrong": {
-      "compound": {
-       "en": "In a compound the different atoms are JOINED in each particle. Here each particle has only one kind of atom.",
-       "zh": "化合物的每个粒子里不同的原子是结合的。这里每个粒子只有一种原子。"
-      },
-      "mixture of two compounds": {
-       "en": "A compound particle has DIFFERENT atoms joined. These particles each have one kind of atom, so they are elements.",
-       "zh": "化合物粒子里有不同的原子结合。这些粒子每个只有一种原子，所以是单质。"
-      },
-      "pure element": {
-       "en": "A pure element has only ONE kind of particle. Here there are two kinds.",
-       "zh": "纯单质只有一种粒子。这里有两种。"
-      }
-     },
-     "qzh": "一张粒子图有两种粒子，每种都只由一种原子组成。这是……",
-     "ozh": {
-      "mixture of two elements": "两种单质的混合物",
-      "compound": "化合物",
-      "mixture of two compounds": "两种化合物的混合物",
-      "pure element": "纯单质"
-     },
-     "example": {
-      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
-      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
-     },
-     "img": "lyra/a2-sort.svg"
-    },
-    {
-     "q": "Which is a MIXTURE?",
-     "options": [
-      "water (H₂O)",
-      "air",
-      "oxygen (O₂)",
-      "carbon dioxide (CO₂)"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Air is many gases mixed, not joined.",
-      "zh": "空气是很多气体混在一起，没有结合。"
-     },
-     "wrong": {
-      "water (H₂O)": {
-       "en": "Water has one formula, H₂O: hydrogen and oxygen joined, a compound.",
-       "zh": "水有一个化学式 H₂O：氢和氧结合，是化合物。"
-      },
-      "oxygen (O₂)": {
-       "en": "O₂ has one kind of atom, so it is an element.",
-       "zh": "O₂ 只有一种原子，是单质。"
-      },
-      "carbon dioxide (CO₂)": {
-       "en": "CO₂ has one formula: carbon and oxygen joined, a compound.",
-       "zh": "CO₂ 有一个化学式：碳和氧结合，是化合物。"
-      }
-     },
-     "qzh": "哪个是混合物？",
-     "ozh": {
-      "water (H₂O)": "水（H₂O）",
-      "air": "空气",
-      "oxygen (O₂)": "氧气（O₂）",
-      "carbon dioxide (CO₂)": "二氧化碳（CO₂）"
-     },
-     "example": {
-      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
-      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
-     },
-     "img": "lyra/a2-sort.svg"
-    },
-    {
-     "q": "The symbol for iron is...",
-     "options": [
-      "Fe",
-      "I",
-      "Ir",
-      "In"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Iron's symbol is Fe, from its Latin name \"ferrum\". Some symbols come from old Latin names: Fe (iron), Cu (copper), Na (sodium), Au (gold).",
-      "zh": "铁的符号是 Fe，来自拉丁文 ferrum。有些符号来自古拉丁文：Fe（铁）、Cu（铜）、Na（钠）、Au（金）。"
-     },
-     "wrong": {
-      "I": {
-       "en": "I is IODINE.",
-       "zh": "I 是碘。"
-      },
-      "Ir": {
-       "en": "Ir is IRIDIUM, a different metal.",
-       "zh": "Ir 是铱，是另一种金属。"
-      },
-      "In": {
-       "en": "In is INDIUM, a different metal.",
-       "zh": "In 是铟，是另一种金属。"
-      }
-     },
-     "qzh": "铁的符号是……",
-     "example": {
-      "en": "Each element has a symbol: H = hydrogen, O = oxygen, Na = sodium (from Latin). First letter capital, second small.",
-      "zh": "每个元素有符号：H = 氢，O = 氧，Na = 钠。第一个字母大写，第二个小写。"
-     },
-     "img": "lyra/a4-symbols.svg"
-    },
-    {
-     "q": "Reflect the point (3, 2) in y = −x. Where does it go?",
-     "qzh": "把点 (3, 2) 沿直线 y = −x反射。它到哪里？",
-     "options": [
-      "(2, 3)",
-      "(−3, −2)",
-      "(−2, 3)",
-      "(−2, −3)"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "In y = −x the two numbers swap AND both change sign: (3, 2) → (−2, −3).",
-      "zh": "沿 y = −x 反射，两个数交换，并且都变号：(3, 2) → (−2, −3)。"
-     },
-     "wrong": {
-      "(2, 3)": {
-       "en": "This swaps the numbers. Swapping is only for the line y = x.",
-       "zh": "这是交换两个数，只适用于直线 y = x。"
-      },
-      "(−3, −2)": {
-       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
-       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
-      },
-      "(−2, 3)": {
-       "en": "Check the rule for y = −x in the table: this is not it.",
-       "zh": "再看一下表里 y = −x 的规律：不是这样。"
+      "(4, 2)": {
+       "en": "Count the squares from the point to y = 1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 y = 1 的格数。像必须在另一边相同的距离。"
       }
      },
      "example": {
@@ -2904,6 +2128,29 @@
       "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
      },
      "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "A corner is 3 squares to the LEFT of a vertical mirror line. Where is its image?",
+     "qzh": "一个顶点在竖直镜面线左边 3 格。它的像在哪里？",
+     "options": [
+      "3 squares to the right",
+      "6 squares to the right"
+     ],
+     "answer": 0,
+     "ozh": {
+      "3 squares to the right": "右边 3 格",
+      "6 squares to the right": "右边 6 格"
+     },
+     "why": {
+      "en": "The image is the same distance away on the other side: 3 squares to the right of the line.",
+      "zh": "像在另一边相同的距离：线的右边 3 格。"
+     },
+     "wrong": {
+      "6 squares to the right": {
+       "en": "6 is the distance between the corner and its image. From the LINE it is only 3.",
+       "zh": "6 是顶点和像之间的距离。到镜面线只有 3 格。"
+      }
+     }
     },
     {
      "q": "How many lines of symmetry does a parallelogram have?",
@@ -2936,95 +2183,91 @@
      "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
-     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
+     "q": "How many lines of symmetry does an equilateral triangle have?",
+     "qzh": "等边三角形有几条对称轴？",
      "options": [
-      "(−3, 2)",
-      "(3, −1)",
-      "(−3, −2)",
-      "(3, −2)"
+      "2",
+      "4",
+      "3",
+      "5"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
-      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
-      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
+      "en": "An equilateral triangle has 3 lines: one from each corner to the middle of the opposite side.",
+      "zh": "等边三角形有 3 条：每个顶点到对边中点各一条。"
      },
      "wrong": {
-      "(−3, 2)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
+      "2": {
+       "en": "Too few. Look again: the equilateral triangle has 3 lines where both halves match.",
+       "zh": "太少了。再看看：等边三角形有 3 条线能让两半完全重合。"
       },
-      "(3, −1)": {
-       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
+      "4": {
+       "en": "Too many. Fold the equilateral triangle along each line you counted: only 3 folds work.",
+       "zh": "太多了。沿你数的每条线对折等边三角形：只有 3 条能完全重合。"
       },
-      "(−3, −2)": {
-       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
-       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      "5": {
+       "en": "Too many. Fold the equilateral triangle along each line you counted: only 3 folds work.",
+       "zh": "太多了。沿你数的每条线对折等边三角形：只有 3 条能完全重合。"
       }
      },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
+     "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "A corner of shape A is at (1, 4). The matching corner of shape B is at (7, 4). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (1, 4)，图形 B 的对应顶点在 (7, 4)。A 是沿哪条线反射的？",
+     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
      "options": [
-      "x = 6",
-      "x = 4",
-      "y = 4",
-      "x = 5"
+      "y = 10",
+      "y = −2",
+      "x = −2",
+      "y = −1"
      ],
      "answer": 1,
      "why": {
-      "en": "The mirror line is halfway between matching corners: (1 + 7) ÷ 2 = 8 ÷ 2 = 4. So the line is x = 4. Full answer: Shape A has been reflected in the line x = 4 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。所以是 x = 4。完整答案：Shape A has been reflected in the line x = 4 to give shape B。"
+      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
      },
      "wrong": {
-      "x = 6": {
+      "y = 10": {
        "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
        "zh": "这是两个顶点之间的距离。镜面线在中点。"
       },
-      "y = 4": {
-       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
-       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
       },
-      "x = 5": {
-       "en": "Close, but check the halfway point again: (1 + 7) ÷ 2 = 8 ÷ 2 = 4.",
-       "zh": "接近了，再算一次中点：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。"
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
       }
      },
      "img": "lyra/ms6-describe.svg"
     },
     {
-     "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
-     "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
+     "q": "Reflect the point (2, 5) in y = x. Where does it go?",
+     "qzh": "把点 (2, 5) 沿直线 y = x反射。它到哪里？",
      "options": [
-      "(1, −3)",
-      "(1, −5)",
-      "(−3, 3)",
-      "(1, −4)"
+      "(−5, −2)",
+      "(−2, 5)",
+      "(2, −5)",
+      "(5, 2)"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
-      "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
-      "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
+      "en": "In y = x the two numbers swap places: (2, 5) → (5, 2).",
+      "zh": "沿 y = x 反射，两个数交换位置：(2, 5) → (5, 2)。"
      },
      "wrong": {
-      "(1, −3)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = −1.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = −1。"
+      "(−5, −2)": {
+       "en": "This swaps and changes both signs. That is only for the line y = −x.",
+       "zh": "这是交换并都变号，只适用于直线 y = −x。"
       },
-      "(−3, 3)": {
-       "en": "In a horizontal line like y = −1 the x never changes. Only y moves.",
-       "zh": "在水平的线 y = −1 中反射，x 不变，只有 y 变。"
+      "(−2, 5)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for y = x.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 y = x。"
       },
-      "(1, −4)": {
-       "en": "Count the squares from the point to y = −1 again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 y = −1 的格数。像必须在另一边相同的距离。"
+      "(2, −5)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = x.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = x。"
       }
      },
      "example": {
@@ -3100,6 +2343,564 @@
       "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
      },
      "img": "lyra/ms5-rules.svg"
+    }
+   ]
+  },
+  {
+   "id": "hw-20261211-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "A",
+   "title": {
+    "en": "Science homework · A4, A5",
+    "zh": "科学作业 · A4, A5"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (A4, A5), then answer.",
+    "zh": "先读科学课本页面（A4, A5），再答题。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on chemical symbols and formulae; word equations and naming compounds.",
+    "zh": "我现在能回答关于化学符号和化学式；文字方程式和化合物命名的问题。"
+   },
+   "questions": [
+    {
+     "q": "Sodium + chlorine → ?",
+     "options": [
+      "sodium chloride",
+      "sodium chlorine",
+      "chlorine sodide",
+      "sodium chlorate"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Metal + non-metal: keep the metal name first and change the non-metal ending to -IDE. Chlorine → chloride, so sodium chloride (table salt).",
+      "zh": "金属 + 非金属：金属名称在前不变，非金属词尾改成 -ide。chlorine → chloride，所以是 sodium chloride（食盐）。"
+     },
+     "wrong": {
+      "sodium chlorine": {
+       "en": "The non-metal must change its ending: chlorine → chloride.",
+       "zh": "非金属要改词尾：chlorine → chloride。"
+      },
+      "chlorine sodide": {
+       "en": "The METAL comes first and keeps its name; only the non-metal gets -ide.",
+       "zh": "金属在前、名称不变；只有非金属加 -ide。"
+      },
+      "sodium chlorate": {
+       "en": "-ate means oxygen is also in it. Only sodium and chlorine reacted, so -ide.",
+       "zh": "-ate 表示里面还有氧。只有钠和氯反应，所以用 -ide。"
+      }
+     },
+     "qzh": "钠 + 氯 → ?（选正确的英文名称）",
+     "ozh": {
+      "sodium chloride": "",
+      "sodium chlorine": "",
+      "chlorine sodide": "",
+      "sodium chlorate": ""
+     },
+     "example": {
+      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
+      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
+     },
+     "img": "lyra/a5-equations.svg"
+    },
+    {
+     "q": "How many atoms are in 3 molecules of CO₂?",
+     "options": [
+      "9",
+      "6",
+      "5",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "One CO₂ has 1 carbon + 2 oxygens = 3 atoms. Three molecules: 3 × 3 = 9 atoms.",
+      "zh": "一个 CO₂ 有 1 个碳 + 2 个氧 = 3 个原子。三个分子：3 × 3 = 9 个原子。"
+     },
+     "wrong": {
+      "6": {
+       "en": "6 is only the OXYGEN atoms (3 × 2). Add the 3 carbons too.",
+       "zh": "6 只是氧原子（3 × 2），还要加上 3 个碳。"
+      },
+      "5": {
+       "en": "5 is 3 + 2, adding instead of multiplying. Each of the 3 molecules has 3 atoms.",
+       "zh": "5 是 3 + 2，加了而没有乘。3 个分子每个有 3 个原子。"
+      },
+      "3": {
+       "en": "3 is the atoms in ONE molecule, or the number of molecules. There are 3 molecules of 3 atoms.",
+       "zh": "3 是一个分子的原子数，或者是分子数。这里是 3 个分子，每个 3 个原子。"
+      }
+     },
+     "qzh": "3 个 CO₂ 分子里有几个原子？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "How many OXYGEN atoms are in 6 molecules of CO₂?",
+     "options": [
+      "2",
+      "6",
+      "12",
+      "18"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Each CO₂ molecule has 2 oxygen atoms. 6 molecules × 2 oxygens each = 12 oxygen atoms.",
+      "zh": "每个 CO₂ 分子有 2 个氧原子。6 个分子 × 每个 2 个氧 = 12 个氧原子。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 is the oxygens in ONE molecule. There are 6 molecules.",
+       "zh": "2 是一个分子里的氧。这里有 6 个分子。"
+      },
+      "6": {
+       "en": "6 is the number of molecules. Each one has 2 oxygens, so multiply.",
+       "zh": "6 是分子数。每个有 2 个氧，要相乘。"
+      },
+      "18": {
+       "en": "18 is 6 × 3, counting ALL the atoms (C and O). The question asks only for oxygen.",
+       "zh": "18 是 6 × 3，把所有原子（C 和 O）都算了。题目只问氧。"
+      }
+     },
+     "qzh": "6 个 CO₂ 分子里有几个氧原子？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "CO₂ is called carbon...",
+     "options": [
+      "monoxide",
+      "dioxide"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "CO₂ has 2 oxygens. The prefix for 2 is di-: carbon DIoxide.",
+      "zh": "CO₂ 有 2 个氧。表示 2 的前缀是 di-：carbon dioxide（二氧化碳）。"
+     },
+     "wrong": {
+      "monoxide": {
+       "en": "Mono = 1. Carbon monoxide is CO, with only one oxygen.",
+       "zh": "mono = 1。一氧化碳是 CO，只有一个氧。"
+      }
+     },
+     "qzh": "CO₂ 叫 carbon……（二氧化碳）",
+     "ozh": {
+      "monoxide": "",
+      "dioxide": ""
+     }
+    },
+    {
+     "q": "How many atoms are in ONE molecule of H₂SO₄?",
+     "options": [
+      "7",
+      "6",
+      "4",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Add up every small number (no number means 1): H₂ = 2, S = 1, O₄ = 4. 2 + 1 + 4 = 7 atoms.",
+      "zh": "把所有小数字加起来（没写数字就是 1）：H₂ = 2，S = 1，O₄ = 4。2 + 1 + 4 = 7 个原子。"
+     },
+     "wrong": {
+      "6": {
+       "en": "6 forgets the S, which counts as 1 even though no number is written.",
+       "zh": "6 漏了 S，没写数字也算 1 个。"
+      },
+      "4": {
+       "en": "4 counts only the oxygens.",
+       "zh": "4 只数了氧。"
+      },
+      "3": {
+       "en": "3 counts the number of different ELEMENTS (H, S, O), not atoms.",
+       "zh": "3 是元素种类数（H、S、O），不是原子数。"
+      }
+     },
+     "qzh": "一个 H₂SO₄ 分子里有几个原子？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "In magnesium + oxygen → magnesium oxide, the product is...",
+     "options": [
+      "magnesium oxide",
+      "oxygen"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Products are what is MADE, written on the right of the arrow. Magnesium oxide is on the right.",
+      "zh": "生成物是生成的东西，写在箭头右边。氧化镁在右边。"
+     },
+     "wrong": {
+      "oxygen": {
+       "en": "Oxygen is on the LEFT: it is a reactant, something you start with.",
+       "zh": "氧在左边：是反应物，是开始时就有的。"
+      }
+     },
+     "qzh": "在“镁 + 氧 → 氧化镁”里，生成物是……",
+     "ozh": {
+      "magnesium oxide": "氧化镁",
+      "oxygen": "氧"
+     }
+    },
+    {
+     "q": "How many hydrogen atoms are in 3H₂O?",
+     "options": [
+      "6",
+      "5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The big 3 means 3 molecules. Each H₂O has 2 hydrogens, so 3 × 2 = 6 hydrogen atoms.",
+      "zh": "大的 3 表示 3 个分子。每个 H₂O 有 2 个氢，所以 3 × 2 = 6 个氢原子。"
+     },
+     "wrong": {
+      "5": {
+       "en": "5 is 3 + 2, adding. There are 3 molecules with 2 hydrogens EACH, so multiply.",
+       "zh": "5 是 3 + 2，加了。3 个分子每个有 2 个氢，要相乘。"
+      }
+     },
+     "qzh": "3H₂O 里有几个氢原子？"
+    },
+    {
+     "q": "SO₂ is called...",
+     "options": [
+      "sulfur dioxide",
+      "sulfur monoxide",
+      "sulfur oxide",
+      "sulfide dioxide"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Name the first element, then the second with -ide, and add a prefix to count the atoms: mono = 1, di = 2, tri = 3. SO₂ has 2 oxygens, so sulfur DIoxide.",
+      "zh": "先写第一种元素，第二种改成 -ide，再加前缀表示原子数：mono = 1，di = 2，tri = 3。SO₂ 有 2 个氧，所以是 sulfur dioxide（二氧化硫）。"
+     },
+     "wrong": {
+      "sulfur monoxide": {
+       "en": "Mono = 1. SO₂ has TWO oxygens, so di-.",
+       "zh": "mono = 1。SO₂ 有两个氧，所以用 di-。"
+      },
+      "sulfur oxide": {
+       "en": "This does not say HOW MANY oxygens. The small 2 needs the prefix di-.",
+       "zh": "这没说有几个氧。小的 2 要用前缀 di-。"
+      },
+      "sulfide dioxide": {
+       "en": "The FIRST element keeps its normal name (sulfur). Only the second gets -ide.",
+       "zh": "第一种元素用原名（sulfur），只有第二种加 -ide。"
+      }
+     },
+     "qzh": "SO₂ 叫……（选正确的英文名称）",
+     "ozh": {
+      "sulfur dioxide": "",
+      "sulfur monoxide": "",
+      "sulfur oxide": "",
+      "sulfide dioxide": ""
+     },
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "zinc + sulfur → ?",
+     "options": [
+      "zinc sulfate",
+      "zinc sulfide",
+      "sulfur zinc",
+      "zincur"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Metal first, then sulfur → sulfide. No oxygen, so not \"-ate\".",
+      "zh": "先写金属，sulfur 变 sulfide。没有氧，所以不是 \"-ate\"。"
+     },
+     "wrong": {
+      "zinc sulfate": {
+       "en": "-ate means oxygen is ALSO in it (sulfate = sulfur + oxygen). Only zinc and sulfur reacted, so -ide.",
+       "zh": "-ate 表示里面还有氧（sulfate = 硫 + 氧）。只有锌和硫反应，所以用 -ide。"
+      },
+      "sulfur zinc": {
+       "en": "The metal comes FIRST, and the non-metal ending changes to -ide.",
+       "zh": "金属在前，非金属的词尾改成 -ide。"
+      },
+      "zincur": {
+       "en": "Chemical names are never squashed together like this. Metal name, then non-metal with -ide.",
+       "zh": "化学名称不会这样拼在一起。金属名称，再加非金属 -ide。"
+      }
+     },
+     "qzh": "锌 + 硫 → ?（选正确的英文名称）",
+     "ozh": {
+      "zinc sulfate": "",
+      "zinc sulfide": "",
+      "sulfur zinc": "",
+      "zincur": ""
+     },
+     "example": {
+      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
+      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
+     },
+     "img": "lyra/a5-equations.svg"
+    },
+    {
+     "q": "Ratio of carbon : oxygen in CO₂?",
+     "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "3 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Read the formula: CO₂ = 1 carbon (no number means 1) and 2 oxygens. Write the ratio in the same order as the question: carbon : oxygen = 1 : 2.",
+      "zh": "看化学式：CO₂ = 1 个碳（没写数字就是 1）和 2 个氧。按题目的顺序写比：碳 : 氧 = 1 : 2。"
+     },
+     "wrong": {
+      "2 : 1": {
+       "en": "This is oxygen : carbon, the wrong order. The question asks carbon first.",
+       "zh": "这是氧 : 碳，顺序反了。题目要碳在前。"
+      },
+      "1 : 1": {
+       "en": "That would be CO (carbon monoxide). The small 2 means two oxygens.",
+       "zh": "那是 CO（一氧化碳）。小的 2 表示两个氧。"
+      },
+      "3 : 1": {
+       "en": "There are 3 atoms in TOTAL, but the ratio compares carbon (1) with oxygen (2).",
+       "zh": "总共有 3 个原子，但比是碳（1）比氧（2）。"
+      }
+     },
+     "qzh": "CO₂ 里碳 : 氧的比是多少？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    }
+   ]
+  },
+  {
+   "id": "science-1209-task",
+   "type": "guided",
+   "icon": "✏️",
+   "title": {
+    "en": "Formulae and naming · Write or draw",
+    "zh": "化学式与命名 · 书写或绘图"
+   },
+   "intro": {
+    "en": "Try on paper before revealing the model answer.",
+    "zh": "先在纸上作答，再查看示范答案。"
+   },
+   "items": [
+    {
+     "section": {
+      "en": "Formulae and naming",
+      "zh": "化学式与命名"
+     },
+     "q": "Count the atoms in three molecules of NH₃. Then write the word equation for iron reacting with sulfur.",
+     "qzh": "数出 3 个 NH₃ 分子里的原子总数，然后写出铁与硫反应的文字方程式。",
+     "hint": {
+      "en": "Use the Main Book linked on this day.",
+      "zh": "查看当天链接的主课本章节。"
+     },
+     "steps": [
+      {
+       "en": "3 × (1 + 3) = 12 atoms. Iron + sulfur → iron sulfide.",
+       "zh": "3 × (1 + 3) = 12 个原子。铁 + 硫 → 硫化铁。"
+      }
+     ],
+     "answer": "3 × (1 + 3) = 12 atoms. Iron + sulfur → iron sulfide.",
+     "why": {
+      "en": "Compare your reasoning with the model answer.",
+      "zh": "把你的思路与示范答案比较。"
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now explain my reasoning about formulae and naming.",
+    "zh": "我现在能用科学词汇解释自己的思路。"
+   },
+   "subject": "science"
+  },
+  {
+   "id": "science-1221-task",
+   "type": "guided",
+   "icon": "✏️",
+   "title": {
+    "en": "Changes and evidence · Write or draw",
+    "zh": "变化与证据 · 书写或绘图"
+   },
+   "intro": {
+    "en": "Try on paper before revealing the model answer.",
+    "zh": "先在纸上作答，再查看示范答案。"
+   },
+   "items": [
+    {
+     "section": {
+      "en": "Changes and evidence",
+      "zh": "变化与证据"
+     },
+     "q": "Write the products when copper reacts with chlorine. Explain why this is a chemical change.",
+     "qzh": "写出铜和氯反应的生成物，并解释为什么这是化学变化。",
+     "hint": {
+      "en": "Use the Main Book linked on this day.",
+      "zh": "查看当天链接的主课本章节。"
+     },
+     "steps": [
+      {
+       "en": "Copper + chlorine → copper chloride. A new substance forms.",
+       "zh": "铜 + 氯 → 氯化铜。这个反应生成了新物质。"
+      }
+     ],
+     "answer": "Copper + chlorine → copper chloride. A new substance forms.",
+     "why": {
+      "en": "Compare your reasoning with the model answer.",
+      "zh": "把你的思路与示范答案比较。"
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now explain my reasoning about changes and evidence.",
+    "zh": "我现在能用科学词汇解释自己的思路。"
+   },
+   "subject": "science"
+  },
+  {
+   "id": "class-20261213-maths",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MS",
+   "title": {
+    "en": "Maths class quiz · MS4, MS5, MS6",
+    "zh": "数学课堂小测 · MS4, MS5, MS6"
+   },
+   "subtitle": {
+    "en": "15 questions",
+    "zh": "15 道题"
+   },
+   "intro": {
+    "en": "Only maths (MS4, MS5, MS6) in this quiz. Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "这个小测只有数学（MS4, MS5, MS6）。先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on reflect a shape in a diagonal line; reflect a shape using the equation of a line; describe a reflection.",
+    "zh": "我现在能回答关于沿斜线反射图形；用直线方程反射图形；描述一个反射的问题。"
+   },
+   "questions": [
+    {
+     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
+     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
+     "options": [
+      "(−3, 2)",
+      "(3, −1)",
+      "(−3, −2)",
+      "(3, −2)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
+      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
+     },
+     "wrong": {
+      "(−3, 2)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
+      },
+      "(3, −1)": {
+       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
+      },
+      "(−3, −2)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "Reflect the point (−4, 1) in the y-axis. Where does it go?",
+     "qzh": "把点 (−4, 1) 沿y 轴反射。它到哪里？",
+     "options": [
+      "(−4, −1)",
+      "(3, 1)",
+      "(4, −1)",
+      "(4, 1)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "(−4, 1) is 4 squares left of the y-axis, so the image is 4 right of it: x = 4. The y stays 1. Answer: (4, 1).",
+      "zh": "(−4, 1) 在 the y-axis 的左边 4 格，所以像在它的右边 4 格：x = 4。y 不变，还是 1。答案：(4, 1)。"
+     },
+     "wrong": {
+      "(−4, −1)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for the y-axis.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 the y-axis。"
+      },
+      "(3, 1)": {
+       "en": "Count the squares from the point to the y-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the y-axis 的格数。像必须在另一边相同的距离。"
+      },
+      "(4, −1)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "How many lines of symmetry does a rectangle have?",
+     "qzh": "长方形有几条对称轴？",
+     "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
+      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
+     },
+     "wrong": {
+      "1": {
+       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
+       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
+      },
+      "3": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      },
+      "4": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      }
+     },
+     "img": "lyra/ms1-lines.svg"
     },
     {
      "q": "What is the order of rotational symmetry of a square?",
@@ -3132,6 +2933,289 @@
      "img": "lyra/ms2-orders.svg"
     },
     {
+     "q": "Reflect the point (−4, 1) in the y-axis. Where does it go?",
+     "qzh": "把点 (−4, 1) 沿y 轴反射。它到哪里？",
+     "options": [
+      "(−4, −1)",
+      "(3, 1)",
+      "(4, −1)",
+      "(4, 1)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "(−4, 1) is 4 squares left of the y-axis, so the image is 4 right of it: x = 4. The y stays 1. Answer: (4, 1).",
+      "zh": "(−4, 1) 在 the y-axis 的左边 4 格，所以像在它的右边 4 格：x = 4。y 不变，还是 1。答案：(4, 1)。"
+     },
+     "wrong": {
+      "(−4, −1)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for the y-axis.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 the y-axis。"
+      },
+      "(3, 1)": {
+       "en": "Count the squares from the point to the y-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the y-axis 的格数。像必须在另一边相同的距离。"
+      },
+      "(4, −1)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "Reflect the point (3, 2) in y = −x. Where does it go?",
+     "qzh": "把点 (3, 2) 沿直线 y = −x反射。它到哪里？",
+     "options": [
+      "(2, 3)",
+      "(−3, −2)",
+      "(−2, 3)",
+      "(−2, −3)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "In y = −x the two numbers swap AND both change sign: (3, 2) → (−2, −3).",
+      "zh": "沿 y = −x 反射，两个数交换，并且都变号：(3, 2) → (−2, −3)。"
+     },
+     "wrong": {
+      "(2, 3)": {
+       "en": "This swaps the numbers. Swapping is only for the line y = x.",
+       "zh": "这是交换两个数，只适用于直线 y = x。"
+      },
+      "(−3, −2)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      },
+      "(−2, 3)": {
+       "en": "Check the rule for y = −x in the table: this is not it.",
+       "zh": "再看一下表里 y = −x 的规律：不是这样。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "A corner of shape A is at (−4, −3). The matching corner of shape B is at (2, −3). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−4, −3)，图形 B 的对应顶点在 (2, −3)。A 是沿哪条线反射的？",
+     "options": [
+      "x = 6",
+      "y = −1",
+      "x = 0",
+      "x = −1"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1. So the line is x = −1. Full answer: Shape A has been reflected in the line x = −1 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。所以是 x = −1。完整答案：Shape A has been reflected in the line x = −1 to give shape B。"
+     },
+     "wrong": {
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "y = −1": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      },
+      "x = 0": {
+       "en": "Close, but check the halfway point again: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1.",
+       "zh": "接近了，再算一次中点：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
+     "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
+     "options": [
+      "(1, −3)",
+      "(1, −5)",
+      "(−3, 3)",
+      "(1, −4)"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
+      "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
+     },
+     "wrong": {
+      "(1, −3)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = −1.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = −1。"
+      },
+      "(−3, 3)": {
+       "en": "In a horizontal line like y = −1 the x never changes. Only y moves.",
+       "zh": "在水平的线 y = −1 中反射，x 不变，只有 y 变。"
+      },
+      "(1, −4)": {
+       "en": "Count the squares from the point to y = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 y = −1 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "Reflect the point (5, 1) in x = 2. Where does it go?",
+     "qzh": "把点 (5, 1) 沿直线 x = 2反射。它到哪里？",
+     "options": [
+      "(−5, 1)",
+      "(5, 3)",
+      "(−1, 1)",
+      "(0, 1)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "(5, 1) is 3 squares right of x = 2, so the image is 3 left of it: x = −1. The y stays 1. Answer: (−1, 1).",
+      "zh": "(5, 1) 在 x = 2 的右边 3 格，所以像在它的左边 3 格：x = −1。y 不变，还是 1。答案：(−1, 1)。"
+     },
+     "wrong": {
+      "(−5, 1)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = 2.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = 2。"
+      },
+      "(5, 3)": {
+       "en": "In a vertical line like x = 2 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = 2 中反射，y 不变，只有 x 变。"
+      },
+      "(0, 1)": {
+       "en": "Count the squares from the point to x = 2 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = 2 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "A corner of shape A is at (1, 4). The matching corner of shape B is at (7, 4). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (1, 4)，图形 B 的对应顶点在 (7, 4)。A 是沿哪条线反射的？",
+     "options": [
+      "x = 6",
+      "x = 4",
+      "y = 4",
+      "x = 5"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (1 + 7) ÷ 2 = 8 ÷ 2 = 4. So the line is x = 4. Full answer: Shape A has been reflected in the line x = 4 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。所以是 x = 4。完整答案：Shape A has been reflected in the line x = 4 to give shape B。"
+     },
+     "wrong": {
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "y = 4": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      },
+      "x = 5": {
+       "en": "Close, but check the halfway point again: (1 + 7) ÷ 2 = 8 ÷ 2 = 4.",
+       "zh": "接近了，再算一次中点：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
+     "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
+     "options": [
+      "(1, −3)",
+      "(1, −5)",
+      "(−3, 3)",
+      "(1, −4)"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
+      "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
+     },
+     "wrong": {
+      "(1, −3)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = −1.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = −1。"
+      },
+      "(−3, 3)": {
+       "en": "In a horizontal line like y = −1 the x never changes. Only y moves.",
+       "zh": "在水平的线 y = −1 中反射，x 不变，只有 y 变。"
+      },
+      "(1, −4)": {
+       "en": "Count the squares from the point to y = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 y = −1 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "A corner of A is at x = 1 and the matching corner of B is at x = 5 (same y). What is the mirror line?",
+     "qzh": "A 的顶点在 x = 1，B 的对应顶点在 x = 5（y 相同）。镜面线是哪条？",
+     "options": [
+      "x = 3",
+      "x = 4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Halfway between 1 and 5: (1 + 5) ÷ 2 = 6 ÷ 2 = 3. So the mirror line is x = 3.",
+      "zh": "1 和 5 的中间：(1 + 5) ÷ 2 = 6 ÷ 2 = 3。所以镜面线是 x = 3。"
+     },
+     "wrong": {
+      "x = 4": {
+       "en": "4 is the distance between them (5 − 1 = 4), not the halfway point.",
+       "zh": "4 是它们之间的距离（5 − 1 = 4），不是中点。"
+      }
+     }
+    },
+    {
+     "q": "Reflect the point (3, 2) in y = −x. Where does it go?",
+     "qzh": "把点 (3, 2) 沿直线 y = −x反射。它到哪里？",
+     "options": [
+      "(2, 3)",
+      "(−3, −2)",
+      "(−2, 3)",
+      "(−2, −3)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "In y = −x the two numbers swap AND both change sign: (3, 2) → (−2, −3).",
+      "zh": "沿 y = −x 反射，两个数交换，并且都变号：(3, 2) → (−2, −3)。"
+     },
+     "wrong": {
+      "(2, 3)": {
+       "en": "This swaps the numbers. Swapping is only for the line y = x.",
+       "zh": "这是交换两个数，只适用于直线 y = x。"
+      },
+      "(−3, −2)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      },
+      "(−2, 3)": {
+       "en": "Check the rule for y = −x in the table: this is not it.",
+       "zh": "再看一下表里 y = −x 的规律：不是这样。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
      "q": "A corner of shape A is at (−3, 1). The matching corner of shape B is at (−3, −5). Which line was A reflected in?",
      "qzh": "图形 A 的一个顶点在 (−3, 1)，图形 B 的对应顶点在 (−3, −5)。A 是沿哪条线反射的？",
      "options": [
@@ -3162,60 +3246,124 @@
      "img": "lyra/ms6-describe.svg"
     },
     {
-     "q": "How many lines of symmetry does a rectangle have?",
-     "qzh": "长方形有几条对称轴？",
+     "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
+     "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
      "options": [
-      "1",
-      "3",
-      "2",
-      "4"
+      "(1, −3)",
+      "(1, −5)",
+      "(−3, 3)",
+      "(1, −4)"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
-      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
-      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
+      "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
+      "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
      },
      "wrong": {
-      "1": {
-       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
-       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
+      "(1, −3)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = −1.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = −1。"
       },
-      "3": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      "(−3, 3)": {
+       "en": "In a horizontal line like y = −1 the x never changes. Only y moves.",
+       "zh": "在水平的线 y = −1 中反射，x 不变，只有 y 变。"
       },
-      "4": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      "(1, −4)": {
+       "en": "Count the squares from the point to y = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 y = −1 的格数。像必须在另一边相同的距离。"
       }
      },
-     "img": "lyra/ms1-lines.svg"
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
     }
    ]
   },
   {
-   "id": "class-20261213",
+   "id": "class-20261213-science",
    "type": "hwquiz",
    "classQuiz": true,
    "timed": false,
-   "icon": "🎯",
+   "icon": "🔬",
+   "subject": "science",
+   "part": "C",
    "title": {
-    "en": "Class quiz: changes, nutrients and ratio",
-    "zh": "课堂小测：变化、营养素与比"
+    "en": "Science class quiz · C1",
+    "zh": "科学课堂小测 · C1"
    },
    "subtitle": {
-    "en": "25 questions",
-    "zh": "25 道题"
+    "en": "10 questions",
+    "zh": "10 道题"
    },
    "intro": {
-    "en": "Answer every question on your own first. The ones you get wrong come back at the end.",
-    "zh": "先自己答完每一题。做错的题最后会再出现。"
+    "en": "Only science (C1) in this quiz. Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "这个小测只有科学（C1）。先自己答完每一题。做错的题最后会再出现。"
    },
    "canNow": {
-    "en": "I can now answer questions on changes, nutrients and ratio.",
-    "zh": "我现在能回答关于变化、营养素与比的问题。"
+    "en": "I can now answer questions on nutrients and a balanced diet.",
+    "zh": "我现在能回答关于营养素与均衡饮食的问题。"
    },
    "questions": [
+    {
+     "q": "Fibre is...",
+     "qzh": "纤维是……",
+     "options": [
+      "the part of plant food that cannot be digested",
+      "a mineral for strong bones",
+      "a type of fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
+      "a mineral for strong bones": "对骨骼有益的矿物质",
+      "a type of fat": "一种脂肪"
+     },
+     "why": {
+      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
+      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
+     },
+     "wrong": {
+      "a mineral for strong bones": {
+       "en": "That is calcium, a mineral.",
+       "zh": "那是钙，一种矿物质。"
+      },
+      "a type of fat": {
+       "en": "Fat stores energy. Fibre gives no energy at all.",
+       "zh": "脂肪储存能量。纤维完全不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient gives the body energy most quickly?",
+     "qzh": "哪种营养素最快地给身体能量？",
+     "options": [
+      "carbohydrate",
+      "protein",
+      "minerals"
+     ],
+     "answer": 0,
+     "ozh": {
+      "carbohydrate": "碳水化合物",
+      "protein": "蛋白质",
+      "minerals": "矿物质"
+     },
+     "why": {
+      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
+      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Protein is mainly for growth and repair.",
+       "zh": "蛋白质主要用于生长和修复。"
+      },
+      "minerals": {
+       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
+       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
+      }
+     }
+    },
     {
      "q": "Not enough iron in the diet causes...",
      "qzh": "饮食中缺铁会导致……",
@@ -3304,35 +3452,6 @@
      }
     },
     {
-     "q": "Fibre is...",
-     "qzh": "纤维是……",
-     "options": [
-      "the part of plant food that cannot be digested",
-      "a mineral for strong bones",
-      "a type of fat"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
-      "a mineral for strong bones": "对骨骼有益的矿物质",
-      "a type of fat": "一种脂肪"
-     },
-     "why": {
-      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
-      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
-     },
-     "wrong": {
-      "a mineral for strong bones": {
-       "en": "That is calcium, a mineral.",
-       "zh": "那是钙，一种矿物质。"
-      },
-      "a type of fat": {
-       "en": "Fat stores energy. Fibre gives no energy at all.",
-       "zh": "脂肪储存能量。纤维完全不提供能量。"
-      }
-     }
-    },
-    {
      "q": "Which nutrient is needed for growth and repair?",
      "qzh": "哪种营养素用于生长和修复？",
      "options": [
@@ -3362,643 +3481,441 @@
      }
     },
     {
-     "q": "Which nutrient gives the body energy most quickly?",
-     "qzh": "哪种营养素最快地给身体能量？",
+     "q": "A straw in a glass of water looks bent. This is caused by...",
      "options": [
-      "carbohydrate",
-      "protein",
-      "minerals"
-     ],
-     "answer": 0,
-     "ozh": {
-      "carbohydrate": "碳水化合物",
-      "protein": "蛋白质",
-      "minerals": "矿物质"
-     },
-     "why": {
-      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
-      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
-     },
-     "wrong": {
-      "protein": {
-       "en": "Protein is mainly for growth and repair.",
-       "zh": "蛋白质主要用于生长和修复。"
-      },
-      "minerals": {
-       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
-       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
-      }
-     }
-    },
-    {
-     "q": "Lily heated iron and sulfur. Which shows a chemical reaction happened?",
-     "options": [
-      "The mixture got warm from the burner",
-      "It glowed and a new black solid formed",
-      "The tray was metal",
-      "Sulfur is yellow"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "A glow and a NEW substance are signs of a chemical reaction.",
-      "zh": "发光和产生新物质是化学反应的标志。"
-     },
-     "wrong": {
-      "The mixture got warm from the burner": {
-       "en": "Heat from the burner is just heating. A reaction gives its OWN energy, like a glow, and makes a new substance.",
-       "zh": "被燃烧器加热只是加热。反应会自己放出能量，比如发光，还会生成新物质。"
-      },
-      "The tray was metal": {
-       "en": "The tray is just equipment. It tells us nothing about a reaction.",
-       "zh": "托盘只是器材，不能说明有没有反应。"
-      },
-      "Sulfur is yellow": {
-       "en": "Sulfur is yellow before anything happens. A sign of reaction is a CHANGE, like a new black solid.",
-       "zh": "硫本来就是黄色的。反应的标志是变化，比如生成新的黑色固体。"
-      }
-     },
-     "qzh": "Lily 加热了铁和硫。哪一项说明发生了化学反应？",
-     "ozh": {
-      "The mixture got warm from the burner": "混合物被燃烧器加热变暖了",
-      "It glowed and a new black solid formed": "它发光了，并生成了一种新的黑色固体",
-      "The tray was metal": "托盘是金属的",
-      "Sulfur is yellow": "硫是黄色的"
-     },
-     "example": {
-      "en": "Iron + sulfur just mixed: a magnet still pulls the iron out. After heating they join into iron sulfide, a new compound, and the magnet no longer picks it up.",
-      "zh": "铁和硫只是混合时，磁铁能把铁吸出来。加热后变成硫化铁（新的化合物），磁铁就吸不动了。"
-     },
-     "img": "lyra/a6-iron-sulfur.svg"
-    },
-    {
-     "q": "24 + x = 40. What is x?",
-     "options": [
-      "26",
-      "64",
-      "16",
-      "14"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Undo \"24 +\" by subtracting 24 from both sides: x = 40 − 24 = 16. Check: 24 + 16 = 40 ✓.",
-      "zh": "两边都减 24 来抵消“24 +”：x = 40 − 24 = 16。检查：24 + 16 = 40 ✓。"
-     },
-     "wrong": {
-      "26": {
-       "en": "Subtraction slip. Check: 24 + 26 = 50, not 40.",
-       "zh": "减法算错了。检查：24 + 26 = 50，不是 40。"
-      },
-      "64": {
-       "en": "64 is 40 + 24: it adds instead of undoing. Check: 24 + 64 = 88.",
-       "zh": "64 是 40 + 24，加了而没有抵消。检查：24 + 64 = 88。"
-      },
-      "14": {
-       "en": "Subtraction slip. Check: 24 + 14 = 38, not 40.",
-       "zh": "减法算错了。检查：24 + 14 = 38，不是 40。"
-      }
-     },
-     "qzh": "24 + x = 40。x 等于多少？"
-    },
-    {
-     "q": "How many oxygen atoms are in 2H₂O?",
-     "options": [
-      "4",
-      "2",
-      "1",
-      "6"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The big 2 in front means 2 MOLECULES of water. Each H₂O has 1 oxygen (O has no small number, so 1). 2 × 1 = 2 oxygen atoms.",
-      "zh": "前面大的 2 表示 2 个水分子。每个 H₂O 有 1 个氧（O 没写小数字，就是 1）。2 × 1 = 2 个氧原子。"
-     },
-     "wrong": {
-      "4": {
-       "en": "4 is the number of HYDROGEN atoms (2 × 2). The question asks for oxygen.",
-       "zh": "4 是氢原子数（2 × 2）。题目问的是氧。"
-      },
-      "1": {
-       "en": "1 is the oxygen in ONE molecule. There are 2 molecules.",
-       "zh": "1 是一个分子里的氧，这里有 2 个分子。"
-      },
-      "6": {
-       "en": "6 is ALL the atoms (2 × 3). The question asks only for oxygen.",
-       "zh": "6 是所有原子（2 × 3）。题目只问氧。"
-      }
-     },
-     "qzh": "2H₂O 里有几个氧原子？",
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
-     },
-     "img": "lyra/a4-count-many.svg"
-    },
-    {
-     "q": "Liquid → solid is called...",
-     "options": [
-      "melting",
-      "freezing",
-      "boiling",
-      "condensing"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Cooling a liquid until it turns solid: freezing.",
-      "zh": "液体冷却变成固体：凝固。"
-     },
-     "wrong": {
-      "melting": {
-       "en": "Melting is the opposite: solid → liquid.",
-       "zh": "熔化正相反：固体 → 液体。"
-      },
-      "boiling": {
-       "en": "Boiling is liquid → gas.",
-       "zh": "沸腾是液体 → 气体。"
-      },
-      "condensing": {
-       "en": "Condensing is gas → liquid.",
-       "zh": "凝结是气体 → 液体。"
-      }
-     },
-     "qzh": "液体 → 固体叫……",
-     "ozh": {
-      "melting": "熔化",
-      "freezing": "凝固",
-      "boiling": "沸腾",
-      "condensing": "凝结"
-     },
-     "example": {
-      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
-      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
-     },
-     "img": "lyra/a1-particles.svg"
-    },
-    {
-     "q": "Aluminium melts at 660 °C, boils at 2520 °C. At 1500 °C it is...",
-     "options": [
-      "solid",
-      "liquid",
-      "gas",
-      "a compound"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "1500 is above 660 (melted) but below 2520 (not boiling). Between = liquid.",
-      "zh": "1500 高于 660（已熔化），低于 2520（没沸腾）。在中间 = 液体。"
-     },
-     "wrong": {
-      "solid": {
-       "en": "Below 660 °C it would be solid. 1500 °C is ABOVE the melting point, so it has melted.",
-       "zh": "低于 660 °C 才是固体。1500 °C 高于熔点，已经熔化了。"
-      },
-      "gas": {
-       "en": "It only becomes a gas above 2520 °C. 1500 °C is below the boiling point.",
-       "zh": "要高于 2520 °C 才变成气体。1500 °C 低于沸点。"
-      },
-      "a compound": {
-       "en": "Aluminium is an element, and heating does not change that. The question is about its STATE.",
-       "zh": "铝是单质，加热不会改变这一点。题目问的是状态。"
-      }
-     },
-     "qzh": "铝在 660 °C 熔化，在 2520 °C 沸腾。在 1500 °C 时它是……",
-     "ozh": {
-      "solid": "固体",
-      "liquid": "液体",
-      "gas": "气体",
-      "a compound": "化合物"
-     },
-     "example": {
-      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
-      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
-     },
-     "img": "lyra/a7-rule.svg"
-    },
-    {
-     "q": "Air is a...",
-     "options": [
-      "element",
-      "compound",
-      "mixture",
-      "molecule"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "A mixture has two or more substances that are together but NOT chemically joined, and it can be separated. Air is nitrogen, oxygen, argon and carbon dioxide all mixed, each keeping its own properties.",
-      "zh": "混合物是两种或更多物质在一起，但没有化学结合，可以分开。空气是氮气、氧气、氩气和二氧化碳混在一起，各自保持自己的性质。"
-     },
-     "wrong": {
-      "element": {
-       "en": "An element has only ONE kind of atom. Air has several different gases.",
-       "zh": "单质只有一种原子。空气里有好几种不同的气体。"
-      },
-      "compound": {
-       "en": "In a compound the atoms are chemically JOINED with a fixed formula. Air has no single formula and its gases are not joined.",
-       "zh": "化合物的原子是化学结合的，有固定的化学式。空气没有一个化学式，里面的气体没有结合。"
-      },
-      "molecule": {
-       "en": "A molecule is just two or more atoms joined. It is not one of the three kinds of substance (element, compound, mixture). Always name the kind of substance.",
-       "zh": "分子只是两个或更多原子连在一起，不是三种物质类型（单质、化合物、混合物）之一。要写出物质的类型。"
-      }
-     },
-     "qzh": "空气是一种……",
-     "ozh": {
-      "element": "单质（元素）",
-      "compound": "化合物",
-      "mixture": "混合物",
-      "molecule": "分子"
-     },
-     "example": {
-      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
-      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
-     },
-     "img": "lyra/a2-sort.svg"
-    },
-    {
-     "q": "Emma tests how the water temperature changes the time for sugar to dissolve. The independent variable is the...",
-     "options": [
-      "temperature of the water",
-      "time to dissolve",
-      "mass of sugar",
-      "volume of water"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The independent variable is the ONE thing you choose to change on purpose. Emma changes the water TEMPERATURE to see what happens.",
-      "zh": "自变量是你故意改变的那一样。Emma 改变的是水的温度，看会发生什么。"
-     },
-     "wrong": {
-      "time to dissolve": {
-       "en": "The time is what she MEASURES: the dependent variable.",
-       "zh": "时间是她测量的：因变量。"
-      },
-      "mass of sugar": {
-       "en": "The mass of sugar must stay the SAME to keep it fair: a control variable.",
-       "zh": "糖的质量要保持不变才公平：控制变量。"
-      },
-      "volume of water": {
-       "en": "The volume of water must stay the same too: a control variable.",
-       "zh": "水的体积也要保持不变：控制变量。"
-      }
-     },
-     "qzh": "Emma 测试水温怎样影响糖溶解的时间。自变量是……",
-     "ozh": {
-      "temperature of the water": "水的温度",
-      "time to dissolve": "溶解的时间",
-      "mass of sugar": "糖的质量",
-      "volume of water": "水的体积"
-     },
-     "example": {
-      "en": "Water temperature vs dissolving time: change ONLY the temperature, measure the time, keep the amount of sugar, water and stirring the same.",
-      "zh": "水温和溶解时间：只改变水温，测时间，糖量、水量、搅拌保持不变。"
-     },
-     "img": "lyra/a8-sugar.svg"
-    },
-    {
-     "q": "Simplify the ratio 6 : 9.",
-     "options": [
-      "3 : 2",
-      "2 : 3",
-      "1 : 3",
-      "6 : 3"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Simplify a ratio by dividing BOTH sides by the same number, the biggest that goes into both (the HCF). 3 goes into 6 and 9: 6 ÷ 3 = 2, 9 ÷ 3 = 3, so 2 : 3.",
-      "zh": "化简比要把两边除以同一个数，用能同时整除的最大数（最大公因数）。3 能整除 6 和 9：6 ÷ 3 = 2，9 ÷ 3 = 3，所以是 2 : 3。"
-     },
-     "wrong": {
-      "3 : 2": {
-       "en": "This swaps the order. The 6 came first, so its part (2) comes first.",
-       "zh": "这把顺序换了。6 在前面，所以它的 2 在前面。"
-      },
-      "1 : 3": {
-       "en": "1 : 3 is the same as 3 : 9, not 6 : 9. Both sides must be divided by the same number.",
-       "zh": "1 : 3 等于 3 : 9，不等于 6 : 9。两边要除以同一个数。"
-      },
-      "6 : 3": {
-       "en": "Only the 9 was divided. Divide BOTH sides by 3.",
-       "zh": "只除了 9。两边都要除以 3。"
-      }
-     },
-     "qzh": "化简比 6 : 9。"
-    },
-    {
-     "q": "Which two words apply to copper sulfate?",
-     "options": [
-      "gas, compound",
-      "solid, mixture",
-      "gas, element",
-      "solid, compound"
+      "reflection",
+      "dispersion",
+      "absorption",
+      "refraction"
      ],
      "answer": 3,
      "why": {
-      "en": "Copper sulfate is blue crystals (solid), made of copper, sulfur and oxygen joined (compound).",
-      "zh": "硫酸铜是蓝色晶体（固体），由铜、硫、氧结合而成（化合物）。"
+      "en": "Light from the straw bends (refracts) as it leaves the water and enters the air, because it speeds up. Your eyes assume light travels straight, so the straw looks broken.",
+      "zh": "从吸管来的光离开水进入空气时会弯折（折射），因为速度变快了。眼睛以为光是直线走的，所以吸管看起来断了。"
      },
      "wrong": {
-      "gas, compound": {
-       "en": "Compound is right, but copper sulfate is blue CRYSTALS, a solid at room temperature.",
-       "zh": "化合物对了，但硫酸铜是蓝色晶体，室温下是固体。"
+      "reflection": {
+       "en": "Reflection is light bouncing back. The light here passes OUT of the water and bends.",
+       "zh": "反射是光弹回来。这里的光是穿出水面并弯折。"
       },
-      "solid, mixture": {
-       "en": "Solid is right, but copper, sulfur and oxygen are chemically JOINED with a formula (CuSO₄), so it is a compound.",
-       "zh": "固体对了，但铜、硫、氧是化学结合的，有化学式（CuSO₄），所以是化合物。"
+      "dispersion": {
+       "en": "Dispersion splits white light into colours. The straw does not turn into a rainbow.",
+       "zh": "色散是把白光分成颜色。吸管不会变成彩虹。"
       },
-      "gas, element": {
-       "en": "Copper sulfate is a solid, and it has three elements joined, so it is not an element.",
-       "zh": "硫酸铜是固体，而且有三种元素结合，不是单质。"
+      "absorption": {
+       "en": "Absorption takes light in. It does not make things look bent.",
+       "zh": "吸收是把光吸进去，不会让东西看起来弯。"
       }
      },
-     "qzh": "哪两个词适用于硫酸铜？",
+     "qzh": "吸管放在水杯里看起来弯了。这是由……造成的。",
      "ozh": {
-      "gas, compound": "气体，化合物",
-      "solid, mixture": "固体，混合物",
-      "gas, element": "气体，单质",
-      "solid, compound": "固体，化合物"
+      "reflection": "反射",
+      "dispersion": "色散",
+      "absorption": "吸收",
+      "refraction": "折射"
      },
      "example": {
-      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
-      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
+      "en": "A straw in water looks bent because light speeds up as it leaves the water and changes direction. That bending is refraction.",
+      "zh": "吸管在水里看起来是弯的，因为光离开水时速度变快，方向改变。这就是折射。"
      },
-     "img": "lyra/a1-particles.svg"
+     "img": "lyra/b6-straw.svg"
     },
     {
-     "q": "Boys to girls is 2 : 3. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 2 : 3。男生占全班的几分之几？",
+     "q": "Mass number 27, atomic number 13. How many neutrons?",
+     "qzh": "质量数 27，原子序数 13。有几个中子？",
      "options": [
-      "2/5",
-      "2/3",
-      "3/5",
-      "1/2"
+      "14",
+      "13",
+      "40"
      ],
      "answer": 0,
      "why": {
-      "en": "There are 2 + 3 = 5 parts in total, and 2 are boys: 2/5.",
-      "zh": "一共 2 + 3 = 5 份，男生占 2 份：2/5。"
+      "en": "Neutrons = 27 − 13 = 14.",
+      "zh": "中子数 = 27 − 13 = 14。"
      },
      "wrong": {
-      "2/3": {
-       "en": "2/3 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
-       "zh": "2/3 是男生比女生。占全班的分数，分母要用总数（5）。"
+      "13": {
+       "en": "13 is the protons.",
+       "zh": "13 是质子数。"
       },
-      "3/5": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
-      },
-      "1/2": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
+      "40": {
+       "en": "You added 27 + 13. Subtract instead.",
+       "zh": "你算的是 27 + 13。应该减。"
       }
      }
     },
     {
-     "q": "Red and blue beads are in the ratio 2 : 5. There are 15 more blue beads than red. How many beads altogether?",
-     "qzh": "红珠和蓝珠的比是 2 : 5。蓝珠比红珠多 15 颗。一共多少颗？",
+     "q": "Which particle has a negative charge?",
+     "qzh": "哪种粒子带负电？",
      "options": [
-      "105",
-      "35",
-      "25",
-      "22"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Difference = 5 − 2 = 3 parts = 15. One part = 15 ÷ 3 = 5. Total = 7 parts = 7 × 5 = 35.",
-      "zh": "差 = 5 − 2 = 3 份 = 15。一份 = 15 ÷ 3 = 5。总数 = 7 份 = 7 × 5 = 35。"
-     },
-     "wrong": {
-      "105": {
-       "en": "The difference is 3 parts, not 1 part. One part = 15 ÷ 3.",
-       "zh": "差是 3 份，不是 1 份。一份 = 15 ÷ 3。"
-      },
-      "25": {
-       "en": "That is only the blue beads.",
-       "zh": "那只是蓝珠的数量。"
-      },
-      "22": {
-       "en": "Do not add the ratio numbers to the beads. Find one part first.",
-       "zh": "不要把比的数字和珠子数相加。先求一份。"
-      }
-     }
-    },
-    {
-     "q": "Share £72 between Sophie and Tom in the ratio 5 : 7. How much does Sophie get?",
-     "qzh": "把 £72 按 5 : 7 分给 Sophie 和 Tom。Sophie 得多少？",
-     "options": [
-      "£6",
-      "£42",
-      "£30",
-      "£36"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Total parts: 5 + 7 = 12. One part: £72 ÷ 12 = £6. Sophie: 5 × £6 = £30.",
-      "zh": "总份数：5 + 7 = 12。一份：£72 ÷ 12 = £6。Sophie：5 × £6 = £30。"
-     },
-     "wrong": {
-      "£6": {
-       "en": "£6 is ONE part. Sophie has 5 parts: 5 × £6.",
-       "zh": "£6 是一份。Sophie 有 5 份：5 × £6。"
-      },
-      "£42": {
-       "en": "That is Tom's share. The question asks for Sophie.",
-       "zh": "那是 Tom 的份额。题目问的是 Sophie。"
-      },
-      "£36": {
-       "en": "Count the parts again.",
-       "zh": "再数一数份数。"
-      }
-     }
-    },
-    {
-     "q": "Boys to girls is 1 : 4. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 1 : 4。男生占全班的几分之几？",
-     "options": [
-      "1/4",
-      "4/5",
-      "1/1",
-      "1/5"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "There are 1 + 4 = 5 parts in total, and 1 are boys: 1/5.",
-      "zh": "一共 1 + 4 = 5 份，男生占 1 份：1/5。"
-     },
-     "wrong": {
-      "1/4": {
-       "en": "1/4 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
-       "zh": "1/4 是男生比女生。占全班的分数，分母要用总数（5）。"
-      },
-      "4/5": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
-      },
-      "1/1": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
-      }
-     }
-    },
-    {
-     "q": "Boys to girls is 5 : 6. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 5 : 6。男生占全班的几分之几？",
-     "options": [
-      "5/6",
-      "5/11",
-      "6/11",
-      "1/5"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "There are 5 + 6 = 11 parts in total, and 5 are boys: 5/11.",
-      "zh": "一共 5 + 6 = 11 份，男生占 5 份：5/11。"
-     },
-     "wrong": {
-      "5/6": {
-       "en": "5/6 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
-       "zh": "5/6 是男生比女生。占全班的分数，分母要用总数（11）。"
-      },
-      "6/11": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
-      },
-      "1/5": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
-      }
-     }
-    },
-    {
-     "q": "Share £24 between Lily and Tom in the ratio 1 : 2. How much does Lily get?",
-     "qzh": "把 £24 按 1 : 2 分给 Lily 和 Tom。Lily 得多少？",
-     "options": [
-      "£8",
-      "£16",
-      "£24"
+      "electron",
+      "proton",
+      "neutron"
      ],
      "answer": 0,
+     "ozh": {
+      "electron": "电子",
+      "proton": "质子",
+      "neutron": "中子"
+     },
      "why": {
-      "en": "Total parts: 1 + 2 = 3. One part: £24 ÷ 3 = £8. Lily: 1 × £8 = £8.",
-      "zh": "总份数：1 + 2 = 3。一份：£24 ÷ 3 = £8。Lily：1 × £8 = £8。"
+      "en": "Electrons are negative and move around the nucleus.",
+      "zh": "电子带负电，在原子核外运动。"
      },
      "wrong": {
-      "£16": {
-       "en": "That is Tom's share. The question asks for Lily.",
-       "zh": "那是 Tom 的份额。题目问的是 Lily。"
+      "proton": {
+       "en": "Protons are POSITIVE.",
+       "zh": "质子带正电。"
       },
-      "£24": {
-       "en": "Divide by the TOTAL number of parts, 3, not by 1.",
-       "zh": "要除以总份数 3，不是 1。"
+      "neutron": {
+       "en": "Neutrons are NEUTRAL: no charge.",
+       "zh": "中子是中性的：不带电。"
       }
      }
     },
     {
-     "q": "Share £60 between Emma and James in the ratio 1 : 4. How much does Emma get?",
-     "qzh": "把 £60 按 1 : 4 分给 Emma 和 James。Emma 得多少？",
+     "q": "Which is the right order?",
+     "qzh": "哪个顺序是对的？",
      "options": [
-      "£48",
-      "£60",
-      "£12"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Total parts: 1 + 4 = 5. One part: £60 ÷ 5 = £12. Emma: 1 × £12 = £12.",
-      "zh": "总份数：1 + 4 = 5。一份：£60 ÷ 5 = £12。Emma：1 × £12 = £12。"
-     },
-     "wrong": {
-      "£48": {
-       "en": "That is James's share. The question asks for Emma.",
-       "zh": "那是 James 的份额。题目问的是 Emma。"
-      },
-      "£60": {
-       "en": "Divide by the TOTAL number of parts, 5, not by 1.",
-       "zh": "要除以总份数 5，不是 1。"
-      }
-     }
-    },
-    {
-     "q": "Share £35 between Lily and Tom in the ratio 2 : 5. How much does Lily get?",
-     "qzh": "把 £35 按 2 : 5 分给 Lily 和 Tom。Lily 得多少？",
-     "options": [
-      "£10",
-      "£5",
-      "£25",
-      "£15"
+      "mouth, oesophagus, stomach, small intestine",
+      "mouth, stomach, oesophagus, small intestine",
+      "mouth, oesophagus, large intestine, stomach"
      ],
      "answer": 0,
+     "ozh": {
+      "mouth, oesophagus, stomach, small intestine": "口腔、食道、胃、小肠",
+      "mouth, stomach, oesophagus, small intestine": "口腔、胃、食道、小肠",
+      "mouth, oesophagus, large intestine, stomach": "口腔、食道、大肠、胃"
+     },
      "why": {
-      "en": "Total parts: 2 + 5 = 7. One part: £35 ÷ 7 = £5. Lily: 2 × £5 = £10.",
-      "zh": "总份数：2 + 5 = 7。一份：£35 ÷ 7 = £5。Lily：2 × £5 = £10。"
+      "en": "The oesophagus carries food from the mouth to the stomach, then it goes to the small intestine.",
+      "zh": "食道把食物从口腔送到胃，然后到小肠。"
      },
      "wrong": {
-      "£5": {
-       "en": "£5 is ONE part. Lily has 2 parts: 2 × £5.",
-       "zh": "£5 是一份。Lily 有 2 份：2 × £5。"
+      "mouth, stomach, oesophagus, small intestine": {
+       "en": "The oesophagus must come before the stomach: it is the pipe that leads there.",
+       "zh": "食道必须在胃之前：它是通往胃的管道。"
       },
-      "£25": {
-       "en": "That is Tom's share. The question asks for Lily.",
-       "zh": "那是 Tom 的份额。题目问的是 Lily。"
-      },
-      "£15": {
-       "en": "Count the parts again.",
-       "zh": "再数一数份数。"
+      "mouth, oesophagus, large intestine, stomach": {
+       "en": "The large intestine is near the end, after the small intestine.",
+       "zh": "大肠在末端，在小肠之后。"
       }
      }
-    },
+    }
+   ]
+  },
+  {
+   "id": "class-20261213-geography",
+   "type": "hwquiz",
+   "classQuiz": true,
+   "timed": false,
+   "icon": "🌍",
+   "subject": "geography",
+   "part": "GE",
+   "title": {
+    "en": "Geography class quiz · GE1",
+    "zh": "地理课堂小测 · GE1"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Only geography (GE1) in this quiz. Answer every question on your own first. The ones you get wrong come back at the end.",
+    "zh": "这个小测只有地理（GE1）。先自己答完每一题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on the river journey.",
+    "zh": "我现在能回答关于河流的旅程的问题。"
+   },
+   "questions": [
     {
-     "q": "Sweets are shared in the ratio 2 : 7. The first person gets 10. How many does the second person get?",
-     "qzh": "糖果按 2 : 7 分。第一个人得到 10 颗。第二个人得到多少颗？",
+     "q": "What is a confluence?",
+     "qzh": "什么是汇流处？",
      "options": [
-      "35",
-      "17",
-      "45",
-      "70"
+      "the place where two rivers meet",
+      "the place where a river starts",
+      "a small river that joins a bigger one"
      ],
      "answer": 0,
+     "ozh": {
+      "the place where two rivers meet": "两条河相遇的地方",
+      "the place where a river starts": "河流开始的地方",
+      "a small river that joins a bigger one": "汇入大河的小河"
+     },
      "why": {
-      "en": "One part: 10 ÷ 2 = 5. Second person: 7 × 5 = 35.",
-      "zh": "一份：10 ÷ 2 = 5。第二个人：7 × 5 = 35。"
+      "en": "A confluence is the meeting point of two rivers, for example where a tributary joins the main river.",
+      "zh": "汇流处是两条河相遇的地方，比如支流汇入主河的地方。"
      },
      "wrong": {
-      "17": {
-       "en": "You added 7. Find one part first: 10 ÷ 2 = 5.",
-       "zh": "你加了 7。先求一份：10 ÷ 2 = 5。"
+      "the place where a river starts": {
+       "en": "That is the source.",
+       "zh": "那是源头。"
       },
-      "45": {
-       "en": "That is the TOTAL. The question asks for the second person only.",
-       "zh": "那是总数。题目只问第二个人。"
-      },
-      "70": {
-       "en": "You multiplied 10 by 7. Find one part first: 10 ÷ 2.",
-       "zh": "你用 10 乘了 7。先求一份：10 ÷ 2。"
+      "a small river that joins a bigger one": {
+       "en": "That is a tributary. The confluence is the PLACE where it joins.",
+       "zh": "那是支流。汇流处是它汇入的地方。"
       }
      }
     },
     {
-     "q": "Sweets are shared in the ratio 3 : 4. The first person gets 18. How many does the second person get?",
-     "qzh": "糖果按 3 : 4 分。第一个人得到 18 颗。第二个人得到多少颗？",
+     "q": "What is the source of a river?",
+     "qzh": "河流的源头是什么？",
      "options": [
-      "22",
-      "42",
-      "24",
-      "72"
+      "where the river starts",
+      "where the river meets the sea",
+      "a river that joins another river"
      ],
-     "answer": 2,
+     "answer": 0,
+     "ozh": {
+      "where the river starts": "河流开始的地方",
+      "where the river meets the sea": "河流入海的地方",
+      "a river that joins another river": "汇入另一条河的河"
+     },
      "why": {
-      "en": "One part: 18 ÷ 3 = 6. Second person: 4 × 6 = 24.",
-      "zh": "一份：18 ÷ 3 = 6。第二个人：4 × 6 = 24。"
+      "en": "The source is the start of the river, usually on high ground.",
+      "zh": "源头是河流的起点，通常在高地上。"
      },
      "wrong": {
-      "22": {
-       "en": "You added 4. Find one part first: 18 ÷ 3 = 6.",
-       "zh": "你加了 4。先求一份：18 ÷ 3 = 6。"
+      "where the river meets the sea": {
+       "en": "That is the mouth.",
+       "zh": "那是河口。"
       },
-      "42": {
-       "en": "That is the TOTAL. The question asks for the second person only.",
-       "zh": "那是总数。题目只问第二个人。"
+      "a river that joins another river": {
+       "en": "That is a tributary.",
+       "zh": "那是支流。"
+      }
+     }
+    },
+    {
+     "q": "What does discharge mean?",
+     "qzh": "流量是什么意思？",
+     "options": [
+      "the amount of water flowing past a point each second",
+      "the speed of the fastest fish",
+      "the width of the river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the amount of water flowing past a point each second": "每秒流过某点的水量",
+      "the speed of the fastest fish": "最快的鱼的速度",
+      "the width of the river": "河的宽度"
+     },
+     "why": {
+      "en": "Discharge is the volume of water passing a point each second. It increases downstream as tributaries add water.",
+      "zh": "流量是每秒流过某一点的水的体积。越往下游支流越多，流量越大。"
+     },
+     "wrong": {
+      "the speed of the fastest fish": {
+       "en": "That is nothing to do with rivers in geography.",
+       "zh": "这和地理里的河流无关。"
       },
-      "72": {
-       "en": "You multiplied 18 by 4. Find one part first: 18 ÷ 3.",
-       "zh": "你用 18 乘了 4。先求一份：18 ÷ 3。"
+      "the width of the river": {
+       "en": "Width is only one part. Discharge is the amount of water.",
+       "zh": "宽度只是一部分。流量是水量。"
+      }
+     }
+    },
+    {
+     "q": "In the upper course, which way does the river mainly erode?",
+     "qzh": "在上游，河流主要向哪个方向侵蚀？",
+     "options": [
+      "downwards (vertical erosion)",
+      "sideways (lateral erosion)",
+      "it does not erode at all"
+     ],
+     "answer": 0,
+     "ozh": {
+      "downwards (vertical erosion)": "向下（垂直侵蚀）",
+      "sideways (lateral erosion)": "向两侧（侧向侵蚀）",
+      "it does not erode at all": "完全不侵蚀"
+     },
+     "why": {
+      "en": "High up the land is steep, so the river has energy to cut down into its bed: vertical erosion.",
+      "zh": "高处地势陡，河流有能量向下切河床：垂直侵蚀。"
+     },
+     "wrong": {
+      "sideways (lateral erosion)": {
+       "en": "Sideways erosion is mainly in the middle and lower course, around bends.",
+       "zh": "侧向侵蚀主要在中游和下游的弯道处。"
+      },
+      "it does not erode at all": {
+       "en": "The upper course erodes a lot. That is how V-shaped valleys form.",
+       "zh": "上游侵蚀很强，V 形谷就是这样形成的。"
+      }
+     }
+    },
+    {
+     "q": "Where would you find the smallest, roundest stones?",
+     "qzh": "在哪里能找到最小最圆的石头？",
+     "options": [
+      "lower course",
+      "upper course",
+      "at the source"
+     ],
+     "answer": 0,
+     "ozh": {
+      "lower course": "下游",
+      "upper course": "上游",
+      "at the source": "源头"
+     },
+     "why": {
+      "en": "Stones knock into each other all the way down the river (attrition), so by the lower course they are small and round.",
+      "zh": "石头一路往下互相碰撞（磨蚀），所以到下游时变得又小又圆。"
+     },
+     "wrong": {
+      "upper course": {
+       "en": "Upper course stones are big and sharp: they have not travelled far.",
+       "zh": "上游的石头大而尖：还没走多远。"
+      },
+      "at the source": {
+       "en": "At the source the rocks have hardly moved.",
+       "zh": "在源头，岩石几乎没动过。"
+      }
+     }
+    },
+    {
+     "q": "A small stream flows into the River Severn. The small stream is a...",
+     "qzh": "一条小溪流入塞文河。这条小溪是……",
+     "options": [
+      "tributary",
+      "mouth",
+      "watershed"
+     ],
+     "answer": 0,
+     "ozh": {
+      "tributary": "支流",
+      "mouth": "河口",
+      "watershed": "分水岭"
+     },
+     "why": {
+      "en": "A smaller river that joins a bigger one is a tributary.",
+      "zh": "汇入大河的小河是支流。"
+     },
+     "wrong": {
+      "mouth": {
+       "en": "The mouth is where a river reaches the sea.",
+       "zh": "河口是河流入海的地方。"
+      },
+      "watershed": {
+       "en": "The watershed is high land at the edge of a basin.",
+       "zh": "分水岭是流域边缘的高地。"
+      }
+     }
+    },
+    {
+     "q": "What is a drainage basin?",
+     "qzh": "什么是流域？",
+     "options": [
+      "the area of land drained by a river and its tributaries",
+      "the high land between two rivers",
+      "the deepest part of a river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the area of land drained by a river and its tributaries": "河流及其支流收集雨水的土地",
+      "the high land between two rivers": "两条河之间的高地",
+      "the deepest part of a river": "河流最深的部分"
+     },
+     "why": {
+      "en": "All the rain that falls in a drainage basin ends up in that river or its tributaries.",
+      "zh": "落在流域里的雨最终都流进这条河或它的支流。"
+     },
+     "wrong": {
+      "the high land between two rivers": {
+       "en": "That is the watershed, the edge of the basin.",
+       "zh": "那是分水岭，流域的边缘。"
+      },
+      "the deepest part of a river": {
+       "en": "That is not a geography term for the basin.",
+       "zh": "那不是流域的意思。"
+      }
+     }
+    },
+    {
+     "q": "What is the watershed?",
+     "qzh": "什么是分水岭？",
+     "options": [
+      "the high edge of a drainage basin",
+      "the place where a river starts",
+      "a lake at the end of a river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the high edge of a drainage basin": "流域的高地边缘",
+      "the place where a river starts": "河流开始的地方",
+      "a lake at the end of a river": "河流末端的湖"
+     },
+     "why": {
+      "en": "The watershed is the high ground that separates one drainage basin from another. Rain on each side flows to a different river.",
+      "zh": "分水岭是把一个流域和另一个流域分开的高地。两边的雨流向不同的河。"
+     },
+     "wrong": {
+      "the place where a river starts": {
+       "en": "That is the source. The watershed is the edge of the whole basin.",
+       "zh": "那是源头。分水岭是整个流域的边缘。"
+      },
+      "a lake at the end of a river": {
+       "en": "A river ends at its mouth.",
+       "zh": "河流在河口结束。"
+      }
+     }
+    },
+    {
+     "q": "Where is the river channel widest and deepest?",
+     "qzh": "河道在哪里最宽最深？",
+     "options": [
+      "lower course",
+      "upper course",
+      "at the source"
+     ],
+     "answer": 0,
+     "ozh": {
+      "lower course": "下游",
+      "upper course": "上游",
+      "at the source": "源头"
+     },
+     "why": {
+      "en": "Tributaries keep adding water as the river flows down, so near the mouth (lower course) the channel is widest and deepest.",
+      "zh": "河流往下流时支流不断加入水，所以靠近河口（下游）的河道最宽最深。"
+     },
+     "wrong": {
+      "upper course": {
+       "en": "The upper course is narrow and shallow, with big rocks.",
+       "zh": "上游窄而浅，有大石头。"
+      },
+      "at the source": {
+       "en": "At the source the river is only a tiny stream.",
+       "zh": "在源头，河流只是一条小溪。"
+      }
+     }
+    },
+    {
+     "q": "Which erosion process works best on limestone and chalk?",
+     "qzh": "哪种侵蚀过程对石灰岩和白垩最有效？",
+     "options": [
+      "solution",
+      "traction",
+      "deposition"
+     ],
+     "answer": 0,
+     "ozh": {
+      "solution": "溶蚀",
+      "traction": "推移",
+      "deposition": "沉积"
+     },
+     "why": {
+      "en": "Limestone and chalk slowly dissolve in slightly acidic river water: solution.",
+      "zh": "石灰岩和白垩在略带酸性的河水里慢慢溶解：溶蚀。"
+     },
+     "wrong": {
+      "traction": {
+       "en": "Traction is rolling boulders, a type of transport.",
+       "zh": "推移是滚动大石头，是一种搬运。"
+      },
+      "deposition": {
+       "en": "Deposition is dropping load, not eroding.",
+       "zh": "沉积是放下负载，不是侵蚀。"
       }
      }
     }

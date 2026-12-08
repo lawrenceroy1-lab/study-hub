@@ -37,5 +37,62 @@
  "homeworkLog": true,
  "mainBook": true,
  "library": true,
- "loginName": "Lyra"
+ "loginName": "Lyra",
+ "bookSplit": true,
+ "subjects": [
+  {
+   "id": "maths",
+   "icon": "📐",
+   "title": {
+    "en": "Maths",
+    "zh": "数学"
+   },
+   "book": {
+    "en": "Maths Book",
+    "zh": "数学课本"
+   },
+   "parts": [
+    "MR",
+    "MA",
+    "MG",
+    "MF",
+    "MS",
+    "MV",
+    "ME"
+   ]
+  },
+  {
+   "id": "science",
+   "icon": "🔬",
+   "title": {
+    "en": "Science",
+    "zh": "科学"
+   },
+   "book": {
+    "en": "Science Book",
+    "zh": "科学课本"
+   },
+   "parts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": "geography",
+   "icon": "🌍",
+   "title": {
+    "en": "Geography",
+    "zh": "地理"
+   },
+   "book": {
+    "en": "Geography Book",
+    "zh": "地理课本"
+   },
+   "parts": [
+    "GE"
+   ]
+  }
+ ]
 }
