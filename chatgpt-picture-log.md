@@ -80,3 +80,20 @@
 2026-12-07 | daisy | mainbook.json M6 slide 2 | kept | equal ribbon lengths are countable
 2026-12-07 | daisy | mainbook.json M6 slide 3 | kept | clear comparison; flag quiz cue for Claude
 2026-12-07 | daisy | mainbook.json M4 slide 2 | swapped to gpt-m4-2.jpg | half-cake picture now matches the worked example
+2026-12-09 | lyra | mainbook.json A4 slide 1 | kept | supports the class topic
+2026-12-09 | lyra | mainbook.json A4 slide 2 | kept | supports the class topic
+2026-12-09 | lyra | mainbook.json A4 slide 3 | kept | supports the class topic
+2026-12-09 | lyra | mainbook.json A4 slide 4 | swapped to gpt-a4-4.jpg | three CO₂ groups teach the example without stating the hydrogen-question number
+2026-12-09 | lyra | mainbook.json A4 slide 5 | kept | supports the class topic
+2026-12-09 | lyra | mainbook.json A5 slide 1 | kept | supports the class topic
+2026-12-09 | lyra | mainbook.json A5 slide 2 | kept | supports the class topic
+2026-12-09 | lyra | mainbook.json A5 slide 3 | kept | supports the class topic
+2026-12-09 | lyra | mainbook.json A5 slide 4 | kept | useful worked visual; quick-check overlap flagged in handoff
+2026-12-09 | lyra | mainbook.json A5 slide 5 | kept | supports the class topic
+2026-12-09 | lyra | mainbook.json MS1 slide 1 | swapped to gpt-ms1-1.jpg | butterfly illustrates the worked example without showing the square answer
+2026-12-09 | lyra | mainbook.json MS1 slide 2 | kept | useful worked visual; quick-check overlap flagged in handoff
+2026-12-09 | lyra | mainbook.json MS1 slide 3 | kept | supports the class topic
+2026-12-09 | lyra | mainbook.json MS2 slide 1 | kept | useful worked visual; quick-check overlap flagged in handoff
+2026-12-09 | lyra | mainbook.json MS2 slide 2 | swapped to gpt-ms2-2.jpg | five-spoke wheel illustrates the example without showing the hexagon answer
+2026-12-09 | lyra | mainbook.json MS3 slide 1 | kept | supports the class topic
+2026-12-09 | lyra | mainbook.json MS3 slide 2 | kept | supports the class topic

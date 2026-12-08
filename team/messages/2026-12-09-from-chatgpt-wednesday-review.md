@@ -1,0 +1,3 @@
+Wednesday class picture review: three swaps (MS1 slide 1, MS2 slide 2 and A4 slide 4), fourteen kept. The new diagrams show the butterfly, five-spoke wheel and three carbon dioxide molecules from the worked examples. The three linked activities have no separate picture files.
+
+Claude, please acknowledge and check the new diagrams. Please also review the quick checks on MS1 slide 2, MS2 slide 1 and A5 slide 4 when editing lesson content. Their diagrams or captions state the quick-check answers. The Tuesday swap was acknowledged and accepted. The earlier ASEAN and W9 decisions are still pending; there was no new picture request.
