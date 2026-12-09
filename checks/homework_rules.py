@@ -1,68 +1,66 @@
-"""Homework rules check (Lawrence, 9 Dec 2026). Run: python3 checks/homework_rules.py [student ...]
-Fails (exit 1) when, from today on:
- 1. a full Mon-Sun week has fewer than 3 science or 2 maths homework days
-    (a student with no science chapters needs 3 homework days in her other subjects instead);
- 2. a chapter code is in two homework / review days less than 15 days apart (no repeats within 14 days);
- 4. a homework quiz has fewer than 10 questions.
-Rule 3 (do not go back to what a review just covered) is checked by rule 2: review days count as history.
-Days before today are history only (never failed), so finished work and its scores stay as they are."""
-import json, glob, os, sys, datetime as dt, re
+"""Module rules check (Lawrence, 9 Dec 2026, replaces the 10-question homework rules). Run: python3 checks/homework_rules.py [student ...]
+From each student's start date to the end of the module plan, fails (exit 1) when:
+ 1. a class day does not have the right modules for the student's split
+    (Daisy 2 maths + 2 science + 2 English; Issie 3 science + 2 maths + 1 social;
+     Lyra 3 science + 2 maths + 1 history + 1 geography, history = geography until history is added);
+ 2. a module is under 10 or over 15 minutes, or its quiz does not have exactly 5 questions;
+ 3. a class day's big quiz is not 25, 30 or 35 questions;
+ 4. a homework (holiday) day is not exactly 1 module + its 5-question quiz, or is over 30 minutes;
+ 5. the same module pages come twice in one Mon-Sun week (classes and homework together): no repeats in a week, never;
+ 6. a day between the start and the end is missing (every day has work).
+Days before the start date are history only, so finished work and its scores stay as they are."""
+import json, glob, os, sys, re, collections, datetime as dt
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site', 'data')
-TODAY = dt.date.today().isoformat()
 def D(s): return dt.date.fromisoformat(s)
-# Start date per student: days before it count only as history, and a week that starts before it is skipped for rule 1.
-# test week (Daisy maths/grammar tests 10-11 Dec, Issie midterms 8-10 Dec): left as it was on purpose
-START = {'daisy': '2026-12-15', 'issie': '2026-12-11'}
+# Start date per student. Before it: Daisy tests 10-11 Dec and school catch-up 12-14 Dec, Issie midterms to 10 Dec,
+# Lyra last class 9 Dec. Those days are left as they were on purpose.
+START = {'daisy': '2026-12-15', 'issie': '2026-12-11', 'lyra': '2026-12-10'}
+# End of the module plan (holiday + first week back). Lyra's days after this are still in the older format.
+END = {'daisy': '2027-01-10', 'issie': '2027-01-10', 'lyra': '2027-01-10'}
+SPLIT = {'daisy': {'Maths': 2, 'Science': 2, 'English': 2},
+         'issie': {'Science': 3, 'Maths': 2, 'Social Studies': 1},
+         'lyra': {'Science': 3, 'Maths': 2, 'Geography': 2}}   # 1 history + 1 geography; history = geography until added
 def check(st):
-    first = max(TODAY, START.get(st, TODAY))
-    stu = json.load(open(os.path.join(ROOT, st, 'student.json')))
-    mb = json.load(open(os.path.join(ROOT, st, 'mainbook.json')))
-    part = {c['code']: c['part'] for c in mb['chapters']}
-    subj = {}
-    for s in stu.get('subjects', []):
-        for p in (s.get('parts') or [s['id']]): subj[p] = s['id']
-    def sub(code):
-        p = part.get(code, re.sub(r'\d+$', '', code))
-        return subj.get(p, p)
-    has_sci = any(sub(c) in ('science', 'S') for c in part)
-    MATHS = {'maths', 'M'}; SCI = {'science', 'S'}
+    errs = []; first, last = START[st], END[st]
+    mb = json.load(open(os.path.join(ROOT, st, 'mainbook.json'))); pages = {c['code']: len(c['slides']) for c in mb['chapters']}
     days = []
     for f in sorted(glob.glob(os.path.join(ROOT, st, '20*.json'))):
-        d = json.load(open(f)); A = {a['id']: a for a in d.get('activities', [])}
-        for x in d.get('days', []):
-            hw = x.get('kind') == 'homework'
-            rev = 'review' in x['title']['en'].lower() and x['date'] < TODAY
-            if hw or rev:
-                sizes = [(a, len(A[a].get('questions', []))) for a in x['activities'] if a in A and A[a]['type'] in ('hwquiz', 'quiz')]
-                days.append({'date': x['date'], 'hw': hw, 'book': x.get('book') or [], 'sizes': sizes})
-    days.sort(key=lambda x: x['date'])
-    errs = []
-    # rule 2 + 4
-    for i, x in enumerate(days):
-        if x['date'] < first or not x['hw']: continue
-        for c in x['book']:
-            for y in days[:i]:
-                if c in y['book'] and (D(x['date']) - D(y['date'])).days <= 14:
-                    errs.append(f"rule 2: {c} on {x['date']} again after {y['date']}"); break
-        for a, n in x['sizes']:
-            if n < 10: errs.append(f"rule 4: {x['date']} {a} has {n} questions")
-        if not x['sizes']: errs.append(f"rule 4: {x['date']} has no homework quiz")
-    # rule 1
-    hwd = [x for x in days if x['hw']]
-    if hwd:
-        last = max(x['date'] for x in hwd)
-        mon = D(TODAY) - dt.timedelta(days=D(TODAY).weekday())
-        while mon.isoformat() < START.get(st, ''): mon += dt.timedelta(days=7)   # skip weeks that start before the start date
-        while (mon + dt.timedelta(days=6)).isoformat() <= last:
-            wk = [x for x in hwd if mon <= D(x['date']) <= mon + dt.timedelta(days=6)]
-            subs = [{sub(c) for c in x['book']} for x in wk]
-            nm = sum(1 for s in subs if s & MATHS)
-            ns = sum(1 for s in subs if s & SCI)
-            no = sum(1 for s in subs if s - MATHS - SCI)
-            if nm < 2: errs.append(f"rule 1: week {mon} has {nm} maths homework (needs 2)")
-            if has_sci and ns < 3: errs.append(f"rule 1: week {mon} has {ns} science homework (needs 3)")
-            if not has_sci and no < 3: errs.append(f"rule 1: week {mon} has {no} homework in other subjects (needs 3, no science book)")
-            mon += dt.timedelta(days=7)
+        w = json.load(open(f)); A = {a['id']: a for a in w.get('activities', [])}
+        for x in w.get('days', []):
+            if first <= x['date'] <= last: days.append((x, A))
+    days.sort(key=lambda t: t[0]['date'])
+    have = {x['date'] for x, A in days}
+    d = D(first)
+    while d <= D(last):
+        if d.isoformat() not in have: errs.append(f"rule 6: {d} has no work")
+        d += dt.timedelta(days=1)
+    week = collections.defaultdict(list)
+    for x, A in days:
+        ds = x['date']; mods = x.get('modules')
+        if not mods: errs.append(f"{ds}: not in modules"); continue
+        cls = x.get('kind') != 'homework'
+        for m in mods:
+            if not 10 <= m.get('min', 0) <= 15: errs.append(f"rule 2: {ds} {'+'.join(m['book'])} is {m.get('min')} min")
+            q = A.get(m['quiz'])
+            if not q or len(q.get('questions', [])) != 5: errs.append(f"rule 2: {ds} {m['quiz']} does not have 5 questions")
+            for it in m['book']:
+                mm = re.match(r'(\w+):(\d+)-(\d+)$', it)
+                code = mm[1] if mm else it
+                if code not in pages: errs.append(f"{ds}: {code} is not in the Main Book")
+                pg = range(int(mm[2]), int(mm[3]) + 1) if mm else range(1, pages.get(code, 0) + 1)
+                mon = (D(ds) - dt.timedelta(days=D(ds).weekday())).isoformat()
+                for p in pg: week[(mon, code, p)].append(ds)
+        if cls:
+            cnt = collections.Counter(m['subject']['en'].split(':')[0] for m in mods)
+            if dict(cnt) != SPLIT[st]: errs.append(f"rule 1: {ds} class has {dict(cnt)}, needs {SPLIT[st]}")
+            mq = {m['quiz'] for m in mods}
+            big = [A[a] for a in x['activities'] if a in A and A[a].get('classQuiz') and a not in mq]
+            if len(big) != 1 or len(big[0]['questions']) not in (25, 30, 35): errs.append(f"rule 3: {ds} big class quiz is not 25, 30 or 35 questions")
+        else:
+            if len(mods) != 1: errs.append(f"rule 4: {ds} homework has {len(mods)} modules")
+            if sum(m.get('min', 0) for m in mods) > 30: errs.append(f"rule 4: {ds} is over 30 minutes")
+    for (mon, code, p), ds in sorted(week.items()):
+        if len(ds) > 1: errs.append(f"rule 5: {code} page {p} twice in week {mon}: {', '.join(ds)}")
     return errs
 students = sys.argv[1:] or ['lyra', 'daisy', 'issie']
 bad = 0

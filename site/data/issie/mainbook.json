@@ -7659,7 +7659,38 @@
    "canNow": {
     "en": "I can now explain the key words in W2.",
     "zh": "我现在能解释 W2 的关键词。"
-   }
+   },
+   "check": [
+    {
+     "q": "Maritime tropical air is...",
+     "options": [
+      "warm and wet",
+      "cold and dry",
+      "hot and dry"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Maritime = wet (over the ocean), tropical = warm (near the equator).",
+      "zh": "maritime = 潮湿（在海上），tropical = 温暖（靠近赤道）。"
+     },
+     "wrong": {
+      "cold and dry": {
+       "en": "That is continental polar: over cold land.",
+       "zh": "那是大陆极地气团：在寒冷的陆地上。"
+      },
+      "hot and dry": {
+       "en": "That is continental tropical: over hot land.",
+       "zh": "那是大陆热带气团：在炎热的陆地上。"
+      }
+     },
+     "qzh": "海洋热带气团是……",
+     "ozh": {
+      "warm and wet": "温暖潮湿",
+      "cold and dry": "寒冷干燥",
+      "hot and dry": "炎热干燥"
+     }
+    }
+   ]
   },
   {
    "code": "W3",
@@ -9334,7 +9365,96 @@
    "canNow": {
     "en": "I can now explain the key words in W8.",
     "zh": "我现在能解释 W8 的关键词。"
-   }
+   },
+   "check": [
+    {
+     "q": "A city is very close to the equator (latitude near 0°). Its climate is most likely...",
+     "options": [
+      "hot",
+      "cold",
+      "snowy all year"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Near the equator the sun shines straight down, so it is hot.",
+      "zh": "赤道附近太阳直射，所以很热。"
+     },
+     "wrong": {
+      "cold": {
+       "en": "Cold climates are near the poles (90°), where the sun is low.",
+       "zh": "寒冷的气候在两极附近（90°），那里太阳很低。"
+      },
+      "snowy all year": {
+       "en": "Snow all year happens near the poles or high on mountains, not at the equator.",
+       "zh": "全年下雪在两极或高山上，不在赤道。"
+      }
+     },
+     "qzh": "一个城市离赤道很近（纬度接近 0°）。它的气候最可能是……",
+     "ozh": {
+      "hot": "炎热",
+      "cold": "寒冷",
+      "snowy all year": "全年下雪"
+     }
+    },
+    {
+     "q": "Why do places on the coast have milder weather than places far inland?",
+     "options": [
+      "Water warms up and cools down slowly.",
+      "The sun never shines on the coast.",
+      "Coasts have no wind."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Water changes temperature slowly, so the ocean keeps coastal weather gentle.",
+      "zh": "水温度变化慢，所以海洋让海边天气更温和。"
+     },
+     "wrong": {
+      "The sun never shines on the coast.": {
+       "en": "The sun shines on coasts too. The reason is the slow-changing water.",
+       "zh": "海边也有阳光，原因是水温变化慢。"
+      },
+      "Coasts have no wind.": {
+       "en": "Coasts are often windy. The reason is that water changes temperature slowly.",
+       "zh": "海边常常有风。原因是水的温度变化慢。"
+      }
+     },
+     "qzh": "为什么海边的地方比内陆的天气更温和？",
+     "ozh": {
+      "Water warms up and cools down slowly.": "水升温和降温都很慢。",
+      "The sun never shines on the coast.": "太阳从不照到海边。",
+      "Coasts have no wind.": "海边没有风。"
+     }
+    },
+    {
+     "q": "Winds that blow from a warm sea bring the land...",
+     "options": [
+      "warm, wet air",
+      "cold, dry air",
+      "no change at all"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Air over a warm sea becomes warm and wet, and global winds carry it over the land.",
+      "zh": "温暖海洋上的空气变得温暖潮湿，全球风带把它吹到陆地上。"
+     },
+     "wrong": {
+      "cold, dry air": {
+       "en": "Cold, dry air comes from cold land, not a warm sea.",
+       "zh": "寒冷干燥的空气来自寒冷的陆地，不是温暖的海洋。"
+      },
+      "no change at all": {
+       "en": "Global winds change the climate by carrying warm or cold air.",
+       "zh": "全球风带运送冷空气或暖空气，会改变气候。"
+      }
+     },
+     "qzh": "从温暖海洋吹来的风给陆地带来……",
+     "ozh": {
+      "warm, wet air": "温暖潮湿的空气",
+      "cold, dry air": "寒冷干燥的空气",
+      "no change at all": "完全没有变化"
+     }
+    }
+   ]
   },
   {
    "code": "W9",

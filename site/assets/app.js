@@ -453,7 +453,8 @@
     }
     if (parts[0] === 'log') return renderLog();
     if (parts[0] !== 'book' && S.returnTo && location.hash !== S.returnTo.hash) S.returnTo = null;
-    if (parts[0] === 'book') return renderBook(parts[1]);
+    if (parts[0] !== 'book') S.modQuiz = null;
+    if (parts[0] === 'book') return renderBook(parts[1], parts[2]);
     if (parts[0] === 'subject') return parts[1] ? renderSubject(parts[1], parts[2] || 'overview') : renderSubjects();
     if (parts[0] === 'school') return renderSchool(parts[1]);
     if (parts[0] === 'library') return renderLibrary();
@@ -981,12 +982,45 @@
       });
       reviewStep();
     }
+    /* Modules (9 Dec 2026, Lawrence): a class day = 6 modules (Lyra 7), each 10 to 15 minutes, each ending with
+       "Are you ready for the quiz?" and a 5-question quiz, then one big class quiz (25, 30 or 35 questions).
+       A holiday or homework day = one module + its 5-question quiz, about 30 minutes or less.
+       day.modules = [{ subject: {en, zh}, icon, book: ['M1', 'B1:1-6'], quiz: id, min }] */
+    function moduleSteps() {
+      var used = {}, bk = function (it) { var m2 = /^(\w+):(\d+-\d+)$/.exec(it); return '#/book/' + (m2 ? m2[1] + '/' + m2[2] : it); };
+      if (!hw) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Look back: last class and your homework mistakes, with Roy', '回顾：上节课和作业错题，和 Roy 一起')),
+        h('div', { class: 'step-links' }, link('#/review', '📋 ' + L('Open Homework Review', '打开作业讲评'), 'go'))));
+      d.modules.forEach(function (m, k) {
+        var qa = actById(w, m.quiz), n = qa ? (qa.questions || []).length : 0;
+        if (qa) used[qa.id] = 1;
+        var items = m.book || [], qHref = qa ? '#/w/' + w.week + '/' + qa.id : null;
+        var reads = items.map(function (it) {
+          var a = link(bk(it), '📖 ' + it.replace(':', ' · ' + L('pages ', '第 ')) + (/:/.test(it) ? L('', ' 页') : ''));
+          a.onclick = function () { S.returnTo = { hash: location.hash, label: dayName(d) + ': ' + dayLabel(d.date) }; S.modQuiz = qHref ? { items: items, quiz: qHref, n: n } : null; };
+          return a;
+        });
+        steps.push(h('li', null,
+          h('div', { class: 'step-t' }, (m.icon || '📘') + ' ', E((d.modules.length > 1 ? 'Module ' + (k + 1) + ': ' : '') + (m.subject ? m.subject.en : ''), (d.modules.length > 1 ? '第 ' + (k + 1) + ' 单元：' : '') + (m.subject ? m.subject.zh : '')),
+            m.min ? h('span', { class: 'chip' }, minsText(m.min)) : null),
+          h('div', { class: 'small muted' }, E('Read the pages. At the end, tap "Are you ready for the quiz?"' + (n ? ' (' + n + ' questions).' : '.'), '读完这些页面，最后点“准备好做小测了吗？”' + (n ? '（' + n + ' 道题）。' : '。'))),
+          h('div', { class: 'step-links' }, reads.concat(qa ? quizBtns(qa) : []))));
+      });
+      quizzes.filter(function (a) { return !used[a.id]; }).forEach(function (a) {
+        var n = (a.questions || []).length;
+        steps.push(h('li', null, h('div', { class: 'step-t' }, E((hw ? 'Quiz: ' : 'Big class quiz: ') + n + ' questions from all the modules. The ones you get wrong come back at the end.', (hw ? '小测：' : '课堂大测：') + n + ' 道题，来自所有单元。做错的题最后会再出现。')),
+          h('div', { class: 'step-links' }, quizBtns(a))));
+      });
+      if (practice.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Extra practice (optional)', '额外练习（自选）')),
+        h('div', { class: 'step-links' }, practice.map(function (a, n) { return link('#/w/' + w.week + '/' + a.id, numbered(a, n)); }))));
+      reviewStep();
+    }
     var steps = [];
     if (d.school && d.school.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('School homework with Roy\'s help: learn how, then copy onto your school paper', '学校作业（Roy 老师的帮助）：先学怎么做，再抄到学校作业纸上')),
       h('div', { class: 'step-links' }, d.school.map(function (x) { return link('#/school/' + x.id, '🏫 ' + tx(x), 'go'); }))));
     if (wwA) steps.push(h('li', null, h('div', { class: 'step-t' }, (wwA.sheetDays ? E('Words day: write your words sheet, then type the words and sentences', '单词日：写单词练习纸，然后打字练单词和句子') : E('Every day: Words of the Week (sheet, typing, sentences)', '每天：本周单词（练习纸、打字、句子）'))),
       h('div', { class: 'step-links' }, link('#/w/' + w.week + '/' + wwA.id, '🔤 ' + L('My words', '我的单词'), 'go'))));
-    if (bsplit) {
+    if (d.modules && d.modules.length) moduleSteps();
+    else if (bsplit) {
       if (!hw) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Look back: last class and your homework mistakes, with Roy', '回顾：上节课和作业错题，和 Roy 一起')),
         h('div', { class: 'step-links' }, link('#/review', '📋 ' + L('Open Homework Review', '打开作业讲评'), 'go'))));
       subjectSteps(!hw);
@@ -3315,7 +3349,10 @@
      Maths stays in the Maths Book, science in the Science Book, and so on. */
   function splitBooks() { return S.student.bookSplit && S.student.subjects && S.student.subjects.length ? S.student.subjects : null; }
   function bookFor(code) { var bs = splitBooks(), p = codePart(code); return bs ? bs.filter(function (sb) { return subjParts(sb).indexOf(p) >= 0; })[0] || null : null; }
-  function renderBook(code) {
+  /* Reading time (9 Dec 2026, Lawrence): about 2 minutes a page (teaching, picture, example, "You be the teacher"). */
+  function readMins(n) { return Math.max(1, Math.round(n * 2)); }
+  function minsText(n) { return '⏱ ' + L('about ' + n + ' min', '约 ' + n + ' 分钟'); }
+  function renderBook(code, range) {
     show(backLink(), h('p', { class: 'muted' }, '…'));
     loadBook().then(function (b) {
       CODE_PART = CODE_PART || {}; b.chapters.forEach(function (c) { CODE_PART[c.code] = c.part; });
@@ -3330,7 +3367,7 @@
               b.chapters.filter(function (c) { return c.part === pt.id; }).map(function (c) {
                 var soon = !c.slides || !c.slides.length;
                 return h(soon ? 'div' : 'a', { class: 'list-link' + (soon ? ' muted' : ''), href: soon ? null : '#/book/' + c.code },
-                  h('span', null, c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : c.slides.length + ' ' + L('pages', '页') + (c.check && c.check.length ? ' + ' + L('check quiz', '检查小测') : '') + ' →'));
+                  h('span', null, c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : c.slides.length + ' ' + L('pages', '页') + ' · ' + minsText(readMins(c.slides.length)) + (c.check && c.check.length ? ' + ' + L('check quiz', '检查小测') : '') + ' →'));
               }));
           }));
       }
@@ -3352,9 +3389,19 @@
         if (mine) setNav('book-' + mine.id);
         var ready = b.chapters.filter(function (c) { return c.slides && c.slides.length && (!mine || subjParts(mine).indexOf(c.part) >= 0); }), at = ready.indexOf(ch);
         var pv = ready[at - 1], nx = ready[at + 1];
-        var chk = (ch.check || []).map(function (q, k, all) { return { icon: '📝', isCheck: true, title: { en: 'Check quiz: question ' + (k + 1) + ' of ' + all.length, zh: '检查小测：第 ' + (k + 1) + ' 题，共 ' + all.length + ' 题' }, quick: q }; });
-        return ACT.lesson({ slides: ch.slides.concat(chk, [{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }]), canNow: ch.canNow, code: ch.code }, { back: ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code,
-          doneText: ret ? { en: 'Done! Back to ' + ret.label, zh: '完成！回到 ' + ret.label } : nx ? { en: 'Done! Next chapter: ' + nx.code, zh: '完成！下一章：' + nx.code } : mine ? { en: 'Done! Back to the ' + mine.book.en, zh: '完成！回到' + mine.book.zh } : { en: 'Done! Back to the Main Book', zh: '完成！回到主课本' },
+        var rg = /^(\d+)-(\d+)$/.exec(range || ''), from = rg ? +rg[1] : 1, to = rg ? Math.min(+rg[2], ch.slides.length) : ch.slides.length;
+        var part = ch.slides.slice(from - 1, to), endOfCh = to >= ch.slides.length;
+        /* Module from a day page (9 Dec 2026): the last pages of the module end with "Are you ready for the quiz?" */
+        var mq = S.modQuiz, here = ch.code + (rg ? ':' + from + '-' + to : ''), mi = mq ? mq.items.indexOf(here) : -1;
+        if (mi < 0) mq = null;
+        var nextIn = mq && mi < mq.items.length - 1 ? mq.items[mi + 1] : null;
+        add(area, h('div', { class: 'box teach' }, minsText(readMins(part.length)) + ' · ' + part.length + ' ' + L('pages', '页') + (rg ? ' (' + L('pages ', '第 ') + from + '-' + to + L('', ' 页') + ')' : '')));
+        var lessonArea = h('div'); add(area, lessonArea); area = lessonArea;
+        var chk = (endOfCh ? ch.check || [] : []).map(function (q, k, all) { return { icon: '📝', isCheck: true, title: { en: 'Check quiz: question ' + (k + 1) + ' of ' + all.length, zh: '检查小测：第 ' + (k + 1) + ' 题，共 ' + all.length + ' 题' }, quick: q }; });
+        var endSlides = endOfCh ? [{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }] : [];
+        var bk = function (it) { var m2 = /^(\w+):(\d+-\d+)$/.exec(it); return '#/book/' + (m2 ? m2[1] + '/' + m2[2] : it); };
+        return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh ? ch.canNow : null, code: ch.code }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code,
+          doneText: mq ? (nextIn ? { en: 'Done! Next in this module: ' + nextIn.replace(':', ' pages '), zh: '完成！本单元下一部分：' + nextIn.replace(':', ' 第 ') } : { en: 'Are you ready for the quiz? Start the ' + mq.n + '-question quiz', zh: '准备好做小测了吗？开始 ' + mq.n + ' 道题的小测' }) : ret ? { en: 'Done! Back to ' + ret.label, zh: '完成！回到 ' + ret.label } : nx ? { en: 'Done! Next chapter: ' + nx.code, zh: '完成！下一章：' + nx.code } : mine ? { en: 'Done! Back to the ' + mine.book.en, zh: '完成！回到' + mine.book.zh } : { en: 'Done! Back to the Main Book', zh: '完成！回到主课本' },
           panelExtra: function () {
             return h('div', { class: 'pp-chapters' },
               pv ? h('a', { class: 'pp-ch', href: '#/book/' + pv.code }, '← ' + pv.code + ' ' + tx(pv.title)) : null,
@@ -3369,7 +3416,7 @@
             b.chapters.filter(function (c) { return c.part === pt.id; }).map(function (c) {
               var soon = !c.slides || !c.slides.length;
               return h(soon ? 'div' : 'a', { class: 'list-link' + (soon ? ' muted' : ''), href: soon ? null : '#/book/' + c.code },
-                h('span', null, c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : c.slides.length + ' ' + L('pages', '页') + ' →'));
+                h('span', null, c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : c.slides.length + ' ' + L('pages', '页') + ' · ' + minsText(readMins(c.slides.length)) + ' →'));
             }));
         }));
     }).catch(renderError);
@@ -4166,7 +4213,7 @@
         return listOrEmpty(chs, function (c) {
           var soon = !c.slides || !c.slides.length;
           return h(soon ? 'div' : 'a', { class: 'list-link' + (soon ? ' muted' : ''), href: soon ? null : '#/book/' + c.code },
-            h('span', null, '📖 ' + c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : c.slides.length + ' ' + L('pages', '页') + ' →'));
+            h('span', null, '📖 ' + c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : c.slides.length + ' ' + L('pages', '页') + ' · ' + minsText(readMins(c.slides.length)) + ' →'));
         });
       }
       var out = [];
