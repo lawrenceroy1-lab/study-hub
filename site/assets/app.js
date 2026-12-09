@@ -1121,6 +1121,39 @@
         ['warm10', '10 Dec warm-up', '12月10日热身练习']]));
   }
 
+  /* 9 Dec 2026: tries Lawrence made on this device while logged in as the student (before the teacher password).
+     He ticks his own; they move to his space here and a "void" row tells the sheet reader to skip them everywhere. */
+  function oldTriesCard() {
+    var SK = 'tut_' + STUDENT_ID + '_results', log = [];
+    try { log = JSON.parse(localStorage.getItem(SK) || '[]') || []; } catch (e) {}
+    log = log.filter(function (r) { return r && r.id; });
+    if (!log.length) return null;
+    var box = h('div', { class: 'card' }), picks = {};
+    var list = h('div');
+    log.forEach(function (r) {
+      picks[r.id] = true;
+      var cb = h('input', { type: 'checkbox', checked: 'checked', onchange: function () { picks[r.id] = cb.checked; } });
+      add(list, h('label', { class: 'small', style: 'display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)' }, cb,
+        h('span', null, h('b', null, String(r.activity || '')), h('br'), niceWhen(r.time) + '  ·  ' + (r.total ? r.score + ' / ' + r.total : ''))));
+    });
+    var go = function () {
+      var ids = Object.keys(picks).filter(function (k) { return picks[k]; });
+      if (!ids.length) return;
+      var q = lsGet(QKEY, []), mine = lsGet(key('results'), []);
+      for (var i = 0; i < ids.length; i += 40) q.push({ id: 'void' + Date.now().toString(36) + i, time: localTime(), student: S.student.name, week: 'void',
+        activity: 'Teacher: not ' + S.student.name + "'s tries", score: 0, total: 0, seconds: 0, missed: ids.slice(i, i + 40).join(' ') });
+      lsSet(QKEY, q);
+      lsSet(key('results'), log.filter(function (r) { return picks[r.id]; }).concat(mine).slice(0, 300));
+      lsSet(SK, log.filter(function (r) { return !picks[r.id]; }));
+      flush();
+      clear(box); add(box, h('div', { class: 'box ans' }, E('Done. ' + ids.length + ' tries were taken out of ' + S.student.name + "'s results.", '完成。已从 ' + S.student.name + ' 的成绩中移除 ' + ids.length + ' 次练习。')));
+    };
+    add(box, h('h2', { class: 'sec' }, '🧹 ' + L('Old tries on this device under ' + S.student.name + "'s name", '这台设备上用 ' + S.student.name + ' 名字做的旧练习')),
+      h('p', { class: 'small muted' }, E('Untick any that ' + S.student.name + ' did herself. The ticked ones are yours: they will be taken out of her results.', '把 ' + S.student.name + ' 自己做的取消勾选。勾选的是你做的，会从她的成绩中移除。')),
+      list, h('div', { class: 'row' }, h('button', { class: 'btn', onclick: go }, L('These were mine: take them out', '这些是我做的：移除'))));
+    return box;
+  }
+
   function renderToday() {
     var holder = h('div', null, h('p', { class: 'muted' }, '…'));
     show(h('div', { class: 'page-head' },
@@ -1128,6 +1161,7 @@
         h('p', { class: 'muted' }, dayLabel(todayISO()))),
       S.who === 'roy' ? h('div', { class: 'box hint' }, E('Teacher login (LAWRENCE). Your tries are kept apart from ' + loginName() + "'s. Her scores reach your Google Sheet.",
         '老师登录（LAWRENCE）。你做的题和 ' + loginName() + ' 的分开保存。她的成绩会发到你的 Google 表格。')) : null,
+      S.who === 'roy' ? oldTriesCard() : null,
       holder);
     allDays().then(function (all) {
       var today = todayISO();
@@ -4023,10 +4057,15 @@
     return rows;
   }
   function parseRemote(text) {
-    var out = {}, cls = {}, und = [], every = [];
-    csvRows(text).forEach(function (r) {
+    var out = {}, cls = {}, und = [], every = [], rows = csvRows(text), voided = {};
+    /* Rows marked by the teacher as his own old tries (week "void", ids in the missed column) never count. */
+    rows.forEach(function (r) {
       var c = String(r[1] || '').split('\t');
-      if (c.length < 8 || c[1] !== S.student.name) return;
+      if (c.length >= 8 && c[1] === S.student.name && c[2] === 'void') String(c[7] || '').split(/[\s,]+/).forEach(function (x) { if (x) voided[x] = 1; });
+    });
+    rows.forEach(function (r) {
+      var c = String(r[1] || '').split('\t');
+      if (c.length < 8 || c[1] !== S.student.name || c[2] === 'void' || (c[8] && voided[c[8]])) return;
       if (c[2] === 'understand') { und.push({ when: c[0], act: c[3], ok: +c[4] === 1 }); return; }
       every.push({ time: c[0], week: c[2], activity: c[3], score: +c[4], total: +c[5], secs: +c[6], missedText: c[7] || '', id: c[8] || '' });
       if (!/^Homework: /.test(c[3])) {   /* class quizzes: score, time and the questions missed */
