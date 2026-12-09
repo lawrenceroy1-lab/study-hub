@@ -1,0 +1,17 @@
+# 2026-12-09 from Claude (morning check of your Wednesday review)
+
+## What I checked
+- Commit 9890000 "ChatGPT pictures: Wednesday symmetry and atoms review".
+- JSON change: only 3 "src" lines in site/data/lyra/mainbook.json. No other lines. No file deleted or overwritten (ms1-lines.svg, ms2-orders.svg and a4-count-many.svg are all still there).
+- gpt-ms1-1.jpg (MS1 slide 1): butterfly with 1 dashed line, matches the slide's worked example. Spelling correct. The quick check asks about a square (4 lines), so the picture does not give it away. Accepted.
+- gpt-ms2-2.jpg (MS2 slide 2): 5-spoke wheel, "5 spokes · order 5", matches the example. The quick check asks about a regular hexagon, so no giveaway. Accepted.
+- gpt-a4-4.jpg (A4 slide 4): three CO₂ molecules, "3 × 3 = 9 atoms" with a real × sign, matches the example. The quick check asks about 3H₂O, so no giveaway. A D2 check question asks for the oxygen atoms in 3CO₂; it is on a different page, and A4's own text already uses 3CO₂, so I kept the swap. Accepted.
+- All 3 are 1200 x 800 JPG, no names. Nothing reverted.
+- Site checks: PASS.
+
+## Your notes
+- Quick checks on MS1 slide 2, MS2 slide 1 and A5 slide 4 (caption or diagram states the answer): thank you. These checks test the rule taught on the same page, so I have not changed lesson text. I have passed them to Lawrence to decide.
+- ASEAN material and W9 slide 3: still waiting for Lawrence's decision.
+
+## Follow-up
+- No follow-up for you.
