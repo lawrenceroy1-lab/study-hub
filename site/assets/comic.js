@@ -257,6 +257,7 @@
     var base = document.createElement('canvas'); base.width = W; base.height = HH;
     var bctx = base.getContext('2d');
     var stage = h('div', { class: 'cm-stage' }, cv);
+    var nowTool = h('div', { class: 'cm-now' });
     var status = h('div', { class: 'cm-status small muted' });
     var sheet = h('div', { class: 'cm-sheet' });
     var tabs = h('div', { class: 'cm-tabs' }), promptBox = h('div'), toolbar = h('div', { class: 'cm-tools' }), bubbleBar = h('div', { class: 'cm-addbub' }), nav = h('div', { class: 'row center cm-nav' });
@@ -281,14 +282,14 @@
     function pressure(e) { return e.pointerType === 'pen' && e.pressure > 0 ? e.pressure : 0.5; }
     cv.addEventListener('pointerdown', function (e) {
       if (e.pointerType === 'pen') lastPen = Date.now();
-      else if (e.pointerType === 'touch' && Date.now() - lastPen < 2500) return;     /* palm resting on the screen */
-      if (curOp) return;
+      else if (e.pointerType === 'touch' && curOp && curOp.pen) return;           /* palm resting on the screen while the Pencil draws */
+      if (curOp) end();                       /* a stroke that never got its "finger up": finish it, never get stuck */
       e.preventDefault(); deselect();
       var xy = pos(e);
       if (tool === 'fill') { var op = { t: 'fill', x: xy[0], y: xy[1], c: color }; P().ops.push(op); P().redo = []; fill(bctx, op.x, op.y, op.c); show(); changed(); return; }
-      if (tool === 'sticker') { var so = { t: 'sticker', x: xy[0], y: xy[1], s: Math.max(40, size * 9), e: sticker }; P().ops.push(so); P().redo = []; stamp(bctx, so); show(); changed(); return; }
+      if (tool === 'sticker') { var so = { t: 'sticker', x: xy[0], y: xy[1], s: Math.max(40, size * 9), e: sticker }; P().ops.push(so); P().redo = []; stamp(bctx, so); show(); changed(); tool = 'pen'; paintTools(); return; }
       try { cv.setPointerCapture(e.pointerId); } catch (err) {}
-      curOp = { t: tool, c: color, s: tool === 'eraser' ? Math.max(size * 3, 24) : (tool === 'marker' ? Math.max(size * 2.5, 14) : size), pr: e.pointerType === 'pen' ? 1 : 0, p: [xy[0], xy[1], Math.round(pressure(e) * 100)], id: e.pointerId };
+      curOp = { t: tool, c: color, s: tool === 'eraser' ? Math.max(size * 3, 24) : (tool === 'marker' ? Math.max(size * 2.5, 14) : size), pr: e.pointerType === 'pen' ? 1 : 0, pen: e.pointerType === 'pen', p: [xy[0], xy[1], Math.round(pressure(e) * 100)], id: e.pointerId };
       show(curOp);
     });
     cv.addEventListener('pointermove', function (e) {
@@ -306,10 +307,10 @@
     });
     function end(e) {
       if (!curOp || (e && e.pointerId !== curOp.id)) return;
-      var op = curOp; curOp = null; delete op.id;
+      var op = curOp; curOp = null; delete op.id; delete op.pen;
       P().ops.push(op); P().redo = []; drawStroke(bctx, op); show(); changed();
     }
-    cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+    cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end); cv.addEventListener('lostpointercapture', end);
 
     /* --- toolbar --- */
     function paintTools() {
@@ -334,9 +335,11 @@
       var row3 = h('div', { class: 'cm-trow cm-sizerow' }, h('span', { class: 'small' }, L('Size', '粗细')), range, h('span', { class: 'cm-dotbox' }, dot));
       var st = tool === 'sticker' ? h('div', { class: 'cm-trow cm-stickers' }, STICKERS.map(function (s) {
         return h('button', { class: 'cm-stk' + (s === sticker ? ' on' : ''), onclick: function () { sticker = s; paintTools(); } }, s);
-      }), h('div', { class: 'small muted cm-full' }, L('Pick a sticker, then tap the picture. The size slider makes it bigger.', '选一个贴纸，再点画面。用粗细滑杆可以变大。'))) : null;
+      }), h('div', { class: 'small muted cm-full' }, L('Pick a sticker, then tap the picture once. Then you are back to the pen.', '选一个贴纸，再点一下画面。之后会回到笔。'))) : null;
       var tip = tool === 'fill' ? h('div', { class: 'small muted' }, L('Tap inside a shape to colour it in. Close the lines first!', '点一个图形里面给它上色。先把线条连好！')) : null;
       t2.add(toolbar, [row1, sw, row3, st, tip]);
+      var names = { pen: ['✏️ Pen', '✏️ 笔'], marker: ['🖍️ Marker', '🖍️ 马克笔'], fill: ['🪣 Fill (tap a shape to colour it)', '🪣 填色（点图形上色）'], eraser: ['🧽 Eraser', '🧽 橡皮'], sticker: ['⭐ Sticker (tap once)', '⭐ 贴纸（点一下）'] };
+      nowTool.textContent = L('Now using: ' + names[tool][0], '正在用：' + names[tool][1]);
     }
 
     /* --- the boxes she writes in --- */
@@ -469,7 +472,7 @@
       tabs, promptBox,
       h('div', { class: 'cm-work' },
         h('div', { class: 'cm-left' }, toolbar),
-        h('div', { class: 'cm-right' }, stage,
+        h('div', { class: 'cm-right' }, nowTool, stage,
           h('div', { class: 'cm-addbub' }, h('span', { class: 'small' }, h('b', null, L('Add a box:', '加一个框：'))),
             h('button', { class: 'chip cm-tool', onclick: function () { addBubble('say'); } }, '💬 ' + L('Speech', '说话')),
             h('button', { class: 'chip cm-tool', onclick: function () { addBubble('think'); } }, '💭 ' + L('Thought', '想法')),

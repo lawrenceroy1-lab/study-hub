@@ -482,7 +482,7 @@
     if (parts[0] === 'subject') return parts[1] ? renderSubject(parts[1], parts[2] || 'overview') : renderSubjects();
     if (parts[0] === 'school') return renderSchool(parts[1]);
     if (parts[0] === 'library') return renderLibrary();
-    if (parts[0] === 'drawings') return renderDrawings();
+    if (parts[0] === 'drawings') return S.who === 'roy' && window.TutDraw ? window.TutDraw.renderTeacher() : renderDrawings();
     if (parts[0] === 'comic' && window.TutComic) return window.TutComic.render(parts);   /* comic strip lives in comic.js */
     if (parts[0] === 'tables') return renderTables();
     if (parts[0] === 'bank') return renderBank(parts[1]);
@@ -4162,7 +4162,7 @@
     return rows;
   }
   function parseRemote(text) {
-    var out = {}, cls = {}, und = [], every = [], comic = [], rows = csvRows(text), voided = {};
+    var out = {}, cls = {}, und = [], every = [], comic = [], drawing = [], rows = csvRows(text), voided = {};
     /* Rows marked by the teacher as his own old tries (week "void", ids in the missed column) never count. */
     rows.forEach(function (r) {
       var c = String(r[1] || '').split('\t');
@@ -4171,7 +4171,8 @@
     rows.forEach(function (r) {
       var c = String(r[1] || '').split('\t');
       if (c.length < 8 || c[1] !== S.student.name || c[2] === 'void' || (c[8] && voided[c[8]])) return;
-      if (c[2] === 'comic') { comic.push({ when: c[0], data: c[7] || '' }); return; }   /* comic strip panels (comic.js), not scores */
+      if (c[2] === 'comic') { comic.push({ when: c[0], data: c[7] || '' }); return; }
+      if (c[2] === 'drawing') { drawing.push({ when: c[0], data: c[7] || '' }); return; }   /* drawing backups (drawsync.js) */   /* comic strip panels (comic.js), not scores */
       if (c[2] === 'understand') { und.push({ when: c[0], act: c[3], ok: +c[4] === 1 }); return; }
       every.push({ time: c[0], week: c[2], activity: c[3], score: +c[4], total: +c[5], secs: +c[6], missedText: c[7] || '', id: c[8] || '' });
       if (!/^Homework: /.test(c[3])) {   /* class quizzes: score, time and the questions missed */
@@ -4189,7 +4190,7 @@
       var k = c[2] + (aid ? '|id:' + aid : '|t:' + c[3]);
       (out[k] = out[k] || []).push(t);
     });
-    REMOTE.rows = out; REMOTE.cls = cls; REMOTE.und = und; REMOTE.all = every; REMOTE.comic = comic; REMOTE.at = Date.now();
+    REMOTE.rows = out; REMOTE.cls = cls; REMOTE.und = und; REMOTE.all = every; REMOTE.comic = comic; REMOTE.drawing = drawing; REMOTE.at = Date.now();
   }
   function loadRemote(force) {
     var u = window.SCORE_READ;
@@ -4441,7 +4442,10 @@
       var q = lsGet(QKEY, []);
       q.push({ id: r.id, time: localTime(), student: S.who === 'roy' ? TEACHER_NAME + ' (on ' + S.student.name + "'s page)" : S.student.name,
         week: r.week, activity: r.activity, score: '', total: '', seconds: '', missed: r.missed });
-      lsSet(QKEY, q); flush();
+      lsSet(QKEY, q);
+      var ok = lsGet(QKEY, []).some(function (x) { return x.id === r.id; });   /* false when the device storage is full */
+      flush();
+      return ok;
     }
   };
 
@@ -4460,6 +4464,7 @@
     route();
     flush();
     refreshRemote(true);
+    if (window.TutDraw) setTimeout(window.TutDraw.sync, 4000);   /* back up drawings on this device to the sheet */
   }).catch(function () {
     document.body.appendChild(h('div', { class: 'wrap empty' }, 'Sorry, this page could not load. Check your internet and try again.'));
   });
