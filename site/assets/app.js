@@ -45,25 +45,35 @@
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function fmtTime(sec) { sec = Math.round(sec); return Math.floor(sec / 60) + ':' + pad(sec % 60); }
 
-  /* Build fractions with text nodes. Keep dates, URLs and units like m/s literal. */
+  /* Display maths without changing the source strings used for scoring or speech. */
+  var FRACTION_GLYPHS = {
+    '¼': ['1', '4'], '½': ['1', '2'], '¾': ['3', '4'], '⅐': ['1', '7'], '⅑': ['1', '9'],
+    '⅒': ['1', '10'], '⅓': ['1', '3'], '⅔': ['2', '3'], '⅕': ['1', '5'], '⅖': ['2', '5'],
+    '⅗': ['3', '5'], '⅘': ['4', '5'], '⅙': ['1', '6'], '⅚': ['5', '6'],
+    '⅛': ['1', '8'], '⅜': ['3', '8'], '⅝': ['5', '8'], '⅞': ['7', '8']
+  };
+  /* Match tight fraction notation. Preserve units (m/s), dates with multiple slashes,
+     and spaced slashes used to separate labels or table values. */
+  var FRACTION_TOKEN = /(^|[^A-Za-z0-9_\/.:-])(?:(?:([−-]?\d+)[ \u00a0]*)?([¼½¾⅐-⅞])|([−-]?\d+[ \u00a0]+)?([−-]?(?:\([0-9abcknxyz +×÷−.\-]{1,35}\)|\d+[abcknxyz]?|[abcknxyz]|分母))[\/⁄]([−-]?(?:\d+[abcknxyz]?|[abcknxyz]|分子))(?![A-Za-z0-9_\/⁄]|\.\d|[-:]\d))/g;
   function rich(str) {
-    var frag = document.createDocumentFragment();
-    var lyra = STUDENT_ID === 'lyra';
-    var re = lyra
-      ? /(^|[^A-Za-z0-9_/.:-])((?:[−-]?\d+ )?)([−-]?(?:\d+[a-z]?|[a-z]|分母))\/(\d+[a-z]?|[a-z]|分子)(?![A-Za-z0-9_/]|\.\d|[-:]\d)/g
-      : /(\d+)\/(\d+)/g;
-    var last = 0, m;
-    str = String(str);
-    while ((m = re.exec(str))) {
-      var top = m[lyra ? 3 : 1], bottom = m[lyra ? 4 : 2];
-      if (lyra && /^[a-z]$/.test(top) && /^[a-z]$/.test(bottom) &&
-          !/^(?:a\/a|b\/a)$/.test(top + '/' + bottom)) continue;
-      var start = m.index + (lyra ? m[1].length : 0);
+    var frag = document.createDocumentFragment(), last = 0, m;
+    str = str == null ? '' : String(str);
+    FRACTION_TOKEN.lastIndex = 0;
+    while ((m = FRACTION_TOKEN.exec(str))) {
+      var pair = m[3] && FRACTION_GLYPHS[m[3]];
+      if (!pair && !m[5]) continue;
+      var top = pair ? pair[0] : m[5], bottom = pair ? pair[1] : m[6];
+      if (!pair && (/^[a-z]$/.test(top) && /^[a-z]$/.test(bottom)) &&
+          !/^(?:a\/a|b\/a|x\/x|x\/y|y\/x|n\/n)$/.test(top + '/' + bottom)) continue;
+      if (/^\([^\d]*\)$/.test(top) && !/[abcknxyz]/.test(top)) continue;
+      if (top.charAt(0) === '(') top = top.slice(1, -1);
+      var start = m.index + m[1].length;
       if (start > last) frag.appendChild(document.createTextNode(str.slice(last, start)));
-      var fraction = h('span', { class: 'frac', 'aria-label': top + ' over ' + bottom },
+      var fraction = h('span', { class: 'frac', role: 'math', 'aria-label': top + ' over ' + bottom },
         h('span', null, top), h('span', null, bottom));
-      frag.appendChild(lyra && m[2] ? h('span', { class: 'mixed-frac' }, m[2], fraction) : fraction);
-      last = re.lastIndex;
+      var whole = pair ? m[2] : m[4];
+      frag.appendChild(whole ? h('span', { class: 'mixed-frac' }, whole.trim() + ' ', fraction) : fraction);
+      last = FRACTION_TOKEN.lastIndex;
     }
     if (last < str.length) frag.appendChild(document.createTextNode(str.slice(last)));
     return frag;
@@ -140,14 +150,11 @@
     return (dual() && v.zh) ? both(v.en || '', v.zh) : (v.en || '');
   }
   /* Instructions, hints and explanations: in 中文 mode show English with Chinese underneath. */
-  function bi(v, isRich) {
-    if (STUDENT_ID === 'lyra') isRich = true;
+  function bi(v) {
     if (v == null) return null;
-    if (typeof v === 'string') return isRich ? rich(v) : v;
-    if (dual() && v.zh) {
-      return h('span', null, isRich ? rich(v.en) : v.en, h('span', { class: 'zh-sub', lang: 'zh' }, isRich ? rich(v.zh) : v.zh));   /* English first, Chinese underneath */
-    }
-    return isRich ? rich(v.en) : v.en;
+    if (typeof v === 'string') return rich(v);
+    if (dual() && v.zh) return h('span', null, rich(v.en), h('span', { class: 'zh-sub', lang: 'zh' }, rich(v.zh)));
+    return rich(v.en);
   }
   function praise() {
     var en = ['Great job!', 'Well done!', 'Brilliant!', 'You got it!', 'Super!', 'Amazing work!', 'Fantastic!', 'Yes! Keep going!'];
@@ -526,7 +533,7 @@
   /* ---------------- shared pieces ---------------- */
   /* Chinese under every question and option (q.qzh, q.ozh = {"option text": "中文"}). */
   function QT(q) { return h('span', null, rich(String(q.q)), q.qzh && dual() ? h('span', { class: 'zh-sub', lang: 'zh' }, rich(String(q.qzh))) : null); }
-  function OT(q, o) { var z = q.ozh && q.ozh[o]; return h('span', null, rich(String(o)), z && dual() ? h('span', { class: 'zh-sub', lang: 'zh' }, STUDENT_ID === 'lyra' ? rich(z) : z) : null); }
+  function OT(q, o) { var z = q.ozh && q.ozh[o]; return h('span', null, rich(String(o)), z && dual() ? h('span', { class: 'zh-sub', lang: 'zh' }, rich(z)) : null); }
   /* Every answer explains itself: why the right answer is right, and (when the child picked another) why that one is wrong.
      q.wrong is {"option text": {en, zh}}. */
   function optLabel(o) { o = String(o == null ? '' : o).replace(/[*_`]/g, ''); return o.length <= 32 ? '\u201c' + o + '\u201d' : null; }
@@ -1621,7 +1628,7 @@
       add(exBox, [h('div', { class: 'box q' }, bi({ en: t.example.q, zh: t.example.qzh }, true)),
         h('ol', { class: 'mm-steps' }, steps.slice(0, k).map(function (s) { return h('li', null, bi(s, true), s.why && s.why.en ? h('div', { class: 'small muted' }, '✅ ' + L('Why: ', '为什么：'), bi(s.why, true)) : null); })),
         k < steps.length ? h('button', { class: 'btn', onclick: function () { k++; paintEx(); } }, k ? L('Show the next step', '显示下一步') + ' ▶' : L('Show step 1', '显示第 1 步') + ' ▶')
-          : h('div', { class: 'box ans' }, h('b', null, L('Answer: ', '答案：') + t.example.answer))]);
+          : h('div', { class: 'box ans' }, h('b', null, L('Answer: ', '答案：'), rich(t.example.answer)))]);
     }
     paintEx();
     var pre = t.prereq && t.prereq.length ? mmTopic(t.prereq[0]) : null;
@@ -3247,7 +3254,7 @@
       /\/map-/.test(im.src) ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null,
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '17';
+  var IMGV = '18';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex) {
     if (!ex) return null;
@@ -3489,7 +3496,7 @@
               if (ans.firstChild) return;
               add(ans, h('div', { class: 'box ans pop' }, h('div', { class: 'small muted' }, '✍️ ' + L('Answer to copy onto your paper:', '抄到作业纸上的答案：')),
                 h('div', { class: 'final', style: 'white-space:pre-line' }, rich(it.answer)),
-                it.zh ? h('div', { class: 'zh-sub', lang: 'zh' }, it.zh) : null,
+                it.zh ? h('div', { class: 'zh-sub', lang: 'zh' }, rich(it.zh)) : null,
                 it.visual && !it.visualFirst && VIS[it.visual.type] ? h('div', { class: 'vis' }, VIS[it.visual.type](it.visual)) : null,
                 it.why ? h('div', { style: 'margin-top:8px' }, h('b', null, T('why') + ': '), bi(it.why, true)) : null));
             } }, '✍️ ' + L('Answer to copy', '要抄的答案'))),
@@ -3547,11 +3554,11 @@
       var blank = h('span', { class: 'blank' }, '?');
       var fb = h('div', { 'aria-live': 'polite' });
       if (!st.banks[i]) st.banks[i] = shuffle((a.bank || []).slice());
-      var chips = st.banks[i].map(function (wd) { return h('button', { class: 'chip word', onclick: function () { choose(wd); } }, wd); });
+      var chips = st.banks[i].map(function (wd) { return h('button', { class: 'chip word', onclick: function () { choose(wd); } }, rich(wd)); });
       add(area, h('div', { class: 'card' },
         numStrip(st.items.length, i, function (k) { return st.ans[k] == null ? '' : isOk(k) ? 'ok' : 'bad'; }, go),
         h('div', { class: 'stats' }, h('span', null, (i + 1) + ' / ' + st.items.length)),
-        h('div', { class: 'box q' }, parts[0], blank, parts.slice(1).join('___'), it.textzh && dual() ? h('span', { class: 'zh-sub', lang: 'zh' }, String(it.textzh).replace(/___/g, '？')) : null),
+        h('div', { class: 'box q' }, rich(parts[0]), blank, rich(parts.slice(1).join('___')), it.textzh && dual() ? h('span', { class: 'zh-sub', lang: 'zh' }, rich(String(it.textzh).replace(/___/g, '？'))) : null),
         h('div', { class: 'muted small' }, L('Tap the missing word:', '点出缺少的词：')),
         h('div', { class: 'chips' }, chips), fb));
       if (st.ans[i] != null) result();
@@ -3563,12 +3570,12 @@
       }
       function result() {
         var ok = isOk(i);
-        blank.textContent = ok ? st.ans[i] : it.answer;
+        clear(blank); add(blank, rich(ok ? st.ans[i] : it.answer));
         blank.classList.add(ok ? 'filled' : 'fixed');
-        chips.forEach(function (c) { c.disabled = true; if (c.textContent.toLowerCase() === String(it.answer).toLowerCase()) c.classList.add('on'); });
+        chips.forEach(function (c, k) { c.disabled = true; if (String(st.banks[i][k]).toLowerCase() === String(it.answer).toLowerCase()) c.classList.add('on'); });
         var left = nextFree(st.items.length, i, function (n) { return st.ans[n] != null; });
         add(fb, h('div', { class: 'box ' + (ok ? 'ans pop' : 'hint') },
-          h('div', { class: ok ? 'praise' : 'oops' }, ok ? '⭐ ' + praise() : T('notQuite') + ' ' + it.answer),
+          h('div', { class: ok ? 'praise' : 'oops' }, ok ? '⭐ ' + praise() : h('span', null, T('notQuite') + ' ', rich(it.answer))),
           it.why ? h('div', null, h('b', null, T('why') + ': '), bi(it.why, true)) : null),
           h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: function () { left < 0 ? end() : go(left); } }, left >= 0 ? T('next') : T('finish'))));
       }
@@ -3724,7 +3731,7 @@
   /* Bilingual students: Chinese under each title, and the instructions (worked steps) in both languages. */
   function zhText(v) { return v && typeof v === 'object' && v.zh ? v.zh : ''; }
   function enText(v) { return v == null ? '' : (typeof v === 'string' ? v : (v.en || '')); }
-  function printZh(v) { return bilingual() && zhText(v) ? h('p', { class: 'pzh', lang: 'zh' }, STUDENT_ID === 'lyra' ? rich(zhText(v)) : zhText(v)) : null; }
+  function printZh(v) { return bilingual() && zhText(v) ? h('p', { class: 'pzh', lang: 'zh' }, rich(zhText(v))) : null; }
   function printIntro(v) {
     if (!v || !bilingual()) return null;
     return h('div', { class: 'pbox' }, rich(enText(v)), zhText(v) ? h('div', { class: 'pzh', lang: 'zh' }, rich(zhText(v))) : null);
@@ -3921,7 +3928,7 @@
             h('div', { class: 'pbox' }, h('b', null, 'Key words: '), a.keywords.map(function (k) { return k.word + ' (' + k.meaning + ')'; }).join('; ')),
             h('h3', null, a.storyTitle || ''), a.paragraphs.map(function (p, n) { return h('p', null, (n + 1) + '  ' + p); })]);
           a.questions.forEach(function (q, n) {
-            add(root, [h('div', { class: 'pq' }, (n + 1) + '. ' + q.q), h('div', { class: 'opts' }, q.options.map(function (o, k) { return h('div', null, String.fromCharCode(65 + k) + ')  ' + o); }))]);
+            add(root, [h('div', { class: 'pq' }, (n + 1) + '. ', QT(q)), h('div', { class: 'opts' }, q.options.map(function (o, k) { return h('div', null, String.fromCharCode(65 + k) + ')  ', OT(q, o)); }))]);
           });
           if (a.write) add(root, [h('div', { class: 'pq' }, (a.questions.length + 1) + '. ' + a.write.prompt.en), h('div', { class: 'lines' }), h('div', { class: 'lines' }),
             h('p', null, '☐ Capital letter   ☐ Full stop   ☐ Makes sense')]);
