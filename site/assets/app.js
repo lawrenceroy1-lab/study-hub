@@ -259,9 +259,11 @@
   function paintClock() {
     if (!CLK.el) {
       CLK.el = h('div', { class: 'study-clock', title: 'Time on this lesson / 这一课用的时间' });
-      document.body.appendChild(CLK.el);
+      var rail = document.querySelector('.side');
+      if (rail && NAV) rail.insertBefore(CLK.el, NAV);
+      else document.body.appendChild(CLK.el);
     }
-    CLK.el.style.display = CLK.key ? '' : 'none';
+    CLK.el.style.display = CLK.key && S.who ? '' : 'none';
     var idle = document.hidden || Date.now() - CLK.last > 120000;
     CLK.el.textContent = '⏱ ' + fmtTime(CLK.secs) + (idle ? ' ⏸' : '');
   }
@@ -1114,13 +1116,13 @@
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
-      var out = [reviewScoreCard(all, today), h('h2', { class: 'sec' }, E('Today', '今天'))];
+      var out = [h('h2', { class: 'sec' }, E('Today', '今天'))];
       if (now) out.push(dayPlan(now, false, all));
       else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
       if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next, false, all));
       out.push(schoolToday());
       if (late.length) out.push(h('h2', { class: 'sec' }, '📌 ' + L('Not finished yet (do the oldest first)', '还没完成（先做最早的）')), h('div', { class: 'card list' }, late.map(dayRow)));
-      out.push(testsCard(today), wordsToday(all, today), midtermPrep(all, today));
+      out.push(reviewScoreCard(all, today), testsCard(today), wordsToday(all, today), midtermPrep(all, today));
       var thisMonday = mondayOf(today);
       var wk = all.filter(function (x) { return mondayOf(x.d.date) === thisMonday; });
       /* The whole week stays one tap away, folded so Today stays calm. */
@@ -3299,22 +3301,25 @@
       var pad = s.draw ? drawPad(key('draw_' + (ctx.en || ctx.week) + '_' + i), s.draw, vis, (ctx.en ? ctx.en.replace(/^Main Book /, '') + ': ' : '') + tx(s.title), s.draw && s.draw.steps || s.points) : null;
       if (pad) vis = null;
       var sayText = [tx({ en: s.title.en || s.title })].concat((s.points || []).map(function (p) { return p.en || p; })).join('. ');
-      /* the page list: on the right on big screens, a slide-out panel on iPad and phone */
-      var panel = h('nav', { class: 'pagepanel' + (open ? ' open' : ''), 'aria-label': 'Pages' },
+      /* Page list: sidebar on wide screens; opens in the reading flow on smaller screens. */
+      var panel = h('nav', { class: 'pagepanel' + (open ? ' open' : ''), id: 'lesson-pages', 'aria-label': L('Lesson pages', '课程页面') },
         h('div', { class: 'pp-head' }, h('span', null, '📑 ' + L('Pages', '页面') + ' (' + slides.length + ')'),
-          h('button', { class: 'pp-close', 'aria-label': 'Close', onclick: function () { open = false; panel.classList.remove('open'); } }, '✕')),
+          h('button', { class: 'pp-close', 'aria-label': 'Close', onclick: function () { setPages(false); toggle.focus(); } }, '✕')),
         h('ol', { class: 'pp-list' }, slides.map(function (p, k) {
           return h('li', null, h('button', { class: 'pp-item' + (k === i ? ' on' : k < i ? ' done' : ''), onclick: function () { go(k); } },
-            h('span', { class: 'pp-n' }, String(k + 1)), h('span', { class: 'pp-t' }, (p.icon ? p.icon + ' ' : '') + tx(p.title))));
+            h('span', { class: 'pp-n' }, String(k + 1)), h('span', { class: 'pp-t' }, (p.icon ? p.icon + ' ' : ''), bi(p.title))));
         })),
         ctx.panelExtra ? ctx.panelExtra() : null);
-      var toggle = h('button', { class: 'pp-toggle', onclick: function () { open = !open; panel.classList.toggle('open', open); } },
-        '📑 ' + L('Page ', '第 ') + (i + 1) + ' / ' + slides.length + L('', ' 页'));
+      var toggle = h('button', { class: 'pp-toggle', 'aria-controls': 'lesson-pages', 'aria-expanded': open ? 'true' : 'false',
+        onclick: function () { setPages(!open); } }, '📑 ' + L('Lesson pages', '课程页面') + ' · ' + (i + 1) + ' / ' + slides.length);
+      function setPages(visible) {
+        open = visible; panel.classList.toggle('open', open); toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
       var checkPage = s.check ? understandBox(a.code, slides) : null;
       var card = h('div', { class: 'card slide pop' },
         dots,
         h('div', { class: 'slide-head' }, h('span', { class: 'slide-num' }, (i + 1) + ' / ' + slides.length),
-          h('button', { class: 'btn ghost', style: 'min-height:44px;padding:4px 14px', onclick: function () { say(sayText); } }, '🔊')),
+          h('button', { class: 'btn ghost lesson-read', 'aria-label': L('Read lesson aloud', '朗读课程'), onclick: function () { say(sayText); } }, '🔊 ', E('Listen', '听一听'))),
         h('h2', { class: 'slide-title' }, s.icon ? s.icon + ' ' : '', bi(s.title)),
         checkPage,
         vis,
@@ -3330,7 +3335,7 @@
           i < slides.length - 1 ? h('button', { class: 'btn big', onclick: function () { go(i + 1); } }, T('next'))
             : h('a', { class: 'btn big green', href: ctx.back }, '🎉 ' + (ctx.doneText ? tx(ctx.doneText) : L('Done! Now the activities', '完成！现在做练习')))),
         i === slides.length - 1 ? canNow(a) : null);
-      add(area, h('div', { class: 'lesson-wrap' }, h('div', { class: 'lesson-main' }, card), panel), toggle);
+      add(area, h('div', { class: 'lesson-wrap' }, h('div', { class: 'lesson-index-bar noprint' }, toggle), panel, h('div', { class: 'lesson-main' }, card)));
     }
     show1();
   };

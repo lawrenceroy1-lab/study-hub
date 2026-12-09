@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="title desc">
+<title id="title">A sinking slab can pull the rest of its plate / 下沉的板块可以拉动其余部分</title>
+<desc id="desc">Cross-section. A single blue oceanic plate bends beneath the edge of a green overriding plate. A purple arrow along the descending slab shows the direction it sinks; a blue arrow on its flat part shows the same plate moving toward the trench.</desc>
+<defs>
+  <linearGradient id="mantle" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fbdeb0"/><stop offset="1" stop-color="#efb07d"/></linearGradient>
+  <marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path fill="#084b76" d="M0 0L10 5L0 10Z"/></marker>
+  <marker id="purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path fill="#71367a" d="M0 0L10 5L0 10Z"/></marker>
+  <clipPath id="section"><rect x="28" y="99" width="664" height="274" rx="14"/></clipPath>
+</defs>
+<rect width="720" height="470" rx="22" fill="#f6faff"/>
+<g font-family="Arial,'Noto Sans CJK SC',sans-serif" text-anchor="middle" fill="#18354f">
+  <text x="360" y="41" font-size="27" font-weight="700">What pulls the plate?</text>
+  <text x="360" y="70" font-size="21" lang="zh">什么在拉动板块？</text>
+  <g clip-path="url(#section)">
+    <rect x="28" y="99" width="664" height="274" fill="url(#mantle)"/>
+    <path d="M28 99 H436 V174 L390 205 Q363 171 309 172 H28Z" fill="#aee2ef"/>
+    <path d="M28 172 H309 C350 172 375 187 412 221 L555 355 L525 387 L385 250 C354 220 332 212 306 212 H28Z" fill="#377da6" stroke="#1d536f" stroke-width="3"/>
+    <path d="M390 205 L445 155 Q466 138 490 143 L533 132 L572 147 L614 125 L651 144 L692 137 V205 H467 L425 229Z" fill="#86a96f" stroke="#4d6d47" stroke-width="3"/>
+    <path d="M28 159H310" fill="none" stroke="#fff" stroke-opacity=".84" stroke-width="3"/>
+    <path d="M163 191H296" fill="none" stroke="#084b76" stroke-width="6" marker-end="url(#blue)"/>
+    <path d="M424 257L515 344" fill="none" stroke="#f4daff" stroke-width="12" stroke-linecap="round"/>
+    <path d="M424 257L515 344" fill="none" stroke="#71367a" stroke-width="6" marker-end="url(#purple)"/>
+  </g>
+  <text x="187" y="130" font-size="19" font-weight="700">Oceanic plate</text>
+  <text x="187" y="153" font-size="16" lang="zh">海洋板块</text>
+  <text x="570" y="173" font-size="17" font-weight="700">Overriding plate</text>
+  <text x="570" y="194" font-size="15" lang="zh">上覆板块</text>
+  <text x="205" y="315" font-size="20" font-weight="700">Solid mantle rock</text>
+  <text x="205" y="343" font-size="17" lang="zh">固态地幔岩石</text>
+  <text x="590" y="295" font-size="19" font-weight="700" fill="#62326b">Sinking slab</text>
+  <text x="590" y="321" font-size="16" fill="#62326b" lang="zh">下沉的板块</text>
+  <text x="360" y="413" font-size="21" font-weight="700">The sinking end pulls the rest of the same plate.</text>
+  <text x="360" y="443" font-size="18" lang="zh">下沉的一端会拉动同一块板块的其余部分。</text>
+</g>
+</svg>

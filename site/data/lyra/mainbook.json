@@ -2542,7 +2542,7 @@
    "slides": [
     {
      "title": {
-      "en": "Chemical symbols 化学符号",
+      "en": "Chemical symbols",
       "zh": "化学符号"
      },
      "points": [
@@ -2555,63 +2555,10 @@
        "zh": "有些来自拉丁文：Na（钠）、K（钾）、Fe（铁）、Cu（铜）、Pb（铅）。"
       }
      ],
-     "visual": {
-      "type": "emoji",
-      "items": [
-       {
-        "en": "hydrogen 氢",
-        "zh": "氢"
-       },
-       {
-        "en": "helium 氦",
-        "zh": "氦"
-       },
-       {
-        "en": "carbon 碳",
-        "zh": "碳"
-       },
-       {
-        "en": "nitrogen 氮",
-        "zh": "氮"
-       },
-       {
-        "en": "oxygen 氧",
-        "zh": "氧"
-       },
-       {
-        "en": "sodium 钠",
-        "zh": "钠"
-       },
-       {
-        "en": "magnesium 镁",
-        "zh": "镁"
-       },
-       {
-        "en": "aluminium 铝",
-        "zh": "铝"
-       },
-       {
-        "en": "sulfur 硫",
-        "zh": "硫"
-       },
-       {
-        "en": "chlorine 氯",
-        "zh": "氯"
-       },
-       {
-        "en": "iron 铁",
-        "zh": "铁"
-       },
-       {
-        "en": "copper 铜",
-        "zh": "铜"
-       }
-      ]
-     },
      "img": {
       "src": "lyra/a4-symbols.svg",
       "alt": {
-       "en": "Chemical symbols 化学符号",
+       "en": "Chemical symbols",
        "zh": "化学符号"
       },
       "caption": {
@@ -2652,8 +2599,8 @@
     },
     {
      "title": {
-      "en": "The small number 下标",
-      "zh": "小数字（下标）"
+      "en": "What does a subscript tell you?",
+      "zh": "下标表示什么？"
      },
      "points": [
       {
@@ -2665,22 +2612,11 @@
        "zh": "没有小数字 = 1 个原子。CO₂ = 1 个碳 + 2 个氧。"
       }
      ],
-     "visual": {
-      "type": "formula",
-      "main": {
-       "en": "H₂O = H H O",
-       "zh": "H₂O = H H O"
-      },
-      "example": {
-       "en": "2 hydrogen + 1 oxygen = 3 atoms",
-       "zh": "2 个氢 + 1 个氧 = 3 个原子"
-      }
-     },
      "img": {
       "src": "lyra/a4-small-number.svg",
       "alt": {
-       "en": "The small number 下标",
-       "zh": "小数字（下标）"
+       "en": "In one H₂O molecule, the subscript 2 belongs to H. O has no subscript, so there is one oxygen atom.",
+       "zh": "一个水分子中，H 后的下标 2 表示有两个氢原子。O 没有下标，所以只有一个氧原子。"
       },
       "caption": {
        "en": "H₂O: 2 hydrogen atoms and 1 oxygen atom.",
@@ -2725,13 +2661,6 @@
        "zh": "把数字加起来：CH₄ = 1 + 4 = 5。C₃H₈ = 3 + 8 = 11。H₂SO₄ = 2 + 1 + 4 = 7。"
       }
      ],
-     "visual": {
-      "type": "formula",
-      "main": {
-       "en": "count = add all the small numbers (no number = 1)",
-       "zh": "原子数 = 所有小数字相加（没写 = 1）"
-      }
-     },
      "quick": {
       "q": "How many atoms are in ONE molecule of H₂O?",
       "options": [
@@ -2812,17 +2741,6 @@
        "zh": "4 个 H₂O 分子：4 × 3 = 12 个原子。"
       }
      ],
-     "visual": {
-      "type": "formula",
-      "main": {
-       "en": "total = molecules × atoms in one",
-       "zh": "总数 = 分子数 × 一个分子的原子数"
-      },
-      "example": {
-       "en": "4 × 3 = 12   (do not multiply again!)",
-       "zh": "4 × 3 = 12（不要再乘！）"
-      }
-     },
      "quick": {
       "q": "How many hydrogen atoms are in 3H₂O?",
       "options": [
@@ -2890,7 +2808,7 @@
     },
     {
      "title": {
-      "en": "Ratio 比 from a formula",
+      "en": "Find a ratio from a formula",
       "zh": "从化学式看比"
      },
      "points": [
@@ -2906,7 +2824,7 @@
      "img": {
       "src": "lyra/a4-ratio.svg",
       "alt": {
-       "en": "Ratio 比 from a formula",
+       "en": "Find a ratio from a formula",
        "zh": "从化学式看比"
       },
       "caption": {
@@ -3095,45 +3013,28 @@
    "slides": [
     {
      "title": {
-      "en": "Chemical reaction 化学反应",
-      "zh": "化学反应 chemical reaction"
+      "en": "What changes in a chemical reaction?",
+      "zh": "化学反应中什么变了？"
      },
      "points": [
       {
-       "en": "In a chemical reaction, atoms unclick and click together in a NEW way. A new substance is made.",
-       "zh": "化学反应中，原子拆开再用新的方式结合，生成新物质。"
+       "en": "Atoms join in new ways to make a different substance. No atoms are made or lost.",
+       "zh": "原子以新的方式组合，形成不同的物质。原子不会凭空产生或消失。"
       },
       {
-       "en": "Like LEGO: take bricks apart and build something new.",
-       "zh": "像乐高：把积木拆开，再搭成新东西。"
+       "en": "Count both sides of the model: there are 2 magnesium atoms and 2 oxygen atoms on each side.",
+       "zh": "数一数模型的两边：两边都有 2 个镁原子和 2 个氧原子。"
       }
      ],
-     "visual": {
-      "type": "flow",
-      "steps": [
-       {
-        "en": "start",
-        "zh": "开始"
-       },
-       {
-        "en": "unclick",
-        "zh": "拆开"
-       },
-       {
-        "en": "new way",
-        "zh": "新组合"
-       }
-      ]
-     },
      "img": {
-      "src": "lyra/a5-reaction.svg",
+      "src": "lyra/a5-reaction-balanced.svg",
       "alt": {
-       "en": "Chemical reaction 化学反应",
-       "zh": "化学反应 chemical reaction"
+       "en": "Balanced atom model: two magnesium atoms and two oxygen atoms are shown both before and after the reaction.",
+       "zh": "配平的原子模型：反应前后各有 2 个镁原子和 2 个氧原子。"
       },
       "caption": {
-       "en": "Atoms swap partners to make new substances.",
-       "zh": "原子换舞伴，生成新物质。"
+       "en": "The same atoms are there on both sides. Only the grouping changes.",
+       "zh": "两边的原子一样，只有组合方式变了。"
       }
      },
      "example": {
@@ -3165,8 +3066,8 @@
     },
     {
      "title": {
-      "en": "Reactants 反应物 → products 生成物",
-      "zh": "反应物 → 生成物"
+      "en": "Reactants and products",
+      "zh": "反应物和生成物"
      },
      "points": [
       {
@@ -3174,17 +3075,6 @@
        "zh": "反应物是开始的东西（左边）。生成物是生成的东西（右边）。箭头表示“生成”。"
       }
      ],
-     "visual": {
-      "type": "formula",
-      "main": {
-       "en": "reactants → products",
-       "zh": "反应物 → 生成物"
-      },
-      "example": {
-       "en": "magnesium + oxygen → magnesium oxide",
-       "zh": "镁 + 氧 → 氧化镁"
-      }
-     },
      "quick": {
       "q": "In magnesium + oxygen → magnesium oxide, the product is...",
       "options": [
@@ -3211,8 +3101,8 @@
      "img": {
       "src": "lyra/a5-arrow.svg",
       "alt": {
-       "en": "Reactants 反应物 → products 生成物",
-       "zh": "反应物 → 生成物"
+       "en": "Iron and sulfur are on the left of the arrow; iron sulfide is on the right.",
+       "zh": "箭头左边是铁和硫，右边是硫化亚铁。"
       },
       "caption": {
        "en": "Reactants on the left, products on the right.",
@@ -3261,23 +3151,6 @@
        "zh": "左边的元素名字永远不加 -ide。"
       }
      ],
-     "visual": {
-      "type": "flow",
-      "steps": [
-       {
-        "en": "metal: keep the name",
-        "zh": "金属：名字不变"
-       },
-       {
-        "en": "non-metal: -ide ending",
-        "zh": "非金属：改成 -ide"
-       },
-       {
-        "en": "iron sulfide",
-        "zh": "硫化亚铁"
-       }
-      ]
-     },
      "img": {
       "src": "lyra/a5-ide.svg",
       "alt": {
@@ -12325,8 +12198,8 @@
       },
       "more": [
        {
-        "en": "Half the plate: fruit, vegetables and starchy carbs",
-        "zh": "半个盘子：水果、蔬菜和淀粉类"
+        "en": "Fruit, vegetables and starchy foods are the two largest groups in this model.",
+        "zh": "在这个模型里，水果蔬菜和淀粉类食物是比例最大的两组。"
        },
        {
         "en": "Oils and spreads: a small amount only",
@@ -12346,14 +12219,14 @@
      },
      "canva": "The Eatwell Guide plate drawn simply: big green fruit and veg section, big yellow starchy carbs section, pink protein, blue dairy, small purple oils",
      "img": {
-      "src": "lyra/c1-eatwell.svg",
+      "src": "lyra/c1-food-group-shares.svg",
       "alt": {
-       "en": "The Eatwell Guide plate",
-       "zh": "健康饮食指南餐盘"
+       "en": "A bar comparison of the five food-group shares published in the UK Eatwell Guide: 40%, 38%, 12%, 8% and 1%.",
+       "zh": "条形图比较英国健康饮食指南的五类食物比例：40%、38%、12%、8% 和 1%。"
       },
       "caption": {
-       "en": "Fruit, vegetables and starchy foods fill most of the plate.",
-       "zh": "水果、蔬菜和淀粉类食物占盘子的大部分。"
+       "en": "Source: UK Office for Health Improvement and Disparities, Eatwell Guide, section 5.3. The shares describe the overall diet, not each meal.",
+       "zh": "数据来源：英国健康改善与差异办公室《健康饮食指南》第 5.3 节。比例指整体饮食，不是每餐。"
       }
      }
     }
