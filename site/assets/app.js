@@ -482,6 +482,7 @@
     if (parts[0] === 'school') return renderSchool(parts[1]);
     if (parts[0] === 'library') return renderLibrary();
     if (parts[0] === 'drawings') return renderDrawings();
+    if (parts[0] === 'comic' && window.TutComic) return window.TutComic.render(parts);   /* comic strip lives in comic.js */
     if (parts[0] === 'tables') return renderTables();
     if (parts[0] === 'bank') return renderBank(parts[1]);
     renderToday();
@@ -1177,6 +1178,7 @@
       if (now) out.push(dayPlan(now, false, all));
       else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
       if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next, false, all));
+      if (window.TutComic) out.push(window.TutComic.todayCard());
       out.push(schoolToday());
       if (late.length) out.push(h('h2', { class: 'sec' }, '📌 ' + L('Not finished yet (do the oldest first)', '还没完成（先做最早的）')), h('div', { class: 'card list' }, late.map(dayRow)));
       out.push(reviewScoreCard(all, today), testsCard(today), wordsToday(all, today), midtermPrep(all, today));
@@ -4061,7 +4063,7 @@
     return rows;
   }
   function parseRemote(text) {
-    var out = {}, cls = {}, und = [], every = [], rows = csvRows(text), voided = {};
+    var out = {}, cls = {}, und = [], every = [], comic = [], rows = csvRows(text), voided = {};
     /* Rows marked by the teacher as his own old tries (week "void", ids in the missed column) never count. */
     rows.forEach(function (r) {
       var c = String(r[1] || '').split('\t');
@@ -4070,6 +4072,7 @@
     rows.forEach(function (r) {
       var c = String(r[1] || '').split('\t');
       if (c.length < 8 || c[1] !== S.student.name || c[2] === 'void' || (c[8] && voided[c[8]])) return;
+      if (c[2] === 'comic') { comic.push({ when: c[0], data: c[7] || '' }); return; }   /* comic strip panels (comic.js), not scores */
       if (c[2] === 'understand') { und.push({ when: c[0], act: c[3], ok: +c[4] === 1 }); return; }
       every.push({ time: c[0], week: c[2], activity: c[3], score: +c[4], total: +c[5], secs: +c[6], missedText: c[7] || '', id: c[8] || '' });
       if (!/^Homework: /.test(c[3])) {   /* class quizzes: score, time and the questions missed */
@@ -4087,7 +4090,7 @@
       var k = c[2] + (aid ? '|id:' + aid : '|t:' + c[3]);
       (out[k] = out[k] || []).push(t);
     });
-    REMOTE.rows = out; REMOTE.cls = cls; REMOTE.und = und; REMOTE.all = every; REMOTE.at = Date.now();
+    REMOTE.rows = out; REMOTE.cls = cls; REMOTE.und = und; REMOTE.all = every; REMOTE.comic = comic; REMOTE.at = Date.now();
   }
   function loadRemote(force) {
     var u = window.SCORE_READ;
@@ -4343,6 +4346,18 @@
         tabs, out);
     }).catch(renderError);
   }
+
+  /* Helpers shared with add-on files such as comic.js (9 Dec 2026). */
+  window.TUT = {
+    S: S, h: h, add: add, clear: clear, L: L, E: E, show: show, backLink: backLink, key: key,
+    loadRemote: loadRemote, remote: function () { return REMOTE; },
+    queue: function (r) {   /* one sheet row that is not a score */
+      var q = lsGet(QKEY, []);
+      q.push({ id: r.id, time: localTime(), student: S.who === 'roy' ? TEACHER_NAME + ' (on ' + S.student.name + "'s page)" : S.student.name,
+        week: r.week, activity: r.activity, score: '', total: '', seconds: '', missed: r.missed });
+      lsSet(QKEY, q); flush();
+    }
+  };
 
   /* ---------------- start ---------------- */
   getJSON(DATA + 'student.json').then(function (st) {

@@ -1,0 +1,93 @@
+/* Comic strip (comic.js), 9 Dec 2026 */
+.cm-titlebar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 8px 0 12px; }
+.cm-title-in { font: inherit; font-weight: 800; font-size: 1.1em; color: var(--title); flex: 1 1 260px; min-width: 0; padding: 10px 14px; border: 2px solid var(--line); border-radius: 12px; background: #fff; }
+.cm-tabs { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 8px; -webkit-overflow-scrolling: touch; }
+.cm-tab { flex: 0 0 auto; width: 118px; min-height: 64px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px;
+  font: inherit; text-align: left; padding: 8px 10px; border-radius: 12px; border: 3px solid var(--line); background: #fff; color: var(--text); cursor: pointer; text-decoration: none; }
+.cm-tab.done { border-color: #8ce99a; }
+.cm-tab.on { border-color: var(--accent); background: var(--accent-soft); }
+.cm-tab-n { font-weight: 800; }
+.cm-tab-t { font-size: .78em; line-height: 1.25; color: var(--muted); overflow-wrap: anywhere; }
+.cm-tab.all { background: var(--t-bg); border-color: var(--t-line); }
+.cm-q { white-space: normal; }
+.cm-q-t { color: var(--title); margin-bottom: 4px; }
+.cm-q-q { font-weight: 700; }
+
+.cm-work { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 1180px) {
+  .app > .wrap:has(.cm-work) { max-width: 1250px; }
+  .cm-work { grid-template-columns: 270px minmax(0, 1fr); align-items: start; }
+  .cm-left { position: sticky; top: 12px; }
+}
+.cm-tools { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 10px; display: flex; flex-direction: column; gap: 10px; }
+.cm-trow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chip.cm-tool { min-width: 0; min-height: 44px; padding: 4px 12px; font-size: .9em; border-width: 2px; white-space: nowrap; }
+.chip.cm-tool:disabled { opacity: .4; cursor: default; }
+.cm-cols { gap: 6px; }
+.cm-sw { width: 36px; height: 36px; border-radius: 50%; border: 2px solid #ced4da; cursor: pointer; padding: 0; touch-action: manipulation; }
+.cm-sw.on { outline: 3px solid var(--accent); outline-offset: 2px; }
+.cm-more { position: relative; width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.3em; border-radius: 50%; border: 2px dashed #adb5bd; cursor: pointer; overflow: hidden; }
+.cm-pick { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; cursor: pointer; border: 0; padding: 0; }
+.cm-sizerow { flex-wrap: nowrap; }
+.cm-size { flex: 1 1 auto; min-width: 80px; accent-color: var(--accent); height: 36px; }
+.cm-dotbox { width: 48px; height: 48px; flex: 0 0 48px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 10px; background: #f1f3f5; }
+.cm-dotprev { display: block; border-radius: 50%; border: 1px solid #adb5bd; }
+.cm-stickers { gap: 4px; }
+.cm-stk { font-size: 1.5em; width: 44px; height: 44px; border-radius: 10px; border: 2px solid transparent; background: #f8f9fa; cursor: pointer; padding: 0; line-height: 1; }
+.cm-stk.on { border-color: var(--accent); background: var(--accent-soft); }
+.cm-full { flex-basis: 100%; }
+
+/* The panel: picture with boxes on top. Font size is set from the width in comic.js, so boxes keep their shape. */
+.cm-stage { position: relative; width: 100%; aspect-ratio: 4 / 3; background: #fff; border: 4px solid #212529; border-radius: 6px; overflow: hidden; line-height: 1.22; }
+.cm-stage > canvas, .cm-stage > img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.cm-canvas { touch-action: none; cursor: crosshair; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.cm-bub { position: absolute; box-sizing: border-box; background: #fff; color: #111; border: .16em solid #212529; padding: .45em .7em; font-weight: 700;
+  touch-action: none; cursor: grab; -webkit-user-select: none; user-select: none; }
+.cm-txt { overflow-wrap: anywhere; word-break: normal; white-space: pre-wrap; text-align: center; }
+.cm-say { border-radius: 1.1em; }
+.cm-say::after { content: ''; position: absolute; width: .9em; height: .9em; background: #fff; border-right: .16em solid #212529; border-bottom: .16em solid #212529; }
+.cm-say.tail-l::after { bottom: -.55em; left: 18%; transform: rotate(45deg) skew(12deg, 12deg); }
+.cm-say.tail-r::after { bottom: -.55em; right: 18%; transform: rotate(45deg) skew(12deg, 12deg); }
+.cm-say.tail-tl::after { top: -.55em; left: 18%; transform: rotate(225deg) skew(12deg, 12deg); }
+.cm-say.tail-tr::after { top: -.55em; right: 18%; transform: rotate(225deg) skew(12deg, 12deg); }
+.cm-think { border-radius: 2em; }
+.cm-dot { position: absolute; background: #fff; border: .14em solid #212529; border-radius: 50%; }
+.cm-dot.d1 { width: .8em; height: .8em; bottom: -1em; left: 22%; }
+.cm-dot.d2 { width: .45em; height: .45em; bottom: -1.65em; left: 15%; }
+.cm-box { border-radius: .25em; background: #fff6c7; text-align: left; }
+.cm-box .cm-txt { text-align: left; }
+.cm-bub.empty .cm-txt { color: #868e96; font-weight: 600; }
+.cm-bub.sel { box-shadow: 0 0 0 .2em var(--accent); }
+.cm-stage.view .cm-bub { cursor: default; touch-action: auto; }
+.cm-none { display: flex; align-items: center; justify-content: center; color: var(--muted); background: #f8f9fa; border-style: dashed; }
+
+.cm-addbub { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 10px 0 4px; }
+.cm-sheet { display: none; }
+.cm-sheet.open { display: block; margin: 10px 0; padding: 12px; border: 3px solid var(--accent); border-radius: 14px; background: var(--accent-soft); }
+.cm-sheet-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.cm-today .btn.small, .cm-done { min-height: 44px; padding: 6px 14px; }
+.cm-ta { width: 100%; box-sizing: border-box; font: inherit; font-size: 1.1em; font-weight: 600; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; resize: vertical; min-height: 84px; background: #fff; }
+.cm-under { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: flex-start; justify-content: space-between; margin: 4px 0 8px; }
+.cm-tips { flex: 1 1 200px; }
+.cm-tip { font-size: .9em; color: #7a5200; }
+.cm-tip.ok { color: #1e6b2f; }
+.cm-help { margin: 8px 0; }
+.cm-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.cm-chip { font: inherit; font-size: .92em; font-weight: 600; min-height: 40px; padding: 6px 12px; border-radius: 999px; border: 2px solid var(--line); background: #fff; cursor: pointer; text-align: left; max-width: 100%; overflow-wrap: anywhere; }
+.cm-chip.word { display: inline-flex; flex-direction: column; align-items: flex-start; border-radius: 12px; line-height: 1.2; }
+.cm-chip.word small { font-size: .8em; color: var(--muted); font-weight: 500; }
+.cm-status { margin: 6px 0; }
+.cm-nav { margin-top: 16px; }
+
+/* Whole comic */
+.cm-comic-title { text-align: center; font-size: 1.6em; margin: 14px 0; overflow-wrap: anywhere; }
+.cm-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+@media (min-width: 640px) { .cm-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.cm-cell { margin: 0; }
+.cm-cell figcaption { font-weight: 700; color: var(--title); margin-top: 6px; font-size: .92em; overflow-wrap: anywhere; }
+
+/* Today card */
+.card.cm-today { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; border-left: 8px solid var(--accent); }
+.cm-today-ico { font-size: 2em; flex: 0 0 auto; }
+.cm-today-body { flex: 1 1 220px; min-width: 0; overflow-wrap: anywhere; }
+.cm-today-body .ez small { display: block; }
