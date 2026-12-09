@@ -39,22 +39,25 @@
     '🍦', '🍕', '🎬', '🏠', '🛏️', '🐶', '🐱', '✈️', '🛵', '🚗', '🐘', '🌸', '🌴', '☀️', '🌧️', '📱', '🎧', '🎁'];
 
   function T() { return window.TUT; }
+  /* CFG: null = the comic; otherwise a one-panel "drawing of the day" { key, panels, daily: {date, ...} } */
+  var CFG = null;
+  function PL() { return CFG ? CFG.panels : PANELS; }
   var leaveHook = null;
   window.addEventListener('pagehide', function () { if (leaveHook) leaveHook(); });
   document.addEventListener('visibilitychange', function () { if (document.hidden && leaveHook) leaveHook(); });
 
   /* ---------------- saved state ---------------- */
-  function ownKey() { return T().key('comic'); }
+  function ownKey() { return CFG ? CFG.key : T().key('comic'); }
   function studentKey() { return 'tut_' + window.STUDENT_ID + '_comic'; }
   function blankPanel(i) {
     return { ops: [], redo: [], bg: null, rev: 0, sentRev: 0,
-      bubbles: PANELS[i].bubbles.map(function (b, k) { return { id: 'b' + k, type: b.type, x: b.x, y: b.y, w: b.w, text: '', tail: b.type === 'say' ? (b.x > 40 ? 'r' : 'l') : '' }; }) };
+      bubbles: PL()[i].bubbles.map(function (b, k) { return { id: 'b' + k, type: b.type, x: b.x, y: b.y, w: b.w, text: '', tail: b.type === 'say' ? (b.x > 40 ? 'r' : 'l') : '' }; }) };
   }
   function load(k) {
     var v = null;
     try { v = JSON.parse(localStorage.getItem(k || ownKey())); } catch (e) {}
     if (!v || !Array.isArray(v.panels)) v = { title: TITLE, panels: [], cur: 0 };
-    for (var i = 0; i < PANELS.length; i++) if (!v.panels[i]) v.panels[i] = blankPanel(i);
+    for (var i = 0; i < PL().length; i++) if (!v.panels[i]) v.panels[i] = blankPanel(i);
     v.panels.forEach(function (p) { p.redo = p.redo || []; p.ops = p.ops || []; p.bubbles = p.bubbles || []; });
     return v;
   }
@@ -212,8 +215,16 @@
     if (!started(p) || p.rev === p.sentRev || T().S.who === 'roy') { if (done) done(false); return; }
     var rev = p.rev;
     snapshot(p, function (img) {
-      var payload = JSON.stringify({ n: i + 1, t: C.title, b: p.bubbles.filter(function (b) { return b.text.trim(); }), img: img });
-      var sid = Date.now().toString(36) + Math.random().toString(36).slice(2, 5), parts = Math.ceil(payload.length / PART);
+      var said = p.bubbles.filter(function (b) { return b.text.trim(); });
+      var sid = Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+      if (CFG && CFG.daily) {
+        var dp = JSON.stringify({ k: 'daily:' + CFG.daily.date, t: CFG.daily.date + ' ' + CFG.daily.title.en, when: CFG.daily.date, b: said, img: img }), dn = Math.ceil(dp.length / PART);
+        for (var j = 0; j < dn; j++) T().queue({ id: sid + '-' + (j + 1), week: 'drawing', activity: '🎨 Drawing of the day: ' + CFG.daily.date,
+          missed: 'DRW|' + sid + '|' + (j + 1) + '/' + dn + '|' + dp.slice(j * PART, (j + 1) * PART) });
+        p.sentRev = rev; save(); if (done) done(true); return;
+      }
+      var payload = JSON.stringify({ n: i + 1, t: C.title, b: said, img: img });
+      var parts = Math.ceil(payload.length / PART);
       for (var k = 0; k < parts; k++) {
         T().queue({ id: sid + '-' + (k + 1), week: 'comic', activity: 'Comic: ' + PANELS[i].en + ' (panel ' + (i + 1) + ')',
           missed: 'CMX|' + sid + '|' + (i + 1) + '|' + (k + 1) + '/' + parts + '|' + payload.slice(k * PART, (k + 1) * PART) });
@@ -246,8 +257,9 @@
   }
 
   /* ---------------- the editor ---------------- */
-  function renderEditor() {
+  function renderEditor(daily) {
     var t = T(), h = t.h, L = t.L, E = t.E;
+    var PANELS = PL();
     C = load();
     var cur = Math.min(Math.max(C.cur || 0, 0), PANELS.length - 1);
     var tool = 'pen', color = '#212529', size = 6, sticker = '😀', selected = null;
@@ -437,12 +449,28 @@
     function paintPrompt() {
       var p = PANELS[cur];
       T().clear(promptBox);
+      if (daily) {
+        var fig = daily.sample ? h('figure', { class: 'slide-img cm-sample hidden' }, h('img', { src: '../assets/img/' + daily.sample, alt: 'sample', loading: 'lazy' }),
+          h('figcaption', null, L('A picture from your book. Draw it your own way!', '这是你课本里的一幅图。用你自己的方式画！'))) : null;
+        T().add(promptBox, h('div', { class: 'box q cm-q' }, h('div', { class: 'cm-q-t' }, p.icon + ' ' + L(p.en, p.zh)),
+          h('div', { class: 'cm-q-q' }, p.q.en, h('span', { class: 'zh-sub', lang: 'zh' }, p.q.zh))),
+          fig ? h('div', { class: 'row' }, h('button', { class: 'btn blue', onclick: function () { var hid = fig.classList.toggle('hidden'); this.textContent = hid ? '👀 ' + L('See a sample', '看一个例子') : '🙈 ' + L('Hide the sample', '收起例子'); } }, '👀 ' + L('See a sample', '看一个例子'))) : null, fig);
+        return;
+      }
       T().add(promptBox, h('div', { class: 'box q cm-q' },
         h('div', { class: 'cm-q-t' }, p.icon + ' ' + L('Panel ' + (cur + 1) + ' of ' + PANELS.length + ': ' + p.en, '第 ' + (cur + 1) + ' 格（共 ' + PANELS.length + ' 格）：' + p.zh)),
         h('div', { class: 'cm-q-q' }, p.q.en, h('span', { class: 'zh-sub', lang: 'zh' }, p.q.zh))));
     }
     function paintNav() {
       T().clear(nav);
+      if (daily) {
+        T().add(nav, [h('a', { class: 'btn ghost', href: t.backLink('#/').getAttribute('href') }, '◀ ' + L('Back', '返回')),
+          T().S.who !== 'roy' ? h('button', { class: 'btn green', onclick: function () {
+            var btn = this; deselect(); btn.disabled = true;
+            sendAll(function () { btn.disabled = false; btn.textContent = '✅ ' + L('Saved and sent to Lawrence!', '已保存并发给 Lawrence！'); paintStatus(); });
+          } }, '💾 ' + L('Save and send to Lawrence', '保存并发给 Lawrence')) : null]);
+        return;
+      }
       T().add(nav, [
         cur > 0 ? h('button', { class: 'btn ghost', onclick: function () { go(cur - 1); } }, '◀ ' + L('Panel ' + cur, '第 ' + cur + ' 格')) : null,
         T().S.who !== 'roy' ? h('button', { class: 'btn blue', onclick: function () {
@@ -465,10 +493,12 @@
     var titleIn = h('input', { class: 'cm-title-in', maxlength: 60, value: C.title || TITLE, 'aria-label': 'comic title' });
     titleIn.addEventListener('input', function () { C.title = titleIn.value; P().rev++; save(); });
 
+    if (daily) tabs.style.display = 'none';
     t.show(t.backLink('#/'),
-      h('div', { class: 'page-head' }, h('h1', null, '🎨 ', E('My comic strip', '我的连环漫画')),
+      daily ? h('div', { class: 'page-head' }, h('h1', null, '🎨 ', E('Drawing of the day', '每日一画')), h('p', { class: 'muted' }, t.dayLabel(daily.date)))
+        : h('div', { class: 'page-head' }, h('h1', null, '🎨 ', E('My comic strip', '我的连环漫画')),
         h('p', { class: 'muted' }, E('Draw each panel any way you like, then write in the boxes in English.', '每一格想怎么画就怎么画，然后在框里用英语写。'))),
-      h('div', { class: 'cm-titlebar' }, h('label', { class: 'small muted' }, L('Comic title', '漫画标题')), titleIn),
+      daily ? null : h('div', { class: 'cm-titlebar' }, h('label', { class: 'small muted' }, L('Comic title', '漫画标题')), titleIn),
       tabs, promptBox,
       h('div', { class: 'cm-work' },
         h('div', { class: 'cm-left' }, toolbar),
@@ -479,7 +509,7 @@
             h('button', { class: 'chip cm-tool', onclick: function () { addBubble('box'); } }, '📦 ' + L('Story', '旁白'))),
           sheet, status)),
       nav,
-      h('div', { class: 'box hint small' }, '✅ ', L('Good comic English: a capital letter at the start, and . ! or ? at the end. Use full sentences in the story boxes.', '好的漫画英语：开头大写，结尾用 . ! 或 ?。旁白框里写完整的句子。')));
+      h('div', { class: 'box hint small' }, '✅ ', daily ? L('Good English: a capital letter at the start, and . ! or ? at the end.', '好的英语：开头大写，结尾用 . ! 或 ?。') : L('Good comic English: a capital letter at the start, and . ! or ? at the end. Use full sentences in the story boxes.', '好的漫画英语：开头大写，结尾用 . ! 或 ?。旁白框里写完整的句子。')));
 
     if (window.ResizeObserver) new ResizeObserver(function () { if (stage.isConnected) paintBubbles(); }).observe(stage);
     t.S.cleanup = function () { sendPanel(cur); };
@@ -487,7 +517,7 @@
 
     /* On a new device with nothing saved, start from what was last sent from another device. */
     var empty = !C.panels.some(started);
-    if (empty && t.S.who !== 'roy') t.loadRemote(true).then(function () {
+    if (empty && !daily && t.S.who !== 'roy') t.loadRemote(true).then(function () {
       var r = remoteComic(), got = false;
       Object.keys(r).forEach(function (n) { var p = C.panels[n - 1]; if (!p) return; p.bg = r[n].img; p.bubbles = r[n].b || []; p.ops = []; p.rev = p.sentRev = 1; got = true; if (r[n].t) C.title = r[n].t; });
       if (got && stage.isConnected) { save(); titleIn.value = C.title; go(cur); }
@@ -498,6 +528,7 @@
   /* ---------------- whole comic ---------------- */
   function renderAll() {
     var t = T(), h = t.h, L = t.L, E = t.E;
+    CFG = null;
     var teacher = t.S.who === 'roy';
     var grid = h('div', { class: 'cm-grid' }), head = h('div');
     function paintLocal() {
@@ -539,6 +570,7 @@
   /* ---------------- Today card ---------------- */
   function todayCard() {
     var t = T(), h = t.h, L = t.L, E = t.E;
+    CFG = null;
     if (t.S.who === 'roy') {
       return h('div', { class: 'card cm-today' }, h('div', { class: 'cm-today-ico' }, '🎨'),
         h('div', { class: 'cm-today-body' }, h('b', null, E(t.S.student.name + '\'s comic strip: ' + TITLE, t.S.student.name + ' 的连环漫画：我在清迈的旅程')),
@@ -552,8 +584,46 @@
       h('a', { class: 'btn small', href: '#/comic' }, n ? '✏️ ' + L('Keep going', '继续') : '✏️ ' + L('Start', '开始')));
   }
 
+  /* ---------------- drawing of the day (homework days; data in site/data/<student>/drawdays.json) ---------------- */
+  var DAYS = null;
+  fetch('../data/' + window.STUDENT_ID + '/drawdays.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) { DAYS = d || {}; }).catch(function () { DAYS = {}; });
+  var ICON = { study: '📚', day: '☀️', memory: '💭', free: '🖍️', comic: '💬' };
+  function dailyCfg(date) {
+    var d = DAYS && DAYS[date]; if (!d) return null;
+    return { key: T().key('daily_' + date), daily: { date: date, title: d.title, sample: d.sample },
+      panels: [{ icon: ICON[d.kind] || '🎨', en: d.title.en, zh: d.title.zh, q: d.q, starts: STARTS[d.kind] || STARTS.day, words: WORDS[d.kind] || WORDS.day,
+        bubbles: [{ type: 'box', x: 3, y: 3, w: 50 }] }] };
+  }
+  var STARTS = {
+    study: ['This picture shows ...', 'This is a ...', 'It works like this: ...', 'The most important word is ...'],
+    day: ['Today I ...', 'I felt ... because ...', 'My favourite part was ...', 'Tomorrow I want to ...'],
+    memory: ['I remember when ...', 'It was ... years ago.', 'I felt so ...', 'I will never forget ...'],
+    free: ['This is ...', 'I like it because ...', 'Look at ...', 'My favourite part is ...']
+  };
+  var WORDS = {
+    study: [['label', '标签'], ['arrow', '箭头'], ['shows', '显示'], ['because', '因为'], ['example', '例子'], ['explain', '解释']],
+    day: [['today', '今天'], ['morning', '早上'], ['afternoon', '下午'], ['evening', '晚上'], ['happy', '开心'], ['busy', '忙']],
+    memory: [['remember', '记得'], ['ago', '以前'], ['miss', '想念'], ['special', '特别的'], ['family', '家人'], ['favourite', '最喜欢的']],
+    free: [['colourful', '彩色的'], ['cute', '可爱的'], ['favourite', '最喜欢的'], ['animal', '动物'], ['friend', '朋友'], ['fun', '好玩的']]
+  };
+  function dailyStep(date, href) {
+    var t = T(), h = t.h, L = t.L, E = t.E, d = DAYS && DAYS[date];
+    if (!d) return null;
+    var cfg = dailyCfg(date), done = false;
+    if (d.kind !== 'comic') { var save0 = CFG; CFG = cfg; done = load().panels.some(started); CFG = save0; }
+    var link = d.kind === 'comic' ? '#/comic' : '#/draw/' + date;
+    return h('li', { class: done ? 'ok' : null }, h('div', { class: 'step-t' }, E('🎨 Drawing of the day', '🎨 每日一画') , done ? ' ✅' : ''),
+      h('div', { class: 'step-links' }, h('a', { class: 'step-link go', href: link }, (ICON[d.kind] || '🎨') + ' ' + L(d.title.en, d.title.zh))));
+  }
+
   window.TutComic = {
-    render: function (parts) { if (parts[1] === 'all' || T().S.who === 'roy') renderAll(); else renderEditor(); },
-    todayCard: todayCard
+    hasComic: window.STUDENT_ID === 'lyra',
+    render: function (parts) {
+      if (parts[0] === 'draw') { var c = dailyCfg(parts[1]); if (!c) { location.hash = '#/'; return; } CFG = c; renderEditor(c.daily); return; }
+      CFG = null;
+      if (parts[1] === 'all' || T().S.who === 'roy') renderAll(); else renderEditor();
+    },
+    todayCard: todayCard, dailyStep: dailyStep, panelView: function (img, b) { return panelView(img, b); },
+    ready: function () { return DAYS !== null; }
   };
 })();

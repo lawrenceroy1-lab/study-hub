@@ -391,7 +391,7 @@
     if (st.library) items.push(['library', '#/library', '📚', 'Library', '资料库']);
     items.push(['g', 'Extra', '更多']);
     items.push(['practice', '#/practice', '🎯', 'More practice', '更多练习'], ['drawings', '#/drawings', '🎨', 'My drawings', '我的画']);
-    if (window.TutComic) items.push(['comic', '#/comic', '💬', 'My comic strip', '我的连环漫画']);
+    if (window.TutComic && window.TutComic.hasComic) items.push(['comic', '#/comic', '💬', 'My comic strip', '我的连环漫画']);
     items.forEach(function (it) {
       if (it[0] === 'g') { NAV.appendChild(h('div', { class: 'nav-group' }, it[1] + ' · ' + it[2])); return; }
       NAV.appendChild(h('a', { href: it[1], 'data-nav': it[0], class: S.nav === it[0] ? 'on' : '' }, h('span', { class: 'ni' }, it[2]), E(it[3], it[4])));
@@ -483,7 +483,7 @@
     if (parts[0] === 'school') return renderSchool(parts[1]);
     if (parts[0] === 'library') return renderLibrary();
     if (parts[0] === 'drawings') return S.who === 'roy' && window.TutDraw ? window.TutDraw.renderTeacher() : renderDrawings();
-    if (parts[0] === 'comic' && window.TutComic) return window.TutComic.render(parts);   /* comic strip lives in comic.js */
+    if ((parts[0] === 'comic' || parts[0] === 'draw') && window.TutComic) return window.TutComic.render(parts);   /* comic + drawing of the day */   /* comic strip lives in comic.js */
     if (parts[0] === 'tables') return renderTables();
     if (parts[0] === 'bank') return renderBank(parts[1]);
     renderToday();
@@ -1088,6 +1088,7 @@
         h('div', { class: 'step-links' }, acts.map(function (a, n) { return link('#/w/' + w.week + '/' + a.id, numbered(a, n)); }))));
       if (big) { var ct = classTriesBlock(w, acts); if (ct) steps.push(ct); }
     }
+    if (hw && window.TutComic && window.TutComic.dailyStep) { var dstep = window.TutComic.dailyStep(d.date); if (dstep) steps.push(dstep); }   /* 🎨 drawing of the day (comic.js) */
     var mins = minutes(d);
     return h('div', { class: 'card plan' + (big ? ' big' : '') },
       h('div', { class: 'plan-head' },
@@ -1175,7 +1176,7 @@
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
-      var out = [window.TutComic ? window.TutComic.todayCard() : null, h('h2', { class: 'sec' }, E('Today', '今天'))];
+      var out = [window.TutComic && window.TutComic.hasComic ? window.TutComic.todayCard() : null, h('h2', { class: 'sec' }, E('Today', '今天'))];
       if (now) out.push(dayPlan(now, false, all));
       else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
       if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next, false, all));
@@ -4436,7 +4437,7 @@
 
   /* Helpers shared with add-on files such as comic.js (9 Dec 2026). */
   window.TUT = {
-    S: S, h: h, add: add, clear: clear, L: L, E: E, show: show, backLink: backLink, key: key,
+    S: S, h: h, add: add, clear: clear, L: L, E: E, show: show, dayLabel: dayLabel, backLink: backLink, key: key,
     loadRemote: loadRemote, remote: function () { return REMOTE; },
     queue: function (r) {   /* one sheet row that is not a score */
       var q = lsGet(QKEY, []);

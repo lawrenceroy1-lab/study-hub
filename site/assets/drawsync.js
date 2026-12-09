@@ -105,7 +105,7 @@
       if (!list.length) { t.add(grid, h('div', { class: 'card empty-today' }, E('No drawings have arrived yet. They come in when ' + name + ' opens her page on her own iPad.', name + ' 在自己的 iPad 上打开她的页面后，画就会发过来。'))); return; }
       list.forEach(function (d) {
         var file = (name + ' ' + d.t + ' ' + (d.when || d.sent)).replace(/[^\w\- ]+/g, '').replace(/\s+/g, '-').slice(0, 80) + '.jpg';
-        grid.appendChild(h('div', { class: 'card draw-card' }, h('a', { href: d.img, target: '_blank', rel: 'noopener' }, h('img', { src: d.img, alt: d.t })),
+        grid.appendChild(h('div', { class: 'card draw-card' }, (d.b && d.b.length && window.TutComic) ? window.TutComic.panelView(d.img, d.b) : h('a', { href: d.img, target: '_blank', rel: 'noopener' }, h('img', { src: d.img, alt: d.t })),
           h('div', { class: 'draw-meta' }, h('b', null, d.t), h('div', { class: 'small muted' }, L('Arrived ', '收到 ') + (d.sent || ''))),
           h('div', { class: 'row' }, h('a', { class: 'btn', href: d.img, download: file }, '⬇️ ' + L('Download', '下载')))));
       });
