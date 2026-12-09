@@ -3332,26 +3332,26 @@
       }
      ],
      "quick": {
-      "q": "CO₂ is called carbon...",
+      "q": "NO₂ is called nitrogen...",
+      "qzh": "NO₂ 的英文名是 nitrogen……？",
       "options": [
        "monoxide",
        "dioxide"
       ],
       "answer": 1,
-      "why": {
-       "en": "CO₂ has 2 oxygens. The prefix for 2 is di-: carbon DIoxide.",
-       "zh": "CO₂ 有 2 个氧。表示 2 的前缀是 di-：carbon dioxide（二氧化碳）。"
-      },
-      "wrong": {
-       "monoxide": {
-        "en": "Mono = 1. Carbon monoxide is CO, with only one oxygen.",
-        "zh": "mono = 1。一氧化碳是 CO，只有一个氧。"
-       }
-      },
-      "qzh": "CO₂ 叫 carbon……（二氧化碳）",
       "ozh": {
        "monoxide": "",
        "dioxide": ""
+      },
+      "why": {
+       "en": "NO₂ has 2 oxygens. The prefix for 2 is di-: nitrogen DIoxide.",
+       "zh": "NO₂ 有 2 个氧。表示 2 的前缀是 di-：nitrogen dioxide（二氧化氮）。"
+      },
+      "wrong": {
+       "monoxide": {
+        "en": "Mono = 1. Nitrogen monoxide is NO, with only one oxygen.",
+        "zh": "mono = 1。一氧化氮是 NO，只有一个氧。"
+       }
       }
      },
      "img": {
@@ -22658,25 +22658,25 @@
       }
      },
      "quick": {
-      "q": "Is the diagonal of a rectangle (not a square) a line of symmetry?",
-      "qzh": "长方形（不是正方形）的对角线是对称轴吗？",
+      "q": "Is the diagonal of a square a line of symmetry?",
+      "qzh": "正方形的对角线是对称轴吗？",
       "options": [
        "Yes",
        "No"
       ],
-      "answer": 1,
+      "answer": 0,
       "ozh": {
        "Yes": "是",
        "No": "不是"
       },
       "why": {
-       "en": "No. If you fold along the diagonal, the two triangles do not land on each other: the corners stick out.",
-       "zh": "不是。沿对角线对折，两个三角形不重合，角会露出来。"
+       "en": "Yes. A square's sides are all equal, so when you fold along the diagonal the corners meet exactly. That is why a square has 4 lines and a rectangle only 2.",
+       "zh": "是。正方形四条边都相等，沿对角线对折，角正好重合。所以正方形有 4 条对称轴，长方形只有 2 条。"
       },
       "wrong": {
-       "Yes": {
-        "en": "It cuts the rectangle into two equal triangles, but equal is not enough. They must land ON each other when folded, and they do not.",
-        "zh": "它把长方形分成两个相等的三角形，但相等不够。折叠时必须重合，而它们不重合。"
+       "No": {
+        "en": "That is true for a rectangle that is not a square. In a square all sides are equal, so the fold along the diagonal matches.",
+        "zh": "这是不是正方形的长方形的情况。正方形四条边相等，沿对角线对折能完全重合。"
        }
       }
      },
@@ -22962,21 +22962,21 @@
       }
      },
      "quick": {
-      "q": "A rectangle fits its outline at 180° and at 360°. What is its order?",
-      "qzh": "长方形在 180° 和 360° 与轮廓重合。它是几阶？",
+      "q": "An equilateral triangle fits its outline at 120°, 240° and 360°. What is its order?",
+      "qzh": "等边三角形在 120°、240° 和 360° 与轮廓重合。它是几阶？",
       "options": [
-       "1",
-       "2"
+       "2",
+       "3"
       ],
       "answer": 1,
       "why": {
-       "en": "2 matches in one full turn, so the order is 2.",
-       "zh": "转一整圈重合 2 次，所以是 2 阶。"
+       "en": "3 matches in one full turn (120°, 240° and 360°), so the order is 3.",
+       "zh": "转一整圈重合 3 次（120°、240° 和 360°），所以是 3 阶。"
       },
       "wrong": {
-       "1": {
-        "en": "You may have only counted 180°. The match at 360° (back to the start) counts too.",
-        "zh": "你可能只数了 180°。转回起点（360°）那次也要算。"
+       "2": {
+        "en": "You may have left out 360°. The match back at the start counts too: 120°, 240° and 360° is 3 matches.",
+        "zh": "你可能漏数了 360°。转回起点那次也要算：120°、240° 和 360° 一共 3 次。"
        }
       }
      },

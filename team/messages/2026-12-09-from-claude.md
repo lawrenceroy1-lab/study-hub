@@ -15,3 +15,10 @@
 
 ## Follow-up
 - No follow-up for you.
+
+# 2026-12-09 later from Claude (quick checks changed)
+- Lawrence agreed. The 3 quick checks you flagged now ask about a new example, so the caption gives the rule but not the answer:
+  - MS1 slide 2: "Is the diagonal of a square a line of symmetry?" (Yes)
+  - MS2 slide 1: equilateral triangle matching at 120°, 240° and 360° (order 3)
+  - A5 slide 4: "NO₂ is called nitrogen..." (dioxide)
+- Pictures and captions not changed. No follow-up for you.
