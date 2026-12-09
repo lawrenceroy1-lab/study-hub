@@ -391,6 +391,7 @@
     if (st.library) items.push(['library', '#/library', '📚', 'Library', '资料库']);
     items.push(['g', 'Extra', '更多']);
     items.push(['practice', '#/practice', '🎯', 'More practice', '更多练习'], ['drawings', '#/drawings', '🎨', 'My drawings', '我的画']);
+    if (window.TutComic) items.push(['comic', '#/comic', '💬', 'My comic strip', '我的连环漫画']);
     items.forEach(function (it) {
       if (it[0] === 'g') { NAV.appendChild(h('div', { class: 'nav-group' }, it[1] + ' · ' + it[2])); return; }
       NAV.appendChild(h('a', { href: it[1], 'data-nav': it[0], class: S.nav === it[0] ? 'on' : '' }, h('span', { class: 'ni' }, it[2]), E(it[3], it[4])));
@@ -1174,11 +1175,10 @@
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
-      var out = [h('h2', { class: 'sec' }, E('Today', '今天'))];
+      var out = [window.TutComic ? window.TutComic.todayCard() : null, h('h2', { class: 'sec' }, E('Today', '今天'))];
       if (now) out.push(dayPlan(now, false, all));
       else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
       if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next, false, all));
-      if (window.TutComic) out.push(window.TutComic.todayCard());
       out.push(schoolToday());
       if (late.length) out.push(h('h2', { class: 'sec' }, '📌 ' + L('Not finished yet (do the oldest first)', '还没完成（先做最早的）')), h('div', { class: 'card list' }, late.map(dayRow)));
       out.push(reviewScoreCard(all, today), testsCard(today), wordsToday(all, today), midtermPrep(all, today));
