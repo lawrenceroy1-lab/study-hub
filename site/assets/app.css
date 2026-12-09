@@ -484,7 +484,9 @@ h3 { font-size: 1.05em; }
 .chip.class { background: #e6f0ff; color: #1d5fbf; }
 /* one day's plan */
 .plan { padding: 22px; }
-.plan-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.plan-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 8px 12px; }
+.plan-head > div { flex: 1 1 14rem; min-width: 0; overflow-wrap: anywhere; }
+.plan-head > .chip, .dr-meta > .chip { flex: 0 0 auto; max-width: 100%; white-space: normal; overflow-wrap: anywhere; text-align: center; }
 .plan-head h1, .plan-head h2 { margin: 2px 0 4px; }
 .plan-kind { font-size: .78em; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
 .plan-kind .ez small { display: inline; margin-left: 6px; text-transform: none; letter-spacing: 0; }
