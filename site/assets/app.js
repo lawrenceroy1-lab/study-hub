@@ -213,6 +213,55 @@
     flush();
     return rid;
   }
+  /* Study clock (9 Dec 2026, Lawrence): a small clock on every lesson page (a Main Book chapter or an activity).
+     It counts ACTIVE time only: the page is on screen and was touched in the last 2 minutes.
+     When the student leaves the page (or closes or hides it), the time goes to the score sheet as
+     "⏱ Time on: <lesson>" (score and total left empty, time in the seconds column), so Lawrence can see
+     how long each lesson took. Nothing is sent for Lawrence's own login or from the preview on this computer. */
+  var CLK = { key: null, week: '', secs: 0, last: Date.now(), el: null };
+  function clockLesson(hash) {
+    var p = hash.replace(/^#\/?/, '').split('/');
+    if (p[0] === 'book' && /^[A-Za-z]+\d+$/.test(p[1] || '')) return { key: 'book/' + p[1], week: 'book' };
+    if (p[0] === 'w' && p[1] && p[2] && ['day', 'review', 'reviews'].indexOf(p[2]) < 0) return { key: 'w/' + p[1] + '/' + p[2], week: p[1] };
+    return null;
+  }
+  function clockSave() {
+    if (CLK.key && CLK.secs >= 20 && S.who && S.who !== 'roy') {
+      var h1 = document.querySelector('main h1') || document.querySelector('h1');
+      var label = (h1 ? h1.textContent : CLK.key).replace(/\s+/g, ' ').trim().slice(0, 90);
+      var q = lsGet(QKEY, []);
+      q.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), time: localTime(), student: S.student.name,
+        week: CLK.week, activity: '⏱ Time on: ' + label, score: '', total: '', seconds: Math.round(CLK.secs), missed: 'active study time (page open and used)' });
+      lsSet(QKEY, q);
+      flush();
+    }
+    CLK.secs = 0;
+  }
+  function paintClock() {
+    if (!CLK.el) {
+      CLK.el = h('div', { class: 'study-clock', title: 'Time on this lesson / 这一课用的时间' });
+      document.body.appendChild(CLK.el);
+    }
+    CLK.el.style.display = CLK.key ? '' : 'none';
+    var idle = document.hidden || Date.now() - CLK.last > 120000;
+    CLK.el.textContent = '⏱ ' + fmtTime(CLK.secs) + (idle ? ' ⏸' : '');
+  }
+  function clockRoute() {
+    var l = clockLesson(location.hash);
+    if (l && l.key === CLK.key) return;   /* same lesson (for example a language switch): keep counting */
+    clockSave();
+    CLK.key = l ? l.key : null; CLK.week = l ? l.week : ''; CLK.last = Date.now();
+    paintClock();
+  }
+  setInterval(function () {
+    if (CLK.key && !document.hidden && Date.now() - CLK.last <= 120000) CLK.secs += 1;
+    if (CLK.el) paintClock();
+  }, 1000);
+  ['pointerdown', 'keydown', 'scroll', 'touchstart', 'wheel'].forEach(function (e) {
+    window.addEventListener(e, function () { CLK.last = Date.now(); }, { passive: true });
+  });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) clockSave(); else CLK.last = Date.now(); });
+  window.addEventListener('pagehide', clockSave);
   var flushing = false;
   /* Google Form method: each score becomes one form answer, fields separated by tabs. */
   function formLine(r) {
@@ -379,6 +428,7 @@
   function route() {
     if (S.cleanup) { try { S.cleanup(); } catch (e) {} S.cleanup = null; }
     stopSpeech();
+    clockRoute();
     noteTrail();
     var parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
     window.scrollTo(0, 0);

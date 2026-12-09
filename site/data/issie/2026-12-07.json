@@ -30,38 +30,39 @@
    "date": "2026-12-12",
    "kind": "homework",
    "title": {
-    "en": "Maths: expressions and equations + weather and climate",
-    "zh": "数学：式子与方程 + 天气与气候"
+    "en": "Maths: Undo It! × and ÷ Equations + Fraction Equations with a Bar Model",
+    "zh": "数学：做相反运算！乘除方程、用线段图解分数方程"
    },
    "book": [
-    "M3",
-    "W13"
+    "M1",
+    "M2"
    ],
    "activities": [
-    "hw-20261212"
+    "hw-20261212-1"
    ],
    "message": {
-    "en": "About 20 minutes. Read the Main Book pages, then do the homework quiz.",
-    "zh": "大约 20 分钟。先读主课本页面，再做作业小测。"
+    "en": "⏱ About 22 minutes. 1) Read the Main Book pages: about 12 min. 2) Homework quiz, 10 questions: about 10 min.",
+    "zh": "⏱ 大约 22 分钟。1）读主课本页面：大约 12 分钟。2）作业小测，10 道题：大约 10 分钟。"
    }
   },
   {
    "date": "2026-12-13",
    "kind": "homework",
    "title": {
-    "en": "Maths: expressions and equations + weather and climate",
-    "zh": "数学：式子与方程 + 天气与气候"
+    "en": "Science: Air Masses + Weather Fronts + Clouds, Condensation and Rain",
+    "zh": "科学：气团、锋、云、凝结和降水"
    },
    "book": [
-    "M3",
-    "W13"
+    "W2",
+    "W3",
+    "W4"
    ],
    "activities": [
-    "hw-20261213"
+    "hw-20261213-1"
    ],
    "message": {
-    "en": "About 20 minutes. Read the Main Book pages, then do the homework quiz.",
-    "zh": "大约 20 分钟。先读主课本页面，再做作业小测。"
+    "en": "⏱ About 30 minutes. 1) Read the Main Book pages: about 20 min. 2) Homework quiz, 10 questions: about 10 min.",
+    "zh": "⏱ 大约 30 分钟。1）读主课本页面：大约 20 分钟。2）作业小测，10 道题：大约 10 分钟。"
    }
   }
  ],
@@ -511,38 +512,32 @@
      }
     },
     {
-     "q": "High pressure usually brings...",
+     "q": "On a weather map, the isobars near Town A are close together. Near Town B they are far apart. Which town has the stronger wind?",
      "options": [
-      "clear skies, because heavy air sinks",
-      "storms, because air is pushed up",
-      "fog every day",
-      "rain, because light air rises"
+      "Town A",
+      "Town B",
+      "both the same"
      ],
      "answer": 0,
      "why": {
-      "en": "Cold, heavy air sinks and presses down: high pressure, usually clear skies. Rising light air means low pressure and rain.",
-      "zh": "冷而重的空气下沉，形成高压，通常是晴天。轻的空气上升是低压，会下雨。"
+      "en": "Isobars close together = strong wind, like close lines on a hill map mean a steep hill. So Town A has the stronger wind.",
+      "zh": "等压线挨得近 = 风大，就像山的地图上线近表示山陡。所以 A 镇的风更大。"
      },
      "wrong": {
-      "storms, because air is pushed up": {
-       "en": "Air being pushed up is LOW pressure. High pressure is air sinking.",
-       "zh": "空气被往上推是低压。高压是空气下沉。"
+      "Town B": {
+       "en": "Isobars far apart mean a GENTLE wind. Town B has the weaker wind.",
+       "zh": "等压线离得远表示风小。B 镇的风更小。"
       },
-      "fog every day": {
-       "en": "High pressure can sometimes bring morning fog, but not every day. Its usual sign is clear skies.",
-       "zh": "高压有时会带来早上的雾，但不是每天。它通常的样子是晴天。"
-      },
-      "rain, because light air rises": {
-       "en": "Rising light air is LOW pressure. That is what brings rain, not high pressure.",
-       "zh": "轻空气上升是低压，带来雨的是低压，不是高压。"
+      "both the same": {
+       "en": "The spacing of the isobars is different, so the wind is different. Close lines = stronger wind at Town A.",
+       "zh": "两地等压线的间距不同，所以风也不同。线近 = A 镇风更大。"
       }
      },
-     "qzh": "高压通常带来……",
+     "qzh": "在天气图上，A 镇附近的等压线挨得很近，B 镇附近的等压线离得很远。哪个镇的风更大？",
      "ozh": {
-      "clear skies, because heavy air sinks": "晴天，因为重的空气下沉",
-      "storms, because air is pushed up": "暴风雨，因为空气被推上去",
-      "fog every day": "每天都有雾",
-      "rain, because light air rises": "下雨，因为轻的空气上升"
+      "Town A": "A 镇",
+      "Town B": "B 镇",
+      "both the same": "一样大"
      }
     },
     {
@@ -1525,6 +1520,580 @@
       "snow every day": "每天下雪",
       "no weather at all": "完全没有天气"
      }
+    }
+   ]
+  },
+  {
+   "id": "hw-20261212-1",
+   "type": "hwquiz",
+   "icon": "🏠",
+   "title": {
+    "en": "Homework: Maths: Undo It! × and ÷ Equations + Fraction Equations with a Bar Model",
+    "zh": "作业：数学：做相反运算！乘除方程、用线段图解分数方程"
+   },
+   "subtitle": {
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer. Take your time and read every option.",
+    "zh": "先读主课本页面，再答题。慢慢来，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Maths: Undo It! × and ÷ Equations + Fraction Equations with a Bar Model.",
+    "zh": "我现在能回答关于数学：做相反运算！乘除方程、用线段图解分数方程的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which is the best first step for 3n = 27?",
+     "options": [
+      "subtract 3 from both sides",
+      "multiply both sides by 3",
+      "divide both sides by 3",
+      "add 27 to both sides"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3n means 3 × n. To get n alone, use the INVERSE operation of multiplying, which is dividing: divide both sides by 3. n = 27 ÷ 3 = 9.",
+      "zh": "3n 是 3 × n。要让 n 单独留下，用乘法的逆运算：除法。两边都除以 3：n = 27 ÷ 3 = 9。"
+     },
+     "wrong": {
+      "subtract 3 from both sides": {
+       "en": "Subtracting undoes ADDING. Here 3 is multiplied by n, so divide.",
+       "zh": "减法是用来抵消加法的。这里 3 是乘 n，所以要除。"
+      },
+      "multiply both sides by 3": {
+       "en": "That makes 9n, which moves further from n alone.",
+       "zh": "那样会变成 9n，离 n 单独更远了。"
+      },
+      "add 27 to both sides": {
+       "en": "Adding 27 does not undo anything; it just makes 3n + 27 = 54.",
+       "zh": "加 27 什么都没抵消，只会变成 3n + 27 = 54。"
+      }
+     },
+     "qzh": "解 3n = 27 最好的第一步是什么？",
+     "ozh": {
+      "subtract 3 from both sides": "两边都减 3",
+      "multiply both sides by 3": "两边都乘以 3",
+      "divide both sides by 3": "两边都除以 3",
+      "add 27 to both sides": "两边都加 27"
+     }
+    },
+    {
+     "q": "In 2/7 n, the bar for n is cut into how many equal parts?",
+     "options": [
+      "7",
+      "2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The BOTTOM number tells how many equal parts the whole is cut into.",
+      "zh": "分母（下面的数）告诉你整体平均分成几份。"
+     },
+     "wrong": {
+      "2": {
+       "en": "The TOP number (2) tells how many of the parts you take. The bottom number tells how many parts the whole bar is cut into: 7.",
+       "zh": "上面的数（2）是取几份。下面的数是整条被切成几份：7。"
+      }
+     },
+     "qzh": "在 2/7 n 里，表示 n 的长条被分成几等份？"
+    },
+    {
+     "q": "8n = 72. n = ?",
+     "options": [
+      "64",
+      "80",
+      "9",
+      "576"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "8n means 8 × n. Undo it by dividing both sides by 8: n = 72 ÷ 8 = 9. Check: 8 × 9 = 72 ✓.",
+      "zh": "8n 是 8 × n，两边都除以 8：n = 72 ÷ 8 = 9。检查：8 × 9 = 72 ✓。"
+     },
+     "wrong": {
+      "64": {
+       "en": "64 is 72 − 8. 8n is multiplication, so divide. Check: 8 × 64 = 512.",
+       "zh": "64 是 72 − 8。8n 是乘法，要除。检查：8 × 64 = 512。"
+      },
+      "80": {
+       "en": "80 is 72 + 8. Divide instead. Check: 8 × 80 = 640.",
+       "zh": "80 是 72 + 8，应该除。检查：8 × 80 = 640。"
+      },
+      "576": {
+       "en": "576 is 72 × 8, which multiplies again. Check: 8 × 576 = 4608.",
+       "zh": "576 是 72 × 8，又乘了一次。检查：8 × 576 = 4608。"
+      }
+     },
+     "qzh": "8n = 72。n 等于多少？"
+    },
+    {
+     "q": "3/4 of a number is 12. One part (1/4) is...",
+     "options": [
+      "4",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3/4 means the number is cut into 4 equal parts and 3 of them make 12. So ONE part = 12 ÷ 3 = 4.",
+      "zh": "3/4 表示把这个数分成 4 等份，其中 3 份是 12。所以一份 = 12 ÷ 3 = 4。"
+     },
+     "wrong": {
+      "3": {
+       "en": "3 is how many parts make 12, not the size of one part. 12 shared into 3 parts is 4 each.",
+       "zh": "3 是组成 12 的份数，不是一份的大小。12 分成 3 份，每份是 4。"
+      }
+     },
+     "qzh": "一个数的 3/4 是 12。一份（1/4）是……"
+    },
+    {
+     "q": "p ÷ 4 = 7. p = ?",
+     "options": [
+      "11",
+      "28",
+      "3",
+      "1.75"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The inverse of dividing by 4 is multiplying by 4: p = 7 × 4 = 28. Check: 28 ÷ 4 = 7 ✓.",
+      "zh": "除以 4 的逆运算是乘以 4：p = 7 × 4 = 28。检查：28 ÷ 4 = 7 ✓。"
+     },
+     "wrong": {
+      "11": {
+       "en": "11 is 7 + 4. Undo division with MULTIPLICATION. Check: 11 ÷ 4 is not 7.",
+       "zh": "11 是 7 + 4。除法要用乘法抵消。检查：11 ÷ 4 不是 7。"
+      },
+      "3": {
+       "en": "3 is 7 − 4. Undo division with multiplication. Check: 3 ÷ 4 is less than 1.",
+       "zh": "3 是 7 − 4。除法要用乘法抵消。检查：3 ÷ 4 小于 1。"
+      },
+      "1.75": {
+       "en": "1.75 is 7 ÷ 4: it divides again instead of undoing.",
+       "zh": "1.75 是 7 ÷ 4，又除了一次而没有抵消。"
+      }
+     },
+     "qzh": "p ÷ 4 = 7。p 等于多少？"
+    },
+    {
+     "q": "2/5 n = 10. What is n?",
+     "options": [
+      "4",
+      "25"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "2/5 n = 10 means 2 parts out of 5 make 10. One part = 10 ÷ 2 = 5, and the whole is 5 parts: n = 5 × 5 = 25. Check: 2/5 × 25 = 10 ✓.",
+      "zh": "2/5 n = 10 表示 5 份里的 2 份是 10。一份 = 10 ÷ 2 = 5，整体是 5 份：n = 5 × 5 = 25。检查：2/5 × 25 = 10 ✓。"
+     },
+     "wrong": {
+      "4": {
+       "en": "4 is 2/5 OF 10. But 10 is already the 2 parts; we need the whole, which must be BIGGER than 10.",
+       "zh": "4 是 10 的 2/5。但 10 已经是那 2 份了，我们要的是整体，一定比 10 大。"
+      }
+     },
+     "qzh": "2/5 n = 10。n 等于多少？"
+    },
+    {
+     "q": "6k = 48. k = ?",
+     "qzh": "6k = 48，k = ?",
+     "options": [
+      "8",
+      "42",
+      "54",
+      "288"
+     ],
+     "ozh": {
+      "8": "8",
+      "42": "42",
+      "54": "54",
+      "288": "288"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Divide both sides by 6: 48 ÷ 6 = 8. Check: 6 × 8 = 48.",
+      "zh": "两边除以 6：48 ÷ 6 = 8。检查：6 × 8 = 48。"
+     },
+     "wrong": {
+      "42": {
+       "en": "Do not subtract 6. 6k means 6 × k, so divide.",
+       "zh": "6k 是乘法，要除。"
+      },
+      "54": {
+       "en": "Adding 6 does not undo × 6.",
+       "zh": "加 6 不能抵消乘 6。"
+      },
+      "288": {
+       "en": "Multiplying again makes it bigger. Divide.",
+       "zh": "要除，不是乘。"
+      }
+     },
+     "img": "issie/m1-balance.svg"
+    },
+    {
+     "q": "3/4 x = 12. What is x?",
+     "options": [
+      "9",
+      "16"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "3/4 x = 12 means 3 parts make 12. One part = 12 ÷ 3 = 4, and the whole is 4 parts: x = 4 × 4 = 16. Check: 3/4 × 16 = 12 ✓.",
+      "zh": "3/4 x = 12 表示 3 份是 12。一份 = 12 ÷ 3 = 4，整体是 4 份：x = 4 × 4 = 16。检查：3/4 × 16 = 12 ✓。"
+     },
+     "wrong": {
+      "9": {
+       "en": "9 is 3/4 OF 12. But 12 is already 3 of the parts; the whole must be bigger than 12.",
+       "zh": "9 是 12 的 3/4。但 12 已经是其中 3 份了，整体一定比 12 大。"
+      }
+     },
+     "qzh": "3/4 x = 12。x 等于多少？"
+    },
+    {
+     "q": "Lisa solved (4x = 28) as (x = 28 − 4 = 24). What is the correct answer?",
+     "qzh": "Lisa 解 4x = 28，写成 x = 28 − 4 = 24。正确答案是什么？",
+     "options": [
+      "x = 7",
+      "x = 24",
+      "x = 112"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "28 ÷ 4 = 7. Check: 4 × 7 = 28.",
+      "zh": "28 ÷ 4 = 7。检查：4 × 7 = 28。"
+     },
+     "wrong": {
+      "x = 24": {
+       "en": "4x means 4 TIMES x, so DIVIDE by 4.",
+       "zh": "4x 是 4 乘 x，所以要除以 4。"
+      },
+      "x = 112": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      }
+     }
+    },
+    {
+     "q": "4/7 y = 12. One part is 3. What is y?",
+     "options": [
+      "21",
+      "12"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The 7 tells us the whole y is cut into 7 equal parts. One part is 3, so all 7 parts: y = 7 × 3 = 21.",
+      "zh": "7 表示整体 y 被分成 7 等份。一份是 3，所以 7 份：y = 7 × 3 = 21。"
+     },
+     "wrong": {
+      "12": {
+       "en": "12 is only the 4 parts (4/7 of y). y is the WHOLE, all 7 parts.",
+       "zh": "12 只是其中 4 份（y 的 4/7）。y 是整体，要 7 份。"
+      }
+     },
+     "qzh": "4/7 y = 12。一份是 3。y 等于多少？"
+    }
+   ]
+  },
+  {
+   "id": "hw-20261213-1",
+   "type": "hwquiz",
+   "icon": "🏠",
+   "title": {
+    "en": "Homework: Science: Air Masses + Weather Fronts + Clouds, Condensation and Rain",
+    "zh": "作业：科学：气团、锋、云、凝结和降水"
+   },
+   "subtitle": {
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "Read the Main Book pages first, then answer. Take your time and read every option.",
+    "zh": "先读主课本页面，再答题。慢慢来，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Science: Air Masses + Weather Fronts + Clouds, Condensation and Rain.",
+    "zh": "我现在能回答关于科学：气团、锋、云、凝结和降水的问题。"
+   },
+   "questions": [
+    {
+     "q": "A maritime air mass is...",
+     "options": [
+      "wet",
+      "dry"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Maritime = the sponge sat over the ocean.",
+      "zh": "海洋的 = 海绵停在海洋上。"
+     },
+     "wrong": {
+      "dry": {
+       "en": "Dry air masses form over LAND (continental). Maritime means over the sea, where the air soaks up water.",
+       "zh": "干的气团在陆地上形成（continental）。maritime 是海上，空气会吸收水分。"
+      }
+     },
+     "qzh": "海洋气团是……",
+     "ozh": {
+      "wet": "湿的",
+      "dry": "干的"
+     }
+    },
+    {
+     "q": "Cold air...",
+     "options": [
+      "rises",
+      "sinks"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Cold air is DENSER: its particles are packed closer, so it is heavier than the same amount of warm air. Heavy air sinks.",
+      "zh": "冷空气密度更大：分子挤得更紧，同样多的冷空气比暖空气重。重的空气会下沉。"
+     },
+     "wrong": {
+      "rises": {
+       "en": "WARM air rises, because it is lighter (like a hot-air balloon). Cold air does the opposite.",
+       "zh": "上升的是暖空气，因为它更轻（像热气球）。冷空气正相反。"
+      }
+     },
+     "qzh": "冷空气会……",
+     "ozh": {
+      "rises": "上升",
+      "sinks": "下沉"
+     }
+    },
+    {
+     "q": "Puffy, cotton-ball clouds are...",
+     "options": [
+      "cumulus",
+      "stratus"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Cumulus = puffy. Stratus = flat grey sheets.",
+      "zh": "积云 = 蓬松；层云 = 平平的灰色层。"
+     },
+     "wrong": {
+      "stratus": {
+       "en": "Stratus means layer: flat, grey sheets that cover the sky, not puffy balls.",
+       "zh": "stratus 是“层”：盖住天空的扁平灰色云层，不是一团一团的。"
+      }
+     },
+     "qzh": "蓬松、像棉花团一样的云是……",
+     "ozh": {
+      "cumulus": "积云",
+      "stratus": "层云"
+     }
+    },
+    {
+     "q": "A cold front usually brings...",
+     "options": [
+      "sudden storms",
+      "gentle rain all day"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The bulldozer shoves warm air up fast: tall storm clouds.",
+      "zh": "推土机把暖空气快速推上去：高高的雷暴云。"
+     },
+     "wrong": {
+      "gentle rain all day": {
+       "en": "Gentle rain all day comes with a WARM front, where air slides up slowly.",
+       "zh": "整天的小雨是暖锋带来的，空气慢慢滑上去。"
+      }
+     },
+     "qzh": "冷锋通常带来……",
+     "ozh": {
+      "sudden storms": "突然的暴风雨",
+      "gentle rain all day": "一整天的小雨"
+     }
+    },
+    {
+     "q": "Water drops on a cold glass of juice show...",
+     "options": [
+      "dissolving",
+      "evaporation",
+      "precipitation",
+      "condensation"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The cold drink trick: air touching the cold glass cools, and water vapour turns back into water.",
+      "zh": "冷饮小实验：碰到冷杯子的空气变冷，水蒸气变回水。"
+     },
+     "wrong": {
+      "dissolving": {
+       "en": "Dissolving is a solid mixing into a liquid. Nothing is mixing into the juice here.",
+       "zh": "溶解是固体溶进液体。这里没有东西溶进果汁。"
+      },
+      "evaporation": {
+       "en": "Evaporation turns liquid into gas, so water would disappear. Here water APPEARS, which is the opposite.",
+       "zh": "蒸发是液体变成气体，水会消失。这里水是出现了，正好相反。"
+      },
+      "precipitation": {
+       "en": "Precipitation is water falling from clouds (rain, snow). The drops form on the glass, they do not fall from the sky.",
+       "zh": "降水是从云里落下的水（雨、雪）。水珠是在杯子上形成的，不是从天上掉下来的。"
+      }
+     },
+     "qzh": "冰果汁杯外面的水珠说明了……",
+     "ozh": {
+      "dissolving": "溶解",
+      "evaporation": "蒸发",
+      "precipitation": "降水",
+      "condensation": "凝结"
+     }
+    },
+    {
+     "q": "A warm front usually brings...",
+     "options": [
+      "sudden thunderstorms",
+      "gentle rain for a long time"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The ramp: warm air slides up slowly.",
+      "zh": "斜坡：暖空气慢慢滑上去。"
+     },
+     "wrong": {
+      "sudden thunderstorms": {
+       "en": "Sudden thunderstorms come with a COLD front, where air is shoved up fast.",
+       "zh": "突然的雷雨是冷锋带来的，空气被快速推上去。"
+      }
+     },
+     "qzh": "暖锋通常带来……",
+     "ozh": {
+      "sudden thunderstorms": "突然的雷雨",
+      "gentle rain for a long time": "长时间的小雨"
+     }
+    },
+    {
+     "q": "Clouds form when warm, wet air...",
+     "options": [
+      "sinks and warms",
+      "rises and cools",
+      "stops moving",
+      "turns into ice at once"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "High up it is cold, so water vapour condenses into tiny drops.",
+      "zh": "高空很冷，水蒸气凝结成小水滴。"
+     },
+     "wrong": {
+      "sinks and warms": {
+       "en": "Sinking, warming air can hold MORE water vapour, so clouds disappear. That is why high pressure is clear.",
+       "zh": "下沉变暖的空气能装更多水蒸气，所以云会消失。所以高压是晴天。"
+      },
+      "stops moving": {
+       "en": "Still air does not cool down, so no condensation and no clouds.",
+       "zh": "不动的空气不会变冷，就不会凝结，也就没有云。"
+      },
+      "turns into ice at once": {
+       "en": "Water vapour first condenses into tiny liquid drops. Only very high, freezing clouds have ice.",
+       "zh": "水蒸气先凝结成小水滴，只有很高很冷的云里才有冰。"
+      }
+     },
+     "qzh": "暖湿空气……时会形成云。",
+     "ozh": {
+      "sinks and warms": "下沉并变暖",
+      "rises and cools": "上升并变冷",
+      "stops moving": "停止移动",
+      "turns into ice at once": "一下子变成冰"
+     }
+    },
+    {
+     "q": "A cold front acts like a...",
+     "options": [
+      "wardrobe",
+      "bulldozer",
+      "sponge",
+      "ramp"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Heavy cold air shoves under the warm air and pushes it up fast, like a bulldozer.",
+      "zh": "重的冷空气钻到暖空气下面，把它快速推上去，像推土机。"
+     },
+     "wrong": {
+      "wardrobe": {
+       "en": "The wardrobe is the comparison for climate.",
+       "zh": "衣柜比喻的是气候。"
+      },
+      "sponge": {
+       "en": "The sponge is the comparison for an air mass soaking up heat and water.",
+       "zh": "海绵比喻的是气团吸收热和水分。"
+      },
+      "ramp": {
+       "en": "The ramp is the WARM front, where warm air slides gently up.",
+       "zh": "斜坡比喻的是暖锋，暖空气慢慢滑上去。"
+      }
+     },
+     "qzh": "冷锋就像一台……",
+     "ozh": {
+      "wardrobe": "衣柜",
+      "bulldozer": "推土机",
+      "sponge": "海绵",
+      "ramp": "斜坡"
+     }
+    },
+    {
+     "q": "Which word matches this meaning? \"Water that falls to the earth, such as rain, snow, or sleet.\"",
+     "qzh": "哪个词符合这个意思？\"落到地面的水，比如雨、雪或冻雨。\"",
+     "options": [
+      "wind",
+      "temperature",
+      "humidity",
+      "precipitation"
+     ],
+     "answer": 3,
+     "ozh": {
+      "wind": "风",
+      "temperature": "温度",
+      "humidity": "湿度",
+      "precipitation": "降水"
+     },
+     "why": {
+      "en": "Precipitation: Water that falls to the earth, such as rain, snow, or sleet.",
+      "zh": "降水：落到地面的水，比如雨、雪或冻雨。"
+     },
+     "wrong": {
+      "wind": {
+       "en": "Wind means: Movement of air across the earth's surface.",
+       "zh": "风 的意思是：空气在地球表面上的流动。"
+      },
+      "temperature": {
+       "en": "Temperature means: Measurement of heat in the atmosphere.",
+       "zh": "温度 的意思是：大气中热量的测量。"
+      },
+      "humidity": {
+       "en": "Humidity means: The amount of water vapor in the air.",
+       "zh": "湿度 的意思是：空气中水汽的多少。"
+      }
+     },
+     "img": "issie/w-precip.svg"
+    },
+    {
+     "q": "True or false? Precipitation includes rain, snow, and sleet.",
+     "qzh": "对还是错？降水包括雨、雪和冻雨。",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "ozh": {
+      "True": "对",
+      "False": "错"
+     },
+     "why": {
+      "en": "True. Precipitation is any water that falls from the sky: rain, snow, sleet or hail.",
+      "zh": "对。降水是从天上落下的水：雨、雪、冻雨或冰雹。"
+     },
+     "wrong": {
+      "False": {
+       "en": "This statement is true. Precipitation is any water that falls from the sky: rain, snow, sleet or hail.",
+       "zh": "对。降水是从天上落下的水：雨、雪、冻雨或冰雹。"
+      }
+     },
+     "img": "issie/w-precip.svg"
     }
    ]
   }
