@@ -1,5 +1,5 @@
 /* Comic strip: "My Journey So Far in Chiang Mai" (Lyra, 9 Dec 2026).
-   Six panels. In each one she draws (finger or Apple Pencil) and writes English in speech, thought and story boxes.
+   Four panels (Lawrence, 9 Dec). In each one she draws (finger or Apple Pencil) and writes English in speech, thought and story boxes.
    Saved on the device all the time. "Send to Lawrence" (and leaving a changed panel) sends the panel to the
    score sheet as rows with week "comic"; the picture is split into parts of under 18,000 characters
    (a test on 9 Dec showed 20,000 arrive whole, 40,000 do not). Lawrence sees the comic in his teacher login.
@@ -10,33 +10,23 @@
   var SEND_W = 800, SEND_H = 600, PART = 17000;
 
   var PANELS = [
-    { icon: '🛬', en: 'Arriving in Chiang Mai', zh: '来到清迈',
-      q: { en: 'August: you arrive in Chiang Mai! Draw yourself arriving. What did you see first? How did you feel?', zh: '八月：你来到清迈！画出你刚到的样子。你第一眼看到了什么？你感觉怎么样？' },
-      starts: ['In August, I came to Chiang Mai.', 'Wow, it is so hot here!', 'I felt nervous and excited.', 'This is my new home.'],
-      words: [['arrive', '到达'], ['airport', '机场'], ['nervous', '紧张'], ['excited', '兴奋'], ['hot', '热'], ['new', '新的']],
-      bubbles: [{ type: 'box', x: 3, y: 3, w: 50 }, { type: 'say', x: 52, y: 40, w: 44 }] },
     { icon: '🏫', en: 'Lyra at school', zh: 'Lyra 在学校',
-      q: { en: 'Draw your school day. Who is with you? What are you doing? What do people say?', zh: '画出你在学校的一天。谁和你在一起？你们在做什么？大家说了什么？' },
-      starts: ['Hi, I\'m Lyra. I\'m new here.', 'Can I sit here?', 'My favourite lesson is ...', 'What is the homework today?'],
-      words: [['classmate', '同学'], ['teacher', '老师'], ['lesson', '课'], ['break time', '课间休息'], ['friendly', '友好的'], ['lunch', '午饭']],
-      bubbles: [{ type: 'say', x: 4, y: 4, w: 42 }, { type: 'say', x: 54, y: 40, w: 42 }] },
+      q: { en: 'Draw your school day in Chiang Mai. Who is with you? What are you doing? What do people say?', zh: '画出你在清迈学校的一天。谁和你在一起？你们在做什么？大家说了什么？' },
+      starts: ['In August, I started at my new school.', 'Hi, I\'m Lyra. I\'m new here.', 'Can I sit here?', 'My favourite lesson is ...'],
+      words: [['classmate', '同学'], ['teacher', '老师'], ['lesson', '课'], ['break time', '课间休息'], ['nervous', '紧张'], ['friendly', '友好的']],
+      bubbles: [{ type: 'box', x: 3, y: 3, w: 48 }, { type: 'say', x: 54, y: 40, w: 42 }] },
     { icon: '🛍️', en: 'Lyra at Central Festival', zh: 'Lyra 在 Central Festival',
       q: { en: 'What do you do at Central Festival? Shopping, food, the cinema? Draw it and write what you say.', zh: '你在 Central Festival 做什么？购物、吃东西、看电影？画出来，再写下你说的话。' },
       starts: ['Let\'s get bubble tea!', 'How much is this?', 'I want to buy ...', 'This shop is my favourite.'],
       words: [['shopping mall', '商场'], ['bubble tea', '珍珠奶茶'], ['cinema', '电影院'], ['How much?', '多少钱？'], ['delicious', '好吃的'], ['buy', '买']],
       bubbles: [{ type: 'box', x: 3, y: 3, w: 46 }, { type: 'say', x: 52, y: 40, w: 44 }] },
     { icon: '🏠', en: 'Lyra at home', zh: 'Lyra 在家',
-      q: { en: 'What do you do at home after school? Who is there with you?', zh: '放学后你在家做什么？谁和你在一起？' },
-      starts: ['I\'m home!', 'What\'s for dinner?', 'I need to do my homework.', 'Can I watch my show now?'],
-      words: [['bedroom', '卧室'], ['dinner', '晚饭'], ['homework', '作业'], ['relax', '放松'], ['family', '家人'], ['tired', '累']],
-      bubbles: [{ type: 'say', x: 4, y: 4, w: 42 }, { type: 'say', x: 54, y: 40, w: 42 }] },
-    { icon: '💭', en: 'What comes to my mind', zh: '我心里在想什么',
-      q: { en: 'Draw yourself thinking. What do you think about? What do you miss? What are you excited about?', zh: '画出你在想事情的样子。你在想什么？你想念什么？你期待什么？' },
-      starts: ['I miss ...', 'I wonder if ...', 'I hope I can ...', 'I am excited about ...'],
-      words: [['miss', '想念'], ['wonder', '想知道'], ['hope', '希望'], ['remember', '记得'], ['dream', '梦想'], ['future', '将来']],
-      bubbles: [{ type: 'think', x: 6, y: 4, w: 40 }, { type: 'think', x: 54, y: 36, w: 40 }] },
-    { icon: '💬', en: 'A conversation I remember', zh: '我记得的一次对话',
-      q: { en: 'Who do you talk to? Draw a conversation you remember. Write what each person said, in order.', zh: '你常和谁聊天？画出一次你记得的对话。按顺序写出每个人说的话。' },
+      q: { en: 'What do you do at home after school? Who is there? What comes to your mind? (Use a thought bubble.)', zh: '放学后你在家做什么？谁在家？你心里在想什么？（用想法框。）' },
+      starts: ['I\'m home!', 'What\'s for dinner?', 'I miss ...', 'I hope I can ...'],
+      words: [['bedroom', '卧室'], ['dinner', '晚饭'], ['homework', '作业'], ['miss', '想念'], ['hope', '希望'], ['tired', '累']],
+      bubbles: [{ type: 'say', x: 4, y: 4, w: 42 }, { type: 'think', x: 54, y: 36, w: 40 }] },
+    { icon: '💬', en: 'With my friends', zh: '和朋友在一起',
+      q: { en: 'Who do you talk to? Draw a conversation with your friends that you remember. Write what each person said, in order.', zh: '你常和谁聊天？画出一次你记得的和朋友的对话。按顺序写出每个人说的话。' },
       starts: ['Where are you from?', 'I\'m from ...', 'Do you want to hang out?', 'That was so funny!'],
       words: [['said', '说'], ['asked', '问'], ['answered', '回答'], ['laughed', '笑了'], ['friend', '朋友'], ['funny', '好笑的']],
       bubbles: [{ type: 'say', x: 3, y: 4, w: 40 }, { type: 'say', x: 56, y: 24, w: 40 }, { type: 'say', x: 3, y: 50, w: 40 }] }
