@@ -257,6 +257,28 @@ for student_dir in sorted(p for p in DATA.iterdir() if p.is_dir()):
                     else: text_rules(w0, v[k]["en"])
                 if v.get("sample") and not (ROOT / "site" / "assets" / "img" / v["sample"]).exists(): bad(w0, "sample picture missing")
             continue
+        if f.name == "songs.json":   # Issie's daily songs (9 Dec 2026): lines match the tune, EN + ZH, each on a homework day
+            w0 = str(f.relative_to(ROOT)); tunes = d.get("tunes", {})
+            days = {}
+            for wf in student_dir.glob("20*.json"):
+                for dd in json.loads(wf.read_text(encoding="utf-8")).get("days", []): days[dd["date"]] = dd
+            for k, t in tunes.items():
+                for ln in t["lines"]:
+                    for tok in ln["notes"].split():
+                        if not re.fullmatch(r"[A-G][#b]?\d(:\d+(\.\d+)?)?", tok): bad(f"{w0} [{k}]", f"bad note {tok}")
+            for sg in d.get("songs", []):
+                w1 = f"{w0} [{sg.get('date')}]"
+                if sg.get("tune") not in tunes: bad(w1, "unknown tune"); continue
+                dd = days.get(sg["date"])
+                if not dd or dd.get("kind") != "homework": bad(w1, "not a homework day")
+                elif not all(c in dd.get("book", []) for c in sg.get("book", "").split()): bad(w1, f"book {sg.get('book')} is not that day's chapter")
+                if not (sg["title"].get("en") and sg["title"].get("zh")): bad(w1, "title needs en and zh")
+                for v in sg["verses"]:
+                    if len(v) != len(tunes[sg["tune"]]["lines"]): bad(w1, "verse has the wrong number of lines for the tune")
+                    for ln in v:
+                        if not (ln.get("en") and ln.get("zh")): bad(w1, "line needs en and zh")
+                        else: text_rules(w1, ln["en"])
+            continue
         if f.name == "midterm-maths.json":
             w0 = str(f.relative_to(ROOT))
             if st.get("bilingual"): check_zh(w0, d)

@@ -392,6 +392,7 @@
     items.push(['g', 'Extra', '更多']);
     items.push(['practice', '#/practice', '🎯', 'More practice', '更多练习'], ['drawings', '#/drawings', '🎨', 'My drawings', '我的画']);
     if (window.TutComic && window.TutComic.hasComic) items.push(['comic', '#/comic', '💬', 'My comic strip', '我的连环漫画']);
+    if (window.TutSong) items.push(['songs', '#/songs', '🎵', 'My songs', '我的歌']);
     items.forEach(function (it) {
       if (it[0] === 'g') { NAV.appendChild(h('div', { class: 'nav-group' }, it[1] + ' · ' + it[2])); return; }
       NAV.appendChild(h('a', { href: it[1], 'data-nav': it[0], class: S.nav === it[0] ? 'on' : '' }, h('span', { class: 'ni' }, it[2]), E(it[3], it[4])));
@@ -483,6 +484,7 @@
     if (parts[0] === 'school') return renderSchool(parts[1]);
     if (parts[0] === 'library') return renderLibrary();
     if (parts[0] === 'drawings') return S.who === 'roy' && window.TutDraw ? window.TutDraw.renderTeacher() : renderDrawings();
+    if (parts[0] === 'songs' && window.TutSong) return window.TutSong.render(parts);   /* daily songs live in song.js */
     if ((parts[0] === 'comic' || parts[0] === 'draw') && window.TutComic) return window.TutComic.render(parts);   /* comic + drawing of the day */   /* comic strip lives in comic.js */
     if (parts[0] === 'tables') return renderTables();
     if (parts[0] === 'bank') return renderBank(parts[1]);
@@ -1089,6 +1091,7 @@
       if (big) { var ct = classTriesBlock(w, acts); if (ct) steps.push(ct); }
     }
     if (hw && window.TutComic && window.TutComic.dailyStep) { var dstep = window.TutComic.dailyStep(d.date); if (dstep) steps.push(dstep); }   /* 🎨 drawing of the day (comic.js) */
+    if (hw && window.TutSong) { var sstep = window.TutSong.dailyStep(d.date); if (sstep) steps.push(sstep); }   /* 🎵 song of the day (song.js) */
     var mins = minutes(d);
     return h('div', { class: 'card plan' + (big ? ' big' : '') },
       h('div', { class: 'plan-head' },
@@ -4163,7 +4166,7 @@
     return rows;
   }
   function parseRemote(text) {
-    var out = {}, cls = {}, und = [], every = [], comic = [], drawing = [], rows = csvRows(text), voided = {};
+    var out = {}, cls = {}, und = [], every = [], comic = [], drawing = [], song = [], rows = csvRows(text), voided = {};
     /* Rows marked by the teacher as his own old tries (week "void", ids in the missed column) never count. */
     rows.forEach(function (r) {
       var c = String(r[1] || '').split('\t');
@@ -4173,6 +4176,7 @@
       var c = String(r[1] || '').split('\t');
       if (c.length < 8 || c[1] !== S.student.name || c[2] === 'void' || (c[8] && voided[c[8]])) return;
       if (c[2] === 'comic') { comic.push({ when: c[0], data: c[7] || '' }); return; }
+      if (c[2] === 'song') { song.push({ when: c[0], act: c[3], date: c[7] || '' }); return; }   /* "I sang it" (song.js), not scores */
       if (c[2] === 'drawing') { drawing.push({ when: c[0], data: c[7] || '' }); return; }   /* drawing backups (drawsync.js) */   /* comic strip panels (comic.js), not scores */
       if (c[2] === 'understand') { und.push({ when: c[0], act: c[3], ok: +c[4] === 1 }); return; }
       every.push({ time: c[0], week: c[2], activity: c[3], score: +c[4], total: +c[5], secs: +c[6], missedText: c[7] || '', id: c[8] || '' });
@@ -4191,7 +4195,7 @@
       var k = c[2] + (aid ? '|id:' + aid : '|t:' + c[3]);
       (out[k] = out[k] || []).push(t);
     });
-    REMOTE.rows = out; REMOTE.cls = cls; REMOTE.und = und; REMOTE.all = every; REMOTE.comic = comic; REMOTE.drawing = drawing; REMOTE.at = Date.now();
+    REMOTE.rows = out; REMOTE.cls = cls; REMOTE.und = und; REMOTE.all = every; REMOTE.comic = comic; REMOTE.drawing = drawing; REMOTE.song = song; REMOTE.at = Date.now();
   }
   function loadRemote(force) {
     var u = window.SCORE_READ;

@@ -1,0 +1,41 @@
+/* Daily songs (song.js), 9 Dec 2026 */
+
+.sg-count { font-weight: 800; color: var(--title); }
+.sg-row { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 12px; text-decoration: none; color: var(--text); }
+.sg-row + .sg-row { border-top: 1px solid var(--line); }
+.sg-row.today { background: var(--accent-soft); }
+.sg-row-ico { font-size: 1.4em; flex: 0 0 auto; }
+.sg-row-body { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px; overflow-wrap: anywhere; }
+.sg-row-body b { color: var(--title); }
+
+.sg-when { margin: 0; }
+.sg-steps { font-weight: 700; color: var(--title); }
+.sg-ctl .row { margin: 10px 0 4px; }
+.sg-ctl .chip { min-height: 44px; }
+
+.sg-lyrics { padding: 14px; }
+.sg-verse + .sg-verse { margin-top: 16px; padding-top: 14px; border-top: 2px dashed var(--line); }
+.sg-vnum { font-weight: 800; color: var(--accent); margin: 0 0 6px 10px; font-size: .9em; }
+.sg-vnum .ez small { display: inline; margin-left: 6px; }
+.sg-line { padding: 8px 12px; border-radius: 12px; border-left: 6px solid transparent; transition: background .2s, border-color .2s; }
+.sg-line.on { background: var(--h-bg); border-left-color: var(--h-line); }
+.sg-en { font-weight: 800; font-size: 1.22em; line-height: 1.35; color: var(--title); overflow-wrap: anywhere; }
+.sg-zh { font-size: .95em; color: var(--muted); line-height: 1.4; margin-top: 2px; overflow-wrap: anywhere; }
+
+.sg-rec .row { margin: 8px 0; }
+.sg-mine { display: flex; flex-direction: column; gap: 6px; margin: 6px 0 10px; }
+.sg-audio { width: 100%; max-width: 420px; }
+.sg-yay { margin-top: 12px; font-weight: 700; }
+
+.sg-piano summary { font-weight: 800; color: var(--title); cursor: pointer; min-height: 32px; }
+.sg-ptable { display: flex; flex-direction: column; gap: 8px; margin: 10px 0; }
+.sg-prow { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 8px 10px; background: #f8f9fb; border: 1px solid var(--line); border-radius: 10px; }
+.sg-plyric { flex: 1 1 100%; font-weight: 700; overflow-wrap: anywhere; }
+.sg-pcell { flex: 0 1 auto; min-width: 0; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+.sg-plabel { font-size: .8em; color: var(--muted); font-weight: 700; }
+.sg-pcell code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .95em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; overflow-wrap: anywhere; }
+.sg-nav .btn { min-height: 44px; }
+
+@media (max-width: 560px) {
+  .sg-en { font-size: 1.12em; }
+  }
