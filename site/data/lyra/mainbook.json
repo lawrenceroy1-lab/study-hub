@@ -21560,7 +21560,7 @@
      },
      "canva": "Area model: a square split into 3 columns and 5 rows, 2 columns shaded blue and 4 rows shaded yellow, the 8 overlapping squares green, labelled 2/3 × 4/5 = 8/15",
      "img": {
-      "src": "lyra/mf1-area.svg",
+      "src": "lyra/mf1-area-stacked.svg",
       "alt": {
        "en": "2/3 × 4/5 as an area",
        "zh": "用面积看 2/3 × 4/5"
@@ -21804,7 +21804,7 @@
      },
      "canva": "Three pizzas each cut into quarters, 12 pieces counted, labelled 3 ÷ 1/4 = 12",
      "img": {
-      "src": "lyra/mf2-pizza.svg",
+      "src": "lyra/mf2-pizza-stacked.svg",
       "alt": {
        "en": "Quarters in 3 pizzas",
        "zh": "3 个披萨里的四分之一"
@@ -22043,7 +22043,7 @@
      },
      "canva": "Three step cards in a row: KEEP 2/3, CHANGE ÷ to ×, FLIP 4/5 to 5/4, then 2/3 × 5/4 = 10/12 = 5/6",
      "img": {
-      "src": "lyra/mf3-kcf.svg",
+      "src": "lyra/mf3-kcf-stacked.svg",
       "alt": {
        "en": "Keep, change, flip",
        "zh": "保留、变号、翻转"
@@ -22277,7 +22277,7 @@
      },
      "canva": "2 1/3 drawn as two full circles and one third of a circle, regrouped as 7 thirds, labelled 2 1/3 = 7/3",
      "img": {
-      "src": "lyra/mf4-mixed.svg",
+      "src": "lyra/mf4-mixed-stacked.svg",
       "alt": {
        "en": "2 1/3 as thirds",
        "zh": "把 2 1/3 变成三分之几"
@@ -22389,16 +22389,19 @@
      },
      "points": [
       {
-       "en": "Multiply: x/3 × 2/5 = 2x/15. Top × top, bottom × bottom.",
-       "zh": "乘法：x/3 × 2/5 = 2x/15。分子乘分子，分母乘分母。"
+       "en": "Multiply the tops. Multiply the bottoms.",
+       "zh": "乘法：分子乘分子，分母乘分母。",
+       "math": ["x/3 × 2/5 = 2x/15"]
       },
       {
-       "en": "Divide: x/4 ÷ 3/8 = x/4 × 8/3 = 8x/12 = 2x/3.",
-       "zh": "除法：x/4 ÷ 3/8 = x/4 × 8/3 = 8x/12 = 2x/3。"
+       "en": "Divide: keep the first fraction. Change ÷ to ×. Flip only the second fraction.",
+       "zh": "除法：保留第一个分数。把 ÷ 改成 ×。只把第二个分数倒过来。",
+       "math": ["x/4 ÷ 3/8", "= x/4 × 8/3", "= 8x/12", "= 2x/3"]
       },
       {
-       "en": "Letters cancel like numbers: 3x/x = 3 (when x is not 0).",
-       "zh": "字母可以像数一样约分：3x/x = 3（x 不为 0 时）。"
+       "en": "Cancel a common factor only if it is not zero.",
+       "zh": "只有不为零的公因数才可以约掉。",
+       "math": ["3x/x = 3   (x ≠ 0)"]
       }
      ],
      "remember": {
@@ -22436,8 +22439,8 @@
      },
      "example": {
       "explain": {
-       "en": "2a/5 × 10/a = 20a/5a = 4.",
-       "zh": "2a/5 × 10/a = 20a/5a = 4。"
+       "en": "2a/5 × 10/a = 20a/5a = 4 (when a is not 0).",
+       "zh": "2a/5 × 10/a = 20a/5a = 4（a 不为 0 时）。"
       },
       "more": [
        {
@@ -22448,8 +22451,8 @@
      },
      "teach": {
       "say": {
-       "en": "Algebraic fractions follow the same rules as number fractions: multiply tops and bottoms, and to divide, keep, change and flip.",
-       "zh": "代数分式和数字分数的规则一样：分子乘分子、分母乘分母；除法就保留、改变、倒过来。"
+       "en": "When you multiply, go straight across. When you divide, flip only the second fraction before multiplying.",
+       "zh": "乘法：分子乘分子，分母乘分母。除法：只把第二个分数倒过来，再相乘。"
       },
       "show": {
        "en": "Write 1/2 × 3/4 and x/2 × 3/4 side by side and show Mum the steps are the same.",
@@ -22501,8 +22504,8 @@
      }
     },
     {
-     "q": "Simplify 2a/5 × 10/a",
-     "qzh": "化简 2a/5 × 10/a",
+     "q": "Simplify 2a/5 × 10/a (a is not 0)",
+     "qzh": "化简 2a/5 × 10/a（a 不为 0）",
      "options": [
       "20a/5",
       "4",

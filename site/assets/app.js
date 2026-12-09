@@ -6,6 +6,7 @@
 
   var STUDENT_ID = window.STUDENT_ID;
   var DATA = '../data/' + STUDENT_ID + '/';
+  if (STUDENT_ID === 'lyra') document.documentElement.classList.add('lyra-view');
   var S = { student: null, weeks: {}, lang: 'en', cleanup: null, pos: {}, relang: null };
   var main;
 
@@ -44,14 +45,24 @@
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function fmtTime(sec) { sec = Math.round(sec); return Math.floor(sec / 60) + ':' + pad(sec % 60); }
 
-  /* Turn "3/4" into a stacked fraction. Everything stays as text nodes (safe). */
+  /* Build fractions with text nodes. Keep dates, URLs and units like m/s literal. */
   function rich(str) {
     var frag = document.createDocumentFragment();
-    var re = /(\d+)\/(\d+)/g, last = 0, m;
+    var lyra = STUDENT_ID === 'lyra';
+    var re = lyra
+      ? /(^|[^A-Za-z0-9_/.:-])((?:[−-]?\d+ )?)([−-]?(?:\d+[a-z]?|[a-z]|分母))\/(\d+[a-z]?|[a-z]|分子)(?![A-Za-z0-9_/]|\.\d|[-:]\d)/g
+      : /(\d+)\/(\d+)/g;
+    var last = 0, m;
     str = String(str);
     while ((m = re.exec(str))) {
-      if (m.index > last) frag.appendChild(document.createTextNode(str.slice(last, m.index)));
-      frag.appendChild(h('span', { class: 'frac', 'aria-label': m[1] + ' over ' + m[2] }, h('span', null, m[1]), h('span', null, m[2])));
+      var top = m[lyra ? 3 : 1], bottom = m[lyra ? 4 : 2];
+      if (lyra && /^[a-z]$/.test(top) && /^[a-z]$/.test(bottom) &&
+          !/^(?:a\/a|b\/a)$/.test(top + '/' + bottom)) continue;
+      var start = m.index + (lyra ? m[1].length : 0);
+      if (start > last) frag.appendChild(document.createTextNode(str.slice(last, start)));
+      var fraction = h('span', { class: 'frac', 'aria-label': top + ' over ' + bottom },
+        h('span', null, top), h('span', null, bottom));
+      frag.appendChild(lyra && m[2] ? h('span', { class: 'mixed-frac' }, m[2], fraction) : fraction);
       last = re.lastIndex;
     }
     if (last < str.length) frag.appendChild(document.createTextNode(str.slice(last)));
@@ -130,6 +141,7 @@
   }
   /* Instructions, hints and explanations: in 中文 mode show English with Chinese underneath. */
   function bi(v, isRich) {
+    if (STUDENT_ID === 'lyra') isRich = true;
     if (v == null) return null;
     if (typeof v === 'string') return isRich ? rich(v) : v;
     if (dual() && v.zh) {
@@ -514,7 +526,7 @@
   /* ---------------- shared pieces ---------------- */
   /* Chinese under every question and option (q.qzh, q.ozh = {"option text": "中文"}). */
   function QT(q) { return h('span', null, rich(String(q.q)), q.qzh && dual() ? h('span', { class: 'zh-sub', lang: 'zh' }, rich(String(q.qzh))) : null); }
-  function OT(q, o) { var z = q.ozh && q.ozh[o]; return h('span', null, rich(String(o)), z && dual() ? h('span', { class: 'zh-sub', lang: 'zh' }, z) : null); }
+  function OT(q, o) { var z = q.ozh && q.ozh[o]; return h('span', null, rich(String(o)), z && dual() ? h('span', { class: 'zh-sub', lang: 'zh' }, STUDENT_ID === 'lyra' ? rich(z) : z) : null); }
   /* Every answer explains itself: why the right answer is right, and (when the child picked another) why that one is wrong.
      q.wrong is {"option text": {en, zh}}. */
   function optLabel(o) { o = String(o == null ? '' : o).replace(/[*_`]/g, ''); return o.length <= 32 ? '\u201c' + o + '\u201d' : null; }
@@ -3261,6 +3273,10 @@
     if (!f) return null;
     return h('div', { class: 'box fun' }, h('b', null, '😄 ' + L('On the funny side: ', '轻松一下：')), bi(f, true));
   }
+  function lessonMathLines(point) {
+    return STUDENT_ID === 'lyra' && point.math && point.math.length ? h('div', { class: 'lesson-math-lines' },
+      point.math.map(function (step) { return h('div', { class: 'lesson-math-line' }, rich(step)); })) : null;
+  }
   ACT.lesson = function (a, ctx, area) {
     var slides = a.slides || [];
     var st = keep('lesson', function () { return { i: 0 }; });
@@ -3296,13 +3312,13 @@
         checkPage,
         vis,
         slideImg(s.img),
-        !s.draw && s.points && s.points.length ? h('ul', { class: 'slide-points' }, s.points.map(function (p) { return h('li', null, bi(p, true)); })) : null,
+        !s.draw && s.points && s.points.length ? h('ul', { class: 'slide-points' + (a.code === 'MF5' ? ' fraction-working' : '') }, s.points.map(function (p) { return h('li', null, bi(p, true), lessonMathLines(p)); })) : null,
         s.remember ? h('div', { class: 'box hint' }, h('b', null, '⭐ ' + L('Remember: ', '记住：')), bi(s.remember, true)) : null,
         slideExample(s.example),
         slideFun(s.fun, s.teach),
         pad,
         s.quick ? quickBox(s.quick, a.code, i + 1) : null,
-        h('div', { class: 'row', style: 'justify-content:space-between;margin-top:18px' },
+        h('div', { class: 'row noprint', style: 'justify-content:space-between;margin-top:18px' },
           h('button', { class: 'btn ghost big', disabled: i === 0, onclick: function () { go(i - 1); } }, T('prev')),
           i < slides.length - 1 ? h('button', { class: 'btn big', onclick: function () { go(i + 1); } }, T('next'))
             : h('a', { class: 'btn big green', href: ctx.back }, '🎉 ' + (ctx.doneText ? tx(ctx.doneText) : L('Done! Now the activities', '完成！现在做练习')))),
@@ -3384,7 +3400,7 @@
         var ret = S.returnTo, pv0 = prevPage();
         if (pv0 && /\/day\//.test(pv0) && (!ret || ret.hash !== pv0)) ret = { hash: pv0, label: L('that day', '那一天') };
         show(ret ? h('a', { class: 'back', href: ret.hash }, '← ' + L('Back to', '回到') + ': ' + ret.label) : backLink(bookFor(ch.code) ? '#/book/' + bookFor(ch.code).id : '#/book'), h('h1', null, (bookFor(ch.code) ? (bookFor(ch.code).icon || '📖') + ' ' + tx(bookFor(ch.code).book) + ' · ' : '📖 ') + ch.code + ' ' + tx(ch.title)),
-          h('div', { class: 'row' }, h('button', { class: 'btn ghost', onclick: function () { shareLink(location.href, 'Main Book ' + ch.code); } }, '🔗 ' + L('Share', '分享'))), area);
+          h('div', { class: 'row noprint' }, h('button', { class: 'btn ghost', onclick: function () { shareLink(location.href, 'Main Book ' + ch.code); } }, '🔗 ' + L('Share', '分享'))), area);
         var mine = bookFor(ch.code), home = mine ? '#/book/' + mine.id : '#/book';
         if (mine) setNav('book-' + mine.id);
         var ready = b.chapters.filter(function (c) { return c.slides && c.slides.length && (!mine || subjParts(mine).indexOf(c.part) >= 0); }), at = ready.indexOf(ch);
@@ -3708,7 +3724,7 @@
   /* Bilingual students: Chinese under each title, and the instructions (worked steps) in both languages. */
   function zhText(v) { return v && typeof v === 'object' && v.zh ? v.zh : ''; }
   function enText(v) { return v == null ? '' : (typeof v === 'string' ? v : (v.en || '')); }
-  function printZh(v) { return bilingual() && zhText(v) ? h('p', { class: 'pzh', lang: 'zh' }, zhText(v)) : null; }
+  function printZh(v) { return bilingual() && zhText(v) ? h('p', { class: 'pzh', lang: 'zh' }, STUDENT_ID === 'lyra' ? rich(zhText(v)) : zhText(v)) : null; }
   function printIntro(v) {
     if (!v || !bilingual()) return null;
     return h('div', { class: 'pbox' }, rich(enText(v)), zhText(v) ? h('div', { class: 'pzh', lang: 'zh' }, rich(zhText(v))) : null);
@@ -3816,7 +3832,7 @@
             h('h3', null, (n + 1) + '. ' + (sl.icon ? sl.icon + ' ' : '') + enText(sl.title)), printZh(sl.title),
             vis,
             slideImg(sl.img),
-            h('ul', null, (sl.points || []).map(function (pt) { return h('li', null, rich(enText(pt)), printZh(pt)); })),
+            h('ul', null, (sl.points || []).map(function (pt) { return h('li', null, rich(enText(pt)), printZh(pt), lessonMathLines(pt)); })),
             sl.example ? h('div', { class: 'pbox' }, h('b', null, '🌟 Example: '), rich(enText(sl.example.explain)), printZh(sl.example.explain),
               (sl.example.more || []).length ? h('div', null, 'More: ' + sl.example.more.map(enText).join(' · ')) : null) : null,
             sl.teach ? h('div', { class: 'pbox' }, h('b', null, '🎓 You be the teacher: '), rich(enText(sl.teach.say)), printZh(sl.teach.say), sl.teach.show ? h('div', null, h('b', null, 'Show them: '), rich(enText(sl.teach.show)), printZh(sl.teach.show)) : null) : sl.fun ? h('div', { class: 'pbox' }, h('b', null, '😄 On the funny side: '), rich(enText(sl.fun)), printZh(sl.fun)) : null,
