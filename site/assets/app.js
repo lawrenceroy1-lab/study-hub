@@ -397,6 +397,8 @@
     });
     if (S.who) NAV.appendChild(h('button', { class: 'who-chip', onclick: function () { S.who = null; try { localStorage.removeItem(WHO_KEY); } catch (e) {} route(); } },
       h('span', { class: 'ni' }, S.who === 'roy' ? '👨‍🏫' : '👤'), E(whoName() + ' · ' + 'log out', whoName() + ' · 退出')));
+    if (S.who && S.who !== 'roy') NAV.appendChild(h('button', { class: 'who-chip', onclick: function () { S.who = null; S.wantTeacher = true; try { localStorage.removeItem(WHO_KEY); } catch (e) {} paintFrame(); route(); } },
+      h('span', { class: 'ni' }, '👨‍🏫'), E('Teacher login', '老师登录')));
   }
   function setNav(id) {
     var map = { '': 'today', w: S.nav, log: 'results', subject: 'subjects', tables: 'practice', bank: 'practice' };
@@ -548,6 +550,7 @@
       h('p', { class: 'muted' }, E('Type your name. Your homework and results are saved under it.', '输入你的名字。你的作业和成绩会保存在这个名字下。')),
       inp, sugg, tbtn));
     paint();
+    if (S.wantTeacher) { S.wantTeacher = false; return askPin(); }
     setTimeout(function () { try { inp.focus(); } catch (e) {} }, 50);
   }
 
@@ -1158,7 +1161,8 @@
     var holder = h('div', null, h('p', { class: 'muted' }, '…'));
     show(h('div', { class: 'page-head' },
         h('h1', null, (S.who === 'roy' ? 'Hi Lawrence' : 'Hi ' + S.student.name) + ' 👋'),
-        h('p', { class: 'muted' }, dayLabel(todayISO()))),
+        h('p', { class: 'muted' }, dayLabel(todayISO()),
+          S.who !== 'roy' ? h('button', { class: 'btn ghost', style: 'margin-left:12px;padding:4px 12px;font-size:.85em', onclick: function () { S.who = null; S.wantTeacher = true; try { localStorage.removeItem(WHO_KEY); } catch (e) {} paintFrame(); route(); } }, '👨‍🏫 ' + L('Teacher login', '老师登录')) : null)),
       S.who === 'roy' ? h('div', { class: 'box hint' }, E('Teacher login (LAWRENCE). Your tries are kept apart from ' + loginName() + "'s. Her scores reach your Google Sheet.",
         '老师登录（LAWRENCE）。你做的题和 ' + loginName() + ' 的分开保存。她的成绩会发到你的 Google 表格。')) : null,
       S.who === 'roy' ? oldTriesCard() : null,
