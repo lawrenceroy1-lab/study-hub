@@ -10,7 +10,11 @@ import json, glob, os, sys, datetime as dt, re
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site', 'data')
 TODAY = dt.date.today().isoformat()
 def D(s): return dt.date.fromisoformat(s)
+# Start date per student: days before it count only as history, and a week that starts before it is skipped for rule 1.
+# test week (Daisy maths/grammar tests 10-11 Dec, Issie midterms 8-10 Dec): left as it was on purpose
+START = {'daisy': '2026-12-15', 'issie': '2026-12-11'}
 def check(st):
+    first = max(TODAY, START.get(st, TODAY))
     stu = json.load(open(os.path.join(ROOT, st, 'student.json')))
     mb = json.load(open(os.path.join(ROOT, st, 'mainbook.json')))
     part = {c['code']: c['part'] for c in mb['chapters']}
@@ -35,7 +39,7 @@ def check(st):
     errs = []
     # rule 2 + 4
     for i, x in enumerate(days):
-        if x['date'] < TODAY or not x['hw']: continue
+        if x['date'] < first or not x['hw']: continue
         for c in x['book']:
             for y in days[:i]:
                 if c in y['book'] and (D(x['date']) - D(y['date'])).days <= 14:
@@ -48,6 +52,7 @@ def check(st):
     if hwd:
         last = max(x['date'] for x in hwd)
         mon = D(TODAY) - dt.timedelta(days=D(TODAY).weekday())
+        while mon.isoformat() < START.get(st, ''): mon += dt.timedelta(days=7)   # skip weeks that start before the start date
         while (mon + dt.timedelta(days=6)).isoformat() <= last:
             wk = [x for x in hwd if mon <= D(x['date']) <= mon + dt.timedelta(days=6)]
             subs = [{sub(c) for c in x['book']} for x in wk]
