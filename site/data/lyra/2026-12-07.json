@@ -2086,6 +2086,735 @@
    "subject": "maths"
   },
   {
+   "id": "maths-b2-practice",
+   "type": "quiz",
+   "part": "MP",
+   "timed": false,
+   "icon": "📏",
+   "title": {
+    "en": "Maths Block 2 · Proportion and scale practice",
+    "zh": "数学第 2 单元 · 比例与比例尺练习"
+   },
+   "subtitle": {
+    "en": "24 questions",
+    "zh": "24 道题"
+   },
+   "intro": {
+    "en": "Use a calculator only to check. Choose an answer and read the explanation.",
+    "zh": "计算器只用来检查。选择答案，然后阅读解析。"
+   },
+   "canNow": {
+    "en": "I can now solve direct proportion problems, use conversion graphs, change currencies and metric units, use scale factors, and read scale drawings and maps.",
+    "zh": "我现在会解正比例问题、用换算图、换算货币和公制单位、用比例因子，还会读比例图和地图。"
+   },
+   "subject": "maths",
+   "questions": [
+    {
+     "q": "4 boxes of tiles weigh 7 kg. How much do 12 boxes of tiles weigh?",
+     "qzh": "4 箱瓷砖重 7 kg。12 箱瓷砖重多少？",
+     "options": [
+      "21 kg",
+      "15 kg",
+      "1.75 kg",
+      "84 kg"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "12 ÷ 4 = 3, so it is 3 times as much: 7 × 3 = 21 kg.",
+      "zh": "12 ÷ 4 = 3，所以是 3 倍：7 × 3 = 21 kg。"
+     },
+     "wrong": {
+      "15 kg": {
+       "en": "You added 8 because 12 − 4 = 8. Proportion means multiply: 12 is 3 times 4.",
+       "zh": "你因为 12 − 4 = 8 而加了 8。正比例要用乘法：12 是 4 的 3 倍。"
+      },
+      "1.75 kg": {
+       "en": "That is the weight of ONE. The question asks for 12.",
+       "zh": "那是 1 个的重量。题目问的是 12 个。"
+      },
+      "84 kg": {
+       "en": "7 kg is for 4, not for 1. Do not multiply 7 by 12.",
+       "zh": "7 kg 是 4 个的重量，不是 1 个的。不要用 7 乘 12。"
+      }
+     }
+    },
+    {
+     "q": "6 cupcakes cost £4.80. How much do 9 cupcakes cost?",
+     "qzh": "6 个纸杯蛋糕要 £4.80。9 个纸杯蛋糕要多少钱？",
+     "options": [
+      "£0.80",
+      "£43.20",
+      "£3.20",
+      "£7.20"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "One: 4.8 ÷ 6 = 0.8, so £0.80. Then 9: 0.8 × 9 = 7.2, so £7.20.",
+      "zh": "1 个：4.8 ÷ 6 = 0.8，即 £0.80。9 个：0.8 × 9 = 7.2，即 £7.20。"
+     },
+     "wrong": {
+      "£0.80": {
+       "en": "That is the cost of ONE cupcake. The question asks for 9.",
+       "zh": "那是 1 个的价钱。题目问的是 9 个。"
+      },
+      "£43.20": {
+       "en": "£4.80 is the cost of 6, not 1. Find ONE first: 4.8 ÷ 6.",
+       "zh": "£4.80 是 6 个的价钱，不是 1 个的。先求 1 个：4.8 ÷ 6。"
+      },
+      "£3.20": {
+       "en": "You divided the wrong way round. Find ONE first: 4.8 ÷ 6 = 0.8.",
+       "zh": "你除反了。先求 1 个：4.8 ÷ 6 = 0.8。"
+      }
+     }
+    },
+    {
+     "q": "Which table shows y in direct proportion to x?",
+     "qzh": "哪个表格中 y 与 x 成正比例？",
+     "options": [
+      "x: 1, 2, 3  y: 4, 6, 8",
+      "x: 1, 2, 3  y: 24, 12, 8",
+      "x: 1, 2, 3  y: 4, 8, 12",
+      "x: 1, 2, 3  y: 1, 4, 9"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "y ÷ x is always 4: 4 ÷ 1 = 4, 8 ÷ 2 = 4, 12 ÷ 3 = 4.",
+      "zh": "y ÷ x 总是 4：4 ÷ 1 = 4，8 ÷ 2 = 4，12 ÷ 3 = 4。"
+     },
+     "wrong": {
+      "x: 1, 2, 3  y: 4, 6, 8": {
+       "en": "y goes up by 2 each time, but y ÷ x changes. Adding the same amount is not direct proportion.",
+       "zh": "y 每次加 2，但 y ÷ x 在变。每次加同样的数不是正比例。"
+      },
+      "x: 1, 2, 3  y: 24, 12, 8": {
+       "en": "y goes DOWN when x goes up. That is not direct proportion.",
+       "zh": "x 变大时 y 变小。这不是正比例。"
+      },
+      "x: 1, 2, 3  y: 1, 4, 9": {
+       "en": "These are square numbers. y ÷ x is 1, then 2, then 3: it changes.",
+       "zh": "这些是平方数。y ÷ x 是 1、2、3：在变。"
+      }
+     }
+    },
+    {
+     "q": "Sophie walks at a steady speed. She walks 2 km in 36 minutes. How long does 5 km take?",
+     "qzh": "Sophie 匀速走路。她 36 分钟走 2 公里。走 5 公里要多久？",
+     "options": [
+      "18 minutes",
+      "90 minutes",
+      "39 minutes",
+      "180 minutes"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "One km: 36 ÷ 2 = 18 minutes. 5 km: 18 × 5 = 90 minutes.",
+      "zh": "1 公里：36 ÷ 2 = 18 分钟。5 公里：18 × 5 = 90 分钟。"
+     },
+     "wrong": {
+      "18 minutes": {
+       "en": "18 minutes is for ONE km. She walks 5 km.",
+       "zh": "18 分钟是 1 公里的时间。她要走 5 公里。"
+      },
+      "39 minutes": {
+       "en": "You added 3. Find one km first, then multiply.",
+       "zh": "你加了 3。先求 1 公里，再乘。"
+      },
+      "180 minutes": {
+       "en": "36 minutes is for 2 km, not 1 km.",
+       "zh": "36 分钟是 2 公里的时间，不是 1 公里的。"
+      }
+     }
+    },
+    {
+     "q": "Two quantities are in direct proportion. What does their graph look like?",
+     "qzh": "两个量成正比例。它们的图像是什么样的？",
+     "options": [
+      "A straight line through (0, 0)",
+      "A curve",
+      "A straight line that starts at 5 on the y-axis",
+      "A flat horizontal line"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Double x and y doubles, and 0 gives 0, so the graph is a straight line through (0, 0).",
+      "zh": "x 翻倍 y 也翻倍，而且 0 对应 0，所以图像是经过 (0, 0) 的直线。"
+     },
+     "wrong": {
+      "A curve": {
+       "en": "Direct proportion always gives a STRAIGHT line.",
+       "zh": "正比例的图像一定是直线。"
+      },
+      "A straight line that starts at 5 on the y-axis": {
+       "en": "If x is 0, y must be 0 too, so the line goes through (0, 0).",
+       "zh": "x 是 0 时，y 也一定是 0，所以直线经过 (0, 0)。"
+      },
+      "A flat horizontal line": {
+       "en": "A flat line means y never changes. In direct proportion y grows with x.",
+       "zh": "水平线表示 y 不变。正比例中 y 随 x 一起变大。"
+      }
+     }
+    },
+    {
+     "q": "Which of these is a direct proportion graph?",
+     "qzh": "下面哪个是正比例的图像？",
+     "options": [
+      "y = 3x + 2",
+      "y = 3",
+      "y = x²",
+      "y = 3x"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "y = 3x is a straight line through (0, 0): when x doubles, y doubles.",
+      "zh": "y = 3x 是经过 (0, 0) 的直线：x 翻倍时，y 也翻倍。"
+     },
+     "wrong": {
+      "y = 3x + 2": {
+       "en": "This line crosses the y-axis at 2, not at (0, 0). When x is 0, y is 2.",
+       "zh": "这条线在 2 处穿过 y 轴，不经过 (0, 0)。x 是 0 时，y 是 2。"
+      },
+      "y = 3": {
+       "en": "This is a flat line. y does not grow with x.",
+       "zh": "这是一条水平线。y 不随 x 变大。"
+      },
+      "y = x²": {
+       "en": "This is a curve, not a straight line.",
+       "zh": "这是一条曲线，不是直线。"
+      }
+     },
+     "img": "lyra/mp1-graph.svg"
+    },
+    {
+     "q": "5 miles = 8 km. How many km is 40 miles?",
+     "qzh": "5 英里 = 8 公里。40 英里是多少公里？",
+     "options": [
+      "43 km",
+      "320 km",
+      "64 km",
+      "25 km"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "40 ÷ 5 = 8, so 8 lots of 8 km: 8 × 8 = 64 km.",
+      "zh": "40 ÷ 5 = 8，所以是 8 个 8 公里：8 × 8 = 64 公里。"
+     },
+     "wrong": {
+      "43 km": {
+       "en": "You added 3. Converting means multiplying.",
+       "zh": "你加了 3。换算要用乘法。"
+      },
+      "320 km": {
+       "en": "8 km is for 5 miles, not 1 mile. First 40 ÷ 5 = 8.",
+       "zh": "8 公里是 5 英里，不是 1 英里。先算 40 ÷ 5 = 8。"
+      },
+      "25 km": {
+       "en": "That changes km into miles. Miles to km: the number gets BIGGER.",
+       "zh": "那是把公里换成英里。英里换公里：数会变大。"
+      }
+     },
+     "img": "lyra/mp2-graph.svg"
+    },
+    {
+     "q": "5 miles = 8 km. How many miles is 48 km?",
+     "qzh": "5 英里 = 8 公里。48 公里是多少英里？",
+     "options": [
+      "76.8 miles",
+      "30 miles",
+      "43 miles",
+      "6 miles"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "48 ÷ 8 = 6, so 6 lots of 5 miles: 5 × 6 = 30 miles.",
+      "zh": "48 ÷ 8 = 6，所以是 6 个 5 英里：5 × 6 = 30 英里。"
+     },
+     "wrong": {
+      "76.8 miles": {
+       "en": "You changed miles to km. Km to miles: the number gets SMALLER.",
+       "zh": "你把英里换成了公里。公里换英里：数会变小。"
+      },
+      "43 miles": {
+       "en": "You took away 5. Converting means dividing and multiplying.",
+       "zh": "你减了 5。换算要用除法和乘法。"
+      },
+      "6 miles": {
+       "en": "6 is how many lots of 8 km there are. Now multiply by 5 miles.",
+       "zh": "6 是有几个 8 公里。还要乘 5 英里。"
+      }
+     }
+    },
+    {
+     "q": "£1 = $1.25. Change £24 into dollars.",
+     "qzh": "£1 = $1.25。把 £24 换成美元。",
+     "options": [
+      "$30",
+      "$19.20",
+      "$25.25",
+      "$24"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "24 × 1.25 = 30, so $30.",
+      "zh": "24 × 1.25 = 30，即 $30。"
+     },
+     "wrong": {
+      "$19.20": {
+       "en": "You divided. Pounds to dollars: multiply by 1.25.",
+       "zh": "你用了除法。英镑换美元：乘 1.25。"
+      },
+      "$25.25": {
+       "en": "You added 1.25. Multiply by the rate.",
+       "zh": "你加了 1.25。要乘汇率。"
+      },
+      "$24": {
+       "en": "The number changes when you change money. Multiply by the rate.",
+       "zh": "换钱时数字会变。要乘汇率。"
+      }
+     }
+    },
+    {
+     "q": "£1 = $1.25. Change $50 into pounds.",
+     "qzh": "£1 = $1.25。把 $50 换成英镑。",
+     "options": [
+      "£62.50",
+      "£48.75",
+      "£50",
+      "£40"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "50 ÷ 1.25 = 40, so £40. Check: 40 × 1.25 = 50.",
+      "zh": "50 ÷ 1.25 = 40，即 £40。检查：40 × 1.25 = 50。"
+     },
+     "wrong": {
+      "£62.50": {
+       "en": "You multiplied. Dollars to pounds: divide by 1.25.",
+       "zh": "你用了乘法。美元换英镑：除以 1.25。"
+      },
+      "£48.75": {
+       "en": "You took away 1.25. Divide by the rate.",
+       "zh": "你减了 1.25。要除以汇率。"
+      },
+      "£50": {
+       "en": "The number changes when you change money. Divide by the rate.",
+       "zh": "换钱时数字会变。要除以汇率。"
+      }
+     }
+    },
+    {
+     "q": "£1 = 44 baht. Tom changes £8. How many baht does he get?",
+     "qzh": "£1 = 44 泰铢。Tom 换 £8。他得到多少泰铢？",
+     "options": [
+      "5.5 baht",
+      "52 baht",
+      "352 baht",
+      "£352"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "8 × 44 = 352 baht.",
+      "zh": "8 × 44 = 352 泰铢。"
+     },
+     "wrong": {
+      "5.5 baht": {
+       "en": "You divided. Pounds to baht: multiply by 44.",
+       "zh": "你用了除法。英镑换泰铢：乘 44。"
+      },
+      "52 baht": {
+       "en": "You added. Multiply by the rate.",
+       "zh": "你用了加法。要乘汇率。"
+      },
+      "£352": {
+       "en": "The answer is in baht, not pounds.",
+       "zh": "答案的单位是泰铢，不是英镑。"
+      }
+     }
+    },
+    {
+     "q": "Shape B is an enlargement of shape A. A side of 5 cm becomes 20 cm. What is the scale factor?",
+     "qzh": "图形 B 是图形 A 的放大。一条 5 cm 的边变成了 20 cm。比例因子是多少？",
+     "options": [
+      "15",
+      "4",
+      "1/4",
+      "100"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Scale factor = new ÷ old = 20 ÷ 5 = 4.",
+      "zh": "比例因子 = 新 ÷ 原 = 20 ÷ 5 = 4。"
+     },
+     "wrong": {
+      "15": {
+       "en": "You took away: 20 − 5. A scale factor multiplies, so divide: 20 ÷ 5.",
+       "zh": "你用了减法：20 − 5。比例因子是乘的数，所以要除：20 ÷ 5。"
+      },
+      "1/4": {
+       "en": "You divided the wrong way. New ÷ old: 20 ÷ 5.",
+       "zh": "你除反了。新 ÷ 原：20 ÷ 5。"
+      },
+      "100": {
+       "en": "Divide the lengths, do not multiply them.",
+       "zh": "要把长度相除，不是相乘。"
+      }
+     }
+    },
+    {
+     "q": "A triangle has sides 3 cm, 8 cm and 10 cm. It is enlarged by scale factor 3. How long is the longest side now?",
+     "qzh": "一个三角形的边长是 3 cm、8 cm 和 10 cm。按比例因子 3 放大。现在最长的边是多长？",
+     "options": [
+      "30 cm",
+      "13 cm",
+      "7 cm",
+      "24 cm"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Longest side: 10 × 3 = 30 cm. Every side is multiplied by 3.",
+      "zh": "最长的边：10 × 3 = 30 cm。每条边都乘 3。"
+     },
+     "wrong": {
+      "13 cm": {
+       "en": "You added 3. Scale factor 3 means multiply by 3.",
+       "zh": "你加了 3。比例因子 3 表示乘 3。"
+      },
+      "7 cm": {
+       "en": "You took away 3. Scale factor 3 means multiply by 3.",
+       "zh": "你减了 3。比例因子 3 表示乘 3。"
+      },
+      "24 cm": {
+       "en": "That is the middle side: 8 × 3. The longest side is 10 cm.",
+       "zh": "那是中间的边：8 × 3。最长的边是 10 cm。"
+      }
+     }
+    },
+    {
+     "q": "Two triangles are similar. A side of 4 cm on the small one matches 10 cm on the big one. Another side on the small one is 6 cm. How long is the matching side on the big one?",
+     "qzh": "两个三角形相似。小三角形上 4 cm 的边对应大三角形上 10 cm 的边。小三角形另一条边是 6 cm。大三角形上对应的边多长？",
+     "options": [
+      "12 cm",
+      "2.4 cm",
+      "60 cm",
+      "15 cm"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Scale factor: 10 ÷ 4 = 2.5. Matching side: 6 × 2.5 = 15 cm.",
+      "zh": "比例因子：10 ÷ 4 = 2.5。对应边：6 × 2.5 = 15 cm。"
+     },
+     "wrong": {
+      "12 cm": {
+       "en": "You added 6. Similar shapes multiply: scale factor 10 ÷ 4 = 2.5.",
+       "zh": "你加了 6。相似图形要乘：比例因子 10 ÷ 4 = 2.5。"
+      },
+      "2.4 cm": {
+       "en": "You divided by 2.5. The big triangle is bigger, so multiply.",
+       "zh": "你除以了 2.5。大三角形更大，所以要乘。"
+      },
+      "60 cm": {
+       "en": "Multiply by the scale factor 2.5, not by 10.",
+       "zh": "要乘比例因子 2.5，不是乘 10。"
+      }
+     }
+    },
+    {
+     "q": "Which pair of rectangles is similar?",
+     "qzh": "哪一对长方形相似？",
+     "options": [
+      "3 cm by 4 cm and 5 cm by 6 cm",
+      "3 cm by 4 cm and 6 cm by 6 cm",
+      "3 cm by 4 cm and 6 cm by 8 cm",
+      "3 cm by 4 cm and 4 cm by 5 cm"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "6 ÷ 3 = 2 and 8 ÷ 4 = 2: the same scale factor for both sides.",
+      "zh": "6 ÷ 3 = 2，8 ÷ 4 = 2：两条边的比例因子相同。"
+     },
+     "wrong": {
+      "3 cm by 4 cm and 5 cm by 6 cm": {
+       "en": "Adding 2 is not multiplying: 5 ÷ 3 and 6 ÷ 4 are different.",
+       "zh": "加 2 不是乘：5 ÷ 3 和 6 ÷ 4 不一样。"
+      },
+      "3 cm by 4 cm and 6 cm by 6 cm": {
+       "en": "6 ÷ 3 = 2 but 6 ÷ 4 is not 2.",
+       "zh": "6 ÷ 3 = 2，但 6 ÷ 4 不是 2。"
+      },
+      "3 cm by 4 cm and 4 cm by 5 cm": {
+       "en": "Both are rectangles, but the sides are not multiplied by the same number.",
+       "zh": "都是长方形，但边不是乘同一个数。"
+      }
+     },
+     "img": "lyra/mp3-check.svg"
+    },
+    {
+     "q": "A shape is enlarged by scale factor 3. What happens to its angles?",
+     "qzh": "一个图形按比例因子 3 放大。它的角会怎样？",
+     "options": [
+      "They are multiplied by 3",
+      "They stay the same",
+      "They get smaller",
+      "They all become 90°"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Similar shapes have the same angles. Only the lengths change.",
+      "zh": "相似图形的角相同。只有长度会变。"
+     },
+     "wrong": {
+      "They are multiplied by 3": {
+       "en": "Only LENGTHS are multiplied. Angles never change in an enlargement.",
+       "zh": "只有长度会乘。放大时角不会变。"
+      },
+      "They get smaller": {
+       "en": "Angles do not change when a shape is enlarged.",
+       "zh": "图形放大时角不会变。"
+      },
+      "They all become 90°": {
+       "en": "The shape keeps the same angles it had before.",
+       "zh": "图形保持原来的角。"
+      }
+     }
+    },
+    {
+     "q": "Change 2.4 m into cm.",
+     "qzh": "把 2.4 m 换成 cm。",
+     "options": [
+      "240 cm",
+      "0.024 cm",
+      "2,400 cm",
+      "24 cm"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "1 m = 100 cm, so 2.4 × 100 = 240 cm.",
+      "zh": "1 m = 100 cm，所以 2.4 × 100 = 240 cm。"
+     },
+     "wrong": {
+      "0.024 cm": {
+       "en": "Wrong way round. 1 m = 100 cm, so × 100.",
+       "zh": "方向反了。1 m = 100 cm，所以要 × 100。"
+      },
+      "2,400 cm": {
+       "en": "Too many zeros. Use × 100.",
+       "zh": "零太多了。要用 × 100。"
+      },
+      "24 cm": {
+       "en": "Too few zeros. Use × 100.",
+       "zh": "零太少了。要用 × 100。"
+      }
+     },
+     "img": "lyra/mp4-units.svg"
+    },
+    {
+     "q": "Change 8,000 m into km.",
+     "qzh": "把 8,000 m 换成 km。",
+     "options": [
+      "8,000,000 km",
+      "80 km",
+      "0.8 km",
+      "8 km"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "1 km = 1,000 m, so 8,000 ÷ 1,000 = 8 km.",
+      "zh": "1 km = 1,000 m，所以 8,000 ÷ 1,000 = 8 km。"
+     },
+     "wrong": {
+      "8,000,000 km": {
+       "en": "Wrong way round. 1 km = 1,000 m, so ÷ 1,000.",
+       "zh": "方向反了。1 km = 1,000 m，所以要 ÷ 1,000。"
+      },
+      "80 km": {
+       "en": "Too many zeros. Use ÷ 1,000.",
+       "zh": "零太多了。要用 ÷ 1,000。"
+      },
+      "0.8 km": {
+       "en": "Too few zeros. Use ÷ 1,000.",
+       "zh": "零太少了。要用 ÷ 1,000。"
+      }
+     },
+     "img": "lyra/mp4-units.svg"
+    },
+    {
+     "q": "A plan uses the scale 1 cm : 2 m. A wall is 6.5 cm long on the plan. How long is the real wall?",
+     "qzh": "一张平面图的比例是 1 cm : 2 m。图上一面墙长 6.5 cm。真实的墙有多长？",
+     "options": [
+      "8.5 m",
+      "3.25 m",
+      "13 m",
+      "13 cm"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "6.5 × 2 = 13 m.",
+      "zh": "6.5 × 2 = 13 m。"
+     },
+     "wrong": {
+      "8.5 m": {
+       "en": "You added. Each cm is 2 m, so multiply.",
+       "zh": "你用了加法。每 1 cm 代表 2 m，所以要乘。"
+      },
+      "3.25 m": {
+       "en": "You divided. Plan to real: multiply by 2.",
+       "zh": "你用了除法。图上到实际：乘 2。"
+      },
+      "13 cm": {
+       "en": "The real wall is measured in metres.",
+       "zh": "真实的墙用米来量。"
+      }
+     },
+     "img": "lyra/mp4-plan.svg"
+    },
+    {
+     "q": "A plan uses the scale 1 cm : 3 m. A pool is 15 m long. How long is it on the plan?",
+     "qzh": "一张平面图的比例是 1 cm : 3 m。一个泳池长 15 m。图上有多长？",
+     "options": [
+      "45 cm",
+      "5 cm",
+      "12 cm",
+      "5 m"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "15 ÷ 3 = 5 cm.",
+      "zh": "15 ÷ 3 = 5 cm。"
+     },
+     "wrong": {
+      "45 cm": {
+       "en": "You multiplied. Real to plan: divide by 3.",
+       "zh": "你用了乘法。实际到图上：除以 3。"
+      },
+      "12 cm": {
+       "en": "You took away. Divide by 3.",
+       "zh": "你用了减法。要除以 3。"
+      },
+      "5 m": {
+       "en": "On the plan the length is in cm.",
+       "zh": "图上的长度用 cm。"
+      }
+     }
+    },
+    {
+     "q": "A map has the scale 1 : 20,000. Two towns are 5 cm apart on the map. How far apart are they in real life?",
+     "qzh": "一张地图的比例尺是 1 : 20,000。地图上两个镇相距 5 cm。实际相距多远？",
+     "options": [
+      "1 km",
+      "10 km",
+      "0.1 km",
+      "100 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "5 × 20,000 = 100,000 cm. 100,000 ÷ 100 = 1,000 m. 1,000 ÷ 1,000 = 1 km.",
+      "zh": "5 × 20,000 = 100,000 cm。100,000 ÷ 100 = 1,000 m。1,000 ÷ 1,000 = 1 km。"
+     },
+     "wrong": {
+      "10 km": {
+       "en": "One zero too many. 100,000 cm = 1 km, so 100,000 cm = 1 km.",
+       "zh": "多了一个零。100,000 cm = 1 km，所以 100,000 cm = 1 km。"
+      },
+      "0.1 km": {
+       "en": "One zero too few. 100,000 cm = 1 km, so 100,000 cm = 1 km.",
+       "zh": "少了一个零。100,000 cm = 1 km，所以 100,000 cm = 1 km。"
+      },
+      "100 m": {
+       "en": "You divided by 1,000 first. cm to m is ÷ 100: 100,000 ÷ 100 = 1,000 m.",
+       "zh": "你先除以了 1,000。cm 换 m 要 ÷ 100：100,000 ÷ 100 = 1,000 m。"
+      }
+     },
+     "img": "lyra/mp4-map.svg"
+    },
+    {
+     "q": "A map has the scale 1 : 25,000. Two villages are 3 km apart. How far apart are they on the map?",
+     "qzh": "一张地图的比例尺是 1 : 25,000。两个村子相距 3 km。地图上相距多远？",
+     "options": [
+      "120 cm",
+      "1.2 cm",
+      "12 km",
+      "12 cm"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "3 km = 300,000 cm. 300,000 ÷ 25,000 = 12 cm.",
+      "zh": "3 km = 300,000 cm。300,000 ÷ 25,000 = 12 cm。"
+     },
+     "wrong": {
+      "120 cm": {
+       "en": "Too many zeros: 3 km is 300,000 cm, not 3,000,000 cm.",
+       "zh": "零太多了：3 km 是 300,000 cm，不是 3,000,000 cm。"
+      },
+      "1.2 cm": {
+       "en": "Too few zeros: 3 km is 300,000 cm.",
+       "zh": "零太少了：3 km 是 300,000 cm。"
+      },
+      "12 km": {
+       "en": "Distances on a map are measured in cm.",
+       "zh": "地图上的距离用 cm 来量。"
+      }
+     }
+    },
+    {
+     "q": "What does the map scale 1 : 50,000 mean?",
+     "qzh": "地图比例尺 1 : 50,000 是什么意思？",
+     "options": [
+      "1 cm on the map is 50,000 km in real life",
+      "1 km on the map is 50,000 cm in real life",
+      "1 cm on the map is 50,000 cm in real life",
+      "The map is 50,000 cm wide"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "1 : 50,000 means every 1 cm on the map is 50,000 cm in real life (any unit works, if it is the same on both sides).",
+      "zh": "1 : 50,000 表示地图上每 1 cm 是实际的 50,000 cm（两边用同一个单位就可以）。"
+     },
+     "wrong": {
+      "1 cm on the map is 50,000 km in real life": {
+       "en": "A ratio has no units, so both numbers are in the SAME unit.",
+       "zh": "比没有单位，所以两个数用同一个单位。"
+      },
+      "1 km on the map is 50,000 cm in real life": {
+       "en": "It is the other way round: the map is the small one.",
+       "zh": "反了：地图上的是小的那个。"
+      },
+      "The map is 50,000 cm wide": {
+       "en": "The scale tells you how lengths change, not how big the map is.",
+       "zh": "比例尺说的是长度怎样变化，不是地图有多大。"
+      }
+     }
+    },
+    {
+     "q": "What does the map scale 1 : 25,000 mean?",
+     "qzh": "地图比例尺 1 : 25,000 是什么意思？",
+     "options": [
+      "1 cm on the map is 25,000 km in real life",
+      "1 cm on the map is 25,000 cm in real life",
+      "1 km on the map is 25,000 cm in real life",
+      "The map is 25,000 cm wide"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 : 25,000 means every 1 cm on the map is 25,000 cm in real life (any unit works, if it is the same on both sides).",
+      "zh": "1 : 25,000 表示地图上每 1 cm 是实际的 25,000 cm（两边用同一个单位就可以）。"
+     },
+     "wrong": {
+      "1 cm on the map is 25,000 km in real life": {
+       "en": "A ratio has no units, so both numbers are in the SAME unit.",
+       "zh": "比没有单位，所以两个数用同一个单位。"
+      },
+      "1 km on the map is 25,000 cm in real life": {
+       "en": "It is the other way round: the map is the small one.",
+       "zh": "反了：地图上的是小的那个。"
+      },
+      "The map is 25,000 cm wide": {
+       "en": "The scale tells you how lengths change, not how big the map is.",
+       "zh": "比例尺说的是长度怎样变化，不是地图有多大。"
+      }
+     }
+    }
+   ]
+  },
+  {
    "id": "hw-20261210-maths",
    "type": "hwquiz",
    "timed": false,
