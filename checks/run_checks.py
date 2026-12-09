@@ -248,6 +248,15 @@ for student_dir in sorted(p for p in DATA.iterdir() if p.is_dir()):
             continue
         if f.name == "library.json":
             continue   # checked further down (files exist, dated, bilingual titles)
+        if f.name == "drawdays.json":   # drawing of the day (9 Dec 2026): dated prompts, EN + ZH, sample pictures exist
+            for day, v in d.items():
+                w0 = f"{f.relative_to(ROOT)} [{day}]"
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day): bad(w0, "key must be a date")
+                for k in ("title", "q"):
+                    if not (v.get(k, {}).get("en") and v.get(k, {}).get("zh")): bad(w0, f"{k} needs en and zh")
+                    else: text_rules(w0, v[k]["en"])
+                if v.get("sample") and not (ROOT / "site" / "assets" / "img" / v["sample"]).exists(): bad(w0, "sample picture missing")
+            continue
         if f.name == "midterm-maths.json":
             w0 = str(f.relative_to(ROOT))
             if st.get("bilingual"): check_zh(w0, d)
