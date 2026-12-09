@@ -505,9 +505,9 @@
     var near = teacher.some(function (x) { return x.indexOf(t) === 0 && t.length >= 3 || editDist(t, x) <= Math.max(1, Math.floor(x.length / 4)); });
     return near ? 'roy' : 'student';
   }
-  /* Teacher PIN (9 Dec 2026, Lawrence): the teacher login needs 7777 (49 also works: "7 times 7").
+  /* Teacher PIN (9 Dec 2026, Lawrence): the teacher login needs 7777.
      Light protection only: it stops a student logging in as the teacher by mistake. */
-  function teacherPinOk(v) { v = String(v || '').replace(/\s/g, ''); return v === '7777' || v === '49'; }
+  function teacherPinOk(v) { v = String(v || '').replace(/\s/g, ''); return v === '7777'; }
   function renderWho() {
     var pickWho = function (w) { S.who = w; lsSet(WHO_KEY, w); paintFrame(); location.hash = '#/'; route(); };
     var askPin = function () {
