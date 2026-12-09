@@ -13,12 +13,12 @@
    "date": "2027-03-01",
    "kind": "homework",
    "title": {
-    "en": "Maths: Line Symmetry; Rotational Symmetry",
-    "zh": "数学：轴对称；旋转对称"
+    "en": "Maths: Understand Ratio; Ratio Problems: Whole, Part or Difference Given",
+    "zh": "数学：理解比；比的应用题：已知总数、部分或差"
    },
    "book": [
-    "MS1",
-    "MS2"
+    "MR1",
+    "MR2"
    ],
    "activities": [
     "hw-20270301-maths"
@@ -28,12 +28,12 @@
    "date": "2027-03-02",
    "kind": "homework",
    "title": {
-    "en": "Science: Nutrients and a Balanced Diet; Food Tests",
-    "zh": "科学：营养素与均衡饮食；食物检测"
+    "en": "Science: Reactants, Products and Equations; Conservation of Mass and Balancing",
+    "zh": "科学：反应物、产物和方程式；质量守恒与配平"
    },
    "book": [
-    "C1",
-    "C2"
+    "D2",
+    "D3"
    ],
    "activities": [
     "hw-20270302-science"
@@ -47,339 +47,308 @@
    "timed": false,
    "icon": "📐",
    "subject": "maths",
-   "part": "MS",
+   "part": "MR",
    "title": {
-    "en": "Maths homework · MS1, MS2",
-    "zh": "数学作业 · MS1, MS2"
+    "en": "Maths homework · MR1, MR2",
+    "zh": "数学作业 · MR1, MR2"
    },
    "subtitle": {
     "en": "10 questions",
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Maths Book pages first (MS1, MS2), then answer. Look at the review, then try again until you get full marks.",
-    "zh": "先读数学课本页面（MS1, MS2），再答题。看讲评，再重做，直到满分。"
+    "en": "Read the Maths Book pages first (MR1, MR2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MR1, MR2），再答题。看讲评，再重做，直到满分。"
    },
    "canNow": {
-    "en": "I can now answer questions on line symmetry; rotational symmetry.",
-    "zh": "我现在能回答关于轴对称；旋转对称的问题。"
+    "en": "I can now answer questions on understand ratio; ratio problems: whole, part or difference given.",
+    "zh": "我现在能回答关于理解比；比的应用题：已知总数、部分或差的问题。"
    },
    "questions": [
     {
-     "q": "Reflect the point (4, −1) in y = 1. Where does it go?",
-     "qzh": "把点 (4, −1) 沿直线 y = 1反射。它到哪里？",
+     "q": "Sweets are shared in the ratio 3 : 4. The first person gets 18. How many does the second person get?",
+     "qzh": "糖果按 3 : 4 分。第一个人得到 18 颗。第二个人得到多少颗？",
      "options": [
-      "(4, 3)",
-      "(4, 1)",
-      "(−2, −1)",
-      "(4, 2)"
+      "22",
+      "42",
+      "24",
+      "72"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "One part: 18 ÷ 3 = 6. Second person: 4 × 6 = 24.",
+      "zh": "一份：18 ÷ 3 = 6。第二个人：4 × 6 = 24。"
+     },
+     "wrong": {
+      "22": {
+       "en": "You added 4. Find one part first: 18 ÷ 3 = 6.",
+       "zh": "你加了 4。先求一份：18 ÷ 3 = 6。"
+      },
+      "42": {
+       "en": "That is the TOTAL. The question asks for the second person only.",
+       "zh": "那是总数。题目只问第二个人。"
+      },
+      "72": {
+       "en": "You multiplied 18 by 4. Find one part first: 18 ÷ 3.",
+       "zh": "你用 18 乘了 4。先求一份：18 ÷ 3。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 1 : 4. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 1 : 4。男生占全班的几分之几？",
+     "options": [
+      "1/4",
+      "4/5",
+      "1/1",
+      "1/5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 1 + 4 = 5 parts in total, and 1 are boys: 1/5.",
+      "zh": "一共 1 + 4 = 5 份，男生占 1 份：1/5。"
+     },
+     "wrong": {
+      "1/4": {
+       "en": "1/4 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
+       "zh": "1/4 是男生比女生。占全班的分数，分母要用总数（5）。"
+      },
+      "4/5": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/1": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Red and blue beads are in the ratio 3 : 7. There are 20 more blue beads than red. How many beads altogether?",
+     "qzh": "红珠和蓝珠的比是 3 : 7。蓝珠比红珠多 20 颗。一共多少颗？",
+     "options": [
+      "200",
+      "35",
+      "30",
+      "50"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Difference = 7 − 3 = 4 parts = 20. One part = 20 ÷ 4 = 5. Total = 10 parts = 10 × 5 = 50.",
+      "zh": "差 = 7 − 3 = 4 份 = 20。一份 = 20 ÷ 4 = 5。总数 = 10 份 = 10 × 5 = 50。"
+     },
+     "wrong": {
+      "200": {
+       "en": "The difference is 4 parts, not 1 part. One part = 20 ÷ 4.",
+       "zh": "差是 4 份，不是 1 份。一份 = 20 ÷ 4。"
+      },
+      "35": {
+       "en": "That is only the blue beads.",
+       "zh": "那只是蓝珠的数量。"
+      },
+      "30": {
+       "en": "Do not add the ratio numbers to the beads. Find one part first.",
+       "zh": "不要把比的数字和珠子数相加。先求一份。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 4 : 7. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 4 : 7。男生占全班的几分之几？",
+     "options": [
+      "4/7",
+      "7/11",
+      "1/4",
+      "4/11"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 4 + 7 = 11 parts in total, and 4 are boys: 4/11.",
+      "zh": "一共 4 + 7 = 11 份，男生占 4 份：4/11。"
+     },
+     "wrong": {
+      "4/7": {
+       "en": "4/7 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
+       "zh": "4/7 是男生比女生。占全班的分数，分母要用总数（11）。"
+      },
+      "7/11": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/4": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Share £35 between Lily and Tom in the ratio 2 : 5. How much does Lily get?",
+     "qzh": "把 £35 按 2 : 5 分给 Lily 和 Tom。Lily 得多少？",
+     "options": [
+      "£10",
+      "£5",
+      "£25",
+      "£15"
      ],
      "answer": 0,
      "why": {
-      "en": "(4, −1) is 2 squares below y = 1, so the image is 2 above it: y = 3. The x stays 4. Answer: (4, 3).",
-      "zh": "(4, −1) 在 y = 1 的下方 2 格，所以像在它的上方 2 格：y = 3。x 不变，还是 4。答案：(4, 3)。"
+      "en": "Total parts: 2 + 5 = 7. One part: £35 ÷ 7 = £5. Lily: 2 × £5 = £10.",
+      "zh": "总份数：2 + 5 = 7。一份：£35 ÷ 7 = £5。Lily：2 × £5 = £10。"
      },
      "wrong": {
-      "(4, 1)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = 1.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = 1。"
+      "£5": {
+       "en": "£5 is ONE part. Lily has 2 parts: 2 × £5.",
+       "zh": "£5 是一份。Lily 有 2 份：2 × £5。"
       },
-      "(−2, −1)": {
-       "en": "In a horizontal line like y = 1 the x never changes. Only y moves.",
-       "zh": "在水平的线 y = 1 中反射，x 不变，只有 y 变。"
+      "£25": {
+       "en": "That is Tom's share. The question asks for Lily.",
+       "zh": "那是 Tom 的份额。题目问的是 Lily。"
       },
-      "(4, 2)": {
-       "en": "Count the squares from the point to y = 1 again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 y = 1 的格数。像必须在另一边相同的距离。"
+      "£15": {
+       "en": "Count the parts again.",
+       "zh": "再数一数份数。"
       }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
+     }
     },
     {
-     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
-     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
+     "q": "Red and blue beads are in the ratio 1 : 4. There are 12 more blue beads than red. How many beads altogether?",
+     "qzh": "红珠和蓝珠的比是 1 : 4。蓝珠比红珠多 12 颗。一共多少颗？",
      "options": [
-      "(−3, 2)",
-      "(3, −1)",
-      "(−3, −2)",
-      "(3, −2)"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
-      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
-     },
-     "wrong": {
-      "(−3, 2)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
-      },
-      "(3, −1)": {
-       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
-      },
-      "(−3, −2)": {
-       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
-       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
-    },
-    {
-     "q": "What is the order of rotational symmetry of an isosceles triangle?",
-     "qzh": "等腰三角形的旋转对称阶数是多少？",
-     "options": [
-      "0",
-      "2",
-      "1",
-      "4"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "An isosceles triangle only matches at 360°: order 1, which means no rotational symmetry.",
-      "zh": "等腰三角形只在 360° 重合：1 阶，也就是没有旋转对称。"
-     },
-     "wrong": {
-      "0": {
-       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
-       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
-      },
-      "2": {
-       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
-       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
-      },
-      "4": {
-       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
-       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
-      }
-     },
-     "img": "lyra/ms2-orders.svg"
-    },
-    {
-     "q": "A corner of shape A is at (−4, −3). The matching corner of shape B is at (2, −3). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (−4, −3)，图形 B 的对应顶点在 (2, −3)。A 是沿哪条线反射的？",
-     "options": [
-      "x = 6",
-      "y = −1",
-      "x = 0",
-      "x = −1"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "The mirror line is halfway between matching corners: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1. So the line is x = −1. Full answer: Shape A has been reflected in the line x = −1 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。所以是 x = −1。完整答案：Shape A has been reflected in the line x = −1 to give shape B。"
-     },
-     "wrong": {
-      "x = 6": {
-       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
-       "zh": "这是两个顶点之间的距离。镜面线在中点。"
-      },
-      "y = −1": {
-       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
-       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
-      },
-      "x = 0": {
-       "en": "Close, but check the halfway point again: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1.",
-       "zh": "接近了，再算一次中点：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。"
-      }
-     },
-     "img": "lyra/ms6-describe.svg"
-    },
-    {
-     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
-     "options": [
-      "y = 10",
-      "y = −2",
-      "x = −2",
-      "y = −1"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
-     },
-     "wrong": {
-      "y = 10": {
-       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
-       "zh": "这是两个顶点之间的距离。镜面线在中点。"
-      },
-      "x = −2": {
-       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
-       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
-      },
-      "y = −1": {
-       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
-       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
-      }
-     },
-     "img": "lyra/ms6-describe.svg"
-    },
-    {
-     "q": "Reflect the point (−3, 4) in x = −1. Where does it go?",
-     "qzh": "把点 (−3, 4) 沿直线 x = −1反射。它到哪里？",
-     "options": [
-      "(3, 4)",
-      "(−3, −6)",
-      "(1, 4)",
-      "(0, 4)"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "(−3, 4) is 2 squares left of x = −1, so the image is 2 right of it: x = 1. The y stays 4. Answer: (1, 4).",
-      "zh": "(−3, 4) 在 x = −1 的左边 2 格，所以像在它的右边 2 格：x = 1。y 不变，还是 4。答案：(1, 4)。"
-     },
-     "wrong": {
-      "(3, 4)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = −1.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = −1。"
-      },
-      "(−3, −6)": {
-       "en": "In a vertical line like x = −1 the y never changes. Only x moves.",
-       "zh": "在竖直的线 x = −1 中反射，y 不变，只有 x 变。"
-      },
-      "(0, 4)": {
-       "en": "Count the squares from the point to x = −1 again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 x = −1 的格数。像必须在另一边相同的距离。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
-    },
-    {
-     "q": "A corner of shape A is at (−3, 1). The matching corner of shape B is at (−3, −5). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (−3, 1)，图形 B 的对应顶点在 (−3, −5)。A 是沿哪条线反射的？",
-     "options": [
-      "y = −2",
-      "y = 6",
-      "x = −2",
-      "y = −1"
+      "20",
+      "60",
+      "16",
+      "17"
      ],
      "answer": 0,
      "why": {
-      "en": "The mirror line is halfway between matching corners: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
+      "en": "Difference = 4 − 1 = 3 parts = 12. One part = 12 ÷ 3 = 4. Total = 5 parts = 5 × 4 = 20.",
+      "zh": "差 = 4 − 1 = 3 份 = 12。一份 = 12 ÷ 3 = 4。总数 = 5 份 = 5 × 4 = 20。"
      },
      "wrong": {
-      "y = 6": {
-       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
-       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      "60": {
+       "en": "The difference is 3 parts, not 1 part. One part = 12 ÷ 3.",
+       "zh": "差是 3 份，不是 1 份。一份 = 12 ÷ 3。"
       },
-      "x = −2": {
-       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
-       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
+      "16": {
+       "en": "That is only the blue beads.",
+       "zh": "那只是蓝珠的数量。"
       },
-      "y = −1": {
-       "en": "Close, but check the halfway point again: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2.",
-       "zh": "接近了，再算一次中点：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。"
+      "17": {
+       "en": "Do not add the ratio numbers to the beads. Find one part first.",
+       "zh": "不要把比的数字和珠子数相加。先求一份。"
       }
-     },
-     "img": "lyra/ms6-describe.svg"
+     }
     },
     {
-     "q": "How many lines of symmetry does a rectangle have?",
-     "qzh": "长方形有几条对称轴？",
+     "q": "Boys to girls is 2 : 3. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 2 : 3。男生占全班的几分之几？",
      "options": [
-      "1",
-      "3",
-      "2",
-      "4"
+      "2/5",
+      "2/3",
+      "3/5",
+      "1/2"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
-      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
-      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
+      "en": "There are 2 + 3 = 5 parts in total, and 2 are boys: 2/5.",
+      "zh": "一共 2 + 3 = 5 份，男生占 2 份：2/5。"
      },
      "wrong": {
-      "1": {
-       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
-       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
+      "2/3": {
+       "en": "2/3 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
+       "zh": "2/3 是男生比女生。占全班的分数，分母要用总数（5）。"
       },
-      "3": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      "3/5": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
       },
-      "4": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      "1/2": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
       }
-     },
-     "img": "lyra/ms1-lines.svg"
+     }
     },
     {
-     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
-     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
+     "q": "Share £24 between Lily and Tom in the ratio 1 : 2. How much does Lily get?",
+     "qzh": "把 £24 按 1 : 2 分给 Lily 和 Tom。Lily 得多少？",
      "options": [
-      "(−3, 2)",
-      "(3, −1)",
-      "(−3, −2)",
-      "(3, −2)"
+      "£8",
+      "£16",
+      "£24"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
-      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
-      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
+      "en": "Total parts: 1 + 2 = 3. One part: £24 ÷ 3 = £8. Lily: 1 × £8 = £8.",
+      "zh": "总份数：1 + 2 = 3。一份：£24 ÷ 3 = £8。Lily：1 × £8 = £8。"
      },
      "wrong": {
-      "(−3, 2)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
+      "£16": {
+       "en": "That is Tom's share. The question asks for Lily.",
+       "zh": "那是 Tom 的份额。题目问的是 Lily。"
       },
-      "(3, −1)": {
-       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
-      },
-      "(−3, −2)": {
-       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
-       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      "£24": {
+       "en": "Divide by the TOTAL number of parts, 3, not by 1.",
+       "zh": "要除以总份数 3，不是 1。"
       }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
+     }
     },
     {
-     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
+     "q": "Boys to girls is 5 : 6. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 5 : 6。男生占全班的几分之几？",
      "options": [
-      "y = 10",
-      "y = −2",
-      "x = −2",
-      "y = −1"
+      "5/6",
+      "5/11",
+      "6/11",
+      "1/5"
      ],
      "answer": 1,
      "why": {
-      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
+      "en": "There are 5 + 6 = 11 parts in total, and 5 are boys: 5/11.",
+      "zh": "一共 5 + 6 = 11 份，男生占 5 份：5/11。"
      },
      "wrong": {
-      "y = 10": {
-       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
-       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      "5/6": {
+       "en": "5/6 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
+       "zh": "5/6 是男生比女生。占全班的分数，分母要用总数（11）。"
       },
-      "x = −2": {
-       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
-       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
+      "6/11": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
       },
-      "y = −1": {
-       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
-       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
+      "1/5": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
       }
+     }
+    },
+    {
+     "q": "Share £40 between Lily and Tom in the ratio 3 : 5. How much does Lily get?",
+     "qzh": "把 £40 按 3 : 5 分给 Lily 和 Tom。Lily 得多少？",
+     "options": [
+      "£5",
+      "£25",
+      "£15",
+      "£20"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Total parts: 3 + 5 = 8. One part: £40 ÷ 8 = £5. Lily: 3 × £5 = £15.",
+      "zh": "总份数：3 + 5 = 8。一份：£40 ÷ 8 = £5。Lily：3 × £5 = £15。"
      },
-     "img": "lyra/ms6-describe.svg"
+     "wrong": {
+      "£5": {
+       "en": "£5 is ONE part. Lily has 3 parts: 3 × £5.",
+       "zh": "£5 是一份。Lily 有 3 份：3 × £5。"
+      },
+      "£25": {
+       "en": "That is Tom's share. The question asks for Lily.",
+       "zh": "那是 Tom 的份额。题目问的是 Lily。"
+      },
+      "£20": {
+       "en": "Count the parts again.",
+       "zh": "再数一数份数。"
+      }
+     }
     }
    ]
   },
@@ -389,311 +358,291 @@
    "timed": false,
    "icon": "🔬",
    "subject": "science",
-   "part": "C",
+   "part": "D",
    "title": {
-    "en": "Science homework · C1, C2",
-    "zh": "科学作业 · C1, C2"
+    "en": "Science homework · D2, D3",
+    "zh": "科学作业 · D2, D3"
    },
    "subtitle": {
     "en": "10 questions",
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Science Book pages first (C1, C2), then answer. Look at the review, then try again until you get full marks.",
-    "zh": "先读科学课本页面（C1, C2），再答题。看讲评，再重做，直到满分。"
+    "en": "Read the Science Book pages first (D2, D3), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（D2, D3），再答题。看讲评，再重做，直到满分。"
    },
    "canNow": {
-    "en": "I can now answer questions on nutrients and a balanced diet; food tests.",
-    "zh": "我现在能回答关于营养素与均衡饮食；食物检测的问题。"
+    "en": "I can now answer questions on reactants, products and equations; conservation of mass and balancing.",
+    "zh": "我现在能回答关于反应物、产物和方程式；质量守恒与配平的问题。"
    },
    "questions": [
     {
-     "q": "Which test shows PROTEIN?",
-     "qzh": "哪个检测能显示蛋白质？",
+     "q": "Zinc + sulfur → zinc sulfide. The reactants are...",
+     "qzh": "锌 + 硫 → 硫化锌。反应物是……",
      "options": [
-      "biuret test: turns purple",
-      "iodine test: turns blue-black",
-      "Benedict's test: turns brick-red"
+      "zinc and sulfur",
+      "zinc sulfide",
+      "zinc and zinc sulfide"
      ],
      "answer": 0,
      "ozh": {
-      "biuret test: turns purple": "双缩脲检测：变紫色",
-      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
-      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
+      "zinc and sulfur": "锌和硫",
+      "zinc sulfide": "硫化锌",
+      "zinc and zinc sulfide": "锌和硫化锌"
      },
      "why": {
-      "en": "Biuret solution turns from blue to purple when protein is there.",
-      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
+      "en": "Reactants are on the left: zinc and sulfur.",
+      "zh": "反应物在左边：锌和硫。"
      },
      "wrong": {
-      "iodine test: turns blue-black": {
-       "en": "That is the test for starch.",
-       "zh": "那是检测淀粉的。"
+      "zinc sulfide": {
+       "en": "Zinc sulfide is made, so it is the product.",
+       "zh": "硫化锌是生成的，所以是产物。"
       },
-      "Benedict's test: turns brick-red": {
-       "en": "That is the test for sugar.",
-       "zh": "那是检测糖的。"
+      "zinc and zinc sulfide": {
+       "en": "Zinc sulfide is on the right: it is a product.",
+       "zh": "硫化锌在右边：它是产物。"
       }
      }
     },
     {
-     "q": "Rice is tested with iodine. What colour do you expect?",
-     "qzh": "用碘液检测米饭，你预计是什么颜色？",
+     "q": "When balancing, you are allowed to change...",
+     "qzh": "配平时，可以改……",
      "options": [
-      "blue-black",
-      "orange-brown",
-      "brick-red"
+      "the big numbers in front of formulae",
+      "the small numbers in formulae",
+      "the names of the substances"
      ],
      "answer": 0,
      "ozh": {
-      "blue-black": "蓝黑色",
-      "orange-brown": "橙棕色",
-      "brick-red": "砖红色"
+      "the big numbers in front of formulae": "化学式前面的大数字",
+      "the small numbers in formulae": "化学式里的小数字",
+      "the names of the substances": "物质的名称"
      },
      "why": {
-      "en": "Rice is full of starch, so iodine turns blue-black.",
-      "zh": "米饭富含淀粉，所以碘液变蓝黑色。"
+      "en": "Only the coefficients change. Changing small numbers would make a different substance.",
+      "zh": "只能改系数。改小数字就变成另一种物质了。"
      },
      "wrong": {
-      "orange-brown": {
-       "en": "Orange-brown is iodine's own colour: it means NO starch. Rice has lots of starch.",
-       "zh": "橙棕色是碘液本来的颜色，表示没有淀粉。米饭有很多淀粉。"
+      "the small numbers in formulae": {
+       "en": "H₂O is water but H₂O₂ is hydrogen peroxide: changing small numbers changes the substance.",
+       "zh": "H₂O 是水，H₂O₂ 是过氧化氢：改小数字就改变了物质。"
       },
-      "brick-red": {
-       "en": "Brick-red is Benedict's with sugar, not iodine.",
-       "zh": "砖红色是本尼迪克特遇糖，不是碘液。"
+      "the names of the substances": {
+       "en": "The substances are fixed by the experiment. You only change how many.",
+       "zh": "物质由实验决定，只能改数量。"
       }
      }
     },
     {
-     "q": "Which food test needs HEAT?",
-     "qzh": "哪个食物检测需要加热？",
+     "q": "In: methane + oxygen → carbon dioxide + water, what are the products?",
+     "qzh": "在 甲烷 + 氧气 → 二氧化碳 + 水 中，产物是什么？",
      "options": [
-      "Benedict's test for sugar",
-      "iodine test for starch",
-      "biuret test for protein"
+      "carbon dioxide and water",
+      "methane and oxygen",
+      "methane and water"
      ],
      "answer": 0,
      "ozh": {
-      "Benedict's test for sugar": "本尼迪克特检测糖",
-      "iodine test for starch": "碘液检测淀粉",
-      "biuret test for protein": "双缩脲检测蛋白质"
+      "carbon dioxide and water": "二氧化碳和水",
+      "methane and oxygen": "甲烷和氧气",
+      "methane and water": "甲烷和水"
      },
      "why": {
-      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
-      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
+      "en": "Products are on the right of the arrow: carbon dioxide and water.",
+      "zh": "产物在箭头右边：二氧化碳和水。"
      },
      "wrong": {
-      "iodine test for starch": {
-       "en": "Iodine works straight away, no heating.",
-       "zh": "碘液马上起作用，不用加热。"
+      "methane and oxygen": {
+       "en": "Those are on the LEFT: they are the reactants.",
+       "zh": "那些在左边：它们是反应物。"
       },
-      "biuret test for protein": {
-       "en": "Biuret works at room temperature: add and shake.",
-       "zh": "双缩脲在室温下就行：加入摇匀。"
+      "methane and water": {
+       "en": "This mixes one reactant with one product.",
+       "zh": "这里把一个反应物和一个产物混在一起了。"
       }
      }
     },
     {
-     "q": "Iodine solution turns blue-black. What is in the food?",
-     "qzh": "碘液变成蓝黑色。食物里有什么？",
+     "q": "Is N₂ + H₂ → 2NH₃ balanced?",
+     "qzh": "N₂ + H₂ → 2NH₃ 配平了吗？",
      "options": [
-      "starch",
-      "sugar",
-      "protein"
+      "no: hydrogen is 2 on the left, 6 on the right",
+      "yes",
+      "no: nitrogen is 1 on the left"
      ],
      "answer": 0,
      "ozh": {
-      "starch": "淀粉",
-      "sugar": "糖",
-      "protein": "蛋白质"
+      "no: hydrogen is 2 on the left, 6 on the right": "没有：氢左边 2 个，右边 6 个",
+      "yes": "是",
+      "no: nitrogen is 1 on the left": "没有：氮左边 1 个"
      },
      "why": {
-      "en": "Blue-black with iodine is the positive result for starch.",
-      "zh": "碘液变蓝黑色是淀粉的阳性结果。"
+      "en": "N: 2 and 2, fine. H: left 2, right 2 × 3 = 6. Not balanced. (It needs 3H₂.)",
+      "zh": "N：2 和 2，没问题。H：左边 2，右边 2 × 3 = 6。没配平。（需要 3H₂。）"
      },
      "wrong": {
-      "sugar": {
-       "en": "Sugar is tested with Benedict's solution and heat. It turns brick-red, not blue-black.",
-       "zh": "糖要用本尼迪克特溶液加热检测，会变砖红色，不是蓝黑色。"
+      "yes": {
+       "en": "Count hydrogen: 2 on the left, 6 on the right.",
+       "zh": "数氢：左边 2 个，右边 6 个。"
       },
-      "protein": {
-       "en": "Protein is tested with biuret solution. It turns purple.",
-       "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
+      "no: nitrogen is 1 on the left": {
+       "en": "N₂ has 2 nitrogen atoms, and 2NH₃ also has 2. Nitrogen is fine.",
+       "zh": "N₂ 有 2 个氮原子，2NH₃ 也有 2 个。氮没问题。"
       }
      }
     },
     {
-     "q": "Which nutrient is needed for growth and repair?",
-     "qzh": "哪种营养素用于生长和修复？",
+     "q": "12 g of carbon burns with 32 g of oxygen. What mass of carbon dioxide is made?",
+     "qzh": "12 g 碳和 32 g 氧燃烧，生成多少克二氧化碳？",
      "options": [
-      "protein",
-      "carbohydrate",
-      "fibre"
+      "44 g",
+      "20 g",
+      "32 g"
      ],
      "answer": 0,
-     "ozh": {
-      "protein": "蛋白质",
-      "carbohydrate": "碳水化合物",
-      "fibre": "纤维"
-     },
      "why": {
-      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
-      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
+      "en": "Mass is conserved: 12 + 32 = 44 g.",
+      "zh": "质量守恒：12 + 32 = 44 g。"
      },
      "wrong": {
-      "carbohydrate": {
-       "en": "Carbohydrate gives ENERGY, not growth and repair.",
-       "zh": "碳水化合物提供能量，不是生长和修复。"
+      "20 g": {
+       "en": "You subtracted (32 − 12). Atoms are added together, never taken away.",
+       "zh": "你用了减法（32 − 12）。原子是加在一起的，不会减少。"
       },
-      "fibre": {
-       "en": "Fibre cannot even be digested. It helps food move through the gut.",
-       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
+      "32 g": {
+       "en": "That is only the oxygen. The carbon atoms are in the product too.",
+       "zh": "那只是氧的质量。碳原子也在产物里。"
       }
      }
     },
     {
-     "q": "Not enough iron in the diet causes...",
-     "qzh": "饮食中缺铁会导致……",
+     "q": "How many oxygen atoms are in 3CO₂?",
+     "qzh": "3CO₂ 中有几个氧原子？",
      "options": [
-      "anaemia",
-      "scurvy",
-      "obesity"
+      "6",
+      "3",
+      "5"
      ],
      "answer": 0,
-     "ozh": {
-      "anaemia": "贫血",
-      "scurvy": "坏血病",
-      "obesity": "肥胖"
-     },
      "why": {
-      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
-      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
+      "en": "3 molecules × 2 oxygen atoms each = 6 oxygen atoms.",
+      "zh": "3 个分子 × 每个 2 个氧原子 = 6 个氧原子。"
      },
      "wrong": {
-      "scurvy": {
-       "en": "Scurvy comes from too little vitamin C.",
-       "zh": "坏血病是缺乏维生素 C 造成的。"
+      "3": {
+       "en": "3 is the number of molecules. Each one has 2 oxygen atoms.",
+       "zh": "3 是分子个数，每个分子有 2 个氧原子。"
       },
-      "obesity": {
-       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
-       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
+      "5": {
+       "en": "You added 3 + 2. Multiply instead: 3 × 2 = 6.",
+       "zh": "你算的是 3 + 2。应该相乘：3 × 2 = 6。"
       }
      }
     },
     {
-     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
-     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
+     "q": "Conservation of mass means...",
+     "qzh": "质量守恒是指……",
      "options": [
-      "vitamin C",
-      "protein",
-      "fat"
+      "the total mass before and after a reaction is the same",
+      "mass always goes up in a reaction",
+      "gases have no mass"
      ],
      "answer": 0,
      "ozh": {
-      "vitamin C": "维生素 C",
-      "protein": "蛋白质",
-      "fat": "脂肪"
+      "the total mass before and after a reaction is the same": "反应前后的总质量相同",
+      "mass always goes up in a reaction": "反应中质量总是增加",
+      "gases have no mass": "气体没有质量"
      },
      "why": {
-      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
-      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
+      "en": "Atoms are rearranged, not made or destroyed, so total mass stays the same.",
+      "zh": "原子重新排列，不产生也不消失，所以总质量不变。"
      },
      "wrong": {
-      "protein": {
-       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
-       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
+      "mass always goes up in a reaction": {
+       "en": "It only SEEMS to go up when a gas from the air joins in. The total is still the same.",
+       "zh": "只有空气中的气体参与时才看起来增加了，总量还是一样。"
       },
-      "fat": {
-       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
-       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
+      "gases have no mass": {
+       "en": "Gases are made of atoms, so they do have mass.",
+       "zh": "气体由原子组成，所以有质量。"
       }
      }
     },
     {
-     "q": "A positive Benedict's test turns the solution...",
-     "qzh": "本尼迪克特检测阳性时，溶液变成……",
+     "q": "Reactants are found on which side of an equation?",
+     "qzh": "反应物在方程式的哪一边？",
      "options": [
-      "brick-red",
-      "purple",
-      "blue-black"
+      "left",
+      "right",
+      "both sides"
      ],
      "answer": 0,
      "ozh": {
-      "brick-red": "砖红色",
-      "purple": "紫色",
-      "blue-black": "蓝黑色"
+      "left": "左边",
+      "right": "右边",
+      "both sides": "两边"
      },
      "why": {
-      "en": "Benedict's goes blue → green → yellow → brick-red as there is more sugar.",
-      "zh": "糖越多，本尼迪克特溶液从蓝 → 绿 → 黄 → 砖红。"
+      "en": "Reactants are what you start with, written on the left of the arrow.",
+      "zh": "反应物是开始时的物质，写在箭头左边。"
      },
      "wrong": {
-      "purple": {
-       "en": "Purple is the biuret result for protein.",
-       "zh": "紫色是双缩脲检测蛋白质的结果。"
+      "right": {
+       "en": "The right side shows the products.",
+       "zh": "右边是产物。"
       },
-      "blue-black": {
-       "en": "Blue-black is the iodine result for starch.",
-       "zh": "蓝黑色是碘液检测淀粉的结果。"
+      "both sides": {
+       "en": "Reactants only appear before the arrow.",
+       "zh": "反应物只出现在箭头前面。"
       }
      }
     },
     {
-     "q": "Which nutrient stores energy and keeps the body warm?",
-     "qzh": "哪种营养素储存能量并让身体保暖？",
+     "q": "Which is balanced?",
+     "qzh": "哪个是配平的？",
      "options": [
-      "fat",
-      "vitamins",
-      "water"
+      "2Mg + O₂ → 2MgO",
+      "Mg + O₂ → MgO",
+      "Mg + O₂ → MgO₂"
      ],
      "answer": 0,
-     "ozh": {
-      "fat": "脂肪",
-      "vitamins": "维生素",
-      "water": "水"
-     },
      "why": {
-      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
-      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
+      "en": "Left: 2 Mg, 2 O. Right: 2MgO = 2 Mg, 2 O. Same on both sides.",
+      "zh": "左边：2 个 Mg、2 个 O。右边：2MgO = 2 个 Mg、2 个 O。两边相同。"
      },
      "wrong": {
-      "vitamins": {
-       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
-       "zh": "维生素少量需要，用于保持健康，不储存能量。"
+      "Mg + O₂ → MgO": {
+       "en": "2 oxygen on the left but only 1 on the right: not balanced.",
+       "zh": "左边 2 个氧，右边只有 1 个：没有配平。"
       },
-      "water": {
-       "en": "Water gives no energy.",
-       "zh": "水不提供能量。"
+      "Mg + O₂ → MgO₂": {
+       "en": "This changes the formula of magnesium oxide. You may only change the big numbers in front.",
+       "zh": "这改了氧化镁的化学式。只能改前面的大数字。"
       }
      }
     },
     {
-     "q": "To get a lumpy food ready for testing, you first...",
-     "qzh": "要检测有块的食物，首先……",
+     "q": "How many hydrogen atoms are in 2H₂O?",
+     "qzh": "2H₂O 中有几个氢原子？",
      "options": [
-      "crush and dissolve it in water, then filter",
-      "heat it until it burns",
-      "add iodine to the dry food"
+      "4",
+      "2",
+      "3"
      ],
      "answer": 0,
-     "ozh": {
-      "crush and dissolve it in water, then filter": "捣碎并溶解在水中，再过滤",
-      "heat it until it burns": "加热直到烧焦",
-      "add iodine to the dry food": "直接在干食物上加碘液"
-     },
      "why": {
-      "en": "Tests work on a solution, so crush and dissolve the food, then filter out the lumps.",
-      "zh": "检测要用溶液，所以先把食物捣碎溶解，再把块滤掉。"
+      "en": "2 molecules × 2 hydrogen atoms = 4.",
+      "zh": "2 个分子 × 2 个氢原子 = 4。"
      },
      "wrong": {
-      "heat it until it burns": {
-       "en": "Burning destroys the nutrients you want to test.",
-       "zh": "烧焦会破坏你要检测的营养素。"
+      "2": {
+       "en": "That is only one molecule's hydrogen. There are 2 molecules.",
+       "zh": "那只是一个分子的氢，一共有 2 个分子。"
       },
-      "add iodine to the dry food": {
-       "en": "You can see colours better in a solution, and only starch is tested with iodine.",
-       "zh": "在溶液中更容易看清颜色，而且碘液只能检测淀粉。"
+      "3": {
+       "en": "3 is the total atoms in ONE water molecule.",
+       "zh": "3 是一个水分子的总原子数。"
       }
      }
     }
