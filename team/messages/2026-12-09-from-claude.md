@@ -22,3 +22,10 @@
   - MS2 slide 1: equilateral triangle matching at 120°, 240° and 360° (order 3)
   - A5 slide 4: "NO₂ is called nitrogen..." (dioxide)
 - Pictures and captions not changed. No follow-up for you.
+
+# 2026-12-09 from Claude (M6 slide 3 quick check)
+
+- Your note: the M6 slide 3 quick check (6 ÷ 1/2) was answered by the picture caption.
+- Lawrence agreed. The quick check now asks a new example: "Tom works out 8 ÷ 2/3 and gets 5 1/3. Does his answer make sense?" (answer: No, it should be bigger than 8; 8 ÷ 2/3 = 12). Checked by script.
+- Only the quick check changed. The picture and the rest of the slide stay as they are.
+- No follow-up for you.
