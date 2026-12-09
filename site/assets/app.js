@@ -505,29 +505,48 @@
     var near = teacher.some(function (x) { return x.indexOf(t) === 0 && t.length >= 3 || editDist(t, x) <= Math.max(1, Math.floor(x.length / 4)); });
     return near ? 'roy' : 'student';
   }
+  /* Teacher PIN (9 Dec 2026, Lawrence): the teacher login needs 7777 (49 also works: "7 times 7").
+     Light protection only: it stops a student logging in as the teacher by mistake. */
+  function teacherPinOk(v) { v = String(v || '').replace(/\s/g, ''); return v === '7777' || v === '49'; }
   function renderWho() {
     var pickWho = function (w) { S.who = w; lsSet(WHO_KEY, w); paintFrame(); location.hash = '#/'; route(); };
+    var askPin = function () {
+      clear(sugg); tbtn.style.display = 'none';
+      var pin = h('input', { type: 'password', inputmode: 'numeric', class: 'who-input', autocomplete: 'off', placeholder: L('Teacher password', '老师密码'), 'aria-label': 'Teacher password' });
+      var msg = h('p', { class: 'small muted' }, E('Only for Lawrence. Your tries are kept apart from ' + S.student.name + "'s results.", '只给 Lawrence 老师用。你做的题不会算进 ' + S.student.name + ' 的成绩。'));
+      var go = function () {
+        if (teacherPinOk(pin.value)) return pickWho('roy');
+        pin.value = ''; clear(msg); add(msg, h('b', { style: 'color:#d23c3c' }, E('Wrong password. Try again.', '密码不对，再试一次。')));
+      };
+      pin.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(); });
+      add(sugg, h('p', { class: 'who-ask' }, '👨‍🏫 ' + L('Teacher login', '老师登录')), pin, msg,
+        h('div', { class: 'row', style: 'justify-content:center' },
+          h('button', { class: 'btn', onclick: go }, L('Log in', '登录')),
+          h('button', { class: 'btn ghost', onclick: function () { inp.value = ''; paint(); } }, L('Back', '返回'))));
+      setTimeout(function () { try { pin.focus(); } catch (e) {} }, 50);
+    };
     var sugg = h('div', { class: 'who-sugg' });
     var inp = h('input', { type: 'text', class: 'who-input', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false',
       placeholder: L('Type your name here', '在这里输入你的名字'), 'aria-label': 'Your name' });
+    var tbtn = h('button', { class: 'btn ghost who-teacher', onclick: function () { askPin(); } }, '👨‍🏫 ' + L('Teacher login', '老师登录'));
     function paint() {
-      clear(sugg);
+      clear(sugg); tbtn.style.display = '';
       var g = guessWho(inp.value);
       if (!g) return add(sugg, h('p', { class: 'muted small' }, E('Start typing, then tap your name.', '开始输入，然后点你的名字。')));
       add(sugg, h('p', { class: 'who-ask' }, E('Is this what you mean?', '你是指这个名字吗？')),
-        h('button', { class: 'who-name', onclick: function () { pickWho(g); } },
+        h('button', { class: 'who-name', onclick: function () { if (g === 'roy') askPin(); else pickWho(g); } },
           h('span', { class: 'who-ico' }, g === 'roy' ? '👨‍🏫' : '🙋'),
           h('span', null, h('b', null, g === 'roy' ? TEACHER_NAME : loginName()),
             h('small', null, g === 'roy' ? E('Teacher', '老师') : E('Student', '学生'))),
           h('span', { class: 'who-go' }, E('Tap to log in →', '点这里登录 →'))));
     }
     inp.addEventListener('input', paint);
-    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { var g = guessWho(inp.value); if (g) pickWho(g); } });
+    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { var g = guessWho(inp.value); if (g === 'roy') askPin(); else if (g) pickWho(g); } });
     show(h('div', { class: 'card who' },
       h('div', { class: 'who-logo' }, S.student.name.charAt(0)),
       h('h1', null, E('Log in', '登录')),
       h('p', { class: 'muted' }, E('Type your name. Your homework and results are saved under it.', '输入你的名字。你的作业和成绩会保存在这个名字下。')),
-      inp, sugg));
+      inp, sugg, tbtn));
     paint();
     setTimeout(function () { try { inp.focus(); } catch (e) {} }, 50);
   }
