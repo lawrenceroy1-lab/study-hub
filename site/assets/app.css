@@ -823,17 +823,17 @@ span.chip { min-height: 0; min-width: 0; border: 0; cursor: default; }   /* stat
 /* My results (7 Dec 2026): one line per score, grouped by day */
 .res-day .res-item{border-top:1px solid #f0f1f4}
 .res-day>summary+.res-item{margin-top:8px}
-.res-line{display:grid;grid-template-columns:44px 130px 1fr 44px 70px;gap:10px;align-items:center;width:100%;padding:9px 2px;background:none;border:0;text-align:left;font:inherit;color:inherit}
+.res-line{display:grid;grid-template-columns:44px 130px minmax(0,1fr) 44px auto;gap:10px;align-items:center;width:100%;padding:9px 2px;background:none;border:0;text-align:left;font:inherit;color:inherit}
 button.res-line{cursor:pointer}
 .res-line:hover{background:#f7f8fb}
 .rl-time,.rl-secs{font-size:.8rem;color:#6b7280}
-.rl-kind{font-size:.78rem;font-weight:600;white-space:nowrap}
+.rl-kind{font-size:.78rem;font-weight:600;line-height:1.25}
 .rl-rev{color:#b45309}.rl-hw{color:#2563eb}.rl-sch{color:#6b7280}.rl-q{color:#7c3aed}
 .rl-title{font-size:.93rem}
 .rl-score{font-weight:700;text-align:right;white-space:nowrap}
 .rl-score.ok{color:#2f9e5b}.rl-score.mid{color:#d97706}.rl-score.low{color:#dc2626}
 .res-detail{padding:0 4px 10px 56px;color:#4b5563}
-@media (max-width:600px){.res-line{grid-template-columns:40px 1fr 64px}.rl-kind,.rl-secs{display:none}}
+@media (max-width:600px){.res-line{grid-template-columns:40px minmax(0,1fr) auto}.rl-kind,.rl-secs{display:none}}
 .why-ex{margin-top:6px;padding:8px 10px;border-radius:10px;background:#eef4ff;color:#1e3a8a}
 
 /* You be the teacher (7 Dec 2026) */
@@ -870,3 +870,21 @@ button.res-line{cursor:pointer}
   }
 }
 .who-teacher { margin-top: 18px; font-size: .9em; }
+
+/* 9 Dec 2026: results review cards: her answer, right answer, explanation, picture, example */
+.rv-q{overflow-wrap:anywhere;word-break:normal;min-width:0}
+.rv-q img{height:auto}
+.rv-q .slide-img img,.rv-q figure img{max-width:min(100%,520px);display:block;margin:0 auto}
+.rv-sum{display:flex;flex-direction:column;gap:6px;margin:0 0 10px}
+.rv-sum-row{padding:8px 12px;border-radius:10px;line-height:1.4}
+.rv-sum-row b{margin-right:6px}
+.rv-sum-row.good{background:#e9f8ee;color:#176b2e}
+.rv-sum-row.bad{background:#fff0f0;color:#a61b1b}
+.rv-learn{margin-top:12px;padding:12px 14px;border:1px solid #cfe0ff;border-radius:12px;background:#f5f8ff}
+.rv-learn-head{font-weight:800;color:#1e3a8a;margin-bottom:8px}
+.rv-learn .slide-img{margin:6px 0 10px}
+.rv-learn .box{margin:8px 0}
+.rv-learn .vis{max-width:100%;overflow-x:auto}
+.rv-read{margin-top:8px;display:inline-block;white-space:normal;text-align:left}
+.rl-score.time{color:#2563eb;font-weight:700}
+.res-line .rl-title{min-width:0;overflow-wrap:anywhere}

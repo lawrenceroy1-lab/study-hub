@@ -1281,6 +1281,9 @@
     if (!Array.isArray(src) || !src.length) txt = String(r.missedText || '');
     var ans = {}, time = {}, aid = '', m, re = /#(\d+):(\d+|-)(ok|x) (\d+)s/g;
     while ((m = re.exec(txt))) { ans[+m[1] - 1] = m[2] === '-' ? null : +m[2]; time[+m[1] - 1] = +m[4]; }
+    /* 9 Dec 2026: homework and class quizzes save "Q1:Bx 66s" (letter B = option 2). Read those too, so they open the full review. */
+    var re2 = /(?:^|[\s,])Q(\d+):([A-Z]|-)(ok|x) (\d+)s/g;
+    while ((m = re2.exec(txt))) { var qi = +m[1] - 1; if (qi in ans) continue; ans[qi] = m[2] === '-' ? null : m[2].charCodeAt(0) - 65; time[qi] = +m[4]; }
     m = /aid:([^,\s]+)/.exec(txt); if (m) aid = m[1];
     return { ans: ans, time: time, aid: aid, n: Object.keys(ans).length };
   }
@@ -1301,8 +1304,8 @@
     S.nav = 'results'; setNav('results');
     var body = h('div', null, h('p', { class: 'muted' }, '…'));
     show(h('div', { class: 'page-head' }, h('h1', null, E('My results', '我的成绩')),
-      h('p', { class: 'muted' }, E('Everything you do: homework, reviews, quizzes, games and the Main Book. Newest on top. Tap a line to see every answer, the right answer and why.',
-        '你做的所有练习：作业、复习、小测、游戏和主课本。最新的在上面。点一行看每道题、正确答案和原因。'))), body);
+      h('p', { class: 'muted' }, E('Everything you do: homework, quizzes, games, the Main Book and your study time. Newest on top. Tap a line to see every question with the right answer, why, a picture and an example.',
+        '你做的所有练习：作业、小测、游戏、主课本和学习时间。最新的在上面。点一行看每道题的正确答案、原因、图和例子。'))), body);
     function paint(all) {
       var revTitles = {}, weeks = {};
       all.forEach(function (x) { weeks[x.w.week] = x.w; });
@@ -1322,9 +1325,12 @@
         }
         if (r.week === 'understand' && (m = /^Understood: (\S+) · (.*)$/.exec(r.activity))) {
           var k2 = day + '|u|' + m[1];
-          if (!grp[k2]) { grp[k2] = { time: r.time, kind: 'book', title: L('Main Book ' + m[1] + ': did I understand?', '主课本 ' + m[1] + '：听懂了吗？'), score: 0, total: 0, no: [], pages: {} }; lines.push(grp[k2]); }
+          if (!grp[k2]) { grp[k2] = { time: r.time, kind: 'book', title: L('Main Book ' + m[1] + ': did I understand?', '主课本 ' + m[1] + '：听懂了吗？'), score: 0, total: 0, no: [], pages: {}, book: m[1] }; lines.push(grp[k2]); }
           var g2 = grp[k2]; if (g2.pages[m[2]]) return; g2.pages[m[2]] = 1;
           g2.total += 1; g2.score += r.score; if (!r.score) g2.no.push(m[2]); return;
+        }
+        if (/^⏱ Time on: /.test(String(r.activity))) {
+          lines.push({ time: r.time, kind: 'time', title: String(r.activity).replace(/^⏱ Time on: /, ''), secs: r.secs }); return;
         }
         var title = String(r.activity), kind = revTitles[title] ? 'rev' : /^Homework: /.test(title) ? 'hw' : r.week === 'school' ? 'sch' : /^Words sheet/.test(title) ? 'sch' : 'q';
         var line = { time: r.time, kind: kind, title: title.replace(/^Homework: /, '').replace(/^School homework done: /, ''), score: r.score, total: r.total, secs: r.secs };
@@ -1334,32 +1340,36 @@
           if (a) { var tries = hwTries(r.week, a), n = -1; tries.forEach(function (t, j) { if (r.id && t.id === r.id) n = j; });
             if (n < 0) tries.forEach(function (t, j) { if (n < 0 && String(t.when) === String(r.time) && t.right === r.score) n = j; });
             if (n >= 0) line.href = tryHref(r.week, a.id, n + 1); }
-        } else if (c.n && r.id) line.href = '#/res/q/' + r.week + '/' + (c.aid || '-') + '/' + r.id;
+        }
+        if (line.href) { /* found on this device */ }
+        else if (c.n) line.href = '#/res/q/' + r.week + '/' + (c.aid || '-') + '/' + encodeURIComponent(r.id || 't:' + r.time);
         else if (r.id && kind !== 'sch' && ((r.wrong && r.wrong.length) || /Q\d+ /.test(String(r.missedText || (r.missed || []).join(', '))))) {
           var fa = findAct(r.week, '', title); if (fa && fa.questions) line.href = '#/res/m/' + r.week + '/' + fa.id + '/' + r.id;
         }
         if (!line.href && kind !== 'sch') {
-          var miss = r.wrong ? r.wrong.map(function (x) { return enText(x.q) + ' (' + L('right: ', '正确：') + enText(x.right) + ')'; }).join(' · ') : (r.missed || []).filter(function (x) { return !/^#|^aid:/.test(x); }).join(', ') || String(r.missedText || '').replace(/#\d+:\S+ \d+s,? ?|aid:\S+/g, '');
+          var miss = r.wrong ? r.wrong.map(function (x) { return enText(x.q) + ' (' + L('right: ', '正确：') + enText(x.right) + ')'; }).join(' · ') : (r.missed || []).filter(function (x) { return !/^#|^aid:|^Q\d+:|^try \d|^went back/.test(x); }).join(', ') || String(r.missedText || '').replace(/#\d+:\S+ \d+s,? ?|Q\d+:\S+ \d+s,? ?|try \d+,? ?|went back \d+x,? ?|aid:\S+/g, '').replace(/^[\s,]+|[\s,]+$/g, '');
           if (miss) line.miss = miss;
         }
         lines.push(line);
       });
       clear(body);
       if (!lines.length) return add(body, h('div', { class: 'card' }, L('Nothing yet. Do a quiz and it will show here.', '还没有。做一个小测，就会出现在这里。')));
-      var kinds = { rev: ['⭐', L('Review', '复习')], hw: ['🏠', L('Homework', '作业')], sch: ['🏫', L('School', '学校')], q: ['📝', L('Quiz', '小测')], book: ['📖', L('Main Book', '主课本')] };
+      var kinds = { time: ['⏱', L('Study', '学习')], rev: ['⭐', L('Review', '复习')], hw: ['🏠', L('Homework', '作业')], sch: ['🏫', L('School', '学校')], q: ['📝', L('Quiz', '小测')], book: ['📖', L('Main Book', '主课本')] };
       var byDay = {}, days = [];
       lines.forEach(function (r) { var d = String(r.time).slice(0, 10); if (!byDay[d]) { byDay[d] = []; days.push(d); } byDay[d].push(r); });
       days.forEach(function (d, n) {
         var f = h('details', { class: 'card fold-card res-day' }, h('summary', null, h('span', null, /^\d{4}-\d{2}-\d{2}$/.test(d) ? dayLabel(d) : d), h('span', { class: 'fold-n' }, String(byDay[d].length))),
           byDay[d].map(function (r) {
-            var pct = r.total ? Math.round(100 * r.score / r.total) : 0, done = r.kind === 'sch';
-            var detail = r.no && r.no.length ? h('div', { class: 'res-detail hidden small' }, h('b', null, L('Tapped "No": ', '点了"不是"：')), r.no.join(' · '))
-              : r.miss ? h('div', { class: 'res-detail hidden small' }, h('b', null, L('Missed: ', '错的：')), r.miss) : null;
+            var pct = r.total ? Math.round(100 * r.score / r.total) : 0, done = r.kind === 'sch', isTime = r.kind === 'time';
+            if (r.book && !(r.no && r.no.length)) r.href = '#/book/' + r.book;
+            var detail = r.no && r.no.length ? h('div', { class: 'res-detail hidden small' }, h('div', null, h('b', null, L('Pages where you tapped "No, not yet": ', '你点了“还没懂”的页面：')), r.no.join(' · ')),
+                r.book ? h('a', { class: 'btn ghost', href: '#/book/' + r.book, style: 'margin-top:8px' }, '📖 ' + L('Read ' + r.book + ' again', '再读一遍 ' + r.book)) : null)
+              : r.miss ? h('div', { class: 'res-detail hidden small' }, h('b', null, L('To practise again: ', '要再练的：')), r.miss) : null;
             var parts = [h('span', { class: 'rl-time' }, String(r.time).slice(11, 16)),
               h('span', { class: 'rl-kind rl-' + r.kind }, kinds[r.kind][0] + ' ' + kinds[r.kind][1]),
               h('span', { class: 'rl-title' }, r.title),
-              h('span', { class: 'rl-secs' }, r.secs ? fmtTime(r.secs) : ''),
-              done ? h('span', { class: 'rl-score ok' }, '✅') : h('span', { class: 'rl-score ' + (pct >= 80 ? 'ok' : pct >= 50 ? 'mid' : 'low') }, r.score + ' / ' + r.total + (r.href ? ' ›' : ''))];
+              h('span', { class: 'rl-secs' }, r.secs && !isTime ? fmtTime(r.secs) : ''),
+              isTime ? h('span', { class: 'rl-score time', title: studyTime(r.secs) }, '⏱ ' + fmtTime(r.secs)) : done ? h('span', { class: 'rl-score ok' }, '✅') : h('span', { class: 'rl-score ' + (pct >= 80 ? 'ok' : pct >= 50 ? 'mid' : 'low') }, r.score + ' / ' + r.total + (r.href ? ' ›' : ''))];
             var line = r.href ? h('a', { class: 'res-line', href: r.href }, parts)
               : h(detail ? 'button' : 'div', { class: 'res-line', onclick: detail ? function () { detail.classList.toggle('hidden'); } : null }, parts);
             return h('div', { class: 'res-item' }, line, detail);
@@ -1370,21 +1380,105 @@
     allDays().then(function (all) { paint(all); loadRemote(true).then(function () { if (body.isConnected) paint(all); }); }).catch(renderError);
   }
   /* One quiz try (or one day of Main Book quick questions) as a full page: every question, her answer, right or wrong, the right answer, why. */
+  function studyTime(secs) {
+    secs = Math.round(secs || 0); var m = Math.floor(secs / 60), x = secs % 60;
+    return '⏱ ' + (m ? L(m + ' min ' + x + ' s', m + ' 分 ' + x + ' 秒') : L(x + ' s', x + ' 秒'));
+  }
+  /* 9 Dec 2026 (Lawrence): never bare answers. Every question in a review (right AND wrong) shows the explanation,
+     a picture and a worked example. If the question has none of its own, they come from the Main Book page that
+     teaches it: the page is found by matching words, only in the chapters that day or quiz is about. */
+  var STOP = ' the and for are but not you your this that with from have has was were what which when where who why how its into than then them they there these those can will would should could does did doing done each every all any some one two three four five six seven eight nine ten more most less only same other also just very much many make made use used using page here about after before both between below above over under again because like look need must out per get got say says said show shows shown tell find found give gives true false right wrong answer answers question questions mean means meaning called number numbers word words '.split(' ');
+  var STOPS = {}; STOP.forEach(function (x) { if (x) STOPS[x] = 1; });
+  function toks(str) {
+    var out = {}; String(str || '').toLowerCase().replace(/<[^>]+>/g, ' ').split(/[^a-z0-9²³]+/).forEach(function (t) {
+      if (t.length < 3 || STOPS[t] || /^\d+$/.test(t)) return; out[t.replace(/(ies)$/, 'y').replace(/([^s])s$/, '$1')] = 1; });
+    return out;
+  }
+  function slideText(sl) {
+    var bits = [tx2(sl.title), tx2(sl.remember)];
+    (sl.points || []).forEach(function (p) { bits.push(tx2(p)); });
+    if (sl.example) { bits.push(tx2(sl.example.explain)); (sl.example.more || []).forEach(function (m) { bits.push(tx2(m)); }); }
+    if (sl.quick) bits.push(sl.quick.q, tx2(sl.quick.why));
+    return bits.join(' ');
+  }
+  function tx2(v) { return v == null ? '' : typeof v === 'string' ? v : (v.en || ''); }
+  function chapterCodes(b, w, a) {
+    var have = {}, out = [];
+    (b.chapters || []).forEach(function (c) { if (c.slides && c.slides.length) have[c.code] = c; });
+    function addC(c) { if (have[c] && out.indexOf(c) < 0) out.push(c); }
+    if (w && a) {
+      (w.days || []).forEach(function (d) { if ((d.activities || []).indexOf(a.id) >= 0) (d.book || []).forEach(addC); });
+      var txt = [tx2(a.title), tx2(a.intro), tx2(a.subtitle), tx2(a.canNow)].join(' '), m, re = /\b([A-Z]{1,2}\d{1,2})\b/g;
+      while ((m = re.exec(txt))) addC(m[1]);
+      if (!out.length && a.part) (b.chapters || []).forEach(function (c) { if (c.part === a.part) addC(c.code); });
+    }
+    return out;
+  }
+  function findRef(b, codes, q) {
+    var cands = [];
+    codes.forEach(function (code) { var ch = (b.chapters || []).filter(function (c) { return c.code === code; })[0];
+      (ch && ch.slides || []).forEach(function (sl, i) { cands.push({ ch: ch, i: i, sl: sl, t: toks(slideText(sl)) }); }); });
+    if (!cands.length) return null;
+    var df = {}; cands.forEach(function (c) { Object.keys(c.t).forEach(function (k) { df[k] = (df[k] || 0) + 1; }); });
+    var qa = toks(q.q), qb = toks((q.options ? q.options[q.answer] : '') + ' ' + tx2(q.why)), best = null, bs = 0;
+    cands.forEach(function (c) {
+      var sc = 0;
+      Object.keys(c.t).forEach(function (k) { var w = Math.log(1 + cands.length / df[k]); if (qa[k]) sc += 2 * w; if (qb[k]) sc += w; });
+      if (c.sl.quick && c.sl.quick.q === q.q) sc += 100;
+      if (sc > bs) { bs = sc; best = c; }
+    });
+    best = bs >= 2.5 ? best : null; if (best) best.score = bs;
+    return best;
+  }
+  function bestRef(b, codes, q) {
+    var r = codes.length ? findRef(b, codes, q) : null;
+    if (r && r.score >= 5) return r;
+    /* weak match in that day's chapters: look through the whole book, but only take a clear match */
+    var all = (b.chapters || []).filter(function (c) { return c.slides && c.slides.length; }).map(function (c) { return c.code; });
+    var r2 = findRef(b, all, q);
+    return r2 && r2.score >= 8 && (!r || r2.score > r.score * 1.5) ? r2 : r;
+  }
+  function addRefs(items, w, a) {
+    return loadBook().then(function (b) {
+      var codes = chapterCodes(b, w, a);
+      items.forEach(function (it) { if (!it.ref) it.ref = bestRef(b, codes, it.q); });
+      return items;
+    }).catch(function () { return items; });
+  }
+  function learnBox(q, ref) {
+    var sl = ref && ref.i >= 0 ? ref.sl : null;
+    var pic = q.img ? null : sl && sl.img ? slideImg(sl.img)
+      : sl && sl.visual && sl.visual.type !== 'explorer' && VIS[sl.visual.type] ? h('div', { class: 'vis' }, VIS[sl.visual.type](sl.visual)) : null;
+    var ex = q.example ? null : sl ? slideExample(sl.example) : null;
+    var rem = sl && sl.remember ? h('div', { class: 'box hint' }, h('b', null, '⭐ ' + L('Remember: ', '记住：')), bi(sl.remember, true)) : null;
+    var link = ref && ref.ch ? h('a', { class: 'btn ghost rv-read noprint', href: '#/book/' + ref.ch.code },
+      '📖 ' + (sl ? L('Read it again: ' + ref.ch.code + ' page ' + (ref.i + 1) + ' (' + tx2(sl.title).replace(/\s+[一-鿿].*$/, '') + ')', '再读一遍：' + ref.ch.code + ' 第 ' + (ref.i + 1) + ' 页') : L('Read it again: ' + ref.ch.code + ' ' + tx2(ref.ch.title), '再读一遍：' + ref.ch.code))) : null;
+    if (!pic && !ex && !rem && !link) return null;
+    return h('div', { class: 'rv-learn' },
+      h('div', { class: 'rv-learn-head' }, '📚 ' + L('Learn it with a picture and an example', '用图和例子来学')),
+      pic, rem, ex, link);
+  }
+  /* One try (or one day of Main Book quick questions) as a full page: every question, her answer, right or wrong, the right answer, why, picture, example. */
   function answerCards(items) {
     return items.map(function (it, i) {
       var q = it.q, pick = it.pick, ok = pick === q.answer, unknown = pick === undefined;
+      var mineTxt = pick == null ? null : q.options[pick], rightTxt = q.options[q.answer];
       return h('div', { class: 'card rv-q ' + (ok ? 'ok' : 'bad') },
-        h('div', { class: 'rv-qhead' }, h('span', { class: 'wn' }, String(i + 1)),
+        h('div', { class: 'rv-qhead' }, h('span', { class: 'wn' }, String(it.n || i + 1)),
           h('span', { class: 'rv-mark' }, ok ? '✅ ' + L('Right', '对') : unknown ? '❌ ' + L('You got this wrong', '这题你做错了') : pick == null ? '⚪ ' + L('No answer', '没有作答') : '❌ ' + L('Wrong', '错')),
-          it.secs ? h('small', { class: 'muted' }, '⏱️ ' + fmtTime(it.secs)) : null, it.label ? h('small', { class: 'muted' }, it.label) : null),
+          it.secs != null && it.secs !== '' ? h('small', { class: 'muted' }, '⏱️ ' + fmtTime(it.secs)) : null, it.label ? h('small', { class: 'muted' }, it.label) : null),
         q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null, q.clue ? clueFig(q.clue) : null,
         h('div', { class: 'rv-qtext' }, QT(q)),
+        h('div', { class: 'rv-sum' },
+          !ok && !unknown ? h('div', { class: 'rv-sum-row bad' }, h('b', null, L('Your answer: ', '你的答案：')), mineTxt == null ? E('(no answer)', '（没有作答）') : OT(q, mineTxt)) : null,
+          h('div', { class: 'rv-sum-row good' }, h('b', null, ok ? L('Your answer (right!): ', '你的答案（对了！）：') : L('Right answer: ', '正确答案：')), OT(q, rightTxt))),
         h('ul', { class: 'rv-opts' }, q.options.map(function (o, j) {
           var mine = pick === j, right = j === q.answer, cls = mine && right ? 'mine right' : mine ? 'mine wrong' : right ? 'right' : '';
           var tag = mine && right ? '✅ ' + L('Your answer. Right!', '你的答案，答对了！') : mine ? '❌ ' + L('Your answer. This is wrong.', '你的答案，这是错的。') : right ? '✅ ' + L('Right answer', '正确答案') : null;
           return h('li', { class: cls }, h('span', { class: 'rv-letter' }, String.fromCharCode(65 + j)), h('span', { class: 'rv-otext' }, OT(q, o)), tag ? h('span', { class: 'rv-tag' }, tag) : null);
         })),
-        whyBox(q, pick == null ? null : q.options[pick]));
+        whyBox(q, pick == null ? null : q.options[pick]),
+        learnBox(q, it.ref));
     });
   }
   function renderRes(parts) {
@@ -1407,13 +1501,14 @@
             if (r.week !== 'book' || r.activity !== 'Main Book ' + code + ': quick questions' || String(r.time).slice(0, 10) !== day) return;
             var c = codesOf(r); Object.keys(c.ans).forEach(function (k) { if (!(k in first)) { first[k] = c.ans[k]; when = when || r.time; } });
           });
-          Object.keys(first).sort(function (x, y) { return x - y; }).forEach(function (k) { var sl = ch.slides[+k]; if (sl && sl.quick) items.push({ q: sl.quick, pick: first[k], label: L('Page ', '第 ') + (+k + 1) + L('', ' 页') + ': ' + tx(sl.title) }); });
+          Object.keys(first).sort(function (x, y) { return x - y; }).forEach(function (k) { var sl = ch.slides[+k]; if (sl && sl.quick) items.push({ q: sl.quick, pick: first[k], label: L('Page ', '第 ') + (+k + 1) + L('', ' 页') + ': ' + tx(sl.title), ref: { ch: ch, i: +k, sl: sl } }); });
           var right = items.filter(function (it) { return it.pick === it.q.answer; }).length;
           show(h('div', { class: 'noprint' }, backLink('#/results')), head('Main Book: quick questions (first answer)', '主课本：快问快答（第一次的答案）', code + ' · ' + tx(ch.title), when, right, items.length, 0), answerCards(items));
         });
       }
       var week = parts[2], aid = parts[3], rid = parts[4];
-      var r = rows.filter(function (x) { return x.id === rid; })[0]; if (!r) return renderError();
+      rid = decodeURIComponent(rid || '');
+      var r = rows.filter(function (x) { return x.id ? x.id === rid : 't:' + x.time === rid && codesOf(x).n; })[0]; if (!r) return renderError();
       if (parts[1] === 'm') return loadWeek(week).then(function (w) {
         var a = actById(w, aid); if (!a || !a.questions) return renderError();
         var items = [];
@@ -1425,20 +1520,24 @@
         });
         var allQ = +r.total === a.questions.length;
         if (allQ) items = a.questions.map(function (q) { var m = items.filter(function (it) { return it.q === q; })[0]; return m || { q: q, pick: q.answer }; });
-        show(h('div', { class: 'noprint' }, backLink('#/results')), head('Quiz review', '小测讲评', tx(a.title), r.time, r.score, r.total, r.secs),
+        return addRefs(items, w, a).then(function () { show(h('div', { class: 'noprint' }, backLink('#/results')), head('Quiz review', '小测讲评', tx(a.title), r.time, r.score, r.total, r.secs),
           h('div', { class: 'box hint' }, allQ ? E('Every question from this try: the ones you got right (well done!) and the ones to fix, each with why. (The website started saving every answer on 7 December at 7 pm, so for wrong ones your own choice was not saved.)',
             '这次的每一道题：做对的（真棒！）和要改的，每题都有原因。（网站从 12 月 7 日晚上 7 点开始保存每个答案，所以做错的题没有保存你选的答案。）')
             : E('These are the ' + items.length + ' questions you got wrong, with the right answer and why. (The website started saving every answer on 7 December at 7 pm, so the questions you got right in this try were not saved.)',
             '这是你做错的 ' + items.length + ' 道题，有正确答案和原因。（网站从 12 月 7 日晚上 7 点开始保存每个答案，所以这次做对的题没有保存。）')),
           answerCards(items),
-          h('div', { class: 'row noprint' }, h('a', { class: 'btn', href: '#/w/' + week + '/' + a.id }, '🔁 ' + L('Try again', '再做一次'))));
+          h('div', { class: 'row noprint' }, h('a', { class: 'btn', href: '#/w/' + week + '/' + a.id }, '🔁 ' + L('Try again', '再做一次')))); });
       });
       return loadWeek(week).then(function (w) {
         var c = codesOf(r), a = actById(w, aid !== '-' ? aid : c.aid) || (w.activities || []).filter(function (x) { return enText(x.title) === r.activity; })[0];
         if (!a || !a.questions) return renderError();
-        var items = Object.keys(c.ans).sort(function (x, y) { return x - y; }).map(function (k) { return { q: a.questions[+k], pick: c.ans[k], secs: c.time[k] }; }).filter(function (it) { return it.q; });
-        show(h('div', { class: 'noprint' }, backLink('#/results')), head('Quiz review', '小测讲评', tx(a.title), r.time, r.score, r.total, r.secs), answerCards(items),
-          h('div', { class: 'row noprint' }, h('a', { class: 'btn', href: '#/w/' + week + '/' + a.id }, '🔁 ' + L('Try again', '再做一次'))));
+        var items = Object.keys(c.ans).sort(function (x, y) { return x - y; }).map(function (k) { return { q: a.questions[+k], pick: c.ans[k], secs: c.time[k], n: +k + 1 }; }).filter(function (it) { return it.q; });
+        var nWrong = items.filter(function (it) { return it.pick !== it.q.answer; }).length;
+        return addRefs(items, w, a).then(function () { show(h('div', { class: 'noprint' }, backLink('#/results')), head('Quiz review', '小测讲评', tx(a.title), r.time, r.score, r.total, r.secs),
+          h('div', { class: 'box hint' }, E('Every question from this try, the right ones and the wrong ones. Each one has the explanation, a picture and an example.' + (nWrong ? ' Start with the red ones.' : ''),
+            '这次的每一道题，做对的和做错的都在这里。每题都有讲解、图和例子。' + (nWrong ? '先看红色的题。' : ''))),
+          answerCards(items),
+          h('div', { class: 'row noprint' }, h('a', { class: 'btn', href: '#/w/' + week + '/' + a.id }, '🔁 ' + L('Try again', '再做一次')))); });
       });
     }).catch(renderError);
   }
@@ -4179,6 +4278,8 @@
       if (!t) return renderError();
       var d = (w.days || []).filter(function (x) { return (x.activities || []).indexOf(aid) >= 0 && x.kind === 'homework'; })[0];
       var wrong = t.total - t.right;
+      var items = (a.questions || []).map(function (q, i) { return { q: q, pick: t.ans[i] == null ? null : t.ans[i], secs: t.time[i] }; });
+      return addRefs(items, w, a).then(function () {
       var nav = function () { return h('div', { class: 'row noprint' },
         n > 1 ? h('a', { class: 'btn ghost', href: tryHref(week, aid, n - 1) }, '‹ ' + L('Try ', '第 ') + (n - 1) + L('', ' 次')) : null,
         n < tries.length ? h('a', { class: 'btn ghost', href: tryHref(week, aid, n + 1) }, L('Try ', '第 ') + (n + 1) + L('', ' 次') + ' ›') : null,
@@ -4196,24 +4297,9 @@
           h('div', { class: 'rv-score' }, h('b', { class: 'bigscore' }, t.right + ' / ' + t.total),
             h('span', null, '✅ ' + t.right + ' ' + L('right', '对') + '   ❌ ' + wrong + ' ' + L('wrong', '错'))),
           nav()),
-        (a.questions || []).map(function (q, i) {
-          var pick = t.ans[i], ok = pick === q.answer;
-          return h('div', { class: 'card rv-q ' + (ok ? 'ok' : 'bad') },
-            h('div', { class: 'rv-qhead' }, h('span', { class: 'wn' }, String(i + 1)),
-              h('span', { class: 'rv-mark' }, ok ? '✅ ' + L('Right', '对') : pick == null ? '⚪ ' + L('No answer', '没有作答') : '❌ ' + L('Wrong', '错')),
-              t.time[i] != null ? h('small', { class: 'muted' }, '⏱️ ' + fmtTime(t.time[i])) : null),
-            q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null, q.clue ? clueFig(q.clue) : null,
-            h('div', { class: 'rv-qtext' }, QT(q)),
-            h('ul', { class: 'rv-opts' }, q.options.map(function (o, j) {
-              var mine = pick === j, right = j === q.answer, cls = mine && right ? 'mine right' : mine ? 'mine wrong' : right ? 'right' : '';
-              var tag = mine && right ? '✅ ' + L('Your answer. Right!', '你的答案，答对了！') : mine ? '❌ ' + L('Your answer. This is wrong.', '你的答案，这是错的。')
-                : right ? '✅ ' + L('Right answer', '正确答案') : null;
-              return h('li', { class: cls }, h('span', { class: 'rv-letter' }, String.fromCharCode(65 + j)), h('span', { class: 'rv-otext' }, OT(q, o)),
-                tag ? h('span', { class: 'rv-tag' }, tag) : null);
-            })),
-            whyBox(q, pick == null ? null : q.options[pick]));
-        }),
+        answerCards(items),
         h('div', { class: 'rv-foot' }, nav()));
+      });
     }).catch(renderError);
   }
 
