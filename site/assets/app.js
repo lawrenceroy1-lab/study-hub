@@ -995,7 +995,7 @@
         if (qa) used[qa.id] = 1;
         var items = m.book || [], qHref = qa ? '#/w/' + w.week + '/' + qa.id : null;
         var reads = items.map(function (it) {
-          var a = link(bk(it), '📖 ' + it.replace(':', ' · ' + L('pages ', '第 ')) + (/:/.test(it) ? L('', ' 页') : ''));
+          var a = link(bk(it), '📖 ' + it.replace(':', ' · p. '));
           a.onclick = function () { S.returnTo = { hash: location.hash, label: dayName(d) + ': ' + dayLabel(d.date) }; S.modQuiz = qHref ? { items: items, quiz: qHref, n: n } : null; };
           return a;
         });
@@ -3395,9 +3395,9 @@
         var mq = S.modQuiz, here = ch.code + (rg ? ':' + from + '-' + to : ''), mi = mq ? mq.items.indexOf(here) : -1;
         if (mi < 0) mq = null;
         var nextIn = mq && mi < mq.items.length - 1 ? mq.items[mi + 1] : null;
-        add(area, h('div', { class: 'box teach' }, minsText(readMins(part.length)) + ' · ' + part.length + ' ' + L('pages', '页') + (rg ? ' (' + L('pages ', '第 ') + from + '-' + to + L('', ' 页') + ')' : '')));
+        add(area, h('div', { class: 'box teach' }, minsText(readMins(part.length)) + ' · ' + part.length + ' ' + L('pages', '页') + (rg ? ' (p. ' + from + '-' + to + ')' : '')));
         var lessonArea = h('div'); add(area, lessonArea); area = lessonArea;
-        var chk = (endOfCh ? ch.check || [] : []).map(function (q, k, all) { return { icon: '📝', isCheck: true, title: { en: 'Check quiz: question ' + (k + 1) + ' of ' + all.length, zh: '检查小测：第 ' + (k + 1) + ' 题，共 ' + all.length + ' 题' }, quick: q }; });
+        var chk = (endOfCh && !mq ? ch.check || [] : []).map(function (q, k, all) { return { icon: '📝', isCheck: true, title: { en: 'Check quiz: question ' + (k + 1) + ' of ' + all.length, zh: '检查小测：第 ' + (k + 1) + ' 题，共 ' + all.length + ' 题' }, quick: q }; });
         var endSlides = endOfCh ? [{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }] : [];
         var bk = function (it) { var m2 = /^(\w+):(\d+-\d+)$/.exec(it); return '#/book/' + (m2 ? m2[1] + '/' + m2[2] : it); };
         return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh ? ch.canNow : null, code: ch.code }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code,
