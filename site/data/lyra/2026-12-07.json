@@ -10,20 +10,44 @@
  },
  "days": [
   {
+   "date": "2026-12-07",
+   "kind": "homework",
+   "title": {
+    "en": "Elements and compounds",
+    "zh": "元素和化合物"
+   },
+   "book": [
+    "A1",
+    "A2"
+   ],
+   "activities": [
+    "science-1207-task",
+    "science-1207-practice"
+   ],
+   "message": {
+    "en": "Do the written task before the short quiz.",
+    "zh": "先完成书写任务，再做小测。"
+   }
+  },
+  {
    "date": "2026-12-08",
    "kind": "homework",
    "title": {
-    "en": "Science: Waves: The Basics; Sound: Pitch and Loudness; The Ear and Hearing",
-    "zh": "科学：波的基础知识；声音：音调和响度；耳朵和听觉"
+    "en": "Particle diagrams",
+    "zh": "粒子图"
    },
    "book": [
-    "B1",
-    "B2",
-    "B3"
+    "A2",
+    "A3"
    ],
    "activities": [
-    "hw-20261208-science"
-   ]
+    "science-1208-task",
+    "science-1208-practice"
+   ],
+   "message": {
+    "en": "Do the written task before the short quiz.",
+    "zh": "先完成书写任务，再做小测。"
+   }
   },
   {
    "date": "2026-12-09",
@@ -64,12 +88,11 @@
    "date": "2026-12-11",
    "kind": "homework",
    "title": {
-    "en": "Science: Chemical Symbols and Formulae; Word Equations and Naming Compounds",
-    "zh": "科学：化学符号和化学式；文字方程式和化合物命名"
+    "en": "Science: Nutrients and a Balanced Diet",
+    "zh": "科学：营养素与均衡饮食"
    },
    "book": [
-    "A4",
-    "A5"
+    "C1"
    ],
    "activities": [
     "hw-20261211-science"
@@ -93,11 +116,11 @@
    "date": "2026-12-13",
    "kind": "homework",
    "title": {
-    "en": "Holiday new chapter · Science: Nutrients and a Balanced Diet",
-    "zh": "假期新课 · 科学：营养素与均衡饮食"
+    "en": "Holiday new chapter · Science: Food Tests",
+    "zh": "假期新课 · 科学：食物检测"
    },
    "book": [
-    "C1"
+    "C2"
    ],
    "activities": [
     "hol-20261213-science"
@@ -105,6 +128,411 @@
   }
  ],
  "activities": [
+  {
+   "id": "science-1207-task",
+   "type": "guided",
+   "icon": "✏️",
+   "title": {
+    "en": "Elements and compounds · Write or draw",
+    "zh": "元素和化合物 · 书写或绘图"
+   },
+   "intro": {
+    "en": "Try on paper before revealing the model answer.",
+    "zh": "先在纸上作答，再查看示范答案。"
+   },
+   "items": [
+    {
+     "section": {
+      "en": "Elements and compounds",
+      "zh": "元素和化合物"
+     },
+     "q": "Classify N₂ and CO₂. Give one reason for each.",
+     "qzh": "判断 N₂ 和 CO₂ 的类别，各写一个理由。",
+     "hint": {
+      "en": "Use the Main Book linked on this day.",
+      "zh": "查看当天链接的主课本章节。"
+     },
+     "steps": [
+      {
+       "en": "N₂ is an element because it only contains nitrogen atoms. CO₂ is a compound because carbon and oxygen atoms are chemically joined.",
+       "zh": "N₂ 是元素，因为它只含氮原子。CO₂ 是化合物，因为碳原子与氧原子以化学方式结合。"
+      }
+     ],
+     "answer": "N₂ is an element because it only contains nitrogen atoms. CO₂ is a compound because carbon and oxygen atoms are chemically joined.",
+     "why": {
+      "en": "Compare your reasoning with the model answer.",
+      "zh": "把你的思路与示范答案比较。"
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now explain my reasoning about elements and compounds.",
+    "zh": "我现在能用科学词汇解释自己的思路。"
+   }
+  },
+  {
+   "id": "science-1207-practice",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📝",
+   "title": {
+    "en": "Elements and compounds · Practice",
+    "zh": "元素和化合物 · 练习"
+   },
+   "subtitle": {
+    "en": "4 questions",
+    "zh": "4 道题"
+   },
+   "intro": {
+    "en": "Choose an answer and read the explanation.",
+    "zh": "选择答案，然后阅读解析。"
+   },
+   "questions": [
+    {
+     "q": "A substance made of only ONE type of atom is...",
+     "options": [
+      "an element",
+      "a compound",
+      "a mixture",
+      "an alloy"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "An element is a pure substance made of only ONE type of atom, so it cannot be split into anything simpler. (Each box on the periodic table is one element.)",
+      "zh": "单质是只由一种原子组成的纯净物，不能再分成更简单的物质。（周期表上每一格是一种元素。）"
+     },
+     "wrong": {
+      "a compound": {
+       "en": "A compound has two or more DIFFERENT types of atom joined.",
+       "zh": "化合物有两种或更多不同的原子结合。"
+      },
+      "a mixture": {
+       "en": "A mixture has two or more substances not joined.",
+       "zh": "混合物是两种或更多物质没有结合。"
+      },
+      "an alloy": {
+       "en": "An alloy is a mixture of metals (like brass), so it has more than one type of atom.",
+       "zh": "合金是金属的混合物（像黄铜），有不止一种原子。"
+      }
+     },
+     "qzh": "只由一种原子组成的物质是……",
+     "ozh": {
+      "an element": "单质",
+      "a compound": "化合物",
+      "a mixture": "混合物",
+      "an alloy": "合金"
+     },
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     }
+    },
+    {
+     "q": "O₂ is...",
+     "options": [
+      "an element",
+      "a compound",
+      "a mixture",
+      "a solution"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "O₂ is a molecule made of only oxygen atoms, so it is an element.",
+      "zh": "O₂ 是只由氧原子组成的分子，所以是元素。"
+     },
+     "wrong": {
+      "a compound": {
+       "en": "A compound needs two DIFFERENT elements. O₂ is only oxygen, just two atoms of it joined.",
+       "zh": "化合物需要两种不同元素。O₂ 只有氧，只是两个氧原子连在一起。"
+      },
+      "a mixture": {
+       "en": "A mixture has two or more substances. O₂ is one substance.",
+       "zh": "混合物有两种或更多物质。O₂ 是一种物质。"
+      },
+      "a solution": {
+       "en": "A solution is something dissolved in a liquid, a kind of mixture.",
+       "zh": "溶液是东西溶在液体里，是混合物的一种。"
+      }
+     },
+     "qzh": "O₂ 是……",
+     "ozh": {
+      "an element": "单质",
+      "a compound": "化合物",
+      "a mixture": "混合物",
+      "a solution": "溶液"
+     },
+     "example": {
+      "en": "Oxygen gas is O₂: two atoms joined (diatomic), but still one element. Helium is He: single atoms (monatomic).",
+      "zh": "氧气是 O₂：两个原子连在一起（双原子），仍是单质。氦是 He：单个原子（单原子）。"
+     }
+    },
+    {
+     "q": "Two or more elements chemically joined make a...",
+     "options": [
+      "compound",
+      "mixture",
+      "solution",
+      "pure element"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "When two or more elements are CHEMICALLY joined, they make a new substance with a fixed formula and new properties: a compound.",
+      "zh": "两种或更多元素化学结合，就生成有固定化学式和新性质的新物质：化合物。"
+     },
+     "wrong": {
+      "mixture": {
+       "en": "In a mixture the substances are NOT joined and can be separated easily.",
+       "zh": "混合物里的物质没有结合，容易分开。"
+      },
+      "solution": {
+       "en": "A solution is a mixture: something dissolved, not chemically joined.",
+       "zh": "溶液是混合物：东西溶进去，没有化学结合。"
+      },
+      "pure element": {
+       "en": "An element has only ONE type of atom. Joining two elements gives something new.",
+       "zh": "单质只有一种原子。两种元素结合会变成新东西。"
+      }
+     },
+     "qzh": "两种或更多元素化学结合形成……",
+     "ozh": {
+      "compound": "化合物",
+      "mixture": "混合物",
+      "solution": "溶液",
+      "pure element": "纯单质"
+     },
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     }
+    },
+    {
+     "q": "A particle diagram shows two kinds of particle, each made of only one kind of atom. This is a...",
+     "options": [
+      "mixture of two elements",
+      "compound",
+      "mixture of two compounds",
+      "pure element"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Two kinds of particle = mixture. Each particle one kind of atom = elements.",
+      "zh": "两种粒子 = 混合物。每个粒子只有一种原子 = 元素。"
+     },
+     "wrong": {
+      "compound": {
+       "en": "In a compound the different atoms are JOINED in each particle. Here each particle has only one kind of atom.",
+       "zh": "化合物的每个粒子里不同的原子是结合的。这里每个粒子只有一种原子。"
+      },
+      "mixture of two compounds": {
+       "en": "A compound particle has DIFFERENT atoms joined. These particles each have one kind of atom, so they are elements.",
+       "zh": "化合物粒子里有不同的原子结合。这些粒子每个只有一种原子，所以是单质。"
+      },
+      "pure element": {
+       "en": "A pure element has only ONE kind of particle. Here there are two kinds.",
+       "zh": "纯单质只有一种粒子。这里有两种。"
+      }
+     },
+     "qzh": "一张粒子图有两种粒子，每种都只由一种原子组成。这是……",
+     "ozh": {
+      "mixture of two elements": "两种单质的混合物",
+      "compound": "化合物",
+      "mixture of two compounds": "两种化合物的混合物",
+      "pure element": "纯单质"
+     },
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now explain my reasoning about elements and compounds.",
+    "zh": "我现在能用科学词汇解释自己的思路。"
+   }
+  },
+  {
+   "id": "science-1208-task",
+   "type": "guided",
+   "icon": "✏️",
+   "title": {
+    "en": "Particle diagrams · Write or draw",
+    "zh": "粒子图 · 书写或绘图"
+   },
+   "intro": {
+    "en": "Try on paper before revealing the model answer.",
+    "zh": "先在纸上作答，再查看示范答案。"
+   },
+   "items": [
+    {
+     "section": {
+      "en": "Particle diagrams",
+      "zh": "粒子图"
+     },
+     "q": "Draw two identical pairs of circles. One circle in each pair is black and one is white. Is this a pure compound or a mixture?",
+     "qzh": "画两对相同的圆圈，每对一黑一白。这代表纯净的化合物还是混合物？",
+     "hint": {
+      "en": "Use the Main Book linked on this day.",
+      "zh": "查看当天链接的主课本章节。"
+     },
+     "steps": [
+      {
+       "en": "A pure compound. There is only one kind of particle, and each particle contains two different types of atom joined together.",
+       "zh": "纯净的化合物。只有一种粒子，每个粒子里有两种不同原子结合在一起。"
+      }
+     ],
+     "answer": "A pure compound. There is only one kind of particle, and each particle contains two different types of atom joined together.",
+     "why": {
+      "en": "Compare your reasoning with the model answer.",
+      "zh": "把你的思路与示范答案比较。"
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now explain my reasoning about particle diagrams.",
+    "zh": "我现在能用科学词汇解释自己的思路。"
+   }
+  },
+  {
+   "id": "science-1208-practice",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📝",
+   "title": {
+    "en": "Particle diagrams · Practice",
+    "zh": "粒子图 · 练习"
+   },
+   "subtitle": {
+    "en": "3 questions",
+    "zh": "3 道题"
+   },
+   "intro": {
+    "en": "Choose an answer and read the explanation.",
+    "zh": "选择答案，然后阅读解析。"
+   },
+   "questions": [
+    {
+     "q": "A box has blue-blue molecules and single red atoms, not joined to each other. What is the FULL name?",
+     "options": [
+      "mixture",
+      "mixture of two elements",
+      "mixture of two compounds",
+      "compound"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Blue-blue = an element (same atoms). Red atoms = another element. Two elements, not joined. Always write the FULL name in a test.",
+      "zh": "蓝蓝 = 一种元素，红原子 = 另一种元素，没有结合。考试要写完整的名称。"
+     },
+     "wrong": {
+      "mixture": {
+       "en": "Correct idea but not the FULL name. Tests want what is mixed: two elements.",
+       "zh": "思路对了，但不是完整的名称。考试要写出混合的是什么：两种单质。"
+      },
+      "mixture of two compounds": {
+       "en": "A compound needs DIFFERENT atoms joined. Blue-blue is the same atoms, and the red atoms are single, so both are elements.",
+       "zh": "化合物需要不同的原子结合。蓝-蓝是同种原子，红色是单个原子，所以两者都是单质。"
+      },
+      "compound": {
+       "en": "In a compound the different atoms are JOINED. Here blue and red are not joined to each other.",
+       "zh": "化合物里不同的原子是结合的。这里蓝和红没有连在一起。"
+      }
+     },
+     "qzh": "一个盒子里有“蓝-蓝”分子和单个的红色原子，彼此没有连在一起。它的完整名称是什么？",
+     "ozh": {
+      "mixture": "混合物",
+      "mixture of two elements": "两种单质的混合物",
+      "mixture of two compounds": "两种化合物的混合物",
+      "compound": "化合物"
+     },
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     }
+    },
+    {
+     "q": "A box has only blue-blue molecules. What is the FULL name?",
+     "options": [
+      "molecules",
+      "element (molecules)",
+      "compound",
+      "mixture"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Every particle is the same, and each one is the same atoms joined. Write \"element (molecules)\", not just \"molecules\".",
+      "zh": "每个粒子都一样，都是相同的原子结合。要写 element (molecules)，不能只写 molecules。"
+     },
+     "wrong": {
+      "molecules": {
+       "en": "\"Molecules\" only says atoms are joined; it does not name the substance. Tests want the full name: element (molecules).",
+       "zh": "molecules 只说原子连在一起，没有说出物质类型。考试要完整名称：element (molecules)。"
+      },
+      "compound": {
+       "en": "A compound needs DIFFERENT atoms joined. These are the same atoms (blue-blue).",
+       "zh": "化合物要不同的原子结合。这里是同种原子（蓝-蓝）。"
+      },
+      "mixture": {
+       "en": "A mixture needs at least two different substances. Every particle here is the same.",
+       "zh": "混合物至少要两种不同的物质。这里每个粒子都一样。"
+      }
+     },
+     "qzh": "一个盒子里只有“蓝-蓝”分子。它的完整名称是什么？",
+     "ozh": {
+      "molecules": "分子",
+      "element (molecules)": "单质（分子）",
+      "compound": "化合物",
+      "mixture": "混合物"
+     },
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     }
+    },
+    {
+     "q": "A particle diagram shows two kinds of particle, each made of only one kind of atom. This is a...",
+     "options": [
+      "mixture of two elements",
+      "compound",
+      "mixture of two compounds",
+      "pure element"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Two kinds of particle = mixture. Each particle one kind of atom = elements.",
+      "zh": "两种粒子 = 混合物。每个粒子只有一种原子 = 元素。"
+     },
+     "wrong": {
+      "compound": {
+       "en": "In a compound the different atoms are JOINED in each particle. Here each particle has only one kind of atom.",
+       "zh": "化合物的每个粒子里不同的原子是结合的。这里每个粒子只有一种原子。"
+      },
+      "mixture of two compounds": {
+       "en": "A compound particle has DIFFERENT atoms joined. These particles each have one kind of atom, so they are elements.",
+       "zh": "化合物粒子里有不同的原子结合。这些粒子每个只有一种原子，所以是单质。"
+      },
+      "pure element": {
+       "en": "A pure element has only ONE kind of particle. Here there are two kinds.",
+       "zh": "纯单质只有一种粒子。这里有两种。"
+      }
+     },
+     "qzh": "一张粒子图有两种粒子，每种都只由一种原子组成。这是……",
+     "ozh": {
+      "mixture of two elements": "两种单质的混合物",
+      "compound": "化合物",
+      "mixture of two compounds": "两种化合物的混合物",
+      "pure element": "纯单质"
+     },
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now explain my reasoning about particle diagrams.",
+    "zh": "我现在能用科学词汇解释自己的思路。"
+   }
+  },
   {
    "id": "class-20261209-maths",
    "type": "hwquiz",
@@ -1581,274 +2009,571 @@
    "subject": "maths"
   },
   {
-   "id": "hw-20261208-science",
+   "id": "hw-20261210-maths",
    "type": "hwquiz",
    "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "B",
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MS",
    "title": {
-    "en": "Science homework · B1, B2, B3",
-    "zh": "科学作业 · B1, B2, B3"
+    "en": "Maths homework · MS1, MS2",
+    "zh": "数学作业 · MS1, MS2"
    },
    "subtitle": {
     "en": "10 questions",
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Science Book pages first (B1, B2, B3), then answer. Look at the review, then try again until you get full marks.",
-    "zh": "先读科学课本页面（B1, B2, B3），再答题。看讲评，再重做，直到满分。"
+    "en": "Read the Maths Book pages first (MS1, MS2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MS1, MS2），再答题。看讲评，再重做，直到满分。"
    },
    "canNow": {
-    "en": "I can now answer questions on waves: the basics; sound: pitch and loudness; the ear and hearing.",
-    "zh": "我现在能回答关于波的基础知识；声音：音调和响度；耳朵和听觉的问题。"
+    "en": "I can now answer questions on line symmetry; rotational symmetry.",
+    "zh": "我现在能回答关于轴对称；旋转对称的问题。"
    },
    "questions": [
     {
-     "q": "In a transverse wave, the vibrations are ___ to the direction of travel.",
+     "q": "A corner of shape A is at (−4, −3). The matching corner of shape B is at (2, −3). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−4, −3)，图形 B 的对应顶点在 (2, −3)。A 是沿哪条线反射的？",
      "options": [
-      "perpendicular",
-      "parallel",
-      "opposite",
-      "unrelated"
+      "x = 6",
+      "y = −1",
+      "x = 0",
+      "x = −1"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
-      "en": "Perpendicular means at 90° (a right angle). In a transverse wave the particles move up and down while the wave travels forward.",
-      "zh": "perpendicular 是“垂直的”（90°）。横波的粒子上下振动，而波往前传。"
+      "en": "The mirror line is halfway between matching corners: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1. So the line is x = −1. Full answer: Shape A has been reflected in the line x = −1 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。所以是 x = −1。完整答案：Shape A has been reflected in the line x = −1 to give shape B。"
      },
      "wrong": {
-      "parallel": {
-       "en": "Parallel (same direction) describes a LONGITUDINAL wave.",
-       "zh": "parallel（同方向）描述的是纵波。"
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
       },
-      "opposite": {
-       "en": "Opposite would be backwards along the line, which is still parallel, not at 90°.",
-       "zh": "相反是沿着直线往回，还是平行，不是 90°。"
+      "y = −1": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
       },
-      "unrelated": {
-       "en": "The vibration direction is always related to the travel direction: 90° for transverse, parallel for longitudinal.",
-       "zh": "振动方向和传播方向一定有关系：横波是 90°，纵波是平行。"
+      "x = 0": {
+       "en": "Close, but check the halfway point again: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1.",
+       "zh": "接近了，再算一次中点：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。"
       }
      },
-     "qzh": "横波的振动方向和传播方向是 ___ 的。",
-     "ozh": {
-      "perpendicular": "垂直",
-      "parallel": "平行",
-      "opposite": "相反",
-      "unrelated": "没有关系"
-     },
-     "example": {
-      "en": "Shake a rope up and down: the wave goes along but the rope moves up and down (transverse, 90°). Push a slinky: coils move the same way the wave goes (longitudinal, like sound).",
-      "zh": "上下抖绳子：波向前走，绳子上下动（横波，90°）。推弹簧：线圈和波同方向动（纵波，像声音）。"
-     },
-     "img": "lyra/b1-transverse.svg"
+     "img": "lyra/ms6-describe.svg"
     },
     {
-     "q": "A wave transfers ___ from one place to another.",
+     "q": "How many lines of symmetry does a rectangle have?",
+     "qzh": "长方形有几条对称轴？",
      "options": [
-      "energy",
-      "particles",
-      "water",
-      "air"
+      "1",
+      "3",
+      "2",
+      "4"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
-      "en": "A wave carries ENERGY from one place to another, but the particles only vibrate and stay where they are. (A duck on a wave bobs up and down; it does not travel with the wave.)",
-      "zh": "波把能量从一个地方传到另一个地方，但粒子只是振动，留在原地。（水面上的鸭子只是上下浮动，不会跟着波走。）"
+      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
+      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
      },
      "wrong": {
-      "particles": {
-       "en": "The particles only vibrate about one spot. They do not travel along with the wave.",
-       "zh": "粒子只在一个位置附近振动，不会跟着波一起走。"
+      "1": {
+       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
+       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
       },
-      "water": {
-       "en": "In a water wave the water moves up and down, but it does not travel across the ocean. Energy does.",
-       "zh": "水波里的水只是上下动，不会横穿大海。传过去的是能量。"
+      "3": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       },
-      "air": {
-       "en": "In sound, air particles vibrate back and forth but stay in place. Only the energy moves along.",
-       "zh": "声音里的空气粒子前后振动但留在原地，只有能量往前传。"
+      "4": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       }
      },
-     "qzh": "波把 ___ 从一个地方传到另一个地方。",
-     "ozh": {
-      "energy": "能量",
-      "particles": "粒子",
-      "water": "水",
-      "air": "空气"
-     },
-     "example": {
-      "en": "Drop a stone in a pond: ripples spread out, but the water itself stays in place. A wave carries energy, not stuff.",
-      "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
-     },
-     "img": "lyra/b1-wave.svg"
+     "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "A bigger amplitude gives a...",
+     "q": "What is the order of rotational symmetry of a square?",
+     "qzh": "正方形的旋转对称阶数是多少？",
      "options": [
-      "louder sound",
-      "higher pitch"
+      "3",
+      "8",
+      "4",
+      "0"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
-      "en": "Loudness depends on amplitude: bigger vibrations carry more energy, so the sound is louder.",
-      "zh": "响度取决于振幅：振动越大能量越多，声音越响。"
+      "en": "A square matches at 90°, 180°, 270° and 360°: order 4.",
+      "zh": "正方形在 90°、180°、270°、360° 重合：4 阶。"
      },
      "wrong": {
-      "higher pitch": {
-       "en": "Pitch depends on FREQUENCY, not amplitude.",
-       "zh": "音调取决于频率，不是振幅。"
-      }
-     },
-     "qzh": "振幅越大，……",
-     "ozh": {
-      "louder sound": "声音越响",
-      "higher pitch": "音调越高"
-     }
-    },
-    {
-     "q": "50 waves pass a point in 2 seconds. What is the frequency?",
-     "options": [
-      "25 Hz",
-      "100 Hz",
-      "52 Hz",
-      "48 Hz"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Frequency = number of waves ÷ time in seconds. 50 ÷ 2 = 25 waves every second = 25 Hz (hertz means waves per second).",
-      "zh": "频率 = 波的数量 ÷ 时间（秒）。50 ÷ 2 = 每秒 25 个波 = 25 Hz（赫兹就是每秒几个波）。"
-     },
-     "wrong": {
-      "100 Hz": {
-       "en": "100 is 50 × 2: it multiplied by the time. Frequency is per second, so divide by the time.",
-       "zh": "100 是 50 × 2，乘了时间。频率是每秒多少，要除以时间。"
+      "3": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 4.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：4 次。"
       },
-      "52 Hz": {
-       "en": "52 is 50 + 2. The formula divides waves by time.",
-       "zh": "52 是 50 + 2。公式是波数除以时间。"
+      "8": {
+       "en": "Too many. Turn the square slowly through 360°: it only matches its outline 4 times.",
+       "zh": "太多了。把正方形慢慢转一整圈：它只重合 4 次。"
       },
-      "48 Hz": {
-       "en": "48 is 50 − 2. The formula divides waves by time.",
-       "zh": "48 是 50 − 2。公式是波数除以时间。"
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
       }
      },
-     "qzh": "2 秒内有 50 个波经过一个点。频率是多少？",
-     "example": {
-      "en": "Frequency = waves per second. 5 waves pass you in 1 second = 5 Hz.",
-      "zh": "频率 = 每秒经过的波数。1 秒有 5 个波经过 = 5 Hz。"
-     },
-     "img": "lyra/b1-frequency.svg"
+     "img": "lyra/ms2-orders.svg"
     },
     {
-     "q": "Which order is correct for sound going into the ear?",
+     "q": "A square has how many lines of symmetry?",
+     "qzh": "正方形有几条对称轴？",
      "options": [
-      "pinna → auditory canal → eardrum → ossicles → cochlea",
-      "eardrum → pinna → cochlea → ossicles → auditory canal",
-      "cochlea → ossicles → eardrum → auditory canal → pinna",
-      "pinna → eardrum → auditory canal → cochlea → ossicles"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Outside to inside: pinna, auditory canal, eardrum, ossicles, cochlea, then the auditory nerve to the brain.",
-      "zh": "从外到内：耳廓、外耳道、鼓膜、听小骨、耳蜗，再由听神经传到大脑。"
-     },
-     "wrong": {
-      "eardrum → pinna → cochlea → ossicles → auditory canal": {
-       "en": "Sound enters at the pinna (the outside part), not the eardrum.",
-       "zh": "声音从耳廓（外面的部分）进来，不是鼓膜。"
-      },
-      "cochlea → ossicles → eardrum → auditory canal → pinna": {
-       "en": "This is the right list but backwards, from inside to outside.",
-       "zh": "顺序对，但是反过来了，是从里到外。"
-      },
-      "pinna → eardrum → auditory canal → cochlea → ossicles": {
-       "en": "The auditory canal comes BEFORE the eardrum (it leads to it), and the ossicles come before the cochlea.",
-       "zh": "耳道在鼓膜前面（通向鼓膜），听小骨在耳蜗前面。"
-      }
-     },
-     "qzh": "声音进入耳朵的正确顺序是哪个？",
-     "ozh": {
-      "pinna → auditory canal → eardrum → ossicles → cochlea": "耳廓 → 耳道 → 鼓膜 → 听小骨 → 耳蜗",
-      "eardrum → pinna → cochlea → ossicles → auditory canal": "鼓膜 → 耳廓 → 耳蜗 → 听小骨 → 耳道",
-      "cochlea → ossicles → eardrum → auditory canal → pinna": "耳蜗 → 听小骨 → 鼓膜 → 耳道 → 耳廓",
-      "pinna → eardrum → auditory canal → cochlea → ossicles": "耳廓 → 鼓膜 → 耳道 → 耳蜗 → 听小骨"
-     },
-     "example": {
-      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
-      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
-     },
-     "img": "lyra/b3-ear.svg"
-    },
-    {
-     "q": "Sound waves are...",
-     "options": [
-      "longitudinal",
-      "transverse"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Particles vibrate parallel to the direction of travel.",
-      "zh": "粒子振动方向和传播方向平行。"
-     },
-     "wrong": {
-      "transverse": {
-       "en": "In a transverse wave particles move at 90° (up and down). Sound particles move back and forth along the direction of travel.",
-       "zh": "横波的粒子成 90°（上下）振动。声音的粒子是沿着传播方向前后振动。"
-      }
-     },
-     "qzh": "声波是……",
-     "ozh": {
-      "longitudinal": "纵波",
-      "transverse": "横波"
-     }
-    },
-    {
-     "q": "A higher frequency gives a...",
-     "options": [
-      "higher pitch",
-      "louder sound"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Pitch depends on frequency: more vibrations each second = a higher note.",
-      "zh": "音调取决于频率：每秒振动越多，音越高。"
-     },
-     "wrong": {
-      "louder sound": {
-       "en": "Loudness depends on AMPLITUDE, not frequency.",
-       "zh": "响度取决于振幅，不是频率。"
-      }
-     },
-     "qzh": "频率越高，……",
-     "ozh": {
-      "higher pitch": "音调越高",
-      "louder sound": "声音越响"
-     }
-    },
-    {
-     "q": "Water waves on a pond are...",
-     "options": [
-      "longitudinal",
-      "transverse"
+      "2",
+      "4"
      ],
      "answer": 1,
      "why": {
-      "en": "The water moves up and down, at 90° to the way the wave travels.",
-      "zh": "水上下运动，和波传播方向成 90°。"
+      "en": "A square has 4: one across, one down, and both diagonals. All 4 folds match.",
+      "zh": "正方形有 4 条：横一条、竖一条，还有两条对角线。4 种折法都能重合。"
      },
      "wrong": {
-      "longitudinal": {
-       "en": "In a longitudinal wave particles move back and forth ALONG the direction of travel. The water moves up and down, at 90°.",
-       "zh": "纵波的粒子沿着传播方向前后动。水是上下动的，成 90°。"
+      "2": {
+       "en": "2 is only the across and down lines. A square ALSO folds perfectly along both diagonals.",
+       "zh": "2 条只算了横竖两条。正方形沿两条对角线对折也能完全重合。"
+      }
+     }
+    },
+    {
+     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
+     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
+     "options": [
+      "(−3, 2)",
+      "(3, −1)",
+      "(−3, −2)",
+      "(3, −2)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
+      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
+     },
+     "wrong": {
+      "(−3, 2)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
+      },
+      "(3, −1)": {
+       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
+      },
+      "(−3, −2)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
       }
      },
-     "qzh": "池塘上的水波是……",
-     "ozh": {
-      "longitudinal": "纵波",
-      "transverse": "横波"
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "Reflect the point (3, 2) in y = −x. Where does it go?",
+     "qzh": "把点 (3, 2) 沿直线 y = −x反射。它到哪里？",
+     "options": [
+      "(2, 3)",
+      "(−3, −2)",
+      "(−2, 3)",
+      "(−2, −3)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "In y = −x the two numbers swap AND both change sign: (3, 2) → (−2, −3).",
+      "zh": "沿 y = −x 反射，两个数交换，并且都变号：(3, 2) → (−2, −3)。"
+     },
+     "wrong": {
+      "(2, 3)": {
+       "en": "This swaps the numbers. Swapping is only for the line y = x.",
+       "zh": "这是交换两个数，只适用于直线 y = x。"
+      },
+      "(−3, −2)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      },
+      "(−2, 3)": {
+       "en": "Check the rule for y = −x in the table: this is not it.",
+       "zh": "再看一下表里 y = −x 的规律：不是这样。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of an isosceles triangle?",
+     "qzh": "等腰三角形的旋转对称阶数是多少？",
+     "options": [
+      "0",
+      "2",
+      "1",
+      "4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "An isosceles triangle only matches at 360°: order 1, which means no rotational symmetry.",
+      "zh": "等腰三角形只在 360° 重合：1 阶，也就是没有旋转对称。"
+     },
+     "wrong": {
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
+      },
+      "2": {
+       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
+       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
+      },
+      "4": {
+       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
+       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of a regular hexagon?",
+     "qzh": "正六边形的旋转对称阶数是多少？",
+     "options": [
+      "0",
+      "4",
+      "3",
+      "6"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "A regular hexagon matches every 60°: 6 times in a full turn, order 6.",
+      "zh": "正六边形每 60° 重合一次：一整圈 6 次，6 阶。"
+     },
+     "wrong": {
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
+      },
+      "4": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 6.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：6 次。"
+      },
+      "3": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 6.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：6 次。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of a regular hexagon?",
+     "qzh": "正六边形的旋转对称阶数是多少？",
+     "options": [
+      "6",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A regular hexagon has 6 equal sides. It matches every 60°, so 6 times in a full turn.",
+      "zh": "正六边形有 6 条相等的边，每转 60° 重合一次，一整圈 6 次。"
+     },
+     "wrong": {
+      "3": {
+       "en": "3 is the order of an equilateral triangle. A regular hexagon has 6 sides, so order 6.",
+       "zh": "3 是等边三角形的阶数。正六边形有 6 条边，所以是 6 阶。"
+      }
      }
+    },
+    {
+     "q": "What is the order of rotational symmetry of a square?",
+     "qzh": "正方形的旋转对称阶数是多少？",
+     "options": [
+      "3",
+      "8",
+      "4",
+      "0"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A square matches at 90°, 180°, 270° and 360°: order 4.",
+      "zh": "正方形在 90°、180°、270°、360° 重合：4 阶。"
+     },
+     "wrong": {
+      "3": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 4.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：4 次。"
+      },
+      "8": {
+       "en": "Too many. Turn the square slowly through 360°: it only matches its outline 4 times.",
+       "zh": "太多了。把正方形慢慢转一整圈：它只重合 4 次。"
+      },
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    }
+   ]
+  },
+  {
+   "id": "hw-20261211-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "C",
+   "title": {
+    "en": "Science homework · C1",
+    "zh": "科学作业 · C1"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (C1), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（C1），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on nutrients and a balanced diet.",
+    "zh": "我现在能回答关于营养素与均衡饮食的问题。"
+   },
+   "questions": [
+    {
+     "q": "Not enough iron in the diet causes...",
+     "qzh": "饮食中缺铁会导致……",
+     "options": [
+      "anaemia",
+      "scurvy",
+      "obesity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "anaemia": "贫血",
+      "scurvy": "坏血病",
+      "obesity": "肥胖"
+     },
+     "why": {
+      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
+      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
+     },
+     "wrong": {
+      "scurvy": {
+       "en": "Scurvy comes from too little vitamin C.",
+       "zh": "坏血病是缺乏维生素 C 造成的。"
+      },
+      "obesity": {
+       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
+       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
+      }
+     }
+    },
+    {
+     "q": "Fibre is...",
+     "qzh": "纤维是……",
+     "options": [
+      "the part of plant food that cannot be digested",
+      "a mineral for strong bones",
+      "a type of fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
+      "a mineral for strong bones": "对骨骼有益的矿物质",
+      "a type of fat": "一种脂肪"
+     },
+     "why": {
+      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
+      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
+     },
+     "wrong": {
+      "a mineral for strong bones": {
+       "en": "That is calcium, a mineral.",
+       "zh": "那是钙，一种矿物质。"
+      },
+      "a type of fat": {
+       "en": "Fat stores energy. Fibre gives no energy at all.",
+       "zh": "脂肪储存能量。纤维完全不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient gives the body energy most quickly?",
+     "qzh": "哪种营养素最快地给身体能量？",
+     "options": [
+      "carbohydrate",
+      "protein",
+      "minerals"
+     ],
+     "answer": 0,
+     "ozh": {
+      "carbohydrate": "碳水化合物",
+      "protein": "蛋白质",
+      "minerals": "矿物质"
+     },
+     "why": {
+      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
+      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Protein is mainly for growth and repair.",
+       "zh": "蛋白质主要用于生长和修复。"
+      },
+      "minerals": {
+       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
+       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient is needed for growth and repair?",
+     "qzh": "哪种营养素用于生长和修复？",
+     "options": [
+      "protein",
+      "carbohydrate",
+      "fibre"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protein": "蛋白质",
+      "carbohydrate": "碳水化合物",
+      "fibre": "纤维"
+     },
+     "why": {
+      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
+      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
+     },
+     "wrong": {
+      "carbohydrate": {
+       "en": "Carbohydrate gives ENERGY, not growth and repair.",
+       "zh": "碳水化合物提供能量，不是生长和修复。"
+      },
+      "fibre": {
+       "en": "Fibre cannot even be digested. It helps food move through the gut.",
+       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
+      }
+     }
+    },
+    {
+     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
+     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
+     "options": [
+      "vitamin C",
+      "protein",
+      "fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "vitamin C": "维生素 C",
+      "protein": "蛋白质",
+      "fat": "脂肪"
+     },
+     "why": {
+      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
+      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
+       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
+      },
+      "fat": {
+       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
+       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient stores energy and keeps the body warm?",
+     "qzh": "哪种营养素储存能量并让身体保暖？",
+     "options": [
+      "fat",
+      "vitamins",
+      "water"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fat": "脂肪",
+      "vitamins": "维生素",
+      "water": "水"
+     },
+     "why": {
+      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
+      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
+     },
+     "wrong": {
+      "vitamins": {
+       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
+       "zh": "维生素少量需要，用于保持健康，不储存能量。"
+      },
+      "water": {
+       "en": "Water gives no energy.",
+       "zh": "水不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "Co (small o) is...",
+     "options": [
+      "cobalt, an element",
+      "carbon monoxide, a compound"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "One capital letter = one element: cobalt.",
+      "zh": "一个大写字母 = 一种元素：钴。"
+     },
+     "wrong": {
+      "carbon monoxide, a compound": {
+       "en": "Carbon monoxide is CO, with two CAPITAL letters. A small o belongs to the same symbol: Co = cobalt.",
+       "zh": "一氧化碳是 CO，两个大写字母。小写的 o 属于同一个符号：Co = 钴。"
+      }
+     },
+     "qzh": "Co（小写 o）是……",
+     "ozh": {
+      "cobalt, an element": "钴，一种单质",
+      "carbon monoxide, a compound": "一氧化碳，一种化合物"
+     }
+    },
+    {
+     "q": "The angle of incidence is 30°. The angle of reflection is...",
+     "options": [
+      "60°",
+      "90°",
+      "150°",
+      "30°"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Law of reflection: the angle of incidence EQUALS the angle of reflection, both measured from the normal. 30° in, 30° out.",
+      "zh": "反射定律：入射角等于反射角，都从法线量。入射 30°，反射也是 30°。"
+     },
+     "wrong": {
+      "60°": {
+       "en": "60° is 90° − 30°, the angle from the mirror surface. Angles are measured from the normal, so it stays 30°.",
+       "zh": "60° 是 90° − 30°，是从镜面量的。角要从法线量，所以还是 30°。"
+      },
+      "90°": {
+       "en": "90° is the angle between the normal and the mirror.",
+       "zh": "90° 是法线和镜面之间的角。"
+      },
+      "150°": {
+       "en": "150° is 180° − 30°. The law says the two angles are equal.",
+       "zh": "150° 是 180° − 30°。定律说两个角相等。"
+      }
+     },
+     "qzh": "入射角是 30°。反射角是……",
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
     },
     {
      "q": "In a longitudinal wave, a region where particles are close together is a...",
@@ -1891,225 +2616,60 @@
      "img": "lyra/b1-transverse.svg"
     },
     {
-     "q": "Which is the correct order as sound travels into the ear?",
+     "q": "Which feature of a villus helps absorption?",
+     "qzh": "绒毛的哪个特点有助于吸收？",
      "options": [
-      "pinna, auditory canal, eardrum, ossicles, cochlea, auditory nerve",
-      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve",
-      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve",
-      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna"
+      "a wall only one cell thick",
+      "a thick muscle wall",
+      "a covering of hair"
      ],
      "answer": 0,
+     "ozh": {
+      "a wall only one cell thick": "只有一个细胞厚的壁",
+      "a thick muscle wall": "很厚的肌肉壁",
+      "a covering of hair": "覆盖着毛发"
+     },
      "why": {
-      "en": "Collect, carry, vibrate, amplify, convert, send to the brain.",
-      "zh": "收集、传送、振动、放大、转换、送到大脑。"
+      "en": "A very thin wall means molecules have only a short distance to travel into the blood.",
+      "zh": "壁很薄，分子进入血液的距离很短。"
      },
      "wrong": {
-      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve": {
-       "en": "Sound enters at the PINNA first, then travels down the canal to the eardrum.",
-       "zh": "声音先进入耳廓，再沿耳道到鼓膜。"
+      "a thick muscle wall": {
+       "en": "A thick wall would SLOW absorption: a longer distance to cross.",
+       "zh": "厚壁会减慢吸收：要穿过的距离更长。"
       },
-      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve": {
-       "en": "The canal comes BEFORE the eardrum (it leads to it), and the ossicles come before the cochlea.",
-       "zh": "耳道在鼓膜前面（通向鼓膜），听小骨在耳蜗前面。"
-      },
-      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna": {
-       "en": "This is the right list but backwards, from the brain outwards.",
-       "zh": "顺序对，但反过来了，是从大脑往外。"
+      "a covering of hair": {
+       "en": "Villi are not hair. They are folds of the lining full of blood vessels.",
+       "zh": "绒毛不是毛发，是充满血管的内壁褶皱。"
       }
-     },
-     "qzh": "声音进入耳朵的正确顺序是哪个？",
-     "ozh": {
-      "pinna, auditory canal, eardrum, ossicles, cochlea, auditory nerve": "耳廓、耳道、鼓膜、听小骨、耳蜗、听神经",
-      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve": "鼓膜、耳廓、耳蜗、听小骨、耳道、听神经",
-      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve": "耳廓、鼓膜、耳道、耳蜗、听小骨、听神经",
-      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna": "听神经、耳蜗、听小骨、鼓膜、耳道、耳廓"
-     },
-     "example": {
-      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
-      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
-     },
-     "img": "lyra/b3-ear.svg"
+     }
     }
    ]
   },
   {
-   "id": "hw-20261210-maths",
+   "id": "hol-20261212-maths",
    "type": "hwquiz",
    "timed": false,
    "icon": "📐",
    "subject": "maths",
    "part": "MS",
    "title": {
-    "en": "Maths homework · MS1, MS2",
-    "zh": "数学作业 · MS1, MS2"
+    "en": "Holiday new chapter · Maths homework · MS3",
+    "zh": "假期新课 · 数学作业 · MS3"
    },
    "subtitle": {
     "en": "10 questions",
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Maths Book pages first (MS1, MS2), then answer. Look at the review, then try again until you get full marks.",
-    "zh": "先读数学课本页面（MS1, MS2），再答题。看讲评，再重做，直到满分。"
+    "en": "Holiday new chapter: about 20 to 30 minutes. A new chapter you learn on your own. Read the Maths Book pages first (MS3), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "假期新课：大约 20 到 30 分钟。这是你自己学的新章节。先读数学课本页面（MS3），再答题。看讲评，再重做，直到满分。"
    },
    "canNow": {
-    "en": "I can now answer questions on line symmetry; rotational symmetry.",
-    "zh": "我现在能回答关于轴对称；旋转对称的问题。"
+    "en": "I can now answer questions on reflect a shape in a horizontal or vertical line.",
+    "zh": "我现在能回答关于沿水平线或竖直线反射图形的问题。"
    },
    "questions": [
-    {
-     "q": "A corner of shape A is at (−3, 1). The matching corner of shape B is at (−3, −5). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (−3, 1)，图形 B 的对应顶点在 (−3, −5)。A 是沿哪条线反射的？",
-     "options": [
-      "y = −2",
-      "y = 6",
-      "x = −2",
-      "y = −1"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The mirror line is halfway between matching corners: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
-     },
-     "wrong": {
-      "y = 6": {
-       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
-       "zh": "这是两个顶点之间的距离。镜面线在中点。"
-      },
-      "x = −2": {
-       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
-       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
-      },
-      "y = −1": {
-       "en": "Close, but check the halfway point again: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2.",
-       "zh": "接近了，再算一次中点：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。"
-      }
-     },
-     "img": "lyra/ms6-describe.svg"
-    },
-    {
-     "q": "What is the order of rotational symmetry of a regular hexagon?",
-     "qzh": "正六边形的旋转对称阶数是多少？",
-     "options": [
-      "0",
-      "4",
-      "3",
-      "6"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "A regular hexagon matches every 60°: 6 times in a full turn, order 6.",
-      "zh": "正六边形每 60° 重合一次：一整圈 6 次，6 阶。"
-     },
-     "wrong": {
-      "0": {
-       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
-       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
-      },
-      "4": {
-       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 6.",
-       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：6 次。"
-      },
-      "3": {
-       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 6.",
-       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：6 次。"
-      }
-     },
-     "img": "lyra/ms2-orders.svg"
-    },
-    {
-     "q": "Reflect the point (2, 5) in y = x. Where does it go?",
-     "qzh": "把点 (2, 5) 沿直线 y = x反射。它到哪里？",
-     "options": [
-      "(−5, −2)",
-      "(−2, 5)",
-      "(2, −5)",
-      "(5, 2)"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "In y = x the two numbers swap places: (2, 5) → (5, 2).",
-      "zh": "沿 y = x 反射，两个数交换位置：(2, 5) → (5, 2)。"
-     },
-     "wrong": {
-      "(−5, −2)": {
-       "en": "This swaps and changes both signs. That is only for the line y = −x.",
-       "zh": "这是交换并都变号，只适用于直线 y = −x。"
-      },
-      "(−2, 5)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for y = x.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 y = x。"
-      },
-      "(2, −5)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = x.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = x。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
-    },
-    {
-     "q": "What is the order of rotational symmetry of a parallelogram?",
-     "qzh": "平行四边形的旋转对称阶数是多少？",
-     "options": [
-      "1",
-      "2",
-      "3",
-      "4"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "A parallelogram matches at 180° and 360°: order 2. It has rotational symmetry but no lines of symmetry.",
-      "zh": "平行四边形在 180° 和 360° 重合：2 阶。它有旋转对称，但没有对称轴。"
-     },
-     "wrong": {
-      "1": {
-       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 2.",
-       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：2 次。"
-      },
-      "3": {
-       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
-       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
-      },
-      "4": {
-       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
-       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
-      }
-     },
-     "img": "lyra/ms2-orders.svg"
-    },
-    {
-     "q": "How many lines of symmetry does a square have?",
-     "qzh": "正方形有几条对称轴？",
-     "options": [
-      "2",
-      "3",
-      "5",
-      "4"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "A square has 4 lines of symmetry: across, down, and both diagonals.",
-      "zh": "正方形有 4 条对称轴：横、竖，还有两条对角线。"
-     },
-     "wrong": {
-      "2": {
-       "en": "Too few. Look again: the square has 4 lines where both halves match.",
-       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
-      },
-      "3": {
-       "en": "Too few. Look again: the square has 4 lines where both halves match.",
-       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
-      },
-      "5": {
-       "en": "Too many. Fold the square along each line you counted: only 4 folds work.",
-       "zh": "太多了。沿你数的每条线对折正方形：只有 4 条能完全重合。"
-      }
-     },
-     "img": "lyra/ms1-lines.svg"
-    },
     {
      "q": "How many lines of symmetry does an equilateral triangle have?",
      "qzh": "等边三角形有几条对称轴？",
@@ -2141,34 +2701,84 @@
      "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "A corner of shape A is at (1, 4). The matching corner of shape B is at (7, 4). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (1, 4)，图形 B 的对应顶点在 (7, 4)。A 是沿哪条线反射的？",
+     "q": "A corner is 4 squares ABOVE a horizontal mirror line. Where is its image?",
+     "qzh": "一个顶点在水平镜面线上方 4 格。它的像在哪？",
      "options": [
-      "x = 6",
-      "x = 4",
-      "y = 4",
-      "x = 5"
+      "4 squares below the line",
+      "4 squares to the right"
+     ],
+     "answer": 0,
+     "ozh": {
+      "4 squares below the line": "线下方 4 格",
+      "4 squares to the right": "右边 4 格"
+     },
+     "why": {
+      "en": "For a horizontal line, the point moves straight down: the same 4 squares on the other side.",
+      "zh": "水平线反射，点竖直往下走：在另一边同样 4 格。"
+     },
+     "wrong": {
+      "4 squares to the right": {
+       "en": "Moving right is for a vertical line. For a horizontal line the point moves up or down.",
+       "zh": "向右走是竖直线的情况。水平线反射是上下走。"
+      }
+     }
+    },
+    {
+     "q": "After a reflection, the image is...",
+     "qzh": "反射之后，像……",
+     "options": [
+      "the same size and shape, but flipped",
+      "bigger"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the same size and shape, but flipped": "大小形状相同，但翻过来了",
+      "bigger": "变大了"
+     },
+     "why": {
+      "en": "A reflection only flips the shape. Size and shape stay exactly the same.",
+      "zh": "反射只是把图形翻过来，大小和形状完全不变。"
+     },
+     "wrong": {
+      "bigger": {
+       "en": "Changing the size is an enlargement, not a reflection.",
+       "zh": "改变大小是放大，不是反射。"
+      }
+     }
+    },
+    {
+     "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
+     "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
+     "options": [
+      "(1, −3)",
+      "(1, −5)",
+      "(−3, 3)",
+      "(1, −4)"
      ],
      "answer": 1,
      "why": {
-      "en": "The mirror line is halfway between matching corners: (1 + 7) ÷ 2 = 8 ÷ 2 = 4. So the line is x = 4. Full answer: Shape A has been reflected in the line x = 4 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。所以是 x = 4。完整答案：Shape A has been reflected in the line x = 4 to give shape B。"
+      "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
+      "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
      },
      "wrong": {
-      "x = 6": {
-       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
-       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      "(1, −3)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = −1.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = −1。"
       },
-      "y = 4": {
-       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
-       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      "(−3, 3)": {
+       "en": "In a horizontal line like y = −1 the x never changes. Only y moves.",
+       "zh": "在水平的线 y = −1 中反射，x 不变，只有 y 变。"
       },
-      "x = 5": {
-       "en": "Close, but check the halfway point again: (1 + 7) ÷ 2 = 8 ÷ 2 = 4.",
-       "zh": "接近了，再算一次中点：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。"
+      "(1, −4)": {
+       "en": "Count the squares from the point to y = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 y = −1 的格数。像必须在另一边相同的距离。"
       }
      },
-     "img": "lyra/ms6-describe.svg"
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
     },
     {
      "q": "Reflect the point (−4, 1) in the y-axis. Where does it go?",
@@ -2205,25 +2815,89 @@
      "img": "lyra/ms5-rules.svg"
     },
     {
-     "q": "How many lines of symmetry does a rectangle have?",
-     "qzh": "长方形有几条对称轴？",
+     "q": "Reflect the point (−3, 4) in x = −1. Where does it go?",
+     "qzh": "把点 (−3, 4) 沿直线 x = −1反射。它到哪里？",
      "options": [
-      "1",
-      "3",
-      "2",
-      "4"
+      "(3, 4)",
+      "(−3, −6)",
+      "(1, 4)",
+      "(0, 4)"
      ],
      "answer": 2,
      "why": {
-      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
-      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
+      "en": "(−3, 4) is 2 squares left of x = −1, so the image is 2 right of it: x = 1. The y stays 4. Answer: (1, 4).",
+      "zh": "(−3, 4) 在 x = −1 的左边 2 格，所以像在它的右边 2 格：x = 1。y 不变，还是 4。答案：(1, 4)。"
+     },
+     "wrong": {
+      "(3, 4)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = −1.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = −1。"
+      },
+      "(−3, −6)": {
+       "en": "In a vertical line like x = −1 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = −1 中反射，y 不变，只有 x 变。"
+      },
+      "(0, 4)": {
+       "en": "Count the squares from the point to x = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = −1 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "A corner of shape A is at (1, 4). The matching corner of shape B is at (7, 4). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (1, 4)，图形 B 的对应顶点在 (7, 4)。A 是沿哪条线反射的？",
+     "options": [
+      "x = 6",
+      "x = 4",
+      "y = 4",
+      "x = 5"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (1 + 7) ÷ 2 = 8 ÷ 2 = 4. So the line is x = 4. Full answer: Shape A has been reflected in the line x = 4 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。所以是 x = 4。完整答案：Shape A has been reflected in the line x = 4 to give shape B。"
+     },
+     "wrong": {
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "y = 4": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      },
+      "x = 5": {
+       "en": "Close, but check the halfway point again: (1 + 7) ÷ 2 = 8 ÷ 2 = 4.",
+       "zh": "接近了，再算一次中点：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "How many lines of symmetry does a parallelogram have?",
+     "qzh": "平行四边形有几条对称轴？",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A parallelogram has 0 lines of symmetry. No fold makes the halves match, not even the diagonals.",
+      "zh": "平行四边形有 0 条对称轴。怎么折两半都不重合，对角线也不行。"
      },
      "wrong": {
       "1": {
-       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
-       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       },
-      "3": {
+      "2": {
        "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
        "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       },
@@ -2267,33 +2941,237 @@
       "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
      },
      "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "How many lines of symmetry does a square have?",
+     "qzh": "正方形有几条对称轴？",
+     "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "A square has 4 lines of symmetry: across, down, and both diagonals.",
+      "zh": "正方形有 4 条对称轴：横、竖，还有两条对角线。"
+     },
+     "wrong": {
+      "2": {
+       "en": "Too few. Look again: the square has 4 lines where both halves match.",
+       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
+      },
+      "3": {
+       "en": "Too few. Look again: the square has 4 lines where both halves match.",
+       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
+      },
+      "5": {
+       "en": "Too many. Fold the square along each line you counted: only 4 folds work.",
+       "zh": "太多了。沿你数的每条线对折正方形：只有 4 条能完全重合。"
+      }
+     },
+     "img": "lyra/ms1-lines.svg"
     }
    ]
   },
   {
-   "id": "hw-20261211-science",
+   "id": "hol-20261213-science",
    "type": "hwquiz",
    "timed": false,
    "icon": "🔬",
    "subject": "science",
-   "part": "A",
+   "part": "C",
    "title": {
-    "en": "Science homework · A4, A5",
-    "zh": "科学作业 · A4, A5"
+    "en": "Holiday new chapter · Science homework · C2",
+    "zh": "假期新课 · 科学作业 · C2"
    },
    "subtitle": {
     "en": "10 questions",
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Science Book pages first (A4, A5), then answer. Look at the review, then try again until you get full marks.",
-    "zh": "先读科学课本页面（A4, A5），再答题。看讲评，再重做，直到满分。"
+    "en": "Holiday new chapter: about 20 to 30 minutes. A new chapter you learn on your own. Read the Science Book pages first (C2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "假期新课：大约 20 到 30 分钟。这是你自己学的新章节。先读科学课本页面（C2），再答题。看讲评，再重做，直到满分。"
    },
    "canNow": {
-    "en": "I can now answer questions on chemical symbols and formulae; word equations and naming compounds.",
-    "zh": "我现在能回答关于化学符号和化学式；文字方程式和化合物命名的问题。"
+    "en": "I can now answer questions on food tests.",
+    "zh": "我现在能回答关于食物检测的问题。"
    },
    "questions": [
+    {
+     "q": "Which test shows PROTEIN?",
+     "qzh": "哪个检测能显示蛋白质？",
+     "options": [
+      "biuret test: turns purple",
+      "iodine test: turns blue-black",
+      "Benedict's test: turns brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "biuret test: turns purple": "双缩脲检测：变紫色",
+      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
+      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
+     },
+     "why": {
+      "en": "Biuret solution turns from blue to purple when protein is there.",
+      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
+     },
+     "wrong": {
+      "iodine test: turns blue-black": {
+       "en": "That is the test for starch.",
+       "zh": "那是检测淀粉的。"
+      },
+      "Benedict's test: turns brick-red": {
+       "en": "That is the test for sugar.",
+       "zh": "那是检测糖的。"
+      }
+     }
+    },
+    {
+     "q": "Iodine solution turns blue-black. What is in the food?",
+     "qzh": "碘液变成蓝黑色。食物里有什么？",
+     "options": [
+      "starch",
+      "sugar",
+      "protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "starch": "淀粉",
+      "sugar": "糖",
+      "protein": "蛋白质"
+     },
+     "why": {
+      "en": "Blue-black with iodine is the positive result for starch.",
+      "zh": "碘液变蓝黑色是淀粉的阳性结果。"
+     },
+     "wrong": {
+      "sugar": {
+       "en": "Sugar is tested with Benedict's solution and heat. It turns brick-red, not blue-black.",
+       "zh": "糖要用本尼迪克特溶液加热检测，会变砖红色，不是蓝黑色。"
+      },
+      "protein": {
+       "en": "Protein is tested with biuret solution. It turns purple.",
+       "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
+      }
+     }
+    },
+    {
+     "q": "To get a lumpy food ready for testing, you first...",
+     "qzh": "要检测有块的食物，首先……",
+     "options": [
+      "crush and dissolve it in water, then filter",
+      "heat it until it burns",
+      "add iodine to the dry food"
+     ],
+     "answer": 0,
+     "ozh": {
+      "crush and dissolve it in water, then filter": "捣碎并溶解在水中，再过滤",
+      "heat it until it burns": "加热直到烧焦",
+      "add iodine to the dry food": "直接在干食物上加碘液"
+     },
+     "why": {
+      "en": "Tests work on a solution, so crush and dissolve the food, then filter out the lumps.",
+      "zh": "检测要用溶液，所以先把食物捣碎溶解，再把块滤掉。"
+     },
+     "wrong": {
+      "heat it until it burns": {
+       "en": "Burning destroys the nutrients you want to test.",
+       "zh": "烧焦会破坏你要检测的营养素。"
+      },
+      "add iodine to the dry food": {
+       "en": "You can see colours better in a solution, and only starch is tested with iodine.",
+       "zh": "在溶液中更容易看清颜色，而且碘液只能检测淀粉。"
+      }
+     }
+    },
+    {
+     "q": "Which food test needs HEAT?",
+     "qzh": "哪个食物检测需要加热？",
+     "options": [
+      "Benedict's test for sugar",
+      "iodine test for starch",
+      "biuret test for protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Benedict's test for sugar": "本尼迪克特检测糖",
+      "iodine test for starch": "碘液检测淀粉",
+      "biuret test for protein": "双缩脲检测蛋白质"
+     },
+     "why": {
+      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
+      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
+     },
+     "wrong": {
+      "iodine test for starch": {
+       "en": "Iodine works straight away, no heating.",
+       "zh": "碘液马上起作用，不用加热。"
+      },
+      "biuret test for protein": {
+       "en": "Biuret works at room temperature: add and shake.",
+       "zh": "双缩脲在室温下就行：加入摇匀。"
+      }
+     }
+    },
+    {
+     "q": "A positive Benedict's test turns the solution...",
+     "qzh": "本尼迪克特检测阳性时，溶液变成……",
+     "options": [
+      "brick-red",
+      "purple",
+      "blue-black"
+     ],
+     "answer": 0,
+     "ozh": {
+      "brick-red": "砖红色",
+      "purple": "紫色",
+      "blue-black": "蓝黑色"
+     },
+     "why": {
+      "en": "Benedict's goes blue → green → yellow → brick-red as there is more sugar.",
+      "zh": "糖越多，本尼迪克特溶液从蓝 → 绿 → 黄 → 砖红。"
+     },
+     "wrong": {
+      "purple": {
+       "en": "Purple is the biuret result for protein.",
+       "zh": "紫色是双缩脲检测蛋白质的结果。"
+      },
+      "blue-black": {
+       "en": "Blue-black is the iodine result for starch.",
+       "zh": "蓝黑色是碘液检测淀粉的结果。"
+      }
+     }
+    },
+    {
+     "q": "Rice is tested with iodine. What colour do you expect?",
+     "qzh": "用碘液检测米饭，你预计是什么颜色？",
+     "options": [
+      "blue-black",
+      "orange-brown",
+      "brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "blue-black": "蓝黑色",
+      "orange-brown": "橙棕色",
+      "brick-red": "砖红色"
+     },
+     "why": {
+      "en": "Rice is full of starch, so iodine turns blue-black.",
+      "zh": "米饭富含淀粉，所以碘液变蓝黑色。"
+     },
+     "wrong": {
+      "orange-brown": {
+       "en": "Orange-brown is iodine's own colour: it means NO starch. Rice has lots of starch.",
+       "zh": "橙棕色是碘液本来的颜色，表示没有淀粉。米饭有很多淀粉。"
+      },
+      "brick-red": {
+       "en": "Brick-red is Benedict's with sugar, not iodine.",
+       "zh": "砖红色是本尼迪克特遇糖，不是碘液。"
+      }
+     }
+    },
     {
      "q": "Ratio of carbon : oxygen in CO₂?",
      "options": [
@@ -2329,925 +3207,113 @@
      "img": "lyra/a4-count-many.svg"
     },
     {
-     "q": "In magnesium + oxygen → magnesium oxide, the product is...",
+     "q": "Where are protons and neutrons found?",
+     "qzh": "质子和中子在哪里？",
      "options": [
-      "magnesium oxide",
-      "oxygen"
+      "in the nucleus",
+      "in the electron shells",
+      "outside the atom"
      ],
      "answer": 0,
+     "ozh": {
+      "in the nucleus": "在原子核里",
+      "in the electron shells": "在电子层里",
+      "outside the atom": "在原子外面"
+     },
      "why": {
-      "en": "Products are what is MADE, written on the right of the arrow. Magnesium oxide is on the right.",
-      "zh": "生成物是生成的东西，写在箭头右边。氧化镁在右边。"
+      "en": "Protons and neutrons are packed together in the nucleus at the centre.",
+      "zh": "质子和中子紧密地聚在中心的原子核里。"
      },
      "wrong": {
-      "oxygen": {
-       "en": "Oxygen is on the LEFT: it is a reactant, something you start with.",
-       "zh": "氧在左边：是反应物，是开始时就有的。"
+      "in the electron shells": {
+       "en": "Only electrons are in the shells.",
+       "zh": "只有电子在电子层里。"
+      },
+      "outside the atom": {
+       "en": "They are part of the atom, right in the middle.",
+       "zh": "它们是原子的一部分，就在正中间。"
       }
-     },
-     "qzh": "在“镁 + 氧 → 氧化镁”里，生成物是……",
-     "ozh": {
-      "magnesium oxide": "氧化镁",
-      "oxygen": "氧"
      }
     },
     {
-     "q": "CO₂ is called carbon...",
+     "q": "A red apple looks red because it...",
      "options": [
-      "monoxide",
-      "dioxide"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "CO₂ has 2 oxygens. The prefix for 2 is di-: carbon DIoxide.",
-      "zh": "CO₂ 有 2 个氧。表示 2 的前缀是 di-：carbon dioxide（二氧化碳）。"
-     },
-     "wrong": {
-      "monoxide": {
-       "en": "Mono = 1. Carbon monoxide is CO, with only one oxygen.",
-       "zh": "mono = 1。一氧化碳是 CO，只有一个氧。"
-      }
-     },
-     "qzh": "CO₂ 叫 carbon……（二氧化碳）",
-     "ozh": {
-      "monoxide": "",
-      "dioxide": ""
-     }
-    },
-    {
-     "q": "SO₂ is called...",
-     "options": [
-      "sulfur dioxide",
-      "sulfur monoxide",
-      "sulfur oxide",
-      "sulfide dioxide"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Name the first element, then the second with -ide, and add a prefix to count the atoms: mono = 1, di = 2, tri = 3. SO₂ has 2 oxygens, so sulfur DIoxide.",
-      "zh": "先写第一种元素，第二种改成 -ide，再加前缀表示原子数：mono = 1，di = 2，tri = 3。SO₂ 有 2 个氧，所以是 sulfur dioxide（二氧化硫）。"
-     },
-     "wrong": {
-      "sulfur monoxide": {
-       "en": "Mono = 1. SO₂ has TWO oxygens, so di-.",
-       "zh": "mono = 1。SO₂ 有两个氧，所以用 di-。"
-      },
-      "sulfur oxide": {
-       "en": "This does not say HOW MANY oxygens. The small 2 needs the prefix di-.",
-       "zh": "这没说有几个氧。小的 2 要用前缀 di-。"
-      },
-      "sulfide dioxide": {
-       "en": "The FIRST element keeps its normal name (sulfur). Only the second gets -ide.",
-       "zh": "第一种元素用原名（sulfur），只有第二种加 -ide。"
-      }
-     },
-     "qzh": "SO₂ 叫……（选正确的英文名称）",
-     "ozh": {
-      "sulfur dioxide": "",
-      "sulfur monoxide": "",
-      "sulfur oxide": "",
-      "sulfide dioxide": ""
-     },
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
-     },
-     "img": "lyra/a4-count-many.svg"
-    },
-    {
-     "q": "How many atoms are in ONE molecule of H₂O?",
-     "options": [
-      "2",
-      "3"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "H₂O = 2 hydrogens + 1 oxygen (no number means 1). 2 + 1 = 3 atoms.",
-      "zh": "H₂O = 2 个氢 + 1 个氧（没写数字就是 1）。2 + 1 = 3 个原子。"
-     },
-     "wrong": {
-      "2": {
-       "en": "2 counts only the hydrogens, or the number of elements. Add the 1 oxygen.",
-       "zh": "2 只数了氢，或者是元素种类数。还要加 1 个氧。"
-      }
-     },
-     "qzh": "一个 H₂O 分子里有几个原子？"
-    },
-    {
-     "q": "How many hydrogen atoms are in 3H₂O?",
-     "options": [
-      "6",
-      "5"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The big 3 means 3 molecules. Each H₂O has 2 hydrogens, so 3 × 2 = 6 hydrogen atoms.",
-      "zh": "大的 3 表示 3 个分子。每个 H₂O 有 2 个氢，所以 3 × 2 = 6 个氢原子。"
-     },
-     "wrong": {
-      "5": {
-       "en": "5 is 3 + 2, adding. There are 3 molecules with 2 hydrogens EACH, so multiply.",
-       "zh": "5 是 3 + 2，加了。3 个分子每个有 2 个氢，要相乘。"
-      }
-     },
-     "qzh": "3H₂O 里有几个氢原子？"
-    },
-    {
-     "q": "Sodium + chlorine → ?",
-     "options": [
-      "sodium chloride",
-      "sodium chlorine",
-      "chlorine sodide",
-      "sodium chlorate"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Metal + non-metal: keep the metal name first and change the non-metal ending to -IDE. Chlorine → chloride, so sodium chloride (table salt).",
-      "zh": "金属 + 非金属：金属名称在前不变，非金属词尾改成 -ide。chlorine → chloride，所以是 sodium chloride（食盐）。"
-     },
-     "wrong": {
-      "sodium chlorine": {
-       "en": "The non-metal must change its ending: chlorine → chloride.",
-       "zh": "非金属要改词尾：chlorine → chloride。"
-      },
-      "chlorine sodide": {
-       "en": "The METAL comes first and keeps its name; only the non-metal gets -ide.",
-       "zh": "金属在前、名称不变；只有非金属加 -ide。"
-      },
-      "sodium chlorate": {
-       "en": "-ate means oxygen is also in it. Only sodium and chlorine reacted, so -ide.",
-       "zh": "-ate 表示里面还有氧。只有钠和氯反应，所以用 -ide。"
-      }
-     },
-     "qzh": "钠 + 氯 → ?（选正确的英文名称）",
-     "ozh": {
-      "sodium chloride": "",
-      "sodium chlorine": "",
-      "chlorine sodide": "",
-      "sodium chlorate": ""
-     },
-     "example": {
-      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
-      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
-     },
-     "img": "lyra/a5-equations.svg"
-    },
-    {
-     "q": "How many OXYGEN atoms are in 6 molecules of CO₂?",
-     "options": [
-      "2",
-      "6",
-      "12",
-      "18"
+      "absorbs red light",
+      "makes its own red light",
+      "reflects red light and absorbs the other colours",
+      "transmits all colours"
      ],
      "answer": 2,
      "why": {
-      "en": "Each CO₂ molecule has 2 oxygen atoms. 6 molecules × 2 oxygens each = 12 oxygen atoms.",
-      "zh": "每个 CO₂ 分子有 2 个氧原子。6 个分子 × 每个 2 个氧 = 12 个氧原子。"
+      "en": "We see the colour that is reflected into our eyes.",
+      "zh": "我们看到的是反射进眼睛的颜色。"
      },
      "wrong": {
-      "2": {
-       "en": "2 is the oxygens in ONE molecule. There are 6 molecules.",
-       "zh": "2 是一个分子里的氧。这里有 6 个分子。"
+      "absorbs red light": {
+       "en": "If it absorbed red, no red would reach your eyes. We see the colour that is REFLECTED.",
+       "zh": "如果它吸收了红光，就没有红光进入眼睛。我们看到的是被反射的颜色。"
       },
-      "6": {
-       "en": "6 is the number of molecules. Each one has 2 oxygens, so multiply.",
-       "zh": "6 是分子数。每个有 2 个氧，要相乘。"
+      "makes its own red light": {
+       "en": "An apple is non-luminous; it makes no light. It reflects light from the Sun or a lamp.",
+       "zh": "苹果不发光，它反射太阳或灯的光。"
       },
-      "18": {
-       "en": "18 is 6 × 3, counting ALL the atoms (C and O). The question asks only for oxygen.",
-       "zh": "18 是 6 × 3，把所有原子（C 和 O）都算了。题目只问氧。"
+      "transmits all colours": {
+       "en": "Transmitting all colours means light goes straight through, so it would look clear like glass.",
+       "zh": "让所有颜色通过就是光直接穿过去，它会像玻璃一样透明。"
       }
      },
-     "qzh": "6 个 CO₂ 分子里有几个氧原子？",
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
-     },
-     "img": "lyra/a4-count-many.svg"
-    },
-    {
-     "q": "How many atoms are in 3 molecules of CO₂?",
-     "options": [
-      "9",
-      "6",
-      "5",
-      "3"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "One CO₂ has 1 carbon + 2 oxygens = 3 atoms. Three molecules: 3 × 3 = 9 atoms.",
-      "zh": "一个 CO₂ 有 1 个碳 + 2 个氧 = 3 个原子。三个分子：3 × 3 = 9 个原子。"
-     },
-     "wrong": {
-      "6": {
-       "en": "6 is only the OXYGEN atoms (3 × 2). Add the 3 carbons too.",
-       "zh": "6 只是氧原子（3 × 2），还要加上 3 个碳。"
-      },
-      "5": {
-       "en": "5 is 3 + 2, adding instead of multiplying. Each of the 3 molecules has 3 atoms.",
-       "zh": "5 是 3 + 2，加了而没有乘。3 个分子每个有 3 个原子。"
-      },
-      "3": {
-       "en": "3 is the atoms in ONE molecule, or the number of molecules. There are 3 molecules of 3 atoms.",
-       "zh": "3 是一个分子的原子数，或者是分子数。这里是 3 个分子，每个 3 个原子。"
-      }
-     },
-     "qzh": "3 个 CO₂ 分子里有几个原子？",
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
-     },
-     "img": "lyra/a4-count-many.svg"
-    },
-    {
-     "q": "zinc + sulfur → ?",
-     "options": [
-      "zinc sulfate",
-      "zinc sulfide",
-      "sulfur zinc",
-      "zincur"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Metal first, then sulfur → sulfide. No oxygen, so not \"-ate\".",
-      "zh": "先写金属，sulfur 变 sulfide。没有氧，所以不是 \"-ate\"。"
-     },
-     "wrong": {
-      "zinc sulfate": {
-       "en": "-ate means oxygen is ALSO in it (sulfate = sulfur + oxygen). Only zinc and sulfur reacted, so -ide.",
-       "zh": "-ate 表示里面还有氧（sulfate = 硫 + 氧）。只有锌和硫反应，所以用 -ide。"
-      },
-      "sulfur zinc": {
-       "en": "The metal comes FIRST, and the non-metal ending changes to -ide.",
-       "zh": "金属在前，非金属的词尾改成 -ide。"
-      },
-      "zincur": {
-       "en": "Chemical names are never squashed together like this. Metal name, then non-metal with -ide.",
-       "zh": "化学名称不会这样拼在一起。金属名称，再加非金属 -ide。"
-      }
-     },
-     "qzh": "锌 + 硫 → ?（选正确的英文名称）",
+     "qzh": "红苹果看起来是红色的，因为它……",
      "ozh": {
-      "zinc sulfate": "",
-      "zinc sulfide": "",
-      "sulfur zinc": "",
-      "zincur": ""
+      "absorbs red light": "吸收红光",
+      "makes its own red light": "自己发出红光",
+      "reflects red light and absorbs the other colours": "反射红光，吸收其他颜色",
+      "transmits all colours": "让所有颜色都穿过去"
      },
      "example": {
-      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
-      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
+      "en": "A red apple reflects red light and absorbs the rest. Under green light there is no red to reflect, so it looks black.",
+      "zh": "红苹果反射红光、吸收其他颜色。在绿光下没有红光可反射，所以看起来是黑的。"
      },
-     "img": "lyra/a5-equations.svg"
-    }
-   ]
-  },
-  {
-   "id": "hol-20261212-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MS",
-   "title": {
-    "en": "Holiday new chapter · Maths homework · MS3",
-    "zh": "假期新课 · 数学作业 · MS3"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Holiday new chapter: about 20 to 30 minutes. A new chapter you learn on your own. Read the Maths Book pages first (MS3), then answer. Look at the review, then try again until you get full marks.",
-    "zh": "假期新课：大约 20 到 30 分钟。这是你自己学的新章节。先读数学课本页面（MS3），再答题。看讲评，再重做，直到满分。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on reflect a shape in a horizontal or vertical line.",
-    "zh": "我现在能回答关于沿水平线或竖直线反射图形的问题。"
-   },
-   "questions": [
+     "img": "lyra/b7-apple.svg"
+    },
     {
-     "q": "A corner is 4 squares ABOVE a horizontal mirror line. Where is its image?",
-     "qzh": "一个顶点在水平镜面线上方 4 格。它的像在哪？",
+     "q": "In a transverse wave, the vibrations are ___ to the direction of travel.",
      "options": [
-      "4 squares below the line",
-      "4 squares to the right"
+      "perpendicular",
+      "parallel",
+      "opposite",
+      "unrelated"
      ],
      "answer": 0,
+     "why": {
+      "en": "Perpendicular means at 90° (a right angle). In a transverse wave the particles move up and down while the wave travels forward.",
+      "zh": "perpendicular 是“垂直的”（90°）。横波的粒子上下振动，而波往前传。"
+     },
+     "wrong": {
+      "parallel": {
+       "en": "Parallel (same direction) describes a LONGITUDINAL wave.",
+       "zh": "parallel（同方向）描述的是纵波。"
+      },
+      "opposite": {
+       "en": "Opposite would be backwards along the line, which is still parallel, not at 90°.",
+       "zh": "相反是沿着直线往回，还是平行，不是 90°。"
+      },
+      "unrelated": {
+       "en": "The vibration direction is always related to the travel direction: 90° for transverse, parallel for longitudinal.",
+       "zh": "振动方向和传播方向一定有关系：横波是 90°，纵波是平行。"
+      }
+     },
+     "qzh": "横波的振动方向和传播方向是 ___ 的。",
      "ozh": {
-      "4 squares below the line": "线下方 4 格",
-      "4 squares to the right": "右边 4 格"
-     },
-     "why": {
-      "en": "For a horizontal line, the point moves straight down: the same 4 squares on the other side.",
-      "zh": "水平线反射，点竖直往下走：在另一边同样 4 格。"
-     },
-     "wrong": {
-      "4 squares to the right": {
-       "en": "Moving right is for a vertical line. For a horizontal line the point moves up or down.",
-       "zh": "向右走是竖直线的情况。水平线反射是上下走。"
-      }
-     }
-    },
-    {
-     "q": "What is the order of rotational symmetry of a square?",
-     "qzh": "正方形的旋转对称阶数是多少？",
-     "options": [
-      "3",
-      "8",
-      "4",
-      "0"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "A square matches at 90°, 180°, 270° and 360°: order 4.",
-      "zh": "正方形在 90°、180°、270°、360° 重合：4 阶。"
-     },
-     "wrong": {
-      "3": {
-       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 4.",
-       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：4 次。"
-      },
-      "8": {
-       "en": "Too many. Turn the square slowly through 360°: it only matches its outline 4 times.",
-       "zh": "太多了。把正方形慢慢转一整圈：它只重合 4 次。"
-      },
-      "0": {
-       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
-       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
-      }
-     },
-     "img": "lyra/ms2-orders.svg"
-    },
-    {
-     "q": "After a reflection, the image is...",
-     "qzh": "反射之后，像……",
-     "options": [
-      "the same size and shape, but flipped",
-      "bigger"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the same size and shape, but flipped": "大小形状相同，但翻过来了",
-      "bigger": "变大了"
-     },
-     "why": {
-      "en": "A reflection only flips the shape. Size and shape stay exactly the same.",
-      "zh": "反射只是把图形翻过来，大小和形状完全不变。"
-     },
-     "wrong": {
-      "bigger": {
-       "en": "Changing the size is an enlargement, not a reflection.",
-       "zh": "改变大小是放大，不是反射。"
-      }
-     }
-    },
-    {
-     "q": "How many lines of symmetry does a parallelogram have?",
-     "qzh": "平行四边形有几条对称轴？",
-     "options": [
-      "0",
-      "1",
-      "2",
-      "4"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A parallelogram has 0 lines of symmetry. No fold makes the halves match, not even the diagonals.",
-      "zh": "平行四边形有 0 条对称轴。怎么折两半都不重合，对角线也不行。"
-     },
-     "wrong": {
-      "1": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
-      },
-      "2": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
-      },
-      "4": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
-      }
-     },
-     "img": "lyra/ms1-lines.svg"
-    },
-    {
-     "q": "Reflect the point (−3, 4) in x = −1. Where does it go?",
-     "qzh": "把点 (−3, 4) 沿直线 x = −1反射。它到哪里？",
-     "options": [
-      "(3, 4)",
-      "(−3, −6)",
-      "(1, 4)",
-      "(0, 4)"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "(−3, 4) is 2 squares left of x = −1, so the image is 2 right of it: x = 1. The y stays 4. Answer: (1, 4).",
-      "zh": "(−3, 4) 在 x = −1 的左边 2 格，所以像在它的右边 2 格：x = 1。y 不变，还是 4。答案：(1, 4)。"
-     },
-     "wrong": {
-      "(3, 4)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = −1.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = −1。"
-      },
-      "(−3, −6)": {
-       "en": "In a vertical line like x = −1 the y never changes. Only x moves.",
-       "zh": "在竖直的线 x = −1 中反射，y 不变，只有 x 变。"
-      },
-      "(0, 4)": {
-       "en": "Count the squares from the point to x = −1 again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 x = −1 的格数。像必须在另一边相同的距离。"
-      }
+      "perpendicular": "垂直",
+      "parallel": "平行",
+      "opposite": "相反",
+      "unrelated": "没有关系"
      },
      "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+      "en": "Shake a rope up and down: the wave goes along but the rope moves up and down (transverse, 90°). Push a slinky: coils move the same way the wave goes (longitudinal, like sound).",
+      "zh": "上下抖绳子：波向前走，绳子上下动（横波，90°）。推弹簧：线圈和波同方向动（纵波，像声音）。"
      },
-     "img": "lyra/ms5-rules.svg"
-    },
-    {
-     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
-     "options": [
-      "y = 10",
-      "y = −2",
-      "x = −2",
-      "y = −1"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
-     },
-     "wrong": {
-      "y = 10": {
-       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
-       "zh": "这是两个顶点之间的距离。镜面线在中点。"
-      },
-      "x = −2": {
-       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
-       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
-      },
-      "y = −1": {
-       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
-       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
-      }
-     },
-     "img": "lyra/ms6-describe.svg"
-    },
-    {
-     "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
-     "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
-     "options": [
-      "(1, −3)",
-      "(1, −5)",
-      "(−3, 3)",
-      "(1, −4)"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
-      "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
-     },
-     "wrong": {
-      "(1, −3)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = −1.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = −1。"
-      },
-      "(−3, 3)": {
-       "en": "In a horizontal line like y = −1 the x never changes. Only y moves.",
-       "zh": "在水平的线 y = −1 中反射，x 不变，只有 y 变。"
-      },
-      "(1, −4)": {
-       "en": "Count the squares from the point to y = −1 again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 y = −1 的格数。像必须在另一边相同的距离。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
-    },
-    {
-     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
-     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
-     "options": [
-      "(−3, 2)",
-      "(3, −1)",
-      "(−3, −2)",
-      "(3, −2)"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
-      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
-     },
-     "wrong": {
-      "(−3, 2)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
-      },
-      "(3, −1)": {
-       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
-      },
-      "(−3, −2)": {
-       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
-       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
-    },
-    {
-     "q": "What is the order of rotational symmetry of an isosceles triangle?",
-     "qzh": "等腰三角形的旋转对称阶数是多少？",
-     "options": [
-      "0",
-      "2",
-      "1",
-      "4"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "An isosceles triangle only matches at 360°: order 1, which means no rotational symmetry.",
-      "zh": "等腰三角形只在 360° 重合：1 阶，也就是没有旋转对称。"
-     },
-     "wrong": {
-      "0": {
-       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
-       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
-      },
-      "2": {
-       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
-       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
-      },
-      "4": {
-       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
-       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
-      }
-     },
-     "img": "lyra/ms2-orders.svg"
-    },
-    {
-     "q": "Reflect the point (3, 2) in y = −x. Where does it go?",
-     "qzh": "把点 (3, 2) 沿直线 y = −x反射。它到哪里？",
-     "options": [
-      "(2, 3)",
-      "(−3, −2)",
-      "(−2, 3)",
-      "(−2, −3)"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "In y = −x the two numbers swap AND both change sign: (3, 2) → (−2, −3).",
-      "zh": "沿 y = −x 反射，两个数交换，并且都变号：(3, 2) → (−2, −3)。"
-     },
-     "wrong": {
-      "(2, 3)": {
-       "en": "This swaps the numbers. Swapping is only for the line y = x.",
-       "zh": "这是交换两个数，只适用于直线 y = x。"
-      },
-      "(−3, −2)": {
-       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
-       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
-      },
-      "(−2, 3)": {
-       "en": "Check the rule for y = −x in the table: this is not it.",
-       "zh": "再看一下表里 y = −x 的规律：不是这样。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
-    }
-   ]
-  },
-  {
-   "id": "hol-20261213-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "C",
-   "title": {
-    "en": "Holiday new chapter · Science homework · C1",
-    "zh": "假期新课 · 科学作业 · C1"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Holiday new chapter: about 20 to 30 minutes. A new chapter you learn on your own. Read the Science Book pages first (C1), then answer. Look at the review, then try again until you get full marks.",
-    "zh": "假期新课：大约 20 到 30 分钟。这是你自己学的新章节。先读科学课本页面（C1），再答题。看讲评，再重做，直到满分。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on nutrients and a balanced diet.",
-    "zh": "我现在能回答关于营养素与均衡饮食的问题。"
-   },
-   "questions": [
-    {
-     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
-     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
-     "options": [
-      "vitamin C",
-      "protein",
-      "fat"
-     ],
-     "answer": 0,
-     "ozh": {
-      "vitamin C": "维生素 C",
-      "protein": "蛋白质",
-      "fat": "脂肪"
-     },
-     "why": {
-      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
-      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
-     },
-     "wrong": {
-      "protein": {
-       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
-       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
-      },
-      "fat": {
-       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
-       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
-      }
-     }
-    },
-    {
-     "q": "Which nutrient is needed for growth and repair?",
-     "qzh": "哪种营养素用于生长和修复？",
-     "options": [
-      "protein",
-      "carbohydrate",
-      "fibre"
-     ],
-     "answer": 0,
-     "ozh": {
-      "protein": "蛋白质",
-      "carbohydrate": "碳水化合物",
-      "fibre": "纤维"
-     },
-     "why": {
-      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
-      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
-     },
-     "wrong": {
-      "carbohydrate": {
-       "en": "Carbohydrate gives ENERGY, not growth and repair.",
-       "zh": "碳水化合物提供能量，不是生长和修复。"
-      },
-      "fibre": {
-       "en": "Fibre cannot even be digested. It helps food move through the gut.",
-       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
-      }
-     }
-    },
-    {
-     "q": "Which nutrient stores energy and keeps the body warm?",
-     "qzh": "哪种营养素储存能量并让身体保暖？",
-     "options": [
-      "fat",
-      "vitamins",
-      "water"
-     ],
-     "answer": 0,
-     "ozh": {
-      "fat": "脂肪",
-      "vitamins": "维生素",
-      "water": "水"
-     },
-     "why": {
-      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
-      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
-     },
-     "wrong": {
-      "vitamins": {
-       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
-       "zh": "维生素少量需要，用于保持健康，不储存能量。"
-      },
-      "water": {
-       "en": "Water gives no energy.",
-       "zh": "水不提供能量。"
-      }
-     }
-    },
-    {
-     "q": "Not enough iron in the diet causes...",
-     "qzh": "饮食中缺铁会导致……",
-     "options": [
-      "anaemia",
-      "scurvy",
-      "obesity"
-     ],
-     "answer": 0,
-     "ozh": {
-      "anaemia": "贫血",
-      "scurvy": "坏血病",
-      "obesity": "肥胖"
-     },
-     "why": {
-      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
-      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
-     },
-     "wrong": {
-      "scurvy": {
-       "en": "Scurvy comes from too little vitamin C.",
-       "zh": "坏血病是缺乏维生素 C 造成的。"
-      },
-      "obesity": {
-       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
-       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
-      }
-     }
-    },
-    {
-     "q": "Which nutrient gives the body energy most quickly?",
-     "qzh": "哪种营养素最快地给身体能量？",
-     "options": [
-      "carbohydrate",
-      "protein",
-      "minerals"
-     ],
-     "answer": 0,
-     "ozh": {
-      "carbohydrate": "碳水化合物",
-      "protein": "蛋白质",
-      "minerals": "矿物质"
-     },
-     "why": {
-      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
-      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
-     },
-     "wrong": {
-      "protein": {
-       "en": "Protein is mainly for growth and repair.",
-       "zh": "蛋白质主要用于生长和修复。"
-      },
-      "minerals": {
-       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
-       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
-      }
-     }
-    },
-    {
-     "q": "Fibre is...",
-     "qzh": "纤维是……",
-     "options": [
-      "the part of plant food that cannot be digested",
-      "a mineral for strong bones",
-      "a type of fat"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
-      "a mineral for strong bones": "对骨骼有益的矿物质",
-      "a type of fat": "一种脂肪"
-     },
-     "why": {
-      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
-      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
-     },
-     "wrong": {
-      "a mineral for strong bones": {
-       "en": "That is calcium, a mineral.",
-       "zh": "那是钙，一种矿物质。"
-      },
-      "a type of fat": {
-       "en": "Fat stores energy. Fibre gives no energy at all.",
-       "zh": "脂肪储存能量。纤维完全不提供能量。"
-      }
-     }
-    },
-    {
-     "q": "A brick wall is...",
-     "options": [
-      "translucent",
-      "opaque"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Opaque materials let NO light through. A brick wall blocks all light and makes a sharp shadow.",
-      "zh": "不透明的材料一点光都不透。砖墙挡住所有光，形成清楚的影子。"
-     },
-     "wrong": {
-      "translucent": {
-       "en": "Translucent materials let SOME light through (like frosted glass). No light gets through bricks.",
-       "zh": "半透明材料会透一些光（像磨砂玻璃）。砖墙一点光都不透。"
-      }
-     },
-     "qzh": "砖墙是……",
-     "ozh": {
-      "translucent": "半透明的",
-      "opaque": "不透明的"
-     }
-    },
-    {
-     "q": "In 5O₂, the 5 is called the...",
-     "qzh": "在 5O₂ 中，5 叫做……",
-     "options": [
-      "coefficient",
-      "subscript",
-      "product"
-     ],
-     "answer": 0,
-     "ozh": {
-      "coefficient": "系数",
-      "subscript": "下标",
-      "product": "产物"
-     },
-     "why": {
-      "en": "The big number in front of a formula is the coefficient: 5 molecules.",
-      "zh": "化学式前面的大数字是系数：5 个分子。"
-     },
-     "wrong": {
-      "subscript": {
-       "en": "The subscript is the SMALL 2 after the O.",
-       "zh": "下标是 O 后面的小 2。"
-      },
-      "product": {
-       "en": "Product is a substance made in a reaction, not a number.",
-       "zh": "产物是反应生成的物质，不是一个数字。"
-      }
-     }
-    },
-    {
-     "q": "Which food test needs HEAT?",
-     "qzh": "哪个食物检测需要加热？",
-     "options": [
-      "Benedict's test for sugar",
-      "iodine test for starch",
-      "biuret test for protein"
-     ],
-     "answer": 0,
-     "ozh": {
-      "Benedict's test for sugar": "本尼迪克特检测糖",
-      "iodine test for starch": "碘液检测淀粉",
-      "biuret test for protein": "双缩脲检测蛋白质"
-     },
-     "why": {
-      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
-      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
-     },
-     "wrong": {
-      "iodine test for starch": {
-       "en": "Iodine works straight away, no heating.",
-       "zh": "碘液马上起作用，不用加热。"
-      },
-      "biuret test for protein": {
-       "en": "Biuret works at room temperature: add and shake.",
-       "zh": "双缩脲在室温下就行：加入摇匀。"
-      }
-     }
-    },
-    {
-     "q": "In a fair test, the variables you keep the SAME are the...",
-     "options": [
-      "independent variable",
-      "dependent variable",
-      "results",
-      "control variables"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "C-M-S: Change one, Measure one, keep the rest the Same (control).",
-      "zh": "C-M-S：改变一个，测量一个，其他保持不变（控制变量）。"
-     },
-     "wrong": {
-      "independent variable": {
-       "en": "The independent variable is the ONE thing you CHANGE.",
-       "zh": "自变量是你改变的那一样。"
-      },
-      "dependent variable": {
-       "en": "The dependent variable is what you MEASURE.",
-       "zh": "因变量是你测量的东西。"
-      },
-      "results": {
-       "en": "Results are the measurements you record, not variables you hold steady.",
-       "zh": "结果是记录的测量值，不是保持不变的变量。"
-      }
-     },
-     "qzh": "在公平测试里，保持不变的变量叫……",
-     "ozh": {
-      "independent variable": "自变量",
-      "dependent variable": "因变量",
-      "results": "结果",
-      "control variables": "控制变量"
-     },
-     "example": {
-      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
-      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
-     },
-     "img": "lyra/a8-fair.svg"
+     "img": "lyra/b1-transverse.svg"
     }
    ]
   }

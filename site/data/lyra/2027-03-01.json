@@ -66,89 +66,55 @@
    },
    "questions": [
     {
-     "q": "Sweets are shared in the ratio 3 : 4. The first person gets 18. How many does the second person get?",
-     "qzh": "糖果按 3 : 4 分。第一个人得到 18 颗。第二个人得到多少颗？",
+     "q": "Sweets are shared in the ratio 2 : 7. The first person gets 10. How many does the second person get?",
+     "qzh": "糖果按 2 : 7 分。第一个人得到 10 颗。第二个人得到多少颗？",
      "options": [
-      "22",
-      "42",
-      "24",
-      "72"
+      "35",
+      "17",
+      "45",
+      "70"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
-      "en": "One part: 18 ÷ 3 = 6. Second person: 4 × 6 = 24.",
-      "zh": "一份：18 ÷ 3 = 6。第二个人：4 × 6 = 24。"
+      "en": "One part: 10 ÷ 2 = 5. Second person: 7 × 5 = 35.",
+      "zh": "一份：10 ÷ 2 = 5。第二个人：7 × 5 = 35。"
      },
      "wrong": {
-      "22": {
-       "en": "You added 4. Find one part first: 18 ÷ 3 = 6.",
-       "zh": "你加了 4。先求一份：18 ÷ 3 = 6。"
+      "17": {
+       "en": "You added 7. Find one part first: 10 ÷ 2 = 5.",
+       "zh": "你加了 7。先求一份：10 ÷ 2 = 5。"
       },
-      "42": {
+      "45": {
        "en": "That is the TOTAL. The question asks for the second person only.",
        "zh": "那是总数。题目只问第二个人。"
       },
-      "72": {
-       "en": "You multiplied 18 by 4. Find one part first: 18 ÷ 3.",
-       "zh": "你用 18 乘了 4。先求一份：18 ÷ 3。"
+      "70": {
+       "en": "You multiplied 10 by 7. Find one part first: 10 ÷ 2.",
+       "zh": "你用 10 乘了 7。先求一份：10 ÷ 2。"
       }
      }
     },
     {
-     "q": "Boys to girls is 1 : 4. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 1 : 4。男生占全班的几分之几？",
+     "q": "Share £24 between Lily and Tom in the ratio 1 : 2. How much does Lily get?",
+     "qzh": "把 £24 按 1 : 2 分给 Lily 和 Tom。Lily 得多少？",
      "options": [
-      "1/4",
-      "4/5",
-      "1/1",
-      "1/5"
+      "£8",
+      "£16",
+      "£24"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
-      "en": "There are 1 + 4 = 5 parts in total, and 1 are boys: 1/5.",
-      "zh": "一共 1 + 4 = 5 份，男生占 1 份：1/5。"
+      "en": "Total parts: 1 + 2 = 3. One part: £24 ÷ 3 = £8. Lily: 1 × £8 = £8.",
+      "zh": "总份数：1 + 2 = 3。一份：£24 ÷ 3 = £8。Lily：1 × £8 = £8。"
      },
      "wrong": {
-      "1/4": {
-       "en": "1/4 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
-       "zh": "1/4 是男生比女生。占全班的分数，分母要用总数（5）。"
+      "£16": {
+       "en": "That is Tom's share. The question asks for Lily.",
+       "zh": "那是 Tom 的份额。题目问的是 Lily。"
       },
-      "4/5": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
-      },
-      "1/1": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
-      }
-     }
-    },
-    {
-     "q": "Red and blue beads are in the ratio 3 : 7. There are 20 more blue beads than red. How many beads altogether?",
-     "qzh": "红珠和蓝珠的比是 3 : 7。蓝珠比红珠多 20 颗。一共多少颗？",
-     "options": [
-      "200",
-      "35",
-      "30",
-      "50"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Difference = 7 − 3 = 4 parts = 20. One part = 20 ÷ 4 = 5. Total = 10 parts = 10 × 5 = 50.",
-      "zh": "差 = 7 − 3 = 4 份 = 20。一份 = 20 ÷ 4 = 5。总数 = 10 份 = 10 × 5 = 50。"
-     },
-     "wrong": {
-      "200": {
-       "en": "The difference is 4 parts, not 1 part. One part = 20 ÷ 4.",
-       "zh": "差是 4 份，不是 1 份。一份 = 20 ÷ 4。"
-      },
-      "35": {
-       "en": "That is only the blue beads.",
-       "zh": "那只是蓝珠的数量。"
-      },
-      "30": {
-       "en": "Do not add the ratio numbers to the beads. Find one part first.",
-       "zh": "不要把比的数字和珠子数相加。先求一份。"
+      "£24": {
+       "en": "Divide by the TOTAL number of parts, 3, not by 1.",
+       "zh": "要除以总份数 3，不是 1。"
       }
      }
     },
@@ -182,31 +148,26 @@
      }
     },
     {
-     "q": "Share £35 between Lily and Tom in the ratio 2 : 5. How much does Lily get?",
-     "qzh": "把 £35 按 2 : 5 分给 Lily 和 Tom。Lily 得多少？",
+     "q": "Share £60 between Emma and James in the ratio 1 : 4. How much does Emma get?",
+     "qzh": "把 £60 按 1 : 4 分给 Emma 和 James。Emma 得多少？",
      "options": [
-      "£10",
-      "£5",
-      "£25",
-      "£15"
+      "£48",
+      "£60",
+      "£12"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
-      "en": "Total parts: 2 + 5 = 7. One part: £35 ÷ 7 = £5. Lily: 2 × £5 = £10.",
-      "zh": "总份数：2 + 5 = 7。一份：£35 ÷ 7 = £5。Lily：2 × £5 = £10。"
+      "en": "Total parts: 1 + 4 = 5. One part: £60 ÷ 5 = £12. Emma: 1 × £12 = £12.",
+      "zh": "总份数：1 + 4 = 5。一份：£60 ÷ 5 = £12。Emma：1 × £12 = £12。"
      },
      "wrong": {
-      "£5": {
-       "en": "£5 is ONE part. Lily has 2 parts: 2 × £5.",
-       "zh": "£5 是一份。Lily 有 2 份：2 × £5。"
+      "£48": {
+       "en": "That is James's share. The question asks for Emma.",
+       "zh": "那是 James 的份额。题目问的是 Emma。"
       },
-      "£25": {
-       "en": "That is Tom's share. The question asks for Lily.",
-       "zh": "那是 Tom 的份额。题目问的是 Lily。"
-      },
-      "£15": {
-       "en": "Count the parts again.",
-       "zh": "再数一数份数。"
+      "£60": {
+       "en": "Divide by the TOTAL number of parts, 5, not by 1.",
+       "zh": "要除以总份数 5，不是 1。"
       }
      }
     },
@@ -240,84 +201,31 @@
      }
     },
     {
-     "q": "Boys to girls is 2 : 3. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 2 : 3。男生占全班的几分之几？",
+     "q": "Red and blue beads are in the ratio 3 : 7. There are 20 more blue beads than red. How many beads altogether?",
+     "qzh": "红珠和蓝珠的比是 3 : 7。蓝珠比红珠多 20 颗。一共多少颗？",
      "options": [
-      "2/5",
-      "2/3",
-      "3/5",
-      "1/2"
+      "200",
+      "35",
+      "30",
+      "50"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
-      "en": "There are 2 + 3 = 5 parts in total, and 2 are boys: 2/5.",
-      "zh": "一共 2 + 3 = 5 份，男生占 2 份：2/5。"
+      "en": "Difference = 7 − 3 = 4 parts = 20. One part = 20 ÷ 4 = 5. Total = 10 parts = 10 × 5 = 50.",
+      "zh": "差 = 7 − 3 = 4 份 = 20。一份 = 20 ÷ 4 = 5。总数 = 10 份 = 10 × 5 = 50。"
      },
      "wrong": {
-      "2/3": {
-       "en": "2/3 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
-       "zh": "2/3 是男生比女生。占全班的分数，分母要用总数（5）。"
+      "200": {
+       "en": "The difference is 4 parts, not 1 part. One part = 20 ÷ 4.",
+       "zh": "差是 4 份，不是 1 份。一份 = 20 ÷ 4。"
       },
-      "3/5": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
+      "35": {
+       "en": "That is only the blue beads.",
+       "zh": "那只是蓝珠的数量。"
       },
-      "1/2": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
-      }
-     }
-    },
-    {
-     "q": "Share £24 between Lily and Tom in the ratio 1 : 2. How much does Lily get?",
-     "qzh": "把 £24 按 1 : 2 分给 Lily 和 Tom。Lily 得多少？",
-     "options": [
-      "£8",
-      "£16",
-      "£24"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Total parts: 1 + 2 = 3. One part: £24 ÷ 3 = £8. Lily: 1 × £8 = £8.",
-      "zh": "总份数：1 + 2 = 3。一份：£24 ÷ 3 = £8。Lily：1 × £8 = £8。"
-     },
-     "wrong": {
-      "£16": {
-       "en": "That is Tom's share. The question asks for Lily.",
-       "zh": "那是 Tom 的份额。题目问的是 Lily。"
-      },
-      "£24": {
-       "en": "Divide by the TOTAL number of parts, 3, not by 1.",
-       "zh": "要除以总份数 3，不是 1。"
-      }
-     }
-    },
-    {
-     "q": "Boys to girls is 5 : 6. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 5 : 6。男生占全班的几分之几？",
-     "options": [
-      "5/6",
-      "5/11",
-      "6/11",
-      "1/5"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "There are 5 + 6 = 11 parts in total, and 5 are boys: 5/11.",
-      "zh": "一共 5 + 6 = 11 份，男生占 5 份：5/11。"
-     },
-     "wrong": {
-      "5/6": {
-       "en": "5/6 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
-       "zh": "5/6 是男生比女生。占全班的分数，分母要用总数（11）。"
-      },
-      "6/11": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
-      },
-      "1/5": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
+      "30": {
+       "en": "Do not add the ratio numbers to the beads. Find one part first.",
+       "zh": "不要把比的数字和珠子数相加。先求一份。"
       }
      }
     },
@@ -349,6 +257,93 @@
        "zh": "再数一数份数。"
       }
      }
+    },
+    {
+     "q": "Boys to girls is 1 : 4. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 1 : 4。男生占全班的几分之几？",
+     "options": [
+      "1/4",
+      "4/5",
+      "1/1",
+      "1/5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 1 + 4 = 5 parts in total, and 1 are boys: 1/5.",
+      "zh": "一共 1 + 4 = 5 份，男生占 1 份：1/5。"
+     },
+     "wrong": {
+      "1/4": {
+       "en": "1/4 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
+       "zh": "1/4 是男生比女生。占全班的分数，分母要用总数（5）。"
+      },
+      "4/5": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/1": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Red and blue beads are in the ratio 2 : 5. There are 15 more blue beads than red. How many beads altogether?",
+     "qzh": "红珠和蓝珠的比是 2 : 5。蓝珠比红珠多 15 颗。一共多少颗？",
+     "options": [
+      "105",
+      "35",
+      "25",
+      "22"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Difference = 5 − 2 = 3 parts = 15. One part = 15 ÷ 3 = 5. Total = 7 parts = 7 × 5 = 35.",
+      "zh": "差 = 5 − 2 = 3 份 = 15。一份 = 15 ÷ 3 = 5。总数 = 7 份 = 7 × 5 = 35。"
+     },
+     "wrong": {
+      "105": {
+       "en": "The difference is 3 parts, not 1 part. One part = 15 ÷ 3.",
+       "zh": "差是 3 份，不是 1 份。一份 = 15 ÷ 3。"
+      },
+      "25": {
+       "en": "That is only the blue beads.",
+       "zh": "那只是蓝珠的数量。"
+      },
+      "22": {
+       "en": "Do not add the ratio numbers to the beads. Find one part first.",
+       "zh": "不要把比的数字和珠子数相加。先求一份。"
+      }
+     }
+    },
+    {
+     "q": "Sweets are shared in the ratio 3 : 4. The first person gets 18. How many does the second person get?",
+     "qzh": "糖果按 3 : 4 分。第一个人得到 18 颗。第二个人得到多少颗？",
+     "options": [
+      "22",
+      "42",
+      "24",
+      "72"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "One part: 18 ÷ 3 = 6. Second person: 4 × 6 = 24.",
+      "zh": "一份：18 ÷ 3 = 6。第二个人：4 × 6 = 24。"
+     },
+     "wrong": {
+      "22": {
+       "en": "You added 4. Find one part first: 18 ÷ 3 = 6.",
+       "zh": "你加了 4。先求一份：18 ÷ 3 = 6。"
+      },
+      "42": {
+       "en": "That is the TOTAL. The question asks for the second person only.",
+       "zh": "那是总数。题目只问第二个人。"
+      },
+      "72": {
+       "en": "You multiplied 18 by 4. Find one part first: 18 ÷ 3.",
+       "zh": "你用 18 乘了 4。先求一份：18 ÷ 3。"
+      }
+     }
     }
    ]
   },
@@ -376,6 +371,35 @@
     "zh": "我现在能回答关于反应物、产物和方程式；质量守恒与配平的问题。"
    },
    "questions": [
+    {
+     "q": "Conservation of mass means...",
+     "qzh": "质量守恒是指……",
+     "options": [
+      "the total mass before and after a reaction is the same",
+      "mass always goes up in a reaction",
+      "gases have no mass"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the total mass before and after a reaction is the same": "反应前后的总质量相同",
+      "mass always goes up in a reaction": "反应中质量总是增加",
+      "gases have no mass": "气体没有质量"
+     },
+     "why": {
+      "en": "Atoms are rearranged, not made or destroyed, so total mass stays the same.",
+      "zh": "原子重新排列，不产生也不消失，所以总质量不变。"
+     },
+     "wrong": {
+      "mass always goes up in a reaction": {
+       "en": "It only SEEMS to go up when a gas from the air joins in. The total is still the same.",
+       "zh": "只有空气中的气体参与时才看起来增加了，总量还是一样。"
+      },
+      "gases have no mass": {
+       "en": "Gases are made of atoms, so they do have mass.",
+       "zh": "气体由原子组成，所以有质量。"
+      }
+     }
+    },
     {
      "q": "Zinc + sulfur → zinc sulfide. The reactants are...",
      "qzh": "锌 + 硫 → 硫化锌。反应物是……",
@@ -406,31 +430,55 @@
      }
     },
     {
-     "q": "When balancing, you are allowed to change...",
-     "qzh": "配平时，可以改……",
+     "q": "In 5O₂, the 5 is called the...",
+     "qzh": "在 5O₂ 中，5 叫做……",
      "options": [
-      "the big numbers in front of formulae",
-      "the small numbers in formulae",
-      "the names of the substances"
+      "coefficient",
+      "subscript",
+      "product"
      ],
      "answer": 0,
      "ozh": {
-      "the big numbers in front of formulae": "化学式前面的大数字",
-      "the small numbers in formulae": "化学式里的小数字",
-      "the names of the substances": "物质的名称"
+      "coefficient": "系数",
+      "subscript": "下标",
+      "product": "产物"
      },
      "why": {
-      "en": "Only the coefficients change. Changing small numbers would make a different substance.",
-      "zh": "只能改系数。改小数字就变成另一种物质了。"
+      "en": "The big number in front of a formula is the coefficient: 5 molecules.",
+      "zh": "化学式前面的大数字是系数：5 个分子。"
      },
      "wrong": {
-      "the small numbers in formulae": {
-       "en": "H₂O is water but H₂O₂ is hydrogen peroxide: changing small numbers changes the substance.",
-       "zh": "H₂O 是水，H₂O₂ 是过氧化氢：改小数字就改变了物质。"
+      "subscript": {
+       "en": "The subscript is the SMALL 2 after the O.",
+       "zh": "下标是 O 后面的小 2。"
       },
-      "the names of the substances": {
-       "en": "The substances are fixed by the experiment. You only change how many.",
-       "zh": "物质由实验决定，只能改数量。"
+      "product": {
+       "en": "Product is a substance made in a reaction, not a number.",
+       "zh": "产物是反应生成的物质，不是一个数字。"
+      }
+     }
+    },
+    {
+     "q": "Magnesium 2.4 g makes 4.0 g of magnesium oxide. What mass of oxygen joined?",
+     "qzh": "2.4 g 镁生成 4.0 g 氧化镁。结合了多少克氧？",
+     "options": [
+      "1.6 g",
+      "6.4 g",
+      "4.0 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Oxygen = 4.0 − 2.4 = 1.6 g.",
+      "zh": "氧 = 4.0 − 2.4 = 1.6 g。"
+     },
+     "wrong": {
+      "6.4 g": {
+       "en": "You added 4.0 + 2.4. The 4.0 g already includes the magnesium, so subtract.",
+       "zh": "你算的是 4.0 + 2.4。4.0 g 已经包含镁，所以要减。"
+      },
+      "4.0 g": {
+       "en": "4.0 g is the whole product, magnesium and oxygen together.",
+       "zh": "4.0 g 是整个产物，镁和氧加在一起。"
       }
      }
     },
@@ -464,31 +512,55 @@
      }
     },
     {
-     "q": "Is N₂ + H₂ → 2NH₃ balanced?",
-     "qzh": "N₂ + H₂ → 2NH₃ 配平了吗？",
+     "q": "When balancing, you are allowed to change...",
+     "qzh": "配平时，可以改……",
      "options": [
-      "no: hydrogen is 2 on the left, 6 on the right",
-      "yes",
-      "no: nitrogen is 1 on the left"
+      "the big numbers in front of formulae",
+      "the small numbers in formulae",
+      "the names of the substances"
      ],
      "answer": 0,
      "ozh": {
-      "no: hydrogen is 2 on the left, 6 on the right": "没有：氢左边 2 个，右边 6 个",
-      "yes": "是",
-      "no: nitrogen is 1 on the left": "没有：氮左边 1 个"
+      "the big numbers in front of formulae": "化学式前面的大数字",
+      "the small numbers in formulae": "化学式里的小数字",
+      "the names of the substances": "物质的名称"
      },
      "why": {
-      "en": "N: 2 and 2, fine. H: left 2, right 2 × 3 = 6. Not balanced. (It needs 3H₂.)",
-      "zh": "N：2 和 2，没问题。H：左边 2，右边 2 × 3 = 6。没配平。（需要 3H₂。）"
+      "en": "Only the coefficients change. Changing small numbers would make a different substance.",
+      "zh": "只能改系数。改小数字就变成另一种物质了。"
      },
      "wrong": {
-      "yes": {
-       "en": "Count hydrogen: 2 on the left, 6 on the right.",
-       "zh": "数氢：左边 2 个，右边 6 个。"
+      "the small numbers in formulae": {
+       "en": "H₂O is water but H₂O₂ is hydrogen peroxide: changing small numbers changes the substance.",
+       "zh": "H₂O 是水，H₂O₂ 是过氧化氢：改小数字就改变了物质。"
       },
-      "no: nitrogen is 1 on the left": {
-       "en": "N₂ has 2 nitrogen atoms, and 2NH₃ also has 2. Nitrogen is fine.",
-       "zh": "N₂ 有 2 个氮原子，2NH₃ 也有 2 个。氮没问题。"
+      "the names of the substances": {
+       "en": "The substances are fixed by the experiment. You only change how many.",
+       "zh": "物质由实验决定，只能改数量。"
+      }
+     }
+    },
+    {
+     "q": "Which is balanced?",
+     "qzh": "哪个是配平的？",
+     "options": [
+      "2Mg + O₂ → 2MgO",
+      "Mg + O₂ → MgO",
+      "Mg + O₂ → MgO₂"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Left: 2 Mg, 2 O. Right: 2MgO = 2 Mg, 2 O. Same on both sides.",
+      "zh": "左边：2 个 Mg、2 个 O。右边：2MgO = 2 个 Mg、2 个 O。两边相同。"
+     },
+     "wrong": {
+      "Mg + O₂ → MgO": {
+       "en": "2 oxygen on the left but only 1 on the right: not balanced.",
+       "zh": "左边 2 个氧，右边只有 1 个：没有配平。"
+      },
+      "Mg + O₂ → MgO₂": {
+       "en": "This changes the formula of magnesium oxide. You may only change the big numbers in front.",
+       "zh": "这改了氧化镁的化学式。只能改前面的大数字。"
       }
      }
     },
@@ -513,59 +585,6 @@
       "32 g": {
        "en": "That is only the oxygen. The carbon atoms are in the product too.",
        "zh": "那只是氧的质量。碳原子也在产物里。"
-      }
-     }
-    },
-    {
-     "q": "How many oxygen atoms are in 3CO₂?",
-     "qzh": "3CO₂ 中有几个氧原子？",
-     "options": [
-      "6",
-      "3",
-      "5"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "3 molecules × 2 oxygen atoms each = 6 oxygen atoms.",
-      "zh": "3 个分子 × 每个 2 个氧原子 = 6 个氧原子。"
-     },
-     "wrong": {
-      "3": {
-       "en": "3 is the number of molecules. Each one has 2 oxygen atoms.",
-       "zh": "3 是分子个数，每个分子有 2 个氧原子。"
-      },
-      "5": {
-       "en": "You added 3 + 2. Multiply instead: 3 × 2 = 6.",
-       "zh": "你算的是 3 + 2。应该相乘：3 × 2 = 6。"
-      }
-     }
-    },
-    {
-     "q": "Conservation of mass means...",
-     "qzh": "质量守恒是指……",
-     "options": [
-      "the total mass before and after a reaction is the same",
-      "mass always goes up in a reaction",
-      "gases have no mass"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the total mass before and after a reaction is the same": "反应前后的总质量相同",
-      "mass always goes up in a reaction": "反应中质量总是增加",
-      "gases have no mass": "气体没有质量"
-     },
-     "why": {
-      "en": "Atoms are rearranged, not made or destroyed, so total mass stays the same.",
-      "zh": "原子重新排列，不产生也不消失，所以总质量不变。"
-     },
-     "wrong": {
-      "mass always goes up in a reaction": {
-       "en": "It only SEEMS to go up when a gas from the air joins in. The total is still the same.",
-       "zh": "只有空气中的气体参与时才看起来增加了，总量还是一样。"
-      },
-      "gases have no mass": {
-       "en": "Gases are made of atoms, so they do have mass.",
-       "zh": "气体由原子组成，所以有质量。"
       }
      }
     },
@@ -599,50 +618,26 @@
      }
     },
     {
-     "q": "Which is balanced?",
-     "qzh": "哪个是配平的？",
+     "q": "How many oxygen atoms are in 3CO₂?",
+     "qzh": "3CO₂ 中有几个氧原子？",
      "options": [
-      "2Mg + O₂ → 2MgO",
-      "Mg + O₂ → MgO",
-      "Mg + O₂ → MgO₂"
+      "6",
+      "3",
+      "5"
      ],
      "answer": 0,
      "why": {
-      "en": "Left: 2 Mg, 2 O. Right: 2MgO = 2 Mg, 2 O. Same on both sides.",
-      "zh": "左边：2 个 Mg、2 个 O。右边：2MgO = 2 个 Mg、2 个 O。两边相同。"
+      "en": "3 molecules × 2 oxygen atoms each = 6 oxygen atoms.",
+      "zh": "3 个分子 × 每个 2 个氧原子 = 6 个氧原子。"
      },
      "wrong": {
-      "Mg + O₂ → MgO": {
-       "en": "2 oxygen on the left but only 1 on the right: not balanced.",
-       "zh": "左边 2 个氧，右边只有 1 个：没有配平。"
-      },
-      "Mg + O₂ → MgO₂": {
-       "en": "This changes the formula of magnesium oxide. You may only change the big numbers in front.",
-       "zh": "这改了氧化镁的化学式。只能改前面的大数字。"
-      }
-     }
-    },
-    {
-     "q": "How many hydrogen atoms are in 2H₂O?",
-     "qzh": "2H₂O 中有几个氢原子？",
-     "options": [
-      "4",
-      "2",
-      "3"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "2 molecules × 2 hydrogen atoms = 4.",
-      "zh": "2 个分子 × 2 个氢原子 = 4。"
-     },
-     "wrong": {
-      "2": {
-       "en": "That is only one molecule's hydrogen. There are 2 molecules.",
-       "zh": "那只是一个分子的氢，一共有 2 个分子。"
-      },
       "3": {
-       "en": "3 is the total atoms in ONE water molecule.",
-       "zh": "3 是一个水分子的总原子数。"
+       "en": "3 is the number of molecules. Each one has 2 oxygen atoms.",
+       "zh": "3 是分子个数，每个分子有 2 个氧原子。"
+      },
+      "5": {
+       "en": "You added 3 + 2. Multiply instead: 3 × 2 = 6.",
+       "zh": "你算的是 3 + 2。应该相乘：3 × 2 = 6。"
       }
      }
     }

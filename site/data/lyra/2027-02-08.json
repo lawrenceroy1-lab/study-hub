@@ -76,12 +76,13 @@
    "date": "2027-02-12",
    "kind": "homework",
    "title": {
-    "en": "Science: Chemical Symbols and Formulae; Word Equations and Naming Compounds",
-    "zh": "科学：化学符号和化学式；文字方程式和化合物命名"
+    "en": "Science: Atoms, Elements and Molecules; Elements, Compounds and Mixtures; Particle Diagrams",
+    "zh": "科学：原子、元素和分子；元素、化合物和混合物；粒子图"
    },
    "book": [
-    "A4",
-    "A5"
+    "A1",
+    "A2",
+    "A3"
    ],
    "activities": [
     "hw-20270212-science"
@@ -91,13 +92,13 @@
    "date": "2027-02-13",
    "kind": "homework",
    "title": {
-    "en": "Science: Light: Sources and Materials; Reflection; Refraction + Geography: Globalisation and TNCs",
-    "zh": "科学：光：光源和材料；反射；折射 + 地理：全球化与跨国公司"
+    "en": "Science: Waves: The Basics; Sound: Pitch and Loudness; The Ear and Hearing + Geography: Globalisation and TNCs",
+    "zh": "科学：波的基础知识；声音：音调和响度；耳朵和听觉 + 地理：全球化与跨国公司"
    },
    "book": [
-    "B4",
-    "B5",
-    "B6",
+    "B1",
+    "B2",
+    "B3",
     "GE6"
    ],
    "activities": [
@@ -920,174 +921,87 @@
    },
    "questions": [
     {
-     "q": "Solve 5(x + 1) = 40",
-     "qzh": "解方程 5(x + 1) = 40",
+     "q": "Solve x/5 + 3 = 7",
+     "qzh": "解方程 x/5 + 3 = 7",
      "options": [
-      "x = 7.8",
-      "x = 9",
-      "x = 7",
-      "x = 39"
+      "x = 0.8",
+      "x = 20",
+      "x = 32",
+      "x = 50"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
-      "en": "Divide by 5: x + 1 = 8. Subtract 1: x = 7.",
-      "zh": "两边除以 5：x + 1 = 8。减 1：x = 7。"
+      "en": "Subtract 3: x/5 = 4. Multiply by 5: x = 4 × 5 = 20.",
+      "zh": "减 3：x/5 = 4。乘 5：x = 4 × 5 = 20。"
      },
      "wrong": {
-      "x = 7.8": {
-       "en": "Expand first: 5(x + 1) = 5x + 5, not 5x + 1.",
-       "zh": "先展开：5(x + 1) = 5x + 5，不是 5x + 1。"
+      "x = 0.8": {
+       "en": "x/5 means x ÷ 5. To undo it, MULTIPLY by 5.",
+       "zh": "x/5 表示 x ÷ 5。要消掉它，乘以 5。"
       },
-      "x = 9": {
-       "en": "Subtract 1, do not add it.",
-       "zh": "要减 1，不是加。"
+      "x = 32": {
+       "en": "Subtract 3 first, then multiply.",
+       "zh": "先减 3，再乘。"
       },
-      "x = 39": {
-       "en": "You also need to divide by 5.",
-       "zh": "还要除以 5。"
+      "x = 50": {
+       "en": "Subtract 3, do not add.",
+       "zh": "要减 3，不是加。"
       }
      }
     },
     {
-     "q": "I think of a number, multiply it by 5 and add 2. The answer is 37. What is my number?",
-     "qzh": "我想一个数，乘以 5 再加 2，得 37。这个数是多少？",
+     "q": "Solve 7x + 5 = 47",
+     "qzh": "解方程 7x + 5 = 47",
      "options": [
-      "7.8",
-      "35",
-      "5.4",
-      "7"
+      "x = 52/7",
+      "x = 6",
+      "x = 42",
+      "x = 12/7"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": {
-      "en": "Equation: 5x + 2 = 37. 5x = 35. x = 35 ÷ 5 = 7.",
-      "zh": "方程：5x + 2 = 37。5x = 35。x = 35 ÷ 5 = 7。"
+      "en": "7x + 5 = 47 → 7x = 42 → x = 42 ÷ 7 = 6.",
+      "zh": "7x + 5 = 47 → 7x = 42 → x = 42 ÷ 7 = 6。"
      },
      "wrong": {
-      "7.8": {
-       "en": "Undo + 2 by subtracting.",
-       "zh": "用减法消掉 + 2。"
+      "x = 52/7": {
+       "en": "Undo + 5 by SUBTRACTING 5 from both sides.",
+       "zh": "用两边减 5 来消掉 + 5。"
       },
-      "35": {
-       "en": "Then divide by 5.",
-       "zh": "然后除以 5。"
+      "x = 42": {
+       "en": "Then divide by 7: 7x means 7 × x.",
+       "zh": "然后除以 7：7x 表示 7 × x。"
       },
-      "5.4": {
-       "en": "Undo in REVERSE order: subtract first, then divide.",
-       "zh": "倒过来做：先减，再除。"
-      }
-     }
-    },
-    {
-     "q": "Solve 4x + 9 = 1",
-     "qzh": "解方程 4x + 9 = 1",
-     "options": [
-      "x = 2.5",
-      "x = −8",
-      "x = −2",
-      "x = −8.75"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "4x + 9 = 1 → 4x = −8 → x = −8 ÷ 4 = −2.",
-      "zh": "4x + 9 = 1 → 4x = −8 → x = −8 ÷ 4 = −2。"
-     },
-     "wrong": {
-      "x = 2.5": {
-       "en": "Undo + 9 by SUBTRACTING 9 from both sides.",
-       "zh": "用两边减 9 来消掉 + 9。"
-      },
-      "x = −8": {
-       "en": "Then divide by 4: 4x means 4 × x.",
-       "zh": "然后除以 4：4x 表示 4 × x。"
-      },
-      "x = −8.75": {
+      "x = 12/7": {
        "en": "Do the + or − first, then divide (reverse order).",
        "zh": "先处理加减，再除（倒过来做）。"
       }
      }
     },
     {
-     "q": "Solve x/4 + 2 = 5",
-     "qzh": "解方程 x/4 + 2 = 5",
+     "q": "Solve 2x + 7 = 19",
+     "qzh": "解方程 2x + 7 = 19",
      "options": [
-      "x = 0.75",
+      "x = 13",
       "x = 12",
-      "x = 18",
-      "x = 28"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Subtract 2: x/4 = 3. Multiply by 4: x = 3 × 4 = 12.",
-      "zh": "减 2：x/4 = 3。乘 4：x = 3 × 4 = 12。"
-     },
-     "wrong": {
-      "x = 0.75": {
-       "en": "x/4 means x ÷ 4. To undo it, MULTIPLY by 4.",
-       "zh": "x/4 表示 x ÷ 4。要消掉它，乘以 4。"
-      },
-      "x = 18": {
-       "en": "Subtract 2 first, then multiply.",
-       "zh": "先减 2，再乘。"
-      },
-      "x = 28": {
-       "en": "Subtract 2, do not add.",
-       "zh": "要减 2，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Solve x/6 + 1 = 3",
-     "qzh": "解方程 x/6 + 1 = 3",
-     "options": [
-      "x = 1/3",
-      "x = 12",
-      "x = 17",
-      "x = 24"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Subtract 1: x/6 = 2. Multiply by 6: x = 2 × 6 = 12.",
-      "zh": "减 1：x/6 = 2。乘 6：x = 2 × 6 = 12。"
-     },
-     "wrong": {
-      "x = 1/3": {
-       "en": "x/6 means x ÷ 6. To undo it, MULTIPLY by 6.",
-       "zh": "x/6 表示 x ÷ 6。要消掉它，乘以 6。"
-      },
-      "x = 17": {
-       "en": "Subtract 1 first, then multiply.",
-       "zh": "先减 1，再乘。"
-      },
-      "x = 24": {
-       "en": "Subtract 1, do not add.",
-       "zh": "要减 1，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Solve 3x − 8 = 10",
-     "qzh": "解方程 3x − 8 = 10",
-     "options": [
-      "x = 2/3",
       "x = 6",
-      "x = 18",
-      "x = 34/3"
+      "x = 2.5"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
-      "en": "3x − 8 = 10 → 3x = 18 → x = 18 ÷ 3 = 6.",
-      "zh": "3x − 8 = 10 → 3x = 18 → x = 18 ÷ 3 = 6。"
+      "en": "2x + 7 = 19 → 2x = 12 → x = 12 ÷ 2 = 6.",
+      "zh": "2x + 7 = 19 → 2x = 12 → x = 12 ÷ 2 = 6。"
      },
      "wrong": {
-      "x = 2/3": {
-       "en": "Undo − 8 by ADDING 8 to both sides.",
-       "zh": "用两边加 8 来消掉 − 8。"
+      "x = 13": {
+       "en": "Undo + 7 by SUBTRACTING 7 from both sides.",
+       "zh": "用两边减 7 来消掉 + 7。"
       },
-      "x = 18": {
-       "en": "Then divide by 3: 3x means 3 × x.",
-       "zh": "然后除以 3：3x 表示 3 × x。"
+      "x = 12": {
+       "en": "Then divide by 2: 2x means 2 × x.",
+       "zh": "然后除以 2：2x 表示 2 × x。"
       },
-      "x = 34/3": {
+      "x = 2.5": {
        "en": "Do the + or − first, then divide (reverse order).",
        "zh": "先处理加减，再除（倒过来做）。"
       }
@@ -1123,60 +1037,147 @@
      }
     },
     {
-     "q": "Solve 4x + 3 = 4",
-     "qzh": "解方程 4x + 3 = 4",
+     "q": "Solve 3(x + 2) = 21",
+     "qzh": "解方程 3(x + 2) = 21",
      "options": [
-      "x = 1.75",
-      "x = 1",
-      "x = 0.25",
-      "x = −2"
+      "x = 5",
+      "x = 19/3",
+      "x = 9",
+      "x = 19"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
-      "en": "4x + 3 = 4 → 4x = 1 → x = 1 ÷ 4 = 0.25.",
-      "zh": "4x + 3 = 4 → 4x = 1 → x = 1 ÷ 4 = 0.25。"
+      "en": "Divide by 3: x + 2 = 7. Subtract 2: x = 5.",
+      "zh": "两边除以 3：x + 2 = 7。减 2：x = 5。"
      },
      "wrong": {
-      "x = 1.75": {
-       "en": "Undo + 3 by SUBTRACTING 3 from both sides.",
-       "zh": "用两边减 3 来消掉 + 3。"
+      "x = 19/3": {
+       "en": "Expand first: 3(x + 2) = 3x + 6, not 3x + 2.",
+       "zh": "先展开：3(x + 2) = 3x + 6，不是 3x + 2。"
       },
-      "x = 1": {
-       "en": "Then divide by 4: 4x means 4 × x.",
-       "zh": "然后除以 4：4x 表示 4 × x。"
+      "x = 9": {
+       "en": "Subtract 2, do not add it.",
+       "zh": "要减 2，不是加。"
       },
-      "x = −2": {
-       "en": "Do the + or − first, then divide (reverse order).",
-       "zh": "先处理加减，再除（倒过来做）。"
+      "x = 19": {
+       "en": "You also need to divide by 3.",
+       "zh": "还要除以 3。"
       }
      }
     },
     {
-     "q": "Solve 3x + 5 = 20",
-     "qzh": "解方程 3x + 5 = 20",
+     "q": "Solve x/4 + 2 = 5",
+     "qzh": "解方程 x/4 + 2 = 5",
      "options": [
-      "x = 25/3",
-      "x = 15",
-      "x = 5",
-      "x = 5/3"
+      "x = 0.75",
+      "x = 12",
+      "x = 18",
+      "x = 28"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
-      "en": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5.",
-      "zh": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5。"
+      "en": "Subtract 2: x/4 = 3. Multiply by 4: x = 3 × 4 = 12.",
+      "zh": "减 2：x/4 = 3。乘 4：x = 3 × 4 = 12。"
      },
      "wrong": {
-      "x = 25/3": {
-       "en": "Undo + 5 by SUBTRACTING 5 from both sides.",
-       "zh": "用两边减 5 来消掉 + 5。"
+      "x = 0.75": {
+       "en": "x/4 means x ÷ 4. To undo it, MULTIPLY by 4.",
+       "zh": "x/4 表示 x ÷ 4。要消掉它，乘以 4。"
       },
-      "x = 15": {
-       "en": "Then divide by 3: 3x means 3 × x.",
-       "zh": "然后除以 3：3x 表示 3 × x。"
+      "x = 18": {
+       "en": "Subtract 2 first, then multiply.",
+       "zh": "先减 2，再乘。"
       },
-      "x = 5/3": {
-       "en": "Do the + or − first, then divide (reverse order).",
-       "zh": "先处理加减，再除（倒过来做）。"
+      "x = 28": {
+       "en": "Subtract 2, do not add.",
+       "zh": "要减 2，不是加。"
+      }
+     }
+    },
+    {
+     "q": "I think of a number, multiply it by 3 and add 4. The answer is 25. What is my number?",
+     "qzh": "我想一个数，乘以 3 再加 4，得 25。这个数是多少？",
+     "options": [
+      "29/3",
+      "7",
+      "21",
+      "13/3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Equation: 3x + 4 = 25. 3x = 21. x = 21 ÷ 3 = 7.",
+      "zh": "方程：3x + 4 = 25。3x = 21。x = 21 ÷ 3 = 7。"
+     },
+     "wrong": {
+      "29/3": {
+       "en": "Undo + 4 by subtracting.",
+       "zh": "用减法消掉 + 4。"
+      },
+      "21": {
+       "en": "Then divide by 3.",
+       "zh": "然后除以 3。"
+      },
+      "13/3": {
+       "en": "Undo in REVERSE order: subtract first, then divide.",
+       "zh": "倒过来做：先减，再除。"
+      }
+     }
+    },
+    {
+     "q": "I think of a number, multiply it by 5 and add 2. The answer is 37. What is my number?",
+     "qzh": "我想一个数，乘以 5 再加 2，得 37。这个数是多少？",
+     "options": [
+      "7.8",
+      "35",
+      "5.4",
+      "7"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Equation: 5x + 2 = 37. 5x = 35. x = 35 ÷ 5 = 7.",
+      "zh": "方程：5x + 2 = 37。5x = 35。x = 35 ÷ 5 = 7。"
+     },
+     "wrong": {
+      "7.8": {
+       "en": "Undo + 2 by subtracting.",
+       "zh": "用减法消掉 + 2。"
+      },
+      "35": {
+       "en": "Then divide by 5.",
+       "zh": "然后除以 5。"
+      },
+      "5.4": {
+       "en": "Undo in REVERSE order: subtract first, then divide.",
+       "zh": "倒过来做：先减，再除。"
+      }
+     }
+    },
+    {
+     "q": "Solve 4(x + 5) = 12",
+     "qzh": "解方程 4(x + 5) = 12",
+     "options": [
+      "x = 1.75",
+      "x = 8",
+      "x = 7",
+      "x = −2"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Divide by 4: x + 5 = 3. Subtract 5: x = −2.",
+      "zh": "两边除以 4：x + 5 = 3。减 5：x = −2。"
+     },
+     "wrong": {
+      "x = 1.75": {
+       "en": "Expand first: 4(x + 5) = 4x + 20, not 4x + 5.",
+       "zh": "先展开：4(x + 5) = 4x + 20，不是 4x + 5。"
+      },
+      "x = 8": {
+       "en": "Subtract 5, do not add it.",
+       "zh": "要减 5，不是加。"
+      },
+      "x = 7": {
+       "en": "You also need to divide by 4.",
+       "zh": "还要除以 4。"
       }
      }
     },
@@ -1236,67 +1237,27 @@
    },
    "questions": [
     {
-     "q": "In a fair test, the thing you CHANGE is the...",
+     "q": "Bubbles of a new gas appear. This is a sign of a...",
      "options": [
-      "independent variable",
-      "control variable"
+      "physical change",
+      "chemical change"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
-      "en": "In a fair test you CHANGE one thing, the independent variable, MEASURE one thing (dependent), and keep everything else the SAME (control variables).",
-      "zh": "公平测试里你改变一样东西（自变量），测量一样东西（因变量），其他都保持不变（控制变量）。"
+      "en": "A new gas appearing means a NEW substance was made, which is a chemical change.",
+      "zh": "出现新气体表示生成了新物质，这是化学变化。"
      },
      "wrong": {
-      "control variable": {
-       "en": "Control variables are the things you keep the SAME, not the one you change.",
-       "zh": "控制变量是保持不变的东西，不是你改变的那个。"
+      "physical change": {
+       "en": "A physical change makes no new substance. The bubbles here are a new gas that was not there before.",
+       "zh": "物理变化不产生新物质。这里的气泡是原来没有的新气体。"
       }
      },
-     "qzh": "在公平测试里，你改变的东西叫……",
+     "qzh": "出现了新气体的气泡。这是……的标志。",
      "ozh": {
-      "independent variable": "自变量",
-      "control variable": "控制变量"
+      "physical change": "物理变化",
+      "chemical change": "化学变化"
      }
-    },
-    {
-     "q": "Which is a chemical change?",
-     "options": [
-      "burning paper",
-      "ice melting",
-      "sugar dissolving",
-      "water boiling"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A chemical change makes a NEW substance and cannot easily be reversed. Burning paper makes ash, smoke and gases, and you cannot turn them back into paper.",
-      "zh": "化学变化产生新物质，不容易逆转。烧纸会产生灰、烟和气体，没法变回纸。"
-     },
-     "wrong": {
-      "ice melting": {
-       "en": "Melting is a change of STATE. It is still water and can freeze again: physical.",
-       "zh": "熔化是状态变化，还是水，可以再冻起来：物理变化。"
-      },
-      "sugar dissolving": {
-       "en": "The sugar is still there (the water tastes sweet) and you can get it back by evaporating: physical.",
-       "zh": "糖还在（水是甜的），蒸发后可以拿回来：物理变化。"
-      },
-      "water boiling": {
-       "en": "Boiling is a change of STATE: steam is still water and can condense back.",
-       "zh": "沸腾是状态变化：水蒸气还是水，可以凝结回来。"
-      }
-     },
-     "qzh": "哪个是化学变化？",
-     "ozh": {
-      "burning paper": "烧纸",
-      "ice melting": "冰融化",
-      "sugar dissolving": "糖溶解",
-      "water boiling": "水沸腾"
-     },
-     "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
-     },
-     "img": "lyra/a6-chemical.svg"
     },
     {
      "q": "Melting ice is a...",
@@ -1322,79 +1283,44 @@
      }
     },
     {
-     "q": "Put in order, smallest first: 12, -39, 0, -100, -5",
+     "q": "Bubbles of a new gas appear when two liquids are mixed. This is a sign of a...",
      "options": [
-      "-100, -39, -5, 0, 12",
-      "-100, 0, -39, -5, 12",
-      "0, -5, -39, -100, 12",
-      "-5, -39, -100, 0, 12"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Negative numbers are smaller than 0. The bigger the number after the minus sign, the SMALLER it is: -100 < -39 < -5 < 0 < 12.",
-      "zh": "负数比 0 小。负号后面的数越大，这个数越小：-100 < -39 < -5 < 0 < 12。"
-     },
-     "wrong": {
-      "-100, 0, -39, -5, 12": {
-       "en": "0 is bigger than every negative number, so it must come after −39 and −5.",
-       "zh": "0 比所有负数都大，所以要排在 −39 和 −5 后面。"
-      },
-      "0, -5, -39, -100, 12": {
-       "en": "This orders the negatives as if they were positive. On a number line, −100 is furthest LEFT, so it is the smallest.",
-       "zh": "这把负数当成正数来排了。在数轴上 −100 在最左边，所以最小。"
-      },
-      "-5, -39, -100, 0, 12": {
-       "en": "−5 is the BIGGEST negative here (closest to 0), not the smallest. −100 is the smallest.",
-       "zh": "−5 是这里最大的负数（最靠近 0），不是最小的。−100 最小。"
-      }
-     },
-     "qzh": "从小到大排列：12、-39、0、-100、-5"
-    },
-    {
-     "q": "The first column of a results table is...",
-     "options": [
-      "what you change",
-      "what you measure"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The first column is always the independent variable, what you CHANGE. The results you measure go in the columns after it.",
-      "zh": "第一列永远是自变量，就是你改变的东西。测量的结果放在后面的列。"
-     },
-     "wrong": {
-      "what you measure": {
-       "en": "What you measure is the RESULT. It goes in the later columns.",
-       "zh": "测量的是结果，放在后面的列。"
-      }
-     },
-     "qzh": "结果表的第一列是……",
-     "ozh": {
-      "what you change": "你改变的东西",
-      "what you measure": "你测量的东西"
-     }
-    },
-    {
-     "q": "Bubbles of a new gas appear. This is a sign of a...",
-     "options": [
+      "chemical change",
       "physical change",
-      "chemical change"
+      "melting point",
+      "fair test"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
-      "en": "A new gas appearing means a NEW substance was made, which is a chemical change.",
-      "zh": "出现新气体表示生成了新物质，这是化学变化。"
+      "en": "A new gas appearing means a NEW substance was made, which is the sign of a chemical change. (Other signs: colour change, heat or light given out, a new solid.)",
+      "zh": "出现新的气体表示生成了新物质，这是化学变化的标志。（其他标志：颜色变化、放热或发光、生成新固体。）"
      },
      "wrong": {
       "physical change": {
-       "en": "A physical change makes no new substance. The bubbles here are a new gas that was not there before.",
-       "zh": "物理变化不产生新物质。这里的气泡是原来没有的新气体。"
+       "en": "A physical change makes no new substance. New gas bubbles mean something new was made.",
+       "zh": "物理变化不产生新物质。新的气泡表示有新东西生成。"
+      },
+      "melting point": {
+       "en": "Melting point is a temperature, not a sign of a reaction.",
+       "zh": "熔点是一个温度，不是反应的标志。"
+      },
+      "fair test": {
+       "en": "A fair test is a way of planning an experiment, not something you observe.",
+       "zh": "公平测试是设计实验的方法，不是观察到的现象。"
       }
      },
-     "qzh": "出现了新气体的气泡。这是……的标志。",
+     "qzh": "两种液体混合时冒出了新气体的气泡。这是……的标志。",
      "ozh": {
+      "chemical change": "化学变化",
       "physical change": "物理变化",
-      "chemical change": "化学变化"
-     }
+      "melting point": "熔点",
+      "fair test": "公平测试"
+     },
+     "example": {
+      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
+      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
+     },
+     "img": "lyra/a6-chemical.svg"
     },
     {
      "q": "Gas turning into a liquid is called...",
@@ -1437,61 +1363,95 @@
      "img": "lyra/a1-particles.svg"
     },
     {
-     "q": "Room temperature is 20 °C. Melting point 50 °C. At room temperature it is a...",
+     "q": "The first column of a results table is...",
      "options": [
-      "liquid",
-      "solid"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "20 °C is below the melting point, so it has not melted: solid.",
-      "zh": "20 °C 低于熔点，还没熔化：固体。"
-     },
-     "wrong": {
-      "liquid": {
-       "en": "It would only be liquid ABOVE its melting point, 50 °C. Room temperature (20 °C) is below that.",
-       "zh": "只有高于熔点 50 °C 才是液体。室温 20 °C 比这低。"
-      }
-     },
-     "qzh": "室温是 20 °C，熔点是 50 °C。在室温下它是……",
-     "ozh": {
-      "liquid": "液体",
-      "solid": "固体"
-     }
-    },
-    {
-     "q": "Mercury melts at -39 °C and boils at 357 °C. At 20 °C, mercury is a...",
-     "options": [
-      "liquid",
-      "solid",
-      "gas",
-      "mixture"
+      "what you change",
+      "what you measure"
      ],
      "answer": 0,
      "why": {
-      "en": "20 is hotter than -39 but colder than 357, so it is between: liquid.",
-      "zh": "20 比 -39 热，比 357 冷，在两者之间：液体。"
+      "en": "The first column is always the independent variable, what you CHANGE. The results you measure go in the columns after it.",
+      "zh": "第一列永远是自变量，就是你改变的东西。测量的结果放在后面的列。"
+     },
+     "wrong": {
+      "what you measure": {
+       "en": "What you measure is the RESULT. It goes in the later columns.",
+       "zh": "测量的是结果，放在后面的列。"
+      }
+     },
+     "qzh": "结果表的第一列是……",
+     "ozh": {
+      "what you change": "你改变的东西",
+      "what you measure": "你测量的东西"
+     }
+    },
+    {
+     "q": "Which temperature is the coldest?",
+     "options": [
+      "-40 °C",
+      "-5 °C",
+      "0 °C",
+      "12 °C"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "On a number line, the further LEFT a number is, the smaller (colder) it is. −40 is furthest left: −40 < −5 < 0 < 12.",
+      "zh": "数轴上越往左越小（越冷）。−40 在最左边：−40 < −5 < 0 < 12。"
+     },
+     "wrong": {
+      "-5 °C": {
+       "en": "−5 °C is below freezing, but −40 is 35 degrees colder.",
+       "zh": "−5 °C 低于冰点，但 −40 °C 还要冷 35 度。"
+      },
+      "0 °C": {
+       "en": "0 °C is warmer than any negative temperature.",
+       "zh": "0 °C 比任何负温度都暖。"
+      },
+      "12 °C": {
+       "en": "12 °C is above zero, the warmest here.",
+       "zh": "12 °C 在零度以上，是这里最暖的。"
+      }
+     },
+     "qzh": "哪个温度最冷？",
+     "example": {
+      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
+      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
+     },
+     "img": "lyra/a7-rule.svg"
+    },
+    {
+     "q": "Aluminium melts at 660 °C, boils at 2520 °C. At 1500 °C it is...",
+     "options": [
+      "solid",
+      "liquid",
+      "gas",
+      "a compound"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1500 is above 660 (melted) but below 2520 (not boiling). Between = liquid.",
+      "zh": "1500 高于 660（已熔化），低于 2520（没沸腾）。在中间 = 液体。"
      },
      "wrong": {
       "solid": {
-       "en": "Mercury is only solid BELOW −39 °C. 20 °C is warmer than that, so it has melted.",
-       "zh": "汞只有低于 −39 °C 才是固体。20 °C 比这暖，已经熔化了。"
+       "en": "Below 660 °C it would be solid. 1500 °C is ABOVE the melting point, so it has melted.",
+       "zh": "低于 660 °C 才是固体。1500 °C 高于熔点，已经熔化了。"
       },
       "gas": {
-       "en": "Mercury only becomes a gas above 357 °C. 20 °C is far below that.",
-       "zh": "汞要高于 357 °C 才变成气体。20 °C 远低于此。"
+       "en": "It only becomes a gas above 2520 °C. 1500 °C is below the boiling point.",
+       "zh": "要高于 2520 °C 才变成气体。1500 °C 低于沸点。"
       },
-      "mixture": {
-       "en": "Mercury is an element (Hg). The question asks about its STATE.",
-       "zh": "汞是单质（Hg）。题目问的是状态。"
+      "a compound": {
+       "en": "Aluminium is an element, and heating does not change that. The question is about its STATE.",
+       "zh": "铝是单质，加热不会改变这一点。题目问的是状态。"
       }
      },
-     "qzh": "汞在 -39 °C 熔化，在 357 °C 沸腾。在 20 °C 时汞是……",
+     "qzh": "铝在 660 °C 熔化，在 2520 °C 沸腾。在 1500 °C 时它是……",
      "ozh": {
-      "liquid": "液体",
       "solid": "固体",
+      "liquid": "液体",
       "gas": "气体",
-      "mixture": "混合物"
+      "a compound": "化合物"
      },
      "example": {
       "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
@@ -1500,44 +1460,125 @@
      "img": "lyra/a7-rule.svg"
     },
     {
-     "q": "In a liquid, the particles are...",
+     "q": "Which TWO elements are liquids at 1000 °C?",
      "options": [
-      "touching but random, and they slide",
-      "in neat rows, only wiggling",
-      "far apart and moving fast",
-      "not moving at all"
+      "aluminium and magnesium",
+      "aluminium and aluminium",
+      "iron and mercury",
+      "mercury and magnesium"
      ],
      "answer": 0,
      "why": {
-      "en": "Solid = neat rows. Liquid = touching, random, sliding. Gas = far apart.",
-      "zh": "固体 = 整齐排列。液体 = 挨着、随机、滑动。气体 = 离得很远。"
+      "en": "Liquid = hotter than the melting point but colder than the boiling point. Aluminium: 660 to 2520. Magnesium: 650 to 1100. 1000 is inside both.",
+      "zh": "液体 = 比熔点高、比沸点低。铝：660 到 2520。镁：650 到 1100。1000 在两个范围里面。"
      },
+     "context": "Melting point / boiling point (°C): aluminium 660 / 2520, iron 1540 / 2760, magnesium 650 / 1100, mercury -39 / 357",
      "wrong": {
-      "in neat rows, only wiggling": {
-       "en": "Neat rows that only vibrate describes a SOLID.",
-       "zh": "整齐排列、只能振动的是固体。"
+      "aluminium and aluminium": {
+       "en": "This names the same element twice. The question asks for TWO different elements.",
+       "zh": "这把同一种元素说了两次。题目要两种不同的元素。"
       },
-      "far apart and moving fast": {
-       "en": "Far apart and fast describes a GAS.",
-       "zh": "离得远、运动快的是气体。"
+      "iron and mercury": {
+       "en": "Iron melts at about 1538 °C, so at 1000 °C it is still SOLID. Mercury boils at 357 °C, so at 1000 °C it is a GAS.",
+       "zh": "铁约 1538 °C 才熔化，1000 °C 时还是固体。汞 357 °C 就沸腾，1000 °C 时是气体。"
       },
-      "not moving at all": {
-       "en": "Particles are ALWAYS moving, even in a solid (they vibrate).",
-       "zh": "粒子一直在运动，就算在固体里也在振动。"
+      "mercury and magnesium": {
+       "en": "Magnesium is liquid at 1000 °C, but mercury boils at 357 °C, so it is a GAS by 1000 °C.",
+       "zh": "镁在 1000 °C 是液体，但汞 357 °C 就沸腾，到 1000 °C 是气体。"
       }
      },
-     "qzh": "在液体里，粒子……",
+     "qzh": "在 1000 °C 时，哪两种元素是液体？",
      "ozh": {
-      "touching but random, and they slide": "互相接触但杂乱，能滑动",
-      "in neat rows, only wiggling": "整齐排列，只能振动",
-      "far apart and moving fast": "离得很远，运动很快",
-      "not moving at all": "完全不动"
+      "aluminium and magnesium": "铝和镁",
+      "aluminium and aluminium": "铝和铝",
+      "iron and mercury": "铁和汞",
+      "mercury and magnesium": "汞和镁"
      },
      "example": {
-      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
-      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
+      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
+      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
      },
-     "img": "lyra/a1-particles.svg"
+     "img": "lyra/a7-rule.svg"
+    },
+    {
+     "q": "Which is a PHYSICAL change?",
+     "options": [
+      "paper burning",
+      "ice melting",
+      "iron rusting",
+      "an egg cooking"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A physical change makes NO new substance and can be reversed. Melted ice is still water and can be frozen again.",
+      "zh": "物理变化不产生新物质，可以逆转。融化的冰还是水，可以再冻起来。"
+     },
+     "wrong": {
+      "paper burning": {
+       "en": "Burning makes new substances (ash, smoke, gases): chemical.",
+       "zh": "燃烧产生新物质（灰、烟、气体）：化学变化。"
+      },
+      "iron rusting": {
+       "en": "Rust (iron oxide) is a new substance made when iron joins with oxygen: chemical.",
+       "zh": "铁锈（氧化铁）是铁和氧结合产生的新物质：化学变化。"
+      },
+      "an egg cooking": {
+       "en": "Cooking changes the egg's proteins for good and cannot be undone: chemical.",
+       "zh": "煮熟会永久改变蛋白质，不能逆转：化学变化。"
+      }
+     },
+     "qzh": "哪个是物理变化？",
+     "ozh": {
+      "paper burning": "纸燃烧",
+      "ice melting": "冰融化",
+      "iron rusting": "铁生锈",
+      "an egg cooking": "煮鸡蛋"
+     },
+     "example": {
+      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
+      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
+     },
+     "img": "lyra/a6-chemical.svg"
+    },
+    {
+     "q": "Which is a chemical change?",
+     "options": [
+      "burning paper",
+      "ice melting",
+      "sugar dissolving",
+      "water boiling"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A chemical change makes a NEW substance and cannot easily be reversed. Burning paper makes ash, smoke and gases, and you cannot turn them back into paper.",
+      "zh": "化学变化产生新物质，不容易逆转。烧纸会产生灰、烟和气体，没法变回纸。"
+     },
+     "wrong": {
+      "ice melting": {
+       "en": "Melting is a change of STATE. It is still water and can freeze again: physical.",
+       "zh": "熔化是状态变化，还是水，可以再冻起来：物理变化。"
+      },
+      "sugar dissolving": {
+       "en": "The sugar is still there (the water tastes sweet) and you can get it back by evaporating: physical.",
+       "zh": "糖还在（水是甜的），蒸发后可以拿回来：物理变化。"
+      },
+      "water boiling": {
+       "en": "Boiling is a change of STATE: steam is still water and can condense back.",
+       "zh": "沸腾是状态变化：水蒸气还是水，可以凝结回来。"
+      }
+     },
+     "qzh": "哪个是化学变化？",
+     "ozh": {
+      "burning paper": "烧纸",
+      "ice melting": "冰融化",
+      "sugar dissolving": "糖溶解",
+      "water boiling": "水沸腾"
+     },
+     "example": {
+      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
+      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
+     },
+     "img": "lyra/a6-chemical.svg"
     }
    ]
   },
@@ -1566,89 +1607,31 @@
    },
    "questions": [
     {
-     "q": "Solve 2x + 5 < 17",
-     "qzh": "解不等式 2x + 5 < 17",
+     "q": "Solve 9x + 2 = 4x + 12",
+     "qzh": "解方程 9x + 2 = 4x + 12",
      "options": [
-      "x < 6",
-      "x < 11",
-      "x < 12",
-      "x = 6"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Solve like an equation: 2x < 12, so x < 6.",
-      "zh": "像方程一样解：2x < 12，所以 x < 6。"
-     },
-     "wrong": {
-      "x < 11": {
-       "en": "Subtract 5 from both sides, do not add.",
-       "zh": "两边减 5，不是加。"
-      },
-      "x < 12": {
-       "en": "Then divide both sides by 2.",
-       "zh": "然后两边除以 2。"
-      },
-      "x = 6": {
-       "en": "Keep the inequality sign: the answer is a range of numbers.",
-       "zh": "保留不等号：答案是一个范围。"
-      }
-     }
-    },
-    {
-     "q": "List the integers x such that −2 < x ≤ 3.",
-     "qzh": "列出满足 −2 < x ≤ 3 的整数 x。",
-     "options": [
-      "−2, −1, 0, 1, 2, 3",
-      "−1, 0, 1, 2",
-      "−1, 1, 2, 3",
-      "−1, 0, 1, 2, 3"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "< next to −2: do not include it. ≤ next to 3: include it. So: −1, 0, 1, 2, 3.",
-      "zh": "−2 旁边是 <：不包括。3 旁边是 ≤：包括。所以：−1, 0, 1, 2, 3。"
-     },
-     "wrong": {
-      "−2, −1, 0, 1, 2, 3": {
-       "en": "Check the signs: < does NOT include the end number.",
-       "zh": "注意符号：< 不包括端点。"
-      },
-      "−1, 0, 1, 2": {
-       "en": "≤ DOES include the end number.",
-       "zh": "≤ 包括端点。"
-      },
-      "−1, 1, 2, 3": {
-       "en": "Zero is an integer too, and check both ends.",
-       "zh": "0 也是整数，两端都要检查。"
-      }
-     }
-    },
-    {
-     "q": "Solve 3x + 7 > 8",
-     "qzh": "解不等式 3x + 7 > 8",
-     "options": [
-      "x > 5",
-      "x > 1",
-      "x > 1/3",
-      "x = 1/3"
+      "x = 10/13",
+      "x = 2.8",
+      "x = 2",
+      "x = 10"
      ],
      "answer": 2,
      "why": {
-      "en": "Solve like an equation: 3x > 1, so x > 1/3.",
-      "zh": "像方程一样解：3x > 1，所以 x > 1/3。"
+      "en": "Subtract 4x: 5x + 2 = 12. Subtract 2: 5x = 10. Divide: x = 2.",
+      "zh": "减 4x：5x + 2 = 12。减 2：5x = 10。除：x = 2。"
      },
      "wrong": {
-      "x > 5": {
-       "en": "Subtract 7 from both sides, do not add.",
-       "zh": "两边减 7，不是加。"
+      "x = 10/13": {
+       "en": "Subtract 4x from both sides: 9x − 4x = 5x, not 13x.",
+       "zh": "两边减 4x：9x − 4x = 5x，不是 13x。"
       },
-      "x > 1": {
-       "en": "Then divide both sides by 3.",
-       "zh": "然后两边除以 3。"
+      "x = 2.8": {
+       "en": "Subtract 2 from both sides, do not add.",
+       "zh": "两边减 2，不是加。"
       },
-      "x = 1/3": {
-       "en": "Keep the inequality sign: the answer is a range of numbers.",
-       "zh": "保留不等号：答案是一个范围。"
+      "x = 10": {
+       "en": "Then divide by 5.",
+       "zh": "然后除以 5。"
       }
      }
     },
@@ -1682,6 +1665,122 @@
      }
     },
     {
+     "q": "Solve 4x + 3 ≥ 23",
+     "qzh": "解不等式 4x + 3 ≥ 23",
+     "options": [
+      "x ≥ 5",
+      "x ≥ 6.5",
+      "x ≥ 20",
+      "x = 5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Solve like an equation: 4x ≥ 20, so x ≥ 5.",
+      "zh": "像方程一样解：4x ≥ 20，所以 x ≥ 5。"
+     },
+     "wrong": {
+      "x ≥ 6.5": {
+       "en": "Subtract 3 from both sides, do not add.",
+       "zh": "两边减 3，不是加。"
+      },
+      "x ≥ 20": {
+       "en": "Then divide both sides by 4.",
+       "zh": "然后两边除以 4。"
+      },
+      "x = 5": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x + 8 = 3x + 2",
+     "qzh": "解方程 5x + 8 = 3x + 2",
+     "options": [
+      "x = −0.75",
+      "x = 5",
+      "x = −3",
+      "x = −6"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Subtract 3x: 2x + 8 = 2. Subtract 8: 2x = -6. Divide: x = −3.",
+      "zh": "减 3x：2x + 8 = 2。减 8：2x = -6。除：x = −3。"
+     },
+     "wrong": {
+      "x = −0.75": {
+       "en": "Subtract 3x from both sides: 5x − 3x = 2x, not 8x.",
+       "zh": "两边减 3x：5x − 3x = 2x，不是 8x。"
+      },
+      "x = 5": {
+       "en": "Subtract 8 from both sides, do not add.",
+       "zh": "两边减 8，不是加。"
+      },
+      "x = −6": {
+       "en": "Then divide by 2.",
+       "zh": "然后除以 2。"
+      }
+     }
+    },
+    {
+     "q": "List the integers x such that 0 < x ≤ 4.",
+     "qzh": "列出满足 0 < x ≤ 4 的整数 x。",
+     "options": [
+      "1, 2, 3, 4",
+      "0, 1, 2, 3, 4",
+      "1, 2, 3",
+      "−1, 0, 1, 2, 3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "< next to 0: do not include it. ≤ next to 4: include it. So: 1, 2, 3, 4.",
+      "zh": "0 旁边是 <：不包括。4 旁边是 ≤：包括。所以：1, 2, 3, 4。"
+     },
+     "wrong": {
+      "0, 1, 2, 3, 4": {
+       "en": "Check the signs: < does NOT include the end number.",
+       "zh": "注意符号：< 不包括端点。"
+      },
+      "1, 2, 3": {
+       "en": "≤ DOES include the end number.",
+       "zh": "≤ 包括端点。"
+      },
+      "−1, 0, 1, 2, 3": {
+       "en": "Zero is an integer too, and check both ends.",
+       "zh": "0 也是整数，两端都要检查。"
+      }
+     }
+    },
+    {
+     "q": "Solve 6x + 1 = 2x + 21",
+     "qzh": "解方程 6x + 1 = 2x + 21",
+     "options": [
+      "x = 2.5",
+      "x = 5.5",
+      "x = 20",
+      "x = 5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Subtract 2x: 4x + 1 = 21. Subtract 1: 4x = 20. Divide: x = 5.",
+      "zh": "减 2x：4x + 1 = 21。减 1：4x = 20。除：x = 5。"
+     },
+     "wrong": {
+      "x = 2.5": {
+       "en": "Subtract 2x from both sides: 6x − 2x = 4x, not 8x.",
+       "zh": "两边减 2x：6x − 2x = 4x，不是 8x。"
+      },
+      "x = 5.5": {
+       "en": "Subtract 1 from both sides, do not add.",
+       "zh": "两边减 1，不是加。"
+      },
+      "x = 20": {
+       "en": "Then divide by 4.",
+       "zh": "然后除以 4。"
+      }
+     }
+    },
+    {
      "q": "List the integers x such that −3 ≤ x < 2.",
      "qzh": "列出满足 −3 ≤ x < 2 的整数 x。",
      "options": [
@@ -1711,147 +1810,89 @@
      }
     },
     {
-     "q": "A rectangle has sides (x + 3) cm and (x + 5) cm. Its perimeter is 40 cm. Find x.",
-     "qzh": "长方形的边长是 (x + 3) cm 和 (x + 5) cm，周长 40 cm。求 x。",
+     "q": "How do you show x < −4 on a number line?",
+     "qzh": "怎样在数轴上表示 x < −4？",
      "options": [
-      "x = 16",
-      "x = 10",
-      "x = 12",
-      "x = 6"
+      "a filled (solid) circle at −4 with an arrow to the left",
+      "an open (empty) circle at −4 with an arrow to the right",
+      "an open (empty) circle at −4 with an arrow to the left",
+      "a filled (solid) circle at −4 with an arrow to the right"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "< or >: 空心圆. <: arrow to the left.",
+      "zh": "< 或 >：空心圆。<：箭头向左。"
+     },
+     "wrong": {
+      "a filled (solid) circle at −4 with an arrow to the left": {
+       "en": "Open circle means the number is NOT included (< or >).",
+       "zh": "空心圆表示不包括这个数（< 或 >）。"
+      },
+      "an open (empty) circle at −4 with an arrow to the right": {
+       "en": "x < −4 means numbers smaller, so go left.",
+       "zh": "x < −4 表示比它小的数，所以往左。"
+      },
+      "a filled (solid) circle at −4 with an arrow to the right": {
+       "en": "Both the circle and the direction are wrong.",
+       "zh": "圆和方向都错了。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x + 1 > 2x + 13",
+     "qzh": "解不等式 5x + 1 > 2x + 13",
+     "options": [
+      "x > 12/7",
+      "x > 14/3",
+      "x > 4",
+      "x = 4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3x + 1 > 13 → 3x > 12 → x > 4.",
+      "zh": "3x + 1 > 13 → 3x > 12 → x > 4。"
+     },
+     "wrong": {
+      "x > 12/7": {
+       "en": "Subtract 2x: 5x − 2x = 3x.",
+       "zh": "减 2x：5x − 2x = 3x。"
+      },
+      "x > 14/3": {
+       "en": "Subtract 1, do not add.",
+       "zh": "减 1，不是加。"
+      },
+      "x = 4": {
+       "en": "Keep the inequality sign.",
+       "zh": "保留不等号。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x + 2 ≤ 12",
+     "qzh": "解不等式 5x + 2 ≤ 12",
+     "options": [
+      "x ≤ 2.8",
+      "x ≤ 10",
+      "x = 2",
+      "x ≤ 2"
      ],
      "answer": 3,
      "why": {
-      "en": "Perimeter: 2(x + 3) + 2(x + 5) = 4x + 16 = 40. 4x = 24. x = 6.",
-      "zh": "周长：2(x + 3) + 2(x + 5) = 4x + 16 = 40。4x = 24。x = 6。"
+      "en": "Solve like an equation: 5x ≤ 10, so x ≤ 2.",
+      "zh": "像方程一样解：5x ≤ 10，所以 x ≤ 2。"
      },
      "wrong": {
-      "x = 16": {
-       "en": "The perimeter has FOUR sides: 2 of each.",
-       "zh": "周长有四条边：每种两条。"
-      },
-      "x = 10": {
-       "en": "Take away the numbers first: 2 × 3 + 2 × 5 = 16.",
-       "zh": "先减去数字：2 × 3 + 2 × 5 = 16。"
-      },
-      "x = 12": {
-       "en": "There are four x's, not two.",
-       "zh": "有四个 x，不是两个。"
-      }
-     }
-    },
-    {
-     "q": "Solve 9x + 2 = 4x + 12",
-     "qzh": "解方程 9x + 2 = 4x + 12",
-     "options": [
-      "x = 10/13",
-      "x = 2.8",
-      "x = 2",
-      "x = 10"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Subtract 4x: 5x + 2 = 12. Subtract 2: 5x = 10. Divide: x = 2.",
-      "zh": "减 4x：5x + 2 = 12。减 2：5x = 10。除：x = 2。"
-     },
-     "wrong": {
-      "x = 10/13": {
-       "en": "Subtract 4x from both sides: 9x − 4x = 5x, not 13x.",
-       "zh": "两边减 4x：9x − 4x = 5x，不是 13x。"
-      },
-      "x = 2.8": {
+      "x ≤ 2.8": {
        "en": "Subtract 2 from both sides, do not add.",
        "zh": "两边减 2，不是加。"
       },
-      "x = 10": {
-       "en": "Then divide by 5.",
-       "zh": "然后除以 5。"
-      }
-     }
-    },
-    {
-     "q": "A rectangle has sides (x + 2) cm and (x + 6) cm. Its perimeter is 36 cm. Find x.",
-     "qzh": "长方形的边长是 (x + 2) cm 和 (x + 6) cm，周长 36 cm。求 x。",
-     "options": [
-      "x = 14",
-      "x = 9",
-      "x = 5",
-      "x = 10"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Perimeter: 2(x + 2) + 2(x + 6) = 4x + 16 = 36. 4x = 20. x = 5.",
-      "zh": "周长：2(x + 2) + 2(x + 6) = 4x + 16 = 36。4x = 20。x = 5。"
-     },
-     "wrong": {
-      "x = 14": {
-       "en": "The perimeter has FOUR sides: 2 of each.",
-       "zh": "周长有四条边：每种两条。"
+      "x ≤ 10": {
+       "en": "Then divide both sides by 5.",
+       "zh": "然后两边除以 5。"
       },
-      "x = 9": {
-       "en": "Take away the numbers first: 2 × 2 + 2 × 6 = 16.",
-       "zh": "先减去数字：2 × 2 + 2 × 6 = 16。"
-      },
-      "x = 10": {
-       "en": "There are four x's, not two.",
-       "zh": "有四个 x，不是两个。"
-      }
-     }
-    },
-    {
-     "q": "A rectangle has sides (x + 1) cm and (x + 4) cm. Its perimeter is 26 cm. Find x.",
-     "qzh": "长方形的边长是 (x + 1) cm 和 (x + 4) cm，周长 26 cm。求 x。",
-     "options": [
-      "x = 4",
-      "x = 10.5",
-      "x = 6.5",
-      "x = 8"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Perimeter: 2(x + 1) + 2(x + 4) = 4x + 10 = 26. 4x = 16. x = 4.",
-      "zh": "周长：2(x + 1) + 2(x + 4) = 4x + 10 = 26。4x = 16。x = 4。"
-     },
-     "wrong": {
-      "x = 10.5": {
-       "en": "The perimeter has FOUR sides: 2 of each.",
-       "zh": "周长有四条边：每种两条。"
-      },
-      "x = 6.5": {
-       "en": "Take away the numbers first: 2 × 1 + 2 × 4 = 10.",
-       "zh": "先减去数字：2 × 1 + 2 × 4 = 10。"
-      },
-      "x = 8": {
-       "en": "There are four x's, not two.",
-       "zh": "有四个 x，不是两个。"
-      }
-     }
-    },
-    {
-     "q": "Solve 5x + 2 = 2x + 14",
-     "qzh": "解方程 5x + 2 = 2x + 14",
-     "options": [
-      "x = 12/7",
-      "x = 4",
-      "x = 16/3",
-      "x = 12"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Subtract 2x: 3x + 2 = 14. Subtract 2: 3x = 12. Divide: x = 4.",
-      "zh": "减 2x：3x + 2 = 14。减 2：3x = 12。除：x = 4。"
-     },
-     "wrong": {
-      "x = 12/7": {
-       "en": "Subtract 2x from both sides: 5x − 2x = 3x, not 7x.",
-       "zh": "两边减 2x：5x − 2x = 3x，不是 7x。"
-      },
-      "x = 16/3": {
-       "en": "Subtract 2 from both sides, do not add.",
-       "zh": "两边减 2，不是加。"
-      },
-      "x = 12": {
-       "en": "Then divide by 3.",
-       "zh": "然后除以 3。"
+      "x = 2": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
       }
      }
     }
@@ -1865,327 +1906,302 @@
    "subject": "science",
    "part": "A",
    "title": {
-    "en": "Science homework · A4, A5",
-    "zh": "科学作业 · A4, A5"
+    "en": "Science homework · A1, A2, A3",
+    "zh": "科学作业 · A1, A2, A3"
    },
    "subtitle": {
     "en": "10 questions",
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Science Book pages first (A4, A5), then answer. Look at the review, then try again until you get full marks.",
-    "zh": "先读科学课本页面（A4, A5），再答题。看讲评，再重做，直到满分。"
+    "en": "Read the Science Book pages first (A1, A2, A3), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（A1, A2, A3），再答题。看讲评，再重做，直到满分。"
    },
    "canNow": {
-    "en": "I can now answer questions on chemical symbols and formulae; word equations and naming compounds.",
-    "zh": "我现在能回答关于化学符号和化学式；文字方程式和化合物命名的问题。"
+    "en": "I can now answer questions on atoms, elements and molecules; elements, compounds and mixtures; particle diagrams.",
+    "zh": "我现在能回答关于原子、元素和分子；元素、化合物和混合物；粒子图的问题。"
    },
    "questions": [
     {
-     "q": "zinc + sulfur → ?",
+     "q": "A box has only blue-blue molecules. What is the FULL name?",
      "options": [
-      "zinc sulfate",
-      "zinc sulfide",
-      "sulfur zinc",
-      "zincur"
+      "molecules",
+      "element (molecules)",
+      "compound",
+      "mixture"
      ],
      "answer": 1,
      "why": {
-      "en": "Metal first, then sulfur → sulfide. No oxygen, so not \"-ate\".",
-      "zh": "先写金属，sulfur 变 sulfide。没有氧，所以不是 \"-ate\"。"
+      "en": "Every particle is the same, and each one is the same atoms joined. Write \"element (molecules)\", not just \"molecules\".",
+      "zh": "每个粒子都一样，都是相同的原子结合。要写 element (molecules)，不能只写 molecules。"
      },
      "wrong": {
-      "zinc sulfate": {
-       "en": "-ate means oxygen is ALSO in it (sulfate = sulfur + oxygen). Only zinc and sulfur reacted, so -ide.",
-       "zh": "-ate 表示里面还有氧（sulfate = 硫 + 氧）。只有锌和硫反应，所以用 -ide。"
+      "molecules": {
+       "en": "\"Molecules\" only says atoms are joined; it does not name the substance. Tests want the full name: element (molecules).",
+       "zh": "molecules 只说原子连在一起，没有说出物质类型。考试要完整名称：element (molecules)。"
       },
-      "sulfur zinc": {
-       "en": "The metal comes FIRST, and the non-metal ending changes to -ide.",
-       "zh": "金属在前，非金属的词尾改成 -ide。"
+      "compound": {
+       "en": "A compound needs DIFFERENT atoms joined. These are the same atoms (blue-blue).",
+       "zh": "化合物要不同的原子结合。这里是同种原子（蓝-蓝）。"
       },
-      "zincur": {
-       "en": "Chemical names are never squashed together like this. Metal name, then non-metal with -ide.",
-       "zh": "化学名称不会这样拼在一起。金属名称，再加非金属 -ide。"
+      "mixture": {
+       "en": "A mixture needs at least two different substances. Every particle here is the same.",
+       "zh": "混合物至少要两种不同的物质。这里每个粒子都一样。"
       }
      },
-     "qzh": "锌 + 硫 → ?（选正确的英文名称）",
+     "qzh": "一个盒子里只有“蓝-蓝”分子。它的完整名称是什么？",
      "ozh": {
-      "zinc sulfate": "",
-      "zinc sulfide": "",
-      "sulfur zinc": "",
-      "zincur": ""
+      "molecules": "分子",
+      "element (molecules)": "单质（分子）",
+      "compound": "化合物",
+      "mixture": "混合物"
      },
      "example": {
-      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
-      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
      },
-     "img": "lyra/a5-equations.svg"
+     "img": "lyra/a2-sort.svg"
     },
     {
-     "q": "CO₂ is called carbon...",
+     "q": "Brass (copper + zinc) is...",
      "options": [
-      "monoxide",
-      "dioxide"
+      "a mixture",
+      "a compound"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
-      "en": "CO₂ has 2 oxygens. The prefix for 2 is di-: carbon DIoxide.",
-      "zh": "CO₂ 有 2 个氧。表示 2 的前缀是 di-：carbon dioxide（二氧化碳）。"
+      "en": "An alloy is a mixture of metals.",
+      "zh": "合金是金属的混合物。"
      },
      "wrong": {
-      "monoxide": {
-       "en": "Mono = 1. Carbon monoxide is CO, with only one oxygen.",
-       "zh": "mono = 1。一氧化碳是 CO，只有一个氧。"
+      "a compound": {
+       "en": "A compound has a fixed formula. Brass can have different amounts of copper and zinc, so it is a mixture.",
+       "zh": "化合物有固定的化学式。黄铜里铜和锌的比例可以不同，所以是混合物。"
       }
      },
-     "qzh": "CO₂ 叫 carbon……（二氧化碳）",
+     "qzh": "黄铜（铜 + 锌）是……",
      "ozh": {
-      "monoxide": "",
-      "dioxide": ""
+      "a mixture": "混合物",
+      "a compound": "化合物"
      }
     },
     {
-     "q": "Ratio of carbon : oxygen in CO₂?",
+     "q": "A box has blue-blue molecules and single red atoms, not joined to each other. What is the FULL name?",
      "options": [
-      "2 : 1",
-      "1 : 2",
-      "1 : 1",
-      "3 : 1"
+      "mixture",
+      "mixture of two elements",
+      "mixture of two compounds",
+      "compound"
      ],
      "answer": 1,
      "why": {
-      "en": "Read the formula: CO₂ = 1 carbon (no number means 1) and 2 oxygens. Write the ratio in the same order as the question: carbon : oxygen = 1 : 2.",
-      "zh": "看化学式：CO₂ = 1 个碳（没写数字就是 1）和 2 个氧。按题目的顺序写比：碳 : 氧 = 1 : 2。"
+      "en": "Blue-blue = an element (same atoms). Red atoms = another element. Two elements, not joined. Always write the FULL name in a test.",
+      "zh": "蓝蓝 = 一种元素，红原子 = 另一种元素，没有结合。考试要写完整的名称。"
      },
      "wrong": {
-      "2 : 1": {
-       "en": "This is oxygen : carbon, the wrong order. The question asks carbon first.",
-       "zh": "这是氧 : 碳，顺序反了。题目要碳在前。"
+      "mixture": {
+       "en": "Correct idea but not the FULL name. Tests want what is mixed: two elements.",
+       "zh": "思路对了，但不是完整的名称。考试要写出混合的是什么：两种单质。"
       },
-      "1 : 1": {
-       "en": "That would be CO (carbon monoxide). The small 2 means two oxygens.",
-       "zh": "那是 CO（一氧化碳）。小的 2 表示两个氧。"
+      "mixture of two compounds": {
+       "en": "A compound needs DIFFERENT atoms joined. Blue-blue is the same atoms, and the red atoms are single, so both are elements.",
+       "zh": "化合物需要不同的原子结合。蓝-蓝是同种原子，红色是单个原子，所以两者都是单质。"
       },
-      "3 : 1": {
-       "en": "There are 3 atoms in TOTAL, but the ratio compares carbon (1) with oxygen (2).",
-       "zh": "总共有 3 个原子，但比是碳（1）比氧（2）。"
+      "compound": {
+       "en": "In a compound the different atoms are JOINED. Here blue and red are not joined to each other.",
+       "zh": "化合物里不同的原子是结合的。这里蓝和红没有连在一起。"
       }
      },
-     "qzh": "CO₂ 里碳 : 氧的比是多少？",
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     "qzh": "一个盒子里有“蓝-蓝”分子和单个的红色原子，彼此没有连在一起。它的完整名称是什么？",
+     "ozh": {
+      "mixture": "混合物",
+      "mixture of two elements": "两种单质的混合物",
+      "mixture of two compounds": "两种化合物的混合物",
+      "compound": "化合物"
      },
-     "img": "lyra/a4-count-many.svg"
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     },
+     "img": "lyra/a2-sort.svg"
     },
     {
-     "q": "In magnesium + oxygen → magnesium oxide, the product is...",
+     "q": "Which metal is magnetic?",
      "options": [
-      "magnesium oxide",
-      "oxygen"
+      "copper",
+      "iron"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
-      "en": "Products are what is MADE, written on the right of the arrow. Magnesium oxide is on the right.",
-      "zh": "生成物是生成的东西，写在箭头右边。氧化镁在右边。"
+      "en": "Only three common metals are magnetic: iron, nickel and cobalt. Iron is one of them.",
+      "zh": "只有三种常见金属有磁性：铁、镍、钴。铁是其中之一。"
      },
      "wrong": {
-      "oxygen": {
-       "en": "Oxygen is on the LEFT: it is a reactant, something you start with.",
-       "zh": "氧在左边：是反应物，是开始时就有的。"
+      "copper": {
+       "en": "Copper is a metal but NOT magnetic. Most metals are not.",
+       "zh": "铜是金属，但没有磁性。大多数金属都没有。"
       }
      },
-     "qzh": "在“镁 + 氧 → 氧化镁”里，生成物是……",
+     "qzh": "哪种金属有磁性？",
      "ozh": {
-      "magnesium oxide": "氧化镁",
-      "oxygen": "氧"
+      "copper": "铜",
+      "iron": "铁"
      }
     },
     {
-     "q": "How many hydrogen atoms are in 3H₂O?",
+     "q": "Two kinds of particle, each only one colour: write...",
      "options": [
-      "6",
-      "5"
+      "mixture of two elements",
+      "mixture"
      ],
      "answer": 0,
      "why": {
-      "en": "The big 3 means 3 molecules. Each H₂O has 2 hydrogens, so 3 × 2 = 6 hydrogen atoms.",
-      "zh": "大的 3 表示 3 个分子。每个 H₂O 有 2 个氢，所以 3 × 2 = 6 个氢原子。"
+      "en": "Tests want the FULL name: say what kind of thing is mixed. Each particle has one kind of atom (elements), and there are two kinds: mixture of two elements.",
+      "zh": "考试要写完整名称：说明混合的是什么。每个粒子只有一种原子（单质），有两种：两种单质的混合物。"
      },
      "wrong": {
-      "5": {
-       "en": "5 is 3 + 2, adding. There are 3 molecules with 2 hydrogens EACH, so multiply.",
-       "zh": "5 是 3 + 2，加了。3 个分子每个有 2 个氢，要相乘。"
+      "mixture": {
+       "en": "\"Mixture\" is not wrong, but it is not the FULL name, so it loses marks. Say what is mixed.",
+       "zh": "mixture 没错，但不是完整名称，会扣分。要说明混合的是什么。"
       }
      },
-     "qzh": "3H₂O 里有几个氢原子？"
-    },
-    {
-     "q": "Sodium + chlorine → ?",
-     "options": [
-      "sodium chloride",
-      "sodium chlorine",
-      "chlorine sodide",
-      "sodium chlorate"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Metal + non-metal: keep the metal name first and change the non-metal ending to -IDE. Chlorine → chloride, so sodium chloride (table salt).",
-      "zh": "金属 + 非金属：金属名称在前不变，非金属词尾改成 -ide。chlorine → chloride，所以是 sodium chloride（食盐）。"
-     },
-     "wrong": {
-      "sodium chlorine": {
-       "en": "The non-metal must change its ending: chlorine → chloride.",
-       "zh": "非金属要改词尾：chlorine → chloride。"
-      },
-      "chlorine sodide": {
-       "en": "The METAL comes first and keeps its name; only the non-metal gets -ide.",
-       "zh": "金属在前、名称不变；只有非金属加 -ide。"
-      },
-      "sodium chlorate": {
-       "en": "-ate means oxygen is also in it. Only sodium and chlorine reacted, so -ide.",
-       "zh": "-ate 表示里面还有氧。只有钠和氯反应，所以用 -ide。"
-      }
-     },
-     "qzh": "钠 + 氯 → ?（选正确的英文名称）",
+     "qzh": "有两种粒子，每种只有一种颜色：要写……",
      "ozh": {
-      "sodium chloride": "",
-      "sodium chlorine": "",
-      "chlorine sodide": "",
-      "sodium chlorate": ""
-     },
-     "example": {
-      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
-      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
-     },
-     "img": "lyra/a5-equations.svg"
+      "mixture of two elements": "两种单质的混合物",
+      "mixture": "混合物"
+     }
     },
     {
-     "q": "SO₂ is called...",
+     "q": "O₂ is...",
      "options": [
-      "sulfur dioxide",
-      "sulfur monoxide",
-      "sulfur oxide",
-      "sulfide dioxide"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Name the first element, then the second with -ide, and add a prefix to count the atoms: mono = 1, di = 2, tri = 3. SO₂ has 2 oxygens, so sulfur DIoxide.",
-      "zh": "先写第一种元素，第二种改成 -ide，再加前缀表示原子数：mono = 1，di = 2，tri = 3。SO₂ 有 2 个氧，所以是 sulfur dioxide（二氧化硫）。"
-     },
-     "wrong": {
-      "sulfur monoxide": {
-       "en": "Mono = 1. SO₂ has TWO oxygens, so di-.",
-       "zh": "mono = 1。SO₂ 有两个氧，所以用 di-。"
-      },
-      "sulfur oxide": {
-       "en": "This does not say HOW MANY oxygens. The small 2 needs the prefix di-.",
-       "zh": "这没说有几个氧。小的 2 要用前缀 di-。"
-      },
-      "sulfide dioxide": {
-       "en": "The FIRST element keeps its normal name (sulfur). Only the second gets -ide.",
-       "zh": "第一种元素用原名（sulfur），只有第二种加 -ide。"
-      }
-     },
-     "qzh": "SO₂ 叫……（选正确的英文名称）",
-     "ozh": {
-      "sulfur dioxide": "",
-      "sulfur monoxide": "",
-      "sulfur oxide": "",
-      "sulfide dioxide": ""
-     },
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
-     },
-     "img": "lyra/a4-count-many.svg"
-    },
-    {
-     "q": "How many atoms are in ONE molecule of H₂O?",
-     "options": [
-      "2",
-      "3"
+      "a compound",
+      "an element"
      ],
      "answer": 1,
      "why": {
-      "en": "H₂O = 2 hydrogens + 1 oxygen (no number means 1). 2 + 1 = 3 atoms.",
-      "zh": "H₂O = 2 个氢 + 1 个氧（没写数字就是 1）。2 + 1 = 3 个原子。"
+      "en": "Both atoms are oxygen, so it is still an element.",
+      "zh": "两个原子都是氧，所以还是元素。"
      },
      "wrong": {
-      "2": {
-       "en": "2 counts only the hydrogens, or the number of elements. Add the 1 oxygen.",
-       "zh": "2 只数了氢，或者是元素种类数。还要加 1 个氧。"
+      "a compound": {
+       "en": "A compound needs two DIFFERENT elements. Both atoms in O₂ are oxygen.",
+       "zh": "化合物需要两种不同的元素。O₂ 的两个原子都是氧。"
       }
      },
-     "qzh": "一个 H₂O 分子里有几个原子？"
+     "qzh": "O₂ 是……",
+     "ozh": {
+      "a compound": "化合物",
+      "an element": "单质"
+     }
     },
     {
-     "q": "How many atoms are in ONE molecule of H₂SO₄?",
+     "q": "Particles made of different coloured atoms joined, all the same: this is...",
      "options": [
-      "7",
-      "6",
-      "4",
-      "3"
+      "a mixture",
+      "a compound"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "One kind of particle with different atoms joined = compound.",
+      "zh": "只有一种粒子，里面是不同原子结合 = 化合物。"
+     },
+     "wrong": {
+      "a mixture": {
+       "en": "A mixture would have two or more DIFFERENT kinds of particle. Here every particle is the same.",
+       "zh": "混合物会有两种或更多不同的粒子。这里每个粒子都一样。"
+      }
+     },
+     "qzh": "粒子由不同颜色的原子连在一起组成，而且都一样：这是……",
+     "ozh": {
+      "a mixture": "混合物",
+      "a compound": "化合物"
+     }
+    },
+    {
+     "q": "Co (small o) is...",
+     "options": [
+      "cobalt, an element",
+      "carbon monoxide, a compound"
      ],
      "answer": 0,
      "why": {
-      "en": "Add up every small number (no number means 1): H₂ = 2, S = 1, O₄ = 4. 2 + 1 + 4 = 7 atoms.",
-      "zh": "把所有小数字加起来（没写数字就是 1）：H₂ = 2，S = 1，O₄ = 4。2 + 1 + 4 = 7 个原子。"
+      "en": "One capital letter = one element: cobalt.",
+      "zh": "一个大写字母 = 一种元素：钴。"
      },
      "wrong": {
-      "6": {
-       "en": "6 forgets the S, which counts as 1 even though no number is written.",
-       "zh": "6 漏了 S，没写数字也算 1 个。"
-      },
-      "4": {
-       "en": "4 counts only the oxygens.",
-       "zh": "4 只数了氧。"
-      },
-      "3": {
-       "en": "3 counts the number of different ELEMENTS (H, S, O), not atoms.",
-       "zh": "3 是元素种类数（H、S、O），不是原子数。"
+      "carbon monoxide, a compound": {
+       "en": "Carbon monoxide is CO, with two CAPITAL letters. A small o belongs to the same symbol: Co = cobalt.",
+       "zh": "一氧化碳是 CO，两个大写字母。小写的 o 属于同一个符号：Co = 钴。"
       }
      },
-     "qzh": "一个 H₂SO₄ 分子里有几个原子？",
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
-     },
-     "img": "lyra/a4-count-many.svg"
+     "qzh": "Co（小写 o）是……",
+     "ozh": {
+      "cobalt, an element": "钴，一种单质",
+      "carbon monoxide, a compound": "一氧化碳，一种化合物"
+     }
     },
     {
-     "q": "How many OXYGEN atoms are in 6 molecules of CO₂?",
+     "q": "A particle diagram shows two kinds of particle, each made of only one kind of atom. This is a...",
      "options": [
-      "2",
-      "6",
-      "12",
-      "18"
+      "mixture of two elements",
+      "compound",
+      "mixture of two compounds",
+      "pure element"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
-      "en": "Each CO₂ molecule has 2 oxygen atoms. 6 molecules × 2 oxygens each = 12 oxygen atoms.",
-      "zh": "每个 CO₂ 分子有 2 个氧原子。6 个分子 × 每个 2 个氧 = 12 个氧原子。"
+      "en": "Two kinds of particle = mixture. Each particle one kind of atom = elements.",
+      "zh": "两种粒子 = 混合物。每个粒子只有一种原子 = 元素。"
      },
      "wrong": {
-      "2": {
-       "en": "2 is the oxygens in ONE molecule. There are 6 molecules.",
-       "zh": "2 是一个分子里的氧。这里有 6 个分子。"
+      "compound": {
+       "en": "In a compound the different atoms are JOINED in each particle. Here each particle has only one kind of atom.",
+       "zh": "化合物的每个粒子里不同的原子是结合的。这里每个粒子只有一种原子。"
       },
-      "6": {
-       "en": "6 is the number of molecules. Each one has 2 oxygens, so multiply.",
-       "zh": "6 是分子数。每个有 2 个氧，要相乘。"
+      "mixture of two compounds": {
+       "en": "A compound particle has DIFFERENT atoms joined. These particles each have one kind of atom, so they are elements.",
+       "zh": "化合物粒子里有不同的原子结合。这些粒子每个只有一种原子，所以是单质。"
       },
-      "18": {
-       "en": "18 is 6 × 3, counting ALL the atoms (C and O). The question asks only for oxygen.",
-       "zh": "18 是 6 × 3，把所有原子（C 和 O）都算了。题目只问氧。"
+      "pure element": {
+       "en": "A pure element has only ONE kind of particle. Here there are two kinds.",
+       "zh": "纯单质只有一种粒子。这里有两种。"
       }
      },
-     "qzh": "6 个 CO₂ 分子里有几个氧原子？",
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     "qzh": "一张粒子图有两种粒子，每种都只由一种原子组成。这是……",
+     "ozh": {
+      "mixture of two elements": "两种单质的混合物",
+      "compound": "化合物",
+      "mixture of two compounds": "两种化合物的混合物",
+      "pure element": "纯单质"
      },
-     "img": "lyra/a4-count-many.svg"
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     },
+     "img": "lyra/a2-sort.svg"
+    },
+    {
+     "q": "A substance made of only ONE type of atom is...",
+     "options": [
+      "an element",
+      "a mixture"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "An element is made of only ONE type of atom.",
+      "zh": "单质只由一种原子组成。"
+     },
+     "wrong": {
+      "a mixture": {
+       "en": "A mixture contains at least two different substances, so more than one type of particle.",
+       "zh": "混合物至少有两种不同的物质，所以不止一种粒子。"
+      }
+     },
+     "qzh": "只由一种原子组成的物质是……",
+     "ozh": {
+      "an element": "单质",
+      "a mixture": "混合物"
+     }
     }
    ]
   },
@@ -2197,366 +2213,364 @@
    "subject": "science",
    "part": "B",
    "title": {
-    "en": "Science homework · B4, B5, B6",
-    "zh": "科学作业 · B4, B5, B6"
+    "en": "Science homework · B1, B2, B3",
+    "zh": "科学作业 · B1, B2, B3"
    },
    "subtitle": {
     "en": "10 questions",
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Science Book pages first (B4, B5, B6), then answer. Look at the review, then try again until you get full marks.",
-    "zh": "先读科学课本页面（B4, B5, B6），再答题。看讲评，再重做，直到满分。"
+    "en": "Read the Science Book pages first (B1, B2, B3), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（B1, B2, B3），再答题。看讲评，再重做，直到满分。"
    },
    "canNow": {
-    "en": "I can now answer questions on light: sources and materials; reflection; refraction.",
-    "zh": "我现在能回答关于光：光源和材料；反射；折射的问题。"
+    "en": "I can now answer questions on waves: the basics; sound: pitch and loudness; the ear and hearing.",
+    "zh": "我现在能回答关于波的基础知识；声音：音调和响度；耳朵和听觉的问题。"
    },
    "questions": [
     {
-     "q": "Light rays are drawn as...",
+     "q": "PITCH depends on...",
      "options": [
-      "straight lines with arrows",
-      "wavy lines",
-      "circles",
-      "dotted curves"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Light travels in straight lines. The arrow shows the direction.",
-      "zh": "光沿直线传播，箭头表示方向。"
-     },
-     "wrong": {
-      "wavy lines": {
-       "en": "Light is a wave, but a ray shows the PATH it travels, which is straight.",
-       "zh": "光是波，但光线表示的是它走的路线，是直的。"
-      },
-      "circles": {
-       "en": "Circles do not show a direction of travel.",
-       "zh": "圆圈不能表示传播方向。"
-      },
-      "dotted curves": {
-       "en": "Light does not curve in air. Dotted lines are only used for the normal or for virtual rays behind a mirror.",
-       "zh": "光在空气中不会弯。虚线只用来画法线或镜子后面的虚像光线。"
-      }
-     },
-     "qzh": "光线画成……",
-     "ozh": {
-      "straight lines with arrows": "带箭头的直线",
-      "wavy lines": "波浪线",
-      "circles": "圆圈",
-      "dotted curves": "虚线曲线"
-     },
-     "example": {
-      "en": "A light ray is drawn as a straight line with an arrow showing which way the light travels.",
-      "zh": "光线画成带箭头的直线，箭头表示光传播的方向。"
-     },
-     "img": "lyra/b4-lightray.svg"
-    },
-    {
-     "q": "Frosted glass lets light through but you cannot see clearly through it. It is...",
-     "options": [
-      "translucent",
-      "transparent",
-      "opaque",
-      "luminous"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Translucent = light passes through but scatters.",
-      "zh": "半透明 = 光能通过但会散开。"
-     },
-     "wrong": {
-      "transparent": {
-       "en": "Transparent means you can see clearly through it. Frosted glass is blurry on purpose.",
-       "zh": "透明是能清楚看过去。磨砂玻璃故意做成模糊的。"
-      },
-      "opaque": {
-       "en": "Opaque blocks ALL light, but frosted glass still lets light into the bathroom.",
-       "zh": "不透明会挡住所有光，但磨砂玻璃还是让光进到浴室。"
-      },
-      "luminous": {
-       "en": "Luminous means it makes its own light. Glass does not.",
-       "zh": "发光是自己发光，玻璃不会。"
-      }
-     },
-     "qzh": "磨砂玻璃能透光，但看不清楚后面。它是……",
-     "ozh": {
-      "translucent": "半透明的",
-      "transparent": "透明的",
-      "opaque": "不透明的",
-      "luminous": "发光的"
-     },
-     "example": {
-      "en": "Clear window = transparent (see through clearly). Frosted bathroom glass = translucent (light through, blurry). Wooden door = opaque (no light through).",
-      "zh": "透明窗 = 透明。磨砂玻璃 = 半透明（有光但模糊）。木门 = 不透明。"
-     },
-     "img": "lyra/b4-translucent.svg"
-    },
-    {
-     "q": "The ray that bounces OFF the mirror is the...",
-     "options": [
-      "reflected ray",
-      "incident ray",
-      "normal",
-      "refracted ray"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Incident = going in. Reflected = bouncing off.",
-      "zh": "入射 = 射进来；反射 = 弹出去。"
-     },
-     "wrong": {
-      "incident ray": {
-       "en": "The incident ray is the one going IN, towards the mirror.",
-       "zh": "入射光线是射向镜子的那条。"
-      },
-      "normal": {
-       "en": "The normal is the 90° construction line, not a ray of light.",
-       "zh": "法线是画出来的 90° 辅助线，不是光线。"
-      },
-      "refracted ray": {
-       "en": "A refracted ray goes INTO a new material and bends, like into glass or water.",
-       "zh": "折射光线是进入新物质时弯折的光线，比如进入玻璃或水。"
-      }
-     },
-     "qzh": "从镜子上反弹回来的光线叫……",
-     "ozh": {
-      "reflected ray": "反射光线",
-      "incident ray": "入射光线",
-      "normal": "法线",
-      "refracted ray": "折射光线"
-     },
-     "example": {
-      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
-      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
-     },
-     "img": "lyra/b5-normal.svg"
-    },
-    {
-     "q": "The Moon is...",
-     "options": [
-      "luminous",
-      "non-luminous"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "It reflects sunlight. It does not make its own light.",
-      "zh": "它反射太阳光，自己不发光。"
-     },
-     "wrong": {
-      "luminous": {
-       "en": "Luminous objects MAKE their own light, like the Sun. The Moon only reflects sunlight.",
-       "zh": "发光体自己发光，比如太阳。月亮只是反射阳光。"
-      }
-     },
-     "qzh": "月亮是……",
-     "ozh": {
-      "luminous": "发光的",
-      "non-luminous": "不发光的"
-     }
-    },
-    {
-     "q": "A material that lets light pass through clearly is...",
-     "options": [
-      "translucent",
-      "opaque",
-      "transparent",
-      "luminous"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Clearly through = transparent (like window glass).",
-      "zh": "能看清 = 透明（像窗玻璃）。"
-     },
-     "wrong": {
-      "translucent": {
-       "en": "Translucent lets SOME light through but scatters it, so you cannot see clearly (like frosted glass).",
-       "zh": "半透明让部分光通过但会散开，所以看不清（像磨砂玻璃）。"
-      },
-      "opaque": {
-       "en": "Opaque lets NO light through.",
-       "zh": "不透明一点光都不让通过。"
-      },
-      "luminous": {
-       "en": "Luminous means it makes its own light, not that light passes through it.",
-       "zh": "发光是自己会发光，不是光能穿过。"
-      }
-     },
-     "qzh": "能让光清楚地穿过的材料是……",
-     "ozh": {
-      "translucent": "半透明的",
-      "opaque": "不透明的",
-      "transparent": "透明的",
-      "luminous": "发光的"
-     },
-     "example": {
-      "en": "Clear window = transparent (see through clearly). Frosted bathroom glass = translucent (light through, blurry). Wooden door = opaque (no light through).",
-      "zh": "透明窗 = 透明。磨砂玻璃 = 半透明（有光但模糊）。木门 = 不透明。"
-     },
-     "img": "lyra/b4-translucent.svg"
-    },
-    {
-     "q": "Light bends when it goes from air into glass because its ___ changes.",
-     "options": [
-      "speed",
-      "colour",
+      "frequency",
       "amplitude",
-      "source"
+      "speed",
+      "the medium"
      ],
      "answer": 0,
      "why": {
-      "en": "Light travels at different speeds in different materials (fastest in air, slower in glass or water). When it enters a new material at an angle, the change in SPEED makes it change direction: refraction.",
-      "zh": "光在不同物质中速度不同（空气中最快，玻璃和水中较慢）。斜着进入新物质时，速度改变让它改变方向：折射。"
+      "en": "Pitch = frequency ONLY. More waves each second = higher pitch.",
+      "zh": "音调只看频率。每秒波越多，音调越高。"
      },
      "wrong": {
-      "colour": {
-       "en": "The colour stays the same when light enters a new material.",
-       "zh": "光进入新物质时颜色不变。"
-      },
       "amplitude": {
-       "en": "Amplitude is about brightness and does not bend light.",
-       "zh": "振幅关系到亮度，不会让光弯折。"
+       "en": "Amplitude changes LOUDNESS, not pitch. A loud low note and a quiet low note have the same pitch.",
+       "zh": "振幅改变的是响度，不是音调。大声的低音和小声的低音音调一样。"
       },
-      "source": {
-       "en": "The source stays the same. The new MATERIAL changes the speed.",
-       "zh": "光源没变，是新的物质改变了速度。"
+      "speed": {
+       "en": "Sound travels at the same speed in air whatever its pitch (about 340 m/s).",
+       "zh": "不管音调高低，声音在空气中的速度都一样（约 340 m/s）。"
+      },
+      "the medium": {
+       "en": "The medium changes the SPEED of sound, not its pitch.",
+       "zh": "介质改变的是声速，不是音调。"
       }
      },
-     "qzh": "光从空气进入玻璃时会弯折，因为它的 ___ 变了。",
+     "qzh": "音调取决于……",
      "ozh": {
-      "speed": "速度",
-      "colour": "颜色",
+      "frequency": "频率",
       "amplitude": "振幅",
-      "source": "光源"
+      "speed": "速度",
+      "the medium": "介质"
      },
      "example": {
-      "en": "A straw in water looks bent because light speeds up as it leaves the water and changes direction. That bending is refraction.",
-      "zh": "吸管在水里看起来是弯的，因为光离开水时速度变快，方向改变。这就是折射。"
+      "en": "A short guitar string vibrates fast: high frequency, high pitch. A long thick string vibrates slowly: low pitch.",
+      "zh": "短琴弦振动快：频率高，音调高。长粗琴弦振动慢：音调低。"
      },
-     "img": "lyra/b6-straw.svg"
+     "img": "lyra/b2-pitch.svg"
     },
     {
-     "q": "The normal is at ___ to the surface.",
+     "q": "A higher frequency gives a...",
      "options": [
-      "90°",
-      "45°"
+      "higher pitch",
+      "louder sound"
      ],
      "answer": 0,
      "why": {
-      "en": "The normal is an imaginary line at a RIGHT angle (90°) to the surface where the ray hits. All angles are measured from it.",
-      "zh": "法线是在光线射到的地方和表面成直角（90°）的假想线。所有角都从它量。"
+      "en": "Pitch depends on frequency: more vibrations each second = a higher note.",
+      "zh": "音调取决于频率：每秒振动越多，音越高。"
      },
      "wrong": {
-      "45°": {
-       "en": "45° is halfway. The normal is always at a right angle, 90°.",
-       "zh": "45° 只是一半。法线总是成直角，90°。"
+      "louder sound": {
+       "en": "Loudness depends on AMPLITUDE, not frequency.",
+       "zh": "响度取决于振幅，不是频率。"
       }
      },
-     "qzh": "法线和表面成 ___。"
-    },
-    {
-     "q": "Angles in a ray diagram are measured from the...",
-     "options": [
-      "mirror surface",
-      "top of the page",
-      "normal",
-      "light source"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "The normal is a line at 90° to the surface where the ray hits. All angles in ray diagrams are measured from it, so the law of reflection works on any surface.",
-      "zh": "法线是在光线射到的地方和表面成 90° 的线。光路图里所有角都从它量，这样反射定律在任何表面都适用。"
-     },
-     "wrong": {
-      "mirror surface": {
-       "en": "Measuring from the mirror gives the wrong angle (90° minus the real one).",
-       "zh": "从镜面量会得到错误的角（90° 减去真正的角）。"
-      },
-      "top of the page": {
-       "en": "The page has nothing to do with the ray; the normal is drawn where the ray hits.",
-       "zh": "纸的边和光线无关，法线画在光线射到的地方。"
-      },
-      "light source": {
-       "en": "The light source can be anywhere. Angles are measured at the mirror, from the normal.",
-       "zh": "光源可以在任何地方。角是在镜面上从法线量的。"
-      }
-     },
-     "qzh": "光路图里的角是从……量的。",
+     "qzh": "频率越高，……",
      "ozh": {
-      "mirror surface": "镜面",
-      "top of the page": "纸的顶部",
-      "normal": "法线",
-      "light source": "光源"
-     },
-     "example": {
-      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
-      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
-     },
-     "img": "lyra/b5-normal.svg"
-    },
-    {
-     "q": "A brick wall is...",
-     "options": [
-      "translucent",
-      "opaque"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Opaque materials let NO light through. A brick wall blocks all light and makes a sharp shadow.",
-      "zh": "不透明的材料一点光都不透。砖墙挡住所有光，形成清楚的影子。"
-     },
-     "wrong": {
-      "translucent": {
-       "en": "Translucent materials let SOME light through (like frosted glass). No light gets through bricks.",
-       "zh": "半透明材料会透一些光（像磨砂玻璃）。砖墙一点光都不透。"
-      }
-     },
-     "qzh": "砖墙是……",
-     "ozh": {
-      "translucent": "半透明的",
-      "opaque": "不透明的"
+      "higher pitch": "音调越高",
+      "louder sound": "声音越响"
      }
     },
     {
-     "q": "The Sun is...",
+     "q": "Sound waves are...",
      "options": [
-      "luminous",
-      "non-luminous",
-      "opaque",
-      "laterally inverted"
+      "longitudinal",
+      "transverse"
      ],
      "answer": 0,
      "why": {
-      "en": "The Sun produces its own light.",
-      "zh": "太阳自己发光。"
+      "en": "Particles vibrate parallel to the direction of travel.",
+      "zh": "粒子振动方向和传播方向平行。"
      },
      "wrong": {
-      "non-luminous": {
-       "en": "Non-luminous objects only REFLECT light. The Sun makes its own light by nuclear reactions.",
-       "zh": "不发光的物体只反射光。太阳靠核反应自己发光。"
-      },
-      "opaque": {
-       "en": "Opaque is about blocking light that passes through. The question is whether it makes light.",
-       "zh": "不透明讲的是挡住穿过的光。题目问的是它会不会发光。"
-      },
-      "laterally inverted": {
-       "en": "Laterally inverted describes a mirror image, not the Sun.",
-       "zh": "左右颠倒描述的是镜像，不是太阳。"
+      "transverse": {
+       "en": "In a transverse wave particles move at 90° (up and down). Sound particles move back and forth along the direction of travel.",
+       "zh": "横波的粒子成 90°（上下）振动。声音的粒子是沿着传播方向前后振动。"
       }
      },
-     "qzh": "太阳是……",
+     "qzh": "声波是……",
      "ozh": {
-      "luminous": "发光的",
-      "non-luminous": "不发光的",
-      "opaque": "不透明的",
-      "laterally inverted": "左右颠倒的"
+      "longitudinal": "纵波",
+      "transverse": "横波"
+     }
+    },
+    {
+     "q": "Which kind of wave is SOUND?",
+     "options": [
+      "transverse",
+      "longitudinal",
+      "electromagnetic",
+      "light"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "In sound, the particles vibrate backwards and forwards ALONG the direction the wave travels (compressions and rarefactions). Vibrations parallel to the direction of travel make a longitudinal wave.",
+      "zh": "声音里，粒子沿着波传播的方向前后振动（疏部和密部）。振动方向和传播方向平行的是纵波。"
+     },
+     "wrong": {
+      "transverse": {
+       "en": "In a transverse wave (light, water ripples), particles move UP and DOWN, at right angles to the direction of travel. Sound particles move back and forth along it.",
+       "zh": "横波（光、水波）的粒子上下振动，和传播方向垂直。声音的粒子是沿着方向前后振动。"
+      },
+      "electromagnetic": {
+       "en": "Electromagnetic waves (light, radio) can travel through a vacuum. Sound cannot, because it needs particles.",
+       "zh": "电磁波（光、无线电）能在真空中传播。声音不能，因为它需要粒子。"
+      },
+      "light": {
+       "en": "Light is a transverse, electromagnetic wave, a different kind from sound.",
+       "zh": "光是横波、电磁波，和声音不是一类。"
+      }
+     },
+     "qzh": "声音是哪种波？",
+     "ozh": {
+      "transverse": "横波",
+      "longitudinal": "纵波",
+      "electromagnetic": "电磁波",
+      "light": "光"
      },
      "example": {
-      "en": "The Sun and a lamp make their own light (luminous). The Moon and this page only reflect light (non-luminous).",
-      "zh": "太阳和台灯自己发光（发光体）。月亮和书页只是反射光（非发光体）。"
+      "en": "Drop a stone in a pond: ripples spread out, but the water itself stays in place. A wave carries energy, not stuff.",
+      "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
      },
-     "img": "lyra/b4-luminous.svg"
+     "img": "lyra/b1-wave.svg"
+    },
+    {
+     "q": "In a longitudinal wave, a region where particles are close together is a...",
+     "options": [
+      "compression",
+      "rarefaction",
+      "crest",
+      "trough"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "In a longitudinal wave the particles bunch up in some places and spread out in others. Where they are squashed CLOSE together is a compression (compress = squeeze).",
+      "zh": "纵波里粒子有的地方挤在一起，有的地方散开。挤在一起的地方叫密部（compress = 压缩）。"
+     },
+     "wrong": {
+      "rarefaction": {
+       "en": "A rarefaction is where particles are SPREAD apart, the opposite.",
+       "zh": "疏部是粒子散开的地方，正相反。"
+      },
+      "crest": {
+       "en": "Crests are the tops of TRANSVERSE waves, not part of a longitudinal wave.",
+       "zh": "波峰是横波的最高点，不属于纵波。"
+      },
+      "trough": {
+       "en": "Troughs are the bottoms of TRANSVERSE waves.",
+       "zh": "波谷是横波的最低点。"
+      }
+     },
+     "qzh": "在纵波里，粒子挤在一起的地方叫……",
+     "ozh": {
+      "compression": "密部",
+      "rarefaction": "疏部",
+      "crest": "波峰",
+      "trough": "波谷"
+     },
+     "example": {
+      "en": "Shake a rope up and down: the wave goes along but the rope moves up and down (transverse, 90°). Push a slinky: coils move the same way the wave goes (longitudinal, like sound).",
+      "zh": "上下抖绳子：波向前走，绳子上下动（横波，90°）。推弹簧：线圈和波同方向动（纵波，像声音）。"
+     },
+     "img": "lyra/b1-transverse.svg"
+    },
+    {
+     "q": "Water waves on a pond are...",
+     "options": [
+      "longitudinal",
+      "transverse"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The water moves up and down, at 90° to the way the wave travels.",
+      "zh": "水上下运动，和波传播方向成 90°。"
+     },
+     "wrong": {
+      "longitudinal": {
+       "en": "In a longitudinal wave particles move back and forth ALONG the direction of travel. The water moves up and down, at 90°.",
+       "zh": "纵波的粒子沿着传播方向前后动。水是上下动的，成 90°。"
+      }
+     },
+     "qzh": "池塘上的水波是……",
+     "ozh": {
+      "longitudinal": "纵波",
+      "transverse": "横波"
+     }
+    },
+    {
+     "q": "LOUDNESS depends on...",
+     "options": [
+      "frequency",
+      "amplitude",
+      "wavelength",
+      "pitch"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Loudness = amplitude ONLY. Taller wave = louder sound.",
+      "zh": "响度只看振幅。波越高，声音越大。"
+     },
+     "wrong": {
+      "frequency": {
+       "en": "Frequency changes PITCH (high or low), not loudness.",
+       "zh": "频率改变的是音调（高低），不是响度。"
+      },
+      "wavelength": {
+       "en": "Wavelength is linked to frequency, so it changes pitch, not loudness.",
+       "zh": "波长和频率有关，所以改变的是音调，不是响度。"
+      },
+      "pitch": {
+       "en": "Pitch is how high or low a sound is. It is separate from how loud it is.",
+       "zh": "音调是声音的高低，和响度是两回事。"
+      }
+     },
+     "qzh": "响度取决于……",
+     "ozh": {
+      "frequency": "频率",
+      "amplitude": "振幅",
+      "wavelength": "波长",
+      "pitch": "音调"
+     },
+     "example": {
+      "en": "Hit a drum harder: bigger vibration, bigger amplitude, louder sound. Loudness is measured in decibels (dB).",
+      "zh": "用力敲鼓：振动更大，振幅更大，声音更响。响度单位是分贝 (dB)。"
+     },
+     "img": "lyra/b2-loudness.svg"
+    },
+    {
+     "q": "50 waves pass a point in 2 seconds. What is the frequency?",
+     "options": [
+      "25 Hz",
+      "100 Hz",
+      "52 Hz",
+      "48 Hz"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Frequency = number of waves ÷ time in seconds. 50 ÷ 2 = 25 waves every second = 25 Hz (hertz means waves per second).",
+      "zh": "频率 = 波的数量 ÷ 时间（秒）。50 ÷ 2 = 每秒 25 个波 = 25 Hz（赫兹就是每秒几个波）。"
+     },
+     "wrong": {
+      "100 Hz": {
+       "en": "100 is 50 × 2: it multiplied by the time. Frequency is per second, so divide by the time.",
+       "zh": "100 是 50 × 2，乘了时间。频率是每秒多少，要除以时间。"
+      },
+      "52 Hz": {
+       "en": "52 is 50 + 2. The formula divides waves by time.",
+       "zh": "52 是 50 + 2。公式是波数除以时间。"
+      },
+      "48 Hz": {
+       "en": "48 is 50 − 2. The formula divides waves by time.",
+       "zh": "48 是 50 − 2。公式是波数除以时间。"
+      }
+     },
+     "qzh": "2 秒内有 50 个波经过一个点。频率是多少？",
+     "example": {
+      "en": "Frequency = waves per second. 5 waves pass you in 1 second = 5 Hz.",
+      "zh": "频率 = 每秒经过的波数。1 秒有 5 个波经过 = 5 Hz。"
+     },
+     "img": "lyra/b1-frequency.svg"
+    },
+    {
+     "q": "Which order is correct for sound going into the ear?",
+     "options": [
+      "pinna → auditory canal → eardrum → ossicles → cochlea",
+      "eardrum → pinna → cochlea → ossicles → auditory canal",
+      "cochlea → ossicles → eardrum → auditory canal → pinna",
+      "pinna → eardrum → auditory canal → cochlea → ossicles"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Outside to inside: pinna, auditory canal, eardrum, ossicles, cochlea, then the auditory nerve to the brain.",
+      "zh": "从外到内：耳廓、外耳道、鼓膜、听小骨、耳蜗，再由听神经传到大脑。"
+     },
+     "wrong": {
+      "eardrum → pinna → cochlea → ossicles → auditory canal": {
+       "en": "Sound enters at the pinna (the outside part), not the eardrum.",
+       "zh": "声音从耳廓（外面的部分）进来，不是鼓膜。"
+      },
+      "cochlea → ossicles → eardrum → auditory canal → pinna": {
+       "en": "This is the right list but backwards, from inside to outside.",
+       "zh": "顺序对，但是反过来了，是从里到外。"
+      },
+      "pinna → eardrum → auditory canal → cochlea → ossicles": {
+       "en": "The auditory canal comes BEFORE the eardrum (it leads to it), and the ossicles come before the cochlea.",
+       "zh": "耳道在鼓膜前面（通向鼓膜），听小骨在耳蜗前面。"
+      }
+     },
+     "qzh": "声音进入耳朵的正确顺序是哪个？",
+     "ozh": {
+      "pinna → auditory canal → eardrum → ossicles → cochlea": "耳廓 → 耳道 → 鼓膜 → 听小骨 → 耳蜗",
+      "eardrum → pinna → cochlea → ossicles → auditory canal": "鼓膜 → 耳廓 → 耳蜗 → 听小骨 → 耳道",
+      "cochlea → ossicles → eardrum → auditory canal → pinna": "耳蜗 → 听小骨 → 鼓膜 → 耳道 → 耳廓",
+      "pinna → eardrum → auditory canal → cochlea → ossicles": "耳廓 → 鼓膜 → 耳道 → 耳蜗 → 听小骨"
+     },
+     "example": {
+      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
+      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
+     },
+     "img": "lyra/b3-ear.svg"
+    },
+    {
+     "q": "Sound is a ___ wave.",
+     "options": [
+      "longitudinal",
+      "transverse",
+      "electromagnetic",
+      "light"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "In sound, the particles vibrate backwards and forwards ALONG the direction the wave travels (compressions and rarefactions). Vibrations parallel to the direction of travel make a longitudinal wave.",
+      "zh": "声音里，粒子沿着波传播的方向前后振动（疏部和密部）。振动方向和传播方向平行的是纵波。"
+     },
+     "wrong": {
+      "transverse": {
+       "en": "In a transverse wave (light, water ripples), particles move UP and DOWN, at right angles to the direction of travel. Sound particles move back and forth along it.",
+       "zh": "横波（光、水波）的粒子上下振动，和传播方向垂直。声音的粒子是沿着方向前后振动。"
+      },
+      "electromagnetic": {
+       "en": "Electromagnetic waves (light, radio) can travel through a vacuum. Sound cannot, because it needs particles.",
+       "zh": "电磁波（光、无线电）能在真空中传播。声音不能，因为它需要粒子。"
+      },
+      "light": {
+       "en": "Light is a transverse, electromagnetic wave, a different kind from sound.",
+       "zh": "光是横波、电磁波，和声音不是一类。"
+      }
+     },
+     "qzh": "声音是一种 ___ 波。",
+     "ozh": {
+      "longitudinal": "纵",
+      "transverse": "横",
+      "electromagnetic": "电磁",
+      "light": "光"
+     },
+     "example": {
+      "en": "Drop a stone in a pond: ripples spread out, but the water itself stays in place. A wave carries energy, not stuff.",
+      "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
+     },
+     "img": "lyra/b1-wave.svg"
     }
    ]
   },
@@ -2584,35 +2598,6 @@
     "zh": "我现在能回答关于全球化与跨国公司的问题。"
    },
    "questions": [
-    {
-     "q": "What is a supply chain?",
-     "qzh": "什么是供应链？",
-     "options": [
-      "all the steps and places from raw materials to the customer",
-      "a chain used to lock a factory",
-      "a list of shops in one city"
-     ],
-     "answer": 0,
-     "ozh": {
-      "all the steps and places from raw materials to the customer": "从原材料到顾客的所有步骤和地点",
-      "a chain used to lock a factory": "锁工厂的链子",
-      "a list of shops in one city": "一个城市的商店名单"
-     },
-     "why": {
-      "en": "A supply chain links raw materials, factories, transport and shops until the product reaches the customer.",
-      "zh": "供应链把原材料、工厂、运输和商店连起来，直到产品到达顾客手中。"
-     },
-     "wrong": {
-      "a chain used to lock a factory": {
-       "en": "It is not a real chain. It is a series of steps.",
-       "zh": "不是真的链子，是一系列步骤。"
-      },
-      "a list of shops in one city": {
-       "en": "Shops are only the last step.",
-       "zh": "商店只是最后一步。"
-      }
-     }
-    },
     {
      "q": "What is globalisation?",
      "qzh": "什么是全球化？",
@@ -2672,64 +2657,6 @@
      }
     },
     {
-     "q": "Which is NOT a reason a TNC might choose a country for a factory?",
-     "qzh": "哪个不是跨国公司选择在某国建厂的理由？",
-     "options": [
-      "the country has the most rain",
-      "lower wages",
-      "close to customers"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the country has the most rain": "那个国家雨最多",
-      "lower wages": "工资较低",
-      "close to customers": "靠近顾客"
-     },
-     "why": {
-      "en": "TNCs choose places for costs, materials, customers, taxes and transport. Rainfall is not a business reason.",
-      "zh": "跨国公司根据成本、原材料、顾客、税收和交通选址。降雨量不是商业理由。"
-     },
-     "wrong": {
-      "lower wages": {
-       "en": "Lower wages IS a common reason.",
-       "zh": "工资低确实是常见理由。"
-      },
-      "close to customers": {
-       "en": "Being close to customers IS a reason: it saves transport.",
-       "zh": "靠近顾客确实是理由：节省运输。"
-      }
-     }
-    },
-    {
-     "q": "Which of these helps the world to be more connected?",
-     "qzh": "哪个让世界联系更紧密？",
-     "options": [
-      "the internet",
-      "fewer flights",
-      "higher trade barriers"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the internet": "互联网",
-      "fewer flights": "更少的航班",
-      "higher trade barriers": "更高的贸易壁垒"
-     },
-     "why": {
-      "en": "The internet lets people and companies communicate and sell around the world instantly.",
-      "zh": "互联网让人们和公司可以即时在全世界交流和销售。"
-     },
-     "wrong": {
-      "fewer flights": {
-       "en": "Fewer flights would make the world LESS connected.",
-       "zh": "航班减少会让世界联系更少。"
-      },
-      "higher trade barriers": {
-       "en": "Trade barriers make trade harder.",
-       "zh": "贸易壁垒让贸易更难。"
-      }
-     }
-    },
-    {
      "q": "What is a company's headquarters?",
      "qzh": "公司的总部是什么？",
      "options": [
@@ -2759,31 +2686,31 @@
      }
     },
     {
-     "q": "Why do many TNCs build factories in lower-income countries?",
-     "qzh": "为什么很多跨国公司在低收入国家建工厂？",
+     "q": "Which is NOT a reason a TNC might choose a country for a factory?",
+     "qzh": "哪个不是跨国公司选择在某国建厂的理由？",
      "options": [
-      "wages and costs are lower",
-      "there are no customers there",
-      "it is colder there"
+      "the country has the most rain",
+      "lower wages",
+      "close to customers"
      ],
      "answer": 0,
      "ozh": {
-      "wages and costs are lower": "工资和成本更低",
-      "there are no customers there": "那里没有顾客",
-      "it is colder there": "那里更冷"
+      "the country has the most rain": "那个国家雨最多",
+      "lower wages": "工资较低",
+      "close to customers": "靠近顾客"
      },
      "why": {
-      "en": "Lower wages and costs mean the TNC can make products more cheaply and earn more profit.",
-      "zh": "工资和成本低意味着跨国公司生产更便宜，赚更多利润。"
+      "en": "TNCs choose places for costs, materials, customers, taxes and transport. Rainfall is not a business reason.",
+      "zh": "跨国公司根据成本、原材料、顾客、税收和交通选址。降雨量不是商业理由。"
      },
      "wrong": {
-      "there are no customers there": {
-       "en": "That is not a reason to build there. TNCs also want new customers.",
-       "zh": "这不是建厂的理由。跨国公司也想要新顾客。"
+      "lower wages": {
+       "en": "Lower wages IS a common reason.",
+       "zh": "工资低确实是常见理由。"
       },
-      "it is colder there": {
-       "en": "Weather is not the main reason.",
-       "zh": "天气不是主要原因。"
+      "close to customers": {
+       "en": "Being close to customers IS a reason: it saves transport.",
+       "zh": "靠近顾客确实是理由：节省运输。"
       }
      }
     },
@@ -2817,60 +2744,147 @@
      }
     },
     {
-     "q": "Rocks carried by the river scrape against the river bed like sandpaper. Which process is this?",
-     "qzh": "河水带着的石头像砂纸一样刮擦河床。这是哪种过程？",
+     "q": "Which of these helps the world to be more connected?",
+     "qzh": "哪个让世界联系更紧密？",
      "options": [
-      "abrasion",
-      "attrition",
-      "solution"
+      "the internet",
+      "fewer flights",
+      "higher trade barriers"
      ],
      "answer": 0,
      "ozh": {
-      "abrasion": "刮擦",
-      "attrition": "碰撞磨圆",
-      "solution": "溶蚀"
+      "the internet": "互联网",
+      "fewer flights": "更少的航班",
+      "higher trade barriers": "更高的贸易壁垒"
      },
      "why": {
-      "en": "Abrasion: the load rubs against the bed and banks and wears them away.",
-      "zh": "刮擦：负载摩擦河床和河岸，把它们磨掉。"
+      "en": "The internet lets people and companies communicate and sell around the world instantly.",
+      "zh": "互联网让人们和公司可以即时在全世界交流和销售。"
      },
      "wrong": {
-      "attrition": {
-       "en": "Attrition is rocks hitting each other, not the bed.",
-       "zh": "碰撞是石头互撞，不是擦河床。"
+      "fewer flights": {
+       "en": "Fewer flights would make the world LESS connected.",
+       "zh": "航班减少会让世界联系更少。"
       },
-      "solution": {
-       "en": "Solution is dissolving rock.",
-       "zh": "溶蚀是溶解岩石。"
+      "higher trade barriers": {
+       "en": "Trade barriers make trade harder.",
+       "zh": "贸易壁垒让贸易更难。"
       }
      }
     },
     {
-     "q": "What is a confluence?",
-     "qzh": "什么是汇流处？",
+     "q": "Why do many TNCs build factories in lower-income countries?",
+     "qzh": "为什么很多跨国公司在低收入国家建工厂？",
      "options": [
-      "the place where two rivers meet",
-      "the place where a river starts",
-      "a small river that joins a bigger one"
+      "wages and costs are lower",
+      "there are no customers there",
+      "it is colder there"
      ],
      "answer": 0,
      "ozh": {
-      "the place where two rivers meet": "两条河相遇的地方",
-      "the place where a river starts": "河流开始的地方",
-      "a small river that joins a bigger one": "汇入大河的小河"
+      "wages and costs are lower": "工资和成本更低",
+      "there are no customers there": "那里没有顾客",
+      "it is colder there": "那里更冷"
      },
      "why": {
-      "en": "A confluence is the meeting point of two rivers, for example where a tributary joins the main river.",
-      "zh": "汇流处是两条河相遇的地方，比如支流汇入主河的地方。"
+      "en": "Lower wages and costs mean the TNC can make products more cheaply and earn more profit.",
+      "zh": "工资和成本低意味着跨国公司生产更便宜，赚更多利润。"
      },
      "wrong": {
-      "the place where a river starts": {
-       "en": "That is the source.",
-       "zh": "那是源头。"
+      "there are no customers there": {
+       "en": "That is not a reason to build there. TNCs also want new customers.",
+       "zh": "这不是建厂的理由。跨国公司也想要新顾客。"
       },
-      "a small river that joins a bigger one": {
-       "en": "That is a tributary. The confluence is the PLACE where it joins.",
-       "zh": "那是支流。汇流处是它汇入的地方。"
+      "it is colder there": {
+       "en": "Weather is not the main reason.",
+       "zh": "天气不是主要原因。"
+      }
+     }
+    },
+    {
+     "q": "What is a supply chain?",
+     "qzh": "什么是供应链？",
+     "options": [
+      "all the steps and places from raw materials to the customer",
+      "a chain used to lock a factory",
+      "a list of shops in one city"
+     ],
+     "answer": 0,
+     "ozh": {
+      "all the steps and places from raw materials to the customer": "从原材料到顾客的所有步骤和地点",
+      "a chain used to lock a factory": "锁工厂的链子",
+      "a list of shops in one city": "一个城市的商店名单"
+     },
+     "why": {
+      "en": "A supply chain links raw materials, factories, transport and shops until the product reaches the customer.",
+      "zh": "供应链把原材料、工厂、运输和商店连起来，直到产品到达顾客手中。"
+     },
+     "wrong": {
+      "a chain used to lock a factory": {
+       "en": "It is not a real chain. It is a series of steps.",
+       "zh": "不是真的链子，是一系列步骤。"
+      },
+      "a list of shops in one city": {
+       "en": "Shops are only the last step.",
+       "zh": "商店只是最后一步。"
+      }
+     }
+    },
+    {
+     "q": "What forms at the bottom of a waterfall?",
+     "qzh": "瀑布底部会形成什么？",
+     "options": [
+      "a plunge pool",
+      "an oxbow lake",
+      "a levee"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a plunge pool": "跌水潭",
+      "an oxbow lake": "牛轭湖",
+      "a levee": "天然堤"
+     },
+     "why": {
+      "en": "Water and falling rocks swirl at the base and erode a deep hole: a plunge pool.",
+      "zh": "水和落石在底部旋转，侵蚀出一个深坑：跌水潭。"
+     },
+     "wrong": {
+      "an oxbow lake": {
+       "en": "Oxbow lakes form from meanders in the lower course.",
+       "zh": "牛轭湖由下游的曲流形成。"
+      },
+      "a levee": {
+       "en": "Levees are raised banks formed by flooding in the lower course.",
+       "zh": "天然堤是下游洪水形成的高河岸。"
+      }
+     }
+    },
+    {
+     "q": "A TNC moves its factory to a cheaper country. What is the impact on the first town?",
+     "qzh": "一家跨国公司把工厂搬到更便宜的国家。对原来的镇有什么影响？",
+     "options": [
+      "workers lose their jobs",
+      "more jobs are created",
+      "the river gets cleaner because of new pipes"
+     ],
+     "answer": 0,
+     "ozh": {
+      "workers lose their jobs": "工人失业",
+      "more jobs are created": "创造更多工作",
+      "the river gets cleaner because of new pipes": "因为新管道河流变干净"
+     },
+     "why": {
+      "en": "When a factory leaves, the people working there lose their jobs, and local shops lose customers too.",
+      "zh": "工厂搬走后，在那里工作的人失业，当地商店也失去顾客。"
+     },
+     "wrong": {
+      "more jobs are created": {
+       "en": "Jobs are created in the NEW country, not the first town.",
+       "zh": "新工作在新国家，不是原来的镇。"
+      },
+      "the river gets cleaner because of new pipes": {
+       "en": "Moving away does not build new pipes.",
+       "zh": "搬走不会修新管道。"
       }
      }
     }

@@ -13,13 +13,12 @@
    "date": "2027-02-15",
    "kind": "homework",
    "title": {
-    "en": "Science: Waves: The Basics; Sound: Pitch and Loudness; The Ear and Hearing",
-    "zh": "科学：波的基础知识；声音：音调和响度；耳朵和听觉"
+    "en": "Science: Colour; The Electromagnetic Spectrum",
+    "zh": "科学：颜色；电磁波谱"
    },
    "book": [
-    "B1",
-    "B2",
-    "B3"
+    "B7",
+    "B8"
    ],
    "activities": [
     "hw-20270215-science"
@@ -29,12 +28,12 @@
    "date": "2027-02-16",
    "kind": "homework",
    "title": {
-    "en": "Science: Colour; The Electromagnetic Spectrum",
-    "zh": "科学：颜色；电磁波谱"
+    "en": "Science: Inside the Atom; Metals and Non-metals",
+    "zh": "科学：原子内部；金属与非金属"
    },
    "book": [
-    "B7",
-    "B8"
+    "D4",
+    "D5"
    ],
    "activities": [
     "hw-20270216-science"
@@ -92,13 +91,12 @@
    "date": "2027-02-20",
    "kind": "homework",
    "title": {
-    "en": "Maths: Form Expressions; Formulae, Identities and Equations; Simplify Expressions and Directed Number; Substitution with Directed Number + Geography: Effects of TNCs",
-    "zh": "数学：列代数式；公式、恒等式和方程；化简代数式与正负数；代入正负数 + 地理：跨国公司的影响"
+    "en": "Maths: Simplify Ratios and the Form 1 : n; Compare Ratios and Fractions; Solve Problems + Geography: Effects of TNCs",
+    "zh": "数学：化简比与 1 : n 形式；比较比和分数；解决问题 + 地理：跨国公司的影响"
    },
    "book": [
-    "MA1",
-    "MA2",
-    "MA3",
+    "MR3",
+    "MR4",
     "GE7"
    ],
    "activities": [
@@ -1448,364 +1446,6 @@
    "subject": "science",
    "part": "B",
    "title": {
-    "en": "Science homework · B1, B2, B3",
-    "zh": "科学作业 · B1, B2, B3"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (B1, B2, B3), then answer. Look at the review, then try again until you get full marks.",
-    "zh": "先读科学课本页面（B1, B2, B3），再答题。看讲评，再重做，直到满分。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on waves: the basics; sound: pitch and loudness; the ear and hearing.",
-    "zh": "我现在能回答关于波的基础知识；声音：音调和响度；耳朵和听觉的问题。"
-   },
-   "questions": [
-    {
-     "q": "A bigger amplitude gives a...",
-     "options": [
-      "louder sound",
-      "higher pitch"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Loudness depends on amplitude: bigger vibrations carry more energy, so the sound is louder.",
-      "zh": "响度取决于振幅：振动越大能量越多，声音越响。"
-     },
-     "wrong": {
-      "higher pitch": {
-       "en": "Pitch depends on FREQUENCY, not amplitude.",
-       "zh": "音调取决于频率，不是振幅。"
-      }
-     },
-     "qzh": "振幅越大，……",
-     "ozh": {
-      "louder sound": "声音越响",
-      "higher pitch": "音调越高"
-     }
-    },
-    {
-     "q": "Water waves on a pond are...",
-     "options": [
-      "longitudinal",
-      "transverse"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The water moves up and down, at 90° to the way the wave travels.",
-      "zh": "水上下运动，和波传播方向成 90°。"
-     },
-     "wrong": {
-      "longitudinal": {
-       "en": "In a longitudinal wave particles move back and forth ALONG the direction of travel. The water moves up and down, at 90°.",
-       "zh": "纵波的粒子沿着传播方向前后动。水是上下动的，成 90°。"
-      }
-     },
-     "qzh": "池塘上的水波是……",
-     "ozh": {
-      "longitudinal": "纵波",
-      "transverse": "横波"
-     }
-    },
-    {
-     "q": "Sound is a ___ wave.",
-     "options": [
-      "longitudinal",
-      "transverse",
-      "electromagnetic",
-      "light"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "In sound, the particles vibrate backwards and forwards ALONG the direction the wave travels (compressions and rarefactions). Vibrations parallel to the direction of travel make a longitudinal wave.",
-      "zh": "声音里，粒子沿着波传播的方向前后振动（疏部和密部）。振动方向和传播方向平行的是纵波。"
-     },
-     "wrong": {
-      "transverse": {
-       "en": "In a transverse wave (light, water ripples), particles move UP and DOWN, at right angles to the direction of travel. Sound particles move back and forth along it.",
-       "zh": "横波（光、水波）的粒子上下振动，和传播方向垂直。声音的粒子是沿着方向前后振动。"
-      },
-      "electromagnetic": {
-       "en": "Electromagnetic waves (light, radio) can travel through a vacuum. Sound cannot, because it needs particles.",
-       "zh": "电磁波（光、无线电）能在真空中传播。声音不能，因为它需要粒子。"
-      },
-      "light": {
-       "en": "Light is a transverse, electromagnetic wave, a different kind from sound.",
-       "zh": "光是横波、电磁波，和声音不是一类。"
-      }
-     },
-     "qzh": "声音是一种 ___ 波。",
-     "ozh": {
-      "longitudinal": "纵",
-      "transverse": "横",
-      "electromagnetic": "电磁",
-      "light": "光"
-     },
-     "example": {
-      "en": "Drop a stone in a pond: ripples spread out, but the water itself stays in place. A wave carries energy, not stuff.",
-      "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
-     },
-     "img": "lyra/b1-wave.svg"
-    },
-    {
-     "q": "Which part of the ear turns vibrations into electrical signals?",
-     "options": [
-      "pinna",
-      "eardrum",
-      "cochlea",
-      "auditory canal"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Cochlea: the spiral in the inner ear.",
-      "zh": "耳蜗：内耳里的螺旋。"
-     },
-     "wrong": {
-      "pinna": {
-       "en": "The pinna is the outer ear flap. It only collects sound.",
-       "zh": "耳廓是外耳，只负责收集声音。"
-      },
-      "eardrum": {
-       "en": "The eardrum VIBRATES when sound hits it, but it does not make electrical signals.",
-       "zh": "鼓膜被声音打到会振动，但不会产生电信号。"
-      },
-      "auditory canal": {
-       "en": "The auditory canal is the tube that carries sound to the eardrum.",
-       "zh": "耳道是把声音传到鼓膜的管子。"
-      }
-     },
-     "qzh": "耳朵的哪个部分把振动变成电信号？",
-     "ozh": {
-      "pinna": "耳廓",
-      "eardrum": "鼓膜",
-      "cochlea": "耳蜗",
-      "auditory canal": "耳道"
-     },
-     "example": {
-      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
-      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
-     },
-     "img": "lyra/b3-ear.svg"
-    },
-    {
-     "q": "PITCH depends on...",
-     "options": [
-      "frequency",
-      "amplitude",
-      "speed",
-      "the medium"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Pitch = frequency ONLY. More waves each second = higher pitch.",
-      "zh": "音调只看频率。每秒波越多，音调越高。"
-     },
-     "wrong": {
-      "amplitude": {
-       "en": "Amplitude changes LOUDNESS, not pitch. A loud low note and a quiet low note have the same pitch.",
-       "zh": "振幅改变的是响度，不是音调。大声的低音和小声的低音音调一样。"
-      },
-      "speed": {
-       "en": "Sound travels at the same speed in air whatever its pitch (about 340 m/s).",
-       "zh": "不管音调高低，声音在空气中的速度都一样（约 340 m/s）。"
-      },
-      "the medium": {
-       "en": "The medium changes the SPEED of sound, not its pitch.",
-       "zh": "介质改变的是声速，不是音调。"
-      }
-     },
-     "qzh": "音调取决于……",
-     "ozh": {
-      "frequency": "频率",
-      "amplitude": "振幅",
-      "speed": "速度",
-      "the medium": "介质"
-     },
-     "example": {
-      "en": "A short guitar string vibrates fast: high frequency, high pitch. A long thick string vibrates slowly: low pitch.",
-      "zh": "短琴弦振动快：频率高，音调高。长粗琴弦振动慢：音调低。"
-     },
-     "img": "lyra/b2-pitch.svg"
-    },
-    {
-     "q": "Which comes FIRST when sound enters the ear?",
-     "options": [
-      "pinna",
-      "cochlea"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Sound is collected FIRST by the pinna, the outer ear flap you can see. Then: canal → eardrum → ossicles → cochlea → nerve.",
-      "zh": "声音最先被耳廓收集，就是你看得见的外耳。然后：耳道 → 鼓膜 → 听小骨 → 耳蜗 → 神经。"
-     },
-     "wrong": {
-      "cochlea": {
-       "en": "The cochlea is deep in the inner ear, near the END of the path.",
-       "zh": "耳蜗在内耳深处，在路线的末端附近。"
-      }
-     },
-     "qzh": "声音进入耳朵时，最先经过哪里？",
-     "ozh": {
-      "pinna": "耳廓",
-      "cochlea": "耳蜗"
-     }
-    },
-    {
-     "q": "Which kind of wave is SOUND?",
-     "options": [
-      "transverse",
-      "longitudinal",
-      "electromagnetic",
-      "light"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "In sound, the particles vibrate backwards and forwards ALONG the direction the wave travels (compressions and rarefactions). Vibrations parallel to the direction of travel make a longitudinal wave.",
-      "zh": "声音里，粒子沿着波传播的方向前后振动（疏部和密部）。振动方向和传播方向平行的是纵波。"
-     },
-     "wrong": {
-      "transverse": {
-       "en": "In a transverse wave (light, water ripples), particles move UP and DOWN, at right angles to the direction of travel. Sound particles move back and forth along it.",
-       "zh": "横波（光、水波）的粒子上下振动，和传播方向垂直。声音的粒子是沿着方向前后振动。"
-      },
-      "electromagnetic": {
-       "en": "Electromagnetic waves (light, radio) can travel through a vacuum. Sound cannot, because it needs particles.",
-       "zh": "电磁波（光、无线电）能在真空中传播。声音不能，因为它需要粒子。"
-      },
-      "light": {
-       "en": "Light is a transverse, electromagnetic wave, a different kind from sound.",
-       "zh": "光是横波、电磁波，和声音不是一类。"
-      }
-     },
-     "qzh": "声音是哪种波？",
-     "ozh": {
-      "transverse": "横波",
-      "longitudinal": "纵波",
-      "electromagnetic": "电磁波",
-      "light": "光"
-     },
-     "example": {
-      "en": "Drop a stone in a pond: ripples spread out, but the water itself stays in place. A wave carries energy, not stuff.",
-      "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
-     },
-     "img": "lyra/b1-wave.svg"
-    },
-    {
-     "q": "In a transverse wave, the vibrations are ___ to the direction of travel.",
-     "options": [
-      "perpendicular",
-      "parallel",
-      "opposite",
-      "unrelated"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Perpendicular means at 90° (a right angle). In a transverse wave the particles move up and down while the wave travels forward.",
-      "zh": "perpendicular 是“垂直的”（90°）。横波的粒子上下振动，而波往前传。"
-     },
-     "wrong": {
-      "parallel": {
-       "en": "Parallel (same direction) describes a LONGITUDINAL wave.",
-       "zh": "parallel（同方向）描述的是纵波。"
-      },
-      "opposite": {
-       "en": "Opposite would be backwards along the line, which is still parallel, not at 90°.",
-       "zh": "相反是沿着直线往回，还是平行，不是 90°。"
-      },
-      "unrelated": {
-       "en": "The vibration direction is always related to the travel direction: 90° for transverse, parallel for longitudinal.",
-       "zh": "振动方向和传播方向一定有关系：横波是 90°，纵波是平行。"
-      }
-     },
-     "qzh": "横波的振动方向和传播方向是 ___ 的。",
-     "ozh": {
-      "perpendicular": "垂直",
-      "parallel": "平行",
-      "opposite": "相反",
-      "unrelated": "没有关系"
-     },
-     "example": {
-      "en": "Shake a rope up and down: the wave goes along but the rope moves up and down (transverse, 90°). Push a slinky: coils move the same way the wave goes (longitudinal, like sound).",
-      "zh": "上下抖绳子：波向前走，绳子上下动（横波，90°）。推弹簧：线圈和波同方向动（纵波，像声音）。"
-     },
-     "img": "lyra/b1-transverse.svg"
-    },
-    {
-     "q": "LOUDNESS depends on...",
-     "options": [
-      "frequency",
-      "amplitude",
-      "wavelength",
-      "pitch"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Loudness = amplitude ONLY. Taller wave = louder sound.",
-      "zh": "响度只看振幅。波越高，声音越大。"
-     },
-     "wrong": {
-      "frequency": {
-       "en": "Frequency changes PITCH (high or low), not loudness.",
-       "zh": "频率改变的是音调（高低），不是响度。"
-      },
-      "wavelength": {
-       "en": "Wavelength is linked to frequency, so it changes pitch, not loudness.",
-       "zh": "波长和频率有关，所以改变的是音调，不是响度。"
-      },
-      "pitch": {
-       "en": "Pitch is how high or low a sound is. It is separate from how loud it is.",
-       "zh": "音调是声音的高低，和响度是两回事。"
-      }
-     },
-     "qzh": "响度取决于……",
-     "ozh": {
-      "frequency": "频率",
-      "amplitude": "振幅",
-      "wavelength": "波长",
-      "pitch": "音调"
-     },
-     "example": {
-      "en": "Hit a drum harder: bigger vibration, bigger amplitude, louder sound. Loudness is measured in decibels (dB).",
-      "zh": "用力敲鼓：振动更大，振幅更大，声音更响。响度单位是分贝 (dB)。"
-     },
-     "img": "lyra/b2-loudness.svg"
-    },
-    {
-     "q": "Sound waves are...",
-     "options": [
-      "longitudinal",
-      "transverse"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Particles vibrate parallel to the direction of travel.",
-      "zh": "粒子振动方向和传播方向平行。"
-     },
-     "wrong": {
-      "transverse": {
-       "en": "In a transverse wave particles move at 90° (up and down). Sound particles move back and forth along the direction of travel.",
-       "zh": "横波的粒子成 90°（上下）振动。声音的粒子是沿着传播方向前后振动。"
-      }
-     },
-     "qzh": "声波是……",
-     "ozh": {
-      "longitudinal": "纵波",
-      "transverse": "横波"
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270216-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "B",
-   "title": {
     "en": "Science homework · B7, B8",
     "zh": "科学作业 · B7, B8"
    },
@@ -1823,44 +1463,67 @@
    },
    "questions": [
     {
-     "q": "Too much sun can burn your skin. This is caused by...",
+     "q": "A green leaf looks green because it...",
      "options": [
-      "ultraviolet",
-      "infrared",
-      "radio waves",
-      "visible light"
+      "reflects green light and absorbs the other colours",
+      "absorbs green light",
+      "makes its own green light",
+      "reflects all colours"
      ],
      "answer": 0,
      "why": {
-      "en": "UV has a higher frequency than visible light and can cause sunburn.",
-      "zh": "紫外线频率比可见光高，会晒伤皮肤。"
+      "en": "Objects reflect their own colour and absorb the rest.",
+      "zh": "物体反射自己的颜色，吸收其他颜色。"
      },
      "wrong": {
-      "infrared": {
-       "en": "Infrared is felt as HEAT (warmth from a fire). It is lower energy than visible light and does not burn skin cells like UV.",
-       "zh": "红外线让人感到热（火的温暖），能量比可见光低，不会像紫外线那样伤害皮肤细胞。"
+      "absorbs green light": {
+       "en": "If it absorbed green, no green would reach your eyes. We see the colour that is REFLECTED.",
+       "zh": "如果吸收了绿光，就没有绿光进入眼睛。我们看到的是被反射的颜色。"
       },
-      "radio waves": {
-       "en": "Radio waves have very low energy and pass through us harmlessly.",
-       "zh": "无线电波能量很低，穿过我们的身体也没有害处。"
+      "makes its own green light": {
+       "en": "A leaf is non-luminous; it does not glow in the dark.",
+       "zh": "叶子不发光，在黑暗里不会亮。"
       },
-      "visible light": {
-       "en": "Visible light lets us see. Sunburn comes from the UV just beyond violet.",
-       "zh": "可见光让我们看见东西。晒伤来自紫光外面的紫外线。"
+      "reflects all colours": {
+       "en": "Reflecting all colours makes something look WHITE.",
+       "zh": "反射所有颜色的东西看起来是白的。"
       }
      },
-     "qzh": "晒太阳太多会晒伤皮肤。这是由……造成的。",
+     "qzh": "绿叶看起来是绿色的，因为它……",
      "ozh": {
-      "ultraviolet": "紫外线",
-      "infrared": "红外线",
-      "radio waves": "无线电波",
-      "visible light": "可见光"
+      "reflects green light and absorbs the other colours": "反射绿光，吸收其他颜色",
+      "absorbs green light": "吸收绿光",
+      "makes its own green light": "自己发出绿光",
+      "reflects all colours": "反射所有颜色"
      },
      "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
+      "en": "A red apple reflects red light and absorbs the rest. Under green light there is no red to reflect, so it looks black.",
+      "zh": "红苹果反射红光、吸收其他颜色。在绿光下没有红光可反射，所以看起来是黑的。"
      },
-     "img": "lyra/a6-chemical.svg"
+     "img": "lyra/b7-apple.svg"
+    },
+    {
+     "q": "Which EM waves are ionising (can damage cells)?",
+     "qzh": "哪些电磁波是电离辐射（会伤害细胞）？",
+     "options": [
+      "UV, X-rays and gamma rays",
+      "radio waves and microwaves"
+     ],
+     "answer": 0,
+     "ozh": {
+      "UV, X-rays and gamma rays": "紫外线、X 射线和伽马射线",
+      "radio waves and microwaves": "无线电波和微波"
+     },
+     "why": {
+      "en": "UV, X-rays and gamma rays have so much energy they can knock electrons out of atoms. That is ionising radiation.",
+      "zh": "紫外线、X 射线和伽马射线能量很大，能把电子从原子里打出来。这就是电离辐射。"
+     },
+     "wrong": {
+      "radio waves and microwaves": {
+       "en": "Radio waves and microwaves are at the LOW-energy end. They are not ionising.",
+       "zh": "无线电波和微波在能量低的一端，不是电离辐射。"
+      }
+     }
     },
     {
      "q": "Which has the LOWER frequency?",
@@ -1886,38 +1549,38 @@
      }
     },
     {
-     "q": "Which EM wave is used to cook food and for radar?",
+     "q": "Which EM wave has the HIGHEST frequency?",
      "options": [
-      "microwave",
+      "gamma ray",
       "radio wave",
-      "visible light",
-      "gamma ray"
+      "microwave",
+      "infrared"
      ],
      "answer": 0,
      "why": {
-      "en": "Microwaves: cooking, radar and satellite communication.",
-      "zh": "微波：烹饪、雷达和卫星通信。"
+      "en": "EM spectrum from low to high frequency: Radio, Microwave, Infrared, Visible, Ultraviolet, X-ray, Gamma. Gamma is at the TOP end (highest frequency, most energy).",
+      "zh": "电磁波谱从低频到高频：无线电波、微波、红外线、可见光、紫外线、X 光、伽马射线。伽马射线在最高端（频率最高、能量最大）。"
      },
      "wrong": {
       "radio wave": {
-       "en": "Radio waves carry radio and TV broadcasts, not cooking.",
-       "zh": "无线电波传送广播电视，不是做饭。"
+       "en": "Radio waves are at the LOWEST frequency end.",
+       "zh": "无线电波在最低频的一端。"
       },
-      "visible light": {
-       "en": "Visible light lets us see; it does not cook food in a microwave oven.",
-       "zh": "可见光让我们看见，不能在微波炉里做饭。"
+      "microwave": {
+       "en": "Microwaves are low frequency, second from the bottom.",
+       "zh": "微波频率低，倒数第二。"
       },
-      "gamma ray": {
-       "en": "Gamma rays are too dangerous for cooking; they are used to kill cancer cells.",
-       "zh": "伽马射线太危险，不能做饭，用来杀癌细胞。"
+      "infrared": {
+       "en": "Infrared is below visible light, in the lower half.",
+       "zh": "红外线在可见光下面，在低频那一半。"
       }
      },
-     "qzh": "哪种电磁波用来做饭和做雷达？",
+     "qzh": "哪种电磁波的频率最高？",
      "ozh": {
-      "microwave": "微波",
+      "gamma ray": "伽马射线",
       "radio wave": "无线电波",
-      "visible light": "可见光",
-      "gamma ray": "伽马射线"
+      "microwave": "微波",
+      "infrared": "红外线"
      },
      "example": {
       "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
@@ -1926,193 +1589,130 @@
      "img": "lyra/b8-spectrum.svg"
     },
     {
-     "q": "UV can cause...",
+     "q": "Which has the HIGHER frequency (and more energy)?",
+     "qzh": "哪个的频率更高（能量更大）？",
      "options": [
-      "sunburn",
-      "echoes"
+      "gamma ray",
+      "radio wave"
      ],
      "answer": 0,
+     "ozh": {
+      "gamma ray": "伽马射线",
+      "radio wave": "无线电波"
+     },
      "why": {
-      "en": "Ultraviolet has a higher frequency (more energy) than visible light. It can damage skin cells and cause sunburn.",
-      "zh": "紫外线的频率（能量）比可见光高，会伤害皮肤细胞，造成晒伤。"
+      "en": "Gamma rays are at the HIGH end of the spectrum: shortest wavelength, highest frequency, most energy.",
+      "zh": "伽马射线在波谱的高端：波长最短、频率最高、能量最大。"
      },
      "wrong": {
-      "echoes": {
-       "en": "Echoes are reflected SOUND. UV is light, an EM wave.",
-       "zh": "回声是反射的声音。紫外线是光，是电磁波。"
+      "radio wave": {
+       "en": "Radio waves are at the LOW end: longest wavelength, lowest frequency, least energy.",
+       "zh": "无线电波在低端：波长最长、频率最低、能量最小。"
       }
-     },
-     "qzh": "紫外线会造成……",
-     "ozh": {
-      "sunburn": "晒伤",
-      "echoes": "回声"
      }
     },
     {
-     "q": "A black T-shirt...",
+     "q": "A red apple looks red because it...",
      "options": [
-      "absorbs all colours",
-      "reflects all colours"
+      "absorbs red light",
+      "makes its own red light",
+      "reflects red light and absorbs the other colours",
+      "transmits all colours"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "We see the colour that is reflected into our eyes.",
+      "zh": "我们看到的是反射进眼睛的颜色。"
+     },
+     "wrong": {
+      "absorbs red light": {
+       "en": "If it absorbed red, no red would reach your eyes. We see the colour that is REFLECTED.",
+       "zh": "如果它吸收了红光，就没有红光进入眼睛。我们看到的是被反射的颜色。"
+      },
+      "makes its own red light": {
+       "en": "An apple is non-luminous; it makes no light. It reflects light from the Sun or a lamp.",
+       "zh": "苹果不发光，它反射太阳或灯的光。"
+      },
+      "transmits all colours": {
+       "en": "Transmitting all colours means light goes straight through, so it would look clear like glass.",
+       "zh": "让所有颜色通过就是光直接穿过去，它会像玻璃一样透明。"
+      }
+     },
+     "qzh": "红苹果看起来是红色的，因为它……",
+     "ozh": {
+      "absorbs red light": "吸收红光",
+      "makes its own red light": "自己发出红光",
+      "reflects red light and absorbs the other colours": "反射红光，吸收其他颜色",
+      "transmits all colours": "让所有颜色都穿过去"
+     },
+     "example": {
+      "en": "A red apple reflects red light and absorbs the rest. Under green light there is no red to reflect, so it looks black.",
+      "zh": "红苹果反射红光、吸收其他颜色。在绿光下没有红光可反射，所以看起来是黑的。"
+     },
+     "img": "lyra/b7-apple.svg"
+    },
+    {
+     "q": "Which is the correct order from low to high frequency?",
+     "options": [
+      "radio, microwave, infrared, visible, ultraviolet, X-ray, gamma",
+      "gamma, X-ray, ultraviolet, visible, infrared, microwave, radio",
+      "radio, infrared, microwave, visible, X-ray, ultraviolet, gamma",
+      "microwave, radio, visible, infrared, ultraviolet, gamma, X-ray"
      ],
      "answer": 0,
      "why": {
-      "en": "We see the colours an object REFLECTS. A black T-shirt absorbs every colour, so no light reflects into your eyes and it looks black.",
-      "zh": "我们看到的是物体反射的颜色。黑 T 恤吸收所有颜色，没有光反射进眼睛，所以看起来是黑的。"
+      "en": "Low to high frequency: Radio, Microwave, Infrared, Visible, Ultraviolet, X-ray, Gamma. Mnemonic: Rabbits Mate In Very Unusual eXpensive Gardens.",
+      "zh": "低频到高频：无线电波、微波、红外线、可见光、紫外线、X 光、伽马射线。记法：Rabbits Mate In Very Unusual eXpensive Gardens。"
      },
      "wrong": {
-      "reflects all colours": {
-       "en": "Reflecting all colours makes something look WHITE, the opposite.",
-       "zh": "反射所有颜色的东西看起来是白的，正相反。"
+      "gamma, X-ray, ultraviolet, visible, infrared, microwave, radio": {
+       "en": "This is the right list but from HIGH to low. The question asks low to high.",
+       "zh": "顺序对，但是从高到低。题目问的是从低到高。"
+      },
+      "radio, infrared, microwave, visible, X-ray, ultraviolet, gamma": {
+       "en": "Two pairs are swapped: microwave comes before infrared, and ultraviolet before X-ray.",
+       "zh": "有两对换了：微波在红外线前，紫外线在 X 光前。"
+      },
+      "microwave, radio, visible, infrared, ultraviolet, gamma, X-ray": {
+       "en": "Radio is the lowest, so it comes first. Infrared comes before visible, and X-ray before gamma.",
+       "zh": "无线电波最低，排第一。红外线在可见光前，X 光在伽马射线前。"
       }
      },
-     "qzh": "黑 T 恤……",
+     "qzh": "从低频到高频，哪个顺序是对的？",
      "ozh": {
-      "absorbs all colours": "吸收所有颜色",
-      "reflects all colours": "反射所有颜色"
-     }
+      "radio, microwave, infrared, visible, ultraviolet, X-ray, gamma": "无线电波、微波、红外线、可见光、紫外线、X 光、伽马射线",
+      "gamma, X-ray, ultraviolet, visible, infrared, microwave, radio": "伽马射线、X 光、紫外线、可见光、红外线、微波、无线电波",
+      "radio, infrared, microwave, visible, X-ray, ultraviolet, gamma": "无线电波、红外线、微波、可见光、X 光、紫外线、伽马射线",
+      "microwave, radio, visible, infrared, ultraviolet, gamma, X-ray": "微波、无线电波、可见光、红外线、紫外线、伽马射线、X 光"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
     },
     {
-     "q": "Red light + green light + blue light = ?",
+     "q": "Red light + blue light = ?",
      "options": [
-      "black",
-      "white"
+      "cyan",
+      "magenta"
      ],
      "answer": 1,
      "why": {
-      "en": "Adding all three primary colours of light gives white light.",
-      "zh": "光的三原色加在一起就是白光。"
+      "en": "Adding coloured light: red + blue = magenta (pinky purple).",
+      "zh": "光的颜色相加：红 + 蓝 = 品红（粉紫色）。"
      },
      "wrong": {
-      "black": {
-       "en": "Black is NO light. Adding more light makes it brighter, not darker. (Mixing paints is different, because paint absorbs light.)",
-       "zh": "黑色是没有光。加更多的光只会更亮，不会更暗。（颜料混合不一样，因为颜料吸收光。）"
+      "cyan": {
+       "en": "Cyan is GREEN + blue, not red + blue.",
+       "zh": "青色是绿 + 蓝，不是红 + 蓝。"
       }
      },
-     "qzh": "红光 + 绿光 + 蓝光 = ？",
+     "qzh": "红光 + 蓝光 = ？",
      "ozh": {
-      "black": "黑色",
-      "white": "白色"
+      "cyan": "青色",
+      "magenta": "品红色"
      }
-    },
-    {
-     "q": "Which can travel through a vacuum?",
-     "options": [
-      "light",
-      "sound",
-      "a water wave",
-      "a wave on a slinky"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Light is an EM wave. Sound needs a medium (B1).",
-      "zh": "光是电磁波。声音需要介质（B1）。"
-     },
-     "wrong": {
-      "sound": {
-       "en": "Sound needs particles (a medium). A vacuum has none.",
-       "zh": "声音需要粒子（介质），真空里没有。"
-      },
-      "a water wave": {
-       "en": "A water wave is a disturbance OF water, so it needs water.",
-       "zh": "水波是水的扰动，需要水。"
-      },
-      "a wave on a slinky": {
-       "en": "A slinky wave travels through the slinky's coils; it needs the slinky.",
-       "zh": "弹簧上的波要靠弹簧的圈传播，需要弹簧。"
-      }
-     },
-     "qzh": "哪个能在真空中传播？",
-     "ozh": {
-      "light": "光",
-      "sound": "声音",
-      "a water wave": "水波",
-      "a wave on a slinky": "弹簧上的波"
-     },
-     "example": {
-      "en": "Sound needs particles to pass the vibration along, so it cannot cross empty space. Light from the Sun reaches us through space, but we never hear the Sun.",
-      "zh": "声音要靠粒子传递振动，不能穿过真空。阳光能穿过太空到达地球，但我们听不到太阳。"
-     },
-     "img": "lyra/b8-emwave.svg"
-    },
-    {
-     "q": "Ionising radiation is dangerous because it...",
-     "options": [
-      "removes electrons from atoms and can damage cells and DNA",
-      "is too quiet to hear",
-      "cannot travel through a vacuum",
-      "is always visible"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "It has enough energy to remove electrons from atoms, which can damage cells and DNA.",
-      "zh": "它的能量足以从原子中移走电子，会伤害细胞和 DNA。"
-     },
-     "wrong": {
-      "is too quiet to hear": {
-       "en": "Radiation is not sound at all. Its danger is energy hitting cells.",
-       "zh": "辐射根本不是声音，危险在于能量打到细胞上。"
-      },
-      "cannot travel through a vacuum": {
-       "en": "All EM waves CAN cross a vacuum. That is not the danger.",
-       "zh": "所有电磁波都能穿过真空，这不是危险所在。"
-      },
-      "is always visible": {
-       "en": "Ionising radiation (UV, X-ray, gamma) is INVISIBLE, which makes it more dangerous.",
-       "zh": "电离辐射（紫外线、X 光、伽马射线）是看不见的，所以更危险。"
-      }
-     },
-     "qzh": "电离辐射很危险，因为它……",
-     "ozh": {
-      "removes electrons from atoms and can damage cells and DNA": "能把电子从原子里打出来，会伤害细胞和 DNA",
-      "is too quiet to hear": "太小声听不到",
-      "cannot travel through a vacuum": "不能在真空中传播",
-      "is always visible": "总是看得见"
-     },
-     "example": {
-      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
-      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
-     },
-     "img": "lyra/b8-spectrum.svg"
-    },
-    {
-     "q": "A TV remote control and a thermal camera both use...",
-     "options": [
-      "infrared",
-      "ultraviolet",
-      "gamma rays",
-      "X-rays"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Infrared is linked to heat and used in thermal imaging and remote controls.",
-      "zh": "红外线和热有关，用于热成像和遥控器。"
-     },
-     "wrong": {
-      "ultraviolet": {
-       "en": "Ultraviolet causes sunburn and is used for security marks.",
-       "zh": "紫外线会晒伤，用于防伪标记。"
-      },
-      "gamma rays": {
-       "en": "Gamma rays treat cancer; they would be dangerous in a TV remote.",
-       "zh": "伽马射线用于治疗癌症，用在遥控器里会很危险。"
-      },
-      "X-rays": {
-       "en": "X-rays are for medical images of bones.",
-       "zh": "X 光用于拍骨头的医学影像。"
-      }
-     },
-     "qzh": "电视遥控器和热成像相机都用……",
-     "ozh": {
-      "infrared": "红外线",
-      "ultraviolet": "紫外线",
-      "gamma rays": "伽马射线",
-      "X-rays": "X 光"
-     },
-     "example": {
-      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
-      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
-     },
-     "img": "lyra/a8-fair.svg"
     },
     {
      "q": "The secondary colours of light are...",
@@ -2153,6 +1753,352 @@
       "zh": "红光 + 绿光 = 黄光。红 + 蓝 = 品红。绿 + 蓝 = 青。三种一起 = 白光。"
      },
      "img": "lyra/b7-mixing.svg"
+    },
+    {
+     "q": "An electromagnetic wave is a ___ wave that can travel through a vacuum.",
+     "options": [
+      "transverse",
+      "longitudinal",
+      "sound",
+      "water"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "School definition: a transverse wave that can travel through a vacuum without needing a medium.",
+      "zh": "学校定义：一种横波，不需要介质，能在真空中传播。"
+     },
+     "wrong": {
+      "longitudinal": {
+       "en": "Longitudinal waves (like sound) need particles, so they cannot cross a vacuum. EM waves are transverse.",
+       "zh": "纵波（像声音）需要粒子，不能穿过真空。电磁波是横波。"
+      },
+      "sound": {
+       "en": "Sound cannot travel through a vacuum at all.",
+       "zh": "声音根本不能在真空中传播。"
+      },
+      "water": {
+       "en": "Water waves need water to travel in.",
+       "zh": "水波需要水才能传播。"
+      }
+     },
+     "qzh": "电磁波是一种能在真空中传播的 ___ 波。",
+     "ozh": {
+      "transverse": "横",
+      "longitudinal": "纵",
+      "sound": "声",
+      "water": "水"
+     },
+     "example": {
+      "en": "Sound needs particles to pass the vibration along, so it cannot cross empty space. Light from the Sun reaches us through space, but we never hear the Sun.",
+      "zh": "声音要靠粒子传递振动，不能穿过真空。阳光能穿过太空到达地球，但我们听不到太阳。"
+     },
+     "img": "lyra/b8-emwave.svg"
+    }
+   ]
+  },
+  {
+   "id": "hw-20270216-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "D",
+   "title": {
+    "en": "Science homework · D4, D5",
+    "zh": "科学作业 · D4, D5"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (D4, D5), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（D4, D5），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on inside the atom; metals and non-metals.",
+    "zh": "我现在能回答关于原子内部；金属与非金属的问题。"
+   },
+   "questions": [
+    {
+     "q": "Copper is used for electrical wires because it is...",
+     "qzh": "铜用来做电线是因为它……",
+     "options": [
+      "a good electrical conductor and ductile",
+      "brittle",
+      "a good thermal insulator"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a good electrical conductor and ductile": "导电性好且可拉丝",
+      "brittle": "脆",
+      "a good thermal insulator": "隔热性好"
+     },
+     "why": {
+      "en": "Wires need electricity to flow (conductor) and the metal must be pulled into thin strands (ductile).",
+      "zh": "电线需要电能流过（导体），金属要能拉成细丝（可拉丝）。"
+     },
+     "wrong": {
+      "brittle": {
+       "en": "Brittle things snap. A wire must bend without breaking.",
+       "zh": "脆的东西会断。电线要能弯而不断。"
+      },
+      "a good thermal insulator": {
+       "en": "Metals are good CONDUCTORS of heat, not insulators.",
+       "zh": "金属是热的良导体，不是绝缘体。"
+      }
+     }
+    },
+    {
+     "q": "An atom has 8 protons. Which element is it?",
+     "qzh": "一个原子有 8 个质子。它是什么元素？",
+     "options": [
+      "oxygen",
+      "carbon",
+      "it depends on the neutrons"
+     ],
+     "answer": 0,
+     "ozh": {
+      "oxygen": "氧",
+      "carbon": "碳",
+      "it depends on the neutrons": "取决于中子"
+     },
+     "why": {
+      "en": "Atomic number 8 = oxygen. The number of protons decides the element.",
+      "zh": "原子序数 8 = 氧。质子数决定元素。"
+     },
+     "wrong": {
+      "carbon": {
+       "en": "Carbon has 6 protons.",
+       "zh": "碳有 6 个质子。"
+      },
+      "it depends on the neutrons": {
+       "en": "Neutrons change the mass, not which element it is.",
+       "zh": "中子改变质量，不改变是哪种元素。"
+      }
+     }
+    },
+    {
+     "q": "Where are protons and neutrons found?",
+     "qzh": "质子和中子在哪里？",
+     "options": [
+      "in the nucleus",
+      "in the electron shells",
+      "outside the atom"
+     ],
+     "answer": 0,
+     "ozh": {
+      "in the nucleus": "在原子核里",
+      "in the electron shells": "在电子层里",
+      "outside the atom": "在原子外面"
+     },
+     "why": {
+      "en": "Protons and neutrons are packed together in the nucleus at the centre.",
+      "zh": "质子和中子紧密地聚在中心的原子核里。"
+     },
+     "wrong": {
+      "in the electron shells": {
+       "en": "Only electrons are in the shells.",
+       "zh": "只有电子在电子层里。"
+      },
+      "outside the atom": {
+       "en": "They are part of the atom, right in the middle.",
+       "zh": "它们是原子的一部分，就在正中间。"
+      }
+     }
+    },
+    {
+     "q": "Which particle has a negative charge?",
+     "qzh": "哪种粒子带负电？",
+     "options": [
+      "electron",
+      "proton",
+      "neutron"
+     ],
+     "answer": 0,
+     "ozh": {
+      "electron": "电子",
+      "proton": "质子",
+      "neutron": "中子"
+     },
+     "why": {
+      "en": "Electrons are negative and move around the nucleus.",
+      "zh": "电子带负电，在原子核外运动。"
+     },
+     "wrong": {
+      "proton": {
+       "en": "Protons are POSITIVE.",
+       "zh": "质子带正电。"
+      },
+      "neutron": {
+       "en": "Neutrons are NEUTRAL: no charge.",
+       "zh": "中子是中性的：不带电。"
+      }
+     }
+    },
+    {
+     "q": "Which non-metal conducts electricity?",
+     "qzh": "哪种非金属能导电？",
+     "options": [
+      "graphite (carbon)",
+      "sulfur",
+      "oxygen"
+     ],
+     "answer": 0,
+     "ozh": {
+      "graphite (carbon)": "石墨（碳）",
+      "sulfur": "硫",
+      "oxygen": "氧"
+     },
+     "why": {
+      "en": "Graphite is the special non-metal that conducts. It is used in pencils and electrodes.",
+      "zh": "石墨是能导电的特殊非金属，用于铅笔和电极。"
+     },
+     "wrong": {
+      "sulfur": {
+       "en": "Sulfur is an insulator.",
+       "zh": "硫是绝缘体。"
+      },
+      "oxygen": {
+       "en": "Oxygen gas is an insulator.",
+       "zh": "氧气是绝缘体。"
+      }
+     }
+    },
+    {
+     "q": "Mass number 27, atomic number 13. How many neutrons?",
+     "qzh": "质量数 27，原子序数 13。有几个中子？",
+     "options": [
+      "14",
+      "13",
+      "40"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Neutrons = 27 − 13 = 14.",
+      "zh": "中子数 = 27 − 13 = 14。"
+     },
+     "wrong": {
+      "13": {
+       "en": "13 is the protons.",
+       "zh": "13 是质子数。"
+      },
+      "40": {
+       "en": "You added 27 + 13. Subtract instead.",
+       "zh": "你算的是 27 + 13。应该减。"
+      }
+     }
+    },
+    {
+     "q": "A saucepan is made of metal because metal is a good...",
+     "qzh": "锅用金属做是因为金属是良好的……",
+     "options": [
+      "thermal conductor",
+      "electrical insulator",
+      "brittle material"
+     ],
+     "answer": 0,
+     "ozh": {
+      "thermal conductor": "热导体",
+      "electrical insulator": "电绝缘体",
+      "brittle material": "脆的材料"
+     },
+     "why": {
+      "en": "Heat must pass from the flame through the pan into the food: a thermal conductor.",
+      "zh": "热要从火通过锅传到食物：热导体。"
+     },
+     "wrong": {
+      "electrical insulator": {
+       "en": "Metals conduct electricity; and cooking needs HEAT to pass, not electricity.",
+       "zh": "金属导电；而且做饭需要的是导热，不是电。"
+      },
+      "brittle material": {
+       "en": "A brittle pan would crack. Metals are malleable and strong.",
+       "zh": "脆的锅会裂。金属可锻且坚固。"
+      }
+     }
+    },
+    {
+     "q": "Sulfur shatters when hit with a hammer. This property is called...",
+     "qzh": "硫被锤子敲时会碎。这个性质叫……",
+     "options": [
+      "brittle",
+      "malleable",
+      "ductile"
+     ],
+     "answer": 0,
+     "ozh": {
+      "brittle": "脆",
+      "malleable": "可锻",
+      "ductile": "可拉丝"
+     },
+     "why": {
+      "en": "Brittle means it breaks or shatters easily. Most solid non-metals are brittle.",
+      "zh": "脆是指容易破碎。大多数固体非金属都很脆。"
+     },
+     "wrong": {
+      "malleable": {
+       "en": "Malleable is the opposite: it changes shape WITHOUT breaking, like metals.",
+       "zh": "可锻正好相反：改变形状而不破碎，像金属。"
+      },
+      "ductile": {
+       "en": "Ductile means it can be pulled into wires.",
+       "zh": "可拉丝是指能拉成丝。"
+      }
+     }
+    },
+    {
+     "q": "An atom has 11 protons. How many electrons does it have?",
+     "qzh": "一个原子有 11 个质子，它有几个电子？",
+     "options": [
+      "11",
+      "12",
+      "22"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A neutral atom has equal protons and electrons: 11.",
+      "zh": "中性原子的质子数等于电子数：11。"
+     },
+     "wrong": {
+      "12": {
+       "en": "12 is sodium's neutrons, not electrons.",
+       "zh": "12 是钠的中子数，不是电子数。"
+      },
+      "22": {
+       "en": "You doubled it. Electrons EQUAL protons.",
+       "zh": "你翻了一倍。电子数等于质子数。"
+      }
+     }
+    },
+    {
+     "q": "Malleable means...",
+     "qzh": "可锻的意思是……",
+     "options": [
+      "can be hammered into shape without breaking",
+      "can be pulled into wires",
+      "breaks easily"
+     ],
+     "answer": 0,
+     "ozh": {
+      "can be hammered into shape without breaking": "能锤打成形而不破碎",
+      "can be pulled into wires": "能拉成丝",
+      "breaks easily": "容易破碎"
+     },
+     "why": {
+      "en": "Malleable: hammered into shape without breaking, like aluminium foil.",
+      "zh": "可锻：锤打成形而不破碎，比如铝箔。"
+     },
+     "wrong": {
+      "can be pulled into wires": {
+       "en": "That is ductile.",
+       "zh": "那是可拉丝。"
+      },
+      "breaks easily": {
+       "en": "That is brittle, the opposite.",
+       "zh": "那是脆，正好相反。"
+      }
+     }
     }
    ]
   },
@@ -2181,212 +2127,61 @@
    },
    "questions": [
     {
-     "q": "A square has how many lines of symmetry?",
+     "q": "How many lines of symmetry does a square have?",
      "qzh": "正方形有几条对称轴？",
      "options": [
       "2",
+      "3",
+      "5",
       "4"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "A square has 4: one across, one down, and both diagonals. All 4 folds match.",
-      "zh": "正方形有 4 条：横一条、竖一条，还有两条对角线。4 种折法都能重合。"
-     },
-     "wrong": {
-      "2": {
-       "en": "2 is only the across and down lines. A square ALSO folds perfectly along both diagonals.",
-       "zh": "2 条只算了横竖两条。正方形沿两条对角线对折也能完全重合。"
-      }
-     }
-    },
-    {
-     "q": "What is the order of rotational symmetry of an isosceles triangle?",
-     "qzh": "等腰三角形的旋转对称阶数是多少？",
-     "options": [
-      "0",
-      "2",
-      "1",
-      "4"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "An isosceles triangle only matches at 360°: order 1, which means no rotational symmetry.",
-      "zh": "等腰三角形只在 360° 重合：1 阶，也就是没有旋转对称。"
-     },
-     "wrong": {
-      "0": {
-       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
-       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
-      },
-      "2": {
-       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
-       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
-      },
-      "4": {
-       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
-       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
-      }
-     },
-     "img": "lyra/ms2-orders.svg"
-    },
-    {
-     "q": "Reflect the point (5, 1) in x = 2. Where does it go?",
-     "qzh": "把点 (5, 1) 沿直线 x = 2反射。它到哪里？",
-     "options": [
-      "(−5, 1)",
-      "(5, 3)",
-      "(−1, 1)",
-      "(0, 1)"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "(5, 1) is 3 squares right of x = 2, so the image is 3 left of it: x = −1. The y stays 1. Answer: (−1, 1).",
-      "zh": "(5, 1) 在 x = 2 的右边 3 格，所以像在它的左边 3 格：x = −1。y 不变，还是 1。答案：(−1, 1)。"
-     },
-     "wrong": {
-      "(−5, 1)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = 2.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = 2。"
-      },
-      "(5, 3)": {
-       "en": "In a vertical line like x = 2 the y never changes. Only x moves.",
-       "zh": "在竖直的线 x = 2 中反射，y 不变，只有 x 变。"
-      },
-      "(0, 1)": {
-       "en": "Count the squares from the point to x = 2 again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 x = 2 的格数。像必须在另一边相同的距离。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
-    },
-    {
-     "q": "Reflect the point (−4, 1) in the y-axis. Where does it go?",
-     "qzh": "把点 (−4, 1) 沿y 轴反射。它到哪里？",
-     "options": [
-      "(−4, −1)",
-      "(3, 1)",
-      "(4, −1)",
-      "(4, 1)"
      ],
      "answer": 3,
      "why": {
-      "en": "(−4, 1) is 4 squares left of the y-axis, so the image is 4 right of it: x = 4. The y stays 1. Answer: (4, 1).",
-      "zh": "(−4, 1) 在 the y-axis 的左边 4 格，所以像在它的右边 4 格：x = 4。y 不变，还是 1。答案：(4, 1)。"
+      "en": "A square has 4 lines of symmetry: across, down, and both diagonals.",
+      "zh": "正方形有 4 条对称轴：横、竖，还有两条对角线。"
      },
      "wrong": {
-      "(−4, −1)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for the y-axis.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 the y-axis。"
+      "2": {
+       "en": "Too few. Look again: the square has 4 lines where both halves match.",
+       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
       },
-      "(3, 1)": {
-       "en": "Count the squares from the point to the y-axis again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 the y-axis 的格数。像必须在另一边相同的距离。"
+      "3": {
+       "en": "Too few. Look again: the square has 4 lines where both halves match.",
+       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
       },
-      "(4, −1)": {
-       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
-       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      "5": {
+       "en": "Too many. Fold the square along each line you counted: only 4 folds work.",
+       "zh": "太多了。沿你数的每条线对折正方形：只有 4 条能完全重合。"
       }
      },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
+     "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "What is the order of rotational symmetry of an isosceles triangle?",
-     "qzh": "等腰三角形的旋转对称阶数是多少？",
+     "q": "Reflect the point (−3, 4) in x = −1. Where does it go?",
+     "qzh": "把点 (−3, 4) 沿直线 x = −1反射。它到哪里？",
      "options": [
-      "0",
-      "2",
-      "1",
-      "4"
+      "(3, 4)",
+      "(−3, −6)",
+      "(1, 4)",
+      "(0, 4)"
      ],
      "answer": 2,
      "why": {
-      "en": "An isosceles triangle only matches at 360°: order 1, which means no rotational symmetry.",
-      "zh": "等腰三角形只在 360° 重合：1 阶，也就是没有旋转对称。"
+      "en": "(−3, 4) is 2 squares left of x = −1, so the image is 2 right of it: x = 1. The y stays 4. Answer: (1, 4).",
+      "zh": "(−3, 4) 在 x = −1 的左边 2 格，所以像在它的右边 2 格：x = 1。y 不变，还是 4。答案：(1, 4)。"
      },
      "wrong": {
-      "0": {
-       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
-       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
+      "(3, 4)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = −1.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = −1。"
       },
-      "2": {
-       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
-       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
+      "(−3, −6)": {
+       "en": "In a vertical line like x = −1 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = −1 中反射，y 不变，只有 x 变。"
       },
-      "4": {
-       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
-       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
-      }
-     },
-     "img": "lyra/ms2-orders.svg"
-    },
-    {
-     "q": "Reflect the point (2, 5) in y = x. Where does it go?",
-     "qzh": "把点 (2, 5) 沿直线 y = x反射。它到哪里？",
-     "options": [
-      "(−5, −2)",
-      "(−2, 5)",
-      "(2, −5)",
-      "(5, 2)"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "In y = x the two numbers swap places: (2, 5) → (5, 2).",
-      "zh": "沿 y = x 反射，两个数交换位置：(2, 5) → (5, 2)。"
-     },
-     "wrong": {
-      "(−5, −2)": {
-       "en": "This swaps and changes both signs. That is only for the line y = −x.",
-       "zh": "这是交换并都变号，只适用于直线 y = −x。"
-      },
-      "(−2, 5)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for y = x.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 y = x。"
-      },
-      "(2, −5)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = x.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = x。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     },
-     "img": "lyra/ms5-rules.svg"
-    },
-    {
-     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
-     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
-     "options": [
-      "(−3, 2)",
-      "(3, −1)",
-      "(−3, −2)",
-      "(3, −2)"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
-      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
-     },
-     "wrong": {
-      "(−3, 2)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
-      },
-      "(3, −1)": {
-       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
-      },
-      "(−3, −2)": {
-       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
-       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
+      "(0, 4)": {
+       "en": "Count the squares from the point to x = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = −1 的格数。像必须在另一边相同的距离。"
       }
      },
      "example": {
@@ -2426,25 +2221,93 @@
      "img": "lyra/ms6-describe.svg"
     },
     {
-     "q": "How many lines of symmetry does a parallelogram have?",
-     "qzh": "平行四边形有几条对称轴？",
+     "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
+     "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
      "options": [
-      "0",
+      "(1, −3)",
+      "(1, −5)",
+      "(−3, 3)",
+      "(1, −4)"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
+      "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
+     },
+     "wrong": {
+      "(1, −3)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = −1.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = −1。"
+      },
+      "(−3, 3)": {
+       "en": "In a horizontal line like y = −1 the x never changes. Only y moves.",
+       "zh": "在水平的线 y = −1 中反射，x 不变，只有 y 变。"
+      },
+      "(1, −4)": {
+       "en": "Count the squares from the point to y = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 y = −1 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "Reflect the point (5, 1) in x = 2. Where does it go?",
+     "qzh": "把点 (5, 1) 沿直线 x = 2反射。它到哪里？",
+     "options": [
+      "(−5, 1)",
+      "(5, 3)",
+      "(−1, 1)",
+      "(0, 1)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "(5, 1) is 3 squares right of x = 2, so the image is 3 left of it: x = −1. The y stays 1. Answer: (−1, 1).",
+      "zh": "(5, 1) 在 x = 2 的右边 3 格，所以像在它的左边 3 格：x = −1。y 不变，还是 1。答案：(−1, 1)。"
+     },
+     "wrong": {
+      "(−5, 1)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = 2.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = 2。"
+      },
+      "(5, 3)": {
+       "en": "In a vertical line like x = 2 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = 2 中反射，y 不变，只有 x 变。"
+      },
+      "(0, 1)": {
+       "en": "Count the squares from the point to x = 2 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = 2 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "How many lines of symmetry does a rectangle have?",
+     "qzh": "长方形有几条对称轴？",
+     "options": [
       "1",
+      "3",
       "2",
       "4"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
-      "en": "A parallelogram has 0 lines of symmetry. No fold makes the halves match, not even the diagonals.",
-      "zh": "平行四边形有 0 条对称轴。怎么折两半都不重合，对角线也不行。"
+      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
+      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
      },
      "wrong": {
       "1": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
+       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
       },
-      "2": {
+      "3": {
        "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
        "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       },
@@ -2456,34 +2319,132 @@
      "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "How many lines of symmetry does a square have?",
-     "qzh": "正方形有几条对称轴？",
+     "q": "What is the order of rotational symmetry of a square?",
+     "qzh": "正方形的旋转对称阶数是多少？",
      "options": [
-      "2",
       "3",
-      "5",
-      "4"
+      "8",
+      "4",
+      "0"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
-      "en": "A square has 4 lines of symmetry: across, down, and both diagonals.",
-      "zh": "正方形有 4 条对称轴：横、竖，还有两条对角线。"
+      "en": "A square matches at 90°, 180°, 270° and 360°: order 4.",
+      "zh": "正方形在 90°、180°、270°、360° 重合：4 阶。"
      },
      "wrong": {
-      "2": {
-       "en": "Too few. Look again: the square has 4 lines where both halves match.",
-       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
-      },
       "3": {
-       "en": "Too few. Look again: the square has 4 lines where both halves match.",
-       "zh": "太少了。再看看：正方形有 4 条线能让两半完全重合。"
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 4.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：4 次。"
       },
-      "5": {
-       "en": "Too many. Fold the square along each line you counted: only 4 folds work.",
-       "zh": "太多了。沿你数的每条线对折正方形：只有 4 条能完全重合。"
+      "8": {
+       "en": "Too many. Turn the square slowly through 360°: it only matches its outline 4 times.",
+       "zh": "太多了。把正方形慢慢转一整圈：它只重合 4 次。"
+      },
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
       }
      },
-     "img": "lyra/ms1-lines.svg"
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
+     "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
+     "options": [
+      "(1, −3)",
+      "(1, −5)",
+      "(−3, 3)",
+      "(1, −4)"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
+      "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
+     },
+     "wrong": {
+      "(1, −3)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = −1.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = −1。"
+      },
+      "(−3, 3)": {
+       "en": "In a horizontal line like y = −1 the x never changes. Only y moves.",
+       "zh": "在水平的线 y = −1 中反射，x 不变，只有 y 变。"
+      },
+      "(1, −4)": {
+       "en": "Count the squares from the point to y = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 y = −1 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "Reflect the point (−3, 4) in x = −1. Where does it go?",
+     "qzh": "把点 (−3, 4) 沿直线 x = −1反射。它到哪里？",
+     "options": [
+      "(3, 4)",
+      "(−3, −6)",
+      "(1, 4)",
+      "(0, 4)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "(−3, 4) is 2 squares left of x = −1, so the image is 2 right of it: x = 1. The y stays 4. Answer: (1, 4).",
+      "zh": "(−3, 4) 在 x = −1 的左边 2 格，所以像在它的右边 2 格：x = 1。y 不变，还是 4。答案：(1, 4)。"
+     },
+     "wrong": {
+      "(3, 4)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = −1.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = −1。"
+      },
+      "(−3, −6)": {
+       "en": "In a vertical line like x = −1 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = −1 中反射，y 不变，只有 x 变。"
+      },
+      "(0, 4)": {
+       "en": "Count the squares from the point to x = −1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = −1 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
+     "options": [
+      "y = 10",
+      "y = −2",
+      "x = −2",
+      "y = −1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
+     },
+     "wrong": {
+      "y = 10": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
+      },
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
     }
    ]
   },
@@ -2512,89 +2473,31 @@
    },
    "questions": [
     {
-     "q": "Fibre is...",
-     "qzh": "纤维是……",
+     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
+     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
      "options": [
-      "the part of plant food that cannot be digested",
-      "a mineral for strong bones",
-      "a type of fat"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
-      "a mineral for strong bones": "对骨骼有益的矿物质",
-      "a type of fat": "一种脂肪"
-     },
-     "why": {
-      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
-      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
-     },
-     "wrong": {
-      "a mineral for strong bones": {
-       "en": "That is calcium, a mineral.",
-       "zh": "那是钙，一种矿物质。"
-      },
-      "a type of fat": {
-       "en": "Fat stores energy. Fibre gives no energy at all.",
-       "zh": "脂肪储存能量。纤维完全不提供能量。"
-      }
-     }
-    },
-    {
-     "q": "Which food test needs HEAT?",
-     "qzh": "哪个食物检测需要加热？",
-     "options": [
-      "Benedict's test for sugar",
-      "iodine test for starch",
-      "biuret test for protein"
-     ],
-     "answer": 0,
-     "ozh": {
-      "Benedict's test for sugar": "本尼迪克特检测糖",
-      "iodine test for starch": "碘液检测淀粉",
-      "biuret test for protein": "双缩脲检测蛋白质"
-     },
-     "why": {
-      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
-      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
-     },
-     "wrong": {
-      "iodine test for starch": {
-       "en": "Iodine works straight away, no heating.",
-       "zh": "碘液马上起作用，不用加热。"
-      },
-      "biuret test for protein": {
-       "en": "Biuret works at room temperature: add and shake.",
-       "zh": "双缩脲在室温下就行：加入摇匀。"
-      }
-     }
-    },
-    {
-     "q": "Which nutrient is needed for growth and repair?",
-     "qzh": "哪种营养素用于生长和修复？",
-     "options": [
+      "vitamin C",
       "protein",
-      "carbohydrate",
-      "fibre"
+      "fat"
      ],
      "answer": 0,
      "ozh": {
+      "vitamin C": "维生素 C",
       "protein": "蛋白质",
-      "carbohydrate": "碳水化合物",
-      "fibre": "纤维"
+      "fat": "脂肪"
      },
      "why": {
-      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
-      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
+      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
+      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
      },
      "wrong": {
-      "carbohydrate": {
-       "en": "Carbohydrate gives ENERGY, not growth and repair.",
-       "zh": "碳水化合物提供能量，不是生长和修复。"
+      "protein": {
+       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
+       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
       },
-      "fibre": {
-       "en": "Fibre cannot even be digested. It helps food move through the gut.",
-       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
+      "fat": {
+       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
+       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
       }
      }
     },
@@ -2628,60 +2531,60 @@
      }
     },
     {
-     "q": "Which test shows PROTEIN?",
-     "qzh": "哪个检测能显示蛋白质？",
+     "q": "Iodine solution turns blue-black. What is in the food?",
+     "qzh": "碘液变成蓝黑色。食物里有什么？",
      "options": [
-      "biuret test: turns purple",
-      "iodine test: turns blue-black",
-      "Benedict's test: turns brick-red"
+      "starch",
+      "sugar",
+      "protein"
      ],
      "answer": 0,
      "ozh": {
-      "biuret test: turns purple": "双缩脲检测：变紫色",
-      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
-      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
+      "starch": "淀粉",
+      "sugar": "糖",
+      "protein": "蛋白质"
      },
      "why": {
-      "en": "Biuret solution turns from blue to purple when protein is there.",
-      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
+      "en": "Blue-black with iodine is the positive result for starch.",
+      "zh": "碘液变蓝黑色是淀粉的阳性结果。"
      },
      "wrong": {
-      "iodine test: turns blue-black": {
-       "en": "That is the test for starch.",
-       "zh": "那是检测淀粉的。"
+      "sugar": {
+       "en": "Sugar is tested with Benedict's solution and heat. It turns brick-red, not blue-black.",
+       "zh": "糖要用本尼迪克特溶液加热检测，会变砖红色，不是蓝黑色。"
       },
-      "Benedict's test: turns brick-red": {
-       "en": "That is the test for sugar.",
-       "zh": "那是检测糖的。"
+      "protein": {
+       "en": "Protein is tested with biuret solution. It turns purple.",
+       "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
       }
      }
     },
     {
-     "q": "Rice is tested with iodine. What colour do you expect?",
-     "qzh": "用碘液检测米饭，你预计是什么颜色？",
+     "q": "Which food test needs HEAT?",
+     "qzh": "哪个食物检测需要加热？",
      "options": [
-      "blue-black",
-      "orange-brown",
-      "brick-red"
+      "Benedict's test for sugar",
+      "iodine test for starch",
+      "biuret test for protein"
      ],
      "answer": 0,
      "ozh": {
-      "blue-black": "蓝黑色",
-      "orange-brown": "橙棕色",
-      "brick-red": "砖红色"
+      "Benedict's test for sugar": "本尼迪克特检测糖",
+      "iodine test for starch": "碘液检测淀粉",
+      "biuret test for protein": "双缩脲检测蛋白质"
      },
      "why": {
-      "en": "Rice is full of starch, so iodine turns blue-black.",
-      "zh": "米饭富含淀粉，所以碘液变蓝黑色。"
+      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
+      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
      },
      "wrong": {
-      "orange-brown": {
-       "en": "Orange-brown is iodine's own colour: it means NO starch. Rice has lots of starch.",
-       "zh": "橙棕色是碘液本来的颜色，表示没有淀粉。米饭有很多淀粉。"
+      "iodine test for starch": {
+       "en": "Iodine works straight away, no heating.",
+       "zh": "碘液马上起作用，不用加热。"
       },
-      "brick-red": {
-       "en": "Brick-red is Benedict's with sugar, not iodine.",
-       "zh": "砖红色是本尼迪克特遇糖，不是碘液。"
+      "biuret test for protein": {
+       "en": "Biuret works at room temperature: add and shake.",
+       "zh": "双缩脲在室温下就行：加入摇匀。"
       }
      }
     },
@@ -2715,60 +2618,60 @@
      }
     },
     {
-     "q": "Iodine solution turns blue-black. What is in the food?",
-     "qzh": "碘液变成蓝黑色。食物里有什么？",
+     "q": "Fibre is...",
+     "qzh": "纤维是……",
      "options": [
-      "starch",
-      "sugar",
-      "protein"
+      "the part of plant food that cannot be digested",
+      "a mineral for strong bones",
+      "a type of fat"
      ],
      "answer": 0,
      "ozh": {
-      "starch": "淀粉",
-      "sugar": "糖",
-      "protein": "蛋白质"
+      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
+      "a mineral for strong bones": "对骨骼有益的矿物质",
+      "a type of fat": "一种脂肪"
      },
      "why": {
-      "en": "Blue-black with iodine is the positive result for starch.",
-      "zh": "碘液变蓝黑色是淀粉的阳性结果。"
+      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
+      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
      },
      "wrong": {
-      "sugar": {
-       "en": "Sugar is tested with Benedict's solution and heat. It turns brick-red, not blue-black.",
-       "zh": "糖要用本尼迪克特溶液加热检测，会变砖红色，不是蓝黑色。"
+      "a mineral for strong bones": {
+       "en": "That is calcium, a mineral.",
+       "zh": "那是钙，一种矿物质。"
       },
-      "protein": {
-       "en": "Protein is tested with biuret solution. It turns purple.",
-       "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
+      "a type of fat": {
+       "en": "Fat stores energy. Fibre gives no energy at all.",
+       "zh": "脂肪储存能量。纤维完全不提供能量。"
       }
      }
     },
     {
-     "q": "Which nutrient stores energy and keeps the body warm?",
-     "qzh": "哪种营养素储存能量并让身体保暖？",
+     "q": "Not enough iron in the diet causes...",
+     "qzh": "饮食中缺铁会导致……",
      "options": [
-      "fat",
-      "vitamins",
-      "water"
+      "anaemia",
+      "scurvy",
+      "obesity"
      ],
      "answer": 0,
      "ozh": {
-      "fat": "脂肪",
-      "vitamins": "维生素",
-      "water": "水"
+      "anaemia": "贫血",
+      "scurvy": "坏血病",
+      "obesity": "肥胖"
      },
      "why": {
-      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
-      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
+      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
+      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
      },
      "wrong": {
-      "vitamins": {
-       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
-       "zh": "维生素少量需要，用于保持健康，不储存能量。"
+      "scurvy": {
+       "en": "Scurvy comes from too little vitamin C.",
+       "zh": "坏血病是缺乏维生素 C 造成的。"
       },
-      "water": {
-       "en": "Water gives no energy.",
-       "zh": "水不提供能量。"
+      "obesity": {
+       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
+       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
       }
      }
     },
@@ -2800,6 +2703,64 @@
        "zh": "蓝黑色是碘液检测淀粉的结果。"
       }
      }
+    },
+    {
+     "q": "Rice is tested with iodine. What colour do you expect?",
+     "qzh": "用碘液检测米饭，你预计是什么颜色？",
+     "options": [
+      "blue-black",
+      "orange-brown",
+      "brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "blue-black": "蓝黑色",
+      "orange-brown": "橙棕色",
+      "brick-red": "砖红色"
+     },
+     "why": {
+      "en": "Rice is full of starch, so iodine turns blue-black.",
+      "zh": "米饭富含淀粉，所以碘液变蓝黑色。"
+     },
+     "wrong": {
+      "orange-brown": {
+       "en": "Orange-brown is iodine's own colour: it means NO starch. Rice has lots of starch.",
+       "zh": "橙棕色是碘液本来的颜色，表示没有淀粉。米饭有很多淀粉。"
+      },
+      "brick-red": {
+       "en": "Brick-red is Benedict's with sugar, not iodine.",
+       "zh": "砖红色是本尼迪克特遇糖，不是碘液。"
+      }
+     }
+    },
+    {
+     "q": "Which test shows PROTEIN?",
+     "qzh": "哪个检测能显示蛋白质？",
+     "options": [
+      "biuret test: turns purple",
+      "iodine test: turns blue-black",
+      "Benedict's test: turns brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "biuret test: turns purple": "双缩脲检测：变紫色",
+      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
+      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
+     },
+     "why": {
+      "en": "Biuret solution turns from blue to purple when protein is there.",
+      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
+     },
+     "wrong": {
+      "iodine test: turns blue-black": {
+       "en": "That is the test for starch.",
+       "zh": "那是检测淀粉的。"
+      },
+      "Benedict's test: turns brick-red": {
+       "en": "That is the test for sugar.",
+       "zh": "那是检测糖的。"
+      }
+     }
     }
    ]
   },
@@ -2809,329 +2770,301 @@
    "timed": false,
    "icon": "📐",
    "subject": "maths",
-   "part": "MA",
+   "part": "MR",
    "title": {
-    "en": "Maths homework · MA1, MA2, MA3",
-    "zh": "数学作业 · MA1, MA2, MA3"
+    "en": "Maths homework · MR3, MR4",
+    "zh": "数学作业 · MR3, MR4"
    },
    "subtitle": {
     "en": "10 questions",
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Maths Book pages first (MA1, MA2, MA3), then answer. Look at the review, then try again until you get full marks.",
-    "zh": "先读数学课本页面（MA1, MA2, MA3），再答题。看讲评，再重做，直到满分。"
+    "en": "Read the Maths Book pages first (MR3, MR4), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MR3, MR4），再答题。看讲评，再重做，直到满分。"
    },
    "canNow": {
-    "en": "I can now answer questions on form expressions; formulae, identities and equations; simplify expressions and directed number; substitution with directed number.",
-    "zh": "我现在能回答关于列代数式；公式、恒等式和方程；化简代数式与正负数；代入正负数的问题。"
+    "en": "I can now answer questions on simplify ratios and the form 1 : n; compare ratios and fractions; solve problems.",
+    "zh": "我现在能回答关于化简比与 1 : n 形式；比较比和分数；解决问题的问题。"
    },
    "questions": [
     {
-     "q": "Simplify 7x − y − 3x − 4y",
-     "qzh": "化简 7x − y − 3x − 4y",
+     "q": "Write 5 : 12 in the form 1 : n",
+     "qzh": "把 5 : 12 写成 1 : n 的形式",
      "options": [
-      "−xy",
-      "4x + 3y",
-      "4x − 5y",
-      "10x − 5y"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Collect like terms: x terms 7 + −3 = 4, y terms −1 + −4 = −5. Answer: 4x − 5y.",
-      "zh": "合并同类项：x 项 7 + −3 = 4，y 项 −1 + −4 = −5。答案：4x − 5y。"
-     },
-     "wrong": {
-      "−xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
-      },
-      "4x + 3y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "10x − 5y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 3x + 4y − x + 2y",
-     "qzh": "化简 3x + 4y − x + 2y",
-     "options": [
-      "8xy",
-      "2x + 8y",
-      "4x + 6y",
-      "2x + 6y"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Collect like terms: x terms 3 + −1 = 2, y terms 4 + 2 = 6. Answer: 2x + 6y.",
-      "zh": "合并同类项：x 项 3 + −1 = 2，y 项 4 + 2 = 6。答案：2x + 6y。"
-     },
-     "wrong": {
-      "8xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
-      },
-      "2x + 8y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "4x + 6y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of x² + 2 when x = −3",
-     "qzh": "当 x = −3 时，求 x² + 2 的值",
-     "options": [
-      "−7",
-      "11",
-      "−4",
-      "7"
+      "1 : 7",
+      "1 : 2.4",
+      "1 : 0.416",
+      "5 : 1"
      ],
      "answer": 1,
      "why": {
-      "en": "(−3)² = 9, then 9 + 2 = 11.",
-      "zh": "(−3)² = 9，然后 9 + 2 = 11。"
+      "en": "Divide both by 5: 5 ÷ 5 = 1, 12 ÷ 5 = 2.4.",
+      "zh": "两个数都除以 5：5 ÷ 5 = 1，12 ÷ 5 = 2.4。"
      },
      "wrong": {
-      "−7": {
-       "en": "(−3)² = (−3) × (−3) = 9. A negative times a negative is positive.",
-       "zh": "(−3)² = (−3) × (−3) = 9。负负得正。"
+      "1 : 7": {
+       "en": "Divide both numbers by the first number. Do not subtract.",
+       "zh": "两个数都除以第一个数，不要相减。"
       },
-      "−4": {
-       "en": "x² means x × x, not 2 × x.",
-       "zh": "x² 表示 x × x，不是 2 × x。"
+      "1 : 0.416": {
+       "en": "You divided 5 by 12. Divide 12 by 5 instead.",
+       "zh": "你算的是 5 ÷ 12。应该是 12 ÷ 5。"
       },
-      "7": {
-       "en": "Add 2, do not subtract it.",
-       "zh": "要加 2，不是减。"
+      "5 : 1": {
+       "en": "That is the form n : 1. The question asks for 1 : n.",
+       "zh": "那是 n : 1 的形式。题目要 1 : n。"
       }
      }
     },
     {
-     "q": "Work out the value of 5x + 1 when x = −3",
-     "qzh": "当 x = −3 时，求 5x + 1 的值",
+     "q": "Simplify 16 : 24",
+     "qzh": "化简 16 : 24",
      "options": [
-      "16",
-      "−14",
-      "14",
-      "3"
+      "8 : 12",
+      "2 : 3",
+      "3 : 2",
+      "8 : 1"
      ],
      "answer": 1,
      "why": {
-      "en": "5 × (−3) = −15, then −15 + 1 = −14.",
-      "zh": "5 × (−3) = −15，然后 −15 + 1 = −14。"
+      "en": "The highest common factor of 16 and 24 is 8. 16 ÷ 8 = 2, 24 ÷ 8 = 3. So 2 : 3.",
+      "zh": "16 和 24 的最大公因数是 8。16 ÷ 8 = 2，24 ÷ 8 = 3。所以是 2 : 3。"
      },
      "wrong": {
-      "16": {
-       "en": "Keep the negative sign of x when you multiply.",
-       "zh": "乘的时候要保留 x 的负号。"
+      "8 : 12": {
+       "en": "Good start, but it can be simplified more: both still divide by 4.",
+       "zh": "开头对了，但还能再化简：两个数还能被 4 整除。"
       },
-      "14": {
-       "en": "5x means 5 × x, not the digits side by side.",
-       "zh": "5x 表示 5 × x，不是把数字并排写。"
+      "3 : 2": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
       },
-      "3": {
-       "en": "5x means 5 × x, not 5 + x.",
-       "zh": "5x 表示 5 × x，不是 5 + x。"
+      "8 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
       }
      }
     },
     {
-     "q": "Simplify 4x + 2y − 6x + y",
-     "qzh": "化简 4x + 2y − 6x + y",
+     "q": "Sweets are shared in the ratio 1 : 4. The first person gets 100. How many does the second person get?",
+     "qzh": "糖果按 1 : 4 分。第一个人得到 100 颗。第二个人得到多少颗？",
      "options": [
-      "xy",
-      "−2x + 3y",
-      "−2x + 5y",
-      "10x + 3y"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Collect like terms: x terms 4 + −6 = −2, y terms 2 + 1 = 3. Answer: −2x + 3y.",
-      "zh": "合并同类项：x 项 4 + −6 = −2，y 项 2 + 1 = 3。答案：−2x + 3y。"
-     },
-     "wrong": {
-      "xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
-      },
-      "−2x + 5y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "10x + 3y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of x² + 1 when x = −4",
-     "qzh": "当 x = −4 时，求 x² + 1 的值",
-     "options": [
-      "−15",
-      "17",
-      "−7",
-      "15"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "(−4)² = 16, then 16 + 1 = 17.",
-      "zh": "(−4)² = 16，然后 16 + 1 = 17。"
-     },
-     "wrong": {
-      "−15": {
-       "en": "(−4)² = (−4) × (−4) = 16. A negative times a negative is positive.",
-       "zh": "(−4)² = (−4) × (−4) = 16。负负得正。"
-      },
-      "−7": {
-       "en": "x² means x × x, not 2 × x.",
-       "zh": "x² 表示 x × x，不是 2 × x。"
-      },
-      "15": {
-       "en": "Add 1, do not subtract it.",
-       "zh": "要加 1，不是减。"
-      }
-     }
-    },
-    {
-     "q": "What is 4y − 3?",
-     "qzh": "4y − 3 是什么？",
-     "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
-     ],
-     "answer": 0,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
-     "why": {
-      "en": "An expression has no = sign, like 3x + 2.",
-      "zh": "代数式没有等号，比如 3x + 2。"
-     },
-     "wrong": {
-      "equation": {
-       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
-      },
-      "formula": {
-       "en": "A formula links different quantities, like A = l × w for area.",
-       "zh": "公式连接不同的量，比如面积 A = l × w。"
-      },
-      "identity": {
-       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
-      }
-     }
-    },
-    {
-     "q": "Simplify −2x + 5y + 6x − 3y",
-     "qzh": "化简 −2x + 5y + 6x − 3y",
-     "options": [
-      "4x + 2y",
-      "6xy",
-      "4x + 8y",
-      "−8x + 2y"
+      "400",
+      "104",
+      "500"
      ],
      "answer": 0,
      "why": {
-      "en": "Collect like terms: x terms −2 + 6 = 4, y terms 5 + −3 = 2. Answer: 4x + 2y.",
-      "zh": "合并同类项：x 项 −2 + 6 = 4，y 项 5 + −3 = 2。答案：4x + 2y。"
+      "en": "One part: 100 ÷ 1 = 100. Second person: 4 × 100 = 400.",
+      "zh": "一份：100 ÷ 1 = 100。第二个人：4 × 100 = 400。"
      },
      "wrong": {
-      "6xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      "104": {
+       "en": "You added 4. Find one part first: 100 ÷ 1 = 100.",
+       "zh": "你加了 4。先求一份：100 ÷ 1 = 100。"
       },
-      "4x + 8y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "−8x + 2y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      "500": {
+       "en": "That is the TOTAL. The question asks for the second person only.",
+       "zh": "那是总数。题目只问第二个人。"
       }
      }
     },
     {
-     "q": "What is 3(x + 2) ≡ 3x + 6?",
-     "qzh": "3(x + 2) ≡ 3x + 6 是什么？",
+     "q": "Simplify 20 : 45",
+     "qzh": "化简 20 : 45",
      "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
+      "9 : 4",
+      "4 : 9",
+      "25 : 1"
      ],
-     "answer": 3,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
+     "answer": 1,
      "why": {
-      "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-      "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      "en": "The highest common factor of 20 and 45 is 5. 20 ÷ 5 = 4, 45 ÷ 5 = 9. So 4 : 9.",
+      "zh": "20 和 45 的最大公因数是 5。20 ÷ 5 = 4，45 ÷ 5 = 9。所以是 4 : 9。"
      },
      "wrong": {
-      "expression": {
-       "en": "An expression has no = sign, like 3x + 2.",
-       "zh": "代数式没有等号，比如 3x + 2。"
+      "9 : 4": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
       },
-      "equation": {
-       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
-      },
-      "formula": {
-       "en": "A formula links different quantities, like A = l × w for area.",
-       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      "25 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
       }
      }
     },
     {
-     "q": "What is A = l × w?",
-     "qzh": "A = l × w 是什么？",
+     "q": "Simplify 36 : 48",
+     "qzh": "化简 36 : 48",
      "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
+      "18 : 24",
+      "4 : 3",
+      "3 : 4",
+      "12 : 1"
      ],
      "answer": 2,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
      "why": {
-      "en": "A formula links different quantities, like A = l × w for area.",
-      "zh": "公式连接不同的量，比如面积 A = l × w。"
+      "en": "The highest common factor of 36 and 48 is 12. 36 ÷ 12 = 3, 48 ÷ 12 = 4. So 3 : 4.",
+      "zh": "36 和 48 的最大公因数是 12。36 ÷ 12 = 3，48 ÷ 12 = 4。所以是 3 : 4。"
      },
      "wrong": {
-      "expression": {
-       "en": "An expression has no = sign, like 3x + 2.",
-       "zh": "代数式没有等号，比如 3x + 2。"
+      "18 : 24": {
+       "en": "Good start, but it can be simplified more: both still divide by 6.",
+       "zh": "开头对了，但还能再化简：两个数还能被 6 整除。"
       },
-      "equation": {
-       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      "4 : 3": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
       },
-      "identity": {
-       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      "12 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Write 4 : 10 in the form 1 : n",
+     "qzh": "把 4 : 10 写成 1 : n 的形式",
+     "options": [
+      "1 : 2.5",
+      "1 : 6",
+      "1 : 0.4",
+      "4 : 1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Divide both by 4: 4 ÷ 4 = 1, 10 ÷ 4 = 2.5.",
+      "zh": "两个数都除以 4：4 ÷ 4 = 1，10 ÷ 4 = 2.5。"
+     },
+     "wrong": {
+      "1 : 6": {
+       "en": "Divide both numbers by the first number. Do not subtract.",
+       "zh": "两个数都除以第一个数，不要相减。"
+      },
+      "1 : 0.4": {
+       "en": "You divided 4 by 10. Divide 10 by 4 instead.",
+       "zh": "你算的是 4 ÷ 10。应该是 10 ÷ 4。"
+      },
+      "4 : 1": {
+       "en": "That is the form n : 1. The question asks for 1 : n.",
+       "zh": "那是 n : 1 的形式。题目要 1 : n。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 7 : 2. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 7 : 2。男生占全班的几分之几？",
+     "options": [
+      "7/2",
+      "2/9",
+      "1/7",
+      "7/9"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 7 + 2 = 9 parts in total, and 7 are boys: 7/9.",
+      "zh": "一共 7 + 2 = 9 份，男生占 7 份：7/9。"
+     },
+     "wrong": {
+      "7/2": {
+       "en": "7/2 compares boys to GIRLS. A fraction of the class needs the TOTAL (9) on the bottom.",
+       "zh": "7/2 是男生比女生。占全班的分数，分母要用总数（9）。"
+      },
+      "2/9": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/7": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 25 : 100",
+     "qzh": "化简 25 : 100",
+     "options": [
+      "1 : 4",
+      "5 : 20",
+      "4 : 1",
+      "75 : 1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The highest common factor of 25 and 100 is 25. 25 ÷ 25 = 1, 100 ÷ 25 = 4. So 1 : 4.",
+      "zh": "25 和 100 的最大公因数是 25。25 ÷ 25 = 1，100 ÷ 25 = 4。所以是 1 : 4。"
+     },
+     "wrong": {
+      "5 : 20": {
+       "en": "Good start, but it can be simplified more: both still divide by 5.",
+       "zh": "开头对了，但还能再化简：两个数还能被 5 整除。"
+      },
+      "4 : 1": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "75 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 3 : 5. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 3 : 5。男生占全班的几分之几？",
+     "options": [
+      "3/5",
+      "5/8",
+      "1/3",
+      "3/8"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 3 + 5 = 8 parts in total, and 3 are boys: 3/8.",
+      "zh": "一共 3 + 5 = 8 份，男生占 3 份：3/8。"
+     },
+     "wrong": {
+      "3/5": {
+       "en": "3/5 compares boys to GIRLS. A fraction of the class needs the TOTAL (8) on the bottom.",
+       "zh": "3/5 是男生比女生。占全班的分数，分母要用总数（8）。"
+      },
+      "5/8": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/3": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Write 2 : 9 in the form 1 : n",
+     "qzh": "把 2 : 9 写成 1 : n 的形式",
+     "options": [
+      "1 : 7",
+      "1 : 0.222",
+      "1 : 4.5",
+      "2 : 1"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Divide both by 2: 2 ÷ 2 = 1, 9 ÷ 2 = 4.5.",
+      "zh": "两个数都除以 2：2 ÷ 2 = 1，9 ÷ 2 = 4.5。"
+     },
+     "wrong": {
+      "1 : 7": {
+       "en": "Divide both numbers by the first number. Do not subtract.",
+       "zh": "两个数都除以第一个数，不要相减。"
+      },
+      "1 : 0.222": {
+       "en": "You divided 2 by 9. Divide 9 by 2 instead.",
+       "zh": "你算的是 2 ÷ 9。应该是 9 ÷ 2。"
+      },
+      "2 : 1": {
+       "en": "That is the form n : 1. The question asks for 1 : n.",
+       "zh": "那是 n : 1 的形式。题目要 1 : n。"
       }
      }
     }
@@ -3161,151 +3094,6 @@
     "zh": "我现在能回答关于跨国公司的影响的问题。"
    },
    "questions": [
-    {
-     "q": "What is the multiplier effect?",
-     "qzh": "什么是乘数效应？",
-     "options": [
-      "new jobs lead to more spending, which creates even more jobs",
-      "a factory making twice as many trainers",
-      "a TNC moving to another country"
-     ],
-     "answer": 0,
-     "ozh": {
-      "new jobs lead to more spending, which creates even more jobs": "新工作带来更多消费，从而创造更多工作",
-      "a factory making twice as many trainers": "工厂生产两倍的运动鞋",
-      "a TNC moving to another country": "跨国公司搬到另一个国家"
-     },
-     "why": {
-      "en": "Workers spend their wages in local shops, so those shops need more staff: one change multiplies.",
-      "zh": "工人在本地商店花工资，商店就需要更多员工：一个变化被放大。"
-     },
-     "wrong": {
-      "a factory making twice as many trainers": {
-       "en": "That is just more production.",
-       "zh": "那只是生产更多。"
-      },
-      "a TNC moving to another country": {
-       "en": "That can cause job LOSSES.",
-       "zh": "那可能导致失业。"
-      }
-     }
-    },
-    {
-     "q": "Which is a POSITIVE impact of a TNC on a country?",
-     "qzh": "哪个是跨国公司对一个国家的积极影响？",
-     "options": [
-      "new jobs and training for local people",
-      "pollution of a river",
-      "very long working hours"
-     ],
-     "answer": 0,
-     "ozh": {
-      "new jobs and training for local people": "给当地人新工作和培训",
-      "pollution of a river": "河流污染",
-      "very long working hours": "工作时间很长"
-     },
-     "why": {
-      "en": "Jobs and training help local people earn money and learn skills.",
-      "zh": "就业和培训帮助当地人赚钱和学技能。"
-     },
-     "wrong": {
-      "pollution of a river": {
-       "en": "Pollution is a NEGATIVE impact.",
-       "zh": "污染是消极影响。"
-      },
-      "very long working hours": {
-       "en": "Long hours harm workers: a negative impact.",
-       "zh": "长时间工作伤害工人：消极影响。"
-      }
-     }
-    },
-    {
-     "q": "In 2025, which country made 27% of adidas products?",
-     "qzh": "2025 年，哪个国家生产了阿迪达斯 27% 的产品？",
-     "options": [
-      "Vietnam",
-      "Germany",
-      "Brazil"
-     ],
-     "answer": 0,
-     "ozh": {
-      "Vietnam": "越南",
-      "Germany": "德国",
-      "Brazil": "巴西"
-     },
-     "why": {
-      "en": "The adidas Annual Report 2025 says Vietnam made 27% of the products it sourced.",
-      "zh": "阿迪达斯 2025 年年报说越南生产了它采购产品的 27%。"
-     },
-     "wrong": {
-      "Germany": {
-       "en": "Germany is the headquarters country, not the main production country.",
-       "zh": "德国是总部所在国，不是主要生产国。"
-      },
-      "Brazil": {
-       "en": "Brazil is not named in the evidence.",
-       "zh": "证据里没有提到巴西。"
-      }
-     }
-    },
-    {
-     "q": "A TNC moves its factory to a cheaper country. What is the impact on the first town?",
-     "qzh": "一家跨国公司把工厂搬到更便宜的国家。对原来的镇有什么影响？",
-     "options": [
-      "workers lose their jobs",
-      "more jobs are created",
-      "the river gets cleaner because of new pipes"
-     ],
-     "answer": 0,
-     "ozh": {
-      "workers lose their jobs": "工人失业",
-      "more jobs are created": "创造更多工作",
-      "the river gets cleaner because of new pipes": "因为新管道河流变干净"
-     },
-     "why": {
-      "en": "When a factory leaves, the people working there lose their jobs, and local shops lose customers too.",
-      "zh": "工厂搬走后，在那里工作的人失业，当地商店也失去顾客。"
-     },
-     "wrong": {
-      "more jobs are created": {
-       "en": "Jobs are created in the NEW country, not the first town.",
-       "zh": "新工作在新国家，不是原来的镇。"
-      },
-      "the river gets cleaner because of new pipes": {
-       "en": "Moving away does not build new pipes.",
-       "zh": "搬走不会修新管道。"
-      }
-     }
-    },
-    {
-     "q": "Factory workers have long hours and low pay. Is this a positive or negative impact?",
-     "qzh": "工厂工人工时长、工资低。这是积极还是消极影响？",
-     "options": [
-      "negative",
-      "positive",
-      "neither, it is a landform"
-     ],
-     "answer": 0,
-     "ozh": {
-      "negative": "消极",
-      "positive": "积极",
-      "neither, it is a landform": "都不是，它是地貌"
-     },
-     "why": {
-      "en": "Long hours and low pay harm workers' health and family life.",
-      "zh": "工时长、工资低伤害工人的健康和家庭生活。"
-     },
-     "wrong": {
-      "positive": {
-       "en": "It harms the workers, so it is negative.",
-       "zh": "它伤害工人，所以是消极的。"
-      },
-      "neither, it is a landform": {
-       "en": "Landforms are river features, not working conditions.",
-       "zh": "地貌是河流特征，不是工作条件。"
-      }
-     }
-    },
     {
      "q": "A TNC builds a new road to its factory that villagers can also use. This is an example of...",
      "qzh": "跨国公司修了一条通往工厂的新路，村民也能用。这是……的例子",
@@ -3365,6 +3153,35 @@
      }
     },
     {
+     "q": "In 2025, which country made 27% of adidas products?",
+     "qzh": "2025 年，哪个国家生产了阿迪达斯 27% 的产品？",
+     "options": [
+      "Vietnam",
+      "Germany",
+      "Brazil"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Vietnam": "越南",
+      "Germany": "德国",
+      "Brazil": "巴西"
+     },
+     "why": {
+      "en": "The adidas Annual Report 2025 says Vietnam made 27% of the products it sourced.",
+      "zh": "阿迪达斯 2025 年年报说越南生产了它采购产品的 27%。"
+     },
+     "wrong": {
+      "Germany": {
+       "en": "Germany is the headquarters country, not the main production country.",
+       "zh": "德国是总部所在国，不是主要生产国。"
+      },
+      "Brazil": {
+       "en": "Brazil is not named in the evidence.",
+       "zh": "证据里没有提到巴西。"
+      }
+     }
+    },
+    {
      "q": "Which is a NEGATIVE impact of TNCs on the environment?",
      "qzh": "哪个是跨国公司对环境的消极影响？",
      "options": [
@@ -3394,60 +3211,176 @@
      }
     },
     {
-     "q": "Where would you find the smallest, roundest stones?",
-     "qzh": "在哪里能找到最小最圆的石头？",
+     "q": "Which is a POSITIVE impact of a TNC on a country?",
+     "qzh": "哪个是跨国公司对一个国家的积极影响？",
      "options": [
-      "lower course",
-      "upper course",
-      "at the source"
+      "new jobs and training for local people",
+      "pollution of a river",
+      "very long working hours"
      ],
      "answer": 0,
      "ozh": {
-      "lower course": "下游",
-      "upper course": "上游",
-      "at the source": "源头"
+      "new jobs and training for local people": "给当地人新工作和培训",
+      "pollution of a river": "河流污染",
+      "very long working hours": "工作时间很长"
      },
      "why": {
-      "en": "Stones knock into each other all the way down the river (attrition), so by the lower course they are small and round.",
-      "zh": "石头一路往下互相碰撞（磨蚀），所以到下游时变得又小又圆。"
+      "en": "Jobs and training help local people earn money and learn skills.",
+      "zh": "就业和培训帮助当地人赚钱和学技能。"
      },
      "wrong": {
-      "upper course": {
-       "en": "Upper course stones are big and sharp: they have not travelled far.",
-       "zh": "上游的石头大而尖：还没走多远。"
+      "pollution of a river": {
+       "en": "Pollution is a NEGATIVE impact.",
+       "zh": "污染是消极影响。"
       },
-      "at the source": {
-       "en": "At the source the rocks have hardly moved.",
-       "zh": "在源头，岩石几乎没动过。"
+      "very long working hours": {
+       "en": "Long hours harm workers: a negative impact.",
+       "zh": "长时间工作伤害工人：消极影响。"
       }
      }
     },
     {
-     "q": "Which word describes the shape of a valley in the upper course?",
-     "qzh": "上游山谷的形状是什么？",
+     "q": "Factory workers have long hours and low pay. Is this a positive or negative impact?",
+     "qzh": "工厂工人工时长、工资低。这是积极还是消极影响？",
      "options": [
-      "V-shaped",
-      "U-shaped",
-      "flat and wide"
+      "negative",
+      "positive",
+      "neither, it is a landform"
      ],
      "answer": 0,
      "ozh": {
-      "V-shaped": "V 形",
-      "U-shaped": "U 形",
-      "flat and wide": "平而宽"
+      "negative": "消极",
+      "positive": "积极",
+      "neither, it is a landform": "都不是，它是地貌"
      },
      "why": {
-      "en": "Vertical erosion cuts down and the sides slip in, making a V.",
-      "zh": "垂直侵蚀向下切，两边滑落，形成 V 形。"
+      "en": "Long hours and low pay harm workers' health and family life.",
+      "zh": "工时长、工资低伤害工人的健康和家庭生活。"
      },
      "wrong": {
-      "U-shaped": {
-       "en": "U-shaped valleys are carved by glaciers, not rivers.",
-       "zh": "U 形谷是冰川切出来的，不是河流。"
+      "positive": {
+       "en": "It harms the workers, so it is negative.",
+       "zh": "它伤害工人，所以是消极的。"
       },
-      "flat and wide": {
-       "en": "Flat, wide valleys are in the lower course.",
-       "zh": "平而宽的山谷在下游。"
+      "neither, it is a landform": {
+       "en": "Landforms are river features, not working conditions.",
+       "zh": "地貌是河流特征，不是工作条件。"
+      }
+     }
+    },
+    {
+     "q": "What is the multiplier effect?",
+     "qzh": "什么是乘数效应？",
+     "options": [
+      "new jobs lead to more spending, which creates even more jobs",
+      "a factory making twice as many trainers",
+      "a TNC moving to another country"
+     ],
+     "answer": 0,
+     "ozh": {
+      "new jobs lead to more spending, which creates even more jobs": "新工作带来更多消费，从而创造更多工作",
+      "a factory making twice as many trainers": "工厂生产两倍的运动鞋",
+      "a TNC moving to another country": "跨国公司搬到另一个国家"
+     },
+     "why": {
+      "en": "Workers spend their wages in local shops, so those shops need more staff: one change multiplies.",
+      "zh": "工人在本地商店花工资，商店就需要更多员工：一个变化被放大。"
+     },
+     "wrong": {
+      "a factory making twice as many trainers": {
+       "en": "That is just more production.",
+       "zh": "那只是生产更多。"
+      },
+      "a TNC moving to another country": {
+       "en": "That can cause job LOSSES.",
+       "zh": "那可能导致失业。"
+      }
+     }
+    },
+    {
+     "q": "A TNC moves its factory to a cheaper country. What is the impact on the first town?",
+     "qzh": "一家跨国公司把工厂搬到更便宜的国家。对原来的镇有什么影响？",
+     "options": [
+      "workers lose their jobs",
+      "more jobs are created",
+      "the river gets cleaner because of new pipes"
+     ],
+     "answer": 0,
+     "ozh": {
+      "workers lose their jobs": "工人失业",
+      "more jobs are created": "创造更多工作",
+      "the river gets cleaner because of new pipes": "因为新管道河流变干净"
+     },
+     "why": {
+      "en": "When a factory leaves, the people working there lose their jobs, and local shops lose customers too.",
+      "zh": "工厂搬走后，在那里工作的人失业，当地商店也失去顾客。"
+     },
+     "wrong": {
+      "more jobs are created": {
+       "en": "Jobs are created in the NEW country, not the first town.",
+       "zh": "新工作在新国家，不是原来的镇。"
+      },
+      "the river gets cleaner because of new pipes": {
+       "en": "Moving away does not build new pipes.",
+       "zh": "搬走不会修新管道。"
+      }
+     }
+    },
+    {
+     "q": "Why is the heaviest material dropped right next to the river in a flood?",
+     "qzh": "为什么洪水时最重的物质放在紧挨河边的地方？",
+     "options": [
+      "the water slows down as soon as it leaves the channel",
+      "the water speeds up on the floodplain",
+      "heavy material floats"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the water slows down as soon as it leaves the channel": "水一离开河道就变慢",
+      "the water speeds up on the floodplain": "水在河漫滩上变快",
+      "heavy material floats": "重的物质会浮起来"
+     },
+     "why": {
+      "en": "Leaving the deep channel, the water spreads out, becomes shallow and slows, so it drops the heaviest load first.",
+      "zh": "离开深河道后，水散开变浅变慢，所以先放下最重的负载。"
+     },
+     "wrong": {
+      "the water speeds up on the floodplain": {
+       "en": "It slows down, which is why it deposits.",
+       "zh": "水是变慢，所以才沉积。"
+      },
+      "heavy material floats": {
+       "en": "Heavy material sinks first.",
+       "zh": "重的物质先沉下去。"
+      }
+     }
+    },
+    {
+     "q": "Which makes flooding MORE likely?",
+     "qzh": "哪个让洪水更容易发生？",
+     "options": [
+      "impermeable rock and concrete",
+      "lots of trees",
+      "a gentle slope"
+     ],
+     "answer": 0,
+     "ozh": {
+      "impermeable rock and concrete": "不透水的岩石和水泥",
+      "lots of trees": "很多树",
+      "a gentle slope": "平缓的坡"
+     },
+     "why": {
+      "en": "Water cannot soak into impermeable rock or concrete, so it runs straight into the river.",
+      "zh": "水渗不进不透水的岩石或水泥，所以直接流进河里。"
+     },
+     "wrong": {
+      "lots of trees": {
+       "en": "Trees take in water and slow it down, so they REDUCE flooding.",
+       "zh": "树木吸水并减慢水流，所以减少洪水。"
+      },
+      "a gentle slope": {
+       "en": "Water runs off steep slopes faster, not gentle ones.",
+       "zh": "水从陡坡流得更快，不是缓坡。"
       }
      }
     }

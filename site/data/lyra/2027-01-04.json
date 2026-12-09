@@ -1782,136 +1782,26 @@
    },
    "questions": [
     {
-     "q": "What is A = l × w?",
-     "qzh": "A = l × w 是什么？",
+     "q": "Sweets are shared in the ratio 1 : 4. The first person gets 100. How many does the second person get?",
+     "qzh": "糖果按 1 : 4 分。第一个人得到 100 颗。第二个人得到多少颗？",
      "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
-     ],
-     "answer": 2,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
-     "why": {
-      "en": "A formula links different quantities, like A = l × w for area.",
-      "zh": "公式连接不同的量，比如面积 A = l × w。"
-     },
-     "wrong": {
-      "expression": {
-       "en": "An expression has no = sign, like 3x + 2.",
-       "zh": "代数式没有等号，比如 3x + 2。"
-      },
-      "equation": {
-       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
-      },
-      "identity": {
-       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
-      }
-     }
-    },
-    {
-     "q": "What is v = u + at?",
-     "qzh": "v = u + at 是什么？",
-     "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
-     ],
-     "answer": 2,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
-     "why": {
-      "en": "A formula links different quantities, like A = l × w for area.",
-      "zh": "公式连接不同的量，比如面积 A = l × w。"
-     },
-     "wrong": {
-      "expression": {
-       "en": "An expression has no = sign, like 3x + 2.",
-       "zh": "代数式没有等号，比如 3x + 2。"
-      },
-      "equation": {
-       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
-      },
-      "identity": {
-       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
-      }
-     }
-    },
-    {
-     "q": "What is 5n + 2n?",
-     "qzh": "5n + 2n 是什么？",
-     "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
+      "400",
+      "104",
+      "500"
      ],
      "answer": 0,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
      "why": {
-      "en": "An expression has no = sign, like 3x + 2.",
-      "zh": "代数式没有等号，比如 3x + 2。"
+      "en": "One part: 100 ÷ 1 = 100. Second person: 4 × 100 = 400.",
+      "zh": "一份：100 ÷ 1 = 100。第二个人：4 × 100 = 400。"
      },
      "wrong": {
-      "equation": {
-       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      "104": {
+       "en": "You added 4. Find one part first: 100 ÷ 1 = 100.",
+       "zh": "你加了 4。先求一份：100 ÷ 1 = 100。"
       },
-      "formula": {
-       "en": "A formula links different quantities, like A = l × w for area.",
-       "zh": "公式连接不同的量，比如面积 A = l × w。"
-      },
-      "identity": {
-       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
-      }
-     }
-    },
-    {
-     "q": "Boys to girls is 7 : 2. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 7 : 2。男生占全班的几分之几？",
-     "options": [
-      "7/2",
-      "2/9",
-      "1/7",
-      "7/9"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "There are 7 + 2 = 9 parts in total, and 7 are boys: 7/9.",
-      "zh": "一共 7 + 2 = 9 份，男生占 7 份：7/9。"
-     },
-     "wrong": {
-      "7/2": {
-       "en": "7/2 compares boys to GIRLS. A fraction of the class needs the TOTAL (9) on the bottom.",
-       "zh": "7/2 是男生比女生。占全班的分数，分母要用总数（9）。"
-      },
-      "2/9": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
-      },
-      "1/7": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
+      "500": {
+       "en": "That is the TOTAL. The question asks for the second person only.",
+       "zh": "那是总数。题目只问第二个人。"
       }
      }
     },
@@ -1951,6 +1841,128 @@
      }
     },
     {
+     "q": "Boys to girls is 3 : 5. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 3 : 5。男生占全班的几分之几？",
+     "options": [
+      "3/5",
+      "5/8",
+      "1/3",
+      "3/8"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 3 + 5 = 8 parts in total, and 3 are boys: 3/8.",
+      "zh": "一共 3 + 5 = 8 份，男生占 3 份：3/8。"
+     },
+     "wrong": {
+      "3/5": {
+       "en": "3/5 compares boys to GIRLS. A fraction of the class needs the TOTAL (8) on the bottom.",
+       "zh": "3/5 是男生比女生。占全班的分数，分母要用总数（8）。"
+      },
+      "5/8": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/3": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 25 : 100",
+     "qzh": "化简 25 : 100",
+     "options": [
+      "1 : 4",
+      "5 : 20",
+      "4 : 1",
+      "75 : 1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The highest common factor of 25 and 100 is 25. 25 ÷ 25 = 1, 100 ÷ 25 = 4. So 1 : 4.",
+      "zh": "25 和 100 的最大公因数是 25。25 ÷ 25 = 1，100 ÷ 25 = 4。所以是 1 : 4。"
+     },
+     "wrong": {
+      "5 : 20": {
+       "en": "Good start, but it can be simplified more: both still divide by 5.",
+       "zh": "开头对了，但还能再化简：两个数还能被 5 整除。"
+      },
+      "4 : 1": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "75 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "What is A = l × w?",
+     "qzh": "A = l × w 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 2,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "A formula links different quantities, like A = l × w for area.",
+      "zh": "公式连接不同的量，比如面积 A = l × w。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 7 : 2. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 7 : 2。男生占全班的几分之几？",
+     "options": [
+      "7/2",
+      "2/9",
+      "1/7",
+      "7/9"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 7 + 2 = 9 parts in total, and 7 are boys: 7/9.",
+      "zh": "一共 7 + 2 = 9 份，男生占 7 份：7/9。"
+     },
+     "wrong": {
+      "7/2": {
+       "en": "7/2 compares boys to GIRLS. A fraction of the class needs the TOTAL (9) on the bottom.",
+       "zh": "7/2 是男生比女生。占全班的分数，分母要用总数（9）。"
+      },
+      "2/9": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/7": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
      "q": "What is 3(x + 2) ≡ 3x + 6?",
      "qzh": "3(x + 2) ≡ 3x + 6 是什么？",
      "options": [
@@ -1986,79 +1998,37 @@
      }
     },
     {
-     "q": "Sweets are shared in the ratio 1 : 4. The first person gets 100. How many does the second person get?",
-     "qzh": "糖果按 1 : 4 分。第一个人得到 100 颗。第二个人得到多少颗？",
+     "q": "What is 5n + 2n?",
+     "qzh": "5n + 2n 是什么？",
      "options": [
-      "400",
-      "104",
-      "500"
+      "expression",
+      "equation",
+      "formula",
+      "identity"
      ],
      "answer": 0,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
      "why": {
-      "en": "One part: 100 ÷ 1 = 100. Second person: 4 × 100 = 400.",
-      "zh": "一份：100 ÷ 1 = 100。第二个人：4 × 100 = 400。"
+      "en": "An expression has no = sign, like 3x + 2.",
+      "zh": "代数式没有等号，比如 3x + 2。"
      },
      "wrong": {
-      "104": {
-       "en": "You added 4. Find one part first: 100 ÷ 1 = 100.",
-       "zh": "你加了 4。先求一份：100 ÷ 1 = 100。"
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
       },
-      "500": {
-       "en": "That is the TOTAL. The question asks for the second person only.",
-       "zh": "那是总数。题目只问第二个人。"
-      }
-     }
-    },
-    {
-     "q": "Share £500 between squash and water in the ratio 1 : 4. How much does squash get?",
-     "qzh": "把 £500 按 1 : 4 分给 squash 和 water。squash 得多少？",
-     "options": [
-      "£100",
-      "£400",
-      "£500"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Total parts: 1 + 4 = 5. One part: £500 ÷ 5 = £100. squash: 1 × £100 = £100.",
-      "zh": "总份数：1 + 4 = 5。一份：£500 ÷ 5 = £100。squash：1 × £100 = £100。"
-     },
-     "wrong": {
-      "£400": {
-       "en": "That is water's share. The question asks for squash.",
-       "zh": "那是 water 的份额。题目问的是 squash。"
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
       },
-      "£500": {
-       "en": "Divide by the TOTAL number of parts, 5, not by 1.",
-       "zh": "要除以总份数 5，不是 1。"
-      }
-     }
-    },
-    {
-     "q": "Boys to girls is 3 : 5. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 3 : 5。男生占全班的几分之几？",
-     "options": [
-      "3/5",
-      "5/8",
-      "1/3",
-      "3/8"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "There are 3 + 5 = 8 parts in total, and 3 are boys: 3/8.",
-      "zh": "一共 3 + 5 = 8 份，男生占 3 份：3/8。"
-     },
-     "wrong": {
-      "3/5": {
-       "en": "3/5 compares boys to GIRLS. A fraction of the class needs the TOTAL (8) on the bottom.",
-       "zh": "3/5 是男生比女生。占全班的分数，分母要用总数（8）。"
-      },
-      "5/8": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
-      },
-      "1/3": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
       }
      }
     },
@@ -2096,6 +2066,30 @@
        "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
       }
      }
+    },
+    {
+     "q": "Share £500 between squash and water in the ratio 1 : 4. How much does squash get?",
+     "qzh": "把 £500 按 1 : 4 分给 squash 和 water。squash 得多少？",
+     "options": [
+      "£100",
+      "£400",
+      "£500"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Total parts: 1 + 4 = 5. One part: £500 ÷ 5 = £100. squash: 1 × £100 = £100.",
+      "zh": "总份数：1 + 4 = 5。一份：£500 ÷ 5 = £100。squash：1 × £100 = £100。"
+     },
+     "wrong": {
+      "£400": {
+       "en": "That is water's share. The question asks for squash.",
+       "zh": "那是 water 的份额。题目问的是 squash。"
+      },
+      "£500": {
+       "en": "Divide by the TOTAL number of parts, 5, not by 1.",
+       "zh": "要除以总份数 5，不是 1。"
+      }
+     }
     }
    ]
   },
@@ -2124,38 +2118,38 @@
    },
    "questions": [
     {
-     "q": "Which is a chemical change?",
+     "q": "Which is a PHYSICAL change?",
      "options": [
-      "burning paper",
+      "paper burning",
       "ice melting",
-      "sugar dissolving",
-      "water boiling"
+      "iron rusting",
+      "an egg cooking"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
-      "en": "A chemical change makes a NEW substance and cannot easily be reversed. Burning paper makes ash, smoke and gases, and you cannot turn them back into paper.",
-      "zh": "化学变化产生新物质，不容易逆转。烧纸会产生灰、烟和气体，没法变回纸。"
+      "en": "A physical change makes NO new substance and can be reversed. Melted ice is still water and can be frozen again.",
+      "zh": "物理变化不产生新物质，可以逆转。融化的冰还是水，可以再冻起来。"
      },
      "wrong": {
-      "ice melting": {
-       "en": "Melting is a change of STATE. It is still water and can freeze again: physical.",
-       "zh": "熔化是状态变化，还是水，可以再冻起来：物理变化。"
+      "paper burning": {
+       "en": "Burning makes new substances (ash, smoke, gases): chemical.",
+       "zh": "燃烧产生新物质（灰、烟、气体）：化学变化。"
       },
-      "sugar dissolving": {
-       "en": "The sugar is still there (the water tastes sweet) and you can get it back by evaporating: physical.",
-       "zh": "糖还在（水是甜的），蒸发后可以拿回来：物理变化。"
+      "iron rusting": {
+       "en": "Rust (iron oxide) is a new substance made when iron joins with oxygen: chemical.",
+       "zh": "铁锈（氧化铁）是铁和氧结合产生的新物质：化学变化。"
       },
-      "water boiling": {
-       "en": "Boiling is a change of STATE: steam is still water and can condense back.",
-       "zh": "沸腾是状态变化：水蒸气还是水，可以凝结回来。"
+      "an egg cooking": {
+       "en": "Cooking changes the egg's proteins for good and cannot be undone: chemical.",
+       "zh": "煮熟会永久改变蛋白质，不能逆转：化学变化。"
       }
      },
-     "qzh": "哪个是化学变化？",
+     "qzh": "哪个是物理变化？",
      "ozh": {
-      "burning paper": "烧纸",
+      "paper burning": "纸燃烧",
       "ice melting": "冰融化",
-      "sugar dissolving": "糖溶解",
-      "water boiling": "水沸腾"
+      "iron rusting": "铁生锈",
+      "an egg cooking": "煮鸡蛋"
      },
      "example": {
       "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
@@ -2164,107 +2158,61 @@
      "img": "lyra/a6-chemical.svg"
     },
     {
-     "q": "Gas turning into liquid is called...",
+     "q": "Bubbles of a new gas appear. This is a sign of a...",
      "options": [
-      "boiling",
-      "condensing"
+      "physical change",
+      "chemical change"
      ],
      "answer": 1,
      "why": {
-      "en": "Cooling a gas turns it back to liquid: condensing.",
-      "zh": "气体冷却变回液体：凝结。"
+      "en": "A new gas appearing means a NEW substance was made, which is a chemical change.",
+      "zh": "出现新气体表示生成了新物质，这是化学变化。"
      },
      "wrong": {
-      "boiling": {
-       "en": "Boiling is the opposite: liquid → gas.",
-       "zh": "沸腾正相反：液体 → 气体。"
+      "physical change": {
+       "en": "A physical change makes no new substance. The bubbles here are a new gas that was not there before.",
+       "zh": "物理变化不产生新物质。这里的气泡是原来没有的新气体。"
       }
      },
-     "qzh": "气体变成液体叫……",
+     "qzh": "出现了新气体的气泡。这是……的标志。",
      "ozh": {
-      "boiling": "沸腾",
-      "condensing": "凝结"
+      "physical change": "物理变化",
+      "chemical change": "化学变化"
      }
     },
     {
-     "q": "Aluminium melts at 660 °C, boils at 2520 °C. At 1500 °C it is...",
+     "q": "Which temperature is the coldest?",
      "options": [
-      "solid",
-      "liquid",
-      "gas",
-      "a compound"
+      "-40 °C",
+      "-5 °C",
+      "0 °C",
+      "12 °C"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
-      "en": "1500 is above 660 (melted) but below 2520 (not boiling). Between = liquid.",
-      "zh": "1500 高于 660（已熔化），低于 2520（没沸腾）。在中间 = 液体。"
+      "en": "On a number line, the further LEFT a number is, the smaller (colder) it is. −40 is furthest left: −40 < −5 < 0 < 12.",
+      "zh": "数轴上越往左越小（越冷）。−40 在最左边：−40 < −5 < 0 < 12。"
      },
      "wrong": {
-      "solid": {
-       "en": "Below 660 °C it would be solid. 1500 °C is ABOVE the melting point, so it has melted.",
-       "zh": "低于 660 °C 才是固体。1500 °C 高于熔点，已经熔化了。"
+      "-5 °C": {
+       "en": "−5 °C is below freezing, but −40 is 35 degrees colder.",
+       "zh": "−5 °C 低于冰点，但 −40 °C 还要冷 35 度。"
       },
-      "gas": {
-       "en": "It only becomes a gas above 2520 °C. 1500 °C is below the boiling point.",
-       "zh": "要高于 2520 °C 才变成气体。1500 °C 低于沸点。"
+      "0 °C": {
+       "en": "0 °C is warmer than any negative temperature.",
+       "zh": "0 °C 比任何负温度都暖。"
       },
-      "a compound": {
-       "en": "Aluminium is an element, and heating does not change that. The question is about its STATE.",
-       "zh": "铝是单质，加热不会改变这一点。题目问的是状态。"
+      "12 °C": {
+       "en": "12 °C is above zero, the warmest here.",
+       "zh": "12 °C 在零度以上，是这里最暖的。"
       }
      },
-     "qzh": "铝在 660 °C 熔化，在 2520 °C 沸腾。在 1500 °C 时它是……",
-     "ozh": {
-      "solid": "固体",
-      "liquid": "液体",
-      "gas": "气体",
-      "a compound": "化合物"
-     },
+     "qzh": "哪个温度最冷？",
      "example": {
       "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
       "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
      },
      "img": "lyra/a7-rule.svg"
-    },
-    {
-     "q": "Gas turning into a liquid is called...",
-     "options": [
-      "condensing",
-      "freezing",
-      "melting",
-      "boiling"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Gas → liquid = condensing.",
-      "zh": "气体 → 液体 = 冷凝。"
-     },
-     "wrong": {
-      "freezing": {
-       "en": "Freezing is liquid → solid.",
-       "zh": "凝固是液体 → 固体。"
-      },
-      "melting": {
-       "en": "Melting is solid → liquid.",
-       "zh": "熔化是固体 → 液体。"
-      },
-      "boiling": {
-       "en": "Boiling is liquid → gas, the opposite.",
-       "zh": "沸腾是液体 → 气体，正相反。"
-      }
-     },
-     "qzh": "气体变成液体叫……",
-     "ozh": {
-      "condensing": "凝结",
-      "freezing": "凝固",
-      "melting": "熔化",
-      "boiling": "沸腾"
-     },
-     "example": {
-      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
-      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
-     },
-     "img": "lyra/a1-particles.svg"
     },
     {
      "q": "Bubbles of a new gas appear when two liquids are mixed. This is a sign of a...",
@@ -2307,33 +2255,80 @@
      "img": "lyra/a6-chemical.svg"
     },
     {
-     "q": "Which temperature is the coldest?",
+     "q": "Gas turning into a liquid is called...",
      "options": [
-      "-40 °C",
-      "-5 °C",
-      "0 °C",
-      "12 °C"
+      "condensing",
+      "freezing",
+      "melting",
+      "boiling"
      ],
      "answer": 0,
      "why": {
-      "en": "On a number line, the further LEFT a number is, the smaller (colder) it is. −40 is furthest left: −40 < −5 < 0 < 12.",
-      "zh": "数轴上越往左越小（越冷）。−40 在最左边：−40 < −5 < 0 < 12。"
+      "en": "Gas → liquid = condensing.",
+      "zh": "气体 → 液体 = 冷凝。"
      },
      "wrong": {
-      "-5 °C": {
-       "en": "−5 °C is below freezing, but −40 is 35 degrees colder.",
-       "zh": "−5 °C 低于冰点，但 −40 °C 还要冷 35 度。"
+      "freezing": {
+       "en": "Freezing is liquid → solid.",
+       "zh": "凝固是液体 → 固体。"
       },
-      "0 °C": {
-       "en": "0 °C is warmer than any negative temperature.",
-       "zh": "0 °C 比任何负温度都暖。"
+      "melting": {
+       "en": "Melting is solid → liquid.",
+       "zh": "熔化是固体 → 液体。"
       },
-      "12 °C": {
-       "en": "12 °C is above zero, the warmest here.",
-       "zh": "12 °C 在零度以上，是这里最暖的。"
+      "boiling": {
+       "en": "Boiling is liquid → gas, the opposite.",
+       "zh": "沸腾是液体 → 气体，正相反。"
       }
      },
-     "qzh": "哪个温度最冷？",
+     "qzh": "气体变成液体叫……",
+     "ozh": {
+      "condensing": "凝结",
+      "freezing": "凝固",
+      "melting": "熔化",
+      "boiling": "沸腾"
+     },
+     "example": {
+      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
+      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
+     },
+     "img": "lyra/a1-particles.svg"
+    },
+    {
+     "q": "Which TWO elements are liquids at 1000 °C?",
+     "options": [
+      "aluminium and magnesium",
+      "aluminium and aluminium",
+      "iron and mercury",
+      "mercury and magnesium"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Liquid = hotter than the melting point but colder than the boiling point. Aluminium: 660 to 2520. Magnesium: 650 to 1100. 1000 is inside both.",
+      "zh": "液体 = 比熔点高、比沸点低。铝：660 到 2520。镁：650 到 1100。1000 在两个范围里面。"
+     },
+     "context": "Melting point / boiling point (°C): aluminium 660 / 2520, iron 1540 / 2760, magnesium 650 / 1100, mercury -39 / 357",
+     "wrong": {
+      "aluminium and aluminium": {
+       "en": "This names the same element twice. The question asks for TWO different elements.",
+       "zh": "这把同一种元素说了两次。题目要两种不同的元素。"
+      },
+      "iron and mercury": {
+       "en": "Iron melts at about 1538 °C, so at 1000 °C it is still SOLID. Mercury boils at 357 °C, so at 1000 °C it is a GAS.",
+       "zh": "铁约 1538 °C 才熔化，1000 °C 时还是固体。汞 357 °C 就沸腾，1000 °C 时是气体。"
+      },
+      "mercury and magnesium": {
+       "en": "Magnesium is liquid at 1000 °C, but mercury boils at 357 °C, so it is a GAS by 1000 °C.",
+       "zh": "镁在 1000 °C 是液体，但汞 357 °C 就沸腾，到 1000 °C 是气体。"
+      }
+     },
+     "qzh": "在 1000 °C 时，哪两种元素是液体？",
+     "ozh": {
+      "aluminium and magnesium": "铝和镁",
+      "aluminium and aluminium": "铝和铝",
+      "iron and mercury": "铁和汞",
+      "mercury and magnesium": "汞和镁"
+     },
      "example": {
       "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
       "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
@@ -2370,50 +2365,44 @@
      "qzh": "从小到大排列：12、-39、0、-100、-5"
     },
     {
-     "q": "Bubbles of a new gas appear. This is a sign of a...",
+     "q": "Aluminium melts at 660 °C, boils at 2520 °C. At 1500 °C it is...",
      "options": [
-      "physical change",
-      "chemical change"
+      "solid",
+      "liquid",
+      "gas",
+      "a compound"
      ],
      "answer": 1,
      "why": {
-      "en": "A new gas appearing means a NEW substance was made, which is a chemical change.",
-      "zh": "出现新气体表示生成了新物质，这是化学变化。"
+      "en": "1500 is above 660 (melted) but below 2520 (not boiling). Between = liquid.",
+      "zh": "1500 高于 660（已熔化），低于 2520（没沸腾）。在中间 = 液体。"
      },
      "wrong": {
-      "physical change": {
-       "en": "A physical change makes no new substance. The bubbles here are a new gas that was not there before.",
-       "zh": "物理变化不产生新物质。这里的气泡是原来没有的新气体。"
+      "solid": {
+       "en": "Below 660 °C it would be solid. 1500 °C is ABOVE the melting point, so it has melted.",
+       "zh": "低于 660 °C 才是固体。1500 °C 高于熔点，已经熔化了。"
+      },
+      "gas": {
+       "en": "It only becomes a gas above 2520 °C. 1500 °C is below the boiling point.",
+       "zh": "要高于 2520 °C 才变成气体。1500 °C 低于沸点。"
+      },
+      "a compound": {
+       "en": "Aluminium is an element, and heating does not change that. The question is about its STATE.",
+       "zh": "铝是单质，加热不会改变这一点。题目问的是状态。"
       }
      },
-     "qzh": "出现了新气体的气泡。这是……的标志。",
+     "qzh": "铝在 660 °C 熔化，在 2520 °C 沸腾。在 1500 °C 时它是……",
      "ozh": {
-      "physical change": "物理变化",
-      "chemical change": "化学变化"
-     }
-    },
-    {
-     "q": "Melting ice is a...",
-     "options": [
-      "physical change",
-      "chemical change"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Melted ice is still water (H₂O); no new substance is made and it can freeze again. That is a physical change.",
-      "zh": "融化的冰还是水（H₂O），没有新物质，还可以再冻起来。这是物理变化。"
+      "solid": "固体",
+      "liquid": "液体",
+      "gas": "气体",
+      "a compound": "化合物"
      },
-     "wrong": {
-      "chemical change": {
-       "en": "A chemical change makes a NEW substance. Melting only changes the state of the water.",
-       "zh": "化学变化会产生新物质。熔化只是改变了水的状态。"
-      }
+     "example": {
+      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
+      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
      },
-     "qzh": "冰融化是……",
-     "ozh": {
-      "physical change": "物理变化",
-      "chemical change": "化学变化"
-     }
+     "img": "lyra/a7-rule.svg"
     },
     {
      "q": "In a liquid, the particles are...",
@@ -2454,6 +2443,29 @@
       "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
      },
      "img": "lyra/a1-particles.svg"
+    },
+    {
+     "q": "Gas turning into liquid is called...",
+     "options": [
+      "boiling",
+      "condensing"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Cooling a gas turns it back to liquid: condensing.",
+      "zh": "气体冷却变回液体：凝结。"
+     },
+     "wrong": {
+      "boiling": {
+       "en": "Boiling is the opposite: liquid → gas.",
+       "zh": "沸腾正相反：液体 → 气体。"
+      }
+     },
+     "qzh": "气体变成液体叫……",
+     "ozh": {
+      "boiling": "沸腾",
+      "condensing": "凝结"
+     }
     }
    ]
   },
@@ -2482,142 +2494,31 @@
    },
    "questions": [
     {
-     "q": "Work out the value of 5x + 1 when x = −3",
-     "qzh": "当 x = −3 时，求 5x + 1 的值",
+     "q": "Simplify 3x + 4y − x + 2y",
+     "qzh": "化简 3x + 4y − x + 2y",
      "options": [
-      "16",
-      "−14",
-      "14",
-      "3"
+      "8xy",
+      "2x + 8y",
+      "4x + 6y",
+      "2x + 6y"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
-      "en": "5 × (−3) = −15, then −15 + 1 = −14.",
-      "zh": "5 × (−3) = −15，然后 −15 + 1 = −14。"
+      "en": "Collect like terms: x terms 3 + −1 = 2, y terms 4 + 2 = 6. Answer: 2x + 6y.",
+      "zh": "合并同类项：x 项 3 + −1 = 2，y 项 4 + 2 = 6。答案：2x + 6y。"
      },
      "wrong": {
-      "16": {
-       "en": "Keep the negative sign of x when you multiply.",
-       "zh": "乘的时候要保留 x 的负号。"
+      "8xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
       },
-      "14": {
-       "en": "5x means 5 × x, not the digits side by side.",
-       "zh": "5x 表示 5 × x，不是把数字并排写。"
+      "2x + 8y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
       },
-      "3": {
-       "en": "5x means 5 × x, not 5 + x.",
-       "zh": "5x 表示 5 × x，不是 5 + x。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of −2x + 7 when x = 3",
-     "qzh": "当 x = 3 时，求 −2x + 7 的值",
-     "options": [
-      "−16",
-      "1",
-      "8"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "−2 × (3) = −6, then −6 + 7 = 1.",
-      "zh": "−2 × (3) = −6，然后 −6 + 7 = 1。"
-     },
-     "wrong": {
-      "−16": {
-       "en": "−2x means −2 × x, not the digits side by side.",
-       "zh": "−2x 表示 −2 × x，不是把数字并排写。"
-      },
-      "8": {
-       "en": "−2x means −2 × x, not −2 + x.",
-       "zh": "−2x 表示 −2 × x，不是 −2 + x。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of x² + 3 when x = 5",
-     "qzh": "当 x = 5 时，求 x² + 3 的值",
-     "options": [
-      "28",
-      "−22",
-      "13",
-      "22"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "(5)² = 25, then 25 + 3 = 28.",
-      "zh": "(5)² = 25，然后 25 + 3 = 28。"
-     },
-     "wrong": {
-      "−22": {
-       "en": "(5)² = (5) × (5) = 25. A negative times a negative is positive.",
-       "zh": "(5)² = (5) × (5) = 25。负负得正。"
-      },
-      "13": {
-       "en": "x² means x × x, not 2 × x.",
-       "zh": "x² 表示 x × x，不是 2 × x。"
-      },
-      "22": {
-       "en": "Add 3, do not subtract it.",
-       "zh": "要加 3，不是减。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of x² + 2 when x = −3",
-     "qzh": "当 x = −3 时，求 x² + 2 的值",
-     "options": [
-      "−7",
-      "11",
-      "−4",
-      "7"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "(−3)² = 9, then 9 + 2 = 11.",
-      "zh": "(−3)² = 9，然后 9 + 2 = 11。"
-     },
-     "wrong": {
-      "−7": {
-       "en": "(−3)² = (−3) × (−3) = 9. A negative times a negative is positive.",
-       "zh": "(−3)² = (−3) × (−3) = 9。负负得正。"
-      },
-      "−4": {
-       "en": "x² means x × x, not 2 × x.",
-       "zh": "x² 表示 x × x，不是 2 × x。"
-      },
-      "7": {
-       "en": "Add 2, do not subtract it.",
-       "zh": "要加 2，不是减。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of x² + 1 when x = −4",
-     "qzh": "当 x = −4 时，求 x² + 1 的值",
-     "options": [
-      "−15",
-      "17",
-      "−7",
-      "15"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "(−4)² = 16, then 16 + 1 = 17.",
-      "zh": "(−4)² = 16，然后 16 + 1 = 17。"
-     },
-     "wrong": {
-      "−15": {
-       "en": "(−4)² = (−4) × (−4) = 16. A negative times a negative is positive.",
-       "zh": "(−4)² = (−4) × (−4) = 16。负负得正。"
-      },
-      "−7": {
-       "en": "x² means x × x, not 2 × x.",
-       "zh": "x² 表示 x × x，不是 2 × x。"
-      },
-      "15": {
-       "en": "Add 1, do not subtract it.",
-       "zh": "要加 1，不是减。"
+      "4x + 6y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
       }
      }
     },
@@ -2651,6 +2552,64 @@
      }
     },
     {
+     "q": "Simplify 4x + 2y − 6x + y",
+     "qzh": "化简 4x + 2y − 6x + y",
+     "options": [
+      "xy",
+      "−2x + 3y",
+      "−2x + 5y",
+      "10x + 3y"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Collect like terms: x terms 4 + −6 = −2, y terms 2 + 1 = 3. Answer: −2x + 3y.",
+      "zh": "合并同类项：x 项 4 + −6 = −2，y 项 2 + 1 = 3。答案：−2x + 3y。"
+     },
+     "wrong": {
+      "xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "−2x + 5y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "10x + 3y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of x² + 1 when x = −4",
+     "qzh": "当 x = −4 时，求 x² + 1 的值",
+     "options": [
+      "−15",
+      "17",
+      "−7",
+      "15"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(−4)² = 16, then 16 + 1 = 17.",
+      "zh": "(−4)² = 16，然后 16 + 1 = 17。"
+     },
+     "wrong": {
+      "−15": {
+       "en": "(−4)² = (−4) × (−4) = 16. A negative times a negative is positive.",
+       "zh": "(−4)² = (−4) × (−4) = 16。负负得正。"
+      },
+      "−7": {
+       "en": "x² means x × x, not 2 × x.",
+       "zh": "x² 表示 x × x，不是 2 × x。"
+      },
+      "15": {
+       "en": "Add 1, do not subtract it.",
+       "zh": "要加 1，不是减。"
+      }
+     }
+    },
+    {
      "q": "Simplify 7x − y − 3x − 4y",
      "qzh": "化简 7x − y − 3x − 4y",
      "options": [
@@ -2680,87 +2639,135 @@
      }
     },
     {
-     "q": "Simplify 3x + 4y − x + 2y",
-     "qzh": "化简 3x + 4y − x + 2y",
+     "q": "Work out the value of x² + 2 when x = −3",
+     "qzh": "当 x = −3 时，求 x² + 2 的值",
      "options": [
-      "8xy",
-      "2x + 8y",
-      "4x + 6y",
-      "2x + 6y"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Collect like terms: x terms 3 + −1 = 2, y terms 4 + 2 = 6. Answer: 2x + 6y.",
-      "zh": "合并同类项：x 项 3 + −1 = 2，y 项 4 + 2 = 6。答案：2x + 6y。"
-     },
-     "wrong": {
-      "8xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
-      },
-      "2x + 8y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "4x + 6y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
-      }
-     }
-    },
-    {
-     "q": "Simplify −2x + 5y + 6x − 3y",
-     "qzh": "化简 −2x + 5y + 6x − 3y",
-     "options": [
-      "4x + 2y",
-      "6xy",
-      "4x + 8y",
-      "−8x + 2y"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Collect like terms: x terms −2 + 6 = 4, y terms 5 + −3 = 2. Answer: 4x + 2y.",
-      "zh": "合并同类项：x 项 −2 + 6 = 4，y 项 5 + −3 = 2。答案：4x + 2y。"
-     },
-     "wrong": {
-      "6xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
-      },
-      "4x + 8y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "−8x + 2y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 4x + 2y − 6x + y",
-     "qzh": "化简 4x + 2y − 6x + y",
-     "options": [
-      "xy",
-      "−2x + 3y",
-      "−2x + 5y",
-      "10x + 3y"
+      "−7",
+      "11",
+      "−4",
+      "7"
      ],
      "answer": 1,
      "why": {
-      "en": "Collect like terms: x terms 4 + −6 = −2, y terms 2 + 1 = 3. Answer: −2x + 3y.",
-      "zh": "合并同类项：x 项 4 + −6 = −2，y 项 2 + 1 = 3。答案：−2x + 3y。"
+      "en": "(−3)² = 9, then 9 + 2 = 11.",
+      "zh": "(−3)² = 9，然后 9 + 2 = 11。"
      },
      "wrong": {
-      "xy": {
+      "−7": {
+       "en": "(−3)² = (−3) × (−3) = 9. A negative times a negative is positive.",
+       "zh": "(−3)² = (−3) × (−3) = 9。负负得正。"
+      },
+      "−4": {
+       "en": "x² means x × x, not 2 × x.",
+       "zh": "x² 表示 x × x，不是 2 × x。"
+      },
+      "7": {
+       "en": "Add 2, do not subtract it.",
+       "zh": "要加 2，不是减。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of 4x + 3 when x = −2",
+     "qzh": "当 x = −2 时，求 4x + 3 的值",
+     "options": [
+      "−5",
+      "11",
+      "5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "4 × (−2) = −8, then −8 + 3 = −5.",
+      "zh": "4 × (−2) = −8，然后 −8 + 3 = −5。"
+     },
+     "wrong": {
+      "11": {
+       "en": "Keep the negative sign of x when you multiply.",
+       "zh": "乘的时候要保留 x 的负号。"
+      },
+      "5": {
+       "en": "4x means 4 × x, not 4 + x.",
+       "zh": "4x 表示 4 × x，不是 4 + x。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of −2x + 7 when x = 3",
+     "qzh": "当 x = 3 时，求 −2x + 7 的值",
+     "options": [
+      "−16",
+      "1",
+      "8"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "−2 × (3) = −6, then −6 + 7 = 1.",
+      "zh": "−2 × (3) = −6，然后 −6 + 7 = 1。"
+     },
+     "wrong": {
+      "−16": {
+       "en": "−2x means −2 × x, not the digits side by side.",
+       "zh": "−2x 表示 −2 × x，不是把数字并排写。"
+      },
+      "8": {
+       "en": "−2x means −2 × x, not −2 + x.",
+       "zh": "−2x 表示 −2 × x，不是 −2 + x。"
+      }
+     }
+    },
+    {
+     "q": "Work out the value of 5x + 1 when x = −3",
+     "qzh": "当 x = −3 时，求 5x + 1 的值",
+     "options": [
+      "16",
+      "−14",
+      "14",
+      "3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "5 × (−3) = −15, then −15 + 1 = −14.",
+      "zh": "5 × (−3) = −15，然后 −15 + 1 = −14。"
+     },
+     "wrong": {
+      "16": {
+       "en": "Keep the negative sign of x when you multiply.",
+       "zh": "乘的时候要保留 x 的负号。"
+      },
+      "14": {
+       "en": "5x means 5 × x, not the digits side by side.",
+       "zh": "5x 表示 5 × x，不是把数字并排写。"
+      },
+      "3": {
+       "en": "5x means 5 × x, not 5 + x.",
+       "zh": "5x 表示 5 × x，不是 5 + x。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 5x − 2y + x + 6y",
+     "qzh": "化简 5x − 2y + x + 6y",
+     "options": [
+      "10xy",
+      "6x + 6y",
+      "6x + 4y",
+      "4x + 4y"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Collect like terms: x terms 5 + 1 = 6, y terms −2 + 6 = 4. Answer: 6x + 4y.",
+      "zh": "合并同类项：x 项 5 + 1 = 6，y 项 −2 + 6 = 4。答案：6x + 4y。"
+     },
+     "wrong": {
+      "10xy": {
        "en": "x and y are not like terms, so they cannot be joined into xy.",
        "zh": "x 和 y 不是同类项，不能合成 xy。"
       },
-      "−2x + 5y": {
+      "6x + 6y": {
        "en": "Check the sign in front of each y term: it belongs to the term after it.",
        "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
       },
-      "10x + 3y": {
+      "4x + 4y": {
        "en": "Add the x terms: the sign before each term goes with it.",
        "zh": "把 x 项相加：每项前面的符号跟着这一项。"
       }
@@ -2792,52 +2799,6 @@
     "zh": "我现在能回答关于设计实验；波的基础知识的问题。"
    },
    "questions": [
-    {
-     "q": "Water waves on a pond are...",
-     "options": [
-      "longitudinal",
-      "transverse"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The water moves up and down, at 90° to the way the wave travels.",
-      "zh": "水上下运动，和波传播方向成 90°。"
-     },
-     "wrong": {
-      "longitudinal": {
-       "en": "In a longitudinal wave particles move back and forth ALONG the direction of travel. The water moves up and down, at 90°.",
-       "zh": "纵波的粒子沿着传播方向前后动。水是上下动的，成 90°。"
-      }
-     },
-     "qzh": "池塘上的水波是……",
-     "ozh": {
-      "longitudinal": "纵波",
-      "transverse": "横波"
-     }
-    },
-    {
-     "q": "Sound waves are...",
-     "options": [
-      "longitudinal",
-      "transverse"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Particles vibrate parallel to the direction of travel.",
-      "zh": "粒子振动方向和传播方向平行。"
-     },
-     "wrong": {
-      "transverse": {
-       "en": "In a transverse wave particles move at 90° (up and down). Sound particles move back and forth along the direction of travel.",
-       "zh": "横波的粒子成 90°（上下）振动。声音的粒子是沿着传播方向前后振动。"
-      }
-     },
-     "qzh": "声波是……",
-     "ozh": {
-      "longitudinal": "纵波",
-      "transverse": "横波"
-     }
-    },
     {
      "q": "In a longitudinal wave, a region where particles are close together is a...",
      "options": [
@@ -2877,6 +2838,98 @@
       "zh": "上下抖绳子：波向前走，绳子上下动（横波，90°）。推弹簧：线圈和波同方向动（纵波，像声音）。"
      },
      "img": "lyra/b1-transverse.svg"
+    },
+    {
+     "q": "Sound waves are...",
+     "options": [
+      "longitudinal",
+      "transverse"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Particles vibrate parallel to the direction of travel.",
+      "zh": "粒子振动方向和传播方向平行。"
+     },
+     "wrong": {
+      "transverse": {
+       "en": "In a transverse wave particles move at 90° (up and down). Sound particles move back and forth along the direction of travel.",
+       "zh": "横波的粒子成 90°（上下）振动。声音的粒子是沿着传播方向前后振动。"
+      }
+     },
+     "qzh": "声波是……",
+     "ozh": {
+      "longitudinal": "纵波",
+      "transverse": "横波"
+     }
+    },
+    {
+     "q": "The first column of a results table is...",
+     "options": [
+      "what you change",
+      "what you measure"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The first column is always the independent variable, what you CHANGE. The results you measure go in the columns after it.",
+      "zh": "第一列永远是自变量，就是你改变的东西。测量的结果放在后面的列。"
+     },
+     "wrong": {
+      "what you measure": {
+       "en": "What you measure is the RESULT. It goes in the later columns.",
+       "zh": "测量的是结果，放在后面的列。"
+      }
+     },
+     "qzh": "结果表的第一列是……",
+     "ozh": {
+      "what you change": "你改变的东西",
+      "what you measure": "你测量的东西"
+     }
+    },
+    {
+     "q": "Water waves on a pond are...",
+     "options": [
+      "longitudinal",
+      "transverse"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The water moves up and down, at 90° to the way the wave travels.",
+      "zh": "水上下运动，和波传播方向成 90°。"
+     },
+     "wrong": {
+      "longitudinal": {
+       "en": "In a longitudinal wave particles move back and forth ALONG the direction of travel. The water moves up and down, at 90°.",
+       "zh": "纵波的粒子沿着传播方向前后动。水是上下动的，成 90°。"
+      }
+     },
+     "qzh": "池塘上的水波是……",
+     "ozh": {
+      "longitudinal": "纵波",
+      "transverse": "横波"
+     }
+    },
+    {
+     "q": "In a fair test, the thing you CHANGE is the...",
+     "options": [
+      "independent variable",
+      "control variable"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "In a fair test you CHANGE one thing, the independent variable, MEASURE one thing (dependent), and keep everything else the SAME (control variables).",
+      "zh": "公平测试里你改变一样东西（自变量），测量一样东西（因变量），其他都保持不变（控制变量）。"
+     },
+     "wrong": {
+      "control variable": {
+       "en": "Control variables are the things you keep the SAME, not the one you change.",
+       "zh": "控制变量是保持不变的东西，不是你改变的那个。"
+      }
+     },
+     "qzh": "在公平测试里，你改变的东西叫……",
+     "ozh": {
+      "independent variable": "自变量",
+      "control variable": "控制变量"
+     }
     },
     {
      "q": "In the metal-heating test, what is the ONE thing you change?",
@@ -2919,67 +2972,44 @@
      "img": "lyra/a8-fair.svg"
     },
     {
-     "q": "The first column of a results table is...",
+     "q": "In a transverse wave, the vibrations are ___ to the direction of travel.",
      "options": [
-      "what you change",
-      "what you measure"
+      "perpendicular",
+      "parallel",
+      "opposite",
+      "unrelated"
      ],
      "answer": 0,
      "why": {
-      "en": "The first column is always the independent variable, what you CHANGE. The results you measure go in the columns after it.",
-      "zh": "第一列永远是自变量，就是你改变的东西。测量的结果放在后面的列。"
+      "en": "Perpendicular means at 90° (a right angle). In a transverse wave the particles move up and down while the wave travels forward.",
+      "zh": "perpendicular 是“垂直的”（90°）。横波的粒子上下振动，而波往前传。"
      },
      "wrong": {
-      "what you measure": {
-       "en": "What you measure is the RESULT. It goes in the later columns.",
-       "zh": "测量的是结果，放在后面的列。"
+      "parallel": {
+       "en": "Parallel (same direction) describes a LONGITUDINAL wave.",
+       "zh": "parallel（同方向）描述的是纵波。"
+      },
+      "opposite": {
+       "en": "Opposite would be backwards along the line, which is still parallel, not at 90°.",
+       "zh": "相反是沿着直线往回，还是平行，不是 90°。"
+      },
+      "unrelated": {
+       "en": "The vibration direction is always related to the travel direction: 90° for transverse, parallel for longitudinal.",
+       "zh": "振动方向和传播方向一定有关系：横波是 90°，纵波是平行。"
       }
      },
-     "qzh": "结果表的第一列是……",
+     "qzh": "横波的振动方向和传播方向是 ___ 的。",
      "ozh": {
-      "what you change": "你改变的东西",
-      "what you measure": "你测量的东西"
-     }
-    },
-    {
-     "q": "Sound is a ___ wave.",
-     "options": [
-      "longitudinal",
-      "transverse",
-      "electromagnetic",
-      "light"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "In sound, the particles vibrate backwards and forwards ALONG the direction the wave travels (compressions and rarefactions). Vibrations parallel to the direction of travel make a longitudinal wave.",
-      "zh": "声音里，粒子沿着波传播的方向前后振动（疏部和密部）。振动方向和传播方向平行的是纵波。"
-     },
-     "wrong": {
-      "transverse": {
-       "en": "In a transverse wave (light, water ripples), particles move UP and DOWN, at right angles to the direction of travel. Sound particles move back and forth along it.",
-       "zh": "横波（光、水波）的粒子上下振动，和传播方向垂直。声音的粒子是沿着方向前后振动。"
-      },
-      "electromagnetic": {
-       "en": "Electromagnetic waves (light, radio) can travel through a vacuum. Sound cannot, because it needs particles.",
-       "zh": "电磁波（光、无线电）能在真空中传播。声音不能，因为它需要粒子。"
-      },
-      "light": {
-       "en": "Light is a transverse, electromagnetic wave, a different kind from sound.",
-       "zh": "光是横波、电磁波，和声音不是一类。"
-      }
-     },
-     "qzh": "声音是一种 ___ 波。",
-     "ozh": {
-      "longitudinal": "纵",
-      "transverse": "横",
-      "electromagnetic": "电磁",
-      "light": "光"
+      "perpendicular": "垂直",
+      "parallel": "平行",
+      "opposite": "相反",
+      "unrelated": "没有关系"
      },
      "example": {
-      "en": "Drop a stone in a pond: ripples spread out, but the water itself stays in place. A wave carries energy, not stuff.",
-      "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
+      "en": "Shake a rope up and down: the wave goes along but the rope moves up and down (transverse, 90°). Push a slinky: coils move the same way the wave goes (longitudinal, like sound).",
+      "zh": "上下抖绳子：波向前走，绳子上下动（横波，90°）。推弹簧：线圈和波同方向动（纵波，像声音）。"
      },
-     "img": "lyra/b1-wave.svg"
+     "img": "lyra/b1-transverse.svg"
     },
     {
      "q": "In a fair test, the variables you keep the SAME are the...",
@@ -3022,69 +3052,6 @@
      "img": "lyra/a8-fair.svg"
     },
     {
-     "q": "In a fair test, the thing you CHANGE is the...",
-     "options": [
-      "independent variable",
-      "control variable"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "In a fair test you CHANGE one thing, the independent variable, MEASURE one thing (dependent), and keep everything else the SAME (control variables).",
-      "zh": "公平测试里你改变一样东西（自变量），测量一样东西（因变量），其他都保持不变（控制变量）。"
-     },
-     "wrong": {
-      "control variable": {
-       "en": "Control variables are the things you keep the SAME, not the one you change.",
-       "zh": "控制变量是保持不变的东西，不是你改变的那个。"
-      }
-     },
-     "qzh": "在公平测试里，你改变的东西叫……",
-     "ozh": {
-      "independent variable": "自变量",
-      "control variable": "控制变量"
-     }
-    },
-    {
-     "q": "In a transverse wave, the vibrations are ___ to the direction of travel.",
-     "options": [
-      "perpendicular",
-      "parallel",
-      "opposite",
-      "unrelated"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Perpendicular means at 90° (a right angle). In a transverse wave the particles move up and down while the wave travels forward.",
-      "zh": "perpendicular 是“垂直的”（90°）。横波的粒子上下振动，而波往前传。"
-     },
-     "wrong": {
-      "parallel": {
-       "en": "Parallel (same direction) describes a LONGITUDINAL wave.",
-       "zh": "parallel（同方向）描述的是纵波。"
-      },
-      "opposite": {
-       "en": "Opposite would be backwards along the line, which is still parallel, not at 90°.",
-       "zh": "相反是沿着直线往回，还是平行，不是 90°。"
-      },
-      "unrelated": {
-       "en": "The vibration direction is always related to the travel direction: 90° for transverse, parallel for longitudinal.",
-       "zh": "振动方向和传播方向一定有关系：横波是 90°，纵波是平行。"
-      }
-     },
-     "qzh": "横波的振动方向和传播方向是 ___ 的。",
-     "ozh": {
-      "perpendicular": "垂直",
-      "parallel": "平行",
-      "opposite": "相反",
-      "unrelated": "没有关系"
-     },
-     "example": {
-      "en": "Shake a rope up and down: the wave goes along but the rope moves up and down (transverse, 90°). Push a slinky: coils move the same way the wave goes (longitudinal, like sound).",
-      "zh": "上下抖绳子：波向前走，绳子上下动（横波，90°）。推弹簧：线圈和波同方向动（纵波，像声音）。"
-     },
-     "img": "lyra/b1-transverse.svg"
-    },
-    {
      "q": "A wave transfers ___ from one place to another.",
      "options": [
       "energy",
@@ -3123,6 +3090,46 @@
       "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
      },
      "img": "lyra/b1-wave.svg"
+    },
+    {
+     "q": "Sound is a ___ wave.",
+     "options": [
+      "longitudinal",
+      "transverse",
+      "electromagnetic",
+      "light"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "In sound, the particles vibrate backwards and forwards ALONG the direction the wave travels (compressions and rarefactions). Vibrations parallel to the direction of travel make a longitudinal wave.",
+      "zh": "声音里，粒子沿着波传播的方向前后振动（疏部和密部）。振动方向和传播方向平行的是纵波。"
+     },
+     "wrong": {
+      "transverse": {
+       "en": "In a transverse wave (light, water ripples), particles move UP and DOWN, at right angles to the direction of travel. Sound particles move back and forth along it.",
+       "zh": "横波（光、水波）的粒子上下振动，和传播方向垂直。声音的粒子是沿着方向前后振动。"
+      },
+      "electromagnetic": {
+       "en": "Electromagnetic waves (light, radio) can travel through a vacuum. Sound cannot, because it needs particles.",
+       "zh": "电磁波（光、无线电）能在真空中传播。声音不能，因为它需要粒子。"
+      },
+      "light": {
+       "en": "Light is a transverse, electromagnetic wave, a different kind from sound.",
+       "zh": "光是横波、电磁波，和声音不是一类。"
+      }
+     },
+     "qzh": "声音是一种 ___ 波。",
+     "ozh": {
+      "longitudinal": "纵",
+      "transverse": "横",
+      "electromagnetic": "电磁",
+      "light": "光"
+     },
+     "example": {
+      "en": "Drop a stone in a pond: ripples spread out, but the water itself stays in place. A wave carries energy, not stuff.",
+      "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
+     },
+     "img": "lyra/b1-wave.svg"
     }
    ]
   },
@@ -3151,122 +3158,27 @@
    },
    "questions": [
     {
-     "q": "How many atoms are in ONE molecule of H₂O?",
+     "q": "CO₂ is called carbon...",
      "options": [
-      "2",
-      "3"
+      "monoxide",
+      "dioxide"
      ],
      "answer": 1,
      "why": {
-      "en": "H₂O = 2 hydrogens + 1 oxygen (no number means 1). 2 + 1 = 3 atoms.",
-      "zh": "H₂O = 2 个氢 + 1 个氧（没写数字就是 1）。2 + 1 = 3 个原子。"
+      "en": "CO₂ has 2 oxygens. The prefix for 2 is di-: carbon DIoxide.",
+      "zh": "CO₂ 有 2 个氧。表示 2 的前缀是 di-：carbon dioxide（二氧化碳）。"
      },
      "wrong": {
-      "2": {
-       "en": "2 counts only the hydrogens, or the number of elements. Add the 1 oxygen.",
-       "zh": "2 只数了氢，或者是元素种类数。还要加 1 个氧。"
+      "monoxide": {
+       "en": "Mono = 1. Carbon monoxide is CO, with only one oxygen.",
+       "zh": "mono = 1。一氧化碳是 CO，只有一个氧。"
       }
      },
-     "qzh": "一个 H₂O 分子里有几个原子？"
-    },
-    {
-     "q": "Sodium + chlorine → ?",
-     "options": [
-      "sodium chloride",
-      "sodium chlorine",
-      "chlorine sodide",
-      "sodium chlorate"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Metal + non-metal: keep the metal name first and change the non-metal ending to -IDE. Chlorine → chloride, so sodium chloride (table salt).",
-      "zh": "金属 + 非金属：金属名称在前不变，非金属词尾改成 -ide。chlorine → chloride，所以是 sodium chloride（食盐）。"
-     },
-     "wrong": {
-      "sodium chlorine": {
-       "en": "The non-metal must change its ending: chlorine → chloride.",
-       "zh": "非金属要改词尾：chlorine → chloride。"
-      },
-      "chlorine sodide": {
-       "en": "The METAL comes first and keeps its name; only the non-metal gets -ide.",
-       "zh": "金属在前、名称不变；只有非金属加 -ide。"
-      },
-      "sodium chlorate": {
-       "en": "-ate means oxygen is also in it. Only sodium and chlorine reacted, so -ide.",
-       "zh": "-ate 表示里面还有氧。只有钠和氯反应，所以用 -ide。"
-      }
-     },
-     "qzh": "钠 + 氯 → ?（选正确的英文名称）",
+     "qzh": "CO₂ 叫 carbon……（二氧化碳）",
      "ozh": {
-      "sodium chloride": "",
-      "sodium chlorine": "",
-      "chlorine sodide": "",
-      "sodium chlorate": ""
-     },
-     "example": {
-      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
-      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
-     },
-     "img": "lyra/a5-equations.svg"
-    },
-    {
-     "q": "SO₂ is called...",
-     "options": [
-      "sulfur dioxide",
-      "sulfur monoxide",
-      "sulfur oxide",
-      "sulfide dioxide"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Name the first element, then the second with -ide, and add a prefix to count the atoms: mono = 1, di = 2, tri = 3. SO₂ has 2 oxygens, so sulfur DIoxide.",
-      "zh": "先写第一种元素，第二种改成 -ide，再加前缀表示原子数：mono = 1，di = 2，tri = 3。SO₂ 有 2 个氧，所以是 sulfur dioxide（二氧化硫）。"
-     },
-     "wrong": {
-      "sulfur monoxide": {
-       "en": "Mono = 1. SO₂ has TWO oxygens, so di-.",
-       "zh": "mono = 1。SO₂ 有两个氧，所以用 di-。"
-      },
-      "sulfur oxide": {
-       "en": "This does not say HOW MANY oxygens. The small 2 needs the prefix di-.",
-       "zh": "这没说有几个氧。小的 2 要用前缀 di-。"
-      },
-      "sulfide dioxide": {
-       "en": "The FIRST element keeps its normal name (sulfur). Only the second gets -ide.",
-       "zh": "第一种元素用原名（sulfur），只有第二种加 -ide。"
-      }
-     },
-     "qzh": "SO₂ 叫……（选正确的英文名称）",
-     "ozh": {
-      "sulfur dioxide": "",
-      "sulfur monoxide": "",
-      "sulfur oxide": "",
-      "sulfide dioxide": ""
-     },
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
-     },
-     "img": "lyra/a4-count-many.svg"
-    },
-    {
-     "q": "How many hydrogen atoms are in 3H₂O?",
-     "options": [
-      "6",
-      "5"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The big 3 means 3 molecules. Each H₂O has 2 hydrogens, so 3 × 2 = 6 hydrogen atoms.",
-      "zh": "大的 3 表示 3 个分子。每个 H₂O 有 2 个氢，所以 3 × 2 = 6 个氢原子。"
-     },
-     "wrong": {
-      "5": {
-       "en": "5 is 3 + 2, adding. There are 3 molecules with 2 hydrogens EACH, so multiply.",
-       "zh": "5 是 3 + 2，加了。3 个分子每个有 2 个氢，要相乘。"
-      }
-     },
-     "qzh": "3H₂O 里有几个氢原子？"
+      "monoxide": "",
+      "dioxide": ""
+     }
     },
     {
      "q": "How many OXYGEN atoms are in 6 molecules of CO₂?",
@@ -3394,6 +3306,25 @@
      }
     },
     {
+     "q": "How many hydrogen atoms are in 3H₂O?",
+     "options": [
+      "6",
+      "5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The big 3 means 3 molecules. Each H₂O has 2 hydrogens, so 3 × 2 = 6 hydrogen atoms.",
+      "zh": "大的 3 表示 3 个分子。每个 H₂O 有 2 个氢，所以 3 × 2 = 6 个氢原子。"
+     },
+     "wrong": {
+      "5": {
+       "en": "5 is 3 + 2, adding. There are 3 molecules with 2 hydrogens EACH, so multiply.",
+       "zh": "5 是 3 + 2，加了。3 个分子每个有 2 个氢，要相乘。"
+      }
+     },
+     "qzh": "3H₂O 里有几个氢原子？"
+    },
+    {
      "q": "zinc + sulfur → ?",
      "options": [
       "zinc sulfate",
@@ -3434,27 +3365,97 @@
      "img": "lyra/a5-equations.svg"
     },
     {
-     "q": "CO₂ is called carbon...",
+     "q": "How many atoms are in ONE molecule of H₂O?",
      "options": [
-      "monoxide",
-      "dioxide"
+      "2",
+      "3"
      ],
      "answer": 1,
      "why": {
-      "en": "CO₂ has 2 oxygens. The prefix for 2 is di-: carbon DIoxide.",
-      "zh": "CO₂ 有 2 个氧。表示 2 的前缀是 di-：carbon dioxide（二氧化碳）。"
+      "en": "H₂O = 2 hydrogens + 1 oxygen (no number means 1). 2 + 1 = 3 atoms.",
+      "zh": "H₂O = 2 个氢 + 1 个氧（没写数字就是 1）。2 + 1 = 3 个原子。"
      },
      "wrong": {
-      "monoxide": {
-       "en": "Mono = 1. Carbon monoxide is CO, with only one oxygen.",
-       "zh": "mono = 1。一氧化碳是 CO，只有一个氧。"
+      "2": {
+       "en": "2 counts only the hydrogens, or the number of elements. Add the 1 oxygen.",
+       "zh": "2 只数了氢，或者是元素种类数。还要加 1 个氧。"
       }
      },
-     "qzh": "CO₂ 叫 carbon……（二氧化碳）",
+     "qzh": "一个 H₂O 分子里有几个原子？"
+    },
+    {
+     "q": "SO₂ is called...",
+     "options": [
+      "sulfur dioxide",
+      "sulfur monoxide",
+      "sulfur oxide",
+      "sulfide dioxide"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Name the first element, then the second with -ide, and add a prefix to count the atoms: mono = 1, di = 2, tri = 3. SO₂ has 2 oxygens, so sulfur DIoxide.",
+      "zh": "先写第一种元素，第二种改成 -ide，再加前缀表示原子数：mono = 1，di = 2，tri = 3。SO₂ 有 2 个氧，所以是 sulfur dioxide（二氧化硫）。"
+     },
+     "wrong": {
+      "sulfur monoxide": {
+       "en": "Mono = 1. SO₂ has TWO oxygens, so di-.",
+       "zh": "mono = 1。SO₂ 有两个氧，所以用 di-。"
+      },
+      "sulfur oxide": {
+       "en": "This does not say HOW MANY oxygens. The small 2 needs the prefix di-.",
+       "zh": "这没说有几个氧。小的 2 要用前缀 di-。"
+      },
+      "sulfide dioxide": {
+       "en": "The FIRST element keeps its normal name (sulfur). Only the second gets -ide.",
+       "zh": "第一种元素用原名（sulfur），只有第二种加 -ide。"
+      }
+     },
+     "qzh": "SO₂ 叫……（选正确的英文名称）",
      "ozh": {
-      "monoxide": "",
-      "dioxide": ""
-     }
+      "sulfur dioxide": "",
+      "sulfur monoxide": "",
+      "sulfur oxide": "",
+      "sulfide dioxide": ""
+     },
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "Ratio of carbon : oxygen in CO₂?",
+     "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "3 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Read the formula: CO₂ = 1 carbon (no number means 1) and 2 oxygens. Write the ratio in the same order as the question: carbon : oxygen = 1 : 2.",
+      "zh": "看化学式：CO₂ = 1 个碳（没写数字就是 1）和 2 个氧。按题目的顺序写比：碳 : 氧 = 1 : 2。"
+     },
+     "wrong": {
+      "2 : 1": {
+       "en": "This is oxygen : carbon, the wrong order. The question asks carbon first.",
+       "zh": "这是氧 : 碳，顺序反了。题目要碳在前。"
+      },
+      "1 : 1": {
+       "en": "That would be CO (carbon monoxide). The small 2 means two oxygens.",
+       "zh": "那是 CO（一氧化碳）。小的 2 表示两个氧。"
+      },
+      "3 : 1": {
+       "en": "There are 3 atoms in TOTAL, but the ratio compares carbon (1) with oxygen (2).",
+       "zh": "总共有 3 个原子，但比是碳（1）比氧（2）。"
+      }
+     },
+     "qzh": "CO₂ 里碳 : 氧的比是多少？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
     }
    ]
   },
@@ -3482,64 +3483,6 @@
     "zh": "我现在能回答关于河流的旅程的问题。"
    },
    "questions": [
-    {
-     "q": "What is the source of a river?",
-     "qzh": "河流的源头是什么？",
-     "options": [
-      "where the river starts",
-      "where the river meets the sea",
-      "a river that joins another river"
-     ],
-     "answer": 0,
-     "ozh": {
-      "where the river starts": "河流开始的地方",
-      "where the river meets the sea": "河流入海的地方",
-      "a river that joins another river": "汇入另一条河的河"
-     },
-     "why": {
-      "en": "The source is the start of the river, usually on high ground.",
-      "zh": "源头是河流的起点，通常在高地上。"
-     },
-     "wrong": {
-      "where the river meets the sea": {
-       "en": "That is the mouth.",
-       "zh": "那是河口。"
-      },
-      "a river that joins another river": {
-       "en": "That is a tributary.",
-       "zh": "那是支流。"
-      }
-     }
-    },
-    {
-     "q": "Where would you find the smallest, roundest stones?",
-     "qzh": "在哪里能找到最小最圆的石头？",
-     "options": [
-      "lower course",
-      "upper course",
-      "at the source"
-     ],
-     "answer": 0,
-     "ozh": {
-      "lower course": "下游",
-      "upper course": "上游",
-      "at the source": "源头"
-     },
-     "why": {
-      "en": "Stones knock into each other all the way down the river (attrition), so by the lower course they are small and round.",
-      "zh": "石头一路往下互相碰撞（磨蚀），所以到下游时变得又小又圆。"
-     },
-     "wrong": {
-      "upper course": {
-       "en": "Upper course stones are big and sharp: they have not travelled far.",
-       "zh": "上游的石头大而尖：还没走多远。"
-      },
-      "at the source": {
-       "en": "At the source the rocks have hardly moved.",
-       "zh": "在源头，岩石几乎没动过。"
-      }
-     }
-    },
     {
      "q": "A small stream flows into the River Severn. The small stream is a...",
      "qzh": "一条小溪流入塞文河。这条小溪是……",
@@ -3570,64 +3513,6 @@
      }
     },
     {
-     "q": "In the upper course, which way does the river mainly erode?",
-     "qzh": "在上游，河流主要向哪个方向侵蚀？",
-     "options": [
-      "downwards (vertical erosion)",
-      "sideways (lateral erosion)",
-      "it does not erode at all"
-     ],
-     "answer": 0,
-     "ozh": {
-      "downwards (vertical erosion)": "向下（垂直侵蚀）",
-      "sideways (lateral erosion)": "向两侧（侧向侵蚀）",
-      "it does not erode at all": "完全不侵蚀"
-     },
-     "why": {
-      "en": "High up the land is steep, so the river has energy to cut down into its bed: vertical erosion.",
-      "zh": "高处地势陡，河流有能量向下切河床：垂直侵蚀。"
-     },
-     "wrong": {
-      "sideways (lateral erosion)": {
-       "en": "Sideways erosion is mainly in the middle and lower course, around bends.",
-       "zh": "侧向侵蚀主要在中游和下游的弯道处。"
-      },
-      "it does not erode at all": {
-       "en": "The upper course erodes a lot. That is how V-shaped valleys form.",
-       "zh": "上游侵蚀很强，V 形谷就是这样形成的。"
-      }
-     }
-    },
-    {
-     "q": "What is a confluence?",
-     "qzh": "什么是汇流处？",
-     "options": [
-      "the place where two rivers meet",
-      "the place where a river starts",
-      "a small river that joins a bigger one"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the place where two rivers meet": "两条河相遇的地方",
-      "the place where a river starts": "河流开始的地方",
-      "a small river that joins a bigger one": "汇入大河的小河"
-     },
-     "why": {
-      "en": "A confluence is the meeting point of two rivers, for example where a tributary joins the main river.",
-      "zh": "汇流处是两条河相遇的地方，比如支流汇入主河的地方。"
-     },
-     "wrong": {
-      "the place where a river starts": {
-       "en": "That is the source.",
-       "zh": "那是源头。"
-      },
-      "a small river that joins a bigger one": {
-       "en": "That is a tributary. The confluence is the PLACE where it joins.",
-       "zh": "那是支流。汇流处是它汇入的地方。"
-      }
-     }
-    },
-    {
      "q": "What is the watershed?",
      "qzh": "什么是分水岭？",
      "options": [
@@ -3653,35 +3538,6 @@
       "a lake at the end of a river": {
        "en": "A river ends at its mouth.",
        "zh": "河流在河口结束。"
-      }
-     }
-    },
-    {
-     "q": "What is a drainage basin?",
-     "qzh": "什么是流域？",
-     "options": [
-      "the area of land drained by a river and its tributaries",
-      "the high land between two rivers",
-      "the deepest part of a river"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the area of land drained by a river and its tributaries": "河流及其支流收集雨水的土地",
-      "the high land between two rivers": "两条河之间的高地",
-      "the deepest part of a river": "河流最深的部分"
-     },
-     "why": {
-      "en": "All the rain that falls in a drainage basin ends up in that river or its tributaries.",
-      "zh": "落在流域里的雨最终都流进这条河或它的支流。"
-     },
-     "wrong": {
-      "the high land between two rivers": {
-       "en": "That is the watershed, the edge of the basin.",
-       "zh": "那是分水岭，流域的边缘。"
-      },
-      "the deepest part of a river": {
-       "en": "That is not a geography term for the basin.",
-       "zh": "那不是流域的意思。"
       }
      }
     },
@@ -3744,31 +3600,176 @@
      }
     },
     {
-     "q": "What 4 things make evidence strong?",
-     "qzh": "哪 4 样东西让证据有力？",
+     "q": "What is a confluence?",
+     "qzh": "什么是汇流处？",
      "options": [
-      "fact, place, year, source",
-      "title, date, colour, picture",
-      "opinion, feeling, guess, hope"
+      "the place where two rivers meet",
+      "the place where a river starts",
+      "a small river that joins a bigger one"
      ],
      "answer": 0,
      "ozh": {
-      "fact, place, year, source": "事实、地点、年份、来源",
-      "title, date, colour, picture": "标题、日期、颜色、图片",
-      "opinion, feeling, guess, hope": "观点、感觉、猜测、希望"
+      "the place where two rivers meet": "两条河相遇的地方",
+      "the place where a river starts": "河流开始的地方",
+      "a small river that joins a bigger one": "汇入大河的小河"
      },
      "why": {
-      "en": "A fact (with a number), a named place, a year and a source make evidence specific and checkable.",
-      "zh": "事实（带数字）、具体地点、年份和来源让证据具体并可核实。"
+      "en": "A confluence is the meeting point of two rivers, for example where a tributary joins the main river.",
+      "zh": "汇流处是两条河相遇的地方，比如支流汇入主河的地方。"
      },
      "wrong": {
-      "title, date, colour, picture": {
-       "en": "These are about layout, not evidence.",
-       "zh": "这些是排版，不是证据。"
+      "the place where a river starts": {
+       "en": "That is the source.",
+       "zh": "那是源头。"
       },
-      "opinion, feeling, guess, hope": {
-       "en": "These are not evidence at all.",
-       "zh": "这些根本不是证据。"
+      "a small river that joins a bigger one": {
+       "en": "That is a tributary. The confluence is the PLACE where it joins.",
+       "zh": "那是支流。汇流处是它汇入的地方。"
+      }
+     }
+    },
+    {
+     "q": "What is a drainage basin?",
+     "qzh": "什么是流域？",
+     "options": [
+      "the area of land drained by a river and its tributaries",
+      "the high land between two rivers",
+      "the deepest part of a river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the area of land drained by a river and its tributaries": "河流及其支流收集雨水的土地",
+      "the high land between two rivers": "两条河之间的高地",
+      "the deepest part of a river": "河流最深的部分"
+     },
+     "why": {
+      "en": "All the rain that falls in a drainage basin ends up in that river or its tributaries.",
+      "zh": "落在流域里的雨最终都流进这条河或它的支流。"
+     },
+     "wrong": {
+      "the high land between two rivers": {
+       "en": "That is the watershed, the edge of the basin.",
+       "zh": "那是分水岭，流域的边缘。"
+      },
+      "the deepest part of a river": {
+       "en": "That is not a geography term for the basin.",
+       "zh": "那不是流域的意思。"
+      }
+     }
+    },
+    {
+     "q": "What is the source of a river?",
+     "qzh": "河流的源头是什么？",
+     "options": [
+      "where the river starts",
+      "where the river meets the sea",
+      "a river that joins another river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "where the river starts": "河流开始的地方",
+      "where the river meets the sea": "河流入海的地方",
+      "a river that joins another river": "汇入另一条河的河"
+     },
+     "why": {
+      "en": "The source is the start of the river, usually on high ground.",
+      "zh": "源头是河流的起点，通常在高地上。"
+     },
+     "wrong": {
+      "where the river meets the sea": {
+       "en": "That is the mouth.",
+       "zh": "那是河口。"
+      },
+      "a river that joins another river": {
+       "en": "That is a tributary.",
+       "zh": "那是支流。"
+      }
+     }
+    },
+    {
+     "q": "In the upper course, which way does the river mainly erode?",
+     "qzh": "在上游，河流主要向哪个方向侵蚀？",
+     "options": [
+      "downwards (vertical erosion)",
+      "sideways (lateral erosion)",
+      "it does not erode at all"
+     ],
+     "answer": 0,
+     "ozh": {
+      "downwards (vertical erosion)": "向下（垂直侵蚀）",
+      "sideways (lateral erosion)": "向两侧（侧向侵蚀）",
+      "it does not erode at all": "完全不侵蚀"
+     },
+     "why": {
+      "en": "High up the land is steep, so the river has energy to cut down into its bed: vertical erosion.",
+      "zh": "高处地势陡，河流有能量向下切河床：垂直侵蚀。"
+     },
+     "wrong": {
+      "sideways (lateral erosion)": {
+       "en": "Sideways erosion is mainly in the middle and lower course, around bends.",
+       "zh": "侧向侵蚀主要在中游和下游的弯道处。"
+      },
+      "it does not erode at all": {
+       "en": "The upper course erodes a lot. That is how V-shaped valleys form.",
+       "zh": "上游侵蚀很强，V 形谷就是这样形成的。"
+      }
+     }
+    },
+    {
+     "q": "Where would you find the smallest, roundest stones?",
+     "qzh": "在哪里能找到最小最圆的石头？",
+     "options": [
+      "lower course",
+      "upper course",
+      "at the source"
+     ],
+     "answer": 0,
+     "ozh": {
+      "lower course": "下游",
+      "upper course": "上游",
+      "at the source": "源头"
+     },
+     "why": {
+      "en": "Stones knock into each other all the way down the river (attrition), so by the lower course they are small and round.",
+      "zh": "石头一路往下互相碰撞（磨蚀），所以到下游时变得又小又圆。"
+     },
+     "wrong": {
+      "upper course": {
+       "en": "Upper course stones are big and sharp: they have not travelled far.",
+       "zh": "上游的石头大而尖：还没走多远。"
+      },
+      "at the source": {
+       "en": "At the source the rocks have hardly moved.",
+       "zh": "在源头，岩石几乎没动过。"
+      }
+     }
+    },
+    {
+     "q": "Which erosion process works best on limestone and chalk?",
+     "qzh": "哪种侵蚀过程对石灰岩和白垩最有效？",
+     "options": [
+      "solution",
+      "traction",
+      "deposition"
+     ],
+     "answer": 0,
+     "ozh": {
+      "solution": "溶蚀",
+      "traction": "推移",
+      "deposition": "沉积"
+     },
+     "why": {
+      "en": "Limestone and chalk slowly dissolve in slightly acidic river water: solution.",
+      "zh": "石灰岩和白垩在略带酸性的河水里慢慢溶解：溶蚀。"
+     },
+     "wrong": {
+      "traction": {
+       "en": "Traction is rolling boulders, a type of transport.",
+       "zh": "推移是滚动大石头，是一种搬运。"
+      },
+      "deposition": {
+       "en": "Deposition is dropping load, not eroding.",
+       "zh": "沉积是放下负载，不是侵蚀。"
       }
      }
     }
