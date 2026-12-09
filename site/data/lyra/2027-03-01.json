@@ -57,8 +57,8 @@
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Maths Book pages first (MS1, MS2), then answer.",
-    "zh": "先读数学课本页面（MS1, MS2），再答题。"
+    "en": "Read the Maths Book pages first (MS1, MS2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MS1, MS2），再答题。看讲评，再重做，直到满分。"
    },
    "canNow": {
     "en": "I can now answer questions on line symmetry; rotational symmetry.",
@@ -66,87 +66,63 @@
    },
    "questions": [
     {
-     "q": "How many lines of symmetry does a parallelogram have?",
-     "qzh": "平行四边形有几条对称轴？",
+     "q": "Reflect the point (4, −1) in y = 1. Where does it go?",
+     "qzh": "把点 (4, −1) 沿直线 y = 1反射。它到哪里？",
      "options": [
-      "0",
-      "1",
-      "2",
-      "4"
+      "(4, 3)",
+      "(4, 1)",
+      "(−2, −1)",
+      "(4, 2)"
      ],
      "answer": 0,
      "why": {
-      "en": "A parallelogram has 0 lines of symmetry. No fold makes the halves match, not even the diagonals.",
-      "zh": "平行四边形有 0 条对称轴。怎么折两半都不重合，对角线也不行。"
+      "en": "(4, −1) is 2 squares below y = 1, so the image is 2 above it: y = 3. The x stays 4. Answer: (4, 3).",
+      "zh": "(4, −1) 在 y = 1 的下方 2 格，所以像在它的上方 2 格：y = 3。x 不变，还是 4。答案：(4, 3)。"
      },
      "wrong": {
-      "1": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      "(4, 1)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = 1.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = 1。"
       },
-      "2": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      "(−2, −1)": {
+       "en": "In a horizontal line like y = 1 the x never changes. Only y moves.",
+       "zh": "在水平的线 y = 1 中反射，x 不变，只有 y 变。"
       },
-      "4": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      "(4, 2)": {
+       "en": "Count the squares from the point to y = 1 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 y = 1 的格数。像必须在另一边相同的距离。"
       }
-     }
-    },
-    {
-     "q": "How many lines of symmetry does a rectangle have?",
-     "qzh": "长方形有几条对称轴？",
-     "options": [
-      "1",
-      "3",
-      "2",
-      "4"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
-      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
      },
-     "wrong": {
-      "1": {
-       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
-       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
-      },
-      "3": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
-      },
-      "4": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
-      }
-     }
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
     },
     {
-     "q": "Reflect the point (−4, 1) in the y-axis. Where does it go?",
-     "qzh": "把点 (−4, 1) 沿y 轴反射。它到哪里？",
+     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
+     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
      "options": [
-      "(−4, −1)",
-      "(3, 1)",
-      "(4, −1)",
-      "(4, 1)"
+      "(−3, 2)",
+      "(3, −1)",
+      "(−3, −2)",
+      "(3, −2)"
      ],
      "answer": 3,
      "why": {
-      "en": "(−4, 1) is 4 squares left of the y-axis, so the image is 4 right of it: x = 4. The y stays 1. Answer: (4, 1).",
-      "zh": "(−4, 1) 在 the y-axis 的左边 4 格，所以像在它的右边 4 格：x = 4。y 不变，还是 1。答案：(4, 1)。"
+      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
+      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
      },
      "wrong": {
-      "(−4, −1)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for the y-axis.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 the y-axis。"
+      "(−3, 2)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
       },
-      "(3, 1)": {
-       "en": "Count the squares from the point to the y-axis again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 the y-axis 的格数。像必须在另一边相同的距离。"
+      "(3, −1)": {
+       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
       },
-      "(4, −1)": {
+      "(−3, −2)": {
        "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
        "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
       }
@@ -154,69 +130,98 @@
      "example": {
       "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
       "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     }
+     },
+     "img": "lyra/ms5-rules.svg"
     },
     {
-     "q": "Reflect the point (5, 1) in x = 2. Where does it go?",
-     "qzh": "把点 (5, 1) 沿直线 x = 2反射。它到哪里？",
+     "q": "What is the order of rotational symmetry of an isosceles triangle?",
+     "qzh": "等腰三角形的旋转对称阶数是多少？",
      "options": [
-      "(−5, 1)",
-      "(5, 3)",
-      "(−1, 1)",
-      "(0, 1)"
+      "0",
+      "2",
+      "1",
+      "4"
      ],
      "answer": 2,
      "why": {
-      "en": "(5, 1) is 3 squares right of x = 2, so the image is 3 left of it: x = −1. The y stays 1. Answer: (−1, 1).",
-      "zh": "(5, 1) 在 x = 2 的右边 3 格，所以像在它的左边 3 格：x = −1。y 不变，还是 1。答案：(−1, 1)。"
-     },
-     "wrong": {
-      "(−5, 1)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = 2.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = 2。"
-      },
-      "(5, 3)": {
-       "en": "In a vertical line like x = 2 the y never changes. Only x moves.",
-       "zh": "在竖直的线 x = 2 中反射，y 不变，只有 x 变。"
-      },
-      "(0, 1)": {
-       "en": "Count the squares from the point to x = 2 again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 x = 2 的格数。像必须在另一边相同的距离。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     }
-    },
-    {
-     "q": "What is the order of rotational symmetry of a regular hexagon?",
-     "qzh": "正六边形的旋转对称阶数是多少？",
-     "options": [
-      "0",
-      "4",
-      "3",
-      "6"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "A regular hexagon matches every 60°: 6 times in a full turn, order 6.",
-      "zh": "正六边形每 60° 重合一次：一整圈 6 次，6 阶。"
+      "en": "An isosceles triangle only matches at 360°: order 1, which means no rotational symmetry.",
+      "zh": "等腰三角形只在 360° 重合：1 阶，也就是没有旋转对称。"
      },
      "wrong": {
       "0": {
        "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
        "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
       },
-      "4": {
-       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 6.",
-       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：6 次。"
+      "2": {
+       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
+       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
       },
-      "3": {
-       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 6.",
-       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：6 次。"
+      "4": {
+       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
+       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
       }
-     }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "A corner of shape A is at (−4, −3). The matching corner of shape B is at (2, −3). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−4, −3)，图形 B 的对应顶点在 (2, −3)。A 是沿哪条线反射的？",
+     "options": [
+      "x = 6",
+      "y = −1",
+      "x = 0",
+      "x = −1"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1. So the line is x = −1. Full answer: Shape A has been reflected in the line x = −1 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。所以是 x = −1。完整答案：Shape A has been reflected in the line x = −1 to give shape B。"
+     },
+     "wrong": {
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "y = −1": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      },
+      "x = 0": {
+       "en": "Close, but check the halfway point again: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1.",
+       "zh": "接近了，再算一次中点：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
+     "options": [
+      "y = 10",
+      "y = −2",
+      "x = −2",
+      "y = −1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
+     },
+     "wrong": {
+      "y = 10": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
+      },
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
     },
     {
      "q": "Reflect the point (−3, 4) in x = −1. Where does it go?",
@@ -249,90 +254,59 @@
      "example": {
       "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
       "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     }
+     },
+     "img": "lyra/ms5-rules.svg"
     },
     {
-     "q": "Reflect the point (−4, 1) in the y-axis. Where does it go?",
-     "qzh": "把点 (−4, 1) 沿y 轴反射。它到哪里？",
+     "q": "A corner of shape A is at (−3, 1). The matching corner of shape B is at (−3, −5). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−3, 1)，图形 B 的对应顶点在 (−3, −5)。A 是沿哪条线反射的？",
      "options": [
-      "(−4, −1)",
-      "(3, 1)",
-      "(4, −1)",
-      "(4, 1)"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "(−4, 1) is 4 squares left of the y-axis, so the image is 4 right of it: x = 4. The y stays 1. Answer: (4, 1).",
-      "zh": "(−4, 1) 在 the y-axis 的左边 4 格，所以像在它的右边 4 格：x = 4。y 不变，还是 1。答案：(4, 1)。"
-     },
-     "wrong": {
-      "(−4, −1)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for the y-axis.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 the y-axis。"
-      },
-      "(3, 1)": {
-       "en": "Count the squares from the point to the y-axis again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 the y-axis 的格数。像必须在另一边相同的距离。"
-      },
-      "(4, −1)": {
-       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
-       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     }
-    },
-    {
-     "q": "A corner of shape A is at (−4, −3). The matching corner of shape B is at (2, −3). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (−4, −3)，图形 B 的对应顶点在 (2, −3)。A 是沿哪条线反射的？",
-     "options": [
-      "x = 6",
-      "y = −1",
-      "x = 0",
-      "x = −1"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "The mirror line is halfway between matching corners: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1. So the line is x = −1. Full answer: Shape A has been reflected in the line x = −1 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。所以是 x = −1。完整答案：Shape A has been reflected in the line x = −1 to give shape B。"
-     },
-     "wrong": {
-      "x = 6": {
-       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
-       "zh": "这是两个顶点之间的距离。镜面线在中点。"
-      },
-      "y = −1": {
-       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
-       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
-      },
-      "x = 0": {
-       "en": "Close, but check the halfway point again: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1.",
-       "zh": "接近了，再算一次中点：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。"
-      }
-     }
-    },
-    {
-     "q": "How many lines of symmetry does a parallelogram have?",
-     "qzh": "平行四边形有几条对称轴？",
-     "options": [
-      "0",
-      "1",
-      "2",
-      "4"
+      "y = −2",
+      "y = 6",
+      "x = −2",
+      "y = −1"
      ],
      "answer": 0,
      "why": {
-      "en": "A parallelogram has 0 lines of symmetry. No fold makes the halves match, not even the diagonals.",
-      "zh": "平行四边形有 0 条对称轴。怎么折两半都不重合，对角线也不行。"
+      "en": "The mirror line is halfway between matching corners: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
+     },
+     "wrong": {
+      "y = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
+      },
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "How many lines of symmetry does a rectangle have?",
+     "qzh": "长方形有几条对称轴？",
+     "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A rectangle has 2 lines of symmetry: across the middle and down the middle. The diagonals do not pass the fold test.",
+      "zh": "长方形有 2 条对称轴：横中线和竖中线。对角线通不过折叠测试。"
      },
      "wrong": {
       "1": {
-       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
-       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+       "en": "Too few. Look again: the rectangle has 2 lines where both halves match.",
+       "zh": "太少了。再看看：长方形有 2 条线能让两半完全重合。"
       },
-      "2": {
+      "3": {
        "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
        "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       },
@@ -340,26 +314,72 @@
        "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
        "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
       }
-     }
+     },
+     "img": "lyra/ms1-lines.svg"
     },
     {
-     "q": "What is the order of rotational symmetry of a regular hexagon?",
-     "qzh": "正六边形的旋转对称阶数是多少？",
+     "q": "Reflect the point (3, 2) in the x-axis. Where does it go?",
+     "qzh": "把点 (3, 2) 沿x 轴反射。它到哪里？",
      "options": [
-      "6",
-      "3"
+      "(−3, 2)",
+      "(3, −1)",
+      "(−3, −2)",
+      "(3, −2)"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
-      "en": "A regular hexagon has 6 equal sides. It matches every 60°, so 6 times in a full turn.",
-      "zh": "正六边形有 6 条相等的边，每转 60° 重合一次，一整圈 6 次。"
+      "en": "(3, 2) is 2 squares above the x-axis, so the image is 2 below it: y = −2. The x stays 3. Answer: (3, −2).",
+      "zh": "(3, 2) 在 the x-axis 的上方 2 格，所以像在它的下方 2 格：y = −2。x 不变，还是 3。答案：(3, −2)。"
      },
      "wrong": {
-      "3": {
-       "en": "3 is the order of an equilateral triangle. A regular hexagon has 6 sides, so order 6.",
-       "zh": "3 是等边三角形的阶数。正六边形有 6 条边，所以是 6 阶。"
+      "(−3, 2)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for the x-axis.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 the x-axis。"
+      },
+      "(3, −1)": {
+       "en": "Count the squares from the point to the x-axis again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 the x-axis 的格数。像必须在另一边相同的距离。"
+      },
+      "(−3, −2)": {
+       "en": "Both numbers changed sign. A reflection in one line never does that: this is a half turn (rotation 180°).",
+       "zh": "两个数都变号了。在一条直线中反射不会这样：这是旋转 180°。"
       }
-     }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
+     "options": [
+      "y = 10",
+      "y = −2",
+      "x = −2",
+      "y = −1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
+     },
+     "wrong": {
+      "y = 10": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
+      },
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
     }
    ]
   },
@@ -379,14 +399,101 @@
     "zh": "10 道题"
    },
    "intro": {
-    "en": "Read the Science Book pages first (C1, C2), then answer.",
-    "zh": "先读科学课本页面（C1, C2），再答题。"
+    "en": "Read the Science Book pages first (C1, C2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（C1, C2），再答题。看讲评，再重做，直到满分。"
    },
    "canNow": {
     "en": "I can now answer questions on nutrients and a balanced diet; food tests.",
     "zh": "我现在能回答关于营养素与均衡饮食；食物检测的问题。"
    },
    "questions": [
+    {
+     "q": "Which test shows PROTEIN?",
+     "qzh": "哪个检测能显示蛋白质？",
+     "options": [
+      "biuret test: turns purple",
+      "iodine test: turns blue-black",
+      "Benedict's test: turns brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "biuret test: turns purple": "双缩脲检测：变紫色",
+      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
+      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
+     },
+     "why": {
+      "en": "Biuret solution turns from blue to purple when protein is there.",
+      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
+     },
+     "wrong": {
+      "iodine test: turns blue-black": {
+       "en": "That is the test for starch.",
+       "zh": "那是检测淀粉的。"
+      },
+      "Benedict's test: turns brick-red": {
+       "en": "That is the test for sugar.",
+       "zh": "那是检测糖的。"
+      }
+     }
+    },
+    {
+     "q": "Rice is tested with iodine. What colour do you expect?",
+     "qzh": "用碘液检测米饭，你预计是什么颜色？",
+     "options": [
+      "blue-black",
+      "orange-brown",
+      "brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "blue-black": "蓝黑色",
+      "orange-brown": "橙棕色",
+      "brick-red": "砖红色"
+     },
+     "why": {
+      "en": "Rice is full of starch, so iodine turns blue-black.",
+      "zh": "米饭富含淀粉，所以碘液变蓝黑色。"
+     },
+     "wrong": {
+      "orange-brown": {
+       "en": "Orange-brown is iodine's own colour: it means NO starch. Rice has lots of starch.",
+       "zh": "橙棕色是碘液本来的颜色，表示没有淀粉。米饭有很多淀粉。"
+      },
+      "brick-red": {
+       "en": "Brick-red is Benedict's with sugar, not iodine.",
+       "zh": "砖红色是本尼迪克特遇糖，不是碘液。"
+      }
+     }
+    },
+    {
+     "q": "Which food test needs HEAT?",
+     "qzh": "哪个食物检测需要加热？",
+     "options": [
+      "Benedict's test for sugar",
+      "iodine test for starch",
+      "biuret test for protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Benedict's test for sugar": "本尼迪克特检测糖",
+      "iodine test for starch": "碘液检测淀粉",
+      "biuret test for protein": "双缩脲检测蛋白质"
+     },
+     "why": {
+      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
+      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
+     },
+     "wrong": {
+      "iodine test for starch": {
+       "en": "Iodine works straight away, no heating.",
+       "zh": "碘液马上起作用，不用加热。"
+      },
+      "biuret test for protein": {
+       "en": "Biuret works at room temperature: add and shake.",
+       "zh": "双缩脲在室温下就行：加入摇匀。"
+      }
+     }
+    },
     {
      "q": "Iodine solution turns blue-black. What is in the food?",
      "qzh": "碘液变成蓝黑色。食物里有什么？",
@@ -413,6 +520,93 @@
       "protein": {
        "en": "Protein is tested with biuret solution. It turns purple.",
        "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient is needed for growth and repair?",
+     "qzh": "哪种营养素用于生长和修复？",
+     "options": [
+      "protein",
+      "carbohydrate",
+      "fibre"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protein": "蛋白质",
+      "carbohydrate": "碳水化合物",
+      "fibre": "纤维"
+     },
+     "why": {
+      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
+      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
+     },
+     "wrong": {
+      "carbohydrate": {
+       "en": "Carbohydrate gives ENERGY, not growth and repair.",
+       "zh": "碳水化合物提供能量，不是生长和修复。"
+      },
+      "fibre": {
+       "en": "Fibre cannot even be digested. It helps food move through the gut.",
+       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
+      }
+     }
+    },
+    {
+     "q": "Not enough iron in the diet causes...",
+     "qzh": "饮食中缺铁会导致……",
+     "options": [
+      "anaemia",
+      "scurvy",
+      "obesity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "anaemia": "贫血",
+      "scurvy": "坏血病",
+      "obesity": "肥胖"
+     },
+     "why": {
+      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
+      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
+     },
+     "wrong": {
+      "scurvy": {
+       "en": "Scurvy comes from too little vitamin C.",
+       "zh": "坏血病是缺乏维生素 C 造成的。"
+      },
+      "obesity": {
+       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
+       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
+      }
+     }
+    },
+    {
+     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
+     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
+     "options": [
+      "vitamin C",
+      "protein",
+      "fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "vitamin C": "维生素 C",
+      "protein": "蛋白质",
+      "fat": "脂肪"
+     },
+     "why": {
+      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
+      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
+       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
+      },
+      "fat": {
+       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
+       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
       }
      }
     },
@@ -475,93 +669,6 @@
      }
     },
     {
-     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
-     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
-     "options": [
-      "vitamin C",
-      "protein",
-      "fat"
-     ],
-     "answer": 0,
-     "ozh": {
-      "vitamin C": "维生素 C",
-      "protein": "蛋白质",
-      "fat": "脂肪"
-     },
-     "why": {
-      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
-      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
-     },
-     "wrong": {
-      "protein": {
-       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
-       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
-      },
-      "fat": {
-       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
-       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
-      }
-     }
-    },
-    {
-     "q": "Which test shows PROTEIN?",
-     "qzh": "哪个检测能显示蛋白质？",
-     "options": [
-      "biuret test: turns purple",
-      "iodine test: turns blue-black",
-      "Benedict's test: turns brick-red"
-     ],
-     "answer": 0,
-     "ozh": {
-      "biuret test: turns purple": "双缩脲检测：变紫色",
-      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
-      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
-     },
-     "why": {
-      "en": "Biuret solution turns from blue to purple when protein is there.",
-      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
-     },
-     "wrong": {
-      "iodine test: turns blue-black": {
-       "en": "That is the test for starch.",
-       "zh": "那是检测淀粉的。"
-      },
-      "Benedict's test: turns brick-red": {
-       "en": "That is the test for sugar.",
-       "zh": "那是检测糖的。"
-      }
-     }
-    },
-    {
-     "q": "Rice is tested with iodine. What colour do you expect?",
-     "qzh": "用碘液检测米饭，你预计是什么颜色？",
-     "options": [
-      "blue-black",
-      "orange-brown",
-      "brick-red"
-     ],
-     "answer": 0,
-     "ozh": {
-      "blue-black": "蓝黑色",
-      "orange-brown": "橙棕色",
-      "brick-red": "砖红色"
-     },
-     "why": {
-      "en": "Rice is full of starch, so iodine turns blue-black.",
-      "zh": "米饭富含淀粉，所以碘液变蓝黑色。"
-     },
-     "wrong": {
-      "orange-brown": {
-       "en": "Orange-brown is iodine's own colour: it means NO starch. Rice has lots of starch.",
-       "zh": "橙棕色是碘液本来的颜色，表示没有淀粉。米饭有很多淀粉。"
-      },
-      "brick-red": {
-       "en": "Brick-red is Benedict's with sugar, not iodine.",
-       "zh": "砖红色是本尼迪克特遇糖，不是碘液。"
-      }
-     }
-    },
-    {
      "q": "To get a lumpy food ready for testing, you first...",
      "qzh": "要检测有块的食物，首先……",
      "options": [
@@ -587,93 +694,6 @@
       "add iodine to the dry food": {
        "en": "You can see colours better in a solution, and only starch is tested with iodine.",
        "zh": "在溶液中更容易看清颜色，而且碘液只能检测淀粉。"
-      }
-     }
-    },
-    {
-     "q": "Fibre is...",
-     "qzh": "纤维是……",
-     "options": [
-      "the part of plant food that cannot be digested",
-      "a mineral for strong bones",
-      "a type of fat"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
-      "a mineral for strong bones": "对骨骼有益的矿物质",
-      "a type of fat": "一种脂肪"
-     },
-     "why": {
-      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
-      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
-     },
-     "wrong": {
-      "a mineral for strong bones": {
-       "en": "That is calcium, a mineral.",
-       "zh": "那是钙，一种矿物质。"
-      },
-      "a type of fat": {
-       "en": "Fat stores energy. Fibre gives no energy at all.",
-       "zh": "脂肪储存能量。纤维完全不提供能量。"
-      }
-     }
-    },
-    {
-     "q": "Which nutrient is needed for growth and repair?",
-     "qzh": "哪种营养素用于生长和修复？",
-     "options": [
-      "protein",
-      "carbohydrate",
-      "fibre"
-     ],
-     "answer": 0,
-     "ozh": {
-      "protein": "蛋白质",
-      "carbohydrate": "碳水化合物",
-      "fibre": "纤维"
-     },
-     "why": {
-      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
-      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
-     },
-     "wrong": {
-      "carbohydrate": {
-       "en": "Carbohydrate gives ENERGY, not growth and repair.",
-       "zh": "碳水化合物提供能量，不是生长和修复。"
-      },
-      "fibre": {
-       "en": "Fibre cannot even be digested. It helps food move through the gut.",
-       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
-      }
-     }
-    },
-    {
-     "q": "Which food test needs HEAT?",
-     "qzh": "哪个食物检测需要加热？",
-     "options": [
-      "Benedict's test for sugar",
-      "iodine test for starch",
-      "biuret test for protein"
-     ],
-     "answer": 0,
-     "ozh": {
-      "Benedict's test for sugar": "本尼迪克特检测糖",
-      "iodine test for starch": "碘液检测淀粉",
-      "biuret test for protein": "双缩脲检测蛋白质"
-     },
-     "why": {
-      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
-      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
-     },
-     "wrong": {
-      "iodine test for starch": {
-       "en": "Iodine works straight away, no heating.",
-       "zh": "碘液马上起作用，不用加热。"
-      },
-      "biuret test for protein": {
-       "en": "Biuret works at room temperature: add and shake.",
-       "zh": "双缩脲在室温下就行：加入摇匀。"
       }
      }
     }

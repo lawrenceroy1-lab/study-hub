@@ -36,8 +36,7 @@
     "C3"
    ],
    "activities": [
-    "hw-20270112-science",
-    "science-1211-task"
+    "hw-20270112-science"
    ]
   },
   {
@@ -62,16 +61,14 @@
    "date": "2027-01-14",
    "kind": "homework",
    "title": {
-    "en": "Geography: Erosion, Transport and Deposition + Maths: Form Expressions; Formulae, Identities and Equations; Simplify Expressions and Directed Number",
-    "zh": "地理：侵蚀、搬运和沉积 + 数学：列代数式；公式、恒等式和方程；化简代数式与正负数"
+    "en": "Maths: Form Expressions; Formulae, Identities and Equations; Simplify Expressions and Directed Number",
+    "zh": "数学：列代数式；公式、恒等式和方程；化简代数式与正负数"
    },
    "book": [
-    "GE2",
     "MA1",
     "MA2"
    ],
    "activities": [
-    "hw-20270114-geography",
     "hw-20270114-maths"
    ]
   },
@@ -87,8 +84,24 @@
     "A8"
    ],
    "activities": [
-    "hw-20270115-science",
-    "science-1212-task"
+    "hw-20270115-science"
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "kind": "homework",
+   "title": {
+    "en": "Science: Colour; The Electromagnetic Spectrum + Geography: Erosion, Transport and Deposition",
+    "zh": "科学：颜色；电磁波谱 + 地理：侵蚀、搬运和沉积"
+   },
+   "book": [
+    "B7",
+    "B8",
+    "GE2"
+   ],
+   "activities": [
+    "hw-20270116-science",
+    "hw-20270116-geography"
    ]
   },
   {
@@ -113,1011 +126,6 @@
   }
  ],
  "activities": [
-  {
-   "id": "hw-20270111-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MR",
-   "title": {
-    "en": "Maths homework · MR3, MR4",
-    "zh": "数学作业 · MR3, MR4"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MR3, MR4), then answer.",
-    "zh": "先读数学课本页面（MR3, MR4），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on simplify ratios and the form 1 : n; compare ratios and fractions; solve problems.",
-    "zh": "我现在能回答关于化简比与 1 : n 形式；比较比和分数；解决问题的问题。"
-   },
-   "questions": [
-    {
-     "q": "Simplify 16 : 24",
-     "qzh": "化简 16 : 24",
-     "options": [
-      "8 : 12",
-      "2 : 3",
-      "3 : 2",
-      "8 : 1"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The highest common factor of 16 and 24 is 8. 16 ÷ 8 = 2, 24 ÷ 8 = 3. So 2 : 3.",
-      "zh": "16 和 24 的最大公因数是 8。16 ÷ 8 = 2，24 ÷ 8 = 3。所以是 2 : 3。"
-     },
-     "wrong": {
-      "8 : 12": {
-       "en": "Good start, but it can be simplified more: both still divide by 4.",
-       "zh": "开头对了，但还能再化简：两个数还能被 4 整除。"
-      },
-      "3 : 2": {
-       "en": "The order matters: keep the numbers in the same order as the question.",
-       "zh": "顺序很重要：数字顺序要和题目一样。"
-      },
-      "8 : 1": {
-       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
-       "zh": "化简是两个数除以同一个数，不是相减。"
-      }
-     }
-    },
-    {
-     "q": "Sweets are shared in the ratio 1 : 4. The first person gets 100. How many does the second person get?",
-     "qzh": "糖果按 1 : 4 分。第一个人得到 100 颗。第二个人得到多少颗？",
-     "options": [
-      "400",
-      "104",
-      "500"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "One part: 100 ÷ 1 = 100. Second person: 4 × 100 = 400.",
-      "zh": "一份：100 ÷ 1 = 100。第二个人：4 × 100 = 400。"
-     },
-     "wrong": {
-      "104": {
-       "en": "You added 4. Find one part first: 100 ÷ 1 = 100.",
-       "zh": "你加了 4。先求一份：100 ÷ 1 = 100。"
-      },
-      "500": {
-       "en": "That is the TOTAL. The question asks for the second person only.",
-       "zh": "那是总数。题目只问第二个人。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 25 : 100",
-     "qzh": "化简 25 : 100",
-     "options": [
-      "1 : 4",
-      "5 : 20",
-      "4 : 1",
-      "75 : 1"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The highest common factor of 25 and 100 is 25. 25 ÷ 25 = 1, 100 ÷ 25 = 4. So 1 : 4.",
-      "zh": "25 和 100 的最大公因数是 25。25 ÷ 25 = 1，100 ÷ 25 = 4。所以是 1 : 4。"
-     },
-     "wrong": {
-      "5 : 20": {
-       "en": "Good start, but it can be simplified more: both still divide by 5.",
-       "zh": "开头对了，但还能再化简：两个数还能被 5 整除。"
-      },
-      "4 : 1": {
-       "en": "The order matters: keep the numbers in the same order as the question.",
-       "zh": "顺序很重要：数字顺序要和题目一样。"
-      },
-      "75 : 1": {
-       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
-       "zh": "化简是两个数除以同一个数，不是相减。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 12 : 18",
-     "qzh": "化简 12 : 18",
-     "options": [
-      "6 : 9",
-      "2 : 3",
-      "3 : 2",
-      "6 : 1"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The highest common factor of 12 and 18 is 6. 12 ÷ 6 = 2, 18 ÷ 6 = 3. So 2 : 3.",
-      "zh": "12 和 18 的最大公因数是 6。12 ÷ 6 = 2，18 ÷ 6 = 3。所以是 2 : 3。"
-     },
-     "wrong": {
-      "6 : 9": {
-       "en": "Good start, but it can be simplified more: both still divide by 3.",
-       "zh": "开头对了，但还能再化简：两个数还能被 3 整除。"
-      },
-      "3 : 2": {
-       "en": "The order matters: keep the numbers in the same order as the question.",
-       "zh": "顺序很重要：数字顺序要和题目一样。"
-      },
-      "6 : 1": {
-       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
-       "zh": "化简是两个数除以同一个数，不是相减。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 36 : 48",
-     "qzh": "化简 36 : 48",
-     "options": [
-      "18 : 24",
-      "4 : 3",
-      "3 : 4",
-      "12 : 1"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "The highest common factor of 36 and 48 is 12. 36 ÷ 12 = 3, 48 ÷ 12 = 4. So 3 : 4.",
-      "zh": "36 和 48 的最大公因数是 12。36 ÷ 12 = 3，48 ÷ 12 = 4。所以是 3 : 4。"
-     },
-     "wrong": {
-      "18 : 24": {
-       "en": "Good start, but it can be simplified more: both still divide by 6.",
-       "zh": "开头对了，但还能再化简：两个数还能被 6 整除。"
-      },
-      "4 : 3": {
-       "en": "The order matters: keep the numbers in the same order as the question.",
-       "zh": "顺序很重要：数字顺序要和题目一样。"
-      },
-      "12 : 1": {
-       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
-       "zh": "化简是两个数除以同一个数，不是相减。"
-      }
-     }
-    },
-    {
-     "q": "Share £500 between squash and water in the ratio 1 : 4. How much does squash get?",
-     "qzh": "把 £500 按 1 : 4 分给 squash 和 water。squash 得多少？",
-     "options": [
-      "£100",
-      "£400",
-      "£500"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Total parts: 1 + 4 = 5. One part: £500 ÷ 5 = £100. squash: 1 × £100 = £100.",
-      "zh": "总份数：1 + 4 = 5。一份：£500 ÷ 5 = £100。squash：1 × £100 = £100。"
-     },
-     "wrong": {
-      "£400": {
-       "en": "That is water's share. The question asks for squash.",
-       "zh": "那是 water 的份额。题目问的是 squash。"
-      },
-      "£500": {
-       "en": "Divide by the TOTAL number of parts, 5, not by 1.",
-       "zh": "要除以总份数 5，不是 1。"
-      }
-     }
-    },
-    {
-     "q": "Write 2 : 9 in the form 1 : n",
-     "qzh": "把 2 : 9 写成 1 : n 的形式",
-     "options": [
-      "1 : 7",
-      "1 : 0.222",
-      "1 : 4.5",
-      "2 : 1"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Divide both by 2: 2 ÷ 2 = 1, 9 ÷ 2 = 4.5.",
-      "zh": "两个数都除以 2：2 ÷ 2 = 1，9 ÷ 2 = 4.5。"
-     },
-     "wrong": {
-      "1 : 7": {
-       "en": "Divide both numbers by the first number. Do not subtract.",
-       "zh": "两个数都除以第一个数，不要相减。"
-      },
-      "1 : 0.222": {
-       "en": "You divided 2 by 9. Divide 9 by 2 instead.",
-       "zh": "你算的是 2 ÷ 9。应该是 9 ÷ 2。"
-      },
-      "2 : 1": {
-       "en": "That is the form n : 1. The question asks for 1 : n.",
-       "zh": "那是 n : 1 的形式。题目要 1 : n。"
-      }
-     }
-    },
-    {
-     "q": "Write 4 : 10 in the form 1 : n",
-     "qzh": "把 4 : 10 写成 1 : n 的形式",
-     "options": [
-      "1 : 2.5",
-      "1 : 6",
-      "1 : 0.4",
-      "4 : 1"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Divide both by 4: 4 ÷ 4 = 1, 10 ÷ 4 = 2.5.",
-      "zh": "两个数都除以 4：4 ÷ 4 = 1，10 ÷ 4 = 2.5。"
-     },
-     "wrong": {
-      "1 : 6": {
-       "en": "Divide both numbers by the first number. Do not subtract.",
-       "zh": "两个数都除以第一个数，不要相减。"
-      },
-      "1 : 0.4": {
-       "en": "You divided 4 by 10. Divide 10 by 4 instead.",
-       "zh": "你算的是 4 ÷ 10。应该是 10 ÷ 4。"
-      },
-      "4 : 1": {
-       "en": "That is the form n : 1. The question asks for 1 : n.",
-       "zh": "那是 n : 1 的形式。题目要 1 : n。"
-      }
-     }
-    },
-    {
-     "q": "Write 5 : 12 in the form 1 : n",
-     "qzh": "把 5 : 12 写成 1 : n 的形式",
-     "options": [
-      "1 : 7",
-      "1 : 2.4",
-      "1 : 0.416",
-      "5 : 1"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Divide both by 5: 5 ÷ 5 = 1, 12 ÷ 5 = 2.4.",
-      "zh": "两个数都除以 5：5 ÷ 5 = 1，12 ÷ 5 = 2.4。"
-     },
-     "wrong": {
-      "1 : 7": {
-       "en": "Divide both numbers by the first number. Do not subtract.",
-       "zh": "两个数都除以第一个数，不要相减。"
-      },
-      "1 : 0.416": {
-       "en": "You divided 5 by 12. Divide 12 by 5 instead.",
-       "zh": "你算的是 5 ÷ 12。应该是 12 ÷ 5。"
-      },
-      "5 : 1": {
-       "en": "That is the form n : 1. The question asks for 1 : n.",
-       "zh": "那是 n : 1 的形式。题目要 1 : n。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 20 : 45",
-     "qzh": "化简 20 : 45",
-     "options": [
-      "9 : 4",
-      "4 : 9",
-      "25 : 1"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The highest common factor of 20 and 45 is 5. 20 ÷ 5 = 4, 45 ÷ 5 = 9. So 4 : 9.",
-      "zh": "20 和 45 的最大公因数是 5。20 ÷ 5 = 4，45 ÷ 5 = 9。所以是 4 : 9。"
-     },
-     "wrong": {
-      "9 : 4": {
-       "en": "The order matters: keep the numbers in the same order as the question.",
-       "zh": "顺序很重要：数字顺序要和题目一样。"
-      },
-      "25 : 1": {
-       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
-       "zh": "化简是两个数除以同一个数，不是相减。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270112-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "A",
-   "title": {
-    "en": "Science homework · A7, C3",
-    "zh": "科学作业 · A7, C3"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (A7, C3), then answer.",
-    "zh": "先读科学课本页面（A7, C3），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on states of matter, melting and boiling points; the digestive system.",
-    "zh": "我现在能回答关于物质的状态、熔点和沸点；消化系统的问题。"
-   },
-   "questions": [
-    {
-     "q": "Which organ makes bile?",
-     "qzh": "哪个器官产生胆汁？",
-     "options": [
-      "liver",
-      "stomach",
-      "large intestine"
-     ],
-     "answer": 0,
-     "ozh": {
-      "liver": "肝脏",
-      "stomach": "胃",
-      "large intestine": "大肠"
-     },
-     "why": {
-      "en": "The liver makes bile, which helps break fat into small droplets.",
-      "zh": "肝脏产生胆汁，帮助把脂肪分成小滴。"
-     },
-     "wrong": {
-      "stomach": {
-       "en": "The stomach makes acid and protease, not bile.",
-       "zh": "胃产生胃酸和蛋白酶，不产生胆汁。"
-      },
-      "large intestine": {
-       "en": "The large intestine absorbs water. It makes no bile.",
-       "zh": "大肠吸收水分，不产生胆汁。"
-      }
-     }
-    },
-    {
-     "q": "After the stomach, food goes to the...",
-     "qzh": "食物经过胃之后到……",
-     "options": [
-      "small intestine",
-      "large intestine",
-      "oesophagus"
-     ],
-     "answer": 0,
-     "ozh": {
-      "small intestine": "小肠",
-      "large intestine": "大肠",
-      "oesophagus": "食道"
-     },
-     "why": {
-      "en": "Stomach → small intestine. The small intestine finishes digestion and absorbs the nutrients.",
-      "zh": "胃 → 小肠。小肠完成消化并吸收营养。"
-     },
-     "wrong": {
-      "large intestine": {
-       "en": "The large intestine comes AFTER the small intestine.",
-       "zh": "大肠在小肠之后。"
-      },
-      "oesophagus": {
-       "en": "The oesophagus comes BEFORE the stomach: it carries food down from the mouth.",
-       "zh": "食道在胃之前：它把食物从口腔送下来。"
-      }
-     }
-    },
-    {
-     "q": "Mercury melts at -39 °C and boils at 357 °C. At 20 °C, mercury is a...",
-     "options": [
-      "liquid",
-      "solid",
-      "gas",
-      "mixture"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "20 is hotter than -39 but colder than 357, so it is between: liquid.",
-      "zh": "20 比 -39 热，比 357 冷，在两者之间：液体。"
-     },
-     "wrong": {
-      "solid": {
-       "en": "Mercury is only solid BELOW −39 °C. 20 °C is warmer than that, so it has melted.",
-       "zh": "汞只有低于 −39 °C 才是固体。20 °C 比这暖，已经熔化了。"
-      },
-      "gas": {
-       "en": "Mercury only becomes a gas above 357 °C. 20 °C is far below that.",
-       "zh": "汞要高于 357 °C 才变成气体。20 °C 远低于此。"
-      },
-      "mixture": {
-       "en": "Mercury is an element (Hg). The question asks about its STATE.",
-       "zh": "汞是单质（Hg）。题目问的是状态。"
-      }
-     },
-     "qzh": "汞在 -39 °C 熔化，在 357 °C 沸腾。在 20 °C 时汞是……",
-     "ozh": {
-      "liquid": "液体",
-      "solid": "固体",
-      "gas": "气体",
-      "mixture": "混合物"
-     },
-     "example": {
-      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
-      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
-     }
-    },
-    {
-     "q": "Room temperature is 20 °C. Melting point 50 °C. At room temperature it is a...",
-     "options": [
-      "liquid",
-      "solid"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "20 °C is below the melting point, so it has not melted: solid.",
-      "zh": "20 °C 低于熔点，还没熔化：固体。"
-     },
-     "wrong": {
-      "liquid": {
-       "en": "It would only be liquid ABOVE its melting point, 50 °C. Room temperature (20 °C) is below that.",
-       "zh": "只有高于熔点 50 °C 才是液体。室温 20 °C 比这低。"
-      }
-     },
-     "qzh": "室温是 20 °C，熔点是 50 °C。在室温下它是……",
-     "ozh": {
-      "liquid": "液体",
-      "solid": "固体"
-     }
-    },
-    {
-     "q": "Gas turning into liquid is called...",
-     "options": [
-      "boiling",
-      "condensing"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Cooling a gas turns it back to liquid: condensing.",
-      "zh": "气体冷却变回液体：凝结。"
-     },
-     "wrong": {
-      "boiling": {
-       "en": "Boiling is the opposite: liquid → gas.",
-       "zh": "沸腾正相反：液体 → 气体。"
-      }
-     },
-     "qzh": "气体变成液体叫……",
-     "ozh": {
-      "boiling": "沸腾",
-      "condensing": "凝结"
-     }
-    },
-    {
-     "q": "Put in order, smallest first: 12, -39, 0, -100, -5",
-     "options": [
-      "-100, -39, -5, 0, 12",
-      "-100, 0, -39, -5, 12",
-      "0, -5, -39, -100, 12",
-      "-5, -39, -100, 0, 12"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Negative numbers are smaller than 0. The bigger the number after the minus sign, the SMALLER it is: -100 < -39 < -5 < 0 < 12.",
-      "zh": "负数比 0 小。负号后面的数越大，这个数越小：-100 < -39 < -5 < 0 < 12。"
-     },
-     "wrong": {
-      "-100, 0, -39, -5, 12": {
-       "en": "0 is bigger than every negative number, so it must come after −39 and −5.",
-       "zh": "0 比所有负数都大，所以要排在 −39 和 −5 后面。"
-      },
-      "0, -5, -39, -100, 12": {
-       "en": "This orders the negatives as if they were positive. On a number line, −100 is furthest LEFT, so it is the smallest.",
-       "zh": "这把负数当成正数来排了。在数轴上 −100 在最左边，所以最小。"
-      },
-      "-5, -39, -100, 0, 12": {
-       "en": "−5 is the BIGGEST negative here (closest to 0), not the smallest. −100 is the smallest.",
-       "zh": "−5 是这里最大的负数（最靠近 0），不是最小的。−100 最小。"
-      }
-     },
-     "qzh": "从小到大排列：12、-39、0、-100、-5"
-    },
-    {
-     "q": "Aluminium melts at 660 °C, boils at 2520 °C. At 1500 °C it is...",
-     "options": [
-      "solid",
-      "liquid",
-      "gas",
-      "a compound"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "1500 is above 660 (melted) but below 2520 (not boiling). Between = liquid.",
-      "zh": "1500 高于 660（已熔化），低于 2520（没沸腾）。在中间 = 液体。"
-     },
-     "wrong": {
-      "solid": {
-       "en": "Below 660 °C it would be solid. 1500 °C is ABOVE the melting point, so it has melted.",
-       "zh": "低于 660 °C 才是固体。1500 °C 高于熔点，已经熔化了。"
-      },
-      "gas": {
-       "en": "It only becomes a gas above 2520 °C. 1500 °C is below the boiling point.",
-       "zh": "要高于 2520 °C 才变成气体。1500 °C 低于沸点。"
-      },
-      "a compound": {
-       "en": "Aluminium is an element, and heating does not change that. The question is about its STATE.",
-       "zh": "铝是单质，加热不会改变这一点。题目问的是状态。"
-      }
-     },
-     "qzh": "铝在 660 °C 熔化，在 2520 °C 沸腾。在 1500 °C 时它是……",
-     "ozh": {
-      "solid": "固体",
-      "liquid": "液体",
-      "gas": "气体",
-      "a compound": "化合物"
-     },
-     "example": {
-      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
-      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
-     }
-    },
-    {
-     "q": "Which TWO elements are liquids at 1000 °C?",
-     "options": [
-      "aluminium and magnesium",
-      "aluminium and aluminium",
-      "iron and mercury",
-      "mercury and magnesium"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Liquid = hotter than the melting point but colder than the boiling point. Aluminium: 660 to 2520. Magnesium: 650 to 1100. 1000 is inside both.",
-      "zh": "液体 = 比熔点高、比沸点低。铝：660 到 2520。镁：650 到 1100。1000 在两个范围里面。"
-     },
-     "context": "Melting point / boiling point (°C): aluminium 660 / 2520, iron 1540 / 2760, magnesium 650 / 1100, mercury -39 / 357",
-     "wrong": {
-      "aluminium and aluminium": {
-       "en": "This names the same element twice. The question asks for TWO different elements.",
-       "zh": "这把同一种元素说了两次。题目要两种不同的元素。"
-      },
-      "iron and mercury": {
-       "en": "Iron melts at about 1538 °C, so at 1000 °C it is still SOLID. Mercury boils at 357 °C, so at 1000 °C it is a GAS.",
-       "zh": "铁约 1538 °C 才熔化，1000 °C 时还是固体。汞 357 °C 就沸腾，1000 °C 时是气体。"
-      },
-      "mercury and magnesium": {
-       "en": "Magnesium is liquid at 1000 °C, but mercury boils at 357 °C, so it is a GAS by 1000 °C.",
-       "zh": "镁在 1000 °C 是液体，但汞 357 °C 就沸腾，到 1000 °C 是气体。"
-      }
-     },
-     "qzh": "在 1000 °C 时，哪两种元素是液体？",
-     "ozh": {
-      "aluminium and magnesium": "铝和镁",
-      "aluminium and aluminium": "铝和铝",
-      "iron and mercury": "铁和汞",
-      "mercury and magnesium": "汞和镁"
-     },
-     "example": {
-      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
-      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
-     }
-    },
-    {
-     "q": "In a liquid, the particles are...",
-     "options": [
-      "touching but random, and they slide",
-      "in neat rows, only wiggling",
-      "far apart and moving fast",
-      "not moving at all"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Solid = neat rows. Liquid = touching, random, sliding. Gas = far apart.",
-      "zh": "固体 = 整齐排列。液体 = 挨着、随机、滑动。气体 = 离得很远。"
-     },
-     "wrong": {
-      "in neat rows, only wiggling": {
-       "en": "Neat rows that only vibrate describes a SOLID.",
-       "zh": "整齐排列、只能振动的是固体。"
-      },
-      "far apart and moving fast": {
-       "en": "Far apart and fast describes a GAS.",
-       "zh": "离得远、运动快的是气体。"
-      },
-      "not moving at all": {
-       "en": "Particles are ALWAYS moving, even in a solid (they vibrate).",
-       "zh": "粒子一直在运动，就算在固体里也在振动。"
-      }
-     },
-     "qzh": "在液体里，粒子……",
-     "ozh": {
-      "touching but random, and they slide": "互相接触但杂乱，能滑动",
-      "in neat rows, only wiggling": "整齐排列，只能振动",
-      "far apart and moving fast": "离得很远，运动很快",
-      "not moving at all": "完全不动"
-     },
-     "example": {
-      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
-      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
-     }
-    },
-    {
-     "q": "Which is the right order?",
-     "qzh": "哪个顺序是对的？",
-     "options": [
-      "mouth, oesophagus, stomach, small intestine",
-      "mouth, stomach, oesophagus, small intestine",
-      "mouth, oesophagus, large intestine, stomach"
-     ],
-     "answer": 0,
-     "ozh": {
-      "mouth, oesophagus, stomach, small intestine": "口腔、食道、胃、小肠",
-      "mouth, stomach, oesophagus, small intestine": "口腔、胃、食道、小肠",
-      "mouth, oesophagus, large intestine, stomach": "口腔、食道、大肠、胃"
-     },
-     "why": {
-      "en": "The oesophagus carries food from the mouth to the stomach, then it goes to the small intestine.",
-      "zh": "食道把食物从口腔送到胃，然后到小肠。"
-     },
-     "wrong": {
-      "mouth, stomach, oesophagus, small intestine": {
-       "en": "The oesophagus must come before the stomach: it is the pipe that leads there.",
-       "zh": "食道必须在胃之前：它是通往胃的管道。"
-      },
-      "mouth, oesophagus, large intestine, stomach": {
-       "en": "The large intestine is near the end, after the small intestine.",
-       "zh": "大肠在末端，在小肠之后。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "science-1211-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "States and temperature · Write or draw",
-    "zh": "物态与温度 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "States and temperature",
-      "zh": "物态与温度"
-     },
-     "q": "A substance melts at twelve degrees Celsius and boils at sixty-one degrees Celsius. What state is it at thirty degrees Celsius? Explain.",
-     "qzh": "一种物质的熔点是 12°C，沸点是 61°C。它在 30°C 时是什么状态？请解释。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "Liquid. 30°C is above its melting point but below its boiling point.",
-       "zh": "液态。30°C 高于熔点，但低于沸点。"
-      }
-     ],
-     "answer": "Liquid. 30°C is above its melting point but below its boiling point.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about states and temperature.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   },
-   "subject": "science"
-  },
-  {
-   "id": "hw-20270114-geography",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🌍",
-   "subject": "geography",
-   "part": "GE",
-   "title": {
-    "en": "Geography homework · GE2",
-    "zh": "地理作业 · GE2"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Geography Book pages first (GE2), then answer.",
-    "zh": "先读地理课本页面（GE2），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on erosion, transport and deposition.",
-    "zh": "我现在能回答关于侵蚀、搬运和沉积的问题。"
-   },
-   "questions": [
-    {
-     "q": "The force of the water hits the bank and pushes air into cracks. Which erosion process is this?",
-     "qzh": "水的力量撞击河岸，把空气压进裂缝。这是哪种侵蚀过程？",
-     "options": [
-      "hydraulic action",
-      "attrition",
-      "saltation"
-     ],
-     "answer": 0,
-     "ozh": {
-      "hydraulic action": "水力作用",
-      "attrition": "碰撞磨圆",
-      "saltation": "跃移"
-     },
-     "why": {
-      "en": "Hydraulic action is the power of the water itself. Air squeezed into cracks makes them bigger.",
-      "zh": "水力作用就是水本身的力量。被压进裂缝的空气让裂缝变大。"
-     },
-     "wrong": {
-      "attrition": {
-       "en": "Attrition is rocks hitting each other.",
-       "zh": "碰撞是石头互相撞击。"
-      },
-      "saltation": {
-       "en": "Saltation is a way of TRANSPORTING, not eroding.",
-       "zh": "跃移是搬运方式，不是侵蚀。"
-      }
-     }
-    },
-    {
-     "q": "Why does river water often look brown after heavy rain?",
-     "qzh": "为什么大雨后河水常常是棕色的？",
-     "options": [
-      "lots of silt and clay carried in suspension",
-      "the river is carrying boulders by traction",
-      "the water has dissolved the fish"
-     ],
-     "answer": 0,
-     "ozh": {
-      "lots of silt and clay carried in suspension": "大量悬移的粉砂和黏土",
-      "the river is carrying boulders by traction": "河流在推移大石头",
-      "the water has dissolved the fish": "水把鱼溶解了"
-     },
-     "why": {
-      "en": "Fast flood water picks up fine soil and carries it floating in the water: suspension.",
-      "zh": "湍急的洪水卷起细土，让它浮在水里：悬移。"
-     },
-     "wrong": {
-      "the river is carrying boulders by traction": {
-       "en": "Boulders roll on the bed. They do not colour the water.",
-       "zh": "大石头在河底滚，不会让水变色。"
-      },
-      "the water has dissolved the fish": {
-       "en": "Rivers do not dissolve fish!",
-       "zh": "河水不会溶解鱼！"
-      }
-     }
-    },
-    {
-     "q": "Which one is a way of TRANSPORT, not erosion?",
-     "qzh": "哪个是搬运方式，不是侵蚀？",
-     "options": [
-      "saltation",
-      "abrasion",
-      "hydraulic action"
-     ],
-     "answer": 0,
-     "ozh": {
-      "saltation": "跃移",
-      "abrasion": "刮擦",
-      "hydraulic action": "水力作用"
-     },
-     "why": {
-      "en": "Saltation is pebbles bouncing along: a way of moving the load.",
-      "zh": "跃移是卵石跳着前进：一种移动负载的方式。"
-     },
-     "wrong": {
-      "abrasion": {
-       "en": "Abrasion wears away the bed: erosion.",
-       "zh": "刮擦磨掉河床：是侵蚀。"
-      },
-      "hydraulic action": {
-       "en": "Hydraulic action is the force of water: erosion.",
-       "zh": "水力作用是水的力量：是侵蚀。"
-      }
-     }
-    },
-    {
-     "q": "Why does a river deposit its load?",
-     "qzh": "河流为什么会沉积负载？",
-     "options": [
-      "it slows down and loses energy",
-      "it speeds up after rain",
-      "the water gets colder"
-     ],
-     "answer": 0,
-     "ozh": {
-      "it slows down and loses energy": "它变慢、失去能量",
-      "it speeds up after rain": "下雨后它变快",
-      "the water gets colder": "水变冷了"
-     },
-     "why": {
-      "en": "A slower river has less energy, so it cannot carry as much and drops the heaviest load first.",
-      "zh": "河流变慢就失去能量，带不动那么多，先放下最重的负载。"
-     },
-     "wrong": {
-      "it speeds up after rain": {
-       "en": "Faster water has MORE energy, so it carries more and erodes more.",
-       "zh": "水更快就有更多能量，搬运更多、侵蚀更多。"
-      },
-      "the water gets colder": {
-       "en": "Temperature is not the reason. Speed and energy are.",
-       "zh": "原因不是温度，是速度和能量。"
-      }
-     }
-    },
-    {
-     "q": "Rocks in a river bang into each other and become smaller and rounder. Which process is this?",
-     "qzh": "河里的石头互相碰撞，变得更小更圆。这是哪种过程？",
-     "options": [
-      "attrition",
-      "abrasion",
-      "solution"
-     ],
-     "answer": 0,
-     "ozh": {
-      "attrition": "碰撞磨圆",
-      "abrasion": "刮擦",
-      "solution": "溶蚀"
-     },
-     "why": {
-      "en": "Attrition is when the rocks hit EACH OTHER. That is why stones downstream are small and round.",
-      "zh": "碰撞磨圆就是石头互相撞击。所以下游的石头又小又圆。"
-     },
-     "wrong": {
-      "abrasion": {
-       "en": "Abrasion is rocks scraping the BED and BANKS, not each other.",
-       "zh": "刮擦是石头擦河床和河岸，不是互相撞。"
-      },
-      "solution": {
-       "en": "Solution is dissolving rock in water.",
-       "zh": "溶蚀是岩石溶解在水里。"
-      }
-     }
-    },
-    {
-     "q": "Rocks carried by the river scrape against the river bed like sandpaper. Which process is this?",
-     "qzh": "河水带着的石头像砂纸一样刮擦河床。这是哪种过程？",
-     "options": [
-      "abrasion",
-      "attrition",
-      "solution"
-     ],
-     "answer": 0,
-     "ozh": {
-      "abrasion": "刮擦",
-      "attrition": "碰撞磨圆",
-      "solution": "溶蚀"
-     },
-     "why": {
-      "en": "Abrasion: the load rubs against the bed and banks and wears them away.",
-      "zh": "刮擦：负载摩擦河床和河岸，把它们磨掉。"
-     },
-     "wrong": {
-      "attrition": {
-       "en": "Attrition is rocks hitting each other, not the bed.",
-       "zh": "碰撞是石头互撞，不是擦河床。"
-      },
-      "solution": {
-       "en": "Solution is dissolving rock.",
-       "zh": "溶蚀是溶解岩石。"
-      }
-     }
-    },
-    {
-     "q": "Which erosion process works best on limestone and chalk?",
-     "qzh": "哪种侵蚀过程对石灰岩和白垩最有效？",
-     "options": [
-      "solution",
-      "traction",
-      "deposition"
-     ],
-     "answer": 0,
-     "ozh": {
-      "solution": "溶蚀",
-      "traction": "推移",
-      "deposition": "沉积"
-     },
-     "why": {
-      "en": "Limestone and chalk slowly dissolve in slightly acidic river water: solution.",
-      "zh": "石灰岩和白垩在略带酸性的河水里慢慢溶解：溶蚀。"
-     },
-     "wrong": {
-      "traction": {
-       "en": "Traction is rolling boulders, a type of transport.",
-       "zh": "推移是滚动大石头，是一种搬运。"
-      },
-      "deposition": {
-       "en": "Deposition is dropping load, not eroding.",
-       "zh": "沉积是放下负载，不是侵蚀。"
-      }
-     }
-    },
-    {
-     "q": "Where does a river deposit most material?",
-     "qzh": "河流在哪里沉积最多？",
-     "options": [
-      "where it slows down, such as the inside of a bend",
-      "where it flows fastest",
-      "at the top of a waterfall"
-     ],
-     "answer": 0,
-     "ozh": {
-      "where it slows down, such as the inside of a bend": "变慢的地方，比如弯道内侧",
-      "where it flows fastest": "流得最快的地方",
-      "at the top of a waterfall": "瀑布顶上"
-     },
-     "why": {
-      "en": "Deposition happens where the water slows and loses energy, such as the inside of a bend or the mouth.",
-      "zh": "在水变慢、失去能量的地方沉积，比如弯道内侧或河口。"
-     },
-     "wrong": {
-      "where it flows fastest": {
-       "en": "Fast water has the most energy, so it erodes rather than deposits.",
-       "zh": "快速的水能量最大，所以是侵蚀而不是沉积。"
-      },
-      "at the top of a waterfall": {
-       "en": "Water is fast at a waterfall, so it erodes there.",
-       "zh": "瀑布处水很快，所以那里是侵蚀。"
-      }
-     }
-    },
-    {
-     "q": "Large boulders rolled along the river bed are moved by...",
-     "qzh": "沿河床滚动的大石头靠……移动",
-     "options": [
-      "traction",
-      "suspension",
-      "solution"
-     ],
-     "answer": 0,
-     "ozh": {
-      "traction": "推移",
-      "suspension": "悬移",
-      "solution": "溶移"
-     },
-     "why": {
-      "en": "Traction is the rolling of the biggest, heaviest load along the bed.",
-      "zh": "推移是最大最重的负载沿河床滚动。"
-     },
-     "wrong": {
-      "suspension": {
-       "en": "Suspension is for tiny particles floating in the water.",
-       "zh": "悬移是细小颗粒浮在水里。"
-      },
-      "solution": {
-       "en": "Solution is for dissolved minerals.",
-       "zh": "溶移是溶解的矿物质。"
-      }
-     }
-    },
-    {
-     "q": "A small stream flows into the River Severn. The small stream is a...",
-     "qzh": "一条小溪流入塞文河。这条小溪是……",
-     "options": [
-      "tributary",
-      "mouth",
-      "watershed"
-     ],
-     "answer": 0,
-     "ozh": {
-      "tributary": "支流",
-      "mouth": "河口",
-      "watershed": "分水岭"
-     },
-     "why": {
-      "en": "A smaller river that joins a bigger one is a tributary.",
-      "zh": "汇入大河的小河是支流。"
-     },
-     "wrong": {
-      "mouth": {
-       "en": "The mouth is where a river reaches the sea.",
-       "zh": "河口是河流入海的地方。"
-      },
-      "watershed": {
-       "en": "The watershed is high land at the edge of a basin.",
-       "zh": "分水岭是流域边缘的高地。"
-      }
-     }
-    }
-   ]
-  },
   {
    "id": "class-20270113-maths",
    "type": "hwquiz",
@@ -1789,725 +797,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "hw-20270114-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MA",
-   "title": {
-    "en": "Maths homework · MA1, MA2",
-    "zh": "数学作业 · MA1, MA2"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MA1, MA2), then answer.",
-    "zh": "先读数学课本页面（MA1, MA2），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on form expressions; formulae, identities and equations; simplify expressions and directed number.",
-    "zh": "我现在能回答关于列代数式；公式、恒等式和方程；化简代数式与正负数的问题。"
-   },
-   "questions": [
-    {
-     "q": "What is 5n + 2n?",
-     "qzh": "5n + 2n 是什么？",
-     "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
-     ],
-     "answer": 0,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
-     "why": {
-      "en": "An expression has no = sign, like 3x + 2.",
-      "zh": "代数式没有等号，比如 3x + 2。"
-     },
-     "wrong": {
-      "equation": {
-       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
-      },
-      "formula": {
-       "en": "A formula links different quantities, like A = l × w for area.",
-       "zh": "公式连接不同的量，比如面积 A = l × w。"
-      },
-      "identity": {
-       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
-      }
-     }
-    },
-    {
-     "q": "What is 4y − 3?",
-     "qzh": "4y − 3 是什么？",
-     "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
-     ],
-     "answer": 0,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
-     "why": {
-      "en": "An expression has no = sign, like 3x + 2.",
-      "zh": "代数式没有等号，比如 3x + 2。"
-     },
-     "wrong": {
-      "equation": {
-       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
-      },
-      "formula": {
-       "en": "A formula links different quantities, like A = l × w for area.",
-       "zh": "公式连接不同的量，比如面积 A = l × w。"
-      },
-      "identity": {
-       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 5x − 2y + x + 6y",
-     "qzh": "化简 5x − 2y + x + 6y",
-     "options": [
-      "10xy",
-      "6x + 6y",
-      "6x + 4y",
-      "4x + 4y"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Collect like terms: x terms 5 + 1 = 6, y terms −2 + 6 = 4. Answer: 6x + 4y.",
-      "zh": "合并同类项：x 项 5 + 1 = 6，y 项 −2 + 6 = 4。答案：6x + 4y。"
-     },
-     "wrong": {
-      "10xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
-      },
-      "6x + 6y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "4x + 4y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 7x − y − 3x − 4y",
-     "qzh": "化简 7x − y − 3x − 4y",
-     "options": [
-      "−xy",
-      "4x + 3y",
-      "4x − 5y",
-      "10x − 5y"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Collect like terms: x terms 7 + −3 = 4, y terms −1 + −4 = −5. Answer: 4x − 5y.",
-      "zh": "合并同类项：x 项 7 + −3 = 4，y 项 −1 + −4 = −5。答案：4x − 5y。"
-     },
-     "wrong": {
-      "−xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
-      },
-      "4x + 3y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "10x − 5y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
-      }
-     }
-    },
-    {
-     "q": "What is A = l × w?",
-     "qzh": "A = l × w 是什么？",
-     "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
-     ],
-     "answer": 2,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
-     "why": {
-      "en": "A formula links different quantities, like A = l × w for area.",
-      "zh": "公式连接不同的量，比如面积 A = l × w。"
-     },
-     "wrong": {
-      "expression": {
-       "en": "An expression has no = sign, like 3x + 2.",
-       "zh": "代数式没有等号，比如 3x + 2。"
-      },
-      "equation": {
-       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
-      },
-      "identity": {
-       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
-      }
-     }
-    },
-    {
-     "q": "What is 2x + 1 = 7?",
-     "qzh": "2x + 1 = 7 是什么？",
-     "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
-     ],
-     "answer": 1,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
-     "why": {
-      "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-      "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
-     },
-     "wrong": {
-      "expression": {
-       "en": "An expression has no = sign, like 3x + 2.",
-       "zh": "代数式没有等号，比如 3x + 2。"
-      },
-      "formula": {
-       "en": "A formula links different quantities, like A = l × w for area.",
-       "zh": "公式连接不同的量，比如面积 A = l × w。"
-      },
-      "identity": {
-       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 3x + 4y − x + 2y",
-     "qzh": "化简 3x + 4y − x + 2y",
-     "options": [
-      "8xy",
-      "2x + 8y",
-      "4x + 6y",
-      "2x + 6y"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Collect like terms: x terms 3 + −1 = 2, y terms 4 + 2 = 6. Answer: 2x + 6y.",
-      "zh": "合并同类项：x 项 3 + −1 = 2，y 项 4 + 2 = 6。答案：2x + 6y。"
-     },
-     "wrong": {
-      "8xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
-      },
-      "2x + 8y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "4x + 6y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
-      }
-     }
-    },
-    {
-     "q": "Simplify −2x + 5y + 6x − 3y",
-     "qzh": "化简 −2x + 5y + 6x − 3y",
-     "options": [
-      "4x + 2y",
-      "6xy",
-      "4x + 8y",
-      "−8x + 2y"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Collect like terms: x terms −2 + 6 = 4, y terms 5 + −3 = 2. Answer: 4x + 2y.",
-      "zh": "合并同类项：x 项 −2 + 6 = 4，y 项 5 + −3 = 2。答案：4x + 2y。"
-     },
-     "wrong": {
-      "6xy": {
-       "en": "x and y are not like terms, so they cannot be joined into xy.",
-       "zh": "x 和 y 不是同类项，不能合成 xy。"
-      },
-      "4x + 8y": {
-       "en": "Check the sign in front of each y term: it belongs to the term after it.",
-       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
-      },
-      "−8x + 2y": {
-       "en": "Add the x terms: the sign before each term goes with it.",
-       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
-      }
-     }
-    },
-    {
-     "q": "What is v = u + at?",
-     "qzh": "v = u + at 是什么？",
-     "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
-     ],
-     "answer": 2,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
-     "why": {
-      "en": "A formula links different quantities, like A = l × w for area.",
-      "zh": "公式连接不同的量，比如面积 A = l × w。"
-     },
-     "wrong": {
-      "expression": {
-       "en": "An expression has no = sign, like 3x + 2.",
-       "zh": "代数式没有等号，比如 3x + 2。"
-      },
-      "equation": {
-       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
-      },
-      "identity": {
-       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
-      }
-     }
-    },
-    {
-     "q": "What is 3(x + 2) ≡ 3x + 6?",
-     "qzh": "3(x + 2) ≡ 3x + 6 是什么？",
-     "options": [
-      "expression",
-      "equation",
-      "formula",
-      "identity"
-     ],
-     "answer": 3,
-     "ozh": {
-      "expression": "代数式",
-      "equation": "方程",
-      "formula": "公式",
-      "identity": "恒等式"
-     },
-     "why": {
-      "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
-      "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
-     },
-     "wrong": {
-      "expression": {
-       "en": "An expression has no = sign, like 3x + 2.",
-       "zh": "代数式没有等号，比如 3x + 2。"
-      },
-      "equation": {
-       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
-       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
-      },
-      "formula": {
-       "en": "A formula links different quantities, like A = l × w for area.",
-       "zh": "公式连接不同的量，比如面积 A = l × w。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270115-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "C",
-   "title": {
-    "en": "Science homework · C4, A8",
-    "zh": "科学作业 · C4, A8"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (C4, A8), then answer.",
-    "zh": "先读科学课本页面（C4, A8），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on mechanical and chemical digestion: enzymes; planning an investigation.",
-    "zh": "我现在能回答关于物理消化与化学消化：酶；设计实验的问题。"
-   },
-   "questions": [
-    {
-     "q": "Why must large food molecules be digested?",
-     "qzh": "为什么大的食物分子必须被消化？",
-     "options": [
-      "they are too big to pass into the blood",
-      "they taste bad",
-      "they are poisonous"
-     ],
-     "answer": 0,
-     "ozh": {
-      "they are too big to pass into the blood": "它们太大，不能进入血液",
-      "they taste bad": "它们味道不好",
-      "they are poisonous": "它们有毒"
-     },
-     "why": {
-      "en": "Macromolecules like starch and protein are too big to pass through the gut wall. Small soluble molecules can be absorbed.",
-      "zh": "淀粉、蛋白质等大分子太大，不能通过肠壁。小的可溶分子才能被吸收。"
-     },
-     "wrong": {
-      "they taste bad": {
-       "en": "Taste has nothing to do with it: the problem is SIZE.",
-       "zh": "和味道无关：问题在于大小。"
-      },
-      "they are poisonous": {
-       "en": "Starch, protein and fat are not poisons; they are nutrients.",
-       "zh": "淀粉、蛋白质和脂肪不是毒物，是营养素。"
-      }
-     }
-    },
-    {
-     "q": "Which enzyme breaks down protein?",
-     "qzh": "哪种酶分解蛋白质？",
-     "options": [
-      "protease",
-      "lipase",
-      "amylase"
-     ],
-     "answer": 0,
-     "ozh": {
-      "protease": "蛋白酶",
-      "lipase": "脂肪酶",
-      "amylase": "淀粉酶"
-     },
-     "why": {
-      "en": "PROTease works on PROTein, making amino acids.",
-      "zh": "蛋白酶作用于蛋白质，产生氨基酸。"
-     },
-     "wrong": {
-      "lipase": {
-       "en": "Lipase breaks down fats (lipids).",
-       "zh": "脂肪酶分解脂肪（脂质）。"
-      },
-      "amylase": {
-       "en": "Amylase breaks down starch.",
-       "zh": "淀粉酶分解淀粉。"
-      }
-     }
-    },
-    {
-     "q": "Amylase breaks down starch into...",
-     "qzh": "淀粉酶把淀粉分解成……",
-     "options": [
-      "sugars",
-      "amino acids",
-      "glycerol"
-     ],
-     "answer": 0,
-     "ozh": {
-      "sugars": "糖",
-      "amino acids": "氨基酸",
-      "glycerol": "甘油"
-     },
-     "why": {
-      "en": "Amylase is a carbohydrase: starch → sugars. It is in saliva, which is why bread tastes sweet when chewed long.",
-      "zh": "淀粉酶是碳水化合物酶：淀粉 → 糖。唾液里有它，所以面包嚼久了会变甜。"
-     },
-     "wrong": {
-      "amino acids": {
-       "en": "Amino acids come from protein.",
-       "zh": "氨基酸来自蛋白质。"
-      },
-      "glycerol": {
-       "en": "Glycerol comes from fat.",
-       "zh": "甘油来自脂肪。"
-      }
-     }
-    },
-    {
-     "q": "In the metal-heating test, what is the ONE thing you change?",
-     "options": [
-      "the type of metal",
-      "the mass after heating",
-      "the colour of the flame",
-      "the change in mass"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A fair test changes only ONE thing, the independent variable, so you know that thing caused the result. Here you change the TYPE of metal and keep everything else the same.",
-      "zh": "公平测试只改变一样东西（自变量），这样才知道结果是它造成的。这里改变的是金属的种类，其他都保持不变。"
-     },
-     "wrong": {
-      "the mass after heating": {
-       "en": "The mass after heating is what you MEASURE (the dependent variable), the result.",
-       "zh": "加热后的质量是你测量的东西（因变量），是结果。"
-      },
-      "the colour of the flame": {
-       "en": "The flame is not what is being tested, and changing it would make the test unfair.",
-       "zh": "火焰不是要测试的东西，改变它会让测试不公平。"
-      },
-      "the change in mass": {
-       "en": "The change in mass is the RESULT you work out, not something you choose.",
-       "zh": "质量变化是你算出来的结果，不是你选的。"
-      }
-     },
-     "qzh": "在加热金属的实验里，你只改变的那一样是什么？",
-     "ozh": {
-      "the type of metal": "金属的种类",
-      "the mass after heating": "加热后的质量",
-      "the colour of the flame": "火焰的颜色",
-      "the change in mass": "质量的变化"
-     },
-     "example": {
-      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
-      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
-     }
-    },
-    {
-     "q": "In a fair test, the thing you CHANGE is the...",
-     "options": [
-      "independent variable",
-      "control variable"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "In a fair test you CHANGE one thing, the independent variable, MEASURE one thing (dependent), and keep everything else the SAME (control variables).",
-      "zh": "公平测试里你改变一样东西（自变量），测量一样东西（因变量），其他都保持不变（控制变量）。"
-     },
-     "wrong": {
-      "control variable": {
-       "en": "Control variables are the things you keep the SAME, not the one you change.",
-       "zh": "控制变量是保持不变的东西，不是你改变的那个。"
-      }
-     },
-     "qzh": "在公平测试里，你改变的东西叫……",
-     "ozh": {
-      "independent variable": "自变量",
-      "control variable": "控制变量"
-     }
-    },
-    {
-     "q": "Chewing food is an example of...",
-     "qzh": "咀嚼食物是……的例子",
-     "options": [
-      "mechanical digestion",
-      "chemical digestion",
-      "absorption"
-     ],
-     "answer": 0,
-     "ozh": {
-      "mechanical digestion": "物理消化",
-      "chemical digestion": "化学消化",
-      "absorption": "吸收"
-     },
-     "why": {
-      "en": "Chewing breaks food into smaller pieces but does not change the substances: mechanical digestion.",
-      "zh": "咀嚼把食物分成小块，但不改变物质：物理消化。"
-     },
-     "wrong": {
-      "chemical digestion": {
-       "en": "Chemical digestion uses enzymes to make NEW smaller molecules. Teeth do not do that.",
-       "zh": "化学消化用酶产生新的小分子。牙齿做不到。"
-      },
-      "absorption": {
-       "en": "Absorption is food moving into the blood, in the small intestine.",
-       "zh": "吸收是食物在小肠进入血液。"
-      }
-     }
-    },
-    {
-     "q": "In a fair test, the variables you keep the SAME are the...",
-     "options": [
-      "independent variable",
-      "dependent variable",
-      "results",
-      "control variables"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "C-M-S: Change one, Measure one, keep the rest the Same (control).",
-      "zh": "C-M-S：改变一个，测量一个，其他保持不变（控制变量）。"
-     },
-     "wrong": {
-      "independent variable": {
-       "en": "The independent variable is the ONE thing you CHANGE.",
-       "zh": "自变量是你改变的那一样。"
-      },
-      "dependent variable": {
-       "en": "The dependent variable is what you MEASURE.",
-       "zh": "因变量是你测量的东西。"
-      },
-      "results": {
-       "en": "Results are the measurements you record, not variables you hold steady.",
-       "zh": "结果是记录的测量值，不是保持不变的变量。"
-      }
-     },
-     "qzh": "在公平测试里，保持不变的变量叫……",
-     "ozh": {
-      "independent variable": "自变量",
-      "dependent variable": "因变量",
-      "results": "结果",
-      "control variables": "控制变量"
-     },
-     "example": {
-      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
-      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
-     }
-    },
-    {
-     "q": "Lipase breaks down fats into...",
-     "qzh": "脂肪酶把脂肪分解成……",
-     "options": [
-      "fatty acids and glycerol",
-      "amino acids",
-      "simple sugars"
-     ],
-     "answer": 0,
-     "ozh": {
-      "fatty acids and glycerol": "脂肪酸和甘油",
-      "amino acids": "氨基酸",
-      "simple sugars": "单糖"
-     },
-     "why": {
-      "en": "Lipase works on lipids (fats). The products are fatty acids and glycerol.",
-      "zh": "脂肪酶作用于脂质（脂肪），产物是脂肪酸和甘油。"
-     },
-     "wrong": {
-      "amino acids": {
-       "en": "Amino acids come from protein, made by protease.",
-       "zh": "氨基酸来自蛋白质，由蛋白酶分解。"
-      },
-      "simple sugars": {
-       "en": "Sugars come from carbohydrates, made by carbohydrases like amylase.",
-       "zh": "糖来自碳水化合物，由淀粉酶等碳水化合物酶分解。"
-      }
-     }
-    },
-    {
-     "q": "The first column of a results table is...",
-     "options": [
-      "what you change",
-      "what you measure"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The first column is always the independent variable, what you CHANGE. The results you measure go in the columns after it.",
-      "zh": "第一列永远是自变量，就是你改变的东西。测量的结果放在后面的列。"
-     },
-     "wrong": {
-      "what you measure": {
-       "en": "What you measure is the RESULT. It goes in the later columns.",
-       "zh": "测量的是结果，放在后面的列。"
-      }
-     },
-     "qzh": "结果表的第一列是……",
-     "ozh": {
-      "what you change": "你改变的东西",
-      "what you measure": "你测量的东西"
-     }
-    },
-    {
-     "q": "An enzyme is...",
-     "qzh": "酶是……",
-     "options": [
-      "a biological catalyst that speeds up reactions",
-      "a nutrient that gives energy",
-      "a type of fibre"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a biological catalyst that speeds up reactions": "加快反应的生物催化剂",
-      "a nutrient that gives energy": "提供能量的营养素",
-      "a type of fibre": "一种纤维"
-     },
-     "why": {
-      "en": "Enzymes are biological catalysts: they speed up chemical reactions in the body and are not used up.",
-      "zh": "酶是生物催化剂：加快体内的化学反应，本身不被消耗。"
-     },
-     "wrong": {
-      "a nutrient that gives energy": {
-       "en": "That describes carbohydrate.",
-       "zh": "那是碳水化合物。"
-      },
-      "a type of fibre": {
-       "en": "Fibre cannot be digested. Enzymes DO the digesting.",
-       "zh": "纤维不能被消化。是酶在做消化。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "science-1212-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Planning a fair test · Write or draw",
-    "zh": "设计公平实验 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Planning a fair test",
-      "zh": "设计公平实验"
-     },
-     "q": "You test how water temperature affects the time sugar takes to dissolve. What do you change, what do you measure, and what do you keep the same?",
-     "qzh": "研究水温如何影响糖溶解所需时间。改变什么、测量什么、保持什么不变？",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "Change water temperature. Measure the time to dissolve. Keep the amount of sugar and the volume of water the same.",
-       "zh": "改变水温，测量溶解所需时间，保持糖的用量和水的体积不变。"
-      }
-     ],
-     "answer": "Change water temperature. Measure the time to dissolve. Keep the amount of sugar and the volume of water the same.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about planning a fair test.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   },
-   "subject": "science"
   },
   {
    "id": "class-20270117-maths",
@@ -3479,6 +1768,2008 @@
       "a waterfall": {
        "en": "Waterfalls are in the upper course.",
        "zh": "瀑布在上游。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270111-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MR",
+   "title": {
+    "en": "Maths homework · MR3, MR4",
+    "zh": "数学作业 · MR3, MR4"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MR3, MR4), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MR3, MR4），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on simplify ratios and the form 1 : n; compare ratios and fractions; solve problems.",
+    "zh": "我现在能回答关于化简比与 1 : n 形式；比较比和分数；解决问题的问题。"
+   },
+   "questions": [
+    {
+     "q": "Boys to girls is 3 : 5. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 3 : 5。男生占全班的几分之几？",
+     "options": [
+      "3/5",
+      "5/8",
+      "1/3",
+      "3/8"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 3 + 5 = 8 parts in total, and 3 are boys: 3/8.",
+      "zh": "一共 3 + 5 = 8 份，男生占 3 份：3/8。"
+     },
+     "wrong": {
+      "3/5": {
+       "en": "3/5 compares boys to GIRLS. A fraction of the class needs the TOTAL (8) on the bottom.",
+       "zh": "3/5 是男生比女生。占全班的分数，分母要用总数（8）。"
+      },
+      "5/8": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/3": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 16 : 24",
+     "qzh": "化简 16 : 24",
+     "options": [
+      "8 : 12",
+      "2 : 3",
+      "3 : 2",
+      "8 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The highest common factor of 16 and 24 is 8. 16 ÷ 8 = 2, 24 ÷ 8 = 3. So 2 : 3.",
+      "zh": "16 和 24 的最大公因数是 8。16 ÷ 8 = 2，24 ÷ 8 = 3。所以是 2 : 3。"
+     },
+     "wrong": {
+      "8 : 12": {
+       "en": "Good start, but it can be simplified more: both still divide by 4.",
+       "zh": "开头对了，但还能再化简：两个数还能被 4 整除。"
+      },
+      "3 : 2": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "8 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 7 : 2. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 7 : 2。男生占全班的几分之几？",
+     "options": [
+      "7/2",
+      "2/9",
+      "1/7",
+      "7/9"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 7 + 2 = 9 parts in total, and 7 are boys: 7/9.",
+      "zh": "一共 7 + 2 = 9 份，男生占 7 份：7/9。"
+     },
+     "wrong": {
+      "7/2": {
+       "en": "7/2 compares boys to GIRLS. A fraction of the class needs the TOTAL (9) on the bottom.",
+       "zh": "7/2 是男生比女生。占全班的分数，分母要用总数（9）。"
+      },
+      "2/9": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/7": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 25 : 100",
+     "qzh": "化简 25 : 100",
+     "options": [
+      "1 : 4",
+      "5 : 20",
+      "4 : 1",
+      "75 : 1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The highest common factor of 25 and 100 is 25. 25 ÷ 25 = 1, 100 ÷ 25 = 4. So 1 : 4.",
+      "zh": "25 和 100 的最大公因数是 25。25 ÷ 25 = 1，100 ÷ 25 = 4。所以是 1 : 4。"
+     },
+     "wrong": {
+      "5 : 20": {
+       "en": "Good start, but it can be simplified more: both still divide by 5.",
+       "zh": "开头对了，但还能再化简：两个数还能被 5 整除。"
+      },
+      "4 : 1": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "75 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 36 : 48",
+     "qzh": "化简 36 : 48",
+     "options": [
+      "18 : 24",
+      "4 : 3",
+      "3 : 4",
+      "12 : 1"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The highest common factor of 36 and 48 is 12. 36 ÷ 12 = 3, 48 ÷ 12 = 4. So 3 : 4.",
+      "zh": "36 和 48 的最大公因数是 12。36 ÷ 12 = 3，48 ÷ 12 = 4。所以是 3 : 4。"
+     },
+     "wrong": {
+      "18 : 24": {
+       "en": "Good start, but it can be simplified more: both still divide by 6.",
+       "zh": "开头对了，但还能再化简：两个数还能被 6 整除。"
+      },
+      "4 : 3": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "12 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Share £500 between squash and water in the ratio 1 : 4. How much does squash get?",
+     "qzh": "把 £500 按 1 : 4 分给 squash 和 water。squash 得多少？",
+     "options": [
+      "£100",
+      "£400",
+      "£500"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Total parts: 1 + 4 = 5. One part: £500 ÷ 5 = £100. squash: 1 × £100 = £100.",
+      "zh": "总份数：1 + 4 = 5。一份：£500 ÷ 5 = £100。squash：1 × £100 = £100。"
+     },
+     "wrong": {
+      "£400": {
+       "en": "That is water's share. The question asks for squash.",
+       "zh": "那是 water 的份额。题目问的是 squash。"
+      },
+      "£500": {
+       "en": "Divide by the TOTAL number of parts, 5, not by 1.",
+       "zh": "要除以总份数 5，不是 1。"
+      }
+     }
+    },
+    {
+     "q": "Write 4 : 10 in the form 1 : n",
+     "qzh": "把 4 : 10 写成 1 : n 的形式",
+     "options": [
+      "1 : 2.5",
+      "1 : 6",
+      "1 : 0.4",
+      "4 : 1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Divide both by 4: 4 ÷ 4 = 1, 10 ÷ 4 = 2.5.",
+      "zh": "两个数都除以 4：4 ÷ 4 = 1，10 ÷ 4 = 2.5。"
+     },
+     "wrong": {
+      "1 : 6": {
+       "en": "Divide both numbers by the first number. Do not subtract.",
+       "zh": "两个数都除以第一个数，不要相减。"
+      },
+      "1 : 0.4": {
+       "en": "You divided 4 by 10. Divide 10 by 4 instead.",
+       "zh": "你算的是 4 ÷ 10。应该是 10 ÷ 4。"
+      },
+      "4 : 1": {
+       "en": "That is the form n : 1. The question asks for 1 : n.",
+       "zh": "那是 n : 1 的形式。题目要 1 : n。"
+      }
+     }
+    },
+    {
+     "q": "Write 2 : 9 in the form 1 : n",
+     "qzh": "把 2 : 9 写成 1 : n 的形式",
+     "options": [
+      "1 : 7",
+      "1 : 0.222",
+      "1 : 4.5",
+      "2 : 1"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Divide both by 2: 2 ÷ 2 = 1, 9 ÷ 2 = 4.5.",
+      "zh": "两个数都除以 2：2 ÷ 2 = 1，9 ÷ 2 = 4.5。"
+     },
+     "wrong": {
+      "1 : 7": {
+       "en": "Divide both numbers by the first number. Do not subtract.",
+       "zh": "两个数都除以第一个数，不要相减。"
+      },
+      "1 : 0.222": {
+       "en": "You divided 2 by 9. Divide 9 by 2 instead.",
+       "zh": "你算的是 2 ÷ 9。应该是 9 ÷ 2。"
+      },
+      "2 : 1": {
+       "en": "That is the form n : 1. The question asks for 1 : n.",
+       "zh": "那是 n : 1 的形式。题目要 1 : n。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 20 : 45",
+     "qzh": "化简 20 : 45",
+     "options": [
+      "9 : 4",
+      "4 : 9",
+      "25 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The highest common factor of 20 and 45 is 5. 20 ÷ 5 = 4, 45 ÷ 5 = 9. So 4 : 9.",
+      "zh": "20 和 45 的最大公因数是 5。20 ÷ 5 = 4，45 ÷ 5 = 9。所以是 4 : 9。"
+     },
+     "wrong": {
+      "9 : 4": {
+       "en": "The order matters: keep the numbers in the same order as the question.",
+       "zh": "顺序很重要：数字顺序要和题目一样。"
+      },
+      "25 : 1": {
+       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
+       "zh": "化简是两个数除以同一个数，不是相减。"
+      }
+     }
+    },
+    {
+     "q": "Sweets are shared in the ratio 1 : 4. The first person gets 100. How many does the second person get?",
+     "qzh": "糖果按 1 : 4 分。第一个人得到 100 颗。第二个人得到多少颗？",
+     "options": [
+      "400",
+      "104",
+      "500"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "One part: 100 ÷ 1 = 100. Second person: 4 × 100 = 400.",
+      "zh": "一份：100 ÷ 1 = 100。第二个人：4 × 100 = 400。"
+     },
+     "wrong": {
+      "104": {
+       "en": "You added 4. Find one part first: 100 ÷ 1 = 100.",
+       "zh": "你加了 4。先求一份：100 ÷ 1 = 100。"
+      },
+      "500": {
+       "en": "That is the TOTAL. The question asks for the second person only.",
+       "zh": "那是总数。题目只问第二个人。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270112-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "A",
+   "title": {
+    "en": "Science homework · A7, C3",
+    "zh": "科学作业 · A7, C3"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (A7, C3), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（A7, C3），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on states of matter, melting and boiling points; the digestive system.",
+    "zh": "我现在能回答关于物质的状态、熔点和沸点；消化系统的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which TWO elements are liquids at 1000 °C?",
+     "options": [
+      "aluminium and magnesium",
+      "aluminium and aluminium",
+      "iron and mercury",
+      "mercury and magnesium"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Liquid = hotter than the melting point but colder than the boiling point. Aluminium: 660 to 2520. Magnesium: 650 to 1100. 1000 is inside both.",
+      "zh": "液体 = 比熔点高、比沸点低。铝：660 到 2520。镁：650 到 1100。1000 在两个范围里面。"
+     },
+     "context": "Melting point / boiling point (°C): aluminium 660 / 2520, iron 1540 / 2760, magnesium 650 / 1100, mercury -39 / 357",
+     "wrong": {
+      "aluminium and aluminium": {
+       "en": "This names the same element twice. The question asks for TWO different elements.",
+       "zh": "这把同一种元素说了两次。题目要两种不同的元素。"
+      },
+      "iron and mercury": {
+       "en": "Iron melts at about 1538 °C, so at 1000 °C it is still SOLID. Mercury boils at 357 °C, so at 1000 °C it is a GAS.",
+       "zh": "铁约 1538 °C 才熔化，1000 °C 时还是固体。汞 357 °C 就沸腾，1000 °C 时是气体。"
+      },
+      "mercury and magnesium": {
+       "en": "Magnesium is liquid at 1000 °C, but mercury boils at 357 °C, so it is a GAS by 1000 °C.",
+       "zh": "镁在 1000 °C 是液体，但汞 357 °C 就沸腾，到 1000 °C 是气体。"
+      }
+     },
+     "qzh": "在 1000 °C 时，哪两种元素是液体？",
+     "ozh": {
+      "aluminium and magnesium": "铝和镁",
+      "aluminium and aluminium": "铝和铝",
+      "iron and mercury": "铁和汞",
+      "mercury and magnesium": "汞和镁"
+     },
+     "example": {
+      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
+      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
+     },
+     "img": "lyra/a7-rule.svg"
+    },
+    {
+     "q": "After the stomach, food goes to the...",
+     "qzh": "食物经过胃之后到……",
+     "options": [
+      "small intestine",
+      "large intestine",
+      "oesophagus"
+     ],
+     "answer": 0,
+     "ozh": {
+      "small intestine": "小肠",
+      "large intestine": "大肠",
+      "oesophagus": "食道"
+     },
+     "why": {
+      "en": "Stomach → small intestine. The small intestine finishes digestion and absorbs the nutrients.",
+      "zh": "胃 → 小肠。小肠完成消化并吸收营养。"
+     },
+     "wrong": {
+      "large intestine": {
+       "en": "The large intestine comes AFTER the small intestine.",
+       "zh": "大肠在小肠之后。"
+      },
+      "oesophagus": {
+       "en": "The oesophagus comes BEFORE the stomach: it carries food down from the mouth.",
+       "zh": "食道在胃之前：它把食物从口腔送下来。"
+      }
+     }
+    },
+    {
+     "q": "Gas turning into a liquid is called...",
+     "options": [
+      "condensing",
+      "freezing",
+      "melting",
+      "boiling"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Gas → liquid = condensing.",
+      "zh": "气体 → 液体 = 冷凝。"
+     },
+     "wrong": {
+      "freezing": {
+       "en": "Freezing is liquid → solid.",
+       "zh": "凝固是液体 → 固体。"
+      },
+      "melting": {
+       "en": "Melting is solid → liquid.",
+       "zh": "熔化是固体 → 液体。"
+      },
+      "boiling": {
+       "en": "Boiling is liquid → gas, the opposite.",
+       "zh": "沸腾是液体 → 气体，正相反。"
+      }
+     },
+     "qzh": "气体变成液体叫……",
+     "ozh": {
+      "condensing": "凝结",
+      "freezing": "凝固",
+      "melting": "熔化",
+      "boiling": "沸腾"
+     },
+     "example": {
+      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
+      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
+     },
+     "img": "lyra/a1-particles.svg"
+    },
+    {
+     "q": "In a liquid, the particles are...",
+     "options": [
+      "touching but random, and they slide",
+      "in neat rows, only wiggling",
+      "far apart and moving fast",
+      "not moving at all"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Solid = neat rows. Liquid = touching, random, sliding. Gas = far apart.",
+      "zh": "固体 = 整齐排列。液体 = 挨着、随机、滑动。气体 = 离得很远。"
+     },
+     "wrong": {
+      "in neat rows, only wiggling": {
+       "en": "Neat rows that only vibrate describes a SOLID.",
+       "zh": "整齐排列、只能振动的是固体。"
+      },
+      "far apart and moving fast": {
+       "en": "Far apart and fast describes a GAS.",
+       "zh": "离得远、运动快的是气体。"
+      },
+      "not moving at all": {
+       "en": "Particles are ALWAYS moving, even in a solid (they vibrate).",
+       "zh": "粒子一直在运动，就算在固体里也在振动。"
+      }
+     },
+     "qzh": "在液体里，粒子……",
+     "ozh": {
+      "touching but random, and they slide": "互相接触但杂乱，能滑动",
+      "in neat rows, only wiggling": "整齐排列，只能振动",
+      "far apart and moving fast": "离得很远，运动很快",
+      "not moving at all": "完全不动"
+     },
+     "example": {
+      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
+      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
+     },
+     "img": "lyra/a1-particles.svg"
+    },
+    {
+     "q": "Where are most nutrients absorbed into the blood?",
+     "qzh": "大部分营养在哪里被吸收进血液？",
+     "options": [
+      "small intestine",
+      "large intestine",
+      "stomach"
+     ],
+     "answer": 0,
+     "ozh": {
+      "small intestine": "小肠",
+      "large intestine": "大肠",
+      "stomach": "胃"
+     },
+     "why": {
+      "en": "The small intestine is long and lined with villi, so digested food passes into the blood there.",
+      "zh": "小肠很长，内壁有绒毛，消化后的食物在那里进入血液。"
+     },
+     "wrong": {
+      "large intestine": {
+       "en": "The large intestine mainly absorbs WATER.",
+       "zh": "大肠主要吸收水分。"
+      },
+      "stomach": {
+       "en": "The stomach churns and starts digesting protein, but absorbs very little.",
+       "zh": "胃搅拌并开始消化蛋白质，但吸收很少。"
+      }
+     }
+    },
+    {
+     "q": "Which is the right order?",
+     "qzh": "哪个顺序是对的？",
+     "options": [
+      "mouth, oesophagus, stomach, small intestine",
+      "mouth, stomach, oesophagus, small intestine",
+      "mouth, oesophagus, large intestine, stomach"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mouth, oesophagus, stomach, small intestine": "口腔、食道、胃、小肠",
+      "mouth, stomach, oesophagus, small intestine": "口腔、胃、食道、小肠",
+      "mouth, oesophagus, large intestine, stomach": "口腔、食道、大肠、胃"
+     },
+     "why": {
+      "en": "The oesophagus carries food from the mouth to the stomach, then it goes to the small intestine.",
+      "zh": "食道把食物从口腔送到胃，然后到小肠。"
+     },
+     "wrong": {
+      "mouth, stomach, oesophagus, small intestine": {
+       "en": "The oesophagus must come before the stomach: it is the pipe that leads there.",
+       "zh": "食道必须在胃之前：它是通往胃的管道。"
+      },
+      "mouth, oesophagus, large intestine, stomach": {
+       "en": "The large intestine is near the end, after the small intestine.",
+       "zh": "大肠在末端，在小肠之后。"
+      }
+     }
+    },
+    {
+     "q": "The removal of undigested food from the body as faeces is called...",
+     "qzh": "把未消化的食物以粪便形式排出体外叫……",
+     "options": [
+      "egestion",
+      "absorption",
+      "digestion"
+     ],
+     "answer": 0,
+     "ozh": {
+      "egestion": "排遗",
+      "absorption": "吸收",
+      "digestion": "消化"
+     },
+     "why": {
+      "en": "Egestion = undigested food leaving the body through the anus.",
+      "zh": "排遗 = 未消化的食物通过肛门离开身体。"
+     },
+     "wrong": {
+      "absorption": {
+       "en": "Absorption is digested food moving from the intestine into the blood.",
+       "zh": "吸收是消化后的食物从肠道进入血液。"
+      },
+      "digestion": {
+       "en": "Digestion is breaking food down, not removing it.",
+       "zh": "消化是分解食物，不是排出食物。"
+      }
+     }
+    },
+    {
+     "q": "What does stomach acid do?",
+     "qzh": "胃酸的作用是？",
+     "options": [
+      "kills germs in food",
+      "absorbs water",
+      "makes bile"
+     ],
+     "answer": 0,
+     "ozh": {
+      "kills germs in food": "杀死食物中的细菌",
+      "absorbs water": "吸收水分",
+      "makes bile": "产生胆汁"
+     },
+     "why": {
+      "en": "Hydrochloric acid in the stomach kills most bacteria in food and helps protease work.",
+      "zh": "胃里的盐酸杀死食物中的大部分细菌，并帮助蛋白酶工作。"
+     },
+     "wrong": {
+      "absorbs water": {
+       "en": "Water is absorbed in the large intestine.",
+       "zh": "水在大肠被吸收。"
+      },
+      "makes bile": {
+       "en": "Bile is made by the liver.",
+       "zh": "胆汁由肝脏产生。"
+      }
+     }
+    },
+    {
+     "q": "Which temperature is the coldest?",
+     "options": [
+      "-40 °C",
+      "-5 °C",
+      "0 °C",
+      "12 °C"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "On a number line, the further LEFT a number is, the smaller (colder) it is. −40 is furthest left: −40 < −5 < 0 < 12.",
+      "zh": "数轴上越往左越小（越冷）。−40 在最左边：−40 < −5 < 0 < 12。"
+     },
+     "wrong": {
+      "-5 °C": {
+       "en": "−5 °C is below freezing, but −40 is 35 degrees colder.",
+       "zh": "−5 °C 低于冰点，但 −40 °C 还要冷 35 度。"
+      },
+      "0 °C": {
+       "en": "0 °C is warmer than any negative temperature.",
+       "zh": "0 °C 比任何负温度都暖。"
+      },
+      "12 °C": {
+       "en": "12 °C is above zero, the warmest here.",
+       "zh": "12 °C 在零度以上，是这里最暖的。"
+      }
+     },
+     "qzh": "哪个温度最冷？",
+     "example": {
+      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
+      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
+     },
+     "img": "lyra/a7-rule.svg"
+    },
+    {
+     "q": "Gas turning into liquid is called...",
+     "options": [
+      "boiling",
+      "condensing"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Cooling a gas turns it back to liquid: condensing.",
+      "zh": "气体冷却变回液体：凝结。"
+     },
+     "wrong": {
+      "boiling": {
+       "en": "Boiling is the opposite: liquid → gas.",
+       "zh": "沸腾正相反：液体 → 气体。"
+      }
+     },
+     "qzh": "气体变成液体叫……",
+     "ozh": {
+      "boiling": "沸腾",
+      "condensing": "凝结"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270114-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MA",
+   "title": {
+    "en": "Maths homework · MA1, MA2",
+    "zh": "数学作业 · MA1, MA2"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MA1, MA2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MA1, MA2），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on form expressions; formulae, identities and equations; simplify expressions and directed number.",
+    "zh": "我现在能回答关于列代数式；公式、恒等式和方程；化简代数式与正负数的问题。"
+   },
+   "questions": [
+    {
+     "q": "Simplify 7x − y − 3x − 4y",
+     "qzh": "化简 7x − y − 3x − 4y",
+     "options": [
+      "−xy",
+      "4x + 3y",
+      "4x − 5y",
+      "10x − 5y"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Collect like terms: x terms 7 + −3 = 4, y terms −1 + −4 = −5. Answer: 4x − 5y.",
+      "zh": "合并同类项：x 项 7 + −3 = 4，y 项 −1 + −4 = −5。答案：4x − 5y。"
+     },
+     "wrong": {
+      "−xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "4x + 3y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "10x − 5y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "What is v = u + at?",
+     "qzh": "v = u + at 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 2,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "A formula links different quantities, like A = l × w for area.",
+      "zh": "公式连接不同的量，比如面积 A = l × w。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 4x + 2y − 6x + y",
+     "qzh": "化简 4x + 2y − 6x + y",
+     "options": [
+      "xy",
+      "−2x + 3y",
+      "−2x + 5y",
+      "10x + 3y"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Collect like terms: x terms 4 + −6 = −2, y terms 2 + 1 = 3. Answer: −2x + 3y.",
+      "zh": "合并同类项：x 项 4 + −6 = −2，y 项 2 + 1 = 3。答案：−2x + 3y。"
+     },
+     "wrong": {
+      "xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "−2x + 5y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "10x + 3y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 3x + 4y − x + 2y",
+     "qzh": "化简 3x + 4y − x + 2y",
+     "options": [
+      "8xy",
+      "2x + 8y",
+      "4x + 6y",
+      "2x + 6y"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Collect like terms: x terms 3 + −1 = 2, y terms 4 + 2 = 6. Answer: 2x + 6y.",
+      "zh": "合并同类项：x 项 3 + −1 = 2，y 项 4 + 2 = 6。答案：2x + 6y。"
+     },
+     "wrong": {
+      "8xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "2x + 8y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "4x + 6y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "Simplify −2x + 5y + 6x − 3y",
+     "qzh": "化简 −2x + 5y + 6x − 3y",
+     "options": [
+      "4x + 2y",
+      "6xy",
+      "4x + 8y",
+      "−8x + 2y"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Collect like terms: x terms −2 + 6 = 4, y terms 5 + −3 = 2. Answer: 4x + 2y.",
+      "zh": "合并同类项：x 项 −2 + 6 = 4，y 项 5 + −3 = 2。答案：4x + 2y。"
+     },
+     "wrong": {
+      "6xy": {
+       "en": "x and y are not like terms, so they cannot be joined into xy.",
+       "zh": "x 和 y 不是同类项，不能合成 xy。"
+      },
+      "4x + 8y": {
+       "en": "Check the sign in front of each y term: it belongs to the term after it.",
+       "zh": "检查每个 y 项前的符号：符号属于它后面的项。"
+      },
+      "−8x + 2y": {
+       "en": "Add the x terms: the sign before each term goes with it.",
+       "zh": "把 x 项相加：每项前面的符号跟着这一项。"
+      }
+     }
+    },
+    {
+     "q": "What is 5n + 2n?",
+     "qzh": "5n + 2n 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "An expression has no = sign, like 3x + 2.",
+      "zh": "代数式没有等号，比如 3x + 2。"
+     },
+     "wrong": {
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "What is 4y − 3?",
+     "qzh": "4y − 3 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "An expression has no = sign, like 3x + 2.",
+      "zh": "代数式没有等号，比如 3x + 2。"
+     },
+     "wrong": {
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "What is 2x + 1 = 7?",
+     "qzh": "2x + 1 = 7 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 1,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+      "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "What is A = l × w?",
+     "qzh": "A = l × w 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 2,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "A formula links different quantities, like A = l × w for area.",
+      "zh": "公式连接不同的量，比如面积 A = l × w。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "identity": {
+       "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+       "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+      }
+     }
+    },
+    {
+     "q": "What is 3(x + 2) ≡ 3x + 6?",
+     "qzh": "3(x + 2) ≡ 3x + 6 是什么？",
+     "options": [
+      "expression",
+      "equation",
+      "formula",
+      "identity"
+     ],
+     "answer": 3,
+     "ozh": {
+      "expression": "代数式",
+      "equation": "方程",
+      "formula": "公式",
+      "identity": "恒等式"
+     },
+     "why": {
+      "en": "An identity is true for EVERY value: 2(x + 1) ≡ 2x + 2. It uses the ≡ sign.",
+      "zh": "恒等式对所有值都成立：2(x + 1) ≡ 2x + 2。用 ≡ 号。"
+     },
+     "wrong": {
+      "expression": {
+       "en": "An expression has no = sign, like 3x + 2.",
+       "zh": "代数式没有等号，比如 3x + 2。"
+      },
+      "equation": {
+       "en": "An equation has = and is true only for certain values: 2x + 1 = 7 only when x = 3.",
+       "zh": "方程有等号，只在某些值时成立：2x + 1 = 7 只在 x = 3 时成立。"
+      },
+      "formula": {
+       "en": "A formula links different quantities, like A = l × w for area.",
+       "zh": "公式连接不同的量，比如面积 A = l × w。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270115-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "C",
+   "title": {
+    "en": "Science homework · C4, A8",
+    "zh": "科学作业 · C4, A8"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (C4, A8), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（C4, A8），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on mechanical and chemical digestion: enzymes; planning an investigation.",
+    "zh": "我现在能回答关于物理消化与化学消化：酶；设计实验的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which enzyme breaks down protein?",
+     "qzh": "哪种酶分解蛋白质？",
+     "options": [
+      "protease",
+      "lipase",
+      "amylase"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protease": "蛋白酶",
+      "lipase": "脂肪酶",
+      "amylase": "淀粉酶"
+     },
+     "why": {
+      "en": "PROTease works on PROTein, making amino acids.",
+      "zh": "蛋白酶作用于蛋白质，产生氨基酸。"
+     },
+     "wrong": {
+      "lipase": {
+       "en": "Lipase breaks down fats (lipids).",
+       "zh": "脂肪酶分解脂肪（脂质）。"
+      },
+      "amylase": {
+       "en": "Amylase breaks down starch.",
+       "zh": "淀粉酶分解淀粉。"
+      }
+     }
+    },
+    {
+     "q": "Amylase breaks down starch into...",
+     "qzh": "淀粉酶把淀粉分解成……",
+     "options": [
+      "sugars",
+      "amino acids",
+      "glycerol"
+     ],
+     "answer": 0,
+     "ozh": {
+      "sugars": "糖",
+      "amino acids": "氨基酸",
+      "glycerol": "甘油"
+     },
+     "why": {
+      "en": "Amylase is a carbohydrase: starch → sugars. It is in saliva, which is why bread tastes sweet when chewed long.",
+      "zh": "淀粉酶是碳水化合物酶：淀粉 → 糖。唾液里有它，所以面包嚼久了会变甜。"
+     },
+     "wrong": {
+      "amino acids": {
+       "en": "Amino acids come from protein.",
+       "zh": "氨基酸来自蛋白质。"
+      },
+      "glycerol": {
+       "en": "Glycerol comes from fat.",
+       "zh": "甘油来自脂肪。"
+      }
+     }
+    },
+    {
+     "q": "The first column of a results table is...",
+     "options": [
+      "what you change",
+      "what you measure"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The first column is always the independent variable, what you CHANGE. The results you measure go in the columns after it.",
+      "zh": "第一列永远是自变量，就是你改变的东西。测量的结果放在后面的列。"
+     },
+     "wrong": {
+      "what you measure": {
+       "en": "What you measure is the RESULT. It goes in the later columns.",
+       "zh": "测量的是结果，放在后面的列。"
+      }
+     },
+     "qzh": "结果表的第一列是……",
+     "ozh": {
+      "what you change": "你改变的东西",
+      "what you measure": "你测量的东西"
+     }
+    },
+    {
+     "q": "In a fair test, the thing you CHANGE is the...",
+     "options": [
+      "independent variable",
+      "control variable"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "In a fair test you CHANGE one thing, the independent variable, MEASURE one thing (dependent), and keep everything else the SAME (control variables).",
+      "zh": "公平测试里你改变一样东西（自变量），测量一样东西（因变量），其他都保持不变（控制变量）。"
+     },
+     "wrong": {
+      "control variable": {
+       "en": "Control variables are the things you keep the SAME, not the one you change.",
+       "zh": "控制变量是保持不变的东西，不是你改变的那个。"
+      }
+     },
+     "qzh": "在公平测试里，你改变的东西叫……",
+     "ozh": {
+      "independent variable": "自变量",
+      "control variable": "控制变量"
+     }
+    },
+    {
+     "q": "In the metal-heating test, what is the ONE thing you change?",
+     "options": [
+      "the type of metal",
+      "the mass after heating",
+      "the colour of the flame",
+      "the change in mass"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A fair test changes only ONE thing, the independent variable, so you know that thing caused the result. Here you change the TYPE of metal and keep everything else the same.",
+      "zh": "公平测试只改变一样东西（自变量），这样才知道结果是它造成的。这里改变的是金属的种类，其他都保持不变。"
+     },
+     "wrong": {
+      "the mass after heating": {
+       "en": "The mass after heating is what you MEASURE (the dependent variable), the result.",
+       "zh": "加热后的质量是你测量的东西（因变量），是结果。"
+      },
+      "the colour of the flame": {
+       "en": "The flame is not what is being tested, and changing it would make the test unfair.",
+       "zh": "火焰不是要测试的东西，改变它会让测试不公平。"
+      },
+      "the change in mass": {
+       "en": "The change in mass is the RESULT you work out, not something you choose.",
+       "zh": "质量变化是你算出来的结果，不是你选的。"
+      }
+     },
+     "qzh": "在加热金属的实验里，你只改变的那一样是什么？",
+     "ozh": {
+      "the type of metal": "金属的种类",
+      "the mass after heating": "加热后的质量",
+      "the colour of the flame": "火焰的颜色",
+      "the change in mass": "质量的变化"
+     },
+     "example": {
+      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
+      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
+     },
+     "img": "lyra/a8-fair.svg"
+    },
+    {
+     "q": "An enzyme is...",
+     "qzh": "酶是……",
+     "options": [
+      "a biological catalyst that speeds up reactions",
+      "a nutrient that gives energy",
+      "a type of fibre"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a biological catalyst that speeds up reactions": "加快反应的生物催化剂",
+      "a nutrient that gives energy": "提供能量的营养素",
+      "a type of fibre": "一种纤维"
+     },
+     "why": {
+      "en": "Enzymes are biological catalysts: they speed up chemical reactions in the body and are not used up.",
+      "zh": "酶是生物催化剂：加快体内的化学反应，本身不被消耗。"
+     },
+     "wrong": {
+      "a nutrient that gives energy": {
+       "en": "That describes carbohydrate.",
+       "zh": "那是碳水化合物。"
+      },
+      "a type of fibre": {
+       "en": "Fibre cannot be digested. Enzymes DO the digesting.",
+       "zh": "纤维不能被消化。是酶在做消化。"
+      }
+     }
+    },
+    {
+     "q": "In a fair test, the variables you keep the SAME are the...",
+     "options": [
+      "independent variable",
+      "dependent variable",
+      "results",
+      "control variables"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "C-M-S: Change one, Measure one, keep the rest the Same (control).",
+      "zh": "C-M-S：改变一个，测量一个，其他保持不变（控制变量）。"
+     },
+     "wrong": {
+      "independent variable": {
+       "en": "The independent variable is the ONE thing you CHANGE.",
+       "zh": "自变量是你改变的那一样。"
+      },
+      "dependent variable": {
+       "en": "The dependent variable is what you MEASURE.",
+       "zh": "因变量是你测量的东西。"
+      },
+      "results": {
+       "en": "Results are the measurements you record, not variables you hold steady.",
+       "zh": "结果是记录的测量值，不是保持不变的变量。"
+      }
+     },
+     "qzh": "在公平测试里，保持不变的变量叫……",
+     "ozh": {
+      "independent variable": "自变量",
+      "dependent variable": "因变量",
+      "results": "结果",
+      "control variables": "控制变量"
+     },
+     "example": {
+      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
+      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
+     },
+     "img": "lyra/a8-fair.svg"
+    },
+    {
+     "q": "Why must large food molecules be digested?",
+     "qzh": "为什么大的食物分子必须被消化？",
+     "options": [
+      "they are too big to pass into the blood",
+      "they taste bad",
+      "they are poisonous"
+     ],
+     "answer": 0,
+     "ozh": {
+      "they are too big to pass into the blood": "它们太大，不能进入血液",
+      "they taste bad": "它们味道不好",
+      "they are poisonous": "它们有毒"
+     },
+     "why": {
+      "en": "Macromolecules like starch and protein are too big to pass through the gut wall. Small soluble molecules can be absorbed.",
+      "zh": "淀粉、蛋白质等大分子太大，不能通过肠壁。小的可溶分子才能被吸收。"
+     },
+     "wrong": {
+      "they taste bad": {
+       "en": "Taste has nothing to do with it: the problem is SIZE.",
+       "zh": "和味道无关：问题在于大小。"
+      },
+      "they are poisonous": {
+       "en": "Starch, protein and fat are not poisons; they are nutrients.",
+       "zh": "淀粉、蛋白质和脂肪不是毒物，是营养素。"
+      }
+     }
+    },
+    {
+     "q": "Chewing food is an example of...",
+     "qzh": "咀嚼食物是……的例子",
+     "options": [
+      "mechanical digestion",
+      "chemical digestion",
+      "absorption"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mechanical digestion": "物理消化",
+      "chemical digestion": "化学消化",
+      "absorption": "吸收"
+     },
+     "why": {
+      "en": "Chewing breaks food into smaller pieces but does not change the substances: mechanical digestion.",
+      "zh": "咀嚼把食物分成小块，但不改变物质：物理消化。"
+     },
+     "wrong": {
+      "chemical digestion": {
+       "en": "Chemical digestion uses enzymes to make NEW smaller molecules. Teeth do not do that.",
+       "zh": "化学消化用酶产生新的小分子。牙齿做不到。"
+      },
+      "absorption": {
+       "en": "Absorption is food moving into the blood, in the small intestine.",
+       "zh": "吸收是食物在小肠进入血液。"
+      }
+     }
+    },
+    {
+     "q": "Lipase breaks down fats into...",
+     "qzh": "脂肪酶把脂肪分解成……",
+     "options": [
+      "fatty acids and glycerol",
+      "amino acids",
+      "simple sugars"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fatty acids and glycerol": "脂肪酸和甘油",
+      "amino acids": "氨基酸",
+      "simple sugars": "单糖"
+     },
+     "why": {
+      "en": "Lipase works on lipids (fats). The products are fatty acids and glycerol.",
+      "zh": "脂肪酶作用于脂质（脂肪），产物是脂肪酸和甘油。"
+     },
+     "wrong": {
+      "amino acids": {
+       "en": "Amino acids come from protein, made by protease.",
+       "zh": "氨基酸来自蛋白质，由蛋白酶分解。"
+      },
+      "simple sugars": {
+       "en": "Sugars come from carbohydrates, made by carbohydrases like amylase.",
+       "zh": "糖来自碳水化合物，由淀粉酶等碳水化合物酶分解。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270116-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "B",
+   "title": {
+    "en": "Science homework · B7, B8",
+    "zh": "科学作业 · B7, B8"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (B7, B8), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（B7, B8），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on colour; the electromagnetic spectrum.",
+    "zh": "我现在能回答关于颜色；电磁波谱的问题。"
+   },
+   "questions": [
+    {
+     "q": "Red light + green light = ?",
+     "options": [
+      "yellow",
+      "cyan",
+      "magenta",
+      "white"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Adding coloured LIGHT: red + green = yellow, red + blue = magenta, green + blue = cyan, and all three = white.",
+      "zh": "光的颜色相加：红 + 绿 = 黄，红 + 蓝 = 品红，绿 + 蓝 = 青，三种都加 = 白。"
+     },
+     "wrong": {
+      "cyan": {
+       "en": "Cyan is green + BLUE.",
+       "zh": "青色是绿 + 蓝。"
+      },
+      "magenta": {
+       "en": "Magenta is red + BLUE.",
+       "zh": "品红是红 + 蓝。"
+      },
+      "white": {
+       "en": "White needs all THREE primaries: red + green + blue.",
+       "zh": "白光要三种原色都有：红 + 绿 + 蓝。"
+      }
+     },
+     "qzh": "红光 + 绿光 = ？",
+     "ozh": {
+      "yellow": "青色",
+      "cyan": "黄色",
+      "magenta": "品红色",
+      "white": "白色"
+     },
+     "example": {
+      "en": "Red + green light = yellow. Red + blue = magenta. Green + blue = cyan. All three = white.",
+      "zh": "红光 + 绿光 = 黄光。红 + 蓝 = 品红。绿 + 蓝 = 青。三种一起 = 白光。"
+     },
+     "img": "lyra/b7-mixing.svg"
+    },
+    {
+     "q": "Red light + blue light = ?",
+     "options": [
+      "cyan",
+      "magenta"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Adding coloured light: red + blue = magenta (pinky purple).",
+      "zh": "光的颜色相加：红 + 蓝 = 品红（粉紫色）。"
+     },
+     "wrong": {
+      "cyan": {
+       "en": "Cyan is GREEN + blue, not red + blue.",
+       "zh": "青色是绿 + 蓝，不是红 + 蓝。"
+      }
+     },
+     "qzh": "红光 + 蓝光 = ？",
+     "ozh": {
+      "cyan": "青色",
+      "magenta": "品红色"
+     }
+    },
+    {
+     "q": "A black T-shirt...",
+     "options": [
+      "absorbs all colours",
+      "reflects all colours"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "We see the colours an object REFLECTS. A black T-shirt absorbs every colour, so no light reflects into your eyes and it looks black.",
+      "zh": "我们看到的是物体反射的颜色。黑 T 恤吸收所有颜色，没有光反射进眼睛，所以看起来是黑的。"
+     },
+     "wrong": {
+      "reflects all colours": {
+       "en": "Reflecting all colours makes something look WHITE, the opposite.",
+       "zh": "反射所有颜色的东西看起来是白的，正相反。"
+      }
+     },
+     "qzh": "黑 T 恤……",
+     "ozh": {
+      "absorbs all colours": "吸收所有颜色",
+      "reflects all colours": "反射所有颜色"
+     }
+    },
+    {
+     "q": "Which is the correct order from low to high frequency?",
+     "options": [
+      "radio, microwave, infrared, visible, ultraviolet, X-ray, gamma",
+      "gamma, X-ray, ultraviolet, visible, infrared, microwave, radio",
+      "radio, infrared, microwave, visible, X-ray, ultraviolet, gamma",
+      "microwave, radio, visible, infrared, ultraviolet, gamma, X-ray"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Low to high frequency: Radio, Microwave, Infrared, Visible, Ultraviolet, X-ray, Gamma. Mnemonic: Rabbits Mate In Very Unusual eXpensive Gardens.",
+      "zh": "低频到高频：无线电波、微波、红外线、可见光、紫外线、X 光、伽马射线。记法：Rabbits Mate In Very Unusual eXpensive Gardens。"
+     },
+     "wrong": {
+      "gamma, X-ray, ultraviolet, visible, infrared, microwave, radio": {
+       "en": "This is the right list but from HIGH to low. The question asks low to high.",
+       "zh": "顺序对，但是从高到低。题目问的是从低到高。"
+      },
+      "radio, infrared, microwave, visible, X-ray, ultraviolet, gamma": {
+       "en": "Two pairs are swapped: microwave comes before infrared, and ultraviolet before X-ray.",
+       "zh": "有两对换了：微波在红外线前，紫外线在 X 光前。"
+      },
+      "microwave, radio, visible, infrared, ultraviolet, gamma, X-ray": {
+       "en": "Radio is the lowest, so it comes first. Infrared comes before visible, and X-ray before gamma.",
+       "zh": "无线电波最低，排第一。红外线在可见光前，X 光在伽马射线前。"
+      }
+     },
+     "qzh": "从低频到高频，哪个顺序是对的？",
+     "ozh": {
+      "radio, microwave, infrared, visible, ultraviolet, X-ray, gamma": "无线电波、微波、红外线、可见光、紫外线、X 光、伽马射线",
+      "gamma, X-ray, ultraviolet, visible, infrared, microwave, radio": "伽马射线、X 光、紫外线、可见光、红外线、微波、无线电波",
+      "radio, infrared, microwave, visible, X-ray, ultraviolet, gamma": "无线电波、红外线、微波、可见光、X 光、紫外线、伽马射线",
+      "microwave, radio, visible, infrared, ultraviolet, gamma, X-ray": "微波、无线电波、可见光、红外线、紫外线、伽马射线、X 光"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "Which EM wave is used to cook food and for radar?",
+     "options": [
+      "microwave",
+      "radio wave",
+      "visible light",
+      "gamma ray"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Microwaves: cooking, radar and satellite communication.",
+      "zh": "微波：烹饪、雷达和卫星通信。"
+     },
+     "wrong": {
+      "radio wave": {
+       "en": "Radio waves carry radio and TV broadcasts, not cooking.",
+       "zh": "无线电波传送广播电视，不是做饭。"
+      },
+      "visible light": {
+       "en": "Visible light lets us see; it does not cook food in a microwave oven.",
+       "zh": "可见光让我们看见，不能在微波炉里做饭。"
+      },
+      "gamma ray": {
+       "en": "Gamma rays are too dangerous for cooking; they are used to kill cancer cells.",
+       "zh": "伽马射线太危险，不能做饭，用来杀癌细胞。"
+      }
+     },
+     "qzh": "哪种电磁波用来做饭和做雷达？",
+     "ozh": {
+      "microwave": "微波",
+      "radio wave": "无线电波",
+      "visible light": "可见光",
+      "gamma ray": "伽马射线"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "Which can travel through a vacuum?",
+     "options": [
+      "light",
+      "sound",
+      "a water wave",
+      "a wave on a slinky"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Light is an EM wave. Sound needs a medium (B1).",
+      "zh": "光是电磁波。声音需要介质（B1）。"
+     },
+     "wrong": {
+      "sound": {
+       "en": "Sound needs particles (a medium). A vacuum has none.",
+       "zh": "声音需要粒子（介质），真空里没有。"
+      },
+      "a water wave": {
+       "en": "A water wave is a disturbance OF water, so it needs water.",
+       "zh": "水波是水的扰动，需要水。"
+      },
+      "a wave on a slinky": {
+       "en": "A slinky wave travels through the slinky's coils; it needs the slinky.",
+       "zh": "弹簧上的波要靠弹簧的圈传播，需要弹簧。"
+      }
+     },
+     "qzh": "哪个能在真空中传播？",
+     "ozh": {
+      "light": "光",
+      "sound": "声音",
+      "a water wave": "水波",
+      "a wave on a slinky": "弹簧上的波"
+     },
+     "example": {
+      "en": "Sound needs particles to pass the vibration along, so it cannot cross empty space. Light from the Sun reaches us through space, but we never hear the Sun.",
+      "zh": "声音要靠粒子传递振动，不能穿过真空。阳光能穿过太空到达地球，但我们听不到太阳。"
+     },
+     "img": "lyra/b8-emwave.svg"
+    },
+    {
+     "q": "An electromagnetic wave is a ___ wave that can travel through a vacuum.",
+     "options": [
+      "transverse",
+      "longitudinal",
+      "sound",
+      "water"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "School definition: a transverse wave that can travel through a vacuum without needing a medium.",
+      "zh": "学校定义：一种横波，不需要介质，能在真空中传播。"
+     },
+     "wrong": {
+      "longitudinal": {
+       "en": "Longitudinal waves (like sound) need particles, so they cannot cross a vacuum. EM waves are transverse.",
+       "zh": "纵波（像声音）需要粒子，不能穿过真空。电磁波是横波。"
+      },
+      "sound": {
+       "en": "Sound cannot travel through a vacuum at all.",
+       "zh": "声音根本不能在真空中传播。"
+      },
+      "water": {
+       "en": "Water waves need water to travel in.",
+       "zh": "水波需要水才能传播。"
+      }
+     },
+     "qzh": "电磁波是一种能在真空中传播的 ___ 波。",
+     "ozh": {
+      "transverse": "横",
+      "longitudinal": "纵",
+      "sound": "声",
+      "water": "水"
+     },
+     "example": {
+      "en": "Sound needs particles to pass the vibration along, so it cannot cross empty space. Light from the Sun reaches us through space, but we never hear the Sun.",
+      "zh": "声音要靠粒子传递振动，不能穿过真空。阳光能穿过太空到达地球，但我们听不到太阳。"
+     },
+     "img": "lyra/b8-emwave.svg"
+    },
+    {
+     "q": "Ionising radiation is dangerous because it...",
+     "options": [
+      "removes electrons from atoms and can damage cells and DNA",
+      "is too quiet to hear",
+      "cannot travel through a vacuum",
+      "is always visible"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "It has enough energy to remove electrons from atoms, which can damage cells and DNA.",
+      "zh": "它的能量足以从原子中移走电子，会伤害细胞和 DNA。"
+     },
+     "wrong": {
+      "is too quiet to hear": {
+       "en": "Radiation is not sound at all. Its danger is energy hitting cells.",
+       "zh": "辐射根本不是声音，危险在于能量打到细胞上。"
+      },
+      "cannot travel through a vacuum": {
+       "en": "All EM waves CAN cross a vacuum. That is not the danger.",
+       "zh": "所有电磁波都能穿过真空，这不是危险所在。"
+      },
+      "is always visible": {
+       "en": "Ionising radiation (UV, X-ray, gamma) is INVISIBLE, which makes it more dangerous.",
+       "zh": "电离辐射（紫外线、X 光、伽马射线）是看不见的，所以更危险。"
+      }
+     },
+     "qzh": "电离辐射很危险，因为它……",
+     "ozh": {
+      "removes electrons from atoms and can damage cells and DNA": "能把电子从原子里打出来，会伤害细胞和 DNA",
+      "is too quiet to hear": "太小声听不到",
+      "cannot travel through a vacuum": "不能在真空中传播",
+      "is always visible": "总是看得见"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "Red light + green light + blue light = ?",
+     "options": [
+      "black",
+      "white"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Adding all three primary colours of light gives white light.",
+      "zh": "光的三原色加在一起就是白光。"
+     },
+     "wrong": {
+      "black": {
+       "en": "Black is NO light. Adding more light makes it brighter, not darker. (Mixing paints is different, because paint absorbs light.)",
+       "zh": "黑色是没有光。加更多的光只会更亮，不会更暗。（颜料混合不一样，因为颜料吸收光。）"
+      }
+     },
+     "qzh": "红光 + 绿光 + 蓝光 = ？",
+     "ozh": {
+      "black": "黑色",
+      "white": "白色"
+     }
+    },
+    {
+     "q": "Which can travel through a vacuum (empty space)?",
+     "qzh": "哪个能在真空（空的太空）中传播？",
+     "options": [
+      "sound",
+      "light"
+     ],
+     "answer": 1,
+     "ozh": {
+      "sound": "声音",
+      "light": "光"
+     },
+     "why": {
+      "en": "Light is an EM wave. EM waves need no particles, so they cross empty space. That is how sunlight reaches Earth.",
+      "zh": "光是电磁波。电磁波不需要粒子，所以能穿过真空。阳光就是这样照到地球的。"
+     },
+     "wrong": {
+      "sound": {
+       "en": "Sound is a vibration passed from particle to particle. Space has no particles, so sound cannot travel there.",
+       "zh": "声音是粒子一个传一个的振动。太空没有粒子，所以声音传不过去。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270116-geography",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🌍",
+   "subject": "geography",
+   "part": "GE",
+   "title": {
+    "en": "Geography homework · GE2",
+    "zh": "地理作业 · GE2"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Geography Book pages first (GE2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读地理课本页面（GE2），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on erosion, transport and deposition.",
+    "zh": "我现在能回答关于侵蚀、搬运和沉积的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which erosion process works best on limestone and chalk?",
+     "qzh": "哪种侵蚀过程对石灰岩和白垩最有效？",
+     "options": [
+      "solution",
+      "traction",
+      "deposition"
+     ],
+     "answer": 0,
+     "ozh": {
+      "solution": "溶蚀",
+      "traction": "推移",
+      "deposition": "沉积"
+     },
+     "why": {
+      "en": "Limestone and chalk slowly dissolve in slightly acidic river water: solution.",
+      "zh": "石灰岩和白垩在略带酸性的河水里慢慢溶解：溶蚀。"
+     },
+     "wrong": {
+      "traction": {
+       "en": "Traction is rolling boulders, a type of transport.",
+       "zh": "推移是滚动大石头，是一种搬运。"
+      },
+      "deposition": {
+       "en": "Deposition is dropping load, not eroding.",
+       "zh": "沉积是放下负载，不是侵蚀。"
+      }
+     }
+    },
+    {
+     "q": "Why does a river deposit its load?",
+     "qzh": "河流为什么会沉积负载？",
+     "options": [
+      "it slows down and loses energy",
+      "it speeds up after rain",
+      "the water gets colder"
+     ],
+     "answer": 0,
+     "ozh": {
+      "it slows down and loses energy": "它变慢、失去能量",
+      "it speeds up after rain": "下雨后它变快",
+      "the water gets colder": "水变冷了"
+     },
+     "why": {
+      "en": "A slower river has less energy, so it cannot carry as much and drops the heaviest load first.",
+      "zh": "河流变慢就失去能量，带不动那么多，先放下最重的负载。"
+     },
+     "wrong": {
+      "it speeds up after rain": {
+       "en": "Faster water has MORE energy, so it carries more and erodes more.",
+       "zh": "水更快就有更多能量，搬运更多、侵蚀更多。"
+      },
+      "the water gets colder": {
+       "en": "Temperature is not the reason. Speed and energy are.",
+       "zh": "原因不是温度，是速度和能量。"
+      }
+     }
+    },
+    {
+     "q": "Rocks in a river bang into each other and become smaller and rounder. Which process is this?",
+     "qzh": "河里的石头互相碰撞，变得更小更圆。这是哪种过程？",
+     "options": [
+      "attrition",
+      "abrasion",
+      "solution"
+     ],
+     "answer": 0,
+     "ozh": {
+      "attrition": "碰撞磨圆",
+      "abrasion": "刮擦",
+      "solution": "溶蚀"
+     },
+     "why": {
+      "en": "Attrition is when the rocks hit EACH OTHER. That is why stones downstream are small and round.",
+      "zh": "碰撞磨圆就是石头互相撞击。所以下游的石头又小又圆。"
+     },
+     "wrong": {
+      "abrasion": {
+       "en": "Abrasion is rocks scraping the BED and BANKS, not each other.",
+       "zh": "刮擦是石头擦河床和河岸，不是互相撞。"
+      },
+      "solution": {
+       "en": "Solution is dissolving rock in water.",
+       "zh": "溶蚀是岩石溶解在水里。"
+      }
+     }
+    },
+    {
+     "q": "Where does a river deposit most material?",
+     "qzh": "河流在哪里沉积最多？",
+     "options": [
+      "where it slows down, such as the inside of a bend",
+      "where it flows fastest",
+      "at the top of a waterfall"
+     ],
+     "answer": 0,
+     "ozh": {
+      "where it slows down, such as the inside of a bend": "变慢的地方，比如弯道内侧",
+      "where it flows fastest": "流得最快的地方",
+      "at the top of a waterfall": "瀑布顶上"
+     },
+     "why": {
+      "en": "Deposition happens where the water slows and loses energy, such as the inside of a bend or the mouth.",
+      "zh": "在水变慢、失去能量的地方沉积，比如弯道内侧或河口。"
+     },
+     "wrong": {
+      "where it flows fastest": {
+       "en": "Fast water has the most energy, so it erodes rather than deposits.",
+       "zh": "快速的水能量最大，所以是侵蚀而不是沉积。"
+      },
+      "at the top of a waterfall": {
+       "en": "Water is fast at a waterfall, so it erodes there.",
+       "zh": "瀑布处水很快，所以那里是侵蚀。"
+      }
+     }
+    },
+    {
+     "q": "Rocks carried by the river scrape against the river bed like sandpaper. Which process is this?",
+     "qzh": "河水带着的石头像砂纸一样刮擦河床。这是哪种过程？",
+     "options": [
+      "abrasion",
+      "attrition",
+      "solution"
+     ],
+     "answer": 0,
+     "ozh": {
+      "abrasion": "刮擦",
+      "attrition": "碰撞磨圆",
+      "solution": "溶蚀"
+     },
+     "why": {
+      "en": "Abrasion: the load rubs against the bed and banks and wears them away.",
+      "zh": "刮擦：负载摩擦河床和河岸，把它们磨掉。"
+     },
+     "wrong": {
+      "attrition": {
+       "en": "Attrition is rocks hitting each other, not the bed.",
+       "zh": "碰撞是石头互撞，不是擦河床。"
+      },
+      "solution": {
+       "en": "Solution is dissolving rock.",
+       "zh": "溶蚀是溶解岩石。"
+      }
+     }
+    },
+    {
+     "q": "The force of the water hits the bank and pushes air into cracks. Which erosion process is this?",
+     "qzh": "水的力量撞击河岸，把空气压进裂缝。这是哪种侵蚀过程？",
+     "options": [
+      "hydraulic action",
+      "attrition",
+      "saltation"
+     ],
+     "answer": 0,
+     "ozh": {
+      "hydraulic action": "水力作用",
+      "attrition": "碰撞磨圆",
+      "saltation": "跃移"
+     },
+     "why": {
+      "en": "Hydraulic action is the power of the water itself. Air squeezed into cracks makes them bigger.",
+      "zh": "水力作用就是水本身的力量。被压进裂缝的空气让裂缝变大。"
+     },
+     "wrong": {
+      "attrition": {
+       "en": "Attrition is rocks hitting each other.",
+       "zh": "碰撞是石头互相撞击。"
+      },
+      "saltation": {
+       "en": "Saltation is a way of TRANSPORTING, not eroding.",
+       "zh": "跃移是搬运方式，不是侵蚀。"
+      }
+     }
+    },
+    {
+     "q": "Which one is a way of TRANSPORT, not erosion?",
+     "qzh": "哪个是搬运方式，不是侵蚀？",
+     "options": [
+      "saltation",
+      "abrasion",
+      "hydraulic action"
+     ],
+     "answer": 0,
+     "ozh": {
+      "saltation": "跃移",
+      "abrasion": "刮擦",
+      "hydraulic action": "水力作用"
+     },
+     "why": {
+      "en": "Saltation is pebbles bouncing along: a way of moving the load.",
+      "zh": "跃移是卵石跳着前进：一种移动负载的方式。"
+     },
+     "wrong": {
+      "abrasion": {
+       "en": "Abrasion wears away the bed: erosion.",
+       "zh": "刮擦磨掉河床：是侵蚀。"
+      },
+      "hydraulic action": {
+       "en": "Hydraulic action is the force of water: erosion.",
+       "zh": "水力作用是水的力量：是侵蚀。"
+      }
+     }
+    },
+    {
+     "q": "Large boulders rolled along the river bed are moved by...",
+     "qzh": "沿河床滚动的大石头靠……移动",
+     "options": [
+      "traction",
+      "suspension",
+      "solution"
+     ],
+     "answer": 0,
+     "ozh": {
+      "traction": "推移",
+      "suspension": "悬移",
+      "solution": "溶移"
+     },
+     "why": {
+      "en": "Traction is the rolling of the biggest, heaviest load along the bed.",
+      "zh": "推移是最大最重的负载沿河床滚动。"
+     },
+     "wrong": {
+      "suspension": {
+       "en": "Suspension is for tiny particles floating in the water.",
+       "zh": "悬移是细小颗粒浮在水里。"
+      },
+      "solution": {
+       "en": "Solution is for dissolved minerals.",
+       "zh": "溶移是溶解的矿物质。"
+      }
+     }
+    },
+    {
+     "q": "Why does river water often look brown after heavy rain?",
+     "qzh": "为什么大雨后河水常常是棕色的？",
+     "options": [
+      "lots of silt and clay carried in suspension",
+      "the river is carrying boulders by traction",
+      "the water has dissolved the fish"
+     ],
+     "answer": 0,
+     "ozh": {
+      "lots of silt and clay carried in suspension": "大量悬移的粉砂和黏土",
+      "the river is carrying boulders by traction": "河流在推移大石头",
+      "the water has dissolved the fish": "水把鱼溶解了"
+     },
+     "why": {
+      "en": "Fast flood water picks up fine soil and carries it floating in the water: suspension.",
+      "zh": "湍急的洪水卷起细土，让它浮在水里：悬移。"
+     },
+     "wrong": {
+      "the river is carrying boulders by traction": {
+       "en": "Boulders roll on the bed. They do not colour the water.",
+       "zh": "大石头在河底滚，不会让水变色。"
+      },
+      "the water has dissolved the fish": {
+       "en": "Rivers do not dissolve fish!",
+       "zh": "河水不会溶解鱼！"
+      }
+     }
+    },
+    {
+     "q": "In which country is Toyota's headquarters?",
+     "qzh": "丰田的总部在哪个国家？",
+     "options": [
+      "Japan",
+      "USA",
+      "Germany"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Japan": "日本",
+      "USA": "美国",
+      "Germany": "德国"
+     },
+     "why": {
+      "en": "Toyota is a Japanese car company, with factories in many other countries.",
+      "zh": "丰田是日本汽车公司，在很多其他国家有工厂。"
+     },
+     "wrong": {
+      "USA": {
+       "en": "Nike, Apple and Coca-Cola are based in the USA, not Toyota.",
+       "zh": "耐克、苹果和可口可乐总部在美国，丰田不是。"
+      },
+      "Germany": {
+       "en": "Adidas is German. Toyota is Japanese.",
+       "zh": "阿迪达斯是德国的，丰田是日本的。"
       }
      }
     }

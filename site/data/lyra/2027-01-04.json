@@ -61,16 +61,14 @@
    "date": "2027-01-07",
    "kind": "homework",
    "title": {
-    "en": "Geography: The River Journey + Maths: Understand Ratio; Ratio Problems: Whole, Part or Difference Given",
-    "zh": "地理：河流的旅程 + 数学：理解比；比的应用题：已知总数、部分或差"
+    "en": "Maths: Understand Ratio; Ratio Problems: Whole, Part or Difference Given",
+    "zh": "数学：理解比；比的应用题：已知总数、部分或差"
    },
    "book": [
-    "GE1",
     "MR1",
     "MR2"
    ],
    "activities": [
-    "hw-20270107-geography",
     "hw-20270107-maths"
    ]
   },
@@ -86,8 +84,24 @@
     "A6"
    ],
    "activities": [
-    "hw-20270108-science",
-    "science-1210-task"
+    "hw-20270108-science"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "kind": "homework",
+   "title": {
+    "en": "Science: Chemical Symbols and Formulae; Word Equations and Naming Compounds + Geography: The River Journey",
+    "zh": "科学：化学符号和化学式；文字方程式和化合物命名 + 地理：河流的旅程"
+   },
+   "book": [
+    "A4",
+    "A5",
+    "GE1"
+   ],
+   "activities": [
+    "hw-20270109-science",
+    "hw-20270109-geography"
    ]
   },
   {
@@ -112,968 +126,6 @@
   }
  ],
  "activities": [
-  {
-   "id": "hw-20270104-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MS",
-   "title": {
-    "en": "Maths homework · MS4, MS5, MS6",
-    "zh": "数学作业 · MS4, MS5, MS6"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MS4, MS5, MS6), then answer.",
-    "zh": "先读数学课本页面（MS4, MS5, MS6），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on reflect a shape in a diagonal line; reflect a shape using the equation of a line; describe a reflection.",
-    "zh": "我现在能回答关于沿斜线反射图形；用直线方程反射图形；描述一个反射的问题。"
-   },
-   "questions": [
-    {
-     "q": "Reflect the point (2, 5) in y = x. Where does it go?",
-     "qzh": "把点 (2, 5) 沿直线 y = x反射。它到哪里？",
-     "options": [
-      "(−5, −2)",
-      "(−2, 5)",
-      "(2, −5)",
-      "(5, 2)"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "In y = x the two numbers swap places: (2, 5) → (5, 2).",
-      "zh": "沿 y = x 反射，两个数交换位置：(2, 5) → (5, 2)。"
-     },
-     "wrong": {
-      "(−5, −2)": {
-       "en": "This swaps and changes both signs. That is only for the line y = −x.",
-       "zh": "这是交换并都变号，只适用于直线 y = −x。"
-      },
-      "(−2, 5)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for y = x.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 y = x。"
-      },
-      "(2, −5)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = x.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = x。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     }
-    },
-    {
-     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
-     "options": [
-      "y = 10",
-      "y = −2",
-      "x = −2",
-      "y = −1"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
-     },
-     "wrong": {
-      "y = 10": {
-       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
-       "zh": "这是两个顶点之间的距离。镜面线在中点。"
-      },
-      "x = −2": {
-       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
-       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
-      },
-      "y = −1": {
-       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
-       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
-      }
-     }
-    },
-    {
-     "q": "Reflect the point (4, −1) in y = 1. Where does it go?",
-     "qzh": "把点 (4, −1) 沿直线 y = 1反射。它到哪里？",
-     "options": [
-      "(4, 3)",
-      "(4, 1)",
-      "(−2, −1)",
-      "(4, 2)"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "(4, −1) is 2 squares below y = 1, so the image is 2 above it: y = 3. The x stays 4. Answer: (4, 3).",
-      "zh": "(4, −1) 在 y = 1 的下方 2 格，所以像在它的上方 2 格：y = 3。x 不变，还是 4。答案：(4, 3)。"
-     },
-     "wrong": {
-      "(4, 1)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = 1.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = 1。"
-      },
-      "(−2, −1)": {
-       "en": "In a horizontal line like y = 1 the x never changes. Only y moves.",
-       "zh": "在水平的线 y = 1 中反射，x 不变，只有 y 变。"
-      },
-      "(4, 2)": {
-       "en": "Count the squares from the point to y = 1 again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 y = 1 的格数。像必须在另一边相同的距离。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     }
-    },
-    {
-     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
-     "options": [
-      "y = 10",
-      "y = −2",
-      "x = −2",
-      "y = −1"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
-     },
-     "wrong": {
-      "y = 10": {
-       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
-       "zh": "这是两个顶点之间的距离。镜面线在中点。"
-      },
-      "x = −2": {
-       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
-       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
-      },
-      "y = −1": {
-       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
-       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
-      }
-     }
-    },
-    {
-     "q": "What is the order of rotational symmetry of a parallelogram?",
-     "qzh": "平行四边形的旋转对称阶数是多少？",
-     "options": [
-      "1",
-      "2",
-      "3",
-      "4"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "A parallelogram matches at 180° and 360°: order 2. It has rotational symmetry but no lines of symmetry.",
-      "zh": "平行四边形在 180° 和 360° 重合：2 阶。它有旋转对称，但没有对称轴。"
-     },
-     "wrong": {
-      "1": {
-       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 2.",
-       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：2 次。"
-      },
-      "3": {
-       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
-       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
-      },
-      "4": {
-       "en": "Too many. Turn the parallelogram slowly through 360°: it only matches its outline 2 times.",
-       "zh": "太多了。把平行四边形慢慢转一整圈：它只重合 2 次。"
-      }
-     }
-    },
-    {
-     "q": "What is the order of rotational symmetry of an isosceles triangle?",
-     "qzh": "等腰三角形的旋转对称阶数是多少？",
-     "options": [
-      "0",
-      "2",
-      "1",
-      "4"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "An isosceles triangle only matches at 360°: order 1, which means no rotational symmetry.",
-      "zh": "等腰三角形只在 360° 重合：1 阶，也就是没有旋转对称。"
-     },
-     "wrong": {
-      "0": {
-       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
-       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
-      },
-      "2": {
-       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
-       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
-      },
-      "4": {
-       "en": "Too many. Turn the isosceles triangle slowly through 360°: it only matches its outline 1 time.",
-       "zh": "太多了。把等腰三角形慢慢转一整圈：它只重合 1 次。"
-      }
-     }
-    },
-    {
-     "q": "How many lines of symmetry does an equilateral triangle have?",
-     "qzh": "等边三角形有几条对称轴？",
-     "options": [
-      "2",
-      "4",
-      "3",
-      "5"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "An equilateral triangle has 3 lines: one from each corner to the middle of the opposite side.",
-      "zh": "等边三角形有 3 条：每个顶点到对边中点各一条。"
-     },
-     "wrong": {
-      "2": {
-       "en": "Too few. Look again: the equilateral triangle has 3 lines where both halves match.",
-       "zh": "太少了。再看看：等边三角形有 3 条线能让两半完全重合。"
-      },
-      "4": {
-       "en": "Too many. Fold the equilateral triangle along each line you counted: only 3 folds work.",
-       "zh": "太多了。沿你数的每条线对折等边三角形：只有 3 条能完全重合。"
-      },
-      "5": {
-       "en": "Too many. Fold the equilateral triangle along each line you counted: only 3 folds work.",
-       "zh": "太多了。沿你数的每条线对折等边三角形：只有 3 条能完全重合。"
-      }
-     }
-    },
-    {
-     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
-     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
-     "options": [
-      "y = 10",
-      "y = −2",
-      "x = −2",
-      "y = −1"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
-      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
-     },
-     "wrong": {
-      "y = 10": {
-       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
-       "zh": "这是两个顶点之间的距离。镜面线在中点。"
-      },
-      "x = −2": {
-       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
-       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
-      },
-      "y = −1": {
-       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
-       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
-      }
-     }
-    },
-    {
-     "q": "Reflect (3, 6) in the line y = x.",
-     "qzh": "把 (3, 6) 沿直线 y = x 反射。",
-     "options": [
-      "(−6, −3)",
-      "(−3, 6)",
-      "(3, −6)",
-      "(6, 3)"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "In y = x the two numbers swap places: (3, 6) → (6, 3).",
-      "zh": "沿 y = x 反射，两个数交换位置：(3, 6) → (6, 3)。"
-     },
-     "wrong": {
-      "(−6, −3)": {
-       "en": "This swaps and changes both signs. That is only for the line y = −x.",
-       "zh": "这是交换并都变号，只适用于直线 y = −x。"
-      },
-      "(−3, 6)": {
-       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for y = x.",
-       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 y = x。"
-      },
-      "(3, −6)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = x.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = x。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     }
-    },
-    {
-     "q": "Reflect the point (4, −1) in y = 1. Where does it go?",
-     "qzh": "把点 (4, −1) 沿直线 y = 1反射。它到哪里？",
-     "options": [
-      "(4, 3)",
-      "(4, 1)",
-      "(−2, −1)",
-      "(4, 2)"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "(4, −1) is 2 squares below y = 1, so the image is 2 above it: y = 3. The x stays 4. Answer: (4, 3).",
-      "zh": "(4, −1) 在 y = 1 的下方 2 格，所以像在它的上方 2 格：y = 3。x 不变，还是 4。答案：(4, 3)。"
-     },
-     "wrong": {
-      "(4, 1)": {
-       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = 1.",
-       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = 1。"
-      },
-      "(−2, −1)": {
-       "en": "In a horizontal line like y = 1 the x never changes. Only y moves.",
-       "zh": "在水平的线 y = 1 中反射，x 不变，只有 y 变。"
-      },
-      "(4, 2)": {
-       "en": "Count the squares from the point to y = 1 again. The image must be the SAME distance on the other side.",
-       "zh": "再数一数点到 y = 1 的格数。像必须在另一边相同的距离。"
-      }
-     },
-     "example": {
-      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
-      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270105-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "C",
-   "title": {
-    "en": "Science homework · C1",
-    "zh": "科学作业 · C1"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (C1), then answer.",
-    "zh": "先读科学课本页面（C1），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on nutrients and a balanced diet.",
-    "zh": "我现在能回答关于营养素与均衡饮食的问题。"
-   },
-   "questions": [
-    {
-     "q": "Which nutrient stores energy and keeps the body warm?",
-     "qzh": "哪种营养素储存能量并让身体保暖？",
-     "options": [
-      "fat",
-      "vitamins",
-      "water"
-     ],
-     "answer": 0,
-     "ozh": {
-      "fat": "脂肪",
-      "vitamins": "维生素",
-      "water": "水"
-     },
-     "why": {
-      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
-      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
-     },
-     "wrong": {
-      "vitamins": {
-       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
-       "zh": "维生素少量需要，用于保持健康，不储存能量。"
-      },
-      "water": {
-       "en": "Water gives no energy.",
-       "zh": "水不提供能量。"
-      }
-     }
-    },
-    {
-     "q": "Which nutrient is needed for growth and repair?",
-     "qzh": "哪种营养素用于生长和修复？",
-     "options": [
-      "protein",
-      "carbohydrate",
-      "fibre"
-     ],
-     "answer": 0,
-     "ozh": {
-      "protein": "蛋白质",
-      "carbohydrate": "碳水化合物",
-      "fibre": "纤维"
-     },
-     "why": {
-      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
-      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
-     },
-     "wrong": {
-      "carbohydrate": {
-       "en": "Carbohydrate gives ENERGY, not growth and repair.",
-       "zh": "碳水化合物提供能量，不是生长和修复。"
-      },
-      "fibre": {
-       "en": "Fibre cannot even be digested. It helps food move through the gut.",
-       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
-      }
-     }
-    },
-    {
-     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
-     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
-     "options": [
-      "vitamin C",
-      "protein",
-      "fat"
-     ],
-     "answer": 0,
-     "ozh": {
-      "vitamin C": "维生素 C",
-      "protein": "蛋白质",
-      "fat": "脂肪"
-     },
-     "why": {
-      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
-      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
-     },
-     "wrong": {
-      "protein": {
-       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
-       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
-      },
-      "fat": {
-       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
-       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
-      }
-     }
-    },
-    {
-     "q": "Not enough iron in the diet causes...",
-     "qzh": "饮食中缺铁会导致……",
-     "options": [
-      "anaemia",
-      "scurvy",
-      "obesity"
-     ],
-     "answer": 0,
-     "ozh": {
-      "anaemia": "贫血",
-      "scurvy": "坏血病",
-      "obesity": "肥胖"
-     },
-     "why": {
-      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
-      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
-     },
-     "wrong": {
-      "scurvy": {
-       "en": "Scurvy comes from too little vitamin C.",
-       "zh": "坏血病是缺乏维生素 C 造成的。"
-      },
-      "obesity": {
-       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
-       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
-      }
-     }
-    },
-    {
-     "q": "Which nutrient gives the body energy most quickly?",
-     "qzh": "哪种营养素最快地给身体能量？",
-     "options": [
-      "carbohydrate",
-      "protein",
-      "minerals"
-     ],
-     "answer": 0,
-     "ozh": {
-      "carbohydrate": "碳水化合物",
-      "protein": "蛋白质",
-      "minerals": "矿物质"
-     },
-     "why": {
-      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
-      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
-     },
-     "wrong": {
-      "protein": {
-       "en": "Protein is mainly for growth and repair.",
-       "zh": "蛋白质主要用于生长和修复。"
-      },
-      "minerals": {
-       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
-       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
-      }
-     }
-    },
-    {
-     "q": "Fibre is...",
-     "qzh": "纤维是……",
-     "options": [
-      "the part of plant food that cannot be digested",
-      "a mineral for strong bones",
-      "a type of fat"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
-      "a mineral for strong bones": "对骨骼有益的矿物质",
-      "a type of fat": "一种脂肪"
-     },
-     "why": {
-      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
-      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
-     },
-     "wrong": {
-      "a mineral for strong bones": {
-       "en": "That is calcium, a mineral.",
-       "zh": "那是钙，一种矿物质。"
-      },
-      "a type of fat": {
-       "en": "Fat stores energy. Fibre gives no energy at all.",
-       "zh": "脂肪储存能量。纤维完全不提供能量。"
-      }
-     }
-    },
-    {
-     "q": "Brass (copper + zinc) is...",
-     "options": [
-      "a mixture",
-      "a compound"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "An alloy is a mixture of metals.",
-      "zh": "合金是金属的混合物。"
-     },
-     "wrong": {
-      "a compound": {
-       "en": "A compound has a fixed formula. Brass can have different amounts of copper and zinc, so it is a mixture.",
-       "zh": "化合物有固定的化学式。黄铜里铜和锌的比例可以不同，所以是混合物。"
-      }
-     },
-     "qzh": "黄铜（铜 + 锌）是……",
-     "ozh": {
-      "a mixture": "混合物",
-      "a compound": "化合物"
-     }
-    },
-    {
-     "q": "In a fair test, the thing you CHANGE is the...",
-     "options": [
-      "independent variable",
-      "control variable"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "In a fair test you CHANGE one thing, the independent variable, MEASURE one thing (dependent), and keep everything else the SAME (control variables).",
-      "zh": "公平测试里你改变一样东西（自变量），测量一样东西（因变量），其他都保持不变（控制变量）。"
-     },
-     "wrong": {
-      "control variable": {
-       "en": "Control variables are the things you keep the SAME, not the one you change.",
-       "zh": "控制变量是保持不变的东西，不是你改变的那个。"
-      }
-     },
-     "qzh": "在公平测试里，你改变的东西叫……",
-     "ozh": {
-      "independent variable": "自变量",
-      "control variable": "控制变量"
-     }
-    },
-    {
-     "q": "Bubbles of a new gas appear when two liquids are mixed. This is a sign of a...",
-     "options": [
-      "chemical change",
-      "physical change",
-      "melting point",
-      "fair test"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A new gas appearing means a NEW substance was made, which is the sign of a chemical change. (Other signs: colour change, heat or light given out, a new solid.)",
-      "zh": "出现新的气体表示生成了新物质，这是化学变化的标志。（其他标志：颜色变化、放热或发光、生成新固体。）"
-     },
-     "wrong": {
-      "physical change": {
-       "en": "A physical change makes no new substance. New gas bubbles mean something new was made.",
-       "zh": "物理变化不产生新物质。新的气泡表示有新东西生成。"
-      },
-      "melting point": {
-       "en": "Melting point is a temperature, not a sign of a reaction.",
-       "zh": "熔点是一个温度，不是反应的标志。"
-      },
-      "fair test": {
-       "en": "A fair test is a way of planning an experiment, not something you observe.",
-       "zh": "公平测试是设计实验的方法，不是观察到的现象。"
-      }
-     },
-     "qzh": "两种液体混合时冒出了新气体的气泡。这是……的标志。",
-     "ozh": {
-      "chemical change": "化学变化",
-      "physical change": "物理变化",
-      "melting point": "熔点",
-      "fair test": "公平测试"
-     },
-     "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
-     }
-    },
-    {
-     "q": "Which enzyme breaks down protein?",
-     "qzh": "哪种酶分解蛋白质？",
-     "options": [
-      "protease",
-      "lipase",
-      "amylase"
-     ],
-     "answer": 0,
-     "ozh": {
-      "protease": "蛋白酶",
-      "lipase": "脂肪酶",
-      "amylase": "淀粉酶"
-     },
-     "why": {
-      "en": "PROTease works on PROTein, making amino acids.",
-      "zh": "蛋白酶作用于蛋白质，产生氨基酸。"
-     },
-     "wrong": {
-      "lipase": {
-       "en": "Lipase breaks down fats (lipids).",
-       "zh": "脂肪酶分解脂肪（脂质）。"
-      },
-      "amylase": {
-       "en": "Amylase breaks down starch.",
-       "zh": "淀粉酶分解淀粉。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270107-geography",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🌍",
-   "subject": "geography",
-   "part": "GE",
-   "title": {
-    "en": "Geography homework · GE1",
-    "zh": "地理作业 · GE1"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Geography Book pages first (GE1), then answer.",
-    "zh": "先读地理课本页面（GE1），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on the river journey.",
-    "zh": "我现在能回答关于河流的旅程的问题。"
-   },
-   "questions": [
-    {
-     "q": "What is a drainage basin?",
-     "qzh": "什么是流域？",
-     "options": [
-      "the area of land drained by a river and its tributaries",
-      "the high land between two rivers",
-      "the deepest part of a river"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the area of land drained by a river and its tributaries": "河流及其支流收集雨水的土地",
-      "the high land between two rivers": "两条河之间的高地",
-      "the deepest part of a river": "河流最深的部分"
-     },
-     "why": {
-      "en": "All the rain that falls in a drainage basin ends up in that river or its tributaries.",
-      "zh": "落在流域里的雨最终都流进这条河或它的支流。"
-     },
-     "wrong": {
-      "the high land between two rivers": {
-       "en": "That is the watershed, the edge of the basin.",
-       "zh": "那是分水岭，流域的边缘。"
-      },
-      "the deepest part of a river": {
-       "en": "That is not a geography term for the basin.",
-       "zh": "那不是流域的意思。"
-      }
-     }
-    },
-    {
-     "q": "What is a confluence?",
-     "qzh": "什么是汇流处？",
-     "options": [
-      "the place where two rivers meet",
-      "the place where a river starts",
-      "a small river that joins a bigger one"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the place where two rivers meet": "两条河相遇的地方",
-      "the place where a river starts": "河流开始的地方",
-      "a small river that joins a bigger one": "汇入大河的小河"
-     },
-     "why": {
-      "en": "A confluence is the meeting point of two rivers, for example where a tributary joins the main river.",
-      "zh": "汇流处是两条河相遇的地方，比如支流汇入主河的地方。"
-     },
-     "wrong": {
-      "the place where a river starts": {
-       "en": "That is the source.",
-       "zh": "那是源头。"
-      },
-      "a small river that joins a bigger one": {
-       "en": "That is a tributary. The confluence is the PLACE where it joins.",
-       "zh": "那是支流。汇流处是它汇入的地方。"
-      }
-     }
-    },
-    {
-     "q": "What is the watershed?",
-     "qzh": "什么是分水岭？",
-     "options": [
-      "the high edge of a drainage basin",
-      "the place where a river starts",
-      "a lake at the end of a river"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the high edge of a drainage basin": "流域的高地边缘",
-      "the place where a river starts": "河流开始的地方",
-      "a lake at the end of a river": "河流末端的湖"
-     },
-     "why": {
-      "en": "The watershed is the high ground that separates one drainage basin from another. Rain on each side flows to a different river.",
-      "zh": "分水岭是把一个流域和另一个流域分开的高地。两边的雨流向不同的河。"
-     },
-     "wrong": {
-      "the place where a river starts": {
-       "en": "That is the source. The watershed is the edge of the whole basin.",
-       "zh": "那是源头。分水岭是整个流域的边缘。"
-      },
-      "a lake at the end of a river": {
-       "en": "A river ends at its mouth.",
-       "zh": "河流在河口结束。"
-      }
-     }
-    },
-    {
-     "q": "Where would you find the smallest, roundest stones?",
-     "qzh": "在哪里能找到最小最圆的石头？",
-     "options": [
-      "lower course",
-      "upper course",
-      "at the source"
-     ],
-     "answer": 0,
-     "ozh": {
-      "lower course": "下游",
-      "upper course": "上游",
-      "at the source": "源头"
-     },
-     "why": {
-      "en": "Stones knock into each other all the way down the river (attrition), so by the lower course they are small and round.",
-      "zh": "石头一路往下互相碰撞（磨蚀），所以到下游时变得又小又圆。"
-     },
-     "wrong": {
-      "upper course": {
-       "en": "Upper course stones are big and sharp: they have not travelled far.",
-       "zh": "上游的石头大而尖：还没走多远。"
-      },
-      "at the source": {
-       "en": "At the source the rocks have hardly moved.",
-       "zh": "在源头，岩石几乎没动过。"
-      }
-     }
-    },
-    {
-     "q": "What is the source of a river?",
-     "qzh": "河流的源头是什么？",
-     "options": [
-      "where the river starts",
-      "where the river meets the sea",
-      "a river that joins another river"
-     ],
-     "answer": 0,
-     "ozh": {
-      "where the river starts": "河流开始的地方",
-      "where the river meets the sea": "河流入海的地方",
-      "a river that joins another river": "汇入另一条河的河"
-     },
-     "why": {
-      "en": "The source is the start of the river, usually on high ground.",
-      "zh": "源头是河流的起点，通常在高地上。"
-     },
-     "wrong": {
-      "where the river meets the sea": {
-       "en": "That is the mouth.",
-       "zh": "那是河口。"
-      },
-      "a river that joins another river": {
-       "en": "That is a tributary.",
-       "zh": "那是支流。"
-      }
-     }
-    },
-    {
-     "q": "In the upper course, which way does the river mainly erode?",
-     "qzh": "在上游，河流主要向哪个方向侵蚀？",
-     "options": [
-      "downwards (vertical erosion)",
-      "sideways (lateral erosion)",
-      "it does not erode at all"
-     ],
-     "answer": 0,
-     "ozh": {
-      "downwards (vertical erosion)": "向下（垂直侵蚀）",
-      "sideways (lateral erosion)": "向两侧（侧向侵蚀）",
-      "it does not erode at all": "完全不侵蚀"
-     },
-     "why": {
-      "en": "High up the land is steep, so the river has energy to cut down into its bed: vertical erosion.",
-      "zh": "高处地势陡，河流有能量向下切河床：垂直侵蚀。"
-     },
-     "wrong": {
-      "sideways (lateral erosion)": {
-       "en": "Sideways erosion is mainly in the middle and lower course, around bends.",
-       "zh": "侧向侵蚀主要在中游和下游的弯道处。"
-      },
-      "it does not erode at all": {
-       "en": "The upper course erodes a lot. That is how V-shaped valleys form.",
-       "zh": "上游侵蚀很强，V 形谷就是这样形成的。"
-      }
-     }
-    },
-    {
-     "q": "A small stream flows into the River Severn. The small stream is a...",
-     "qzh": "一条小溪流入塞文河。这条小溪是……",
-     "options": [
-      "tributary",
-      "mouth",
-      "watershed"
-     ],
-     "answer": 0,
-     "ozh": {
-      "tributary": "支流",
-      "mouth": "河口",
-      "watershed": "分水岭"
-     },
-     "why": {
-      "en": "A smaller river that joins a bigger one is a tributary.",
-      "zh": "汇入大河的小河是支流。"
-     },
-     "wrong": {
-      "mouth": {
-       "en": "The mouth is where a river reaches the sea.",
-       "zh": "河口是河流入海的地方。"
-      },
-      "watershed": {
-       "en": "The watershed is high land at the edge of a basin.",
-       "zh": "分水岭是流域边缘的高地。"
-      }
-     }
-    },
-    {
-     "q": "What does discharge mean?",
-     "qzh": "流量是什么意思？",
-     "options": [
-      "the amount of water flowing past a point each second",
-      "the speed of the fastest fish",
-      "the width of the river"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the amount of water flowing past a point each second": "每秒流过某点的水量",
-      "the speed of the fastest fish": "最快的鱼的速度",
-      "the width of the river": "河的宽度"
-     },
-     "why": {
-      "en": "Discharge is the volume of water passing a point each second. It increases downstream as tributaries add water.",
-      "zh": "流量是每秒流过某一点的水的体积。越往下游支流越多，流量越大。"
-     },
-     "wrong": {
-      "the speed of the fastest fish": {
-       "en": "That is nothing to do with rivers in geography.",
-       "zh": "这和地理里的河流无关。"
-      },
-      "the width of the river": {
-       "en": "Width is only one part. Discharge is the amount of water.",
-       "zh": "宽度只是一部分。流量是水量。"
-      }
-     }
-    },
-    {
-     "q": "Where is the river channel widest and deepest?",
-     "qzh": "河道在哪里最宽最深？",
-     "options": [
-      "lower course",
-      "upper course",
-      "at the source"
-     ],
-     "answer": 0,
-     "ozh": {
-      "lower course": "下游",
-      "upper course": "上游",
-      "at the source": "源头"
-     },
-     "why": {
-      "en": "Tributaries keep adding water as the river flows down, so near the mouth (lower course) the channel is widest and deepest.",
-      "zh": "河流往下流时支流不断加入水，所以靠近河口（下游）的河道最宽最深。"
-     },
-     "wrong": {
-      "upper course": {
-       "en": "The upper course is narrow and shallow, with big rocks.",
-       "zh": "上游窄而浅，有大石头。"
-      },
-      "at the source": {
-       "en": "At the source the river is only a tiny stream.",
-       "zh": "在源头，河流只是一条小溪。"
-      }
-     }
-    },
-    {
-     "q": "The force of the water hits the bank and pushes air into cracks. Which erosion process is this?",
-     "qzh": "水的力量撞击河岸，把空气压进裂缝。这是哪种侵蚀过程？",
-     "options": [
-      "hydraulic action",
-      "attrition",
-      "saltation"
-     ],
-     "answer": 0,
-     "ozh": {
-      "hydraulic action": "水力作用",
-      "attrition": "碰撞磨圆",
-      "saltation": "跃移"
-     },
-     "why": {
-      "en": "Hydraulic action is the power of the water itself. Air squeezed into cracks makes them bigger.",
-      "zh": "水力作用就是水本身的力量。被压进裂缝的空气让裂缝变大。"
-     },
-     "wrong": {
-      "attrition": {
-       "en": "Attrition is rocks hitting each other.",
-       "zh": "碰撞是石头互相撞击。"
-      },
-      "saltation": {
-       "en": "Saltation is a way of TRANSPORTING, not eroding.",
-       "zh": "跃移是搬运方式，不是侵蚀。"
-      }
-     }
-    }
-   ]
-  },
   {
    "id": "class-20270106-maths",
    "type": "hwquiz",
@@ -1715,710 +767,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "hw-20270107-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MR",
-   "title": {
-    "en": "Maths homework · MR1, MR2",
-    "zh": "数学作业 · MR1, MR2"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MR1, MR2), then answer.",
-    "zh": "先读数学课本页面（MR1, MR2），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on understand ratio; ratio problems: whole, part or difference given.",
-    "zh": "我现在能回答关于理解比；比的应用题：已知总数、部分或差的问题。"
-   },
-   "questions": [
-    {
-     "q": "Share £40 between Lily and Tom in the ratio 3 : 5. How much does Lily get?",
-     "qzh": "把 £40 按 3 : 5 分给 Lily 和 Tom。Lily 得多少？",
-     "options": [
-      "£5",
-      "£25",
-      "£15",
-      "£20"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Total parts: 3 + 5 = 8. One part: £40 ÷ 8 = £5. Lily: 3 × £5 = £15.",
-      "zh": "总份数：3 + 5 = 8。一份：£40 ÷ 8 = £5。Lily：3 × £5 = £15。"
-     },
-     "wrong": {
-      "£5": {
-       "en": "£5 is ONE part. Lily has 3 parts: 3 × £5.",
-       "zh": "£5 是一份。Lily 有 3 份：3 × £5。"
-      },
-      "£25": {
-       "en": "That is Tom's share. The question asks for Lily.",
-       "zh": "那是 Tom 的份额。题目问的是 Lily。"
-      },
-      "£20": {
-       "en": "Count the parts again.",
-       "zh": "再数一数份数。"
-      }
-     }
-    },
-    {
-     "q": "Share £35 between Lily and Tom in the ratio 2 : 5. How much does Lily get?",
-     "qzh": "把 £35 按 2 : 5 分给 Lily 和 Tom。Lily 得多少？",
-     "options": [
-      "£10",
-      "£5",
-      "£25",
-      "£15"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Total parts: 2 + 5 = 7. One part: £35 ÷ 7 = £5. Lily: 2 × £5 = £10.",
-      "zh": "总份数：2 + 5 = 7。一份：£35 ÷ 7 = £5。Lily：2 × £5 = £10。"
-     },
-     "wrong": {
-      "£5": {
-       "en": "£5 is ONE part. Lily has 2 parts: 2 × £5.",
-       "zh": "£5 是一份。Lily 有 2 份：2 × £5。"
-      },
-      "£25": {
-       "en": "That is Tom's share. The question asks for Lily.",
-       "zh": "那是 Tom 的份额。题目问的是 Lily。"
-      },
-      "£15": {
-       "en": "Count the parts again.",
-       "zh": "再数一数份数。"
-      }
-     }
-    },
-    {
-     "q": "Share £72 between Sophie and Tom in the ratio 5 : 7. How much does Sophie get?",
-     "qzh": "把 £72 按 5 : 7 分给 Sophie 和 Tom。Sophie 得多少？",
-     "options": [
-      "£6",
-      "£42",
-      "£30",
-      "£36"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Total parts: 5 + 7 = 12. One part: £72 ÷ 12 = £6. Sophie: 5 × £6 = £30.",
-      "zh": "总份数：5 + 7 = 12。一份：£72 ÷ 12 = £6。Sophie：5 × £6 = £30。"
-     },
-     "wrong": {
-      "£6": {
-       "en": "£6 is ONE part. Sophie has 5 parts: 5 × £6.",
-       "zh": "£6 是一份。Sophie 有 5 份：5 × £6。"
-      },
-      "£42": {
-       "en": "That is Tom's share. The question asks for Sophie.",
-       "zh": "那是 Tom 的份额。题目问的是 Sophie。"
-      },
-      "£36": {
-       "en": "Count the parts again.",
-       "zh": "再数一数份数。"
-      }
-     }
-    },
-    {
-     "q": "Boys to girls is 2 : 3. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 2 : 3。男生占全班的几分之几？",
-     "options": [
-      "2/5",
-      "2/3",
-      "3/5",
-      "1/2"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "There are 2 + 3 = 5 parts in total, and 2 are boys: 2/5.",
-      "zh": "一共 2 + 3 = 5 份，男生占 2 份：2/5。"
-     },
-     "wrong": {
-      "2/3": {
-       "en": "2/3 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
-       "zh": "2/3 是男生比女生。占全班的分数，分母要用总数（5）。"
-      },
-      "3/5": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
-      },
-      "1/2": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
-      }
-     }
-    },
-    {
-     "q": "Red and blue beads are in the ratio 3 : 7. There are 20 more blue beads than red. How many beads altogether?",
-     "qzh": "红珠和蓝珠的比是 3 : 7。蓝珠比红珠多 20 颗。一共多少颗？",
-     "options": [
-      "200",
-      "35",
-      "30",
-      "50"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Difference = 7 − 3 = 4 parts = 20. One part = 20 ÷ 4 = 5. Total = 10 parts = 10 × 5 = 50.",
-      "zh": "差 = 7 − 3 = 4 份 = 20。一份 = 20 ÷ 4 = 5。总数 = 10 份 = 10 × 5 = 50。"
-     },
-     "wrong": {
-      "200": {
-       "en": "The difference is 4 parts, not 1 part. One part = 20 ÷ 4.",
-       "zh": "差是 4 份，不是 1 份。一份 = 20 ÷ 4。"
-      },
-      "35": {
-       "en": "That is only the blue beads.",
-       "zh": "那只是蓝珠的数量。"
-      },
-      "30": {
-       "en": "Do not add the ratio numbers to the beads. Find one part first.",
-       "zh": "不要把比的数字和珠子数相加。先求一份。"
-      }
-     }
-    },
-    {
-     "q": "Red and blue beads are in the ratio 2 : 5. There are 15 more blue beads than red. How many beads altogether?",
-     "qzh": "红珠和蓝珠的比是 2 : 5。蓝珠比红珠多 15 颗。一共多少颗？",
-     "options": [
-      "105",
-      "35",
-      "25",
-      "22"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Difference = 5 − 2 = 3 parts = 15. One part = 15 ÷ 3 = 5. Total = 7 parts = 7 × 5 = 35.",
-      "zh": "差 = 5 − 2 = 3 份 = 15。一份 = 15 ÷ 3 = 5。总数 = 7 份 = 7 × 5 = 35。"
-     },
-     "wrong": {
-      "105": {
-       "en": "The difference is 3 parts, not 1 part. One part = 15 ÷ 3.",
-       "zh": "差是 3 份，不是 1 份。一份 = 15 ÷ 3。"
-      },
-      "25": {
-       "en": "That is only the blue beads.",
-       "zh": "那只是蓝珠的数量。"
-      },
-      "22": {
-       "en": "Do not add the ratio numbers to the beads. Find one part first.",
-       "zh": "不要把比的数字和珠子数相加。先求一份。"
-      }
-     }
-    },
-    {
-     "q": "Boys to girls is 1 : 4. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 1 : 4。男生占全班的几分之几？",
-     "options": [
-      "1/4",
-      "4/5",
-      "1/1",
-      "1/5"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "There are 1 + 4 = 5 parts in total, and 1 are boys: 1/5.",
-      "zh": "一共 1 + 4 = 5 份，男生占 1 份：1/5。"
-     },
-     "wrong": {
-      "1/4": {
-       "en": "1/4 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
-       "zh": "1/4 是男生比女生。占全班的分数，分母要用总数（5）。"
-      },
-      "4/5": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
-      },
-      "1/1": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
-      }
-     }
-    },
-    {
-     "q": "Share £24 between Lily and Tom in the ratio 1 : 2. How much does Lily get?",
-     "qzh": "把 £24 按 1 : 2 分给 Lily 和 Tom。Lily 得多少？",
-     "options": [
-      "£8",
-      "£16",
-      "£24"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Total parts: 1 + 2 = 3. One part: £24 ÷ 3 = £8. Lily: 1 × £8 = £8.",
-      "zh": "总份数：1 + 2 = 3。一份：£24 ÷ 3 = £8。Lily：1 × £8 = £8。"
-     },
-     "wrong": {
-      "£16": {
-       "en": "That is Tom's share. The question asks for Lily.",
-       "zh": "那是 Tom 的份额。题目问的是 Lily。"
-      },
-      "£24": {
-       "en": "Divide by the TOTAL number of parts, 3, not by 1.",
-       "zh": "要除以总份数 3，不是 1。"
-      }
-     }
-    },
-    {
-     "q": "Boys to girls is 4 : 7. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 4 : 7。男生占全班的几分之几？",
-     "options": [
-      "4/7",
-      "7/11",
-      "1/4",
-      "4/11"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "There are 4 + 7 = 11 parts in total, and 4 are boys: 4/11.",
-      "zh": "一共 4 + 7 = 11 份，男生占 4 份：4/11。"
-     },
-     "wrong": {
-      "4/7": {
-       "en": "4/7 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
-       "zh": "4/7 是男生比女生。占全班的分数，分母要用总数（11）。"
-      },
-      "7/11": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
-      },
-      "1/4": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
-      }
-     }
-    },
-    {
-     "q": "Boys to girls is 5 : 6. What fraction of the class are boys?",
-     "qzh": "男生和女生的比是 5 : 6。男生占全班的几分之几？",
-     "options": [
-      "5/6",
-      "5/11",
-      "6/11",
-      "1/5"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "There are 5 + 6 = 11 parts in total, and 5 are boys: 5/11.",
-      "zh": "一共 5 + 6 = 11 份，男生占 5 份：5/11。"
-     },
-     "wrong": {
-      "5/6": {
-       "en": "5/6 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
-       "zh": "5/6 是男生比女生。占全班的分数，分母要用总数（11）。"
-      },
-      "6/11": {
-       "en": "That is the fraction of girls.",
-       "zh": "那是女生占的分数。"
-      },
-      "1/5": {
-       "en": "Use the parts: boys are a parts out of a + b parts.",
-       "zh": "用份数：男生是总份数中的几份。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270108-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "C",
-   "title": {
-    "en": "Science homework · C2, A6",
-    "zh": "科学作业 · C2, A6"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (C2, A6), then answer.",
-    "zh": "先读科学课本页面（C2, A6），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on food tests; chemical and physical changes.",
-    "zh": "我现在能回答关于食物检测；化学变化和物理变化的问题。"
-   },
-   "questions": [
-    {
-     "q": "Which food test needs HEAT?",
-     "qzh": "哪个食物检测需要加热？",
-     "options": [
-      "Benedict's test for sugar",
-      "iodine test for starch",
-      "biuret test for protein"
-     ],
-     "answer": 0,
-     "ozh": {
-      "Benedict's test for sugar": "本尼迪克特检测糖",
-      "iodine test for starch": "碘液检测淀粉",
-      "biuret test for protein": "双缩脲检测蛋白质"
-     },
-     "why": {
-      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
-      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
-     },
-     "wrong": {
-      "iodine test for starch": {
-       "en": "Iodine works straight away, no heating.",
-       "zh": "碘液马上起作用，不用加热。"
-      },
-      "biuret test for protein": {
-       "en": "Biuret works at room temperature: add and shake.",
-       "zh": "双缩脲在室温下就行：加入摇匀。"
-      }
-     }
-    },
-    {
-     "q": "Bubbles of a new gas appear when two liquids are mixed. This is a sign of a...",
-     "options": [
-      "chemical change",
-      "physical change",
-      "melting point",
-      "fair test"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A new gas appearing means a NEW substance was made, which is the sign of a chemical change. (Other signs: colour change, heat or light given out, a new solid.)",
-      "zh": "出现新的气体表示生成了新物质，这是化学变化的标志。（其他标志：颜色变化、放热或发光、生成新固体。）"
-     },
-     "wrong": {
-      "physical change": {
-       "en": "A physical change makes no new substance. New gas bubbles mean something new was made.",
-       "zh": "物理变化不产生新物质。新的气泡表示有新东西生成。"
-      },
-      "melting point": {
-       "en": "Melting point is a temperature, not a sign of a reaction.",
-       "zh": "熔点是一个温度，不是反应的标志。"
-      },
-      "fair test": {
-       "en": "A fair test is a way of planning an experiment, not something you observe.",
-       "zh": "公平测试是设计实验的方法，不是观察到的现象。"
-      }
-     },
-     "qzh": "两种液体混合时冒出了新气体的气泡。这是……的标志。",
-     "ozh": {
-      "chemical change": "化学变化",
-      "physical change": "物理变化",
-      "melting point": "熔点",
-      "fair test": "公平测试"
-     },
-     "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
-     }
-    },
-    {
-     "q": "Which is a PHYSICAL change?",
-     "options": [
-      "paper burning",
-      "ice melting",
-      "iron rusting",
-      "an egg cooking"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "A physical change makes NO new substance and can be reversed. Melted ice is still water and can be frozen again.",
-      "zh": "物理变化不产生新物质，可以逆转。融化的冰还是水，可以再冻起来。"
-     },
-     "wrong": {
-      "paper burning": {
-       "en": "Burning makes new substances (ash, smoke, gases): chemical.",
-       "zh": "燃烧产生新物质（灰、烟、气体）：化学变化。"
-      },
-      "iron rusting": {
-       "en": "Rust (iron oxide) is a new substance made when iron joins with oxygen: chemical.",
-       "zh": "铁锈（氧化铁）是铁和氧结合产生的新物质：化学变化。"
-      },
-      "an egg cooking": {
-       "en": "Cooking changes the egg's proteins for good and cannot be undone: chemical.",
-       "zh": "煮熟会永久改变蛋白质，不能逆转：化学变化。"
-      }
-     },
-     "qzh": "哪个是物理变化？",
-     "ozh": {
-      "paper burning": "纸燃烧",
-      "ice melting": "冰融化",
-      "iron rusting": "铁生锈",
-      "an egg cooking": "煮鸡蛋"
-     },
-     "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
-     }
-    },
-    {
-     "q": "A positive Benedict's test turns the solution...",
-     "qzh": "本尼迪克特检测阳性时，溶液变成……",
-     "options": [
-      "brick-red",
-      "purple",
-      "blue-black"
-     ],
-     "answer": 0,
-     "ozh": {
-      "brick-red": "砖红色",
-      "purple": "紫色",
-      "blue-black": "蓝黑色"
-     },
-     "why": {
-      "en": "Benedict's goes blue → green → yellow → brick-red as there is more sugar.",
-      "zh": "糖越多，本尼迪克特溶液从蓝 → 绿 → 黄 → 砖红。"
-     },
-     "wrong": {
-      "purple": {
-       "en": "Purple is the biuret result for protein.",
-       "zh": "紫色是双缩脲检测蛋白质的结果。"
-      },
-      "blue-black": {
-       "en": "Blue-black is the iodine result for starch.",
-       "zh": "蓝黑色是碘液检测淀粉的结果。"
-      }
-     }
-    },
-    {
-     "q": "What does a magnet show about the iron + sulfur MIXTURE and iron SULFIDE?",
-     "options": [
-      "It pulls iron out of both.",
-      "It pulls iron out of the mixture, but not out of iron sulfide.",
-      "It cannot pull iron out of either.",
-      "It pulls the sulfur out."
-     ],
-     "answer": 1,
-     "why": {
-      "en": "In the mixture the iron is not joined, so the magnet pulls it out. In iron sulfide the iron is joined to sulfur, so it is a new substance.",
-      "zh": "混合物里的铁没有结合，磁铁能吸出来。硫化亚铁里的铁和硫结合了，是新物质，吸不出来。"
-     },
-     "wrong": {
-      "It pulls iron out of both.": {
-       "en": "In iron sulfide the iron is chemically JOINED to sulfur. Iron sulfide is a new substance and is not magnetic.",
-       "zh": "硫化亚铁里的铁和硫是化学结合的。硫化亚铁是新物质，没有磁性。"
-      },
-      "It cannot pull iron out of either.": {
-       "en": "In the mixture the iron is free (not joined), so the magnet CAN pull it out.",
-       "zh": "混合物里的铁是自由的（没有结合），所以磁铁可以吸出来。"
-      },
-      "It pulls the sulfur out.": {
-       "en": "Sulfur is not magnetic. Only the iron is.",
-       "zh": "硫没有磁性，只有铁有。"
-      }
-     },
-     "qzh": "关于铁和硫的混合物以及硫化亚铁，磁铁能说明什么？",
-     "ozh": {
-      "It pulls iron out of both.": "两种里的铁都能吸出来。",
-      "It pulls iron out of the mixture, but not out of iron sulfide.": "能把混合物里的铁吸出来，但吸不出硫化亚铁里的铁。",
-      "It cannot pull iron out of either.": "两种里的铁都吸不出来。",
-      "It pulls the sulfur out.": "能把硫吸出来。"
-     },
-     "example": {
-      "en": "Iron + sulfur just mixed: a magnet still pulls the iron out. After heating they join into iron sulfide, a new compound, and the magnet no longer picks it up.",
-      "zh": "铁和硫只是混合时，磁铁能把铁吸出来。加热后变成硫化铁（新的化合物），磁铁就吸不动了。"
-     }
-    },
-    {
-     "q": "Iodine solution turns blue-black. What is in the food?",
-     "qzh": "碘液变成蓝黑色。食物里有什么？",
-     "options": [
-      "starch",
-      "sugar",
-      "protein"
-     ],
-     "answer": 0,
-     "ozh": {
-      "starch": "淀粉",
-      "sugar": "糖",
-      "protein": "蛋白质"
-     },
-     "why": {
-      "en": "Blue-black with iodine is the positive result for starch.",
-      "zh": "碘液变蓝黑色是淀粉的阳性结果。"
-     },
-     "wrong": {
-      "sugar": {
-       "en": "Sugar is tested with Benedict's solution and heat. It turns brick-red, not blue-black.",
-       "zh": "糖要用本尼迪克特溶液加热检测，会变砖红色，不是蓝黑色。"
-      },
-      "protein": {
-       "en": "Protein is tested with biuret solution. It turns purple.",
-       "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
-      }
-     }
-    },
-    {
-     "q": "Melting ice is a...",
-     "options": [
-      "physical change",
-      "chemical change"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Melted ice is still water (H₂O); no new substance is made and it can freeze again. That is a physical change.",
-      "zh": "融化的冰还是水（H₂O），没有新物质，还可以再冻起来。这是物理变化。"
-     },
-     "wrong": {
-      "chemical change": {
-       "en": "A chemical change makes a NEW substance. Melting only changes the state of the water.",
-       "zh": "化学变化会产生新物质。熔化只是改变了水的状态。"
-      }
-     },
-     "qzh": "冰融化是……",
-     "ozh": {
-      "physical change": "物理变化",
-      "chemical change": "化学变化"
-     }
-    },
-    {
-     "q": "To get a lumpy food ready for testing, you first...",
-     "qzh": "要检测有块的食物，首先……",
-     "options": [
-      "crush and dissolve it in water, then filter",
-      "heat it until it burns",
-      "add iodine to the dry food"
-     ],
-     "answer": 0,
-     "ozh": {
-      "crush and dissolve it in water, then filter": "捣碎并溶解在水中，再过滤",
-      "heat it until it burns": "加热直到烧焦",
-      "add iodine to the dry food": "直接在干食物上加碘液"
-     },
-     "why": {
-      "en": "Tests work on a solution, so crush and dissolve the food, then filter out the lumps.",
-      "zh": "检测要用溶液，所以先把食物捣碎溶解，再把块滤掉。"
-     },
-     "wrong": {
-      "heat it until it burns": {
-       "en": "Burning destroys the nutrients you want to test.",
-       "zh": "烧焦会破坏你要检测的营养素。"
-      },
-      "add iodine to the dry food": {
-       "en": "You can see colours better in a solution, and only starch is tested with iodine.",
-       "zh": "在溶液中更容易看清颜色，而且碘液只能检测淀粉。"
-      }
-     }
-    },
-    {
-     "q": "Which test shows PROTEIN?",
-     "qzh": "哪个检测能显示蛋白质？",
-     "options": [
-      "biuret test: turns purple",
-      "iodine test: turns blue-black",
-      "Benedict's test: turns brick-red"
-     ],
-     "answer": 0,
-     "ozh": {
-      "biuret test: turns purple": "双缩脲检测：变紫色",
-      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
-      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
-     },
-     "why": {
-      "en": "Biuret solution turns from blue to purple when protein is there.",
-      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
-     },
-     "wrong": {
-      "iodine test: turns blue-black": {
-       "en": "That is the test for starch.",
-       "zh": "那是检测淀粉的。"
-      },
-      "Benedict's test: turns brick-red": {
-       "en": "That is the test for sugar.",
-       "zh": "那是检测糖的。"
-      }
-     }
-    },
-    {
-     "q": "Which is a chemical change?",
-     "options": [
-      "burning paper",
-      "ice melting",
-      "sugar dissolving",
-      "water boiling"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A chemical change makes a NEW substance and cannot easily be reversed. Burning paper makes ash, smoke and gases, and you cannot turn them back into paper.",
-      "zh": "化学变化产生新物质，不容易逆转。烧纸会产生灰、烟和气体，没法变回纸。"
-     },
-     "wrong": {
-      "ice melting": {
-       "en": "Melting is a change of STATE. It is still water and can freeze again: physical.",
-       "zh": "熔化是状态变化，还是水，可以再冻起来：物理变化。"
-      },
-      "sugar dissolving": {
-       "en": "The sugar is still there (the water tastes sweet) and you can get it back by evaporating: physical.",
-       "zh": "糖还在（水是甜的），蒸发后可以拿回来：物理变化。"
-      },
-      "water boiling": {
-       "en": "Boiling is a change of STATE: steam is still water and can condense back.",
-       "zh": "沸腾是状态变化：水蒸气还是水，可以凝结回来。"
-      }
-     },
-     "qzh": "哪个是化学变化？",
-     "ozh": {
-      "burning paper": "烧纸",
-      "ice melting": "冰融化",
-      "sugar dissolving": "糖溶解",
-      "water boiling": "水沸腾"
-     },
-     "example": {
-      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
-      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
-     }
-    }
-   ]
-  },
-  {
-   "id": "science-1210-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Physical and chemical changes · Write or draw",
-    "zh": "物理变化与化学变化 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Physical and chemical changes",
-      "zh": "物理变化与化学变化"
-     },
-     "q": "Explain why melting wax and burning wax are different kinds of change.",
-     "qzh": "解释为什么蜡熔化和蜡燃烧属于不同种类的变化。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "Melting is physical because no new substance forms. Burning is chemical because new substances form.",
-       "zh": "熔化是物理变化，因为没有生成新物质。燃烧是化学变化，因为生成了新物质。"
-      }
-     ],
-     "answer": "Melting is physical because no new substance forms. Burning is chemical because new substances form.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about physical and chemical changes.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   },
-   "subject": "science"
   },
   {
    "id": "class-20270110-maths",
@@ -3401,6 +1749,1979 @@
       "job losses (negative)": {
        "en": "Building a road does not take jobs away.",
        "zh": "修路不会让人失业。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270104-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MS",
+   "title": {
+    "en": "Maths homework · MS4, MS5, MS6",
+    "zh": "数学作业 · MS4, MS5, MS6"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MS4, MS5, MS6), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MS4, MS5, MS6），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on reflect a shape in a diagonal line; reflect a shape using the equation of a line; describe a reflection.",
+    "zh": "我现在能回答关于沿斜线反射图形；用直线方程反射图形；描述一个反射的问题。"
+   },
+   "questions": [
+    {
+     "q": "Reflect the point (2, 5) in y = x. Where does it go?",
+     "qzh": "把点 (2, 5) 沿直线 y = x反射。它到哪里？",
+     "options": [
+      "(−5, −2)",
+      "(−2, 5)",
+      "(2, −5)",
+      "(5, 2)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "In y = x the two numbers swap places: (2, 5) → (5, 2).",
+      "zh": "沿 y = x 反射，两个数交换位置：(2, 5) → (5, 2)。"
+     },
+     "wrong": {
+      "(−5, −2)": {
+       "en": "This swaps and changes both signs. That is only for the line y = −x.",
+       "zh": "这是交换并都变号，只适用于直线 y = −x。"
+      },
+      "(−2, 5)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for y = x.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 y = x。"
+      },
+      "(2, −5)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = x.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = x。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "What is the order of rotational symmetry of a square?",
+     "qzh": "正方形的旋转对称阶数是多少？",
+     "options": [
+      "3",
+      "8",
+      "4",
+      "0"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A square matches at 90°, 180°, 270° and 360°: order 4.",
+      "zh": "正方形在 90°、180°、270°、360° 重合：4 阶。"
+     },
+     "wrong": {
+      "3": {
+       "en": "Too few. Remember to count every match in a full turn, including the one at 360°: 4.",
+       "zh": "太少了。记得数一整圈里每一次重合，包括 360° 那一次：4 次。"
+      },
+      "8": {
+       "en": "Too many. Turn the square slowly through 360°: it only matches its outline 4 times.",
+       "zh": "太多了。把正方形慢慢转一整圈：它只重合 4 次。"
+      },
+      "0": {
+       "en": "No shape has order 0. Every shape fits its outline at least once in a full turn (at 360°), so the smallest order is 1.",
+       "zh": "没有 0 阶的图形。转一整圈（360°）时每个图形至少重合一次，所以最小是 1 阶。"
+      }
+     },
+     "img": "lyra/ms2-orders.svg"
+    },
+    {
+     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
+     "options": [
+      "y = 10",
+      "y = −2",
+      "x = −2",
+      "y = −1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
+     },
+     "wrong": {
+      "y = 10": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
+      },
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "What kind of line is x = 4?",
+     "qzh": "x = 4 是什么样的线？",
+     "options": [
+      "vertical",
+      "horizontal"
+     ],
+     "answer": 0,
+     "ozh": {
+      "vertical": "竖直的",
+      "horizontal": "水平的"
+     },
+     "why": {
+      "en": "Every point on x = 4 has x = 4: (4, 0), (4, 1), (4, 2)... They stack straight up, so it is vertical.",
+      "zh": "x = 4 上每个点的 x 都是 4：(4, 0)、(4, 1)、(4, 2)…… 它们竖着排，所以是竖线。"
+     },
+     "wrong": {
+      "horizontal": {
+       "en": "This is the most common mix-up. x = 4 means x stays 4 while y changes, so the line goes up and down.",
+       "zh": "这是最常见的混淆。x = 4 表示 x 保持 4，y 在变，所以线是上下竖着的。"
+      }
+     }
+    },
+    {
+     "q": "A corner of shape A is at (1, 4). The matching corner of shape B is at (7, 4). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (1, 4)，图形 B 的对应顶点在 (7, 4)。A 是沿哪条线反射的？",
+     "options": [
+      "x = 6",
+      "x = 4",
+      "y = 4",
+      "x = 5"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (1 + 7) ÷ 2 = 8 ÷ 2 = 4. So the line is x = 4. Full answer: Shape A has been reflected in the line x = 4 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。所以是 x = 4。完整答案：Shape A has been reflected in the line x = 4 to give shape B。"
+     },
+     "wrong": {
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "y = 4": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      },
+      "x = 5": {
+       "en": "Close, but check the halfway point again: (1 + 7) ÷ 2 = 8 ÷ 2 = 4.",
+       "zh": "接近了，再算一次中点：(1 + 7) ÷ 2 = 8 ÷ 2 = 4。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "Reflect (6, 3) in the line x = 2.",
+     "qzh": "把 (6, 3) 沿直线 x = 2 反射。",
+     "options": [
+      "(−6, 3)",
+      "(6, 1)",
+      "(−1, 3)",
+      "(−2, 3)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "(6, 3) is 4 squares right of x = 2, so the image is 4 left of it: x = −2. The y stays 3. Answer: (−2, 3).",
+      "zh": "(6, 3) 在 x = 2 的右边 4 格，所以像在它的左边 4 格：x = −2。y 不变，还是 3。答案：(−2, 3)。"
+     },
+     "wrong": {
+      "(−6, 3)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for x = 2.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 x = 2。"
+      },
+      "(6, 1)": {
+       "en": "In a vertical line like x = 2 the y never changes. Only x moves.",
+       "zh": "在竖直的线 x = 2 中反射，y 不变，只有 x 变。"
+      },
+      "(−1, 3)": {
+       "en": "Count the squares from the point to x = 2 again. The image must be the SAME distance on the other side.",
+       "zh": "再数一数点到 x = 2 的格数。像必须在另一边相同的距离。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     }
+    },
+    {
+     "q": "How many lines of symmetry does a parallelogram have?",
+     "qzh": "平行四边形有几条对称轴？",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A parallelogram has 0 lines of symmetry. No fold makes the halves match, not even the diagonals.",
+      "zh": "平行四边形有 0 条对称轴。怎么折两半都不重合，对角线也不行。"
+     },
+     "wrong": {
+      "1": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      },
+      "2": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      },
+      "4": {
+       "en": "The diagonals look like lines, but do the fold test: the two halves do NOT land on each other.",
+       "zh": "对角线看起来像对称轴，但做一下折叠测试：两半并不重合。"
+      }
+     },
+     "img": "lyra/ms1-lines.svg"
+    },
+    {
+     "q": "A corner of shape A is at (−4, −3). The matching corner of shape B is at (2, −3). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (−4, −3)，图形 B 的对应顶点在 (2, −3)。A 是沿哪条线反射的？",
+     "options": [
+      "x = 6",
+      "y = −1",
+      "x = 0",
+      "x = −1"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1. So the line is x = −1. Full answer: Shape A has been reflected in the line x = −1 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。所以是 x = −1。完整答案：Shape A has been reflected in the line x = −1 to give shape B。"
+     },
+     "wrong": {
+      "x = 6": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "y = −1": {
+       "en": "Wrong direction. The corners have the same y, so the mirror line is vertical (x = ...).",
+       "zh": "方向错了。两个顶点的 y 相同，所以镜面线是竖线（x = …）。"
+      },
+      "x = 0": {
+       "en": "Close, but check the halfway point again: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1.",
+       "zh": "接近了，再算一次中点：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    },
+    {
+     "q": "Reflect the point (2, 5) in y = x. Where does it go?",
+     "qzh": "把点 (2, 5) 沿直线 y = x反射。它到哪里？",
+     "options": [
+      "(−5, −2)",
+      "(−2, 5)",
+      "(2, −5)",
+      "(5, 2)"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "In y = x the two numbers swap places: (2, 5) → (5, 2).",
+      "zh": "沿 y = x 反射，两个数交换位置：(2, 5) → (5, 2)。"
+     },
+     "wrong": {
+      "(−5, −2)": {
+       "en": "This swaps and changes both signs. That is only for the line y = −x.",
+       "zh": "这是交换并都变号，只适用于直线 y = −x。"
+      },
+      "(−2, 5)": {
+       "en": "This changes the sign of x. That only works for the y-axis (x = 0), not for y = x.",
+       "zh": "这是把 x 变号，只适用于 y 轴（x = 0），不适用于 y = x。"
+      },
+      "(2, −5)": {
+       "en": "This changes the sign of y. That only works for the x-axis (y = 0), not for y = x.",
+       "zh": "这是把 y 变号，只适用于 x 轴（y = 0），不适用于 y = x。"
+      }
+     },
+     "example": {
+      "en": "Mirror check: the point and its image are the same distance from the mirror line, and the line joining them crosses the mirror at a right angle.",
+      "zh": "镜子检查：点和它的像到镜面线的距离相同，连接它们的线和镜面线成直角。"
+     },
+     "img": "lyra/ms5-rules.svg"
+    },
+    {
+     "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
+     "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
+     "options": [
+      "y = 10",
+      "y = −2",
+      "x = −2",
+      "y = −1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
+      "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
+     },
+     "wrong": {
+      "y = 10": {
+       "en": "That is the DISTANCE between the two corners. The mirror line is at the HALFWAY point.",
+       "zh": "这是两个顶点之间的距离。镜面线在中点。"
+      },
+      "x = −2": {
+       "en": "Wrong direction. The corners have the same x, so the mirror line is horizontal (y = ...).",
+       "zh": "方向错了。两个顶点的 x 相同，所以镜面线是横线（y = …）。"
+      },
+      "y = −1": {
+       "en": "Close, but check the halfway point again: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2.",
+       "zh": "接近了，再算一次中点：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。"
+      }
+     },
+     "img": "lyra/ms6-describe.svg"
+    }
+   ]
+  },
+  {
+   "id": "hw-20270105-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "C",
+   "title": {
+    "en": "Science homework · C1",
+    "zh": "科学作业 · C1"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (C1), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（C1），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on nutrients and a balanced diet.",
+    "zh": "我现在能回答关于营养素与均衡饮食的问题。"
+   },
+   "questions": [
+    {
+     "q": "Fibre is...",
+     "qzh": "纤维是……",
+     "options": [
+      "the part of plant food that cannot be digested",
+      "a mineral for strong bones",
+      "a type of fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
+      "a mineral for strong bones": "对骨骼有益的矿物质",
+      "a type of fat": "一种脂肪"
+     },
+     "why": {
+      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
+      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
+     },
+     "wrong": {
+      "a mineral for strong bones": {
+       "en": "That is calcium, a mineral.",
+       "zh": "那是钙，一种矿物质。"
+      },
+      "a type of fat": {
+       "en": "Fat stores energy. Fibre gives no energy at all.",
+       "zh": "脂肪储存能量。纤维完全不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
+     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
+     "options": [
+      "vitamin C",
+      "protein",
+      "fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "vitamin C": "维生素 C",
+      "protein": "蛋白质",
+      "fat": "脂肪"
+     },
+     "why": {
+      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
+      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
+       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
+      },
+      "fat": {
+       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
+       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient is needed for growth and repair?",
+     "qzh": "哪种营养素用于生长和修复？",
+     "options": [
+      "protein",
+      "carbohydrate",
+      "fibre"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protein": "蛋白质",
+      "carbohydrate": "碳水化合物",
+      "fibre": "纤维"
+     },
+     "why": {
+      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
+      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
+     },
+     "wrong": {
+      "carbohydrate": {
+       "en": "Carbohydrate gives ENERGY, not growth and repair.",
+       "zh": "碳水化合物提供能量，不是生长和修复。"
+      },
+      "fibre": {
+       "en": "Fibre cannot even be digested. It helps food move through the gut.",
+       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient stores energy and keeps the body warm?",
+     "qzh": "哪种营养素储存能量并让身体保暖？",
+     "options": [
+      "fat",
+      "vitamins",
+      "water"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fat": "脂肪",
+      "vitamins": "维生素",
+      "water": "水"
+     },
+     "why": {
+      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
+      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
+     },
+     "wrong": {
+      "vitamins": {
+       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
+       "zh": "维生素少量需要，用于保持健康，不储存能量。"
+      },
+      "water": {
+       "en": "Water gives no energy.",
+       "zh": "水不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "Not enough iron in the diet causes...",
+     "qzh": "饮食中缺铁会导致……",
+     "options": [
+      "anaemia",
+      "scurvy",
+      "obesity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "anaemia": "贫血",
+      "scurvy": "坏血病",
+      "obesity": "肥胖"
+     },
+     "why": {
+      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
+      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
+     },
+     "wrong": {
+      "scurvy": {
+       "en": "Scurvy comes from too little vitamin C.",
+       "zh": "坏血病是缺乏维生素 C 造成的。"
+      },
+      "obesity": {
+       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
+       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient gives the body energy most quickly?",
+     "qzh": "哪种营养素最快地给身体能量？",
+     "options": [
+      "carbohydrate",
+      "protein",
+      "minerals"
+     ],
+     "answer": 0,
+     "ozh": {
+      "carbohydrate": "碳水化合物",
+      "protein": "蛋白质",
+      "minerals": "矿物质"
+     },
+     "why": {
+      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
+      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Protein is mainly for growth and repair.",
+       "zh": "蛋白质主要用于生长和修复。"
+      },
+      "minerals": {
+       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
+       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
+      }
+     }
+    },
+    {
+     "q": "Which has the LOWER frequency?",
+     "options": [
+      "radio waves",
+      "gamma rays"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "EM spectrum, low to high frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. Radio is at the LOW end.",
+      "zh": "电磁波谱从低频到高频：无线电波、微波、红外线、可见光、紫外线、X 光、伽马射线。无线电波在低频端。"
+     },
+     "wrong": {
+      "gamma rays": {
+       "en": "Gamma rays are at the HIGHEST frequency end.",
+       "zh": "伽马射线在最高频的一端。"
+      }
+     },
+     "qzh": "哪个的频率更低？",
+     "ozh": {
+      "radio waves": "无线电波",
+      "gamma rays": "伽马射线"
+     }
+    },
+    {
+     "q": "Ionising radiation is dangerous because it...",
+     "options": [
+      "removes electrons from atoms and can damage cells and DNA",
+      "is too quiet to hear",
+      "cannot travel through a vacuum",
+      "is always visible"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "It has enough energy to remove electrons from atoms, which can damage cells and DNA.",
+      "zh": "它的能量足以从原子中移走电子，会伤害细胞和 DNA。"
+     },
+     "wrong": {
+      "is too quiet to hear": {
+       "en": "Radiation is not sound at all. Its danger is energy hitting cells.",
+       "zh": "辐射根本不是声音，危险在于能量打到细胞上。"
+      },
+      "cannot travel through a vacuum": {
+       "en": "All EM waves CAN cross a vacuum. That is not the danger.",
+       "zh": "所有电磁波都能穿过真空，这不是危险所在。"
+      },
+      "is always visible": {
+       "en": "Ionising radiation (UV, X-ray, gamma) is INVISIBLE, which makes it more dangerous.",
+       "zh": "电离辐射（紫外线、X 光、伽马射线）是看不见的，所以更危险。"
+      }
+     },
+     "qzh": "电离辐射很危险，因为它……",
+     "ozh": {
+      "removes electrons from atoms and can damage cells and DNA": "能把电子从原子里打出来，会伤害细胞和 DNA",
+      "is too quiet to hear": "太小声听不到",
+      "cannot travel through a vacuum": "不能在真空中传播",
+      "is always visible": "总是看得见"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "Which is NON-luminous?",
+     "options": [
+      "the Sun",
+      "the Moon",
+      "a torch that is on",
+      "a candle flame"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The Moon does not make light. We see it by reflected sunlight.",
+      "zh": "月亮不发光，我们看到的是它反射的太阳光。"
+     },
+     "wrong": {
+      "the Sun": {
+       "en": "The Sun MAKES its own light, so it is luminous.",
+       "zh": "太阳自己发光，是光源。"
+      },
+      "a torch that is on": {
+       "en": "A torch that is on makes its own light: luminous.",
+       "zh": "开着的手电筒自己发光：是光源。"
+      },
+      "a candle flame": {
+       "en": "A flame makes its own light: luminous.",
+       "zh": "火焰自己发光：是光源。"
+      }
+     },
+     "qzh": "哪个不会自己发光？",
+     "ozh": {
+      "the Sun": "太阳",
+      "the Moon": "月亮",
+      "a torch that is on": "开着的手电筒",
+      "a candle flame": "蜡烛的火焰"
+     },
+     "example": {
+      "en": "The Sun and a lamp make their own light (luminous). The Moon and this page only reflect light (non-luminous).",
+      "zh": "太阳和台灯自己发光（发光体）。月亮和书页只是反射光（非发光体）。"
+     },
+     "img": "lyra/b4-luminous.svg"
+    },
+    {
+     "q": "Rice is tested with iodine. What colour do you expect?",
+     "qzh": "用碘液检测米饭，你预计是什么颜色？",
+     "options": [
+      "blue-black",
+      "orange-brown",
+      "brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "blue-black": "蓝黑色",
+      "orange-brown": "橙棕色",
+      "brick-red": "砖红色"
+     },
+     "why": {
+      "en": "Rice is full of starch, so iodine turns blue-black.",
+      "zh": "米饭富含淀粉，所以碘液变蓝黑色。"
+     },
+     "wrong": {
+      "orange-brown": {
+       "en": "Orange-brown is iodine's own colour: it means NO starch. Rice has lots of starch.",
+       "zh": "橙棕色是碘液本来的颜色，表示没有淀粉。米饭有很多淀粉。"
+      },
+      "brick-red": {
+       "en": "Brick-red is Benedict's with sugar, not iodine.",
+       "zh": "砖红色是本尼迪克特遇糖，不是碘液。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270107-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MR",
+   "title": {
+    "en": "Maths homework · MR1, MR2",
+    "zh": "数学作业 · MR1, MR2"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MR1, MR2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MR1, MR2），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on understand ratio; ratio problems: whole, part or difference given.",
+    "zh": "我现在能回答关于理解比；比的应用题：已知总数、部分或差的问题。"
+   },
+   "questions": [
+    {
+     "q": "Red and blue beads are in the ratio 1 : 4. There are 12 more blue beads than red. How many beads altogether?",
+     "qzh": "红珠和蓝珠的比是 1 : 4。蓝珠比红珠多 12 颗。一共多少颗？",
+     "options": [
+      "20",
+      "60",
+      "16",
+      "17"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Difference = 4 − 1 = 3 parts = 12. One part = 12 ÷ 3 = 4. Total = 5 parts = 5 × 4 = 20.",
+      "zh": "差 = 4 − 1 = 3 份 = 12。一份 = 12 ÷ 3 = 4。总数 = 5 份 = 5 × 4 = 20。"
+     },
+     "wrong": {
+      "60": {
+       "en": "The difference is 3 parts, not 1 part. One part = 12 ÷ 3.",
+       "zh": "差是 3 份，不是 1 份。一份 = 12 ÷ 3。"
+      },
+      "16": {
+       "en": "That is only the blue beads.",
+       "zh": "那只是蓝珠的数量。"
+      },
+      "17": {
+       "en": "Do not add the ratio numbers to the beads. Find one part first.",
+       "zh": "不要把比的数字和珠子数相加。先求一份。"
+      }
+     }
+    },
+    {
+     "q": "Red and blue beads are in the ratio 2 : 5. There are 15 more blue beads than red. How many beads altogether?",
+     "qzh": "红珠和蓝珠的比是 2 : 5。蓝珠比红珠多 15 颗。一共多少颗？",
+     "options": [
+      "105",
+      "35",
+      "25",
+      "22"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Difference = 5 − 2 = 3 parts = 15. One part = 15 ÷ 3 = 5. Total = 7 parts = 7 × 5 = 35.",
+      "zh": "差 = 5 − 2 = 3 份 = 15。一份 = 15 ÷ 3 = 5。总数 = 7 份 = 7 × 5 = 35。"
+     },
+     "wrong": {
+      "105": {
+       "en": "The difference is 3 parts, not 1 part. One part = 15 ÷ 3.",
+       "zh": "差是 3 份，不是 1 份。一份 = 15 ÷ 3。"
+      },
+      "25": {
+       "en": "That is only the blue beads.",
+       "zh": "那只是蓝珠的数量。"
+      },
+      "22": {
+       "en": "Do not add the ratio numbers to the beads. Find one part first.",
+       "zh": "不要把比的数字和珠子数相加。先求一份。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 5 : 6. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 5 : 6。男生占全班的几分之几？",
+     "options": [
+      "5/6",
+      "5/11",
+      "6/11",
+      "1/5"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "There are 5 + 6 = 11 parts in total, and 5 are boys: 5/11.",
+      "zh": "一共 5 + 6 = 11 份，男生占 5 份：5/11。"
+     },
+     "wrong": {
+      "5/6": {
+       "en": "5/6 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
+       "zh": "5/6 是男生比女生。占全班的分数，分母要用总数（11）。"
+      },
+      "6/11": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/5": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 1 : 4. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 1 : 4。男生占全班的几分之几？",
+     "options": [
+      "1/4",
+      "4/5",
+      "1/1",
+      "1/5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 1 + 4 = 5 parts in total, and 1 are boys: 1/5.",
+      "zh": "一共 1 + 4 = 5 份，男生占 1 份：1/5。"
+     },
+     "wrong": {
+      "1/4": {
+       "en": "1/4 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
+       "zh": "1/4 是男生比女生。占全班的分数，分母要用总数（5）。"
+      },
+      "4/5": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/1": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Red and blue beads are in the ratio 3 : 7. There are 20 more blue beads than red. How many beads altogether?",
+     "qzh": "红珠和蓝珠的比是 3 : 7。蓝珠比红珠多 20 颗。一共多少颗？",
+     "options": [
+      "200",
+      "35",
+      "30",
+      "50"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Difference = 7 − 3 = 4 parts = 20. One part = 20 ÷ 4 = 5. Total = 10 parts = 10 × 5 = 50.",
+      "zh": "差 = 7 − 3 = 4 份 = 20。一份 = 20 ÷ 4 = 5。总数 = 10 份 = 10 × 5 = 50。"
+     },
+     "wrong": {
+      "200": {
+       "en": "The difference is 4 parts, not 1 part. One part = 20 ÷ 4.",
+       "zh": "差是 4 份，不是 1 份。一份 = 20 ÷ 4。"
+      },
+      "35": {
+       "en": "That is only the blue beads.",
+       "zh": "那只是蓝珠的数量。"
+      },
+      "30": {
+       "en": "Do not add the ratio numbers to the beads. Find one part first.",
+       "zh": "不要把比的数字和珠子数相加。先求一份。"
+      }
+     }
+    },
+    {
+     "q": "Share £24 between Lily and Tom in the ratio 1 : 2. How much does Lily get?",
+     "qzh": "把 £24 按 1 : 2 分给 Lily 和 Tom。Lily 得多少？",
+     "options": [
+      "£8",
+      "£16",
+      "£24"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Total parts: 1 + 2 = 3. One part: £24 ÷ 3 = £8. Lily: 1 × £8 = £8.",
+      "zh": "总份数：1 + 2 = 3。一份：£24 ÷ 3 = £8。Lily：1 × £8 = £8。"
+     },
+     "wrong": {
+      "£16": {
+       "en": "That is Tom's share. The question asks for Lily.",
+       "zh": "那是 Tom 的份额。题目问的是 Lily。"
+      },
+      "£24": {
+       "en": "Divide by the TOTAL number of parts, 3, not by 1.",
+       "zh": "要除以总份数 3，不是 1。"
+      }
+     }
+    },
+    {
+     "q": "Share £72 between Sophie and Tom in the ratio 5 : 7. How much does Sophie get?",
+     "qzh": "把 £72 按 5 : 7 分给 Sophie 和 Tom。Sophie 得多少？",
+     "options": [
+      "£6",
+      "£42",
+      "£30",
+      "£36"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Total parts: 5 + 7 = 12. One part: £72 ÷ 12 = £6. Sophie: 5 × £6 = £30.",
+      "zh": "总份数：5 + 7 = 12。一份：£72 ÷ 12 = £6。Sophie：5 × £6 = £30。"
+     },
+     "wrong": {
+      "£6": {
+       "en": "£6 is ONE part. Sophie has 5 parts: 5 × £6.",
+       "zh": "£6 是一份。Sophie 有 5 份：5 × £6。"
+      },
+      "£42": {
+       "en": "That is Tom's share. The question asks for Sophie.",
+       "zh": "那是 Tom 的份额。题目问的是 Sophie。"
+      },
+      "£36": {
+       "en": "Count the parts again.",
+       "zh": "再数一数份数。"
+      }
+     }
+    },
+    {
+     "q": "Sweets are shared in the ratio 2 : 7. The first person gets 10. How many does the second person get?",
+     "qzh": "糖果按 2 : 7 分。第一个人得到 10 颗。第二个人得到多少颗？",
+     "options": [
+      "35",
+      "17",
+      "45",
+      "70"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "One part: 10 ÷ 2 = 5. Second person: 7 × 5 = 35.",
+      "zh": "一份：10 ÷ 2 = 5。第二个人：7 × 5 = 35。"
+     },
+     "wrong": {
+      "17": {
+       "en": "You added 7. Find one part first: 10 ÷ 2 = 5.",
+       "zh": "你加了 7。先求一份：10 ÷ 2 = 5。"
+      },
+      "45": {
+       "en": "That is the TOTAL. The question asks for the second person only.",
+       "zh": "那是总数。题目只问第二个人。"
+      },
+      "70": {
+       "en": "You multiplied 10 by 7. Find one part first: 10 ÷ 2.",
+       "zh": "你用 10 乘了 7。先求一份：10 ÷ 2。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 4 : 7. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 4 : 7。男生占全班的几分之几？",
+     "options": [
+      "4/7",
+      "7/11",
+      "1/4",
+      "4/11"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 4 + 7 = 11 parts in total, and 4 are boys: 4/11.",
+      "zh": "一共 4 + 7 = 11 份，男生占 4 份：4/11。"
+     },
+     "wrong": {
+      "4/7": {
+       "en": "4/7 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
+       "zh": "4/7 是男生比女生。占全班的分数，分母要用总数（11）。"
+      },
+      "7/11": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/4": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Sweets are shared in the ratio 3 : 4. The first person gets 18. How many does the second person get?",
+     "qzh": "糖果按 3 : 4 分。第一个人得到 18 颗。第二个人得到多少颗？",
+     "options": [
+      "22",
+      "42",
+      "24",
+      "72"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "One part: 18 ÷ 3 = 6. Second person: 4 × 6 = 24.",
+      "zh": "一份：18 ÷ 3 = 6。第二个人：4 × 6 = 24。"
+     },
+     "wrong": {
+      "22": {
+       "en": "You added 4. Find one part first: 18 ÷ 3 = 6.",
+       "zh": "你加了 4。先求一份：18 ÷ 3 = 6。"
+      },
+      "42": {
+       "en": "That is the TOTAL. The question asks for the second person only.",
+       "zh": "那是总数。题目只问第二个人。"
+      },
+      "72": {
+       "en": "You multiplied 18 by 4. Find one part first: 18 ÷ 3.",
+       "zh": "你用 18 乘了 4。先求一份：18 ÷ 3。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270108-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "C",
+   "title": {
+    "en": "Science homework · C2, A6",
+    "zh": "科学作业 · C2, A6"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (C2, A6), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（C2, A6），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on food tests; chemical and physical changes.",
+    "zh": "我现在能回答关于食物检测；化学变化和物理变化的问题。"
+   },
+   "questions": [
+    {
+     "q": "A positive Benedict's test turns the solution...",
+     "qzh": "本尼迪克特检测阳性时，溶液变成……",
+     "options": [
+      "brick-red",
+      "purple",
+      "blue-black"
+     ],
+     "answer": 0,
+     "ozh": {
+      "brick-red": "砖红色",
+      "purple": "紫色",
+      "blue-black": "蓝黑色"
+     },
+     "why": {
+      "en": "Benedict's goes blue → green → yellow → brick-red as there is more sugar.",
+      "zh": "糖越多，本尼迪克特溶液从蓝 → 绿 → 黄 → 砖红。"
+     },
+     "wrong": {
+      "purple": {
+       "en": "Purple is the biuret result for protein.",
+       "zh": "紫色是双缩脲检测蛋白质的结果。"
+      },
+      "blue-black": {
+       "en": "Blue-black is the iodine result for starch.",
+       "zh": "蓝黑色是碘液检测淀粉的结果。"
+      }
+     }
+    },
+    {
+     "q": "Bubbles of a new gas appear when two liquids are mixed. This is a sign of a...",
+     "options": [
+      "chemical change",
+      "physical change",
+      "melting point",
+      "fair test"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A new gas appearing means a NEW substance was made, which is the sign of a chemical change. (Other signs: colour change, heat or light given out, a new solid.)",
+      "zh": "出现新的气体表示生成了新物质，这是化学变化的标志。（其他标志：颜色变化、放热或发光、生成新固体。）"
+     },
+     "wrong": {
+      "physical change": {
+       "en": "A physical change makes no new substance. New gas bubbles mean something new was made.",
+       "zh": "物理变化不产生新物质。新的气泡表示有新东西生成。"
+      },
+      "melting point": {
+       "en": "Melting point is a temperature, not a sign of a reaction.",
+       "zh": "熔点是一个温度，不是反应的标志。"
+      },
+      "fair test": {
+       "en": "A fair test is a way of planning an experiment, not something you observe.",
+       "zh": "公平测试是设计实验的方法，不是观察到的现象。"
+      }
+     },
+     "qzh": "两种液体混合时冒出了新气体的气泡。这是……的标志。",
+     "ozh": {
+      "chemical change": "化学变化",
+      "physical change": "物理变化",
+      "melting point": "熔点",
+      "fair test": "公平测试"
+     },
+     "example": {
+      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
+      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
+     },
+     "img": "lyra/a6-chemical.svg"
+    },
+    {
+     "q": "Which food test needs HEAT?",
+     "qzh": "哪个食物检测需要加热？",
+     "options": [
+      "Benedict's test for sugar",
+      "iodine test for starch",
+      "biuret test for protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Benedict's test for sugar": "本尼迪克特检测糖",
+      "iodine test for starch": "碘液检测淀粉",
+      "biuret test for protein": "双缩脲检测蛋白质"
+     },
+     "why": {
+      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
+      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
+     },
+     "wrong": {
+      "iodine test for starch": {
+       "en": "Iodine works straight away, no heating.",
+       "zh": "碘液马上起作用，不用加热。"
+      },
+      "biuret test for protein": {
+       "en": "Biuret works at room temperature: add and shake.",
+       "zh": "双缩脲在室温下就行：加入摇匀。"
+      }
+     }
+    },
+    {
+     "q": "Iodine solution turns blue-black. What is in the food?",
+     "qzh": "碘液变成蓝黑色。食物里有什么？",
+     "options": [
+      "starch",
+      "sugar",
+      "protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "starch": "淀粉",
+      "sugar": "糖",
+      "protein": "蛋白质"
+     },
+     "why": {
+      "en": "Blue-black with iodine is the positive result for starch.",
+      "zh": "碘液变蓝黑色是淀粉的阳性结果。"
+     },
+     "wrong": {
+      "sugar": {
+       "en": "Sugar is tested with Benedict's solution and heat. It turns brick-red, not blue-black.",
+       "zh": "糖要用本尼迪克特溶液加热检测，会变砖红色，不是蓝黑色。"
+      },
+      "protein": {
+       "en": "Protein is tested with biuret solution. It turns purple.",
+       "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
+      }
+     }
+    },
+    {
+     "q": "To get a lumpy food ready for testing, you first...",
+     "qzh": "要检测有块的食物，首先……",
+     "options": [
+      "crush and dissolve it in water, then filter",
+      "heat it until it burns",
+      "add iodine to the dry food"
+     ],
+     "answer": 0,
+     "ozh": {
+      "crush and dissolve it in water, then filter": "捣碎并溶解在水中，再过滤",
+      "heat it until it burns": "加热直到烧焦",
+      "add iodine to the dry food": "直接在干食物上加碘液"
+     },
+     "why": {
+      "en": "Tests work on a solution, so crush and dissolve the food, then filter out the lumps.",
+      "zh": "检测要用溶液，所以先把食物捣碎溶解，再把块滤掉。"
+     },
+     "wrong": {
+      "heat it until it burns": {
+       "en": "Burning destroys the nutrients you want to test.",
+       "zh": "烧焦会破坏你要检测的营养素。"
+      },
+      "add iodine to the dry food": {
+       "en": "You can see colours better in a solution, and only starch is tested with iodine.",
+       "zh": "在溶液中更容易看清颜色，而且碘液只能检测淀粉。"
+      }
+     }
+    },
+    {
+     "q": "What does a magnet show about the iron + sulfur MIXTURE and iron SULFIDE?",
+     "options": [
+      "It pulls iron out of both.",
+      "It pulls iron out of the mixture, but not out of iron sulfide.",
+      "It cannot pull iron out of either.",
+      "It pulls the sulfur out."
+     ],
+     "answer": 1,
+     "why": {
+      "en": "In the mixture the iron is not joined, so the magnet pulls it out. In iron sulfide the iron is joined to sulfur, so it is a new substance.",
+      "zh": "混合物里的铁没有结合，磁铁能吸出来。硫化亚铁里的铁和硫结合了，是新物质，吸不出来。"
+     },
+     "wrong": {
+      "It pulls iron out of both.": {
+       "en": "In iron sulfide the iron is chemically JOINED to sulfur. Iron sulfide is a new substance and is not magnetic.",
+       "zh": "硫化亚铁里的铁和硫是化学结合的。硫化亚铁是新物质，没有磁性。"
+      },
+      "It cannot pull iron out of either.": {
+       "en": "In the mixture the iron is free (not joined), so the magnet CAN pull it out.",
+       "zh": "混合物里的铁是自由的（没有结合），所以磁铁可以吸出来。"
+      },
+      "It pulls the sulfur out.": {
+       "en": "Sulfur is not magnetic. Only the iron is.",
+       "zh": "硫没有磁性，只有铁有。"
+      }
+     },
+     "qzh": "关于铁和硫的混合物以及硫化亚铁，磁铁能说明什么？",
+     "ozh": {
+      "It pulls iron out of both.": "两种里的铁都能吸出来。",
+      "It pulls iron out of the mixture, but not out of iron sulfide.": "能把混合物里的铁吸出来，但吸不出硫化亚铁里的铁。",
+      "It cannot pull iron out of either.": "两种里的铁都吸不出来。",
+      "It pulls the sulfur out.": "能把硫吸出来。"
+     },
+     "example": {
+      "en": "Iron + sulfur just mixed: a magnet still pulls the iron out. After heating they join into iron sulfide, a new compound, and the magnet no longer picks it up.",
+      "zh": "铁和硫只是混合时，磁铁能把铁吸出来。加热后变成硫化铁（新的化合物），磁铁就吸不动了。"
+     },
+     "img": "lyra/a6-iron-sulfur.svg"
+    },
+    {
+     "q": "Which is a chemical change?",
+     "options": [
+      "burning paper",
+      "ice melting",
+      "sugar dissolving",
+      "water boiling"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A chemical change makes a NEW substance and cannot easily be reversed. Burning paper makes ash, smoke and gases, and you cannot turn them back into paper.",
+      "zh": "化学变化产生新物质，不容易逆转。烧纸会产生灰、烟和气体，没法变回纸。"
+     },
+     "wrong": {
+      "ice melting": {
+       "en": "Melting is a change of STATE. It is still water and can freeze again: physical.",
+       "zh": "熔化是状态变化，还是水，可以再冻起来：物理变化。"
+      },
+      "sugar dissolving": {
+       "en": "The sugar is still there (the water tastes sweet) and you can get it back by evaporating: physical.",
+       "zh": "糖还在（水是甜的），蒸发后可以拿回来：物理变化。"
+      },
+      "water boiling": {
+       "en": "Boiling is a change of STATE: steam is still water and can condense back.",
+       "zh": "沸腾是状态变化：水蒸气还是水，可以凝结回来。"
+      }
+     },
+     "qzh": "哪个是化学变化？",
+     "ozh": {
+      "burning paper": "烧纸",
+      "ice melting": "冰融化",
+      "sugar dissolving": "糖溶解",
+      "water boiling": "水沸腾"
+     },
+     "example": {
+      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
+      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
+     },
+     "img": "lyra/a6-chemical.svg"
+    },
+    {
+     "q": "Melting ice is a...",
+     "options": [
+      "physical change",
+      "chemical change"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Melted ice is still water (H₂O); no new substance is made and it can freeze again. That is a physical change.",
+      "zh": "融化的冰还是水（H₂O），没有新物质，还可以再冻起来。这是物理变化。"
+     },
+     "wrong": {
+      "chemical change": {
+       "en": "A chemical change makes a NEW substance. Melting only changes the state of the water.",
+       "zh": "化学变化会产生新物质。熔化只是改变了水的状态。"
+      }
+     },
+     "qzh": "冰融化是……",
+     "ozh": {
+      "physical change": "物理变化",
+      "chemical change": "化学变化"
+     }
+    },
+    {
+     "q": "Bubbles of a new gas appear. This is a sign of a...",
+     "options": [
+      "physical change",
+      "chemical change"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A new gas appearing means a NEW substance was made, which is a chemical change.",
+      "zh": "出现新气体表示生成了新物质，这是化学变化。"
+     },
+     "wrong": {
+      "physical change": {
+       "en": "A physical change makes no new substance. The bubbles here are a new gas that was not there before.",
+       "zh": "物理变化不产生新物质。这里的气泡是原来没有的新气体。"
+      }
+     },
+     "qzh": "出现了新气体的气泡。这是……的标志。",
+     "ozh": {
+      "physical change": "物理变化",
+      "chemical change": "化学变化"
+     }
+    },
+    {
+     "q": "Which test shows PROTEIN?",
+     "qzh": "哪个检测能显示蛋白质？",
+     "options": [
+      "biuret test: turns purple",
+      "iodine test: turns blue-black",
+      "Benedict's test: turns brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "biuret test: turns purple": "双缩脲检测：变紫色",
+      "iodine test: turns blue-black": "碘液检测：变蓝黑色",
+      "Benedict's test: turns brick-red": "本尼迪克特检测：变砖红色"
+     },
+     "why": {
+      "en": "Biuret solution turns from blue to purple when protein is there.",
+      "zh": "有蛋白质时，双缩脲试剂从蓝色变成紫色。"
+     },
+     "wrong": {
+      "iodine test: turns blue-black": {
+       "en": "That is the test for starch.",
+       "zh": "那是检测淀粉的。"
+      },
+      "Benedict's test: turns brick-red": {
+       "en": "That is the test for sugar.",
+       "zh": "那是检测糖的。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270109-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "A",
+   "title": {
+    "en": "Science homework · A4, A5",
+    "zh": "科学作业 · A4, A5"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (A4, A5), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（A4, A5），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on chemical symbols and formulae; word equations and naming compounds.",
+    "zh": "我现在能回答关于化学符号和化学式；文字方程式和化合物命名的问题。"
+   },
+   "questions": [
+    {
+     "q": "How many OXYGEN atoms are in 6 molecules of CO₂?",
+     "options": [
+      "2",
+      "6",
+      "12",
+      "18"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Each CO₂ molecule has 2 oxygen atoms. 6 molecules × 2 oxygens each = 12 oxygen atoms.",
+      "zh": "每个 CO₂ 分子有 2 个氧原子。6 个分子 × 每个 2 个氧 = 12 个氧原子。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 is the oxygens in ONE molecule. There are 6 molecules.",
+       "zh": "2 是一个分子里的氧。这里有 6 个分子。"
+      },
+      "6": {
+       "en": "6 is the number of molecules. Each one has 2 oxygens, so multiply.",
+       "zh": "6 是分子数。每个有 2 个氧，要相乘。"
+      },
+      "18": {
+       "en": "18 is 6 × 3, counting ALL the atoms (C and O). The question asks only for oxygen.",
+       "zh": "18 是 6 × 3，把所有原子（C 和 O）都算了。题目只问氧。"
+      }
+     },
+     "qzh": "6 个 CO₂ 分子里有几个氧原子？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "Sodium + chlorine → ?",
+     "options": [
+      "sodium chloride",
+      "sodium chlorine",
+      "chlorine sodide",
+      "sodium chlorate"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Metal + non-metal: keep the metal name first and change the non-metal ending to -IDE. Chlorine → chloride, so sodium chloride (table salt).",
+      "zh": "金属 + 非金属：金属名称在前不变，非金属词尾改成 -ide。chlorine → chloride，所以是 sodium chloride（食盐）。"
+     },
+     "wrong": {
+      "sodium chlorine": {
+       "en": "The non-metal must change its ending: chlorine → chloride.",
+       "zh": "非金属要改词尾：chlorine → chloride。"
+      },
+      "chlorine sodide": {
+       "en": "The METAL comes first and keeps its name; only the non-metal gets -ide.",
+       "zh": "金属在前、名称不变；只有非金属加 -ide。"
+      },
+      "sodium chlorate": {
+       "en": "-ate means oxygen is also in it. Only sodium and chlorine reacted, so -ide.",
+       "zh": "-ate 表示里面还有氧。只有钠和氯反应，所以用 -ide。"
+      }
+     },
+     "qzh": "钠 + 氯 → ?（选正确的英文名称）",
+     "ozh": {
+      "sodium chloride": "",
+      "sodium chlorine": "",
+      "chlorine sodide": "",
+      "sodium chlorate": ""
+     },
+     "example": {
+      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
+      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
+     },
+     "img": "lyra/a5-equations.svg"
+    },
+    {
+     "q": "How many atoms are in ONE molecule of H₂SO₄?",
+     "options": [
+      "7",
+      "6",
+      "4",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Add up every small number (no number means 1): H₂ = 2, S = 1, O₄ = 4. 2 + 1 + 4 = 7 atoms.",
+      "zh": "把所有小数字加起来（没写数字就是 1）：H₂ = 2，S = 1，O₄ = 4。2 + 1 + 4 = 7 个原子。"
+     },
+     "wrong": {
+      "6": {
+       "en": "6 forgets the S, which counts as 1 even though no number is written.",
+       "zh": "6 漏了 S，没写数字也算 1 个。"
+      },
+      "4": {
+       "en": "4 counts only the oxygens.",
+       "zh": "4 只数了氧。"
+      },
+      "3": {
+       "en": "3 counts the number of different ELEMENTS (H, S, O), not atoms.",
+       "zh": "3 是元素种类数（H、S、O），不是原子数。"
+      }
+     },
+     "qzh": "一个 H₂SO₄ 分子里有几个原子？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "How many atoms are in ONE molecule of H₂O?",
+     "options": [
+      "2",
+      "3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "H₂O = 2 hydrogens + 1 oxygen (no number means 1). 2 + 1 = 3 atoms.",
+      "zh": "H₂O = 2 个氢 + 1 个氧（没写数字就是 1）。2 + 1 = 3 个原子。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 counts only the hydrogens, or the number of elements. Add the 1 oxygen.",
+       "zh": "2 只数了氢，或者是元素种类数。还要加 1 个氧。"
+      }
+     },
+     "qzh": "一个 H₂O 分子里有几个原子？"
+    },
+    {
+     "q": "CO₂ is called carbon...",
+     "options": [
+      "monoxide",
+      "dioxide"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "CO₂ has 2 oxygens. The prefix for 2 is di-: carbon DIoxide.",
+      "zh": "CO₂ 有 2 个氧。表示 2 的前缀是 di-：carbon dioxide（二氧化碳）。"
+     },
+     "wrong": {
+      "monoxide": {
+       "en": "Mono = 1. Carbon monoxide is CO, with only one oxygen.",
+       "zh": "mono = 1。一氧化碳是 CO，只有一个氧。"
+      }
+     },
+     "qzh": "CO₂ 叫 carbon……（二氧化碳）",
+     "ozh": {
+      "monoxide": "",
+      "dioxide": ""
+     }
+    },
+    {
+     "q": "Ratio of carbon : oxygen in CO₂?",
+     "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "3 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Read the formula: CO₂ = 1 carbon (no number means 1) and 2 oxygens. Write the ratio in the same order as the question: carbon : oxygen = 1 : 2.",
+      "zh": "看化学式：CO₂ = 1 个碳（没写数字就是 1）和 2 个氧。按题目的顺序写比：碳 : 氧 = 1 : 2。"
+     },
+     "wrong": {
+      "2 : 1": {
+       "en": "This is oxygen : carbon, the wrong order. The question asks carbon first.",
+       "zh": "这是氧 : 碳，顺序反了。题目要碳在前。"
+      },
+      "1 : 1": {
+       "en": "That would be CO (carbon monoxide). The small 2 means two oxygens.",
+       "zh": "那是 CO（一氧化碳）。小的 2 表示两个氧。"
+      },
+      "3 : 1": {
+       "en": "There are 3 atoms in TOTAL, but the ratio compares carbon (1) with oxygen (2).",
+       "zh": "总共有 3 个原子，但比是碳（1）比氧（2）。"
+      }
+     },
+     "qzh": "CO₂ 里碳 : 氧的比是多少？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "How many atoms are in 3 molecules of CO₂?",
+     "options": [
+      "9",
+      "6",
+      "5",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "One CO₂ has 1 carbon + 2 oxygens = 3 atoms. Three molecules: 3 × 3 = 9 atoms.",
+      "zh": "一个 CO₂ 有 1 个碳 + 2 个氧 = 3 个原子。三个分子：3 × 3 = 9 个原子。"
+     },
+     "wrong": {
+      "6": {
+       "en": "6 is only the OXYGEN atoms (3 × 2). Add the 3 carbons too.",
+       "zh": "6 只是氧原子（3 × 2），还要加上 3 个碳。"
+      },
+      "5": {
+       "en": "5 is 3 + 2, adding instead of multiplying. Each of the 3 molecules has 3 atoms.",
+       "zh": "5 是 3 + 2，加了而没有乘。3 个分子每个有 3 个原子。"
+      },
+      "3": {
+       "en": "3 is the atoms in ONE molecule, or the number of molecules. There are 3 molecules of 3 atoms.",
+       "zh": "3 是一个分子的原子数，或者是分子数。这里是 3 个分子，每个 3 个原子。"
+      }
+     },
+     "qzh": "3 个 CO₂ 分子里有几个原子？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "SO₂ is called...",
+     "options": [
+      "sulfur dioxide",
+      "sulfur monoxide",
+      "sulfur oxide",
+      "sulfide dioxide"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Name the first element, then the second with -ide, and add a prefix to count the atoms: mono = 1, di = 2, tri = 3. SO₂ has 2 oxygens, so sulfur DIoxide.",
+      "zh": "先写第一种元素，第二种改成 -ide，再加前缀表示原子数：mono = 1，di = 2，tri = 3。SO₂ 有 2 个氧，所以是 sulfur dioxide（二氧化硫）。"
+     },
+     "wrong": {
+      "sulfur monoxide": {
+       "en": "Mono = 1. SO₂ has TWO oxygens, so di-.",
+       "zh": "mono = 1。SO₂ 有两个氧，所以用 di-。"
+      },
+      "sulfur oxide": {
+       "en": "This does not say HOW MANY oxygens. The small 2 needs the prefix di-.",
+       "zh": "这没说有几个氧。小的 2 要用前缀 di-。"
+      },
+      "sulfide dioxide": {
+       "en": "The FIRST element keeps its normal name (sulfur). Only the second gets -ide.",
+       "zh": "第一种元素用原名（sulfur），只有第二种加 -ide。"
+      }
+     },
+     "qzh": "SO₂ 叫……（选正确的英文名称）",
+     "ozh": {
+      "sulfur dioxide": "",
+      "sulfur monoxide": "",
+      "sulfur oxide": "",
+      "sulfide dioxide": ""
+     },
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "zinc + sulfur → ?",
+     "options": [
+      "zinc sulfate",
+      "zinc sulfide",
+      "sulfur zinc",
+      "zincur"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Metal first, then sulfur → sulfide. No oxygen, so not \"-ate\".",
+      "zh": "先写金属，sulfur 变 sulfide。没有氧，所以不是 \"-ate\"。"
+     },
+     "wrong": {
+      "zinc sulfate": {
+       "en": "-ate means oxygen is ALSO in it (sulfate = sulfur + oxygen). Only zinc and sulfur reacted, so -ide.",
+       "zh": "-ate 表示里面还有氧（sulfate = 硫 + 氧）。只有锌和硫反应，所以用 -ide。"
+      },
+      "sulfur zinc": {
+       "en": "The metal comes FIRST, and the non-metal ending changes to -ide.",
+       "zh": "金属在前，非金属的词尾改成 -ide。"
+      },
+      "zincur": {
+       "en": "Chemical names are never squashed together like this. Metal name, then non-metal with -ide.",
+       "zh": "化学名称不会这样拼在一起。金属名称，再加非金属 -ide。"
+      }
+     },
+     "qzh": "锌 + 硫 → ?（选正确的英文名称）",
+     "ozh": {
+      "zinc sulfate": "",
+      "zinc sulfide": "",
+      "sulfur zinc": "",
+      "zincur": ""
+     },
+     "example": {
+      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
+      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
+     },
+     "img": "lyra/a5-equations.svg"
+    },
+    {
+     "q": "In magnesium + oxygen → magnesium oxide, the product is...",
+     "options": [
+      "magnesium oxide",
+      "oxygen"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Products are what is MADE, written on the right of the arrow. Magnesium oxide is on the right.",
+      "zh": "生成物是生成的东西，写在箭头右边。氧化镁在右边。"
+     },
+     "wrong": {
+      "oxygen": {
+       "en": "Oxygen is on the LEFT: it is a reactant, something you start with.",
+       "zh": "氧在左边：是反应物，是开始时就有的。"
+      }
+     },
+     "qzh": "在“镁 + 氧 → 氧化镁”里，生成物是……",
+     "ozh": {
+      "magnesium oxide": "氧化镁",
+      "oxygen": "氧"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270109-geography",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🌍",
+   "subject": "geography",
+   "part": "GE",
+   "title": {
+    "en": "Geography homework · GE1",
+    "zh": "地理作业 · GE1"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Geography Book pages first (GE1), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读地理课本页面（GE1），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on the river journey.",
+    "zh": "我现在能回答关于河流的旅程的问题。"
+   },
+   "questions": [
+    {
+     "q": "What is a confluence?",
+     "qzh": "什么是汇流处？",
+     "options": [
+      "the place where two rivers meet",
+      "the place where a river starts",
+      "a small river that joins a bigger one"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the place where two rivers meet": "两条河相遇的地方",
+      "the place where a river starts": "河流开始的地方",
+      "a small river that joins a bigger one": "汇入大河的小河"
+     },
+     "why": {
+      "en": "A confluence is the meeting point of two rivers, for example where a tributary joins the main river.",
+      "zh": "汇流处是两条河相遇的地方，比如支流汇入主河的地方。"
+     },
+     "wrong": {
+      "the place where a river starts": {
+       "en": "That is the source.",
+       "zh": "那是源头。"
+      },
+      "a small river that joins a bigger one": {
+       "en": "That is a tributary. The confluence is the PLACE where it joins.",
+       "zh": "那是支流。汇流处是它汇入的地方。"
+      }
+     }
+    },
+    {
+     "q": "What is the watershed?",
+     "qzh": "什么是分水岭？",
+     "options": [
+      "the high edge of a drainage basin",
+      "the place where a river starts",
+      "a lake at the end of a river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the high edge of a drainage basin": "流域的高地边缘",
+      "the place where a river starts": "河流开始的地方",
+      "a lake at the end of a river": "河流末端的湖"
+     },
+     "why": {
+      "en": "The watershed is the high ground that separates one drainage basin from another. Rain on each side flows to a different river.",
+      "zh": "分水岭是把一个流域和另一个流域分开的高地。两边的雨流向不同的河。"
+     },
+     "wrong": {
+      "the place where a river starts": {
+       "en": "That is the source. The watershed is the edge of the whole basin.",
+       "zh": "那是源头。分水岭是整个流域的边缘。"
+      },
+      "a lake at the end of a river": {
+       "en": "A river ends at its mouth.",
+       "zh": "河流在河口结束。"
+      }
+     }
+    },
+    {
+     "q": "Where would you find the smallest, roundest stones?",
+     "qzh": "在哪里能找到最小最圆的石头？",
+     "options": [
+      "lower course",
+      "upper course",
+      "at the source"
+     ],
+     "answer": 0,
+     "ozh": {
+      "lower course": "下游",
+      "upper course": "上游",
+      "at the source": "源头"
+     },
+     "why": {
+      "en": "Stones knock into each other all the way down the river (attrition), so by the lower course they are small and round.",
+      "zh": "石头一路往下互相碰撞（磨蚀），所以到下游时变得又小又圆。"
+     },
+     "wrong": {
+      "upper course": {
+       "en": "Upper course stones are big and sharp: they have not travelled far.",
+       "zh": "上游的石头大而尖：还没走多远。"
+      },
+      "at the source": {
+       "en": "At the source the rocks have hardly moved.",
+       "zh": "在源头，岩石几乎没动过。"
+      }
+     }
+    },
+    {
+     "q": "Where is the river channel widest and deepest?",
+     "qzh": "河道在哪里最宽最深？",
+     "options": [
+      "lower course",
+      "upper course",
+      "at the source"
+     ],
+     "answer": 0,
+     "ozh": {
+      "lower course": "下游",
+      "upper course": "上游",
+      "at the source": "源头"
+     },
+     "why": {
+      "en": "Tributaries keep adding water as the river flows down, so near the mouth (lower course) the channel is widest and deepest.",
+      "zh": "河流往下流时支流不断加入水，所以靠近河口（下游）的河道最宽最深。"
+     },
+     "wrong": {
+      "upper course": {
+       "en": "The upper course is narrow and shallow, with big rocks.",
+       "zh": "上游窄而浅，有大石头。"
+      },
+      "at the source": {
+       "en": "At the source the river is only a tiny stream.",
+       "zh": "在源头，河流只是一条小溪。"
+      }
+     }
+    },
+    {
+     "q": "In the upper course, which way does the river mainly erode?",
+     "qzh": "在上游，河流主要向哪个方向侵蚀？",
+     "options": [
+      "downwards (vertical erosion)",
+      "sideways (lateral erosion)",
+      "it does not erode at all"
+     ],
+     "answer": 0,
+     "ozh": {
+      "downwards (vertical erosion)": "向下（垂直侵蚀）",
+      "sideways (lateral erosion)": "向两侧（侧向侵蚀）",
+      "it does not erode at all": "完全不侵蚀"
+     },
+     "why": {
+      "en": "High up the land is steep, so the river has energy to cut down into its bed: vertical erosion.",
+      "zh": "高处地势陡，河流有能量向下切河床：垂直侵蚀。"
+     },
+     "wrong": {
+      "sideways (lateral erosion)": {
+       "en": "Sideways erosion is mainly in the middle and lower course, around bends.",
+       "zh": "侧向侵蚀主要在中游和下游的弯道处。"
+      },
+      "it does not erode at all": {
+       "en": "The upper course erodes a lot. That is how V-shaped valleys form.",
+       "zh": "上游侵蚀很强，V 形谷就是这样形成的。"
+      }
+     }
+    },
+    {
+     "q": "What is a drainage basin?",
+     "qzh": "什么是流域？",
+     "options": [
+      "the area of land drained by a river and its tributaries",
+      "the high land between two rivers",
+      "the deepest part of a river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the area of land drained by a river and its tributaries": "河流及其支流收集雨水的土地",
+      "the high land between two rivers": "两条河之间的高地",
+      "the deepest part of a river": "河流最深的部分"
+     },
+     "why": {
+      "en": "All the rain that falls in a drainage basin ends up in that river or its tributaries.",
+      "zh": "落在流域里的雨最终都流进这条河或它的支流。"
+     },
+     "wrong": {
+      "the high land between two rivers": {
+       "en": "That is the watershed, the edge of the basin.",
+       "zh": "那是分水岭，流域的边缘。"
+      },
+      "the deepest part of a river": {
+       "en": "That is not a geography term for the basin.",
+       "zh": "那不是流域的意思。"
+      }
+     }
+    },
+    {
+     "q": "What is the source of a river?",
+     "qzh": "河流的源头是什么？",
+     "options": [
+      "where the river starts",
+      "where the river meets the sea",
+      "a river that joins another river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "where the river starts": "河流开始的地方",
+      "where the river meets the sea": "河流入海的地方",
+      "a river that joins another river": "汇入另一条河的河"
+     },
+     "why": {
+      "en": "The source is the start of the river, usually on high ground.",
+      "zh": "源头是河流的起点，通常在高地上。"
+     },
+     "wrong": {
+      "where the river meets the sea": {
+       "en": "That is the mouth.",
+       "zh": "那是河口。"
+      },
+      "a river that joins another river": {
+       "en": "That is a tributary.",
+       "zh": "那是支流。"
+      }
+     }
+    },
+    {
+     "q": "What does discharge mean?",
+     "qzh": "流量是什么意思？",
+     "options": [
+      "the amount of water flowing past a point each second",
+      "the speed of the fastest fish",
+      "the width of the river"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the amount of water flowing past a point each second": "每秒流过某点的水量",
+      "the speed of the fastest fish": "最快的鱼的速度",
+      "the width of the river": "河的宽度"
+     },
+     "why": {
+      "en": "Discharge is the volume of water passing a point each second. It increases downstream as tributaries add water.",
+      "zh": "流量是每秒流过某一点的水的体积。越往下游支流越多，流量越大。"
+     },
+     "wrong": {
+      "the speed of the fastest fish": {
+       "en": "That is nothing to do with rivers in geography.",
+       "zh": "这和地理里的河流无关。"
+      },
+      "the width of the river": {
+       "en": "Width is only one part. Discharge is the amount of water.",
+       "zh": "宽度只是一部分。流量是水量。"
+      }
+     }
+    },
+    {
+     "q": "A small stream flows into the River Severn. The small stream is a...",
+     "qzh": "一条小溪流入塞文河。这条小溪是……",
+     "options": [
+      "tributary",
+      "mouth",
+      "watershed"
+     ],
+     "answer": 0,
+     "ozh": {
+      "tributary": "支流",
+      "mouth": "河口",
+      "watershed": "分水岭"
+     },
+     "why": {
+      "en": "A smaller river that joins a bigger one is a tributary.",
+      "zh": "汇入大河的小河是支流。"
+     },
+     "wrong": {
+      "mouth": {
+       "en": "The mouth is where a river reaches the sea.",
+       "zh": "河口是河流入海的地方。"
+      },
+      "watershed": {
+       "en": "The watershed is high land at the edge of a basin.",
+       "zh": "分水岭是流域边缘的高地。"
+      }
+     }
+    },
+    {
+     "q": "Which is NOT a reason a TNC might choose a country for a factory?",
+     "qzh": "哪个不是跨国公司选择在某国建厂的理由？",
+     "options": [
+      "the country has the most rain",
+      "lower wages",
+      "close to customers"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the country has the most rain": "那个国家雨最多",
+      "lower wages": "工资较低",
+      "close to customers": "靠近顾客"
+     },
+     "why": {
+      "en": "TNCs choose places for costs, materials, customers, taxes and transport. Rainfall is not a business reason.",
+      "zh": "跨国公司根据成本、原材料、顾客、税收和交通选址。降雨量不是商业理由。"
+     },
+     "wrong": {
+      "lower wages": {
+       "en": "Lower wages IS a common reason.",
+       "zh": "工资低确实是常见理由。"
+      },
+      "close to customers": {
+       "en": "Being close to customers IS a reason: it saves transport.",
+       "zh": "靠近顾客确实是理由：节省运输。"
       }
      }
     }

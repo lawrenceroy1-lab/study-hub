@@ -57,17 +57,48 @@
    "date": "2027-02-18",
    "kind": "homework",
    "title": {
-    "en": "Geography: Effects of TNCs + Maths: Metric Units of Mass and Capacity; Density, Mass and Volume",
-    "zh": "地理：跨国公司的影响 + 数学：质量和容量的公制单位；密度、质量与体积"
+    "en": "Maths: Metric Units of Mass and Capacity; Density, Mass and Volume",
+    "zh": "数学：质量和容量的公制单位；密度、质量与体积"
    },
    "book": [
-    "GE7",
     "MV4",
     "MV5"
    ],
    "activities": [
-    "hw-20270218-geography",
     "hw-20270218-maths"
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "kind": "homework",
+   "title": {
+    "en": "Science: Inside the Atom; Metals and Non-metals",
+    "zh": "科学：原子内部；金属与非金属"
+   },
+   "book": [
+    "D4",
+    "D5"
+   ],
+   "activities": [
+    "hw-20270219-science"
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "kind": "homework",
+   "title": {
+    "en": "Science: Light: Sources and Materials; Reflection; Refraction + Geography: Effects of TNCs",
+    "zh": "科学：光：光源和材料；反射；折射 + 地理：跨国公司的影响"
+   },
+   "book": [
+    "B4",
+    "B5",
+    "B6",
+    "GE7"
+   ],
+   "activities": [
+    "hw-20270220-science",
+    "hw-20270220-geography"
    ]
   },
   {
@@ -89,996 +120,6 @@
   }
  ],
  "activities": [
-  {
-   "id": "hw-20270215-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MV",
-   "title": {
-    "en": "Maths homework · MV2, MV3",
-    "zh": "数学作业 · MV2, MV3"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MV2, MV3), then answer.",
-    "zh": "先读数学课本页面（MV2, MV3），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on compound shapes; prisms and volume.",
-    "zh": "我现在能回答关于组合图形；棱柱与体积的问题。"
-   },
-   "questions": [
-    {
-     "q": "An L-shape is a 9 cm by 9 cm rectangle with a 4 cm by 4 cm rectangle cut out of one corner. Find its area.",
-     "qzh": "一个 L 形是从 9 cm × 9 cm 的长方形的一个角切掉 4 cm × 4 cm 的长方形。求面积。",
-     "options": [
-      "81 cm²",
-      "97 cm²",
-      "65 cm²",
-      "36 cm²"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Big rectangle: 9 × 9 = 81 cm². Cut-out: 4 × 4 = 16 cm². Area = 81 − 16 = 65 cm².",
-      "zh": "大长方形：9 × 9 = 81 cm²。切掉：4 × 4 = 16 cm²。面积 = 81 − 16 = 65 cm²。"
-     },
-     "wrong": {
-      "81 cm²": {
-       "en": "You did not take away the cut-out piece.",
-       "zh": "你没有减去切掉的部分。"
-      },
-      "97 cm²": {
-       "en": "The piece is cut OUT, so subtract it.",
-       "zh": "那部分被切掉了，要减去。"
-      },
-      "36 cm²": {
-       "en": "That is a perimeter, not an area.",
-       "zh": "那是周长，不是面积。"
-      }
-     }
-    },
-    {
-     "q": "A prism has a cross-section of area 24 cm² and length 10 cm. Find its volume.",
-     "qzh": "一个棱柱的横截面面积是 24 cm²，长 10 cm。求体积。",
-     "options": [
-      "240 cm³",
-      "34 cm³",
-      "120 cm³",
-      "240 cm²"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Volume = cross-section area × length = 24 × 10 = 240 cm³.",
-      "zh": "体积 = 横截面积 × 长 = 24 × 10 = 240 cm³。"
-     },
-     "wrong": {
-      "34 cm³": {
-       "en": "Multiply the area by the length.",
-       "zh": "用面积乘以长度。"
-      },
-      "120 cm³": {
-       "en": "Do not halve. Volume of a prism = area of cross-section × length.",
-       "zh": "不要除以 2。棱柱体积 = 横截面积 × 长度。"
-      },
-      "240 cm²": {
-       "en": "Volume is in cm³.",
-       "zh": "体积用 cm³。"
-      }
-     }
-    },
-    {
-     "q": "Find the area of a rectangle 15 cm long and 4 cm wide.",
-     "qzh": "求长 15 cm、宽 4 cm 的长方形面积。",
-     "options": [
-      "60 cm²",
-      "38 cm²",
-      "19 cm²",
-      "60 cm"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Area of a rectangle = length × width = 15 × 4 = 60 cm².",
-      "zh": "长方形面积 = 长 × 宽 = 15 × 4 = 60 cm²。"
-     },
-     "wrong": {
-      "38 cm²": {
-       "en": "That is the perimeter (adding all the sides). Area = length × width.",
-       "zh": "那是周长（把各边相加）。面积 = 长 × 宽。"
-      },
-      "19 cm²": {
-       "en": "Multiply, do not add.",
-       "zh": "要相乘，不是相加。"
-      },
-      "60 cm": {
-       "en": "Area is in SQUARE units: cm².",
-       "zh": "面积用平方单位：cm²。"
-      }
-     }
-    },
-    {
-     "q": "Find the volume of a cuboid 7 cm by 4 cm by 5 cm.",
-     "qzh": "求 7 cm × 4 cm × 5 cm 长方体的体积。",
-     "options": [
-      "16 cm³",
-      "166 cm³",
-      "140 cm²",
-      "140 cm³"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Volume = length × width × height = 7 × 4 × 5 = 140 cm³.",
-      "zh": "体积 = 长 × 宽 × 高 = 7 × 4 × 5 = 140 cm³。"
-     },
-     "wrong": {
-      "16 cm³": {
-       "en": "Multiply the three lengths, do not add.",
-       "zh": "三个长度相乘，不是相加。"
-      },
-      "166 cm³": {
-       "en": "That is the surface area (cm²), not the volume.",
-       "zh": "那是表面积（cm²），不是体积。"
-      },
-      "140 cm²": {
-       "en": "Volume is in CUBIC units: cm³.",
-       "zh": "体积用立方单位：cm³。"
-      }
-     }
-    },
-    {
-     "q": "Find the volume of a cuboid 10 cm by 3 cm by 2 cm.",
-     "qzh": "求 10 cm × 3 cm × 2 cm 长方体的体积。",
-     "options": [
-      "15 cm³",
-      "112 cm³",
-      "60 cm²",
-      "60 cm³"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Volume = length × width × height = 10 × 3 × 2 = 60 cm³.",
-      "zh": "体积 = 长 × 宽 × 高 = 10 × 3 × 2 = 60 cm³。"
-     },
-     "wrong": {
-      "15 cm³": {
-       "en": "Multiply the three lengths, do not add.",
-       "zh": "三个长度相乘，不是相加。"
-      },
-      "112 cm³": {
-       "en": "That is the surface area (cm²), not the volume.",
-       "zh": "那是表面积（cm²），不是体积。"
-      },
-      "60 cm²": {
-       "en": "Volume is in CUBIC units: cm³.",
-       "zh": "体积用立方单位：cm³。"
-      }
-     }
-    },
-    {
-     "q": "An L-shape is a 15 cm by 10 cm rectangle with a 6 cm by 5 cm rectangle cut out of one corner. Find its area.",
-     "qzh": "一个 L 形是从 15 cm × 10 cm 的长方形的一个角切掉 6 cm × 5 cm 的长方形。求面积。",
-     "options": [
-      "120 cm²",
-      "150 cm²",
-      "180 cm²",
-      "50 cm²"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Big rectangle: 15 × 10 = 150 cm². Cut-out: 6 × 5 = 30 cm². Area = 150 − 30 = 120 cm².",
-      "zh": "大长方形：15 × 10 = 150 cm²。切掉：6 × 5 = 30 cm²。面积 = 150 − 30 = 120 cm²。"
-     },
-     "wrong": {
-      "150 cm²": {
-       "en": "You did not take away the cut-out piece.",
-       "zh": "你没有减去切掉的部分。"
-      },
-      "180 cm²": {
-       "en": "The piece is cut OUT, so subtract it.",
-       "zh": "那部分被切掉了，要减去。"
-      },
-      "50 cm²": {
-       "en": "That is a perimeter, not an area.",
-       "zh": "那是周长，不是面积。"
-      }
-     }
-    },
-    {
-     "q": "A prism has a cross-section of area 36 cm² and length 5 cm. Find its volume.",
-     "qzh": "一个棱柱的横截面面积是 36 cm²，长 5 cm。求体积。",
-     "options": [
-      "41 cm³",
-      "90 cm³",
-      "180 cm³",
-      "180 cm²"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Volume = cross-section area × length = 36 × 5 = 180 cm³.",
-      "zh": "体积 = 横截面积 × 长 = 36 × 5 = 180 cm³。"
-     },
-     "wrong": {
-      "41 cm³": {
-       "en": "Multiply the area by the length.",
-       "zh": "用面积乘以长度。"
-      },
-      "90 cm³": {
-       "en": "Do not halve. Volume of a prism = area of cross-section × length.",
-       "zh": "不要除以 2。棱柱体积 = 横截面积 × 长度。"
-      },
-      "180 cm²": {
-       "en": "Volume is in cm³.",
-       "zh": "体积用 cm³。"
-      }
-     }
-    },
-    {
-     "q": "An L-shape is a 11 cm by 6 cm rectangle with a 4 cm by 3 cm rectangle cut out of one corner. Find its area.",
-     "qzh": "一个 L 形是从 11 cm × 6 cm 的长方形的一个角切掉 4 cm × 3 cm 的长方形。求面积。",
-     "options": [
-      "66 cm²",
-      "78 cm²",
-      "54 cm²",
-      "34 cm²"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Big rectangle: 11 × 6 = 66 cm². Cut-out: 4 × 3 = 12 cm². Area = 66 − 12 = 54 cm².",
-      "zh": "大长方形：11 × 6 = 66 cm²。切掉：4 × 3 = 12 cm²。面积 = 66 − 12 = 54 cm²。"
-     },
-     "wrong": {
-      "66 cm²": {
-       "en": "You did not take away the cut-out piece.",
-       "zh": "你没有减去切掉的部分。"
-      },
-      "78 cm²": {
-       "en": "The piece is cut OUT, so subtract it.",
-       "zh": "那部分被切掉了，要减去。"
-      },
-      "34 cm²": {
-       "en": "That is a perimeter, not an area.",
-       "zh": "那是周长，不是面积。"
-      }
-     }
-    },
-    {
-     "q": "Find the volume of a cuboid 8 cm by 8 cm by 8 cm.",
-     "qzh": "求 8 cm × 8 cm × 8 cm 长方体的体积。",
-     "options": [
-      "24 cm³",
-      "384 cm³",
-      "512 cm²",
-      "512 cm³"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Volume = length × width × height = 8 × 8 × 8 = 512 cm³.",
-      "zh": "体积 = 长 × 宽 × 高 = 8 × 8 × 8 = 512 cm³。"
-     },
-     "wrong": {
-      "24 cm³": {
-       "en": "Multiply the three lengths, do not add.",
-       "zh": "三个长度相乘，不是相加。"
-      },
-      "384 cm³": {
-       "en": "That is the surface area (cm²), not the volume.",
-       "zh": "那是表面积（cm²），不是体积。"
-      },
-      "512 cm²": {
-       "en": "Volume is in CUBIC units: cm³.",
-       "zh": "体积用立方单位：cm³。"
-      }
-     }
-    },
-    {
-     "q": "An L-shape is a 10 cm by 8 cm rectangle with a 4 cm by 3 cm rectangle cut out of one corner. Find its area.",
-     "qzh": "一个 L 形是从 10 cm × 8 cm 的长方形的一个角切掉 4 cm × 3 cm 的长方形。求面积。",
-     "options": [
-      "80 cm²",
-      "92 cm²",
-      "68 cm²",
-      "36 cm²"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Big rectangle: 10 × 8 = 80 cm². Cut-out: 4 × 3 = 12 cm². Area = 80 − 12 = 68 cm².",
-      "zh": "大长方形：10 × 8 = 80 cm²。切掉：4 × 3 = 12 cm²。面积 = 80 − 12 = 68 cm²。"
-     },
-     "wrong": {
-      "80 cm²": {
-       "en": "You did not take away the cut-out piece.",
-       "zh": "你没有减去切掉的部分。"
-      },
-      "92 cm²": {
-       "en": "The piece is cut OUT, so subtract it.",
-       "zh": "那部分被切掉了，要减去。"
-      },
-      "36 cm²": {
-       "en": "That is a perimeter, not an area.",
-       "zh": "那是周长，不是面积。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270216-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "A",
-   "title": {
-    "en": "Science homework · A3",
-    "zh": "科学作业 · A3"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (A3), then answer.",
-    "zh": "先读科学课本页面（A3），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on particle diagrams.",
-    "zh": "我现在能回答关于粒子图的问题。"
-   },
-   "questions": [
-    {
-     "q": "Particles made of different coloured atoms joined, all the same: this is...",
-     "options": [
-      "a mixture",
-      "a compound"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "One kind of particle with different atoms joined = compound.",
-      "zh": "只有一种粒子，里面是不同原子结合 = 化合物。"
-     },
-     "wrong": {
-      "a mixture": {
-       "en": "A mixture would have two or more DIFFERENT kinds of particle. Here every particle is the same.",
-       "zh": "混合物会有两种或更多不同的粒子。这里每个粒子都一样。"
-      }
-     },
-     "qzh": "粒子由不同颜色的原子连在一起组成，而且都一样：这是……",
-     "ozh": {
-      "a mixture": "混合物",
-      "a compound": "化合物"
-     }
-    },
-    {
-     "q": "A box has blue-blue molecules and single red atoms, not joined to each other. What is the FULL name?",
-     "options": [
-      "mixture",
-      "mixture of two elements",
-      "mixture of two compounds",
-      "compound"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Blue-blue = an element (same atoms). Red atoms = another element. Two elements, not joined. Always write the FULL name in a test.",
-      "zh": "蓝蓝 = 一种元素，红原子 = 另一种元素，没有结合。考试要写完整的名称。"
-     },
-     "wrong": {
-      "mixture": {
-       "en": "Correct idea but not the FULL name. Tests want what is mixed: two elements.",
-       "zh": "思路对了，但不是完整的名称。考试要写出混合的是什么：两种单质。"
-      },
-      "mixture of two compounds": {
-       "en": "A compound needs DIFFERENT atoms joined. Blue-blue is the same atoms, and the red atoms are single, so both are elements.",
-       "zh": "化合物需要不同的原子结合。蓝-蓝是同种原子，红色是单个原子，所以两者都是单质。"
-      },
-      "compound": {
-       "en": "In a compound the different atoms are JOINED. Here blue and red are not joined to each other.",
-       "zh": "化合物里不同的原子是结合的。这里蓝和红没有连在一起。"
-      }
-     },
-     "qzh": "一个盒子里有“蓝-蓝”分子和单个的红色原子，彼此没有连在一起。它的完整名称是什么？",
-     "ozh": {
-      "mixture": "混合物",
-      "mixture of two elements": "两种单质的混合物",
-      "mixture of two compounds": "两种化合物的混合物",
-      "compound": "化合物"
-     },
-     "example": {
-      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
-      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
-     }
-    },
-    {
-     "q": "A particle diagram shows two kinds of particle, each made of only one kind of atom. This is a...",
-     "options": [
-      "mixture of two elements",
-      "compound",
-      "mixture of two compounds",
-      "pure element"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Two kinds of particle = mixture. Each particle one kind of atom = elements.",
-      "zh": "两种粒子 = 混合物。每个粒子只有一种原子 = 元素。"
-     },
-     "wrong": {
-      "compound": {
-       "en": "In a compound the different atoms are JOINED in each particle. Here each particle has only one kind of atom.",
-       "zh": "化合物的每个粒子里不同的原子是结合的。这里每个粒子只有一种原子。"
-      },
-      "mixture of two compounds": {
-       "en": "A compound particle has DIFFERENT atoms joined. These particles each have one kind of atom, so they are elements.",
-       "zh": "化合物粒子里有不同的原子结合。这些粒子每个只有一种原子，所以是单质。"
-      },
-      "pure element": {
-       "en": "A pure element has only ONE kind of particle. Here there are two kinds.",
-       "zh": "纯单质只有一种粒子。这里有两种。"
-      }
-     },
-     "qzh": "一张粒子图有两种粒子，每种都只由一种原子组成。这是……",
-     "ozh": {
-      "mixture of two elements": "两种单质的混合物",
-      "compound": "化合物",
-      "mixture of two compounds": "两种化合物的混合物",
-      "pure element": "纯单质"
-     },
-     "example": {
-      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
-      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
-     }
-    },
-    {
-     "q": "A box has only blue-blue molecules. What is the FULL name?",
-     "options": [
-      "molecules",
-      "element (molecules)",
-      "compound",
-      "mixture"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Every particle is the same, and each one is the same atoms joined. Write \"element (molecules)\", not just \"molecules\".",
-      "zh": "每个粒子都一样，都是相同的原子结合。要写 element (molecules)，不能只写 molecules。"
-     },
-     "wrong": {
-      "molecules": {
-       "en": "\"Molecules\" only says atoms are joined; it does not name the substance. Tests want the full name: element (molecules).",
-       "zh": "molecules 只说原子连在一起，没有说出物质类型。考试要完整名称：element (molecules)。"
-      },
-      "compound": {
-       "en": "A compound needs DIFFERENT atoms joined. These are the same atoms (blue-blue).",
-       "zh": "化合物要不同的原子结合。这里是同种原子（蓝-蓝）。"
-      },
-      "mixture": {
-       "en": "A mixture needs at least two different substances. Every particle here is the same.",
-       "zh": "混合物至少要两种不同的物质。这里每个粒子都一样。"
-      }
-     },
-     "qzh": "一个盒子里只有“蓝-蓝”分子。它的完整名称是什么？",
-     "ozh": {
-      "molecules": "分子",
-      "element (molecules)": "单质（分子）",
-      "compound": "化合物",
-      "mixture": "混合物"
-     },
-     "example": {
-      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
-      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
-     }
-    },
-    {
-     "q": "Two kinds of particle, each only one colour: write...",
-     "options": [
-      "mixture of two elements",
-      "mixture"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Tests want the FULL name: say what kind of thing is mixed. Each particle has one kind of atom (elements), and there are two kinds: mixture of two elements.",
-      "zh": "考试要写完整名称：说明混合的是什么。每个粒子只有一种原子（单质），有两种：两种单质的混合物。"
-     },
-     "wrong": {
-      "mixture": {
-       "en": "\"Mixture\" is not wrong, but it is not the FULL name, so it loses marks. Say what is mixed.",
-       "zh": "mixture 没错，但不是完整名称，会扣分。要说明混合的是什么。"
-      }
-     },
-     "qzh": "有两种粒子，每种只有一种颜色：要写……",
-     "ozh": {
-      "mixture of two elements": "两种单质的混合物",
-      "mixture": "混合物"
-     }
-    },
-    {
-     "q": "Red light + green light = ?",
-     "options": [
-      "yellow",
-      "cyan",
-      "magenta",
-      "white"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Adding coloured LIGHT: red + green = yellow, red + blue = magenta, green + blue = cyan, and all three = white.",
-      "zh": "光的颜色相加：红 + 绿 = 黄，红 + 蓝 = 品红，绿 + 蓝 = 青，三种都加 = 白。"
-     },
-     "wrong": {
-      "cyan": {
-       "en": "Cyan is green + BLUE.",
-       "zh": "青色是绿 + 蓝。"
-      },
-      "magenta": {
-       "en": "Magenta is red + BLUE.",
-       "zh": "品红是红 + 蓝。"
-      },
-      "white": {
-       "en": "White needs all THREE primaries: red + green + blue.",
-       "zh": "白光要三种原色都有：红 + 绿 + 蓝。"
-      }
-     },
-     "qzh": "红光 + 绿光 = ？",
-     "ozh": {
-      "yellow": "青色",
-      "cyan": "黄色",
-      "magenta": "品红色",
-      "white": "白色"
-     },
-     "example": {
-      "en": "Red + green light = yellow. Red + blue = magenta. Green + blue = cyan. All three = white.",
-      "zh": "红光 + 绿光 = 黄光。红 + 蓝 = 品红。绿 + 蓝 = 青。三种一起 = 白光。"
-     }
-    },
-    {
-     "q": "Iodine solution turns blue-black. What is in the food?",
-     "qzh": "碘液变成蓝黑色。食物里有什么？",
-     "options": [
-      "starch",
-      "sugar",
-      "protein"
-     ],
-     "answer": 0,
-     "ozh": {
-      "starch": "淀粉",
-      "sugar": "糖",
-      "protein": "蛋白质"
-     },
-     "why": {
-      "en": "Blue-black with iodine is the positive result for starch.",
-      "zh": "碘液变蓝黑色是淀粉的阳性结果。"
-     },
-     "wrong": {
-      "sugar": {
-       "en": "Sugar is tested with Benedict's solution and heat. It turns brick-red, not blue-black.",
-       "zh": "糖要用本尼迪克特溶液加热检测，会变砖红色，不是蓝黑色。"
-      },
-      "protein": {
-       "en": "Protein is tested with biuret solution. It turns purple.",
-       "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
-      }
-     }
-    },
-    {
-     "q": "A saucepan is made of metal because metal is a good...",
-     "qzh": "锅用金属做是因为金属是良好的……",
-     "options": [
-      "thermal conductor",
-      "electrical insulator",
-      "brittle material"
-     ],
-     "answer": 0,
-     "ozh": {
-      "thermal conductor": "热导体",
-      "electrical insulator": "电绝缘体",
-      "brittle material": "脆的材料"
-     },
-     "why": {
-      "en": "Heat must pass from the flame through the pan into the food: a thermal conductor.",
-      "zh": "热要从火通过锅传到食物：热导体。"
-     },
-     "wrong": {
-      "electrical insulator": {
-       "en": "Metals conduct electricity; and cooking needs HEAT to pass, not electricity.",
-       "zh": "金属导电；而且做饭需要的是导热，不是电。"
-      },
-      "brittle material": {
-       "en": "A brittle pan would crack. Metals are malleable and strong.",
-       "zh": "脆的锅会裂。金属可锻且坚固。"
-      }
-     }
-    },
-    {
-     "q": "How many OXYGEN atoms are in 6 molecules of CO₂?",
-     "options": [
-      "2",
-      "6",
-      "12",
-      "18"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Each CO₂ molecule has 2 oxygen atoms. 6 molecules × 2 oxygens each = 12 oxygen atoms.",
-      "zh": "每个 CO₂ 分子有 2 个氧原子。6 个分子 × 每个 2 个氧 = 12 个氧原子。"
-     },
-     "wrong": {
-      "2": {
-       "en": "2 is the oxygens in ONE molecule. There are 6 molecules.",
-       "zh": "2 是一个分子里的氧。这里有 6 个分子。"
-      },
-      "6": {
-       "en": "6 is the number of molecules. Each one has 2 oxygens, so multiply.",
-       "zh": "6 是分子数。每个有 2 个氧，要相乘。"
-      },
-      "18": {
-       "en": "18 is 6 × 3, counting ALL the atoms (C and O). The question asks only for oxygen.",
-       "zh": "18 是 6 × 3，把所有原子（C 和 O）都算了。题目只问氧。"
-      }
-     },
-     "qzh": "6 个 CO₂ 分子里有几个氧原子？",
-     "example": {
-      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
-      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
-     }
-    },
-    {
-     "q": "A green leaf looks green because it...",
-     "options": [
-      "reflects green light and absorbs the other colours",
-      "absorbs green light",
-      "makes its own green light",
-      "reflects all colours"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Objects reflect their own colour and absorb the rest.",
-      "zh": "物体反射自己的颜色，吸收其他颜色。"
-     },
-     "wrong": {
-      "absorbs green light": {
-       "en": "If it absorbed green, no green would reach your eyes. We see the colour that is REFLECTED.",
-       "zh": "如果吸收了绿光，就没有绿光进入眼睛。我们看到的是被反射的颜色。"
-      },
-      "makes its own green light": {
-       "en": "A leaf is non-luminous; it does not glow in the dark.",
-       "zh": "叶子不发光，在黑暗里不会亮。"
-      },
-      "reflects all colours": {
-       "en": "Reflecting all colours makes something look WHITE.",
-       "zh": "反射所有颜色的东西看起来是白的。"
-      }
-     },
-     "qzh": "绿叶看起来是绿色的，因为它……",
-     "ozh": {
-      "reflects green light and absorbs the other colours": "反射绿光，吸收其他颜色",
-      "absorbs green light": "吸收绿光",
-      "makes its own green light": "自己发出绿光",
-      "reflects all colours": "反射所有颜色"
-     },
-     "example": {
-      "en": "A red apple reflects red light and absorbs the rest. Under green light there is no red to reflect, so it looks black.",
-      "zh": "红苹果反射红光、吸收其他颜色。在绿光下没有红光可反射，所以看起来是黑的。"
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270218-geography",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🌍",
-   "subject": "geography",
-   "part": "GE",
-   "title": {
-    "en": "Geography homework · GE7",
-    "zh": "地理作业 · GE7"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Geography Book pages first (GE7), then answer.",
-    "zh": "先读地理课本页面（GE7），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on effects of tncs.",
-    "zh": "我现在能回答关于跨国公司的影响的问题。"
-   },
-   "questions": [
-    {
-     "q": "Which is a NEGATIVE impact of TNCs on the environment?",
-     "qzh": "哪个是跨国公司对环境的消极影响？",
-     "options": [
-      "factory waste polluting a river",
-      "new jobs in a factory",
-      "paying taxes to the government"
-     ],
-     "answer": 0,
-     "ozh": {
-      "factory waste polluting a river": "工厂废物污染河流",
-      "new jobs in a factory": "工厂里的新工作",
-      "paying taxes to the government": "向政府交税"
-     },
-     "why": {
-      "en": "Pollution harms rivers, wildlife and the people who use the water.",
-      "zh": "污染伤害河流、野生动物和用水的人。"
-     },
-     "wrong": {
-      "new jobs in a factory": {
-       "en": "Jobs are a positive impact on people.",
-       "zh": "就业是对人的积极影响。"
-      },
-      "paying taxes to the government": {
-       "en": "Taxes are a positive impact.",
-       "zh": "交税是积极影响。"
-      }
-     }
-    },
-    {
-     "q": "A TNC moves its factory to a cheaper country. What is the impact on the first town?",
-     "qzh": "一家跨国公司把工厂搬到更便宜的国家。对原来的镇有什么影响？",
-     "options": [
-      "workers lose their jobs",
-      "more jobs are created",
-      "the river gets cleaner because of new pipes"
-     ],
-     "answer": 0,
-     "ozh": {
-      "workers lose their jobs": "工人失业",
-      "more jobs are created": "创造更多工作",
-      "the river gets cleaner because of new pipes": "因为新管道河流变干净"
-     },
-     "why": {
-      "en": "When a factory leaves, the people working there lose their jobs, and local shops lose customers too.",
-      "zh": "工厂搬走后，在那里工作的人失业，当地商店也失去顾客。"
-     },
-     "wrong": {
-      "more jobs are created": {
-       "en": "Jobs are created in the NEW country, not the first town.",
-       "zh": "新工作在新国家，不是原来的镇。"
-      },
-      "the river gets cleaner because of new pipes": {
-       "en": "Moving away does not build new pipes.",
-       "zh": "搬走不会修新管道。"
-      }
-     }
-    },
-    {
-     "q": "Where do most of a TNC's profits usually go?",
-     "qzh": "跨国公司的大部分利润通常去哪里？",
-     "options": [
-      "back to the headquarters country",
-      "to the factory workers only",
-      "to the local school"
-     ],
-     "answer": 0,
-     "ozh": {
-      "back to the headquarters country": "回到总部所在国",
-      "to the factory workers only": "只给工厂工人",
-      "to the local school": "给当地学校"
-     },
-     "why": {
-      "en": "Profits mostly go to the company and its owners, usually based in the headquarters country.",
-      "zh": "利润大部分归公司和股东，他们通常在总部所在国。"
-     },
-     "wrong": {
-      "to the factory workers only": {
-       "en": "Workers get wages, not most of the profit.",
-       "zh": "工人拿工资，不是大部分利润。"
-      },
-      "to the local school": {
-       "en": "Schools may get some tax money, but not most profits.",
-       "zh": "学校可能得到一些税收，但不是大部分利润。"
-      }
-     }
-    },
-    {
-     "q": "What is the multiplier effect?",
-     "qzh": "什么是乘数效应？",
-     "options": [
-      "new jobs lead to more spending, which creates even more jobs",
-      "a factory making twice as many trainers",
-      "a TNC moving to another country"
-     ],
-     "answer": 0,
-     "ozh": {
-      "new jobs lead to more spending, which creates even more jobs": "新工作带来更多消费，从而创造更多工作",
-      "a factory making twice as many trainers": "工厂生产两倍的运动鞋",
-      "a TNC moving to another country": "跨国公司搬到另一个国家"
-     },
-     "why": {
-      "en": "Workers spend their wages in local shops, so those shops need more staff: one change multiplies.",
-      "zh": "工人在本地商店花工资，商店就需要更多员工：一个变化被放大。"
-     },
-     "wrong": {
-      "a factory making twice as many trainers": {
-       "en": "That is just more production.",
-       "zh": "那只是生产更多。"
-      },
-      "a TNC moving to another country": {
-       "en": "That can cause job LOSSES.",
-       "zh": "那可能导致失业。"
-      }
-     }
-    },
-    {
-     "q": "In 2025, which country made 27% of adidas products?",
-     "qzh": "2025 年，哪个国家生产了阿迪达斯 27% 的产品？",
-     "options": [
-      "Vietnam",
-      "Germany",
-      "Brazil"
-     ],
-     "answer": 0,
-     "ozh": {
-      "Vietnam": "越南",
-      "Germany": "德国",
-      "Brazil": "巴西"
-     },
-     "why": {
-      "en": "The adidas Annual Report 2025 says Vietnam made 27% of the products it sourced.",
-      "zh": "阿迪达斯 2025 年年报说越南生产了它采购产品的 27%。"
-     },
-     "wrong": {
-      "Germany": {
-       "en": "Germany is the headquarters country, not the main production country.",
-       "zh": "德国是总部所在国，不是主要生产国。"
-      },
-      "Brazil": {
-       "en": "Brazil is not named in the evidence.",
-       "zh": "证据里没有提到巴西。"
-      }
-     }
-    },
-    {
-     "q": "Which is a POSITIVE impact of a TNC on a country?",
-     "qzh": "哪个是跨国公司对一个国家的积极影响？",
-     "options": [
-      "new jobs and training for local people",
-      "pollution of a river",
-      "very long working hours"
-     ],
-     "answer": 0,
-     "ozh": {
-      "new jobs and training for local people": "给当地人新工作和培训",
-      "pollution of a river": "河流污染",
-      "very long working hours": "工作时间很长"
-     },
-     "why": {
-      "en": "Jobs and training help local people earn money and learn skills.",
-      "zh": "就业和培训帮助当地人赚钱和学技能。"
-     },
-     "wrong": {
-      "pollution of a river": {
-       "en": "Pollution is a NEGATIVE impact.",
-       "zh": "污染是消极影响。"
-      },
-      "very long working hours": {
-       "en": "Long hours harm workers: a negative impact.",
-       "zh": "长时间工作伤害工人：消极影响。"
-      }
-     }
-    },
-    {
-     "q": "A TNC builds a new road to its factory that villagers can also use. This is an example of...",
-     "qzh": "跨国公司修了一条通往工厂的新路，村民也能用。这是……的例子",
-     "options": [
-      "investment in infrastructure (positive)",
-      "pollution (negative)",
-      "job losses (negative)"
-     ],
-     "answer": 0,
-     "ozh": {
-      "investment in infrastructure (positive)": "基础设施投资（积极）",
-      "pollution (negative)": "污染（消极）",
-      "job losses (negative)": "失业（消极）"
-     },
-     "why": {
-      "en": "Roads, power and water supplies are infrastructure. Local people benefit too, so it is positive.",
-      "zh": "道路、电力和供水是基础设施。当地人也受益，所以是积极的。"
-     },
-     "wrong": {
-      "pollution (negative)": {
-       "en": "A road for villagers is not pollution.",
-       "zh": "村民用的路不是污染。"
-      },
-      "job losses (negative)": {
-       "en": "Building a road does not take jobs away.",
-       "zh": "修路不会让人失业。"
-      }
-     }
-    },
-    {
-     "q": "Factory workers have long hours and low pay. Is this a positive or negative impact?",
-     "qzh": "工厂工人工时长、工资低。这是积极还是消极影响？",
-     "options": [
-      "negative",
-      "positive",
-      "neither, it is a landform"
-     ],
-     "answer": 0,
-     "ozh": {
-      "negative": "消极",
-      "positive": "积极",
-      "neither, it is a landform": "都不是，它是地貌"
-     },
-     "why": {
-      "en": "Long hours and low pay harm workers' health and family life.",
-      "zh": "工时长、工资低伤害工人的健康和家庭生活。"
-     },
-     "wrong": {
-      "positive": {
-       "en": "It harms the workers, so it is negative.",
-       "zh": "它伤害工人，所以是消极的。"
-      },
-      "neither, it is a landform": {
-       "en": "Landforms are river features, not working conditions.",
-       "zh": "地貌是河流特征，不是工作条件。"
-      }
-     }
-    },
-    {
-     "q": "What should the last sentence of a judgement do?",
-     "qzh": "判断的最后一句应该做什么？",
-     "options": [
-      "say which effect matters more and why",
-      "repeat the title",
-      "ask the reader a question"
-     ],
-     "answer": 0,
-     "ozh": {
-      "say which effect matters more and why": "说出哪个影响更重要以及原因",
-      "repeat the title": "重复标题",
-      "ask the reader a question": "问读者一个问题"
-     },
-     "why": {
-      "en": "The conclusion gives your final decision and the reason: 'Overall, I believe... because...'",
-      "zh": "结论给出你的最终决定和理由：“总的来说，我认为……因为……”"
-     },
-     "wrong": {
-      "repeat the title": {
-       "en": "Repeating the title adds nothing new.",
-       "zh": "重复标题没有新内容。"
-      },
-      "ask the reader a question": {
-       "en": "A judgement should answer the question, not ask one.",
-       "zh": "判断应该回答问题，不是提问题。"
-      }
-     }
-    },
-    {
-     "q": "Which is NOT a reason a TNC might choose a country for a factory?",
-     "qzh": "哪个不是跨国公司选择在某国建厂的理由？",
-     "options": [
-      "the country has the most rain",
-      "lower wages",
-      "close to customers"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the country has the most rain": "那个国家雨最多",
-      "lower wages": "工资较低",
-      "close to customers": "靠近顾客"
-     },
-     "why": {
-      "en": "TNCs choose places for costs, materials, customers, taxes and transport. Rainfall is not a business reason.",
-      "zh": "跨国公司根据成本、原材料、顾客、税收和交通选址。降雨量不是商业理由。"
-     },
-     "wrong": {
-      "lower wages": {
-       "en": "Lower wages IS a common reason.",
-       "zh": "工资低确实是常见理由。"
-      },
-      "close to customers": {
-       "en": "Being close to customers IS a reason: it saves transport.",
-       "zh": "靠近顾客确实是理由：节省运输。"
-      }
-     }
-    }
-   ]
-  },
   {
    "id": "class-20270217-maths",
    "type": "hwquiz",
@@ -1391,317 +432,6 @@
       "3 g": {
        "en": "The number must change when the unit changes.",
        "zh": "单位变了，数字也要变。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270218-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MV",
-   "title": {
-    "en": "Maths homework · MV4, MV5",
-    "zh": "数学作业 · MV4, MV5"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MV4, MV5), then answer.",
-    "zh": "先读数学课本页面（MV4, MV5），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on metric units of mass and capacity; density, mass and volume.",
-    "zh": "我现在能回答关于质量和容量的公制单位；密度、质量与体积的问题。"
-   },
-   "questions": [
-    {
-     "q": "A metal has density 19 g/cm³. Find the mass of 3 cm³ of it.",
-     "qzh": "一种金属密度 19 g/cm³。求 3 cm³ 的质量。",
-     "options": [
-      "3/19 g",
-      "22 g",
-      "57 cm³",
-      "57 g"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Mass = density × volume = 19 × 3 = 57 g.",
-      "zh": "质量 = 密度 × 体积 = 19 × 3 = 57 g。"
-     },
-     "wrong": {
-      "3/19 g": {
-       "en": "Mass = density × volume: multiply.",
-       "zh": "质量 = 密度 × 体积：要乘。"
-      },
-      "22 g": {
-       "en": "Multiply, do not add.",
-       "zh": "要乘，不是加。"
-      },
-      "57 cm³": {
-       "en": "Mass is in grams.",
-       "zh": "质量的单位是克。"
-      }
-     }
-    },
-    {
-     "q": "A block has mass 60 g and volume 20 cm³. Find its density.",
-     "qzh": "一块物体质量 60 g，体积 20 cm³。求密度。",
-     "options": [
-      "1/3 g/cm³",
-      "3 g/cm³",
-      "1200 g/cm³",
-      "3 g"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Density = mass ÷ volume = 60 ÷ 20 = 3 g/cm³.",
-      "zh": "密度 = 质量 ÷ 体积 = 60 ÷ 20 = 3 g/cm³。"
-     },
-     "wrong": {
-      "1/3 g/cm³": {
-       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
-       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
-      },
-      "1200 g/cm³": {
-       "en": "Divide, do not multiply.",
-       "zh": "要除，不是乘。"
-      },
-      "3 g": {
-       "en": "Density has units g/cm³.",
-       "zh": "密度的单位是 g/cm³。"
-      }
-     }
-    },
-    {
-     "q": "A metal has density 8 g/cm³. Find the mass of 15 cm³ of it.",
-     "qzh": "一种金属密度 8 g/cm³。求 15 cm³ 的质量。",
-     "options": [
-      "1.875 g",
-      "23 g",
-      "120 cm³",
-      "120 g"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Mass = density × volume = 8 × 15 = 120 g.",
-      "zh": "质量 = 密度 × 体积 = 8 × 15 = 120 g。"
-     },
-     "wrong": {
-      "1.875 g": {
-       "en": "Mass = density × volume: multiply.",
-       "zh": "质量 = 密度 × 体积：要乘。"
-      },
-      "23 g": {
-       "en": "Multiply, do not add.",
-       "zh": "要乘，不是加。"
-      },
-      "120 cm³": {
-       "en": "Mass is in grams.",
-       "zh": "质量的单位是克。"
-      }
-     }
-    },
-    {
-     "q": "Convert 2.5 t to kg.",
-     "qzh": "把 2.5 t 换算成 kg。",
-     "options": [
-      "2500 kg",
-      "0.0025 kg",
-      "25 kg",
-      "2.5 kg"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "1 t = 1000 kg, so 2.5 × 1000 = 2500 kg.",
-      "zh": "1 t = 1000 kg，所以 2.5 × 1000 = 2500 kg。"
-     },
-     "wrong": {
-      "0.0025 kg": {
-       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
-       "zh": "换成更小的单位，数字变大：要乘。"
-      },
-      "25 kg": {
-       "en": "1 t = 1000 kg.",
-       "zh": "1 t = 1000 kg。"
-      },
-      "2.5 kg": {
-       "en": "The number must change when the unit changes.",
-       "zh": "单位变了，数字也要变。"
-      }
-     }
-    },
-    {
-     "q": "Convert 0.75 l to cl.",
-     "qzh": "把 0.75 l 换算成 cl。",
-     "options": [
-      "0.0075 cl",
-      "75 cl",
-      "7.5 cl",
-      "0.75 cl"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "1 l = 100 cl, so 0.75 × 100 = 75 cl.",
-      "zh": "1 l = 100 cl，所以 0.75 × 100 = 75 cl。"
-     },
-     "wrong": {
-      "0.0075 cl": {
-       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
-       "zh": "换成更小的单位，数字变大：要乘。"
-      },
-      "7.5 cl": {
-       "en": "1 l = 100 cl.",
-       "zh": "1 l = 100 cl。"
-      },
-      "0.75 cl": {
-       "en": "The number must change when the unit changes.",
-       "zh": "单位变了，数字也要变。"
-      }
-     }
-    },
-    {
-     "q": "A block has mass 54 g and volume 20 cm³. Find its density.",
-     "qzh": "一块物体质量 54 g，体积 20 cm³。求密度。",
-     "options": [
-      "2.7 g/cm³",
-      "10/27 g/cm³",
-      "1080 g/cm³",
-      "2.7 g"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Density = mass ÷ volume = 54 ÷ 20 = 2.7 g/cm³.",
-      "zh": "密度 = 质量 ÷ 体积 = 54 ÷ 20 = 2.7 g/cm³。"
-     },
-     "wrong": {
-      "10/27 g/cm³": {
-       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
-       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
-      },
-      "1080 g/cm³": {
-       "en": "Divide, do not multiply.",
-       "zh": "要除，不是乘。"
-      },
-      "2.7 g": {
-       "en": "Density has units g/cm³.",
-       "zh": "密度的单位是 g/cm³。"
-      }
-     }
-    },
-    {
-     "q": "Convert 250 ml to l.",
-     "qzh": "把 250 ml 换算成 l。",
-     "options": [
-      "250000 l",
-      "0.25 l",
-      "25 l",
-      "250 l"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "1 l = 1000 ml, so 250 ÷ 1000 = 0.25 l.",
-      "zh": "1 l = 1000 ml，所以 250 ÷ 1000 = 0.25 l。"
-     },
-     "wrong": {
-      "250000 l": {
-       "en": "Going to a bigger unit, the number gets SMALLER: divide.",
-       "zh": "换成更大的单位，数字变小：要除。"
-      },
-      "25 l": {
-       "en": "1 l = 1000 ml.",
-       "zh": "1 l = 1000 ml。"
-      },
-      "250 l": {
-       "en": "The number must change when the unit changes.",
-       "zh": "单位变了，数字也要变。"
-      }
-     }
-    },
-    {
-     "q": "A liquid has density 2 g/cm³. What volume has a mass of 50 g?",
-     "qzh": "一种液体密度 2 g/cm³。质量 50 g 的体积是多少？",
-     "options": [
-      "25 cm³",
-      "100 cm³",
-      "0.04 cm³",
-      "25 g"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Volume = mass ÷ density = 50 ÷ 2 = 25 cm³.",
-      "zh": "体积 = 质量 ÷ 密度 = 50 ÷ 2 = 25 cm³。"
-     },
-     "wrong": {
-      "100 cm³": {
-       "en": "Volume = mass ÷ density: divide.",
-       "zh": "体积 = 质量 ÷ 密度：要除。"
-      },
-      "0.04 cm³": {
-       "en": "Divide the MASS by the density, not the other way.",
-       "zh": "用质量除以密度，不是反过来。"
-      },
-      "25 g": {
-       "en": "Volume is in cm³.",
-       "zh": "体积的单位是 cm³。"
-      }
-     }
-    },
-    {
-     "q": "Convert 35 cl to ml.",
-     "qzh": "把 35 cl 换算成 ml。",
-     "options": [
-      "3.5 ml",
-      "350 ml",
-      "35 ml"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "1 cl = 10 ml, so 35 × 10 = 350 ml.",
-      "zh": "1 cl = 10 ml，所以 35 × 10 = 350 ml。"
-     },
-     "wrong": {
-      "3.5 ml": {
-       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
-       "zh": "换成更小的单位，数字变大：要乘。"
-      },
-      "35 ml": {
-       "en": "The number must change when the unit changes.",
-       "zh": "单位变了，数字也要变。"
-      }
-     }
-    },
-    {
-     "q": "A metal has density 2.7 g/cm³. Find the mass of 10 cm³ of it.",
-     "qzh": "一种金属密度 2.7 g/cm³。求 10 cm³ 的质量。",
-     "options": [
-      "100/27 g",
-      "12.7 g",
-      "27 cm³",
-      "27 g"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Mass = density × volume = 2.7 × 10 = 27 g.",
-      "zh": "质量 = 密度 × 体积 = 2.7 × 10 = 27 g。"
-     },
-     "wrong": {
-      "100/27 g": {
-       "en": "Mass = density × volume: multiply.",
-       "zh": "质量 = 密度 × 体积：要乘。"
-      },
-      "12.7 g": {
-       "en": "Multiply, do not add.",
-       "zh": "要乘，不是加。"
-      },
-      "27 cm³": {
-       "en": "Mass is in grams.",
-       "zh": "质量的单位是克。"
       }
      }
     }
@@ -2326,6 +1056,1963 @@
       "the water has dissolved the fish": {
        "en": "Rivers do not dissolve fish!",
        "zh": "河水不会溶解鱼！"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270215-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MV",
+   "title": {
+    "en": "Maths homework · MV2, MV3",
+    "zh": "数学作业 · MV2, MV3"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MV2, MV3), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MV2, MV3），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on compound shapes; prisms and volume.",
+    "zh": "我现在能回答关于组合图形；棱柱与体积的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which of these is a prism?",
+     "qzh": "下面哪个是棱柱？",
+     "options": [
+      "triangular prism",
+      "square-based pyramid",
+      "cone",
+      "sphere"
+     ],
+     "answer": 0,
+     "ozh": {
+      "triangular prism": "三棱柱",
+      "square-based pyramid": "四棱锥",
+      "cone": "圆锥",
+      "sphere": "球"
+     },
+     "why": {
+      "en": "A triangular prism has the same cross-section all the way along, so it is a prism.",
+      "zh": "三棱柱从头到尾横截面都一样，所以是棱柱。"
+     },
+     "wrong": {
+      "square-based pyramid": {
+       "en": "A pyramid comes to a point, so its cross-section gets smaller.",
+       "zh": "棱锥有一个尖顶，横截面越来越小。"
+      },
+      "cone": {
+       "en": "A cone comes to a point: not the same cross-section.",
+       "zh": "圆锥有尖顶：横截面不一样。"
+      },
+      "sphere": {
+       "en": "A sphere has no flat faces and its cross-section changes.",
+       "zh": "球没有平面，横截面在变。"
+      }
+     }
+    },
+    {
+     "q": "An L-shape is a 14 cm by 8 cm rectangle with a 5 cm by 3 cm rectangle cut out of one corner. Find its area.",
+     "qzh": "一个 L 形是从 14 cm × 8 cm 的长方形的一个角切掉 5 cm × 3 cm 的长方形。求面积。",
+     "options": [
+      "112 cm²",
+      "127 cm²",
+      "44 cm²",
+      "97 cm²"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Big rectangle: 14 × 8 = 112 cm². Cut-out: 5 × 3 = 15 cm². Area = 112 − 15 = 97 cm².",
+      "zh": "大长方形：14 × 8 = 112 cm²。切掉：5 × 3 = 15 cm²。面积 = 112 − 15 = 97 cm²。"
+     },
+     "wrong": {
+      "112 cm²": {
+       "en": "You did not take away the cut-out piece.",
+       "zh": "你没有减去切掉的部分。"
+      },
+      "127 cm²": {
+       "en": "The piece is cut OUT, so subtract it.",
+       "zh": "那部分被切掉了，要减去。"
+      },
+      "44 cm²": {
+       "en": "That is a perimeter, not an area.",
+       "zh": "那是周长，不是面积。"
+      }
+     }
+    },
+    {
+     "q": "An L-shape is a 8 cm by 7 cm rectangle with a 3 cm by 2 cm rectangle cut out of one corner. Find its area.",
+     "qzh": "一个 L 形是从 8 cm × 7 cm 的长方形的一个角切掉 3 cm × 2 cm 的长方形。求面积。",
+     "options": [
+      "56 cm²",
+      "62 cm²",
+      "50 cm²",
+      "30 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Big rectangle: 8 × 7 = 56 cm². Cut-out: 3 × 2 = 6 cm². Area = 56 − 6 = 50 cm².",
+      "zh": "大长方形：8 × 7 = 56 cm²。切掉：3 × 2 = 6 cm²。面积 = 56 − 6 = 50 cm²。"
+     },
+     "wrong": {
+      "56 cm²": {
+       "en": "You did not take away the cut-out piece.",
+       "zh": "你没有减去切掉的部分。"
+      },
+      "62 cm²": {
+       "en": "The piece is cut OUT, so subtract it.",
+       "zh": "那部分被切掉了，要减去。"
+      },
+      "30 cm²": {
+       "en": "That is a perimeter, not an area.",
+       "zh": "那是周长，不是面积。"
+      }
+     }
+    },
+    {
+     "q": "A prism has a cross-section of area 36 cm² and length 5 cm. Find its volume.",
+     "qzh": "一个棱柱的横截面面积是 36 cm²，长 5 cm。求体积。",
+     "options": [
+      "41 cm³",
+      "90 cm³",
+      "180 cm³",
+      "180 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Volume = cross-section area × length = 36 × 5 = 180 cm³.",
+      "zh": "体积 = 横截面积 × 长 = 36 × 5 = 180 cm³。"
+     },
+     "wrong": {
+      "41 cm³": {
+       "en": "Multiply the area by the length.",
+       "zh": "用面积乘以长度。"
+      },
+      "90 cm³": {
+       "en": "Do not halve. Volume of a prism = area of cross-section × length.",
+       "zh": "不要除以 2。棱柱体积 = 横截面积 × 长度。"
+      },
+      "180 cm²": {
+       "en": "Volume is in cm³.",
+       "zh": "体积用 cm³。"
+      }
+     }
+    },
+    {
+     "q": "An L-shape is a 11 cm by 6 cm rectangle with a 4 cm by 3 cm rectangle cut out of one corner. Find its area.",
+     "qzh": "一个 L 形是从 11 cm × 6 cm 的长方形的一个角切掉 4 cm × 3 cm 的长方形。求面积。",
+     "options": [
+      "66 cm²",
+      "78 cm²",
+      "54 cm²",
+      "34 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Big rectangle: 11 × 6 = 66 cm². Cut-out: 4 × 3 = 12 cm². Area = 66 − 12 = 54 cm².",
+      "zh": "大长方形：11 × 6 = 66 cm²。切掉：4 × 3 = 12 cm²。面积 = 66 − 12 = 54 cm²。"
+     },
+     "wrong": {
+      "66 cm²": {
+       "en": "You did not take away the cut-out piece.",
+       "zh": "你没有减去切掉的部分。"
+      },
+      "78 cm²": {
+       "en": "The piece is cut OUT, so subtract it.",
+       "zh": "那部分被切掉了，要减去。"
+      },
+      "34 cm²": {
+       "en": "That is a perimeter, not an area.",
+       "zh": "那是周长，不是面积。"
+      }
+     }
+    },
+    {
+     "q": "Find the area of a rectangle 15 cm long and 4 cm wide.",
+     "qzh": "求长 15 cm、宽 4 cm 的长方形面积。",
+     "options": [
+      "60 cm²",
+      "38 cm²",
+      "19 cm²",
+      "60 cm"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Area of a rectangle = length × width = 15 × 4 = 60 cm².",
+      "zh": "长方形面积 = 长 × 宽 = 15 × 4 = 60 cm²。"
+     },
+     "wrong": {
+      "38 cm²": {
+       "en": "That is the perimeter (adding all the sides). Area = length × width.",
+       "zh": "那是周长（把各边相加）。面积 = 长 × 宽。"
+      },
+      "19 cm²": {
+       "en": "Multiply, do not add.",
+       "zh": "要相乘，不是相加。"
+      },
+      "60 cm": {
+       "en": "Area is in SQUARE units: cm².",
+       "zh": "面积用平方单位：cm²。"
+      }
+     }
+    },
+    {
+     "q": "An L-shape is a 12 cm by 9 cm rectangle with a 5 cm by 4 cm rectangle cut out of one corner. Find its area.",
+     "qzh": "一个 L 形是从 12 cm × 9 cm 的长方形的一个角切掉 5 cm × 4 cm 的长方形。求面积。",
+     "options": [
+      "88 cm²",
+      "108 cm²",
+      "128 cm²",
+      "42 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Big rectangle: 12 × 9 = 108 cm². Cut-out: 5 × 4 = 20 cm². Area = 108 − 20 = 88 cm².",
+      "zh": "大长方形：12 × 9 = 108 cm²。切掉：5 × 4 = 20 cm²。面积 = 108 − 20 = 88 cm²。"
+     },
+     "wrong": {
+      "108 cm²": {
+       "en": "You did not take away the cut-out piece.",
+       "zh": "你没有减去切掉的部分。"
+      },
+      "128 cm²": {
+       "en": "The piece is cut OUT, so subtract it.",
+       "zh": "那部分被切掉了，要减去。"
+      },
+      "42 cm²": {
+       "en": "That is a perimeter, not an area.",
+       "zh": "那是周长，不是面积。"
+      }
+     }
+    },
+    {
+     "q": "A triangle has base 12 cm and perpendicular height 9 cm. Find its area.",
+     "qzh": "三角形底 12 cm，垂直高 9 cm。求面积。",
+     "options": [
+      "108 cm²",
+      "21 cm²",
+      "54 cm²",
+      "10.5 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Area = base × height ÷ 2 = 12 × 9 ÷ 2 = 108 ÷ 2 = 54 cm².",
+      "zh": "面积 = 底 × 高 ÷ 2 = 12 × 9 ÷ 2 = 108 ÷ 2 = 54 cm²。"
+     },
+     "wrong": {
+      "108 cm²": {
+       "en": "You forgot to halve. A triangle is half of a rectangle.",
+       "zh": "你忘了除以 2。三角形是长方形的一半。"
+      },
+      "21 cm²": {
+       "en": "Multiply base by height, then halve.",
+       "zh": "底乘高，再除以 2。"
+      },
+      "10.5 cm²": {
+       "en": "Multiply base × height, do not add.",
+       "zh": "底 × 高，不是相加。"
+      }
+     }
+    },
+    {
+     "q": "An L-shape is a 15 cm by 10 cm rectangle with a 6 cm by 5 cm rectangle cut out of one corner. Find its area.",
+     "qzh": "一个 L 形是从 15 cm × 10 cm 的长方形的一个角切掉 6 cm × 5 cm 的长方形。求面积。",
+     "options": [
+      "120 cm²",
+      "150 cm²",
+      "180 cm²",
+      "50 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Big rectangle: 15 × 10 = 150 cm². Cut-out: 6 × 5 = 30 cm². Area = 150 − 30 = 120 cm².",
+      "zh": "大长方形：15 × 10 = 150 cm²。切掉：6 × 5 = 30 cm²。面积 = 150 − 30 = 120 cm²。"
+     },
+     "wrong": {
+      "150 cm²": {
+       "en": "You did not take away the cut-out piece.",
+       "zh": "你没有减去切掉的部分。"
+      },
+      "180 cm²": {
+       "en": "The piece is cut OUT, so subtract it.",
+       "zh": "那部分被切掉了，要减去。"
+      },
+      "50 cm²": {
+       "en": "That is a perimeter, not an area.",
+       "zh": "那是周长，不是面积。"
+      }
+     }
+    },
+    {
+     "q": "Find the volume of a cuboid 8 cm by 8 cm by 8 cm.",
+     "qzh": "求 8 cm × 8 cm × 8 cm 长方体的体积。",
+     "options": [
+      "24 cm³",
+      "384 cm³",
+      "512 cm²",
+      "512 cm³"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Volume = length × width × height = 8 × 8 × 8 = 512 cm³.",
+      "zh": "体积 = 长 × 宽 × 高 = 8 × 8 × 8 = 512 cm³。"
+     },
+     "wrong": {
+      "24 cm³": {
+       "en": "Multiply the three lengths, do not add.",
+       "zh": "三个长度相乘，不是相加。"
+      },
+      "384 cm³": {
+       "en": "That is the surface area (cm²), not the volume.",
+       "zh": "那是表面积（cm²），不是体积。"
+      },
+      "512 cm²": {
+       "en": "Volume is in CUBIC units: cm³.",
+       "zh": "体积用立方单位：cm³。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270216-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "A",
+   "title": {
+    "en": "Science homework · A3",
+    "zh": "科学作业 · A3"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (A3), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（A3），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on particle diagrams.",
+    "zh": "我现在能回答关于粒子图的问题。"
+   },
+   "questions": [
+    {
+     "q": "A box has blue-blue molecules and single red atoms, not joined to each other. What is the FULL name?",
+     "options": [
+      "mixture",
+      "mixture of two elements",
+      "mixture of two compounds",
+      "compound"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Blue-blue = an element (same atoms). Red atoms = another element. Two elements, not joined. Always write the FULL name in a test.",
+      "zh": "蓝蓝 = 一种元素，红原子 = 另一种元素，没有结合。考试要写完整的名称。"
+     },
+     "wrong": {
+      "mixture": {
+       "en": "Correct idea but not the FULL name. Tests want what is mixed: two elements.",
+       "zh": "思路对了，但不是完整的名称。考试要写出混合的是什么：两种单质。"
+      },
+      "mixture of two compounds": {
+       "en": "A compound needs DIFFERENT atoms joined. Blue-blue is the same atoms, and the red atoms are single, so both are elements.",
+       "zh": "化合物需要不同的原子结合。蓝-蓝是同种原子，红色是单个原子，所以两者都是单质。"
+      },
+      "compound": {
+       "en": "In a compound the different atoms are JOINED. Here blue and red are not joined to each other.",
+       "zh": "化合物里不同的原子是结合的。这里蓝和红没有连在一起。"
+      }
+     },
+     "qzh": "一个盒子里有“蓝-蓝”分子和单个的红色原子，彼此没有连在一起。它的完整名称是什么？",
+     "ozh": {
+      "mixture": "混合物",
+      "mixture of two elements": "两种单质的混合物",
+      "mixture of two compounds": "两种化合物的混合物",
+      "compound": "化合物"
+     },
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     },
+     "img": "lyra/a2-sort.svg"
+    },
+    {
+     "q": "A box has only blue-blue molecules. What is the FULL name?",
+     "options": [
+      "molecules",
+      "element (molecules)",
+      "compound",
+      "mixture"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Every particle is the same, and each one is the same atoms joined. Write \"element (molecules)\", not just \"molecules\".",
+      "zh": "每个粒子都一样，都是相同的原子结合。要写 element (molecules)，不能只写 molecules。"
+     },
+     "wrong": {
+      "molecules": {
+       "en": "\"Molecules\" only says atoms are joined; it does not name the substance. Tests want the full name: element (molecules).",
+       "zh": "molecules 只说原子连在一起，没有说出物质类型。考试要完整名称：element (molecules)。"
+      },
+      "compound": {
+       "en": "A compound needs DIFFERENT atoms joined. These are the same atoms (blue-blue).",
+       "zh": "化合物要不同的原子结合。这里是同种原子（蓝-蓝）。"
+      },
+      "mixture": {
+       "en": "A mixture needs at least two different substances. Every particle here is the same.",
+       "zh": "混合物至少要两种不同的物质。这里每个粒子都一样。"
+      }
+     },
+     "qzh": "一个盒子里只有“蓝-蓝”分子。它的完整名称是什么？",
+     "ozh": {
+      "molecules": "分子",
+      "element (molecules)": "单质（分子）",
+      "compound": "化合物",
+      "mixture": "混合物"
+     },
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     },
+     "img": "lyra/a2-sort.svg"
+    },
+    {
+     "q": "Two kinds of particle, each only one colour: write...",
+     "options": [
+      "mixture of two elements",
+      "mixture"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Tests want the FULL name: say what kind of thing is mixed. Each particle has one kind of atom (elements), and there are two kinds: mixture of two elements.",
+      "zh": "考试要写完整名称：说明混合的是什么。每个粒子只有一种原子（单质），有两种：两种单质的混合物。"
+     },
+     "wrong": {
+      "mixture": {
+       "en": "\"Mixture\" is not wrong, but it is not the FULL name, so it loses marks. Say what is mixed.",
+       "zh": "mixture 没错，但不是完整名称，会扣分。要说明混合的是什么。"
+      }
+     },
+     "qzh": "有两种粒子，每种只有一种颜色：要写……",
+     "ozh": {
+      "mixture of two elements": "两种单质的混合物",
+      "mixture": "混合物"
+     }
+    },
+    {
+     "q": "A particle diagram shows two kinds of particle, each made of only one kind of atom. This is a...",
+     "options": [
+      "mixture of two elements",
+      "compound",
+      "mixture of two compounds",
+      "pure element"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Two kinds of particle = mixture. Each particle one kind of atom = elements.",
+      "zh": "两种粒子 = 混合物。每个粒子只有一种原子 = 元素。"
+     },
+     "wrong": {
+      "compound": {
+       "en": "In a compound the different atoms are JOINED in each particle. Here each particle has only one kind of atom.",
+       "zh": "化合物的每个粒子里不同的原子是结合的。这里每个粒子只有一种原子。"
+      },
+      "mixture of two compounds": {
+       "en": "A compound particle has DIFFERENT atoms joined. These particles each have one kind of atom, so they are elements.",
+       "zh": "化合物粒子里有不同的原子结合。这些粒子每个只有一种原子，所以是单质。"
+      },
+      "pure element": {
+       "en": "A pure element has only ONE kind of particle. Here there are two kinds.",
+       "zh": "纯单质只有一种粒子。这里有两种。"
+      }
+     },
+     "qzh": "一张粒子图有两种粒子，每种都只由一种原子组成。这是……",
+     "ozh": {
+      "mixture of two elements": "两种单质的混合物",
+      "compound": "化合物",
+      "mixture of two compounds": "两种化合物的混合物",
+      "pure element": "纯单质"
+     },
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     },
+     "img": "lyra/a2-sort.svg"
+    },
+    {
+     "q": "Particles made of different coloured atoms joined, all the same: this is...",
+     "options": [
+      "a mixture",
+      "a compound"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "One kind of particle with different atoms joined = compound.",
+      "zh": "只有一种粒子，里面是不同原子结合 = 化合物。"
+     },
+     "wrong": {
+      "a mixture": {
+       "en": "A mixture would have two or more DIFFERENT kinds of particle. Here every particle is the same.",
+       "zh": "混合物会有两种或更多不同的粒子。这里每个粒子都一样。"
+      }
+     },
+     "qzh": "粒子由不同颜色的原子连在一起组成，而且都一样：这是……",
+     "ozh": {
+      "a mixture": "混合物",
+      "a compound": "化合物"
+     }
+    },
+    {
+     "q": "Angles in a ray diagram are measured from the...",
+     "options": [
+      "mirror surface",
+      "top of the page",
+      "normal",
+      "light source"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The normal is a line at 90° to the surface where the ray hits. All angles in ray diagrams are measured from it, so the law of reflection works on any surface.",
+      "zh": "法线是在光线射到的地方和表面成 90° 的线。光路图里所有角都从它量，这样反射定律在任何表面都适用。"
+     },
+     "wrong": {
+      "mirror surface": {
+       "en": "Measuring from the mirror gives the wrong angle (90° minus the real one).",
+       "zh": "从镜面量会得到错误的角（90° 减去真正的角）。"
+      },
+      "top of the page": {
+       "en": "The page has nothing to do with the ray; the normal is drawn where the ray hits.",
+       "zh": "纸的边和光线无关，法线画在光线射到的地方。"
+      },
+      "light source": {
+       "en": "The light source can be anywhere. Angles are measured at the mirror, from the normal.",
+       "zh": "光源可以在任何地方。角是在镜面上从法线量的。"
+      }
+     },
+     "qzh": "光路图里的角是从……量的。",
+     "ozh": {
+      "mirror surface": "镜面",
+      "top of the page": "纸的顶部",
+      "normal": "法线",
+      "light source": "光源"
+     },
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "Which order is correct for sound going into the ear?",
+     "options": [
+      "pinna → auditory canal → eardrum → ossicles → cochlea",
+      "eardrum → pinna → cochlea → ossicles → auditory canal",
+      "cochlea → ossicles → eardrum → auditory canal → pinna",
+      "pinna → eardrum → auditory canal → cochlea → ossicles"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Outside to inside: pinna, auditory canal, eardrum, ossicles, cochlea, then the auditory nerve to the brain.",
+      "zh": "从外到内：耳廓、外耳道、鼓膜、听小骨、耳蜗，再由听神经传到大脑。"
+     },
+     "wrong": {
+      "eardrum → pinna → cochlea → ossicles → auditory canal": {
+       "en": "Sound enters at the pinna (the outside part), not the eardrum.",
+       "zh": "声音从耳廓（外面的部分）进来，不是鼓膜。"
+      },
+      "cochlea → ossicles → eardrum → auditory canal → pinna": {
+       "en": "This is the right list but backwards, from inside to outside.",
+       "zh": "顺序对，但是反过来了，是从里到外。"
+      },
+      "pinna → eardrum → auditory canal → cochlea → ossicles": {
+       "en": "The auditory canal comes BEFORE the eardrum (it leads to it), and the ossicles come before the cochlea.",
+       "zh": "耳道在鼓膜前面（通向鼓膜），听小骨在耳蜗前面。"
+      }
+     },
+     "qzh": "声音进入耳朵的正确顺序是哪个？",
+     "ozh": {
+      "pinna → auditory canal → eardrum → ossicles → cochlea": "耳廓 → 耳道 → 鼓膜 → 听小骨 → 耳蜗",
+      "eardrum → pinna → cochlea → ossicles → auditory canal": "鼓膜 → 耳廓 → 耳蜗 → 听小骨 → 耳道",
+      "cochlea → ossicles → eardrum → auditory canal → pinna": "耳蜗 → 听小骨 → 鼓膜 → 耳道 → 耳廓",
+      "pinna → eardrum → auditory canal → cochlea → ossicles": "耳廓 → 鼓膜 → 耳道 → 耳蜗 → 听小骨"
+     },
+     "example": {
+      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
+      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
+     },
+     "img": "lyra/b3-ear.svg"
+    },
+    {
+     "q": "A substance made of only ONE type of atom is...",
+     "options": [
+      "an element",
+      "a mixture"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "An element is made of only ONE type of atom.",
+      "zh": "单质只由一种原子组成。"
+     },
+     "wrong": {
+      "a mixture": {
+       "en": "A mixture contains at least two different substances, so more than one type of particle.",
+       "zh": "混合物至少有两种不同的物质，所以不止一种粒子。"
+      }
+     },
+     "qzh": "只由一种原子组成的物质是……",
+     "ozh": {
+      "an element": "单质",
+      "a mixture": "混合物"
+     }
+    },
+    {
+     "q": "An atom has 11 protons. How many electrons does it have?",
+     "qzh": "一个原子有 11 个质子，它有几个电子？",
+     "options": [
+      "11",
+      "12",
+      "22"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A neutral atom has equal protons and electrons: 11.",
+      "zh": "中性原子的质子数等于电子数：11。"
+     },
+     "wrong": {
+      "12": {
+       "en": "12 is sodium's neutrons, not electrons.",
+       "zh": "12 是钠的中子数，不是电子数。"
+      },
+      "22": {
+       "en": "You doubled it. Electrons EQUAL protons.",
+       "zh": "你翻了一倍。电子数等于质子数。"
+      }
+     }
+    },
+    {
+     "q": "50 waves pass a point in 2 seconds. What is the frequency?",
+     "options": [
+      "25 Hz",
+      "100 Hz",
+      "52 Hz",
+      "48 Hz"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Frequency = number of waves ÷ time in seconds. 50 ÷ 2 = 25 waves every second = 25 Hz (hertz means waves per second).",
+      "zh": "频率 = 波的数量 ÷ 时间（秒）。50 ÷ 2 = 每秒 25 个波 = 25 Hz（赫兹就是每秒几个波）。"
+     },
+     "wrong": {
+      "100 Hz": {
+       "en": "100 is 50 × 2: it multiplied by the time. Frequency is per second, so divide by the time.",
+       "zh": "100 是 50 × 2，乘了时间。频率是每秒多少，要除以时间。"
+      },
+      "52 Hz": {
+       "en": "52 is 50 + 2. The formula divides waves by time.",
+       "zh": "52 是 50 + 2。公式是波数除以时间。"
+      },
+      "48 Hz": {
+       "en": "48 is 50 − 2. The formula divides waves by time.",
+       "zh": "48 是 50 − 2。公式是波数除以时间。"
+      }
+     },
+     "qzh": "2 秒内有 50 个波经过一个点。频率是多少？",
+     "example": {
+      "en": "Frequency = waves per second. 5 waves pass you in 1 second = 5 Hz.",
+      "zh": "频率 = 每秒经过的波数。1 秒有 5 个波经过 = 5 Hz。"
+     },
+     "img": "lyra/b1-frequency.svg"
+    }
+   ]
+  },
+  {
+   "id": "hw-20270218-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MV",
+   "title": {
+    "en": "Maths homework · MV4, MV5",
+    "zh": "数学作业 · MV4, MV5"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MV4, MV5), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MV4, MV5），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on metric units of mass and capacity; density, mass and volume.",
+    "zh": "我现在能回答关于质量和容量的公制单位；密度、质量与体积的问题。"
+   },
+   "questions": [
+    {
+     "q": "Convert 2.5 t to kg.",
+     "qzh": "把 2.5 t 换算成 kg。",
+     "options": [
+      "2500 kg",
+      "0.0025 kg",
+      "25 kg",
+      "2.5 kg"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "1 t = 1000 kg, so 2.5 × 1000 = 2500 kg.",
+      "zh": "1 t = 1000 kg，所以 2.5 × 1000 = 2500 kg。"
+     },
+     "wrong": {
+      "0.0025 kg": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "25 kg": {
+       "en": "1 t = 1000 kg.",
+       "zh": "1 t = 1000 kg。"
+      },
+      "2.5 kg": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "A metal has density 2.7 g/cm³. Find the mass of 10 cm³ of it.",
+     "qzh": "一种金属密度 2.7 g/cm³。求 10 cm³ 的质量。",
+     "options": [
+      "100/27 g",
+      "12.7 g",
+      "27 cm³",
+      "27 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 2.7 × 10 = 27 g.",
+      "zh": "质量 = 密度 × 体积 = 2.7 × 10 = 27 g。"
+     },
+     "wrong": {
+      "100/27 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "12.7 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "27 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 60 g and volume 20 cm³. Find its density.",
+     "qzh": "一块物体质量 60 g，体积 20 cm³。求密度。",
+     "options": [
+      "1/3 g/cm³",
+      "3 g/cm³",
+      "1200 g/cm³",
+      "3 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Density = mass ÷ volume = 60 ÷ 20 = 3 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 60 ÷ 20 = 3 g/cm³。"
+     },
+     "wrong": {
+      "1/3 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "1200 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "3 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "Convert 35 cl to ml.",
+     "qzh": "把 35 cl 换算成 ml。",
+     "options": [
+      "3.5 ml",
+      "350 ml",
+      "35 ml"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 cl = 10 ml, so 35 × 10 = 350 ml.",
+      "zh": "1 cl = 10 ml，所以 35 × 10 = 350 ml。"
+     },
+     "wrong": {
+      "3.5 ml": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "35 ml": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "A metal has density 8 g/cm³. Find the mass of 15 cm³ of it.",
+     "qzh": "一种金属密度 8 g/cm³。求 15 cm³ 的质量。",
+     "options": [
+      "1.875 g",
+      "23 g",
+      "120 cm³",
+      "120 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 8 × 15 = 120 g.",
+      "zh": "质量 = 密度 × 体积 = 8 × 15 = 120 g。"
+     },
+     "wrong": {
+      "1.875 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "23 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "120 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     }
+    },
+    {
+     "q": "Convert 750 g to kg.",
+     "qzh": "把 750 g 换算成 kg。",
+     "options": [
+      "0.75 kg",
+      "750000 kg",
+      "75 kg",
+      "750 kg"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "1 kg = 1000 g, so 750 ÷ 1000 = 0.75 kg.",
+      "zh": "1 kg = 1000 g，所以 750 ÷ 1000 = 0.75 kg。"
+     },
+     "wrong": {
+      "750000 kg": {
+       "en": "Going to a bigger unit, the number gets SMALLER: divide.",
+       "zh": "换成更大的单位，数字变小：要除。"
+      },
+      "75 kg": {
+       "en": "1 kg = 1000 g.",
+       "zh": "1 kg = 1000 g。"
+      },
+      "750 kg": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "A metal has density 19 g/cm³. Find the mass of 3 cm³ of it.",
+     "qzh": "一种金属密度 19 g/cm³。求 3 cm³ 的质量。",
+     "options": [
+      "3/19 g",
+      "22 g",
+      "57 cm³",
+      "57 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 19 × 3 = 57 g.",
+      "zh": "质量 = 密度 × 体积 = 19 × 3 = 57 g。"
+     },
+     "wrong": {
+      "3/19 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "22 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "57 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 54 g and volume 20 cm³. Find its density.",
+     "qzh": "一块物体质量 54 g，体积 20 cm³。求密度。",
+     "options": [
+      "2.7 g/cm³",
+      "10/27 g/cm³",
+      "1080 g/cm³",
+      "2.7 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Density = mass ÷ volume = 54 ÷ 20 = 2.7 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 54 ÷ 20 = 2.7 g/cm³。"
+     },
+     "wrong": {
+      "10/27 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "1080 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "2.7 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "Convert 2050 g to kg.",
+     "qzh": "把 2050 g 换算成 kg。",
+     "options": [
+      "2050000 kg",
+      "205 kg",
+      "2050 kg",
+      "2.05 kg"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "1 kg = 1000 g, so 2050 ÷ 1000 = 2.05 kg.",
+      "zh": "1 kg = 1000 g，所以 2050 ÷ 1000 = 2.05 kg。"
+     },
+     "wrong": {
+      "2050000 kg": {
+       "en": "Going to a bigger unit, the number gets SMALLER: divide.",
+       "zh": "换成更大的单位，数字变小：要除。"
+      },
+      "205 kg": {
+       "en": "1 kg = 1000 g.",
+       "zh": "1 kg = 1000 g。"
+      },
+      "2050 kg": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 1.5 l to ml.",
+     "qzh": "把 1.5 l 换算成 ml。",
+     "options": [
+      "0.0015 ml",
+      "1500 ml",
+      "15 ml",
+      "1.5 ml"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 l = 1000 ml, so 1.5 × 1000 = 1500 ml.",
+      "zh": "1 l = 1000 ml，所以 1.5 × 1000 = 1500 ml。"
+     },
+     "wrong": {
+      "0.0015 ml": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "15 ml": {
+       "en": "1 l = 1000 ml.",
+       "zh": "1 l = 1000 ml。"
+      },
+      "1.5 ml": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270219-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "D",
+   "title": {
+    "en": "Science homework · D4, D5",
+    "zh": "科学作业 · D4, D5"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (D4, D5), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（D4, D5），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on inside the atom; metals and non-metals.",
+    "zh": "我现在能回答关于原子内部；金属与非金属的问题。"
+   },
+   "questions": [
+    {
+     "q": "Copper is used for electrical wires because it is...",
+     "qzh": "铜用来做电线是因为它……",
+     "options": [
+      "a good electrical conductor and ductile",
+      "brittle",
+      "a good thermal insulator"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a good electrical conductor and ductile": "导电性好且可拉丝",
+      "brittle": "脆",
+      "a good thermal insulator": "隔热性好"
+     },
+     "why": {
+      "en": "Wires need electricity to flow (conductor) and the metal must be pulled into thin strands (ductile).",
+      "zh": "电线需要电能流过（导体），金属要能拉成细丝（可拉丝）。"
+     },
+     "wrong": {
+      "brittle": {
+       "en": "Brittle things snap. A wire must bend without breaking.",
+       "zh": "脆的东西会断。电线要能弯而不断。"
+      },
+      "a good thermal insulator": {
+       "en": "Metals are good CONDUCTORS of heat, not insulators.",
+       "zh": "金属是热的良导体，不是绝缘体。"
+      }
+     }
+    },
+    {
+     "q": "Which non-metal conducts electricity?",
+     "qzh": "哪种非金属能导电？",
+     "options": [
+      "graphite (carbon)",
+      "sulfur",
+      "oxygen"
+     ],
+     "answer": 0,
+     "ozh": {
+      "graphite (carbon)": "石墨（碳）",
+      "sulfur": "硫",
+      "oxygen": "氧"
+     },
+     "why": {
+      "en": "Graphite is the special non-metal that conducts. It is used in pencils and electrodes.",
+      "zh": "石墨是能导电的特殊非金属，用于铅笔和电极。"
+     },
+     "wrong": {
+      "sulfur": {
+       "en": "Sulfur is an insulator.",
+       "zh": "硫是绝缘体。"
+      },
+      "oxygen": {
+       "en": "Oxygen gas is an insulator.",
+       "zh": "氧气是绝缘体。"
+      }
+     }
+    },
+    {
+     "q": "Malleable means...",
+     "qzh": "可锻的意思是……",
+     "options": [
+      "can be hammered into shape without breaking",
+      "can be pulled into wires",
+      "breaks easily"
+     ],
+     "answer": 0,
+     "ozh": {
+      "can be hammered into shape without breaking": "能锤打成形而不破碎",
+      "can be pulled into wires": "能拉成丝",
+      "breaks easily": "容易破碎"
+     },
+     "why": {
+      "en": "Malleable: hammered into shape without breaking, like aluminium foil.",
+      "zh": "可锻：锤打成形而不破碎，比如铝箔。"
+     },
+     "wrong": {
+      "can be pulled into wires": {
+       "en": "That is ductile.",
+       "zh": "那是可拉丝。"
+      },
+      "breaks easily": {
+       "en": "That is brittle, the opposite.",
+       "zh": "那是脆，正好相反。"
+      }
+     }
+    },
+    {
+     "q": "Where are protons and neutrons found?",
+     "qzh": "质子和中子在哪里？",
+     "options": [
+      "in the nucleus",
+      "in the electron shells",
+      "outside the atom"
+     ],
+     "answer": 0,
+     "ozh": {
+      "in the nucleus": "在原子核里",
+      "in the electron shells": "在电子层里",
+      "outside the atom": "在原子外面"
+     },
+     "why": {
+      "en": "Protons and neutrons are packed together in the nucleus at the centre.",
+      "zh": "质子和中子紧密地聚在中心的原子核里。"
+     },
+     "wrong": {
+      "in the electron shells": {
+       "en": "Only electrons are in the shells.",
+       "zh": "只有电子在电子层里。"
+      },
+      "outside the atom": {
+       "en": "They are part of the atom, right in the middle.",
+       "zh": "它们是原子的一部分，就在正中间。"
+      }
+     }
+    },
+    {
+     "q": "A saucepan is made of metal because metal is a good...",
+     "qzh": "锅用金属做是因为金属是良好的……",
+     "options": [
+      "thermal conductor",
+      "electrical insulator",
+      "brittle material"
+     ],
+     "answer": 0,
+     "ozh": {
+      "thermal conductor": "热导体",
+      "electrical insulator": "电绝缘体",
+      "brittle material": "脆的材料"
+     },
+     "why": {
+      "en": "Heat must pass from the flame through the pan into the food: a thermal conductor.",
+      "zh": "热要从火通过锅传到食物：热导体。"
+     },
+     "wrong": {
+      "electrical insulator": {
+       "en": "Metals conduct electricity; and cooking needs HEAT to pass, not electricity.",
+       "zh": "金属导电；而且做饭需要的是导热，不是电。"
+      },
+      "brittle material": {
+       "en": "A brittle pan would crack. Metals are malleable and strong.",
+       "zh": "脆的锅会裂。金属可锻且坚固。"
+      }
+     }
+    },
+    {
+     "q": "An atom has 8 protons. Which element is it?",
+     "qzh": "一个原子有 8 个质子。它是什么元素？",
+     "options": [
+      "oxygen",
+      "carbon",
+      "it depends on the neutrons"
+     ],
+     "answer": 0,
+     "ozh": {
+      "oxygen": "氧",
+      "carbon": "碳",
+      "it depends on the neutrons": "取决于中子"
+     },
+     "why": {
+      "en": "Atomic number 8 = oxygen. The number of protons decides the element.",
+      "zh": "原子序数 8 = 氧。质子数决定元素。"
+     },
+     "wrong": {
+      "carbon": {
+       "en": "Carbon has 6 protons.",
+       "zh": "碳有 6 个质子。"
+      },
+      "it depends on the neutrons": {
+       "en": "Neutrons change the mass, not which element it is.",
+       "zh": "中子改变质量，不改变是哪种元素。"
+      }
+     }
+    },
+    {
+     "q": "Which particle has a negative charge?",
+     "qzh": "哪种粒子带负电？",
+     "options": [
+      "electron",
+      "proton",
+      "neutron"
+     ],
+     "answer": 0,
+     "ozh": {
+      "electron": "电子",
+      "proton": "质子",
+      "neutron": "中子"
+     },
+     "why": {
+      "en": "Electrons are negative and move around the nucleus.",
+      "zh": "电子带负电，在原子核外运动。"
+     },
+     "wrong": {
+      "proton": {
+       "en": "Protons are POSITIVE.",
+       "zh": "质子带正电。"
+      },
+      "neutron": {
+       "en": "Neutrons are NEUTRAL: no charge.",
+       "zh": "中子是中性的：不带电。"
+      }
+     }
+    },
+    {
+     "q": "Mass number 27, atomic number 13. How many neutrons?",
+     "qzh": "质量数 27，原子序数 13。有几个中子？",
+     "options": [
+      "14",
+      "13",
+      "40"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Neutrons = 27 − 13 = 14.",
+      "zh": "中子数 = 27 − 13 = 14。"
+     },
+     "wrong": {
+      "13": {
+       "en": "13 is the protons.",
+       "zh": "13 是质子数。"
+      },
+      "40": {
+       "en": "You added 27 + 13. Subtract instead.",
+       "zh": "你算的是 27 + 13。应该减。"
+      }
+     }
+    },
+    {
+     "q": "Sulfur shatters when hit with a hammer. This property is called...",
+     "qzh": "硫被锤子敲时会碎。这个性质叫……",
+     "options": [
+      "brittle",
+      "malleable",
+      "ductile"
+     ],
+     "answer": 0,
+     "ozh": {
+      "brittle": "脆",
+      "malleable": "可锻",
+      "ductile": "可拉丝"
+     },
+     "why": {
+      "en": "Brittle means it breaks or shatters easily. Most solid non-metals are brittle.",
+      "zh": "脆是指容易破碎。大多数固体非金属都很脆。"
+     },
+     "wrong": {
+      "malleable": {
+       "en": "Malleable is the opposite: it changes shape WITHOUT breaking, like metals.",
+       "zh": "可锻正好相反：改变形状而不破碎，像金属。"
+      },
+      "ductile": {
+       "en": "Ductile means it can be pulled into wires.",
+       "zh": "可拉丝是指能拉成丝。"
+      }
+     }
+    },
+    {
+     "q": "Which is monatomic?",
+     "qzh": "哪个是单原子的？",
+     "options": [
+      "argon (Ar)",
+      "oxygen (O₂)",
+      "water (H₂O)"
+     ],
+     "answer": 0,
+     "ozh": {
+      "argon (Ar)": "氩 (Ar)",
+      "oxygen (O₂)": "氧气 (O₂)",
+      "water (H₂O)": "水 (H₂O)"
+     },
+     "why": {
+      "en": "Argon exists as single atoms, not joined to anything: monatomic.",
+      "zh": "氩以单个原子存在，不与任何东西相连：单原子。"
+     },
+     "wrong": {
+      "oxygen (O₂)": {
+       "en": "O₂ is two oxygen atoms joined: a molecule.",
+       "zh": "O₂ 是两个氧原子相连：一个分子。"
+      },
+      "water (H₂O)": {
+       "en": "Water is a compound molecule of 3 atoms.",
+       "zh": "水是由 3 个原子组成的化合物分子。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270220-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "B",
+   "title": {
+    "en": "Science homework · B4, B5, B6",
+    "zh": "科学作业 · B4, B5, B6"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (B4, B5, B6), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（B4, B5, B6），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on light: sources and materials; reflection; refraction.",
+    "zh": "我现在能回答关于光：光源和材料；反射；折射的问题。"
+   },
+   "questions": [
+    {
+     "q": "The Sun is...",
+     "options": [
+      "luminous",
+      "non-luminous",
+      "opaque",
+      "laterally inverted"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The Sun produces its own light.",
+      "zh": "太阳自己发光。"
+     },
+     "wrong": {
+      "non-luminous": {
+       "en": "Non-luminous objects only REFLECT light. The Sun makes its own light by nuclear reactions.",
+       "zh": "不发光的物体只反射光。太阳靠核反应自己发光。"
+      },
+      "opaque": {
+       "en": "Opaque is about blocking light that passes through. The question is whether it makes light.",
+       "zh": "不透明讲的是挡住穿过的光。题目问的是它会不会发光。"
+      },
+      "laterally inverted": {
+       "en": "Laterally inverted describes a mirror image, not the Sun.",
+       "zh": "左右颠倒描述的是镜像，不是太阳。"
+      }
+     },
+     "qzh": "太阳是……",
+     "ozh": {
+      "luminous": "发光的",
+      "non-luminous": "不发光的",
+      "opaque": "不透明的",
+      "laterally inverted": "左右颠倒的"
+     },
+     "example": {
+      "en": "The Sun and a lamp make their own light (luminous). The Moon and this page only reflect light (non-luminous).",
+      "zh": "太阳和台灯自己发光（发光体）。月亮和书页只是反射光（非发光体）。"
+     },
+     "img": "lyra/b4-luminous.svg"
+    },
+    {
+     "q": "Frosted glass lets light through but you cannot see clearly through it. It is...",
+     "options": [
+      "translucent",
+      "transparent",
+      "opaque",
+      "luminous"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Translucent = light passes through but scatters.",
+      "zh": "半透明 = 光能通过但会散开。"
+     },
+     "wrong": {
+      "transparent": {
+       "en": "Transparent means you can see clearly through it. Frosted glass is blurry on purpose.",
+       "zh": "透明是能清楚看过去。磨砂玻璃故意做成模糊的。"
+      },
+      "opaque": {
+       "en": "Opaque blocks ALL light, but frosted glass still lets light into the bathroom.",
+       "zh": "不透明会挡住所有光，但磨砂玻璃还是让光进到浴室。"
+      },
+      "luminous": {
+       "en": "Luminous means it makes its own light. Glass does not.",
+       "zh": "发光是自己发光，玻璃不会。"
+      }
+     },
+     "qzh": "磨砂玻璃能透光，但看不清楚后面。它是……",
+     "ozh": {
+      "translucent": "半透明的",
+      "transparent": "透明的",
+      "opaque": "不透明的",
+      "luminous": "发光的"
+     },
+     "example": {
+      "en": "Clear window = transparent (see through clearly). Frosted bathroom glass = translucent (light through, blurry). Wooden door = opaque (no light through).",
+      "zh": "透明窗 = 透明。磨砂玻璃 = 半透明（有光但模糊）。木门 = 不透明。"
+     },
+     "img": "lyra/b4-translucent.svg"
+    },
+    {
+     "q": "A material that lets light pass through clearly is...",
+     "options": [
+      "translucent",
+      "opaque",
+      "transparent",
+      "luminous"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Clearly through = transparent (like window glass).",
+      "zh": "能看清 = 透明（像窗玻璃）。"
+     },
+     "wrong": {
+      "translucent": {
+       "en": "Translucent lets SOME light through but scatters it, so you cannot see clearly (like frosted glass).",
+       "zh": "半透明让部分光通过但会散开，所以看不清（像磨砂玻璃）。"
+      },
+      "opaque": {
+       "en": "Opaque lets NO light through.",
+       "zh": "不透明一点光都不让通过。"
+      },
+      "luminous": {
+       "en": "Luminous means it makes its own light, not that light passes through it.",
+       "zh": "发光是自己会发光，不是光能穿过。"
+      }
+     },
+     "qzh": "能让光清楚地穿过的材料是……",
+     "ozh": {
+      "translucent": "半透明的",
+      "opaque": "不透明的",
+      "transparent": "透明的",
+      "luminous": "发光的"
+     },
+     "example": {
+      "en": "Clear window = transparent (see through clearly). Frosted bathroom glass = translucent (light through, blurry). Wooden door = opaque (no light through).",
+      "zh": "透明窗 = 透明。磨砂玻璃 = 半透明（有光但模糊）。木门 = 不透明。"
+     },
+     "img": "lyra/b4-translucent.svg"
+    },
+    {
+     "q": "Angle of incidence = 40°. Angle of reflection = ?",
+     "options": [
+      "40°",
+      "50°"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Law of reflection: the angle of incidence EQUALS the angle of reflection, both measured from the normal. 40° in, 40° out.",
+      "zh": "反射定律：入射角等于反射角，都从法线量。入射 40°，反射 40°。"
+     },
+     "wrong": {
+      "50°": {
+       "en": "50° is 90° − 40°, the angle from the mirror surface. Measure from the normal and the two angles are equal.",
+       "zh": "50° 是 90° − 40°，是从镜面量的角。从法线量，两个角相等。"
+      }
+     },
+     "qzh": "入射角 = 40°。反射角 = ？"
+    },
+    {
+     "q": "The angle of incidence is 30°. The angle of reflection is...",
+     "options": [
+      "60°",
+      "90°",
+      "150°",
+      "30°"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Law of reflection: the angle of incidence EQUALS the angle of reflection, both measured from the normal. 30° in, 30° out.",
+      "zh": "反射定律：入射角等于反射角，都从法线量。入射 30°，反射也是 30°。"
+     },
+     "wrong": {
+      "60°": {
+       "en": "60° is 90° − 30°, the angle from the mirror surface. Angles are measured from the normal, so it stays 30°.",
+       "zh": "60° 是 90° − 30°，是从镜面量的。角要从法线量，所以还是 30°。"
+      },
+      "90°": {
+       "en": "90° is the angle between the normal and the mirror.",
+       "zh": "90° 是法线和镜面之间的角。"
+      },
+      "150°": {
+       "en": "150° is 180° − 30°. The law says the two angles are equal.",
+       "zh": "150° 是 180° − 30°。定律说两个角相等。"
+      }
+     },
+     "qzh": "入射角是 30°。反射角是……",
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "The ray that bounces OFF the mirror is the...",
+     "options": [
+      "reflected ray",
+      "incident ray",
+      "normal",
+      "refracted ray"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Incident = going in. Reflected = bouncing off.",
+      "zh": "入射 = 射进来；反射 = 弹出去。"
+     },
+     "wrong": {
+      "incident ray": {
+       "en": "The incident ray is the one going IN, towards the mirror.",
+       "zh": "入射光线是射向镜子的那条。"
+      },
+      "normal": {
+       "en": "The normal is the 90° construction line, not a ray of light.",
+       "zh": "法线是画出来的 90° 辅助线，不是光线。"
+      },
+      "refracted ray": {
+       "en": "A refracted ray goes INTO a new material and bends, like into glass or water.",
+       "zh": "折射光线是进入新物质时弯折的光线，比如进入玻璃或水。"
+      }
+     },
+     "qzh": "从镜子上反弹回来的光线叫……",
+     "ozh": {
+      "reflected ray": "反射光线",
+      "incident ray": "入射光线",
+      "normal": "法线",
+      "refracted ray": "折射光线"
+     },
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "Refraction happens because light changes...",
+     "options": [
+      "colour",
+      "speed"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Light travels at different speeds in different materials. When it enters a new material at an angle, the change in SPEED makes it change direction: refraction.",
+      "zh": "光在不同物质中速度不同。斜着进入新物质时，速度变化让它改变方向：折射。"
+     },
+     "wrong": {
+      "colour": {
+       "en": "The colour of light stays the same when it enters a new material. Its speed changes.",
+       "zh": "光进入新物质时颜色不变，变的是速度。"
+      }
+     },
+     "qzh": "折射发生是因为光改变了……",
+     "ozh": {
+      "colour": "颜色",
+      "speed": "速度"
+     }
+    },
+    {
+     "q": "Light bends when it goes from air into glass because its ___ changes.",
+     "options": [
+      "speed",
+      "colour",
+      "amplitude",
+      "source"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Light travels at different speeds in different materials (fastest in air, slower in glass or water). When it enters a new material at an angle, the change in SPEED makes it change direction: refraction.",
+      "zh": "光在不同物质中速度不同（空气中最快，玻璃和水中较慢）。斜着进入新物质时，速度改变让它改变方向：折射。"
+     },
+     "wrong": {
+      "colour": {
+       "en": "The colour stays the same when light enters a new material.",
+       "zh": "光进入新物质时颜色不变。"
+      },
+      "amplitude": {
+       "en": "Amplitude is about brightness and does not bend light.",
+       "zh": "振幅关系到亮度，不会让光弯折。"
+      },
+      "source": {
+       "en": "The source stays the same. The new MATERIAL changes the speed.",
+       "zh": "光源没变，是新的物质改变了速度。"
+      }
+     },
+     "qzh": "光从空气进入玻璃时会弯折，因为它的 ___ 变了。",
+     "ozh": {
+      "speed": "速度",
+      "colour": "颜色",
+      "amplitude": "振幅",
+      "source": "光源"
+     },
+     "example": {
+      "en": "A straw in water looks bent because light speeds up as it leaves the water and changes direction. That bending is refraction.",
+      "zh": "吸管在水里看起来是弯的，因为光离开水时速度变快，方向改变。这就是折射。"
+     },
+     "img": "lyra/b6-straw.svg"
+    },
+    {
+     "q": "A brick wall is...",
+     "options": [
+      "translucent",
+      "opaque"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Opaque materials let NO light through. A brick wall blocks all light and makes a sharp shadow.",
+      "zh": "不透明的材料一点光都不透。砖墙挡住所有光，形成清楚的影子。"
+     },
+     "wrong": {
+      "translucent": {
+       "en": "Translucent materials let SOME light through (like frosted glass). No light gets through bricks.",
+       "zh": "半透明材料会透一些光（像磨砂玻璃）。砖墙一点光都不透。"
+      }
+     },
+     "qzh": "砖墙是……",
+     "ozh": {
+      "translucent": "半透明的",
+      "opaque": "不透明的"
+     }
+    },
+    {
+     "q": "The normal is at ___ to the surface.",
+     "options": [
+      "90°",
+      "45°"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The normal is an imaginary line at a RIGHT angle (90°) to the surface where the ray hits. All angles are measured from it.",
+      "zh": "法线是在光线射到的地方和表面成直角（90°）的假想线。所有角都从它量。"
+     },
+     "wrong": {
+      "45°": {
+       "en": "45° is halfway. The normal is always at a right angle, 90°.",
+       "zh": "45° 只是一半。法线总是成直角，90°。"
+      }
+     },
+     "qzh": "法线和表面成 ___。"
+    }
+   ]
+  },
+  {
+   "id": "hw-20270220-geography",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🌍",
+   "subject": "geography",
+   "part": "GE",
+   "title": {
+    "en": "Geography homework · GE7",
+    "zh": "地理作业 · GE7"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Geography Book pages first (GE7), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读地理课本页面（GE7），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on effects of tncs.",
+    "zh": "我现在能回答关于跨国公司的影响的问题。"
+   },
+   "questions": [
+    {
+     "q": "Where do most of a TNC's profits usually go?",
+     "qzh": "跨国公司的大部分利润通常去哪里？",
+     "options": [
+      "back to the headquarters country",
+      "to the factory workers only",
+      "to the local school"
+     ],
+     "answer": 0,
+     "ozh": {
+      "back to the headquarters country": "回到总部所在国",
+      "to the factory workers only": "只给工厂工人",
+      "to the local school": "给当地学校"
+     },
+     "why": {
+      "en": "Profits mostly go to the company and its owners, usually based in the headquarters country.",
+      "zh": "利润大部分归公司和股东，他们通常在总部所在国。"
+     },
+     "wrong": {
+      "to the factory workers only": {
+       "en": "Workers get wages, not most of the profit.",
+       "zh": "工人拿工资，不是大部分利润。"
+      },
+      "to the local school": {
+       "en": "Schools may get some tax money, but not most profits.",
+       "zh": "学校可能得到一些税收，但不是大部分利润。"
+      }
+     }
+    },
+    {
+     "q": "What is the multiplier effect?",
+     "qzh": "什么是乘数效应？",
+     "options": [
+      "new jobs lead to more spending, which creates even more jobs",
+      "a factory making twice as many trainers",
+      "a TNC moving to another country"
+     ],
+     "answer": 0,
+     "ozh": {
+      "new jobs lead to more spending, which creates even more jobs": "新工作带来更多消费，从而创造更多工作",
+      "a factory making twice as many trainers": "工厂生产两倍的运动鞋",
+      "a TNC moving to another country": "跨国公司搬到另一个国家"
+     },
+     "why": {
+      "en": "Workers spend their wages in local shops, so those shops need more staff: one change multiplies.",
+      "zh": "工人在本地商店花工资，商店就需要更多员工：一个变化被放大。"
+     },
+     "wrong": {
+      "a factory making twice as many trainers": {
+       "en": "That is just more production.",
+       "zh": "那只是生产更多。"
+      },
+      "a TNC moving to another country": {
+       "en": "That can cause job LOSSES.",
+       "zh": "那可能导致失业。"
+      }
+     }
+    },
+    {
+     "q": "Factory workers have long hours and low pay. Is this a positive or negative impact?",
+     "qzh": "工厂工人工时长、工资低。这是积极还是消极影响？",
+     "options": [
+      "negative",
+      "positive",
+      "neither, it is a landform"
+     ],
+     "answer": 0,
+     "ozh": {
+      "negative": "消极",
+      "positive": "积极",
+      "neither, it is a landform": "都不是，它是地貌"
+     },
+     "why": {
+      "en": "Long hours and low pay harm workers' health and family life.",
+      "zh": "工时长、工资低伤害工人的健康和家庭生活。"
+     },
+     "wrong": {
+      "positive": {
+       "en": "It harms the workers, so it is negative.",
+       "zh": "它伤害工人，所以是消极的。"
+      },
+      "neither, it is a landform": {
+       "en": "Landforms are river features, not working conditions.",
+       "zh": "地貌是河流特征，不是工作条件。"
+      }
+     }
+    },
+    {
+     "q": "Which is a NEGATIVE impact of TNCs on the environment?",
+     "qzh": "哪个是跨国公司对环境的消极影响？",
+     "options": [
+      "factory waste polluting a river",
+      "new jobs in a factory",
+      "paying taxes to the government"
+     ],
+     "answer": 0,
+     "ozh": {
+      "factory waste polluting a river": "工厂废物污染河流",
+      "new jobs in a factory": "工厂里的新工作",
+      "paying taxes to the government": "向政府交税"
+     },
+     "why": {
+      "en": "Pollution harms rivers, wildlife and the people who use the water.",
+      "zh": "污染伤害河流、野生动物和用水的人。"
+     },
+     "wrong": {
+      "new jobs in a factory": {
+       "en": "Jobs are a positive impact on people.",
+       "zh": "就业是对人的积极影响。"
+      },
+      "paying taxes to the government": {
+       "en": "Taxes are a positive impact.",
+       "zh": "交税是积极影响。"
+      }
+     }
+    },
+    {
+     "q": "Which is a POSITIVE impact of a TNC on a country?",
+     "qzh": "哪个是跨国公司对一个国家的积极影响？",
+     "options": [
+      "new jobs and training for local people",
+      "pollution of a river",
+      "very long working hours"
+     ],
+     "answer": 0,
+     "ozh": {
+      "new jobs and training for local people": "给当地人新工作和培训",
+      "pollution of a river": "河流污染",
+      "very long working hours": "工作时间很长"
+     },
+     "why": {
+      "en": "Jobs and training help local people earn money and learn skills.",
+      "zh": "就业和培训帮助当地人赚钱和学技能。"
+     },
+     "wrong": {
+      "pollution of a river": {
+       "en": "Pollution is a NEGATIVE impact.",
+       "zh": "污染是消极影响。"
+      },
+      "very long working hours": {
+       "en": "Long hours harm workers: a negative impact.",
+       "zh": "长时间工作伤害工人：消极影响。"
+      }
+     }
+    },
+    {
+     "q": "In 2025, which country made 27% of adidas products?",
+     "qzh": "2025 年，哪个国家生产了阿迪达斯 27% 的产品？",
+     "options": [
+      "Vietnam",
+      "Germany",
+      "Brazil"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Vietnam": "越南",
+      "Germany": "德国",
+      "Brazil": "巴西"
+     },
+     "why": {
+      "en": "The adidas Annual Report 2025 says Vietnam made 27% of the products it sourced.",
+      "zh": "阿迪达斯 2025 年年报说越南生产了它采购产品的 27%。"
+     },
+     "wrong": {
+      "Germany": {
+       "en": "Germany is the headquarters country, not the main production country.",
+       "zh": "德国是总部所在国，不是主要生产国。"
+      },
+      "Brazil": {
+       "en": "Brazil is not named in the evidence.",
+       "zh": "证据里没有提到巴西。"
+      }
+     }
+    },
+    {
+     "q": "A TNC moves its factory to a cheaper country. What is the impact on the first town?",
+     "qzh": "一家跨国公司把工厂搬到更便宜的国家。对原来的镇有什么影响？",
+     "options": [
+      "workers lose their jobs",
+      "more jobs are created",
+      "the river gets cleaner because of new pipes"
+     ],
+     "answer": 0,
+     "ozh": {
+      "workers lose their jobs": "工人失业",
+      "more jobs are created": "创造更多工作",
+      "the river gets cleaner because of new pipes": "因为新管道河流变干净"
+     },
+     "why": {
+      "en": "When a factory leaves, the people working there lose their jobs, and local shops lose customers too.",
+      "zh": "工厂搬走后，在那里工作的人失业，当地商店也失去顾客。"
+     },
+     "wrong": {
+      "more jobs are created": {
+       "en": "Jobs are created in the NEW country, not the first town.",
+       "zh": "新工作在新国家，不是原来的镇。"
+      },
+      "the river gets cleaner because of new pipes": {
+       "en": "Moving away does not build new pipes.",
+       "zh": "搬走不会修新管道。"
+      }
+     }
+    },
+    {
+     "q": "A TNC builds a new road to its factory that villagers can also use. This is an example of...",
+     "qzh": "跨国公司修了一条通往工厂的新路，村民也能用。这是……的例子",
+     "options": [
+      "investment in infrastructure (positive)",
+      "pollution (negative)",
+      "job losses (negative)"
+     ],
+     "answer": 0,
+     "ozh": {
+      "investment in infrastructure (positive)": "基础设施投资（积极）",
+      "pollution (negative)": "污染（消极）",
+      "job losses (negative)": "失业（消极）"
+     },
+     "why": {
+      "en": "Roads, power and water supplies are infrastructure. Local people benefit too, so it is positive.",
+      "zh": "道路、电力和供水是基础设施。当地人也受益，所以是积极的。"
+     },
+     "wrong": {
+      "pollution (negative)": {
+       "en": "A road for villagers is not pollution.",
+       "zh": "村民用的路不是污染。"
+      },
+      "job losses (negative)": {
+       "en": "Building a road does not take jobs away.",
+       "zh": "修路不会让人失业。"
+      }
+     }
+    },
+    {
+     "q": "How does an oxbow lake finally form?",
+     "qzh": "牛轭湖最后是怎样形成的？",
+     "options": [
+      "a flood cuts through the neck and deposition seals off the old loop",
+      "a waterfall collapses",
+      "the river freezes in winter"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a flood cuts through the neck and deposition seals off the old loop": "洪水冲断曲流颈，沉积封住旧弯道",
+      "a waterfall collapses": "瀑布崩塌",
+      "the river freezes in winter": "河流冬天结冰"
+     },
+     "why": {
+      "en": "The neck of the meander is cut through in a flood. The river takes the short, straight path and deposition blocks off the old bend.",
+      "zh": "洪水冲断曲流颈。河流走又短又直的新路，沉积把旧弯道堵上。"
+     },
+     "wrong": {
+      "a waterfall collapses": {
+       "en": "Waterfalls are in the upper course and form gorges, not lakes.",
+       "zh": "瀑布在上游，形成峡谷，不是湖。"
+      },
+      "the river freezes in winter": {
+       "en": "Freezing does not make oxbow lakes.",
+       "zh": "结冰不会形成牛轭湖。"
+      }
+     }
+    },
+    {
+     "q": "Which process deepens a plunge pool?",
+     "qzh": "哪个过程让跌水潭变深？",
+     "options": [
+      "abrasion by swirling rocks",
+      "deposition of mud",
+      "the water freezing"
+     ],
+     "answer": 0,
+     "ozh": {
+      "abrasion by swirling rocks": "旋转石头的刮擦",
+      "deposition of mud": "泥沙沉积",
+      "the water freezing": "水结冰"
+     },
+     "why": {
+      "en": "Rocks that fall from the overhang swirl round in the pool and scrape it deeper: abrasion (with hydraulic action).",
+      "zh": "从悬岩掉下的石头在潭里旋转，把它刮得更深：刮擦（加上水力作用）。"
+     },
+     "wrong": {
+      "deposition of mud": {
+       "en": "Deposition fills holes up. It does not deepen them.",
+       "zh": "沉积会把坑填满，不会让它变深。"
+      },
+      "the water freezing": {
+       "en": "Freezing is not the main process at a waterfall.",
+       "zh": "结冰不是瀑布的主要过程。"
       }
      }
     }

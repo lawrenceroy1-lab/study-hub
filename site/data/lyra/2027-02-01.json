@@ -36,8 +36,7 @@
     "D4"
    ],
    "activities": [
-    "hw-20270202-science",
-    "science-1218-task"
+    "hw-20270202-science"
    ]
   },
   {
@@ -62,16 +61,14 @@
    "date": "2027-02-04",
    "kind": "homework",
    "title": {
-    "en": "Geography: People and Rivers + Maths: Multiply Fractions; Reciprocals and Dividing by a Fraction",
-    "zh": "地理：人与河流 + 数学：分数乘法；倒数与除以分数"
+    "en": "Maths: Multiply Fractions; Reciprocals and Dividing by a Fraction",
+    "zh": "数学：分数乘法；倒数与除以分数"
    },
    "book": [
-    "GE5",
     "MF1",
     "MF2"
    ],
    "activities": [
-    "hw-20270204-geography",
     "hw-20270204-maths"
    ]
   },
@@ -87,8 +84,25 @@
     "B6"
    ],
    "activities": [
-    "hw-20270205-science",
-    "science-1219-task"
+    "hw-20270205-science"
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "kind": "homework",
+   "title": {
+    "en": "Science: Nutrients and a Balanced Diet; Food Tests; The Digestive System + Geography: People and Rivers",
+    "zh": "科学：营养素与均衡饮食；食物检测；消化系统 + 地理：人与河流"
+   },
+   "book": [
+    "C1",
+    "C2",
+    "C3",
+    "GE5"
+   ],
+   "activities": [
+    "hw-20270206-science",
+    "hw-20270206-geography"
    ]
   },
   {
@@ -113,997 +127,6 @@
   }
  ],
  "activities": [
-  {
-   "id": "hw-20270201-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MG",
-   "title": {
-    "en": "Maths homework · MG5, MG6",
-    "zh": "数学作业 · MG5, MG6"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MG5, MG6), then answer.",
-    "zh": "先读数学课本页面（MG5, MG6），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on midpoints and problems with graphs (extend); quadratic graphs (extend).",
-    "zh": "我现在能回答关于中点与图像问题（拓展）；二次函数图像（拓展）的问题。"
-   },
-   "questions": [
-    {
-     "q": "For y = x² − 4, find y when x = −2",
-     "qzh": "对于 y = x² − 4，求 x = −2 时的 y",
-     "options": [
-      "−8",
-      "0",
-      "8"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "(−2)² = 4. y = 1 × 4 − 4 = 0.",
-      "zh": "(−2)² = 4。y = 1 × 4 − 4 = 0。"
-     },
-     "wrong": {
-      "−8": {
-       "en": "x² means x × x, not 2x.",
-       "zh": "x² 表示 x × x，不是 2x。"
-      },
-      "8": {
-       "en": "Check the number on the end.",
-       "zh": "检查最后那个数。"
-      }
-     }
-    },
-    {
-     "q": "Find the midpoint of (−3, −2) and (5, −8)",
-     "qzh": "求 (−3, −2) 和 (5, −8) 的中点",
-     "options": [
-      "(4, −3)",
-      "(2, −10)",
-      "(1, −5)",
-      "(−5, 1)"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "x: (−3 + 5) ÷ 2 = 1. y: (−2 + −8) ÷ 2 = −5. Midpoint (1, −5).",
-      "zh": "x：(−3 + 5) ÷ 2 = 1。y：(−2 + −8) ÷ 2 = −5。中点 (1, −5)。"
-     },
-     "wrong": {
-      "(4, −3)": {
-       "en": "Add the coordinates, do not subtract them.",
-       "zh": "坐标要相加，不是相减。"
-      },
-      "(2, −10)": {
-       "en": "You added but forgot to divide by 2.",
-       "zh": "你加了但忘了除以 2。"
-      },
-      "(−5, 1)": {
-       "en": "x comes first, then y.",
-       "zh": "先写 x，再写 y。"
-      }
-     }
-    },
-    {
-     "q": "For y = x², find y when x = −5",
-     "qzh": "对于 y = x²，求 x = −5 时的 y",
-     "options": [
-      "−25",
-      "−10",
-      "25",
-      "27"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "(−5)² = 25. y = 1 × 25 + 0 = 25.",
-      "zh": "(−5)² = 25。y = 1 × 25 + 0 = 25。"
-     },
-     "wrong": {
-      "−25": {
-       "en": "(−5)² is positive: 25.",
-       "zh": "(−5)² 是正的：25。"
-      },
-      "−10": {
-       "en": "x² means x × x, not 2x.",
-       "zh": "x² 表示 x × x，不是 2x。"
-      },
-      "27": {
-       "en": "Check the number on the end.",
-       "zh": "检查最后那个数。"
-      }
-     }
-    },
-    {
-     "q": "Find the midpoint of (2, 3) and (8, 7)",
-     "qzh": "求 (2, 3) 和 (8, 7) 的中点",
-     "options": [
-      "(3, 2)",
-      "(10, 10)",
-      "(5, 5)"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "x: (2 + 8) ÷ 2 = 5. y: (3 + 7) ÷ 2 = 5. Midpoint (5, 5).",
-      "zh": "x：(2 + 8) ÷ 2 = 5。y：(3 + 7) ÷ 2 = 5。中点 (5, 5)。"
-     },
-     "wrong": {
-      "(3, 2)": {
-       "en": "Add the coordinates, do not subtract them.",
-       "zh": "坐标要相加，不是相减。"
-      },
-      "(10, 10)": {
-       "en": "You added but forgot to divide by 2.",
-       "zh": "你加了但忘了除以 2。"
-      }
-     }
-    },
-    {
-     "q": "For y = x² + 2, find y when x = −3",
-     "qzh": "对于 y = x² + 2，求 x = −3 时的 y",
-     "options": [
-      "−7",
-      "−4",
-      "11",
-      "7"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "(−3)² = 9. y = 1 × 9 + 2 = 11.",
-      "zh": "(−3)² = 9。y = 1 × 9 + 2 = 11。"
-     },
-     "wrong": {
-      "−7": {
-       "en": "(−3)² is positive: 9.",
-       "zh": "(−3)² 是正的：9。"
-      },
-      "−4": {
-       "en": "x² means x × x, not 2x.",
-       "zh": "x² 表示 x × x，不是 2x。"
-      },
-      "7": {
-       "en": "Check the number on the end.",
-       "zh": "检查最后那个数。"
-      }
-     }
-    },
-    {
-     "q": "For y = 2x² + 1, find y when x = −1",
-     "qzh": "对于 y = 2x² + 1，求 x = −1 时的 y",
-     "options": [
-      "−1",
-      "3",
-      "−3",
-      "1"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "(−1)² = 1. y = 2 × 1 + 1 = 3.",
-      "zh": "(−1)² = 1。y = 2 × 1 + 1 = 3。"
-     },
-     "wrong": {
-      "−1": {
-       "en": "(−1)² is positive: 1.",
-       "zh": "(−1)² 是正的：1。"
-      },
-      "−3": {
-       "en": "x² means x × x, not 2x.",
-       "zh": "x² 表示 x × x，不是 2x。"
-      },
-      "1": {
-       "en": "Check the number on the end.",
-       "zh": "检查最后那个数。"
-      }
-     }
-    },
-    {
-     "q": "Find the midpoint of (−4, 1) and (2, 5)",
-     "qzh": "求 (−4, 1) 和 (2, 5) 的中点",
-     "options": [
-      "(3, 2)",
-      "(−2, 6)",
-      "(−1, 3)",
-      "(3, −1)"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "x: (−4 + 2) ÷ 2 = −1. y: (1 + 5) ÷ 2 = 3. Midpoint (−1, 3).",
-      "zh": "x：(−4 + 2) ÷ 2 = −1。y：(1 + 5) ÷ 2 = 3。中点 (−1, 3)。"
-     },
-     "wrong": {
-      "(3, 2)": {
-       "en": "Add the coordinates, do not subtract them.",
-       "zh": "坐标要相加，不是相减。"
-      },
-      "(−2, 6)": {
-       "en": "You added but forgot to divide by 2.",
-       "zh": "你加了但忘了除以 2。"
-      },
-      "(3, −1)": {
-       "en": "x comes first, then y.",
-       "zh": "先写 x，再写 y。"
-      }
-     }
-    },
-    {
-     "q": "Find the midpoint of (0, −6) and (4, 2)",
-     "qzh": "求 (0, −6) 和 (4, 2) 的中点",
-     "options": [
-      "(2, −2)",
-      "(2, 4)",
-      "(4, −4)",
-      "(−2, 2)"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "x: (0 + 4) ÷ 2 = 2. y: (−6 + 2) ÷ 2 = −2. Midpoint (2, −2).",
-      "zh": "x：(0 + 4) ÷ 2 = 2。y：(−6 + 2) ÷ 2 = −2。中点 (2, −2)。"
-     },
-     "wrong": {
-      "(2, 4)": {
-       "en": "Add the coordinates, do not subtract them.",
-       "zh": "坐标要相加，不是相减。"
-      },
-      "(4, −4)": {
-       "en": "You added but forgot to divide by 2.",
-       "zh": "你加了但忘了除以 2。"
-      },
-      "(−2, 2)": {
-       "en": "x comes first, then y.",
-       "zh": "先写 x，再写 y。"
-      }
-     }
-    },
-    {
-     "q": "Expand (x + 3)(x + 4)",
-     "qzh": "展开 (x + 3)(x + 4)",
-     "options": [
-      "x² + 7x + 12",
-      "x² + 12",
-      "x² + 12x + 7",
-      "2x + 7"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "x × x = x², x × 4 = 4x, 3 × x = 3x, 3 × 4 = 12. Collect: x² + 7x + 12.",
-      "zh": "x × x = x²，x × 4 = 4x，3 × x = 3x，3 × 4 = 12。合并：x² + 7x + 12。"
-     },
-     "wrong": {
-      "x² + 12": {
-       "en": "You missed the middle terms. Multiply every term by every term (4 multiplications).",
-       "zh": "你漏了中间项。每一项都要乘每一项（共 4 次乘法）。"
-      },
-      "x² + 12x + 7": {
-       "en": "The x term comes from ADDING, the number from MULTIPLYING.",
-       "zh": "x 项来自相加，常数来自相乘。"
-      },
-      "2x + 7": {
-       "en": "x × x = x², not 2x.",
-       "zh": "x × x = x²，不是 2x。"
-      }
-     }
-    },
-    {
-     "q": "How do you show x ≥ 2 on a number line?",
-     "qzh": "怎样在数轴上表示 x ≥ 2？",
-     "options": [
-      "an open (empty) circle at 2 with an arrow to the right",
-      "a filled (solid) circle at 2 with an arrow to the left",
-      "an open (empty) circle at 2 with an arrow to the left",
-      "a filled (solid) circle at 2 with an arrow to the right"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "≤ or ≥: 实心圆. ≥: arrow to the right.",
-      "zh": "≤ 或 ≥：实心圆。≥：箭头向右。"
-     },
-     "wrong": {
-      "an open (empty) circle at 2 with an arrow to the right": {
-       "en": "Filled circle means the number IS included (≤ or ≥).",
-       "zh": "实心圆表示包括这个数（≤ 或 ≥）。"
-      },
-      "a filled (solid) circle at 2 with an arrow to the left": {
-       "en": "x ≥ 2 means numbers bigger, so go right.",
-       "zh": "x ≥ 2 表示比它大的数，所以往右。"
-      },
-      "an open (empty) circle at 2 with an arrow to the left": {
-       "en": "Both the circle and the direction are wrong.",
-       "zh": "圆和方向都错了。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270202-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "B",
-   "title": {
-    "en": "Science homework · B5, D4",
-    "zh": "科学作业 · B5, D4"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (B5, D4), then answer.",
-    "zh": "先读科学课本页面（B5, D4），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on reflection; inside the atom.",
-    "zh": "我现在能回答关于反射；原子内部的问题。"
-   },
-   "questions": [
-    {
-     "q": "A neutron has...",
-     "qzh": "中子……",
-     "options": [
-      "no charge",
-      "a positive charge",
-      "a negative charge"
-     ],
-     "answer": 0,
-     "ozh": {
-      "no charge": "不带电",
-      "a positive charge": "带正电",
-      "a negative charge": "带负电"
-     },
-     "why": {
-      "en": "Neutrons are neutral: no charge.",
-      "zh": "中子是中性的：不带电。"
-     },
-     "wrong": {
-      "a positive charge": {
-       "en": "That is the proton.",
-       "zh": "那是质子。"
-      },
-      "a negative charge": {
-       "en": "That is the electron.",
-       "zh": "那是电子。"
-      }
-     }
-    },
-    {
-     "q": "Angle of incidence = 40°. Angle of reflection = ?",
-     "options": [
-      "40°",
-      "50°"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Law of reflection: the angle of incidence EQUALS the angle of reflection, both measured from the normal. 40° in, 40° out.",
-      "zh": "反射定律：入射角等于反射角，都从法线量。入射 40°，反射 40°。"
-     },
-     "wrong": {
-      "50°": {
-       "en": "50° is 90° − 40°, the angle from the mirror surface. Measure from the normal and the two angles are equal.",
-       "zh": "50° 是 90° − 40°，是从镜面量的角。从法线量，两个角相等。"
-      }
-     },
-     "qzh": "入射角 = 40°。反射角 = ？"
-    },
-    {
-     "q": "The angle of incidence is 30°. The angle of reflection is...",
-     "options": [
-      "60°",
-      "90°",
-      "150°",
-      "30°"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Law of reflection: the angle of incidence EQUALS the angle of reflection, both measured from the normal. 30° in, 30° out.",
-      "zh": "反射定律：入射角等于反射角，都从法线量。入射 30°，反射也是 30°。"
-     },
-     "wrong": {
-      "60°": {
-       "en": "60° is 90° − 30°, the angle from the mirror surface. Angles are measured from the normal, so it stays 30°.",
-       "zh": "60° 是 90° − 30°，是从镜面量的。角要从法线量，所以还是 30°。"
-      },
-      "90°": {
-       "en": "90° is the angle between the normal and the mirror.",
-       "zh": "90° 是法线和镜面之间的角。"
-      },
-      "150°": {
-       "en": "150° is 180° − 30°. The law says the two angles are equal.",
-       "zh": "150° 是 180° − 30°。定律说两个角相等。"
-      }
-     },
-     "qzh": "入射角是 30°。反射角是……",
-     "example": {
-      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
-      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
-     }
-    },
-    {
-     "q": "The ray that bounces OFF the mirror is the...",
-     "options": [
-      "reflected ray",
-      "incident ray",
-      "normal",
-      "refracted ray"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Incident = going in. Reflected = bouncing off.",
-      "zh": "入射 = 射进来；反射 = 弹出去。"
-     },
-     "wrong": {
-      "incident ray": {
-       "en": "The incident ray is the one going IN, towards the mirror.",
-       "zh": "入射光线是射向镜子的那条。"
-      },
-      "normal": {
-       "en": "The normal is the 90° construction line, not a ray of light.",
-       "zh": "法线是画出来的 90° 辅助线，不是光线。"
-      },
-      "refracted ray": {
-       "en": "A refracted ray goes INTO a new material and bends, like into glass or water.",
-       "zh": "折射光线是进入新物质时弯折的光线，比如进入玻璃或水。"
-      }
-     },
-     "qzh": "从镜子上反弹回来的光线叫……",
-     "ozh": {
-      "reflected ray": "反射光线",
-      "incident ray": "入射光线",
-      "normal": "法线",
-      "refracted ray": "折射光线"
-     },
-     "example": {
-      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
-      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
-     }
-    },
-    {
-     "q": "Where are protons and neutrons found?",
-     "qzh": "质子和中子在哪里？",
-     "options": [
-      "in the nucleus",
-      "in the electron shells",
-      "outside the atom"
-     ],
-     "answer": 0,
-     "ozh": {
-      "in the nucleus": "在原子核里",
-      "in the electron shells": "在电子层里",
-      "outside the atom": "在原子外面"
-     },
-     "why": {
-      "en": "Protons and neutrons are packed together in the nucleus at the centre.",
-      "zh": "质子和中子紧密地聚在中心的原子核里。"
-     },
-     "wrong": {
-      "in the electron shells": {
-       "en": "Only electrons are in the shells.",
-       "zh": "只有电子在电子层里。"
-      },
-      "outside the atom": {
-       "en": "They are part of the atom, right in the middle.",
-       "zh": "它们是原子的一部分，就在正中间。"
-      }
-     }
-    },
-    {
-     "q": "Light rays are drawn as...",
-     "options": [
-      "straight lines with arrows",
-      "wavy lines",
-      "circles",
-      "dotted curves"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Light travels in straight lines. The arrow shows the direction.",
-      "zh": "光沿直线传播，箭头表示方向。"
-     },
-     "wrong": {
-      "wavy lines": {
-       "en": "Light is a wave, but a ray shows the PATH it travels, which is straight.",
-       "zh": "光是波，但光线表示的是它走的路线，是直的。"
-      },
-      "circles": {
-       "en": "Circles do not show a direction of travel.",
-       "zh": "圆圈不能表示传播方向。"
-      },
-      "dotted curves": {
-       "en": "Light does not curve in air. Dotted lines are only used for the normal or for virtual rays behind a mirror.",
-       "zh": "光在空气中不会弯。虚线只用来画法线或镜子后面的虚像光线。"
-      }
-     },
-     "qzh": "光线画成……",
-     "ozh": {
-      "straight lines with arrows": "带箭头的直线",
-      "wavy lines": "波浪线",
-      "circles": "圆圈",
-      "dotted curves": "虚线曲线"
-     },
-     "example": {
-      "en": "A light ray is drawn as a straight line with an arrow showing which way the light travels.",
-      "zh": "光线画成带箭头的直线，箭头表示光传播的方向。"
-     },
-     "img": "lyra/b4-lightray.svg"
-    },
-    {
-     "q": "An atom has 8 protons. Which element is it?",
-     "qzh": "一个原子有 8 个质子。它是什么元素？",
-     "options": [
-      "oxygen",
-      "carbon",
-      "it depends on the neutrons"
-     ],
-     "answer": 0,
-     "ozh": {
-      "oxygen": "氧",
-      "carbon": "碳",
-      "it depends on the neutrons": "取决于中子"
-     },
-     "why": {
-      "en": "Atomic number 8 = oxygen. The number of protons decides the element.",
-      "zh": "原子序数 8 = 氧。质子数决定元素。"
-     },
-     "wrong": {
-      "carbon": {
-       "en": "Carbon has 6 protons.",
-       "zh": "碳有 6 个质子。"
-      },
-      "it depends on the neutrons": {
-       "en": "Neutrons change the mass, not which element it is.",
-       "zh": "中子改变质量，不改变是哪种元素。"
-      }
-     }
-    },
-    {
-     "q": "The normal is at ___ to the surface.",
-     "options": [
-      "90°",
-      "45°"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The normal is an imaginary line at a RIGHT angle (90°) to the surface where the ray hits. All angles are measured from it.",
-      "zh": "法线是在光线射到的地方和表面成直角（90°）的假想线。所有角都从它量。"
-     },
-     "wrong": {
-      "45°": {
-       "en": "45° is halfway. The normal is always at a right angle, 90°.",
-       "zh": "45° 只是一半。法线总是成直角，90°。"
-      }
-     },
-     "qzh": "法线和表面成 ___。"
-    },
-    {
-     "q": "Angles in a ray diagram are measured from the...",
-     "options": [
-      "mirror surface",
-      "top of the page",
-      "normal",
-      "light source"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "The normal is a line at 90° to the surface where the ray hits. All angles in ray diagrams are measured from it, so the law of reflection works on any surface.",
-      "zh": "法线是在光线射到的地方和表面成 90° 的线。光路图里所有角都从它量，这样反射定律在任何表面都适用。"
-     },
-     "wrong": {
-      "mirror surface": {
-       "en": "Measuring from the mirror gives the wrong angle (90° minus the real one).",
-       "zh": "从镜面量会得到错误的角（90° 减去真正的角）。"
-      },
-      "top of the page": {
-       "en": "The page has nothing to do with the ray; the normal is drawn where the ray hits.",
-       "zh": "纸的边和光线无关，法线画在光线射到的地方。"
-      },
-      "light source": {
-       "en": "The light source can be anywhere. Angles are measured at the mirror, from the normal.",
-       "zh": "光源可以在任何地方。角是在镜面上从法线量的。"
-      }
-     },
-     "qzh": "光路图里的角是从……量的。",
-     "ozh": {
-      "mirror surface": "镜面",
-      "top of the page": "纸的顶部",
-      "normal": "法线",
-      "light source": "光源"
-     },
-     "example": {
-      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
-      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
-     }
-    },
-    {
-     "q": "Mass number 27, atomic number 13. How many neutrons?",
-     "qzh": "质量数 27，原子序数 13。有几个中子？",
-     "options": [
-      "14",
-      "13",
-      "40"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Neutrons = 27 − 13 = 14.",
-      "zh": "中子数 = 27 − 13 = 14。"
-     },
-     "wrong": {
-      "13": {
-       "en": "13 is the protons.",
-       "zh": "13 是质子数。"
-      },
-      "40": {
-       "en": "You added 27 + 13. Subtract instead.",
-       "zh": "你算的是 27 + 13。应该减。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "science-1218-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Reflection diagrams · Write or draw",
-    "zh": "反射光路图 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Reflection diagrams",
-      "zh": "反射光路图"
-     },
-     "q": "Draw a ray striking a mirror at twenty-five degrees to the normal. Add the reflected ray and label its angle.",
-     "qzh": "画一条与法线成 25° 的入射光线，再画反射光线并标出角度。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "The reflected ray is on the other side of the normal, 25° from it.",
-       "zh": "反射光线在法线另一侧，与法线也成 25°。"
-      }
-     ],
-     "answer": "The reflected ray is on the other side of the normal, 25° from it.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about reflection diagrams.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   },
-   "subject": "science"
-  },
-  {
-   "id": "hw-20270204-geography",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🌍",
-   "subject": "geography",
-   "part": "GE",
-   "title": {
-    "en": "Geography homework · GE5",
-    "zh": "地理作业 · GE5"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Geography Book pages first (GE5), then answer.",
-    "zh": "先读地理课本页面（GE5），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on people and rivers.",
-    "zh": "我现在能回答关于人与河流的问题。"
-   },
-   "questions": [
-    {
-     "q": "Why did many big cities grow up beside rivers?",
-     "qzh": "为什么很多大城市在河边发展起来？",
-     "options": [
-      "rivers give water and transport for trade",
-      "rivers stop all rain",
-      "rivers make the land steep"
-     ],
-     "answer": 0,
-     "ozh": {
-      "rivers give water and transport for trade": "河流提供水和贸易运输",
-      "rivers stop all rain": "河流阻止下雨",
-      "rivers make the land steep": "河流让地势变陡"
-     },
-     "why": {
-      "en": "A river gives a city drinking water and a route for boats carrying goods to trade.",
-      "zh": "河流给城市提供饮用水和运货贸易的航道。"
-     },
-     "wrong": {
-      "rivers stop all rain": {
-       "en": "Rivers do not stop rain.",
-       "zh": "河流不会阻止下雨。"
-      },
-      "rivers make the land steep": {
-       "en": "Lower river valleys are flat, which is also good for building.",
-       "zh": "河流下游的谷地是平的，也适合建房。"
-      }
-     }
-    },
-    {
-     "q": "What does deforestation do to flood risk?",
-     "qzh": "毁林对洪水风险有什么影响？",
-     "options": [
-      "increases it, because fewer trees take in the rain",
-      "reduces it, because the river gets wider",
-      "has no effect"
-     ],
-     "answer": 0,
-     "ozh": {
-      "increases it, because fewer trees take in the rain": "增加，因为树少了吸收的雨水少",
-      "reduces it, because the river gets wider": "减少，因为河变宽了",
-      "has no effect": "没有影响"
-     },
-     "why": {
-      "en": "Trees catch rain on their leaves and take water up through their roots. Fewer trees means more water reaches the river quickly.",
-      "zh": "树叶接住雨水，树根吸收水分。树少了，更多的水很快流进河里。"
-     },
-     "wrong": {
-      "reduces it, because the river gets wider": {
-       "en": "Cutting trees does not widen the river.",
-       "zh": "砍树不会让河变宽。"
-      },
-      "has no effect": {
-       "en": "It has a big effect: more water reaches the river.",
-       "zh": "影响很大：更多的水流进河里。"
-      }
-     }
-    },
-    {
-     "q": "What does HEP stand for?",
-     "qzh": "HEP 代表什么？",
-     "options": [
-      "hydro-electric power",
-      "high energy pollution",
-      "heavy erosion process"
-     ],
-     "answer": 0,
-     "ozh": {
-      "hydro-electric power": "水力发电",
-      "high energy pollution": "高能污染",
-      "heavy erosion process": "强烈侵蚀过程"
-     },
-     "why": {
-      "en": "HEP is hydro-electric power: electricity made by water flowing through turbines in a dam.",
-      "zh": "HEP 是水力发电：水流过大坝里的涡轮机发电。"
-     },
-     "wrong": {
-      "high energy pollution": {
-       "en": "HEP is a clean energy, not pollution.",
-       "zh": "水电是清洁能源，不是污染。"
-      },
-      "heavy erosion process": {
-       "en": "That is not a real term.",
-       "zh": "那不是真正的术语。"
-      }
-     }
-    },
-    {
-     "q": "A town builds higher concrete embankments along its river. This is...",
-     "qzh": "一个镇沿河建了更高的水泥堤岸。这是……",
-     "options": [
-      "hard engineering",
-      "soft engineering",
-      "deposition"
-     ],
-     "answer": 0,
-     "ozh": {
-      "hard engineering": "硬工程",
-      "soft engineering": "软工程",
-      "deposition": "沉积"
-     },
-     "why": {
-      "en": "Embankments are big built structures, so they are hard engineering.",
-      "zh": "堤岸是大型建筑，所以是硬工程。"
-     },
-     "wrong": {
-      "soft engineering": {
-       "en": "Soft engineering works with nature, like planting trees.",
-       "zh": "软工程是顺应自然，比如植树。"
-      },
-      "deposition": {
-       "en": "Deposition is a river process, not a defence.",
-       "zh": "沉积是河流过程，不是防洪措施。"
-      }
-     }
-    },
-    {
-     "q": "Which of these is SOFT engineering?",
-     "qzh": "哪个是软工程？",
-     "options": [
-      "planting trees in the drainage basin",
-      "building a dam",
-      "building a concrete flood wall"
-     ],
-     "answer": 0,
-     "ozh": {
-      "planting trees in the drainage basin": "在流域里植树",
-      "building a dam": "建大坝",
-      "building a concrete flood wall": "建水泥防洪墙"
-     },
-     "why": {
-      "en": "Planting trees works with nature: the trees take in rainwater and slow it down before it reaches the river.",
-      "zh": "植树是顺应自然：树木吸收雨水，让雨水慢一点流进河里。"
-     },
-     "wrong": {
-      "building a dam": {
-       "en": "A dam is a big built structure: hard engineering.",
-       "zh": "大坝是大型建筑：硬工程。"
-      },
-      "building a concrete flood wall": {
-       "en": "A concrete wall is hard engineering.",
-       "zh": "水泥防洪墙是硬工程。"
-      }
-     }
-    },
-    {
-     "q": "Which makes flooding MORE likely?",
-     "qzh": "哪个让洪水更容易发生？",
-     "options": [
-      "impermeable rock and concrete",
-      "lots of trees",
-      "a gentle slope"
-     ],
-     "answer": 0,
-     "ozh": {
-      "impermeable rock and concrete": "不透水的岩石和水泥",
-      "lots of trees": "很多树",
-      "a gentle slope": "平缓的坡"
-     },
-     "why": {
-      "en": "Water cannot soak into impermeable rock or concrete, so it runs straight into the river.",
-      "zh": "水渗不进不透水的岩石或水泥，所以直接流进河里。"
-     },
-     "wrong": {
-      "lots of trees": {
-       "en": "Trees take in water and slow it down, so they REDUCE flooding.",
-       "zh": "树木吸水并减慢水流，所以减少洪水。"
-      },
-      "a gentle slope": {
-       "en": "Water runs off steep slopes faster, not gentle ones.",
-       "zh": "水从陡坡流得更快，不是缓坡。"
-      }
-     }
-    },
-    {
-     "q": "What is irrigation?",
-     "qzh": "什么是灌溉？",
-     "options": [
-      "taking water from a river to water crops",
-      "making electricity from a dam",
-      "carrying goods by boat"
-     ],
-     "answer": 0,
-     "ozh": {
-      "taking water from a river to water crops": "从河里取水浇庄稼",
-      "making electricity from a dam": "用大坝发电",
-      "carrying goods by boat": "用船运货"
-     },
-     "why": {
-      "en": "Irrigation means supplying water to farmland, often using channels from a river.",
-      "zh": "灌溉就是给农田供水，常用从河里引来的水渠。"
-     },
-     "wrong": {
-      "making electricity from a dam": {
-       "en": "That is hydro-electric power (HEP).",
-       "zh": "那是水力发电。"
-      },
-      "carrying goods by boat": {
-       "en": "That is transport and trade.",
-       "zh": "那是运输和贸易。"
-      }
-     }
-    },
-    {
-     "q": "Which is a way people use rivers for LEISURE?",
-     "qzh": "哪个是人们利用河流休闲的方式？",
-     "options": [
-      "kayaking",
-      "irrigation",
-      "drinking water supply"
-     ],
-     "answer": 0,
-     "ozh": {
-      "kayaking": "皮划艇",
-      "irrigation": "灌溉",
-      "drinking water supply": "饮用水供应"
-     },
-     "why": {
-      "en": "Kayaking is a fun activity, so it is leisure and tourism.",
-      "zh": "皮划艇是娱乐活动，属于休闲旅游。"
-     },
-     "wrong": {
-      "irrigation": {
-       "en": "Irrigation is for farming.",
-       "zh": "灌溉是农业用途。"
-      },
-      "drinking water supply": {
-       "en": "Drinking water is water supply, not leisure.",
-       "zh": "饮用水是供水，不是休闲。"
-      }
-     }
-    },
-    {
-     "q": "Why does a river deposit its load?",
-     "qzh": "河流为什么会沉积负载？",
-     "options": [
-      "it slows down and loses energy",
-      "it speeds up after rain",
-      "the water gets colder"
-     ],
-     "answer": 0,
-     "ozh": {
-      "it slows down and loses energy": "它变慢、失去能量",
-      "it speeds up after rain": "下雨后它变快",
-      "the water gets colder": "水变冷了"
-     },
-     "why": {
-      "en": "A slower river has less energy, so it cannot carry as much and drops the heaviest load first.",
-      "zh": "河流变慢就失去能量，带不动那么多，先放下最重的负载。"
-     },
-     "wrong": {
-      "it speeds up after rain": {
-       "en": "Faster water has MORE energy, so it carries more and erodes more.",
-       "zh": "水更快就有更多能量，搬运更多、侵蚀更多。"
-      },
-      "the water gets colder": {
-       "en": "Temperature is not the reason. Speed and energy are.",
-       "zh": "原因不是温度，是速度和能量。"
-      }
-     }
-    },
-    {
-     "q": "Large boulders rolled along the river bed are moved by...",
-     "qzh": "沿河床滚动的大石头靠……移动",
-     "options": [
-      "traction",
-      "suspension",
-      "solution"
-     ],
-     "answer": 0,
-     "ozh": {
-      "traction": "推移",
-      "suspension": "悬移",
-      "solution": "溶移"
-     },
-     "why": {
-      "en": "Traction is the rolling of the biggest, heaviest load along the bed.",
-      "zh": "推移是最大最重的负载沿河床滚动。"
-     },
-     "wrong": {
-      "suspension": {
-       "en": "Suspension is for tiny particles floating in the water.",
-       "zh": "悬移是细小颗粒浮在水里。"
-      },
-      "solution": {
-       "en": "Solution is for dissolved minerals.",
-       "zh": "溶移是溶解的矿物质。"
-      }
-     }
-    }
-   ]
-  },
   {
    "id": "class-20270203-maths",
    "type": "hwquiz",
@@ -1750,694 +773,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "hw-20270204-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MF",
-   "title": {
-    "en": "Maths homework · MF1, MF2",
-    "zh": "数学作业 · MF1, MF2"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MF1, MF2), then answer.",
-    "zh": "先读数学课本页面（MF1, MF2），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on multiply fractions; reciprocals and dividing by a fraction.",
-    "zh": "我现在能回答关于分数乘法；倒数与除以分数的问题。"
-   },
-   "questions": [
-    {
-     "q": "Work out 4 ÷ 2/3",
-     "qzh": "计算 4 ÷ 2/3",
-     "options": [
-      "2 2/3",
-      "2/3",
-      "6",
-      "3 2/3"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6.",
-      "zh": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6。"
-     },
-     "wrong": {
-      "2 2/3": {
-       "en": "You multiplied by the fraction. Dividing means multiply by the RECIPROCAL.",
-       "zh": "你乘了这个分数。除法要乘它的倒数。"
-      },
-      "2/3": {
-       "en": "Flip the fraction and multiply: × b/a.",
-       "zh": "把分数倒过来再乘：× 分母/分子。"
-      },
-      "3 2/3": {
-       "en": "Multiply by the flipped fraction.",
-       "zh": "乘以倒过来的分数。"
-      }
-     }
-    },
-    {
-     "q": "Work out 3/4 × 2/9",
-     "qzh": "计算 3/4 × 2/9",
-     "options": [
-      "5/13",
-      "3 3/8",
-      "1/6",
-      "1 1/2"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Top × top: 3 × 2 = 6. Bottom × bottom: 4 × 9 = 36. 6/36 = 1/6.",
-      "zh": "分子相乘：3 × 2 = 6。分母相乘：4 × 9 = 36。6/36 = 1/6。"
-     },
-     "wrong": {
-      "5/13": {
-       "en": "Do not add tops and bottoms. Multiply top × top and bottom × bottom.",
-       "zh": "不要把分子分母相加。分子乘分子，分母乘分母。"
-      },
-      "3 3/8": {
-       "en": "That is DIVIDING (flip and multiply). Here just multiply straight across.",
-       "zh": "那是除法（倒过来乘）。这里直接横着乘。"
-      },
-      "1 1/2": {
-       "en": "Multiply the bottoms too.",
-       "zh": "分母也要相乘。"
-      }
-     }
-    },
-    {
-     "q": "What is the reciprocal of 5/3?",
-     "qzh": "5/3 的倒数是多少？",
-     "options": [
-      "−5/3",
-      "3/5",
-      "5/3",
-      "1/15"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Reciprocal = 1 ÷ the number = flip it: 5/3 → 3/5. Check: 5/3 × 3/5 = 1.",
-      "zh": "倒数 = 1 ÷ 这个数 = 倒过来：5/3 → 3/5。检查：5/3 × 3/5 = 1。"
-     },
-     "wrong": {
-      "−5/3": {
-       "en": "A reciprocal is not the negative. Flip the fraction.",
-       "zh": "倒数不是相反数。把分数倒过来。"
-      },
-      "5/3": {
-       "en": "That is the same number. Flip it upside down.",
-       "zh": "那还是原来的数。要上下颠倒。"
-      },
-      "1/15": {
-       "en": "Flip the fraction: the top goes to the bottom.",
-       "zh": "把分数倒过来：分子变分母。"
-      }
-     }
-    },
-    {
-     "q": "Work out 3/8 × 4",
-     "qzh": "计算 3/8 × 4",
-     "options": [
-      "3/8",
-      "3/32",
-      "1 1/2",
-      "7/8"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "3/8 × 4 = 12/8 = 1 1/2.",
-      "zh": "3/8 × 4 = 12/8 = 1 1/2。"
-     },
-     "wrong": {
-      "3/8": {
-       "en": "Only the numerator is multiplied by a whole number.",
-       "zh": "整数只乘分子。"
-      },
-      "3/32": {
-       "en": "Multiplying by a whole number makes it BIGGER: multiply the top.",
-       "zh": "乘整数会变大：乘分子。"
-      },
-      "7/8": {
-       "en": "Multiply, do not add.",
-       "zh": "要乘，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Work out 5/8 × 2/3",
-     "qzh": "计算 5/8 × 2/3",
-     "options": [
-      "7/11",
-      "15/16",
-      "1 1/4",
-      "5/12"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Top × top: 5 × 2 = 10. Bottom × bottom: 8 × 3 = 24. 10/24 = 5/12.",
-      "zh": "分子相乘：5 × 2 = 10。分母相乘：8 × 3 = 24。10/24 = 5/12。"
-     },
-     "wrong": {
-      "7/11": {
-       "en": "Do not add tops and bottoms. Multiply top × top and bottom × bottom.",
-       "zh": "不要把分子分母相加。分子乘分子，分母乘分母。"
-      },
-      "15/16": {
-       "en": "That is DIVIDING (flip and multiply). Here just multiply straight across.",
-       "zh": "那是除法（倒过来乘）。这里直接横着乘。"
-      },
-      "1 1/4": {
-       "en": "Multiply the bottoms too.",
-       "zh": "分母也要相乘。"
-      }
-     }
-    },
-    {
-     "q": "Work out 5/6 × 2",
-     "qzh": "计算 5/6 × 2",
-     "options": [
-      "1 2/3",
-      "5/6",
-      "5/12",
-      "1 1/6"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "5/6 × 2 = 10/6 = 1 2/3.",
-      "zh": "5/6 × 2 = 10/6 = 1 2/3。"
-     },
-     "wrong": {
-      "5/6": {
-       "en": "Only the numerator is multiplied by a whole number.",
-       "zh": "整数只乘分子。"
-      },
-      "5/12": {
-       "en": "Multiplying by a whole number makes it BIGGER: multiply the top.",
-       "zh": "乘整数会变大：乘分子。"
-      },
-      "1 1/6": {
-       "en": "Multiply, do not add.",
-       "zh": "要乘，不是加。"
-      }
-     }
-    },
-    {
-     "q": "What is the reciprocal of 3/4?",
-     "qzh": "3/4 的倒数是多少？",
-     "options": [
-      "−3/4",
-      "3/4",
-      "1/12",
-      "4/3"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Reciprocal = 1 ÷ the number = flip it: 3/4 → 4/3. Check: 3/4 × 4/3 = 1.",
-      "zh": "倒数 = 1 ÷ 这个数 = 倒过来：3/4 → 4/3。检查：3/4 × 4/3 = 1。"
-     },
-     "wrong": {
-      "−3/4": {
-       "en": "A reciprocal is not the negative. Flip the fraction.",
-       "zh": "倒数不是相反数。把分数倒过来。"
-      },
-      "3/4": {
-       "en": "That is the same number. Flip it upside down.",
-       "zh": "那还是原来的数。要上下颠倒。"
-      },
-      "1/12": {
-       "en": "Flip the fraction: the top goes to the bottom.",
-       "zh": "把分数倒过来：分子变分母。"
-      }
-     }
-    },
-    {
-     "q": "Work out 5 ÷ 3/4",
-     "qzh": "计算 5 ÷ 3/4",
-     "options": [
-      "3 3/4",
-      "6 2/3",
-      "5/12",
-      "4 3/4"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "5 ÷ 3/4 = 5 × 4/3 = 20/3 = 6 2/3.",
-      "zh": "5 ÷ 3/4 = 5 × 4/3 = 20/3 = 6 2/3。"
-     },
-     "wrong": {
-      "3 3/4": {
-       "en": "You multiplied by the fraction. Dividing means multiply by the RECIPROCAL.",
-       "zh": "你乘了这个分数。除法要乘它的倒数。"
-      },
-      "5/12": {
-       "en": "Flip the fraction and multiply: × b/a.",
-       "zh": "把分数倒过来再乘：× 分母/分子。"
-      },
-      "4 3/4": {
-       "en": "Multiply by the flipped fraction.",
-       "zh": "乘以倒过来的分数。"
-      }
-     }
-    },
-    {
-     "q": "Work out 2/5 × 3",
-     "qzh": "计算 2/5 × 3",
-     "options": [
-      "1 1/5",
-      "2/5",
-      "2/15",
-      "1"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "2/5 × 3 = 6/5 = 1 1/5.",
-      "zh": "2/5 × 3 = 6/5 = 1 1/5。"
-     },
-     "wrong": {
-      "2/5": {
-       "en": "Only the numerator is multiplied by a whole number.",
-       "zh": "整数只乘分子。"
-      },
-      "2/15": {
-       "en": "Multiplying by a whole number makes it BIGGER: multiply the top.",
-       "zh": "乘整数会变大：乘分子。"
-      },
-      "1": {
-       "en": "Multiply, do not add.",
-       "zh": "要乘，不是加。"
-      }
-     }
-    },
-    {
-     "q": "Work out 6 ÷ 1/2",
-     "qzh": "计算 6 ÷ 1/2",
-     "options": [
-      "3",
-      "12",
-      "4"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "6 ÷ 1/2 = 6 × 2/1 = 12/1 = 12.",
-      "zh": "6 ÷ 1/2 = 6 × 2/1 = 12/1 = 12。"
-     },
-     "wrong": {
-      "3": {
-       "en": "Flip the fraction and multiply: × b/a.",
-       "zh": "把分数倒过来再乘：× 分母/分子。"
-      },
-      "4": {
-       "en": "Multiply by the flipped fraction.",
-       "zh": "乘以倒过来的分数。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270205-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "D",
-   "title": {
-    "en": "Science homework · D5, B6",
-    "zh": "科学作业 · D5, B6"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (D5, B6), then answer.",
-    "zh": "先读科学课本页面（D5, B6），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on metals and non-metals; refraction.",
-    "zh": "我现在能回答关于金属与非金属；折射的问题。"
-   },
-   "questions": [
-    {
-     "q": "A saucepan is made of metal because metal is a good...",
-     "qzh": "锅用金属做是因为金属是良好的……",
-     "options": [
-      "thermal conductor",
-      "electrical insulator",
-      "brittle material"
-     ],
-     "answer": 0,
-     "ozh": {
-      "thermal conductor": "热导体",
-      "electrical insulator": "电绝缘体",
-      "brittle material": "脆的材料"
-     },
-     "why": {
-      "en": "Heat must pass from the flame through the pan into the food: a thermal conductor.",
-      "zh": "热要从火通过锅传到食物：热导体。"
-     },
-     "wrong": {
-      "electrical insulator": {
-       "en": "Metals conduct electricity; and cooking needs HEAT to pass, not electricity.",
-       "zh": "金属导电；而且做饭需要的是导热，不是电。"
-      },
-      "brittle material": {
-       "en": "A brittle pan would crack. Metals are malleable and strong.",
-       "zh": "脆的锅会裂。金属可锻且坚固。"
-      }
-     }
-    },
-    {
-     "q": "Sulfur shatters when hit with a hammer. This property is called...",
-     "qzh": "硫被锤子敲时会碎。这个性质叫……",
-     "options": [
-      "brittle",
-      "malleable",
-      "ductile"
-     ],
-     "answer": 0,
-     "ozh": {
-      "brittle": "脆",
-      "malleable": "可锻",
-      "ductile": "可拉丝"
-     },
-     "why": {
-      "en": "Brittle means it breaks or shatters easily. Most solid non-metals are brittle.",
-      "zh": "脆是指容易破碎。大多数固体非金属都很脆。"
-     },
-     "wrong": {
-      "malleable": {
-       "en": "Malleable is the opposite: it changes shape WITHOUT breaking, like metals.",
-       "zh": "可锻正好相反：改变形状而不破碎，像金属。"
-      },
-      "ductile": {
-       "en": "Ductile means it can be pulled into wires.",
-       "zh": "可拉丝是指能拉成丝。"
-      }
-     }
-    },
-    {
-     "q": "A straw in a glass of water looks bent. This is caused by...",
-     "options": [
-      "reflection",
-      "dispersion",
-      "absorption",
-      "refraction"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Light from the straw bends (refracts) as it leaves the water and enters the air, because it speeds up. Your eyes assume light travels straight, so the straw looks broken.",
-      "zh": "从吸管来的光离开水进入空气时会弯折（折射），因为速度变快了。眼睛以为光是直线走的，所以吸管看起来断了。"
-     },
-     "wrong": {
-      "reflection": {
-       "en": "Reflection is light bouncing back. The light here passes OUT of the water and bends.",
-       "zh": "反射是光弹回来。这里的光是穿出水面并弯折。"
-      },
-      "dispersion": {
-       "en": "Dispersion splits white light into colours. The straw does not turn into a rainbow.",
-       "zh": "色散是把白光分成颜色。吸管不会变成彩虹。"
-      },
-      "absorption": {
-       "en": "Absorption takes light in. It does not make things look bent.",
-       "zh": "吸收是把光吸进去，不会让东西看起来弯。"
-      }
-     },
-     "qzh": "吸管放在水杯里看起来弯了。这是由……造成的。",
-     "ozh": {
-      "reflection": "反射",
-      "dispersion": "色散",
-      "absorption": "吸收",
-      "refraction": "折射"
-     },
-     "example": {
-      "en": "A straw in water looks bent because light speeds up as it leaves the water and changes direction. That bending is refraction.",
-      "zh": "吸管在水里看起来是弯的，因为光离开水时速度变快，方向改变。这就是折射。"
-     }
-    },
-    {
-     "q": "Which is monatomic?",
-     "qzh": "哪个是单原子的？",
-     "options": [
-      "argon (Ar)",
-      "oxygen (O₂)",
-      "water (H₂O)"
-     ],
-     "answer": 0,
-     "ozh": {
-      "argon (Ar)": "氩 (Ar)",
-      "oxygen (O₂)": "氧气 (O₂)",
-      "water (H₂O)": "水 (H₂O)"
-     },
-     "why": {
-      "en": "Argon exists as single atoms, not joined to anything: monatomic.",
-      "zh": "氩以单个原子存在，不与任何东西相连：单原子。"
-     },
-     "wrong": {
-      "oxygen (O₂)": {
-       "en": "O₂ is two oxygen atoms joined: a molecule.",
-       "zh": "O₂ 是两个氧原子相连：一个分子。"
-      },
-      "water (H₂O)": {
-       "en": "Water is a compound molecule of 3 atoms.",
-       "zh": "水是由 3 个原子组成的化合物分子。"
-      }
-     }
-    },
-    {
-     "q": "Refraction is when light changes direction because its ___ changes.",
-     "options": [
-      "colour",
-      "amplitude",
-      "speed",
-      "source"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Light travels at different speeds in different materials (fastest in air, slower in glass or water). When it enters a new material at an angle, the change in SPEED makes it change direction: refraction.",
-      "zh": "光在不同物质中速度不同（空气中最快，玻璃和水中较慢）。斜着进入新物质时，速度改变让它改变方向：折射。"
-     },
-     "wrong": {
-      "colour": {
-       "en": "The colour stays the same when light enters a new material.",
-       "zh": "光进入新物质时颜色不变。"
-      },
-      "amplitude": {
-       "en": "Amplitude is about brightness and does not bend light.",
-       "zh": "振幅关系到亮度，不会让光弯折。"
-      },
-      "source": {
-       "en": "The source stays the same. The new MATERIAL changes the speed.",
-       "zh": "光源没变，是新的物质改变了速度。"
-      }
-     },
-     "qzh": "折射是光因为 ___ 改变而改变方向。",
-     "ozh": {
-      "colour": "颜色",
-      "amplitude": "振幅",
-      "speed": "速度",
-      "source": "光源"
-     },
-     "example": {
-      "en": "A straw in water looks bent because light speeds up as it leaves the water and changes direction. That bending is refraction.",
-      "zh": "吸管在水里看起来是弯的，因为光离开水时速度变快，方向改变。这就是折射。"
-     }
-    },
-    {
-     "q": "A straw in water looks bent because of...",
-     "options": [
-      "reflection",
-      "refraction"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Light from the straw changes speed and bends (refracts) as it leaves the water into the air. Your brain assumes light goes straight, so the straw looks bent.",
-      "zh": "吸管的光离开水进入空气时速度改变、发生弯折（折射）。大脑以为光是直线走的，所以吸管看起来弯了。"
-     },
-     "wrong": {
-      "reflection": {
-       "en": "Reflection is light bouncing back off a surface. Here the light passes out of the water and bends.",
-       "zh": "反射是光从表面弹回来。这里的光是穿出水面并弯折。"
-      }
-     },
-     "qzh": "吸管放在水里看起来弯了，是因为……",
-     "ozh": {
-      "reflection": "反射",
-      "refraction": "折射"
-     }
-    },
-    {
-     "q": "Light bends when it goes from air into glass because its ___ changes.",
-     "options": [
-      "speed",
-      "colour",
-      "amplitude",
-      "source"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Light travels at different speeds in different materials (fastest in air, slower in glass or water). When it enters a new material at an angle, the change in SPEED makes it change direction: refraction.",
-      "zh": "光在不同物质中速度不同（空气中最快，玻璃和水中较慢）。斜着进入新物质时，速度改变让它改变方向：折射。"
-     },
-     "wrong": {
-      "colour": {
-       "en": "The colour stays the same when light enters a new material.",
-       "zh": "光进入新物质时颜色不变。"
-      },
-      "amplitude": {
-       "en": "Amplitude is about brightness and does not bend light.",
-       "zh": "振幅关系到亮度，不会让光弯折。"
-      },
-      "source": {
-       "en": "The source stays the same. The new MATERIAL changes the speed.",
-       "zh": "光源没变，是新的物质改变了速度。"
-      }
-     },
-     "qzh": "光从空气进入玻璃时会弯折，因为它的 ___ 变了。",
-     "ozh": {
-      "speed": "速度",
-      "colour": "颜色",
-      "amplitude": "振幅",
-      "source": "光源"
-     },
-     "example": {
-      "en": "A straw in water looks bent because light speeds up as it leaves the water and changes direction. That bending is refraction.",
-      "zh": "吸管在水里看起来是弯的，因为光离开水时速度变快，方向改变。这就是折射。"
-     }
-    },
-    {
-     "q": "Which non-metal conducts electricity?",
-     "qzh": "哪种非金属能导电？",
-     "options": [
-      "graphite (carbon)",
-      "sulfur",
-      "oxygen"
-     ],
-     "answer": 0,
-     "ozh": {
-      "graphite (carbon)": "石墨（碳）",
-      "sulfur": "硫",
-      "oxygen": "氧"
-     },
-     "why": {
-      "en": "Graphite is the special non-metal that conducts. It is used in pencils and electrodes.",
-      "zh": "石墨是能导电的特殊非金属，用于铅笔和电极。"
-     },
-     "wrong": {
-      "sulfur": {
-       "en": "Sulfur is an insulator.",
-       "zh": "硫是绝缘体。"
-      },
-      "oxygen": {
-       "en": "Oxygen gas is an insulator.",
-       "zh": "氧气是绝缘体。"
-      }
-     }
-    },
-    {
-     "q": "Refraction happens because light changes...",
-     "options": [
-      "colour",
-      "speed"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Light travels at different speeds in different materials. When it enters a new material at an angle, the change in SPEED makes it change direction: refraction.",
-      "zh": "光在不同物质中速度不同。斜着进入新物质时，速度变化让它改变方向：折射。"
-     },
-     "wrong": {
-      "colour": {
-       "en": "The colour of light stays the same when it enters a new material. Its speed changes.",
-       "zh": "光进入新物质时颜色不变，变的是速度。"
-      }
-     },
-     "qzh": "折射发生是因为光改变了……",
-     "ozh": {
-      "colour": "颜色",
-      "speed": "速度"
-     }
-    },
-    {
-     "q": "Copper is used for electrical wires because it is...",
-     "qzh": "铜用来做电线是因为它……",
-     "options": [
-      "a good electrical conductor and ductile",
-      "brittle",
-      "a good thermal insulator"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a good electrical conductor and ductile": "导电性好且可拉丝",
-      "brittle": "脆",
-      "a good thermal insulator": "隔热性好"
-     },
-     "why": {
-      "en": "Wires need electricity to flow (conductor) and the metal must be pulled into thin strands (ductile).",
-      "zh": "电线需要电能流过（导体），金属要能拉成细丝（可拉丝）。"
-     },
-     "wrong": {
-      "brittle": {
-       "en": "Brittle things snap. A wire must bend without breaking.",
-       "zh": "脆的东西会断。电线要能弯而不断。"
-      },
-      "a good thermal insulator": {
-       "en": "Metals are good CONDUCTORS of heat, not insulators.",
-       "zh": "金属是热的良导体，不是绝缘体。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "science-1219-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Refraction and colour · Write or draw",
-    "zh": "折射与颜色 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Refraction and colour",
-      "zh": "折射与颜色"
-     },
-     "q": "Explain why a pencil looks bent in water and why a prism spreads white light into colours.",
-     "qzh": "解释为什么水中的铅笔看起来弯了，以及为什么棱镜能把白光分成多种颜色。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "Light changes speed and bends between water and air. A prism spreads white light because its colours bend by different amounts.",
-       "zh": "光在水和空气之间传播时速度改变、方向偏折。各种颜色的光偏折程度不同，所以棱镜能把白光分开。"
-      }
-     ],
-     "answer": "Light changes speed and bends between water and air. A prism spreads white light because its colours bend by different amounts.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about refraction and colour.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   },
-   "subject": "science"
   },
   {
    "id": "class-20270207-maths",
@@ -3390,6 +1725,1905 @@
       "the river gets cleaner because of new pipes": {
        "en": "Moving away does not build new pipes.",
        "zh": "搬走不会修新管道。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270201-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MG",
+   "title": {
+    "en": "Maths homework · MG5, MG6",
+    "zh": "数学作业 · MG5, MG6"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MG5, MG6), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MG5, MG6），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on midpoints and problems with graphs (extend); quadratic graphs (extend).",
+    "zh": "我现在能回答关于中点与图像问题（拓展）；二次函数图像（拓展）的问题。"
+   },
+   "questions": [
+    {
+     "q": "For y = 2x² + 1, find y when x = −1",
+     "qzh": "对于 y = 2x² + 1，求 x = −1 时的 y",
+     "options": [
+      "−1",
+      "3",
+      "−3",
+      "1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(−1)² = 1. y = 2 × 1 + 1 = 3.",
+      "zh": "(−1)² = 1。y = 2 × 1 + 1 = 3。"
+     },
+     "wrong": {
+      "−1": {
+       "en": "(−1)² is positive: 1.",
+       "zh": "(−1)² 是正的：1。"
+      },
+      "−3": {
+       "en": "x² means x × x, not 2x.",
+       "zh": "x² 表示 x × x，不是 2x。"
+      },
+      "1": {
+       "en": "Check the number on the end.",
+       "zh": "检查最后那个数。"
+      }
+     }
+    },
+    {
+     "q": "For y = x², find y when x = −5",
+     "qzh": "对于 y = x²，求 x = −5 时的 y",
+     "options": [
+      "−25",
+      "−10",
+      "25",
+      "27"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "(−5)² = 25. y = 1 × 25 + 0 = 25.",
+      "zh": "(−5)² = 25。y = 1 × 25 + 0 = 25。"
+     },
+     "wrong": {
+      "−25": {
+       "en": "(−5)² is positive: 25.",
+       "zh": "(−5)² 是正的：25。"
+      },
+      "−10": {
+       "en": "x² means x × x, not 2x.",
+       "zh": "x² 表示 x × x，不是 2x。"
+      },
+      "27": {
+       "en": "Check the number on the end.",
+       "zh": "检查最后那个数。"
+      }
+     }
+    },
+    {
+     "q": "Find the midpoint of (0, −6) and (4, 2)",
+     "qzh": "求 (0, −6) 和 (4, 2) 的中点",
+     "options": [
+      "(2, −2)",
+      "(2, 4)",
+      "(4, −4)",
+      "(−2, 2)"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "x: (0 + 4) ÷ 2 = 2. y: (−6 + 2) ÷ 2 = −2. Midpoint (2, −2).",
+      "zh": "x：(0 + 4) ÷ 2 = 2。y：(−6 + 2) ÷ 2 = −2。中点 (2, −2)。"
+     },
+     "wrong": {
+      "(2, 4)": {
+       "en": "Add the coordinates, do not subtract them.",
+       "zh": "坐标要相加，不是相减。"
+      },
+      "(4, −4)": {
+       "en": "You added but forgot to divide by 2.",
+       "zh": "你加了但忘了除以 2。"
+      },
+      "(−2, 2)": {
+       "en": "x comes first, then y.",
+       "zh": "先写 x，再写 y。"
+      }
+     }
+    },
+    {
+     "q": "For y = x² − 4, find y when x = −2",
+     "qzh": "对于 y = x² − 4，求 x = −2 时的 y",
+     "options": [
+      "−8",
+      "0",
+      "8"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(−2)² = 4. y = 1 × 4 − 4 = 0.",
+      "zh": "(−2)² = 4。y = 1 × 4 − 4 = 0。"
+     },
+     "wrong": {
+      "−8": {
+       "en": "x² means x × x, not 2x.",
+       "zh": "x² 表示 x × x，不是 2x。"
+      },
+      "8": {
+       "en": "Check the number on the end.",
+       "zh": "检查最后那个数。"
+      }
+     }
+    },
+    {
+     "q": "For y = x² + 2, find y when x = −3",
+     "qzh": "对于 y = x² + 2，求 x = −3 时的 y",
+     "options": [
+      "−7",
+      "−4",
+      "11",
+      "7"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "(−3)² = 9. y = 1 × 9 + 2 = 11.",
+      "zh": "(−3)² = 9。y = 1 × 9 + 2 = 11。"
+     },
+     "wrong": {
+      "−7": {
+       "en": "(−3)² is positive: 9.",
+       "zh": "(−3)² 是正的：9。"
+      },
+      "−4": {
+       "en": "x² means x × x, not 2x.",
+       "zh": "x² 表示 x × x，不是 2x。"
+      },
+      "7": {
+       "en": "Check the number on the end.",
+       "zh": "检查最后那个数。"
+      }
+     }
+    },
+    {
+     "q": "Find the midpoint of (−3, −2) and (5, −8)",
+     "qzh": "求 (−3, −2) 和 (5, −8) 的中点",
+     "options": [
+      "(4, −3)",
+      "(2, −10)",
+      "(1, −5)",
+      "(−5, 1)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "x: (−3 + 5) ÷ 2 = 1. y: (−2 + −8) ÷ 2 = −5. Midpoint (1, −5).",
+      "zh": "x：(−3 + 5) ÷ 2 = 1。y：(−2 + −8) ÷ 2 = −5。中点 (1, −5)。"
+     },
+     "wrong": {
+      "(4, −3)": {
+       "en": "Add the coordinates, do not subtract them.",
+       "zh": "坐标要相加，不是相减。"
+      },
+      "(2, −10)": {
+       "en": "You added but forgot to divide by 2.",
+       "zh": "你加了但忘了除以 2。"
+      },
+      "(−5, 1)": {
+       "en": "x comes first, then y.",
+       "zh": "先写 x，再写 y。"
+      }
+     }
+    },
+    {
+     "q": "Find the midpoint of (2, 3) and (8, 7)",
+     "qzh": "求 (2, 3) 和 (8, 7) 的中点",
+     "options": [
+      "(3, 2)",
+      "(10, 10)",
+      "(5, 5)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "x: (2 + 8) ÷ 2 = 5. y: (3 + 7) ÷ 2 = 5. Midpoint (5, 5).",
+      "zh": "x：(2 + 8) ÷ 2 = 5。y：(3 + 7) ÷ 2 = 5。中点 (5, 5)。"
+     },
+     "wrong": {
+      "(3, 2)": {
+       "en": "Add the coordinates, do not subtract them.",
+       "zh": "坐标要相加，不是相减。"
+      },
+      "(10, 10)": {
+       "en": "You added but forgot to divide by 2.",
+       "zh": "你加了但忘了除以 2。"
+      }
+     }
+    },
+    {
+     "q": "Find the midpoint of (−4, 1) and (2, 5)",
+     "qzh": "求 (−4, 1) 和 (2, 5) 的中点",
+     "options": [
+      "(3, 2)",
+      "(−2, 6)",
+      "(−1, 3)",
+      "(3, −1)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "x: (−4 + 2) ÷ 2 = −1. y: (1 + 5) ÷ 2 = 3. Midpoint (−1, 3).",
+      "zh": "x：(−4 + 2) ÷ 2 = −1。y：(1 + 5) ÷ 2 = 3。中点 (−1, 3)。"
+     },
+     "wrong": {
+      "(3, 2)": {
+       "en": "Add the coordinates, do not subtract them.",
+       "zh": "坐标要相加，不是相减。"
+      },
+      "(−2, 6)": {
+       "en": "You added but forgot to divide by 2.",
+       "zh": "你加了但忘了除以 2。"
+      },
+      "(3, −1)": {
+       "en": "x comes first, then y.",
+       "zh": "先写 x，再写 y。"
+      }
+     }
+    },
+    {
+     "q": "Solve 3x + 7 > 8",
+     "qzh": "解不等式 3x + 7 > 8",
+     "options": [
+      "x > 5",
+      "x > 1",
+      "x > 1/3",
+      "x = 1/3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Solve like an equation: 3x > 1, so x > 1/3.",
+      "zh": "像方程一样解：3x > 1，所以 x > 1/3。"
+     },
+     "wrong": {
+      "x > 5": {
+       "en": "Subtract 7 from both sides, do not add.",
+       "zh": "两边减 7，不是加。"
+      },
+      "x > 1": {
+       "en": "Then divide both sides by 3.",
+       "zh": "然后两边除以 3。"
+      },
+      "x = 1/3": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     }
+    },
+    {
+     "q": "List the integers x such that −3 ≤ x < 2.",
+     "qzh": "列出满足 −3 ≤ x < 2 的整数 x。",
+     "options": [
+      "−3, −2, −1, 0, 1, 2",
+      "−2, −1, 0, 1",
+      "−3, −2, −1, 1",
+      "−3, −2, −1, 0, 1"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "≤ next to −3: include it. < next to 2: do not include it. So: −3, −2, −1, 0, 1.",
+      "zh": "−3 旁边是 ≤：包括。2 旁边是 <：不包括。所以：−3, −2, −1, 0, 1。"
+     },
+     "wrong": {
+      "−3, −2, −1, 0, 1, 2": {
+       "en": "Check the signs: < does NOT include the end number.",
+       "zh": "注意符号：< 不包括端点。"
+      },
+      "−2, −1, 0, 1": {
+       "en": "≤ DOES include the end number.",
+       "zh": "≤ 包括端点。"
+      },
+      "−3, −2, −1, 1": {
+       "en": "Zero is an integer too, and check both ends.",
+       "zh": "0 也是整数，两端都要检查。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270202-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "B",
+   "title": {
+    "en": "Science homework · B5, D4",
+    "zh": "科学作业 · B5, D4"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (B5, D4), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（B5, D4），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on reflection; inside the atom.",
+    "zh": "我现在能回答关于反射；原子内部的问题。"
+   },
+   "questions": [
+    {
+     "q": "Angle of incidence = 40°. Angle of reflection = ?",
+     "options": [
+      "40°",
+      "50°"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Law of reflection: the angle of incidence EQUALS the angle of reflection, both measured from the normal. 40° in, 40° out.",
+      "zh": "反射定律：入射角等于反射角，都从法线量。入射 40°，反射 40°。"
+     },
+     "wrong": {
+      "50°": {
+       "en": "50° is 90° − 40°, the angle from the mirror surface. Measure from the normal and the two angles are equal.",
+       "zh": "50° 是 90° − 40°，是从镜面量的角。从法线量，两个角相等。"
+      }
+     },
+     "qzh": "入射角 = 40°。反射角 = ？"
+    },
+    {
+     "q": "A neutron has...",
+     "qzh": "中子……",
+     "options": [
+      "no charge",
+      "a positive charge",
+      "a negative charge"
+     ],
+     "answer": 0,
+     "ozh": {
+      "no charge": "不带电",
+      "a positive charge": "带正电",
+      "a negative charge": "带负电"
+     },
+     "why": {
+      "en": "Neutrons are neutral: no charge.",
+      "zh": "中子是中性的：不带电。"
+     },
+     "wrong": {
+      "a positive charge": {
+       "en": "That is the proton.",
+       "zh": "那是质子。"
+      },
+      "a negative charge": {
+       "en": "That is the electron.",
+       "zh": "那是电子。"
+      }
+     }
+    },
+    {
+     "q": "Mass number 27, atomic number 13. How many neutrons?",
+     "qzh": "质量数 27，原子序数 13。有几个中子？",
+     "options": [
+      "14",
+      "13",
+      "40"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Neutrons = 27 − 13 = 14.",
+      "zh": "中子数 = 27 − 13 = 14。"
+     },
+     "wrong": {
+      "13": {
+       "en": "13 is the protons.",
+       "zh": "13 是质子数。"
+      },
+      "40": {
+       "en": "You added 27 + 13. Subtract instead.",
+       "zh": "你算的是 27 + 13。应该减。"
+      }
+     }
+    },
+    {
+     "q": "Which particle has a negative charge?",
+     "qzh": "哪种粒子带负电？",
+     "options": [
+      "electron",
+      "proton",
+      "neutron"
+     ],
+     "answer": 0,
+     "ozh": {
+      "electron": "电子",
+      "proton": "质子",
+      "neutron": "中子"
+     },
+     "why": {
+      "en": "Electrons are negative and move around the nucleus.",
+      "zh": "电子带负电，在原子核外运动。"
+     },
+     "wrong": {
+      "proton": {
+       "en": "Protons are POSITIVE.",
+       "zh": "质子带正电。"
+      },
+      "neutron": {
+       "en": "Neutrons are NEUTRAL: no charge.",
+       "zh": "中子是中性的：不带电。"
+      }
+     }
+    },
+    {
+     "q": "The angle of incidence is 30°. The angle of reflection is...",
+     "options": [
+      "60°",
+      "90°",
+      "150°",
+      "30°"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Law of reflection: the angle of incidence EQUALS the angle of reflection, both measured from the normal. 30° in, 30° out.",
+      "zh": "反射定律：入射角等于反射角，都从法线量。入射 30°，反射也是 30°。"
+     },
+     "wrong": {
+      "60°": {
+       "en": "60° is 90° − 30°, the angle from the mirror surface. Angles are measured from the normal, so it stays 30°.",
+       "zh": "60° 是 90° − 30°，是从镜面量的。角要从法线量，所以还是 30°。"
+      },
+      "90°": {
+       "en": "90° is the angle between the normal and the mirror.",
+       "zh": "90° 是法线和镜面之间的角。"
+      },
+      "150°": {
+       "en": "150° is 180° − 30°. The law says the two angles are equal.",
+       "zh": "150° 是 180° − 30°。定律说两个角相等。"
+      }
+     },
+     "qzh": "入射角是 30°。反射角是……",
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "The normal is at ___ to the surface.",
+     "options": [
+      "90°",
+      "45°"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The normal is an imaginary line at a RIGHT angle (90°) to the surface where the ray hits. All angles are measured from it.",
+      "zh": "法线是在光线射到的地方和表面成直角（90°）的假想线。所有角都从它量。"
+     },
+     "wrong": {
+      "45°": {
+       "en": "45° is halfway. The normal is always at a right angle, 90°.",
+       "zh": "45° 只是一半。法线总是成直角，90°。"
+      }
+     },
+     "qzh": "法线和表面成 ___。"
+    },
+    {
+     "q": "An atom has 11 protons. How many electrons does it have?",
+     "qzh": "一个原子有 11 个质子，它有几个电子？",
+     "options": [
+      "11",
+      "12",
+      "22"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A neutral atom has equal protons and electrons: 11.",
+      "zh": "中性原子的质子数等于电子数：11。"
+     },
+     "wrong": {
+      "12": {
+       "en": "12 is sodium's neutrons, not electrons.",
+       "zh": "12 是钠的中子数，不是电子数。"
+      },
+      "22": {
+       "en": "You doubled it. Electrons EQUAL protons.",
+       "zh": "你翻了一倍。电子数等于质子数。"
+      }
+     }
+    },
+    {
+     "q": "The ray that bounces OFF the mirror is the...",
+     "options": [
+      "reflected ray",
+      "incident ray",
+      "normal",
+      "refracted ray"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Incident = going in. Reflected = bouncing off.",
+      "zh": "入射 = 射进来；反射 = 弹出去。"
+     },
+     "wrong": {
+      "incident ray": {
+       "en": "The incident ray is the one going IN, towards the mirror.",
+       "zh": "入射光线是射向镜子的那条。"
+      },
+      "normal": {
+       "en": "The normal is the 90° construction line, not a ray of light.",
+       "zh": "法线是画出来的 90° 辅助线，不是光线。"
+      },
+      "refracted ray": {
+       "en": "A refracted ray goes INTO a new material and bends, like into glass or water.",
+       "zh": "折射光线是进入新物质时弯折的光线，比如进入玻璃或水。"
+      }
+     },
+     "qzh": "从镜子上反弹回来的光线叫……",
+     "ozh": {
+      "reflected ray": "反射光线",
+      "incident ray": "入射光线",
+      "normal": "法线",
+      "refracted ray": "折射光线"
+     },
+     "example": {
+      "en": "Shine a torch at a mirror at 30° from the normal and it bounces off at 30° on the other side. Angle in = angle out.",
+      "zh": "手电以与法线成 30° 照向镜子，光以 30° 从另一边反射。入射角 = 反射角。"
+     },
+     "img": "lyra/b5-normal.svg"
+    },
+    {
+     "q": "Light rays are drawn as...",
+     "options": [
+      "straight lines with arrows",
+      "wavy lines",
+      "circles",
+      "dotted curves"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Light travels in straight lines. The arrow shows the direction.",
+      "zh": "光沿直线传播，箭头表示方向。"
+     },
+     "wrong": {
+      "wavy lines": {
+       "en": "Light is a wave, but a ray shows the PATH it travels, which is straight.",
+       "zh": "光是波，但光线表示的是它走的路线，是直的。"
+      },
+      "circles": {
+       "en": "Circles do not show a direction of travel.",
+       "zh": "圆圈不能表示传播方向。"
+      },
+      "dotted curves": {
+       "en": "Light does not curve in air. Dotted lines are only used for the normal or for virtual rays behind a mirror.",
+       "zh": "光在空气中不会弯。虚线只用来画法线或镜子后面的虚像光线。"
+      }
+     },
+     "qzh": "光线画成……",
+     "ozh": {
+      "straight lines with arrows": "带箭头的直线",
+      "wavy lines": "波浪线",
+      "circles": "圆圈",
+      "dotted curves": "虚线曲线"
+     },
+     "example": {
+      "en": "A light ray is drawn as a straight line with an arrow showing which way the light travels.",
+      "zh": "光线画成带箭头的直线，箭头表示光传播的方向。"
+     },
+     "img": "lyra/b4-lightray.svg"
+    },
+    {
+     "q": "An atom has 8 protons. Which element is it?",
+     "qzh": "一个原子有 8 个质子。它是什么元素？",
+     "options": [
+      "oxygen",
+      "carbon",
+      "it depends on the neutrons"
+     ],
+     "answer": 0,
+     "ozh": {
+      "oxygen": "氧",
+      "carbon": "碳",
+      "it depends on the neutrons": "取决于中子"
+     },
+     "why": {
+      "en": "Atomic number 8 = oxygen. The number of protons decides the element.",
+      "zh": "原子序数 8 = 氧。质子数决定元素。"
+     },
+     "wrong": {
+      "carbon": {
+       "en": "Carbon has 6 protons.",
+       "zh": "碳有 6 个质子。"
+      },
+      "it depends on the neutrons": {
+       "en": "Neutrons change the mass, not which element it is.",
+       "zh": "中子改变质量，不改变是哪种元素。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270204-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MF",
+   "title": {
+    "en": "Maths homework · MF1, MF2",
+    "zh": "数学作业 · MF1, MF2"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MF1, MF2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MF1, MF2），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on multiply fractions; reciprocals and dividing by a fraction.",
+    "zh": "我现在能回答关于分数乘法；倒数与除以分数的问题。"
+   },
+   "questions": [
+    {
+     "q": "What is the reciprocal of 2/7?",
+     "qzh": "2/7 的倒数是多少？",
+     "options": [
+      "−2/7",
+      "2/7",
+      "7/2",
+      "1/14"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Reciprocal = 1 ÷ the number = flip it: 2/7 → 7/2. Check: 2/7 × 7/2 = 1.",
+      "zh": "倒数 = 1 ÷ 这个数 = 倒过来：2/7 → 7/2。检查：2/7 × 7/2 = 1。"
+     },
+     "wrong": {
+      "−2/7": {
+       "en": "A reciprocal is not the negative. Flip the fraction.",
+       "zh": "倒数不是相反数。把分数倒过来。"
+      },
+      "2/7": {
+       "en": "That is the same number. Flip it upside down.",
+       "zh": "那还是原来的数。要上下颠倒。"
+      },
+      "1/14": {
+       "en": "Flip the fraction: the top goes to the bottom.",
+       "zh": "把分数倒过来：分子变分母。"
+      }
+     }
+    },
+    {
+     "q": "Work out 3/4 × 2/9",
+     "qzh": "计算 3/4 × 2/9",
+     "options": [
+      "5/13",
+      "3 3/8",
+      "1/6",
+      "1 1/2"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Top × top: 3 × 2 = 6. Bottom × bottom: 4 × 9 = 36. 6/36 = 1/6.",
+      "zh": "分子相乘：3 × 2 = 6。分母相乘：4 × 9 = 36。6/36 = 1/6。"
+     },
+     "wrong": {
+      "5/13": {
+       "en": "Do not add tops and bottoms. Multiply top × top and bottom × bottom.",
+       "zh": "不要把分子分母相加。分子乘分子，分母乘分母。"
+      },
+      "3 3/8": {
+       "en": "That is DIVIDING (flip and multiply). Here just multiply straight across.",
+       "zh": "那是除法（倒过来乘）。这里直接横着乘。"
+      },
+      "1 1/2": {
+       "en": "Multiply the bottoms too.",
+       "zh": "分母也要相乘。"
+      }
+     }
+    },
+    {
+     "q": "What is the reciprocal of 3/4?",
+     "qzh": "3/4 的倒数是多少？",
+     "options": [
+      "−3/4",
+      "3/4",
+      "1/12",
+      "4/3"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Reciprocal = 1 ÷ the number = flip it: 3/4 → 4/3. Check: 3/4 × 4/3 = 1.",
+      "zh": "倒数 = 1 ÷ 这个数 = 倒过来：3/4 → 4/3。检查：3/4 × 4/3 = 1。"
+     },
+     "wrong": {
+      "−3/4": {
+       "en": "A reciprocal is not the negative. Flip the fraction.",
+       "zh": "倒数不是相反数。把分数倒过来。"
+      },
+      "3/4": {
+       "en": "That is the same number. Flip it upside down.",
+       "zh": "那还是原来的数。要上下颠倒。"
+      },
+      "1/12": {
+       "en": "Flip the fraction: the top goes to the bottom.",
+       "zh": "把分数倒过来：分子变分母。"
+      }
+     }
+    },
+    {
+     "q": "Work out 4 ÷ 2/3",
+     "qzh": "计算 4 ÷ 2/3",
+     "options": [
+      "2 2/3",
+      "2/3",
+      "6",
+      "3 2/3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6.",
+      "zh": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6。"
+     },
+     "wrong": {
+      "2 2/3": {
+       "en": "You multiplied by the fraction. Dividing means multiply by the RECIPROCAL.",
+       "zh": "你乘了这个分数。除法要乘它的倒数。"
+      },
+      "2/3": {
+       "en": "Flip the fraction and multiply: × b/a.",
+       "zh": "把分数倒过来再乘：× 分母/分子。"
+      },
+      "3 2/3": {
+       "en": "Multiply by the flipped fraction.",
+       "zh": "乘以倒过来的分数。"
+      }
+     }
+    },
+    {
+     "q": "Work out 6 ÷ 1/2",
+     "qzh": "计算 6 ÷ 1/2",
+     "options": [
+      "3",
+      "12",
+      "4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "6 ÷ 1/2 = 6 × 2/1 = 12/1 = 12.",
+      "zh": "6 ÷ 1/2 = 6 × 2/1 = 12/1 = 12。"
+     },
+     "wrong": {
+      "3": {
+       "en": "Flip the fraction and multiply: × b/a.",
+       "zh": "把分数倒过来再乘：× 分母/分子。"
+      },
+      "4": {
+       "en": "Multiply by the flipped fraction.",
+       "zh": "乘以倒过来的分数。"
+      }
+     }
+    },
+    {
+     "q": "Work out 3/8 × 4",
+     "qzh": "计算 3/8 × 4",
+     "options": [
+      "3/8",
+      "3/32",
+      "1 1/2",
+      "7/8"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3/8 × 4 = 12/8 = 1 1/2.",
+      "zh": "3/8 × 4 = 12/8 = 1 1/2。"
+     },
+     "wrong": {
+      "3/8": {
+       "en": "Only the numerator is multiplied by a whole number.",
+       "zh": "整数只乘分子。"
+      },
+      "3/32": {
+       "en": "Multiplying by a whole number makes it BIGGER: multiply the top.",
+       "zh": "乘整数会变大：乘分子。"
+      },
+      "7/8": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      }
+     }
+    },
+    {
+     "q": "Work out 2/5 × 3",
+     "qzh": "计算 2/5 × 3",
+     "options": [
+      "1 1/5",
+      "2/5",
+      "2/15",
+      "1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "2/5 × 3 = 6/5 = 1 1/5.",
+      "zh": "2/5 × 3 = 6/5 = 1 1/5。"
+     },
+     "wrong": {
+      "2/5": {
+       "en": "Only the numerator is multiplied by a whole number.",
+       "zh": "整数只乘分子。"
+      },
+      "2/15": {
+       "en": "Multiplying by a whole number makes it BIGGER: multiply the top.",
+       "zh": "乘整数会变大：乘分子。"
+      },
+      "1": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      }
+     }
+    },
+    {
+     "q": "Work out 1/2 × 5/7",
+     "qzh": "计算 1/2 × 5/7",
+     "options": [
+      "2/3",
+      "7/10",
+      "5/14",
+      "2 1/2"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Top × top: 1 × 5 = 5. Bottom × bottom: 2 × 7 = 14. 5/14 = 5/14.",
+      "zh": "分子相乘：1 × 5 = 5。分母相乘：2 × 7 = 14。5/14 = 5/14。"
+     },
+     "wrong": {
+      "2/3": {
+       "en": "Do not add tops and bottoms. Multiply top × top and bottom × bottom.",
+       "zh": "不要把分子分母相加。分子乘分子，分母乘分母。"
+      },
+      "7/10": {
+       "en": "That is DIVIDING (flip and multiply). Here just multiply straight across.",
+       "zh": "那是除法（倒过来乘）。这里直接横着乘。"
+      },
+      "2 1/2": {
+       "en": "Multiply the bottoms too.",
+       "zh": "分母也要相乘。"
+      }
+     }
+    },
+    {
+     "q": "What is the reciprocal of 5/3?",
+     "qzh": "5/3 的倒数是多少？",
+     "options": [
+      "−5/3",
+      "3/5",
+      "5/3",
+      "1/15"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Reciprocal = 1 ÷ the number = flip it: 5/3 → 3/5. Check: 5/3 × 3/5 = 1.",
+      "zh": "倒数 = 1 ÷ 这个数 = 倒过来：5/3 → 3/5。检查：5/3 × 3/5 = 1。"
+     },
+     "wrong": {
+      "−5/3": {
+       "en": "A reciprocal is not the negative. Flip the fraction.",
+       "zh": "倒数不是相反数。把分数倒过来。"
+      },
+      "5/3": {
+       "en": "That is the same number. Flip it upside down.",
+       "zh": "那还是原来的数。要上下颠倒。"
+      },
+      "1/15": {
+       "en": "Flip the fraction: the top goes to the bottom.",
+       "zh": "把分数倒过来：分子变分母。"
+      }
+     }
+    },
+    {
+     "q": "Work out 2/3 × 4/5",
+     "qzh": "计算 2/3 × 4/5",
+     "options": [
+      "8/15",
+      "3/4",
+      "5/6",
+      "2 2/3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Top × top: 2 × 4 = 8. Bottom × bottom: 3 × 5 = 15. 8/15 = 8/15.",
+      "zh": "分子相乘：2 × 4 = 8。分母相乘：3 × 5 = 15。8/15 = 8/15。"
+     },
+     "wrong": {
+      "3/4": {
+       "en": "Do not add tops and bottoms. Multiply top × top and bottom × bottom.",
+       "zh": "不要把分子分母相加。分子乘分子，分母乘分母。"
+      },
+      "5/6": {
+       "en": "That is DIVIDING (flip and multiply). Here just multiply straight across.",
+       "zh": "那是除法（倒过来乘）。这里直接横着乘。"
+      },
+      "2 2/3": {
+       "en": "Multiply the bottoms too.",
+       "zh": "分母也要相乘。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270205-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "D",
+   "title": {
+    "en": "Science homework · D5, B6",
+    "zh": "科学作业 · D5, B6"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (D5, B6), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（D5, B6），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on metals and non-metals; refraction.",
+    "zh": "我现在能回答关于金属与非金属；折射的问题。"
+   },
+   "questions": [
+    {
+     "q": "A saucepan is made of metal because metal is a good...",
+     "qzh": "锅用金属做是因为金属是良好的……",
+     "options": [
+      "thermal conductor",
+      "electrical insulator",
+      "brittle material"
+     ],
+     "answer": 0,
+     "ozh": {
+      "thermal conductor": "热导体",
+      "electrical insulator": "电绝缘体",
+      "brittle material": "脆的材料"
+     },
+     "why": {
+      "en": "Heat must pass from the flame through the pan into the food: a thermal conductor.",
+      "zh": "热要从火通过锅传到食物：热导体。"
+     },
+     "wrong": {
+      "electrical insulator": {
+       "en": "Metals conduct electricity; and cooking needs HEAT to pass, not electricity.",
+       "zh": "金属导电；而且做饭需要的是导热，不是电。"
+      },
+      "brittle material": {
+       "en": "A brittle pan would crack. Metals are malleable and strong.",
+       "zh": "脆的锅会裂。金属可锻且坚固。"
+      }
+     }
+    },
+    {
+     "q": "Refraction happens because light changes...",
+     "options": [
+      "colour",
+      "speed"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Light travels at different speeds in different materials. When it enters a new material at an angle, the change in SPEED makes it change direction: refraction.",
+      "zh": "光在不同物质中速度不同。斜着进入新物质时，速度变化让它改变方向：折射。"
+     },
+     "wrong": {
+      "colour": {
+       "en": "The colour of light stays the same when it enters a new material. Its speed changes.",
+       "zh": "光进入新物质时颜色不变，变的是速度。"
+      }
+     },
+     "qzh": "折射发生是因为光改变了……",
+     "ozh": {
+      "colour": "颜色",
+      "speed": "速度"
+     }
+    },
+    {
+     "q": "Copper is used for electrical wires because it is...",
+     "qzh": "铜用来做电线是因为它……",
+     "options": [
+      "a good electrical conductor and ductile",
+      "brittle",
+      "a good thermal insulator"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a good electrical conductor and ductile": "导电性好且可拉丝",
+      "brittle": "脆",
+      "a good thermal insulator": "隔热性好"
+     },
+     "why": {
+      "en": "Wires need electricity to flow (conductor) and the metal must be pulled into thin strands (ductile).",
+      "zh": "电线需要电能流过（导体），金属要能拉成细丝（可拉丝）。"
+     },
+     "wrong": {
+      "brittle": {
+       "en": "Brittle things snap. A wire must bend without breaking.",
+       "zh": "脆的东西会断。电线要能弯而不断。"
+      },
+      "a good thermal insulator": {
+       "en": "Metals are good CONDUCTORS of heat, not insulators.",
+       "zh": "金属是热的良导体，不是绝缘体。"
+      }
+     }
+    },
+    {
+     "q": "A straw in water looks bent because of...",
+     "options": [
+      "reflection",
+      "refraction"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Light from the straw changes speed and bends (refracts) as it leaves the water into the air. Your brain assumes light goes straight, so the straw looks bent.",
+      "zh": "吸管的光离开水进入空气时速度改变、发生弯折（折射）。大脑以为光是直线走的，所以吸管看起来弯了。"
+     },
+     "wrong": {
+      "reflection": {
+       "en": "Reflection is light bouncing back off a surface. Here the light passes out of the water and bends.",
+       "zh": "反射是光从表面弹回来。这里的光是穿出水面并弯折。"
+      }
+     },
+     "qzh": "吸管放在水里看起来弯了，是因为……",
+     "ozh": {
+      "reflection": "反射",
+      "refraction": "折射"
+     }
+    },
+    {
+     "q": "Refraction is when light changes direction because its ___ changes.",
+     "options": [
+      "colour",
+      "amplitude",
+      "speed",
+      "source"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Light travels at different speeds in different materials (fastest in air, slower in glass or water). When it enters a new material at an angle, the change in SPEED makes it change direction: refraction.",
+      "zh": "光在不同物质中速度不同（空气中最快，玻璃和水中较慢）。斜着进入新物质时，速度改变让它改变方向：折射。"
+     },
+     "wrong": {
+      "colour": {
+       "en": "The colour stays the same when light enters a new material.",
+       "zh": "光进入新物质时颜色不变。"
+      },
+      "amplitude": {
+       "en": "Amplitude is about brightness and does not bend light.",
+       "zh": "振幅关系到亮度，不会让光弯折。"
+      },
+      "source": {
+       "en": "The source stays the same. The new MATERIAL changes the speed.",
+       "zh": "光源没变，是新的物质改变了速度。"
+      }
+     },
+     "qzh": "折射是光因为 ___ 改变而改变方向。",
+     "ozh": {
+      "colour": "颜色",
+      "amplitude": "振幅",
+      "speed": "速度",
+      "source": "光源"
+     },
+     "example": {
+      "en": "A straw in water looks bent because light speeds up as it leaves the water and changes direction. That bending is refraction.",
+      "zh": "吸管在水里看起来是弯的，因为光离开水时速度变快，方向改变。这就是折射。"
+     },
+     "img": "lyra/b6-straw.svg"
+    },
+    {
+     "q": "A straw in a glass of water looks bent. This is caused by...",
+     "options": [
+      "reflection",
+      "dispersion",
+      "absorption",
+      "refraction"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Light from the straw bends (refracts) as it leaves the water and enters the air, because it speeds up. Your eyes assume light travels straight, so the straw looks broken.",
+      "zh": "从吸管来的光离开水进入空气时会弯折（折射），因为速度变快了。眼睛以为光是直线走的，所以吸管看起来断了。"
+     },
+     "wrong": {
+      "reflection": {
+       "en": "Reflection is light bouncing back. The light here passes OUT of the water and bends.",
+       "zh": "反射是光弹回来。这里的光是穿出水面并弯折。"
+      },
+      "dispersion": {
+       "en": "Dispersion splits white light into colours. The straw does not turn into a rainbow.",
+       "zh": "色散是把白光分成颜色。吸管不会变成彩虹。"
+      },
+      "absorption": {
+       "en": "Absorption takes light in. It does not make things look bent.",
+       "zh": "吸收是把光吸进去，不会让东西看起来弯。"
+      }
+     },
+     "qzh": "吸管放在水杯里看起来弯了。这是由……造成的。",
+     "ozh": {
+      "reflection": "反射",
+      "dispersion": "色散",
+      "absorption": "吸收",
+      "refraction": "折射"
+     },
+     "example": {
+      "en": "A straw in water looks bent because light speeds up as it leaves the water and changes direction. That bending is refraction.",
+      "zh": "吸管在水里看起来是弯的，因为光离开水时速度变快，方向改变。这就是折射。"
+     },
+     "img": "lyra/b6-straw.svg"
+    },
+    {
+     "q": "Sulfur shatters when hit with a hammer. This property is called...",
+     "qzh": "硫被锤子敲时会碎。这个性质叫……",
+     "options": [
+      "brittle",
+      "malleable",
+      "ductile"
+     ],
+     "answer": 0,
+     "ozh": {
+      "brittle": "脆",
+      "malleable": "可锻",
+      "ductile": "可拉丝"
+     },
+     "why": {
+      "en": "Brittle means it breaks or shatters easily. Most solid non-metals are brittle.",
+      "zh": "脆是指容易破碎。大多数固体非金属都很脆。"
+     },
+     "wrong": {
+      "malleable": {
+       "en": "Malleable is the opposite: it changes shape WITHOUT breaking, like metals.",
+       "zh": "可锻正好相反：改变形状而不破碎，像金属。"
+      },
+      "ductile": {
+       "en": "Ductile means it can be pulled into wires.",
+       "zh": "可拉丝是指能拉成丝。"
+      }
+     }
+    },
+    {
+     "q": "Light bends when it goes from air into glass because its ___ changes.",
+     "options": [
+      "speed",
+      "colour",
+      "amplitude",
+      "source"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Light travels at different speeds in different materials (fastest in air, slower in glass or water). When it enters a new material at an angle, the change in SPEED makes it change direction: refraction.",
+      "zh": "光在不同物质中速度不同（空气中最快，玻璃和水中较慢）。斜着进入新物质时，速度改变让它改变方向：折射。"
+     },
+     "wrong": {
+      "colour": {
+       "en": "The colour stays the same when light enters a new material.",
+       "zh": "光进入新物质时颜色不变。"
+      },
+      "amplitude": {
+       "en": "Amplitude is about brightness and does not bend light.",
+       "zh": "振幅关系到亮度，不会让光弯折。"
+      },
+      "source": {
+       "en": "The source stays the same. The new MATERIAL changes the speed.",
+       "zh": "光源没变，是新的物质改变了速度。"
+      }
+     },
+     "qzh": "光从空气进入玻璃时会弯折，因为它的 ___ 变了。",
+     "ozh": {
+      "speed": "速度",
+      "colour": "颜色",
+      "amplitude": "振幅",
+      "source": "光源"
+     },
+     "example": {
+      "en": "A straw in water looks bent because light speeds up as it leaves the water and changes direction. That bending is refraction.",
+      "zh": "吸管在水里看起来是弯的，因为光离开水时速度变快，方向改变。这就是折射。"
+     },
+     "img": "lyra/b6-straw.svg"
+    },
+    {
+     "q": "Which is monatomic?",
+     "qzh": "哪个是单原子的？",
+     "options": [
+      "argon (Ar)",
+      "oxygen (O₂)",
+      "water (H₂O)"
+     ],
+     "answer": 0,
+     "ozh": {
+      "argon (Ar)": "氩 (Ar)",
+      "oxygen (O₂)": "氧气 (O₂)",
+      "water (H₂O)": "水 (H₂O)"
+     },
+     "why": {
+      "en": "Argon exists as single atoms, not joined to anything: monatomic.",
+      "zh": "氩以单个原子存在，不与任何东西相连：单原子。"
+     },
+     "wrong": {
+      "oxygen (O₂)": {
+       "en": "O₂ is two oxygen atoms joined: a molecule.",
+       "zh": "O₂ 是两个氧原子相连：一个分子。"
+      },
+      "water (H₂O)": {
+       "en": "Water is a compound molecule of 3 atoms.",
+       "zh": "水是由 3 个原子组成的化合物分子。"
+      }
+     }
+    },
+    {
+     "q": "Which non-metal conducts electricity?",
+     "qzh": "哪种非金属能导电？",
+     "options": [
+      "graphite (carbon)",
+      "sulfur",
+      "oxygen"
+     ],
+     "answer": 0,
+     "ozh": {
+      "graphite (carbon)": "石墨（碳）",
+      "sulfur": "硫",
+      "oxygen": "氧"
+     },
+     "why": {
+      "en": "Graphite is the special non-metal that conducts. It is used in pencils and electrodes.",
+      "zh": "石墨是能导电的特殊非金属，用于铅笔和电极。"
+     },
+     "wrong": {
+      "sulfur": {
+       "en": "Sulfur is an insulator.",
+       "zh": "硫是绝缘体。"
+      },
+      "oxygen": {
+       "en": "Oxygen gas is an insulator.",
+       "zh": "氧气是绝缘体。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270206-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "C",
+   "title": {
+    "en": "Science homework · C1, C2, C3",
+    "zh": "科学作业 · C1, C2, C3"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (C1, C2, C3), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（C1, C2, C3），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on nutrients and a balanced diet; food tests; the digestive system.",
+    "zh": "我现在能回答关于营养素与均衡饮食；食物检测；消化系统的问题。"
+   },
+   "questions": [
+    {
+     "q": "The removal of undigested food from the body as faeces is called...",
+     "qzh": "把未消化的食物以粪便形式排出体外叫……",
+     "options": [
+      "egestion",
+      "absorption",
+      "digestion"
+     ],
+     "answer": 0,
+     "ozh": {
+      "egestion": "排遗",
+      "absorption": "吸收",
+      "digestion": "消化"
+     },
+     "why": {
+      "en": "Egestion = undigested food leaving the body through the anus.",
+      "zh": "排遗 = 未消化的食物通过肛门离开身体。"
+     },
+     "wrong": {
+      "absorption": {
+       "en": "Absorption is digested food moving from the intestine into the blood.",
+       "zh": "吸收是消化后的食物从肠道进入血液。"
+      },
+      "digestion": {
+       "en": "Digestion is breaking food down, not removing it.",
+       "zh": "消化是分解食物，不是排出食物。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient gives the body energy most quickly?",
+     "qzh": "哪种营养素最快地给身体能量？",
+     "options": [
+      "carbohydrate",
+      "protein",
+      "minerals"
+     ],
+     "answer": 0,
+     "ozh": {
+      "carbohydrate": "碳水化合物",
+      "protein": "蛋白质",
+      "minerals": "矿物质"
+     },
+     "why": {
+      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
+      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Protein is mainly for growth and repair.",
+       "zh": "蛋白质主要用于生长和修复。"
+      },
+      "minerals": {
+       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
+       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
+      }
+     }
+    },
+    {
+     "q": "Which food test needs HEAT?",
+     "qzh": "哪个食物检测需要加热？",
+     "options": [
+      "Benedict's test for sugar",
+      "iodine test for starch",
+      "biuret test for protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Benedict's test for sugar": "本尼迪克特检测糖",
+      "iodine test for starch": "碘液检测淀粉",
+      "biuret test for protein": "双缩脲检测蛋白质"
+     },
+     "why": {
+      "en": "Benedict's solution only changes colour when it is heated in a hot water bath.",
+      "zh": "本尼迪克特溶液只有在热水浴中加热才会变色。"
+     },
+     "wrong": {
+      "iodine test for starch": {
+       "en": "Iodine works straight away, no heating.",
+       "zh": "碘液马上起作用，不用加热。"
+      },
+      "biuret test for protein": {
+       "en": "Biuret works at room temperature: add and shake.",
+       "zh": "双缩脲在室温下就行：加入摇匀。"
+      }
+     }
+    },
+    {
+     "q": "A positive Benedict's test turns the solution...",
+     "qzh": "本尼迪克特检测阳性时，溶液变成……",
+     "options": [
+      "brick-red",
+      "purple",
+      "blue-black"
+     ],
+     "answer": 0,
+     "ozh": {
+      "brick-red": "砖红色",
+      "purple": "紫色",
+      "blue-black": "蓝黑色"
+     },
+     "why": {
+      "en": "Benedict's goes blue → green → yellow → brick-red as there is more sugar.",
+      "zh": "糖越多，本尼迪克特溶液从蓝 → 绿 → 黄 → 砖红。"
+     },
+     "wrong": {
+      "purple": {
+       "en": "Purple is the biuret result for protein.",
+       "zh": "紫色是双缩脲检测蛋白质的结果。"
+      },
+      "blue-black": {
+       "en": "Blue-black is the iodine result for starch.",
+       "zh": "蓝黑色是碘液检测淀粉的结果。"
+      }
+     }
+    },
+    {
+     "q": "Iodine solution turns blue-black. What is in the food?",
+     "qzh": "碘液变成蓝黑色。食物里有什么？",
+     "options": [
+      "starch",
+      "sugar",
+      "protein"
+     ],
+     "answer": 0,
+     "ozh": {
+      "starch": "淀粉",
+      "sugar": "糖",
+      "protein": "蛋白质"
+     },
+     "why": {
+      "en": "Blue-black with iodine is the positive result for starch.",
+      "zh": "碘液变蓝黑色是淀粉的阳性结果。"
+     },
+     "wrong": {
+      "sugar": {
+       "en": "Sugar is tested with Benedict's solution and heat. It turns brick-red, not blue-black.",
+       "zh": "糖要用本尼迪克特溶液加热检测，会变砖红色，不是蓝黑色。"
+      },
+      "protein": {
+       "en": "Protein is tested with biuret solution. It turns purple.",
+       "zh": "蛋白质用双缩脲试剂检测，会变紫色。"
+      }
+     }
+    },
+    {
+     "q": "After the stomach, food goes to the...",
+     "qzh": "食物经过胃之后到……",
+     "options": [
+      "small intestine",
+      "large intestine",
+      "oesophagus"
+     ],
+     "answer": 0,
+     "ozh": {
+      "small intestine": "小肠",
+      "large intestine": "大肠",
+      "oesophagus": "食道"
+     },
+     "why": {
+      "en": "Stomach → small intestine. The small intestine finishes digestion and absorbs the nutrients.",
+      "zh": "胃 → 小肠。小肠完成消化并吸收营养。"
+     },
+     "wrong": {
+      "large intestine": {
+       "en": "The large intestine comes AFTER the small intestine.",
+       "zh": "大肠在小肠之后。"
+      },
+      "oesophagus": {
+       "en": "The oesophagus comes BEFORE the stomach: it carries food down from the mouth.",
+       "zh": "食道在胃之前：它把食物从口腔送下来。"
+      }
+     }
+    },
+    {
+     "q": "Fibre is...",
+     "qzh": "纤维是……",
+     "options": [
+      "the part of plant food that cannot be digested",
+      "a mineral for strong bones",
+      "a type of fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
+      "a mineral for strong bones": "对骨骼有益的矿物质",
+      "a type of fat": "一种脂肪"
+     },
+     "why": {
+      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
+      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
+     },
+     "wrong": {
+      "a mineral for strong bones": {
+       "en": "That is calcium, a mineral.",
+       "zh": "那是钙，一种矿物质。"
+      },
+      "a type of fat": {
+       "en": "Fat stores energy. Fibre gives no energy at all.",
+       "zh": "脂肪储存能量。纤维完全不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "Rice is tested with iodine. What colour do you expect?",
+     "qzh": "用碘液检测米饭，你预计是什么颜色？",
+     "options": [
+      "blue-black",
+      "orange-brown",
+      "brick-red"
+     ],
+     "answer": 0,
+     "ozh": {
+      "blue-black": "蓝黑色",
+      "orange-brown": "橙棕色",
+      "brick-red": "砖红色"
+     },
+     "why": {
+      "en": "Rice is full of starch, so iodine turns blue-black.",
+      "zh": "米饭富含淀粉，所以碘液变蓝黑色。"
+     },
+     "wrong": {
+      "orange-brown": {
+       "en": "Orange-brown is iodine's own colour: it means NO starch. Rice has lots of starch.",
+       "zh": "橙棕色是碘液本来的颜色，表示没有淀粉。米饭有很多淀粉。"
+      },
+      "brick-red": {
+       "en": "Brick-red is Benedict's with sugar, not iodine.",
+       "zh": "砖红色是本尼迪克特遇糖，不是碘液。"
+      }
+     }
+    },
+    {
+     "q": "Where are most nutrients absorbed into the blood?",
+     "qzh": "大部分营养在哪里被吸收进血液？",
+     "options": [
+      "small intestine",
+      "large intestine",
+      "stomach"
+     ],
+     "answer": 0,
+     "ozh": {
+      "small intestine": "小肠",
+      "large intestine": "大肠",
+      "stomach": "胃"
+     },
+     "why": {
+      "en": "The small intestine is long and lined with villi, so digested food passes into the blood there.",
+      "zh": "小肠很长，内壁有绒毛，消化后的食物在那里进入血液。"
+     },
+     "wrong": {
+      "large intestine": {
+       "en": "The large intestine mainly absorbs WATER.",
+       "zh": "大肠主要吸收水分。"
+      },
+      "stomach": {
+       "en": "The stomach churns and starts digesting protein, but absorbs very little.",
+       "zh": "胃搅拌并开始消化蛋白质，但吸收很少。"
+      }
+     }
+    },
+    {
+     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
+     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
+     "options": [
+      "vitamin C",
+      "protein",
+      "fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "vitamin C": "维生素 C",
+      "protein": "蛋白质",
+      "fat": "脂肪"
+     },
+     "why": {
+      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
+      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
+       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
+      },
+      "fat": {
+       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
+       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270206-geography",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🌍",
+   "subject": "geography",
+   "part": "GE",
+   "title": {
+    "en": "Geography homework · GE5",
+    "zh": "地理作业 · GE5"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Geography Book pages first (GE5), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读地理课本页面（GE5），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on people and rivers.",
+    "zh": "我现在能回答关于人与河流的问题。"
+   },
+   "questions": [
+    {
+     "q": "Why did many big cities grow up beside rivers?",
+     "qzh": "为什么很多大城市在河边发展起来？",
+     "options": [
+      "rivers give water and transport for trade",
+      "rivers stop all rain",
+      "rivers make the land steep"
+     ],
+     "answer": 0,
+     "ozh": {
+      "rivers give water and transport for trade": "河流提供水和贸易运输",
+      "rivers stop all rain": "河流阻止下雨",
+      "rivers make the land steep": "河流让地势变陡"
+     },
+     "why": {
+      "en": "A river gives a city drinking water and a route for boats carrying goods to trade.",
+      "zh": "河流给城市提供饮用水和运货贸易的航道。"
+     },
+     "wrong": {
+      "rivers stop all rain": {
+       "en": "Rivers do not stop rain.",
+       "zh": "河流不会阻止下雨。"
+      },
+      "rivers make the land steep": {
+       "en": "Lower river valleys are flat, which is also good for building.",
+       "zh": "河流下游的谷地是平的，也适合建房。"
+      }
+     }
+    },
+    {
+     "q": "Which makes flooding MORE likely?",
+     "qzh": "哪个让洪水更容易发生？",
+     "options": [
+      "impermeable rock and concrete",
+      "lots of trees",
+      "a gentle slope"
+     ],
+     "answer": 0,
+     "ozh": {
+      "impermeable rock and concrete": "不透水的岩石和水泥",
+      "lots of trees": "很多树",
+      "a gentle slope": "平缓的坡"
+     },
+     "why": {
+      "en": "Water cannot soak into impermeable rock or concrete, so it runs straight into the river.",
+      "zh": "水渗不进不透水的岩石或水泥，所以直接流进河里。"
+     },
+     "wrong": {
+      "lots of trees": {
+       "en": "Trees take in water and slow it down, so they REDUCE flooding.",
+       "zh": "树木吸水并减慢水流，所以减少洪水。"
+      },
+      "a gentle slope": {
+       "en": "Water runs off steep slopes faster, not gentle ones.",
+       "zh": "水从陡坡流得更快，不是缓坡。"
+      }
+     }
+    },
+    {
+     "q": "Which is a way people use rivers for LEISURE?",
+     "qzh": "哪个是人们利用河流休闲的方式？",
+     "options": [
+      "kayaking",
+      "irrigation",
+      "drinking water supply"
+     ],
+     "answer": 0,
+     "ozh": {
+      "kayaking": "皮划艇",
+      "irrigation": "灌溉",
+      "drinking water supply": "饮用水供应"
+     },
+     "why": {
+      "en": "Kayaking is a fun activity, so it is leisure and tourism.",
+      "zh": "皮划艇是娱乐活动，属于休闲旅游。"
+     },
+     "wrong": {
+      "irrigation": {
+       "en": "Irrigation is for farming.",
+       "zh": "灌溉是农业用途。"
+      },
+      "drinking water supply": {
+       "en": "Drinking water is water supply, not leisure.",
+       "zh": "饮用水是供水，不是休闲。"
+      }
+     }
+    },
+    {
+     "q": "Which of these is SOFT engineering?",
+     "qzh": "哪个是软工程？",
+     "options": [
+      "planting trees in the drainage basin",
+      "building a dam",
+      "building a concrete flood wall"
+     ],
+     "answer": 0,
+     "ozh": {
+      "planting trees in the drainage basin": "在流域里植树",
+      "building a dam": "建大坝",
+      "building a concrete flood wall": "建水泥防洪墙"
+     },
+     "why": {
+      "en": "Planting trees works with nature: the trees take in rainwater and slow it down before it reaches the river.",
+      "zh": "植树是顺应自然：树木吸收雨水，让雨水慢一点流进河里。"
+     },
+     "wrong": {
+      "building a dam": {
+       "en": "A dam is a big built structure: hard engineering.",
+       "zh": "大坝是大型建筑：硬工程。"
+      },
+      "building a concrete flood wall": {
+       "en": "A concrete wall is hard engineering.",
+       "zh": "水泥防洪墙是硬工程。"
+      }
+     }
+    },
+    {
+     "q": "A town builds higher concrete embankments along its river. This is...",
+     "qzh": "一个镇沿河建了更高的水泥堤岸。这是……",
+     "options": [
+      "hard engineering",
+      "soft engineering",
+      "deposition"
+     ],
+     "answer": 0,
+     "ozh": {
+      "hard engineering": "硬工程",
+      "soft engineering": "软工程",
+      "deposition": "沉积"
+     },
+     "why": {
+      "en": "Embankments are big built structures, so they are hard engineering.",
+      "zh": "堤岸是大型建筑，所以是硬工程。"
+     },
+     "wrong": {
+      "soft engineering": {
+       "en": "Soft engineering works with nature, like planting trees.",
+       "zh": "软工程是顺应自然，比如植树。"
+      },
+      "deposition": {
+       "en": "Deposition is a river process, not a defence.",
+       "zh": "沉积是河流过程，不是防洪措施。"
+      }
+     }
+    },
+    {
+     "q": "What is irrigation?",
+     "qzh": "什么是灌溉？",
+     "options": [
+      "taking water from a river to water crops",
+      "making electricity from a dam",
+      "carrying goods by boat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "taking water from a river to water crops": "从河里取水浇庄稼",
+      "making electricity from a dam": "用大坝发电",
+      "carrying goods by boat": "用船运货"
+     },
+     "why": {
+      "en": "Irrigation means supplying water to farmland, often using channels from a river.",
+      "zh": "灌溉就是给农田供水，常用从河里引来的水渠。"
+     },
+     "wrong": {
+      "making electricity from a dam": {
+       "en": "That is hydro-electric power (HEP).",
+       "zh": "那是水力发电。"
+      },
+      "carrying goods by boat": {
+       "en": "That is transport and trade.",
+       "zh": "那是运输和贸易。"
+      }
+     }
+    },
+    {
+     "q": "What does HEP stand for?",
+     "qzh": "HEP 代表什么？",
+     "options": [
+      "hydro-electric power",
+      "high energy pollution",
+      "heavy erosion process"
+     ],
+     "answer": 0,
+     "ozh": {
+      "hydro-electric power": "水力发电",
+      "high energy pollution": "高能污染",
+      "heavy erosion process": "强烈侵蚀过程"
+     },
+     "why": {
+      "en": "HEP is hydro-electric power: electricity made by water flowing through turbines in a dam.",
+      "zh": "HEP 是水力发电：水流过大坝里的涡轮机发电。"
+     },
+     "wrong": {
+      "high energy pollution": {
+       "en": "HEP is a clean energy, not pollution.",
+       "zh": "水电是清洁能源，不是污染。"
+      },
+      "heavy erosion process": {
+       "en": "That is not a real term.",
+       "zh": "那不是真正的术语。"
+      }
+     }
+    },
+    {
+     "q": "What does deforestation do to flood risk?",
+     "qzh": "毁林对洪水风险有什么影响？",
+     "options": [
+      "increases it, because fewer trees take in the rain",
+      "reduces it, because the river gets wider",
+      "has no effect"
+     ],
+     "answer": 0,
+     "ozh": {
+      "increases it, because fewer trees take in the rain": "增加，因为树少了吸收的雨水少",
+      "reduces it, because the river gets wider": "减少，因为河变宽了",
+      "has no effect": "没有影响"
+     },
+     "why": {
+      "en": "Trees catch rain on their leaves and take water up through their roots. Fewer trees means more water reaches the river quickly.",
+      "zh": "树叶接住雨水，树根吸收水分。树少了，更多的水很快流进河里。"
+     },
+     "wrong": {
+      "reduces it, because the river gets wider": {
+       "en": "Cutting trees does not widen the river.",
+       "zh": "砍树不会让河变宽。"
+      },
+      "has no effect": {
+       "en": "It has a big effect: more water reaches the river.",
+       "zh": "影响很大：更多的水流进河里。"
+      }
+     }
+    },
+    {
+     "q": "A company's own annual report is best for finding...",
+     "qzh": "公司自己的年报最适合查找……",
+     "options": [
+      "where its products are made and how many factories it has",
+      "independent checks on its workers' pay",
+      "what its competitors think"
+     ],
+     "answer": 0,
+     "ozh": {
+      "where its products are made and how many factories it has": "产品在哪里生产，有多少工厂",
+      "independent checks on its workers' pay": "对工人工资的独立核实",
+      "what its competitors think": "竞争对手怎么想"
+     },
+     "why": {
+      "en": "The company knows its own factories and countries, so its report is good for locations and numbers.",
+      "zh": "公司了解自己的工厂和国家，所以年报适合查地点和数字。"
+     },
+     "wrong": {
+      "independent checks on its workers' pay": {
+       "en": "That needs an INDEPENDENT report.",
+       "zh": "那需要独立报告。"
+      },
+      "what its competitors think": {
+       "en": "Its own report shows its own view, not competitors'.",
+       "zh": "它自己的报告只显示自己的观点。"
+      }
+     }
+    },
+    {
+     "q": "Rocks in a river bang into each other and become smaller and rounder. Which process is this?",
+     "qzh": "河里的石头互相碰撞，变得更小更圆。这是哪种过程？",
+     "options": [
+      "attrition",
+      "abrasion",
+      "solution"
+     ],
+     "answer": 0,
+     "ozh": {
+      "attrition": "碰撞磨圆",
+      "abrasion": "刮擦",
+      "solution": "溶蚀"
+     },
+     "why": {
+      "en": "Attrition is when the rocks hit EACH OTHER. That is why stones downstream are small and round.",
+      "zh": "碰撞磨圆就是石头互相撞击。所以下游的石头又小又圆。"
+     },
+     "wrong": {
+      "abrasion": {
+       "en": "Abrasion is rocks scraping the BED and BANKS, not each other.",
+       "zh": "刮擦是石头擦河床和河岸，不是互相撞。"
+      },
+      "solution": {
+       "en": "Solution is dissolving rock in water.",
+       "zh": "溶蚀是岩石溶解在水里。"
       }
      }
     }

@@ -61,16 +61,14 @@
    "date": "2027-01-28",
    "kind": "homework",
    "title": {
-    "en": "Geography: Meanders, Floodplains and Levees + Maths: y = mx and Gradient; y = x + c and y = mx + c",
-    "zh": "地理：曲流、河漫滩和天然堤 + 数学：y = mx 与斜率；y = x + c 与 y = mx + c"
+    "en": "Maths: y = mx and Gradient; y = x + c and y = mx + c",
+    "zh": "数学：y = mx 与斜率；y = x + c 与 y = mx + c"
    },
    "book": [
-    "GE4",
     "MG3",
     "MG4"
    ],
    "activities": [
-    "hw-20270128-geography",
     "hw-20270128-maths"
    ]
   },
@@ -86,8 +84,25 @@
     "B4"
    ],
    "activities": [
-    "hw-20270129-science",
-    "science-1217-task"
+    "hw-20270129-science"
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "kind": "homework",
+   "title": {
+    "en": "Science: Chemical and Physical Changes; States of Matter, Melting and Boiling Points; Planning an Investigation + Geography: Meanders, Floodplains and Levees",
+    "zh": "科学：化学变化和物理变化；物质的状态、熔点和沸点；设计实验 + 地理：曲流、河漫滩和天然堤"
+   },
+   "book": [
+    "A6",
+    "A7",
+    "A8",
+    "GE4"
+   ],
+   "activities": [
+    "hw-20270130-science",
+    "hw-20270130-geography"
    ]
   },
   {
@@ -112,981 +127,6 @@
   }
  ],
  "activities": [
-  {
-   "id": "hw-20270125-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MG",
-   "title": {
-    "en": "Maths homework · MG1, MG2",
-    "zh": "数学作业 · MG1, MG2"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MG1, MG2), then answer.",
-    "zh": "先读数学课本页面（MG1, MG2），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on coordinates and lines parallel to the axes; tables of values and the line y = x.",
-    "zh": "我现在能回答关于坐标与平行于坐标轴的直线；取值表与直线 y = x的问题。"
-   },
-   "questions": [
-    {
-     "q": "The points (−4, 1), (−4, 4) and (−4, −2) lie on a straight line. What is its equation?",
-     "qzh": "点 (−4, 1)、(−4, 4) 和 (−4, −2) 在一条直线上。它的方程是什么？",
-     "options": [
-      "y = −4",
-      "y = x",
-      "x = −4",
-      "x = −3"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Every point has x = −4, so the line is x = −4. It is vertical.",
-      "zh": "每个点的 x 都是 −4，所以直线是 x = −4，是一条竖线。"
-     },
-     "wrong": {
-      "y = −4": {
-       "en": "Look at which coordinate stays the same: it is the x-coordinate.",
-       "zh": "看哪个坐标保持不变：是 x 坐标。"
-      },
-      "y = x": {
-       "en": "On y = x both coordinates are equal, like (1, 1), (4, 4).",
-       "zh": "在 y = x 上两个坐标相等，比如 (1, 1)、(4, 4)。"
-      },
-      "x = −3": {
-       "en": "Every point has x = −4.",
-       "zh": "每个点的 x 都是 −4。"
-      }
-     }
-    },
-    {
-     "q": "Which quadrant is the point (−3, 2) in?",
-     "qzh": "点 (−3, 2) 在哪个象限？",
-     "options": [
-      "first quadrant (top right)",
-      "second quadrant (top left)",
-      "third quadrant (bottom left)",
-      "fourth quadrant (bottom right)"
-     ],
-     "answer": 1,
-     "ozh": {
-      "first quadrant (top right)": "第一象限（右上）",
-      "second quadrant (top left)": "第二象限（左上）",
-      "third quadrant (bottom left)": "第三象限（左下）",
-      "fourth quadrant (bottom right)": "第四象限（右下）"
-     },
-     "why": {
-      "en": "x = −3 is negative: left; y = 2 is positive: up. So it is in the second quadrant (top left).",
-      "zh": "x = −3 是负：向左；y = 2 是正：向上。所以在第二象限（左上）。"
-     },
-     "wrong": {
-      "first quadrant (top right)": {
-       "en": "That quadrant is right and up. (−3, 2) goes left 3 and up 2.",
-       "zh": "那个象限是右上。(−3, 2) 是向左 3、向上 2。"
-      },
-      "third quadrant (bottom left)": {
-       "en": "That quadrant is left and down. (−3, 2) goes left 3 and up 2.",
-       "zh": "那个象限是左下。(−3, 2) 是向左 3、向上 2。"
-      },
-      "fourth quadrant (bottom right)": {
-       "en": "That quadrant is right and down. (−3, 2) goes left 3 and up 2.",
-       "zh": "那个象限是右下。(−3, 2) 是向左 3、向上 2。"
-      }
-     }
-    },
-    {
-     "q": "Complete the table for y = 2x − 5. When x = 0, y = ?",
-     "qzh": "完成 y = 2x − 5 的表格。当 x = 0 时，y = ?",
-     "options": [
-      "5",
-      "−3",
-      "−5"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "y = 2 × (0) − 5 = 0 − 5 = −5.",
-      "zh": "y = 2 × (0) − 5 = 0 − 5 = −5。"
-     },
-     "wrong": {
-      "5": {
-       "en": "Check the sign of the number at the end.",
-       "zh": "检查最后那个数的符号。"
-      },
-      "−3": {
-       "en": "2x means 2 × x.",
-       "zh": "2x 表示 2 × x。"
-      }
-     }
-    },
-    {
-     "q": "The points (1, −2), (4, −2) and (−2, −2) lie on a straight line. What is its equation?",
-     "qzh": "点 (1, −2)、(4, −2) 和 (−2, −2) 在一条直线上。它的方程是什么？",
-     "options": [
-      "y = −2",
-      "x = −2",
-      "y = x",
-      "y = −1"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Every point has y = −2, so the line is y = −2. It is horizontal.",
-      "zh": "每个点的 y 都是 −2，所以直线是 y = −2，是一条横线。"
-     },
-     "wrong": {
-      "x = −2": {
-       "en": "Look at which coordinate stays the same: it is the y-coordinate.",
-       "zh": "看哪个坐标保持不变：是 y 坐标。"
-      },
-      "y = x": {
-       "en": "On y = x both coordinates are equal, like (1, 1), (4, 4).",
-       "zh": "在 y = x 上两个坐标相等，比如 (1, 1)、(4, 4)。"
-      },
-      "y = −1": {
-       "en": "Every point has y = −2.",
-       "zh": "每个点的 y 都是 −2。"
-      }
-     }
-    },
-    {
-     "q": "Which quadrant is the point (−2, −5) in?",
-     "qzh": "点 (−2, −5) 在哪个象限？",
-     "options": [
-      "first quadrant (top right)",
-      "second quadrant (top left)",
-      "third quadrant (bottom left)",
-      "fourth quadrant (bottom right)"
-     ],
-     "answer": 2,
-     "ozh": {
-      "first quadrant (top right)": "第一象限（右上）",
-      "second quadrant (top left)": "第二象限（左上）",
-      "third quadrant (bottom left)": "第三象限（左下）",
-      "fourth quadrant (bottom right)": "第四象限（右下）"
-     },
-     "why": {
-      "en": "x = −2 is negative: left; y = −5 is negative: down. So it is in the third quadrant (bottom left).",
-      "zh": "x = −2 是负：向左；y = −5 是负：向下。所以在第三象限（左下）。"
-     },
-     "wrong": {
-      "first quadrant (top right)": {
-       "en": "That quadrant is right and up. (−2, −5) goes left 2 and down 5.",
-       "zh": "那个象限是右上。(−2, −5) 是向左 2、向下 5。"
-      },
-      "second quadrant (top left)": {
-       "en": "That quadrant is left and up. (−2, −5) goes left 2 and down 5.",
-       "zh": "那个象限是左上。(−2, −5) 是向左 2、向下 5。"
-      },
-      "fourth quadrant (bottom right)": {
-       "en": "That quadrant is right and down. (−2, −5) goes left 2 and down 5.",
-       "zh": "那个象限是右下。(−2, −5) 是向左 2、向下 5。"
-      }
-     }
-    },
-    {
-     "q": "Complete the table for y = 3x − 2. When x = 2, y = ?",
-     "qzh": "完成 y = 3x − 2 的表格。当 x = 2 时，y = ?",
-     "options": [
-      "8",
-      "4",
-      "3",
-      "−8"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "y = 3 × (2) − 2 = 6 − 2 = 4.",
-      "zh": "y = 3 × (2) − 2 = 6 − 2 = 4。"
-     },
-     "wrong": {
-      "8": {
-       "en": "Check the sign of the number at the end.",
-       "zh": "检查最后那个数的符号。"
-      },
-      "3": {
-       "en": "3x means 3 × x.",
-       "zh": "3x 表示 3 × x。"
-      },
-      "−8": {
-       "en": "Keep the sign of x when you multiply.",
-       "zh": "乘的时候保留 x 的符号。"
-      }
-     }
-    },
-    {
-     "q": "Which quadrant is the point (3, 3) in?",
-     "qzh": "点 (3, 3) 在哪个象限？",
-     "options": [
-      "first quadrant (top right)",
-      "second quadrant (top left)",
-      "third quadrant (bottom left)",
-      "fourth quadrant (bottom right)"
-     ],
-     "answer": 0,
-     "ozh": {
-      "first quadrant (top right)": "第一象限（右上）",
-      "second quadrant (top left)": "第二象限（左上）",
-      "third quadrant (bottom left)": "第三象限（左下）",
-      "fourth quadrant (bottom right)": "第四象限（右下）"
-     },
-     "why": {
-      "en": "x = 3 is positive: right; y = 3 is positive: up. So it is in the first quadrant (top right).",
-      "zh": "x = 3 是正：向右；y = 3 是正：向上。所以在第一象限（右上）。"
-     },
-     "wrong": {
-      "second quadrant (top left)": {
-       "en": "That quadrant is left and up. (3, 3) goes right 3 and up 3.",
-       "zh": "那个象限是左上。(3, 3) 是向右 3、向上 3。"
-      },
-      "third quadrant (bottom left)": {
-       "en": "That quadrant is left and down. (3, 3) goes right 3 and up 3.",
-       "zh": "那个象限是左下。(3, 3) 是向右 3、向上 3。"
-      },
-      "fourth quadrant (bottom right)": {
-       "en": "That quadrant is right and down. (3, 3) goes right 3 and up 3.",
-       "zh": "那个象限是右下。(3, 3) 是向右 3、向上 3。"
-      }
-     }
-    },
-    {
-     "q": "Which quadrant is the point (4, −1) in?",
-     "qzh": "点 (4, −1) 在哪个象限？",
-     "options": [
-      "first quadrant (top right)",
-      "second quadrant (top left)",
-      "third quadrant (bottom left)",
-      "fourth quadrant (bottom right)"
-     ],
-     "answer": 3,
-     "ozh": {
-      "first quadrant (top right)": "第一象限（右上）",
-      "second quadrant (top left)": "第二象限（左上）",
-      "third quadrant (bottom left)": "第三象限（左下）",
-      "fourth quadrant (bottom right)": "第四象限（右下）"
-     },
-     "why": {
-      "en": "x = 4 is positive: right; y = −1 is negative: down. So it is in the fourth quadrant (bottom right).",
-      "zh": "x = 4 是正：向右；y = −1 是负：向下。所以在第四象限（右下）。"
-     },
-     "wrong": {
-      "first quadrant (top right)": {
-       "en": "That quadrant is right and up. (4, −1) goes right 4 and down 1.",
-       "zh": "那个象限是右上。(4, −1) 是向右 4、向下 1。"
-      },
-      "second quadrant (top left)": {
-       "en": "That quadrant is left and up. (4, −1) goes right 4 and down 1.",
-       "zh": "那个象限是左上。(4, −1) 是向右 4、向下 1。"
-      },
-      "third quadrant (bottom left)": {
-       "en": "That quadrant is left and down. (4, −1) goes right 4 and down 1.",
-       "zh": "那个象限是左下。(4, −1) 是向右 4、向下 1。"
-      }
-     }
-    },
-    {
-     "q": "Complete the table for y = 2x + 1. When x = −3, y = ?",
-     "qzh": "完成 y = 2x + 1 的表格。当 x = −3 时，y = ?",
-     "options": [
-      "−7",
-      "0",
-      "−5",
-      "7"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "y = 2 × (−3) + 1 = −6 + 1 = −5.",
-      "zh": "y = 2 × (−3) + 1 = −6 + 1 = −5。"
-     },
-     "wrong": {
-      "−7": {
-       "en": "Add the number at the end, do not subtract it.",
-       "zh": "最后的数要加，不是减。"
-      },
-      "0": {
-       "en": "2x means 2 × x.",
-       "zh": "2x 表示 2 × x。"
-      },
-      "7": {
-       "en": "Keep the sign of x when you multiply.",
-       "zh": "乘的时候保留 x 的符号。"
-      }
-     }
-    },
-    {
-     "q": "The points (3, 1), (3, 4) and (3, −2) lie on a straight line. What is its equation?",
-     "qzh": "点 (3, 1)、(3, 4) 和 (3, −2) 在一条直线上。它的方程是什么？",
-     "options": [
-      "y = 3",
-      "y = x",
-      "x = 3",
-      "x = 4"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Every point has x = 3, so the line is x = 3. It is vertical.",
-      "zh": "每个点的 x 都是 3，所以直线是 x = 3，是一条竖线。"
-     },
-     "wrong": {
-      "y = 3": {
-       "en": "Look at which coordinate stays the same: it is the x-coordinate.",
-       "zh": "看哪个坐标保持不变：是 x 坐标。"
-      },
-      "y = x": {
-       "en": "On y = x both coordinates are equal, like (1, 1), (4, 4).",
-       "zh": "在 y = x 上两个坐标相等，比如 (1, 1)、(4, 4)。"
-      },
-      "x = 4": {
-       "en": "Every point has x = 3.",
-       "zh": "每个点的 x 都是 3。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270126-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "B",
-   "title": {
-    "en": "Science homework · B3, D2",
-    "zh": "科学作业 · B3, D2"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (B3, D2), then answer.",
-    "zh": "先读科学课本页面（B3, D2），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on the ear and hearing; reactants, products and equations.",
-    "zh": "我现在能回答关于耳朵和听觉；反应物、产物和方程式的问题。"
-   },
-   "questions": [
-    {
-     "q": "How many oxygen atoms are in 3CO₂?",
-     "qzh": "3CO₂ 中有几个氧原子？",
-     "options": [
-      "6",
-      "3",
-      "5"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "3 molecules × 2 oxygen atoms each = 6 oxygen atoms.",
-      "zh": "3 个分子 × 每个 2 个氧原子 = 6 个氧原子。"
-     },
-     "wrong": {
-      "3": {
-       "en": "3 is the number of molecules. Each one has 2 oxygen atoms.",
-       "zh": "3 是分子个数，每个分子有 2 个氧原子。"
-      },
-      "5": {
-       "en": "You added 3 + 2. Multiply instead: 3 × 2 = 6.",
-       "zh": "你算的是 3 + 2。应该相乘：3 × 2 = 6。"
-      }
-     }
-    },
-    {
-     "q": "Which part of the ear turns vibrations into electrical signals?",
-     "options": [
-      "pinna",
-      "eardrum",
-      "cochlea",
-      "auditory canal"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Cochlea: the spiral in the inner ear.",
-      "zh": "耳蜗：内耳里的螺旋。"
-     },
-     "wrong": {
-      "pinna": {
-       "en": "The pinna is the outer ear flap. It only collects sound.",
-       "zh": "耳廓是外耳，只负责收集声音。"
-      },
-      "eardrum": {
-       "en": "The eardrum VIBRATES when sound hits it, but it does not make electrical signals.",
-       "zh": "鼓膜被声音打到会振动，但不会产生电信号。"
-      },
-      "auditory canal": {
-       "en": "The auditory canal is the tube that carries sound to the eardrum.",
-       "zh": "耳道是把声音传到鼓膜的管子。"
-      }
-     },
-     "qzh": "耳朵的哪个部分把振动变成电信号？",
-     "ozh": {
-      "pinna": "耳廓",
-      "eardrum": "鼓膜",
-      "cochlea": "耳蜗",
-      "auditory canal": "耳道"
-     },
-     "example": {
-      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
-      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
-     }
-    },
-    {
-     "q": "Zinc + sulfur → zinc sulfide. The reactants are...",
-     "qzh": "锌 + 硫 → 硫化锌。反应物是……",
-     "options": [
-      "zinc and sulfur",
-      "zinc sulfide",
-      "zinc and zinc sulfide"
-     ],
-     "answer": 0,
-     "ozh": {
-      "zinc and sulfur": "锌和硫",
-      "zinc sulfide": "硫化锌",
-      "zinc and zinc sulfide": "锌和硫化锌"
-     },
-     "why": {
-      "en": "Reactants are on the left: zinc and sulfur.",
-      "zh": "反应物在左边：锌和硫。"
-     },
-     "wrong": {
-      "zinc sulfide": {
-       "en": "Zinc sulfide is made, so it is the product.",
-       "zh": "硫化锌是生成的，所以是产物。"
-      },
-      "zinc and zinc sulfide": {
-       "en": "Zinc sulfide is on the right: it is a product.",
-       "zh": "硫化锌在右边：它是产物。"
-      }
-     }
-    },
-    {
-     "q": "Which is the correct order as sound travels into the ear?",
-     "options": [
-      "pinna, auditory canal, eardrum, ossicles, cochlea, auditory nerve",
-      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve",
-      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve",
-      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Collect, carry, vibrate, amplify, convert, send to the brain.",
-      "zh": "收集、传送、振动、放大、转换、送到大脑。"
-     },
-     "wrong": {
-      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve": {
-       "en": "Sound enters at the PINNA first, then travels down the canal to the eardrum.",
-       "zh": "声音先进入耳廓，再沿耳道到鼓膜。"
-      },
-      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve": {
-       "en": "The canal comes BEFORE the eardrum (it leads to it), and the ossicles come before the cochlea.",
-       "zh": "耳道在鼓膜前面（通向鼓膜），听小骨在耳蜗前面。"
-      },
-      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna": {
-       "en": "This is the right list but backwards, from the brain outwards.",
-       "zh": "顺序对，但反过来了，是从大脑往外。"
-      }
-     },
-     "qzh": "声音进入耳朵的正确顺序是哪个？",
-     "ozh": {
-      "pinna, auditory canal, eardrum, ossicles, cochlea, auditory nerve": "耳廓、耳道、鼓膜、听小骨、耳蜗、听神经",
-      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve": "鼓膜、耳廓、耳蜗、听小骨、耳道、听神经",
-      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve": "耳廓、鼓膜、耳道、耳蜗、听小骨、听神经",
-      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna": "听神经、耳蜗、听小骨、鼓膜、耳道、耳廓"
-     },
-     "example": {
-      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
-      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
-     }
-    },
-    {
-     "q": "In: methane + oxygen → carbon dioxide + water, what are the products?",
-     "qzh": "在 甲烷 + 氧气 → 二氧化碳 + 水 中，产物是什么？",
-     "options": [
-      "carbon dioxide and water",
-      "methane and oxygen",
-      "methane and water"
-     ],
-     "answer": 0,
-     "ozh": {
-      "carbon dioxide and water": "二氧化碳和水",
-      "methane and oxygen": "甲烷和氧气",
-      "methane and water": "甲烷和水"
-     },
-     "why": {
-      "en": "Products are on the right of the arrow: carbon dioxide and water.",
-      "zh": "产物在箭头右边：二氧化碳和水。"
-     },
-     "wrong": {
-      "methane and oxygen": {
-       "en": "Those are on the LEFT: they are the reactants.",
-       "zh": "那些在左边：它们是反应物。"
-      },
-      "methane and water": {
-       "en": "This mixes one reactant with one product.",
-       "zh": "这里把一个反应物和一个产物混在一起了。"
-      }
-     }
-    },
-    {
-     "q": "Which order is correct for sound going into the ear?",
-     "options": [
-      "pinna → auditory canal → eardrum → ossicles → cochlea",
-      "eardrum → pinna → cochlea → ossicles → auditory canal",
-      "cochlea → ossicles → eardrum → auditory canal → pinna",
-      "pinna → eardrum → auditory canal → cochlea → ossicles"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Outside to inside: pinna, auditory canal, eardrum, ossicles, cochlea, then the auditory nerve to the brain.",
-      "zh": "从外到内：耳廓、外耳道、鼓膜、听小骨、耳蜗，再由听神经传到大脑。"
-     },
-     "wrong": {
-      "eardrum → pinna → cochlea → ossicles → auditory canal": {
-       "en": "Sound enters at the pinna (the outside part), not the eardrum.",
-       "zh": "声音从耳廓（外面的部分）进来，不是鼓膜。"
-      },
-      "cochlea → ossicles → eardrum → auditory canal → pinna": {
-       "en": "This is the right list but backwards, from inside to outside.",
-       "zh": "顺序对，但是反过来了，是从里到外。"
-      },
-      "pinna → eardrum → auditory canal → cochlea → ossicles": {
-       "en": "The auditory canal comes BEFORE the eardrum (it leads to it), and the ossicles come before the cochlea.",
-       "zh": "耳道在鼓膜前面（通向鼓膜），听小骨在耳蜗前面。"
-      }
-     },
-     "qzh": "声音进入耳朵的正确顺序是哪个？",
-     "ozh": {
-      "pinna → auditory canal → eardrum → ossicles → cochlea": "耳廓 → 耳道 → 鼓膜 → 听小骨 → 耳蜗",
-      "eardrum → pinna → cochlea → ossicles → auditory canal": "鼓膜 → 耳廓 → 耳蜗 → 听小骨 → 耳道",
-      "cochlea → ossicles → eardrum → auditory canal → pinna": "耳蜗 → 听小骨 → 鼓膜 → 耳道 → 耳廓",
-      "pinna → eardrum → auditory canal → cochlea → ossicles": "耳廓 → 鼓膜 → 耳道 → 耳蜗 → 听小骨"
-     },
-     "example": {
-      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
-      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
-     }
-    },
-    {
-     "q": "Reactants are found on which side of an equation?",
-     "qzh": "反应物在方程式的哪一边？",
-     "options": [
-      "left",
-      "right",
-      "both sides"
-     ],
-     "answer": 0,
-     "ozh": {
-      "left": "左边",
-      "right": "右边",
-      "both sides": "两边"
-     },
-     "why": {
-      "en": "Reactants are what you start with, written on the left of the arrow.",
-      "zh": "反应物是开始时的物质，写在箭头左边。"
-     },
-     "wrong": {
-      "right": {
-       "en": "The right side shows the products.",
-       "zh": "右边是产物。"
-      },
-      "both sides": {
-       "en": "Reactants only appear before the arrow.",
-       "zh": "反应物只出现在箭头前面。"
-      }
-     }
-    },
-    {
-     "q": "Which comes FIRST when sound enters the ear?",
-     "options": [
-      "pinna",
-      "cochlea"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Sound is collected FIRST by the pinna, the outer ear flap you can see. Then: canal → eardrum → ossicles → cochlea → nerve.",
-      "zh": "声音最先被耳廓收集，就是你看得见的外耳。然后：耳道 → 鼓膜 → 听小骨 → 耳蜗 → 神经。"
-     },
-     "wrong": {
-      "cochlea": {
-       "en": "The cochlea is deep in the inner ear, near the END of the path.",
-       "zh": "耳蜗在内耳深处，在路线的末端附近。"
-      }
-     },
-     "qzh": "声音进入耳朵时，最先经过哪里？",
-     "ozh": {
-      "pinna": "耳廓",
-      "cochlea": "耳蜗"
-     }
-    },
-    {
-     "q": "How many hydrogen atoms are in 2H₂O?",
-     "qzh": "2H₂O 中有几个氢原子？",
-     "options": [
-      "4",
-      "2",
-      "3"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "2 molecules × 2 hydrogen atoms = 4.",
-      "zh": "2 个分子 × 2 个氢原子 = 4。"
-     },
-     "wrong": {
-      "2": {
-       "en": "That is only one molecule's hydrogen. There are 2 molecules.",
-       "zh": "那只是一个分子的氢，一共有 2 个分子。"
-      },
-      "3": {
-       "en": "3 is the total atoms in ONE water molecule.",
-       "zh": "3 是一个水分子的总原子数。"
-      }
-     }
-    },
-    {
-     "q": "The ossicles are...",
-     "options": [
-      "a spiral tube",
-      "three tiny bones"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Three tiny bones that pass on and amplify the vibrations.",
-      "zh": "三块小骨头，传递并放大振动。"
-     },
-     "wrong": {
-      "a spiral tube": {
-       "en": "The spiral tube is the COCHLEA, which turns vibrations into signals.",
-       "zh": "螺旋形的管子是耳蜗，把振动变成信号。"
-      }
-     },
-     "qzh": "听小骨是……",
-     "ozh": {
-      "a spiral tube": "一根螺旋形的管子",
-      "three tiny bones": "三块很小的骨头"
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270128-geography",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🌍",
-   "subject": "geography",
-   "part": "GE",
-   "title": {
-    "en": "Geography homework · GE4",
-    "zh": "地理作业 · GE4"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Geography Book pages first (GE4), then answer.",
-    "zh": "先读地理课本页面（GE4），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on meanders, floodplains and levees.",
-    "zh": "我现在能回答关于曲流、河漫滩和天然堤的问题。"
-   },
-   "questions": [
-    {
-     "q": "What is an estuary?",
-     "qzh": "什么是河口湾？",
-     "options": [
-      "the mouth of a river where fresh water mixes with tidal sea water",
-      "a lake left by a meander",
-      "the edge of a drainage basin"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the mouth of a river where fresh water mixes with tidal sea water": "淡水与潮汐海水混合的河口",
-      "a lake left by a meander": "曲流留下的湖",
-      "the edge of a drainage basin": "流域的边缘"
-     },
-     "why": {
-      "en": "At an estuary the river meets the sea, and the tide goes in and out, mixing fresh and salt water.",
-      "zh": "在河口湾，河流与大海相接，潮水涨落，淡水和咸水混合。"
-     },
-     "wrong": {
-      "a lake left by a meander": {
-       "en": "That is an oxbow lake.",
-       "zh": "那是牛轭湖。"
-      },
-      "the edge of a drainage basin": {
-       "en": "That is the watershed.",
-       "zh": "那是分水岭。"
-      }
-     }
-    },
-    {
-     "q": "Why is the heaviest material dropped right next to the river in a flood?",
-     "qzh": "为什么洪水时最重的物质放在紧挨河边的地方？",
-     "options": [
-      "the water slows down as soon as it leaves the channel",
-      "the water speeds up on the floodplain",
-      "heavy material floats"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the water slows down as soon as it leaves the channel": "水一离开河道就变慢",
-      "the water speeds up on the floodplain": "水在河漫滩上变快",
-      "heavy material floats": "重的物质会浮起来"
-     },
-     "why": {
-      "en": "Leaving the deep channel, the water spreads out, becomes shallow and slows, so it drops the heaviest load first.",
-      "zh": "离开深河道后，水散开变浅变慢，所以先放下最重的负载。"
-     },
-     "wrong": {
-      "the water speeds up on the floodplain": {
-       "en": "It slows down, which is why it deposits.",
-       "zh": "水是变慢，所以才沉积。"
-      },
-      "heavy material floats": {
-       "en": "Heavy material sinks first.",
-       "zh": "重的物质先沉下去。"
-      }
-     }
-    },
-    {
-     "q": "How does an oxbow lake finally form?",
-     "qzh": "牛轭湖最后是怎样形成的？",
-     "options": [
-      "a flood cuts through the neck and deposition seals off the old loop",
-      "a waterfall collapses",
-      "the river freezes in winter"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a flood cuts through the neck and deposition seals off the old loop": "洪水冲断曲流颈，沉积封住旧弯道",
-      "a waterfall collapses": "瀑布崩塌",
-      "the river freezes in winter": "河流冬天结冰"
-     },
-     "why": {
-      "en": "The neck of the meander is cut through in a flood. The river takes the short, straight path and deposition blocks off the old bend.",
-      "zh": "洪水冲断曲流颈。河流走又短又直的新路，沉积把旧弯道堵上。"
-     },
-     "wrong": {
-      "a waterfall collapses": {
-       "en": "Waterfalls are in the upper course and form gorges, not lakes.",
-       "zh": "瀑布在上游，形成峡谷，不是湖。"
-      },
-      "the river freezes in winter": {
-       "en": "Freezing does not make oxbow lakes.",
-       "zh": "结冰不会形成牛轭湖。"
-      }
-     }
-    },
-    {
-     "q": "What happens on the OUTSIDE of a meander bend?",
-     "qzh": "曲流弯道外侧发生什么？",
-     "options": [
-      "fast water erodes the bank, making a river cliff",
-      "slow water deposits sand, making a slip-off slope",
-      "the river stops flowing"
-     ],
-     "answer": 0,
-     "ozh": {
-      "fast water erodes the bank, making a river cliff": "快速的水侵蚀河岸，形成河岸崖",
-      "slow water deposits sand, making a slip-off slope": "缓慢的水沉积沙子，形成滑走坡",
-      "the river stops flowing": "河流停止流动"
-     },
-     "why": {
-      "en": "The fastest, deepest water swings to the outside of the bend and erodes it.",
-      "zh": "最快最深的水甩向弯道外侧并侵蚀它。"
-     },
-     "wrong": {
-      "slow water deposits sand, making a slip-off slope": {
-       "en": "That is the INSIDE of the bend.",
-       "zh": "那是弯道内侧。"
-      },
-      "the river stops flowing": {
-       "en": "The river keeps flowing. It is fastest on the outside.",
-       "zh": "河流一直在流，外侧最快。"
-      }
-     }
-    },
-    {
-     "q": "What are levees?",
-     "qzh": "什么是天然堤？",
-     "options": [
-      "raised banks built up by deposits from floods",
-      "deep pools under waterfalls",
-      "small rivers that join a big one"
-     ],
-     "answer": 0,
-     "ozh": {
-      "raised banks built up by deposits from floods": "洪水沉积堆起的高河岸",
-      "deep pools under waterfalls": "瀑布下的深潭",
-      "small rivers that join a big one": "汇入大河的小河"
-     },
-     "why": {
-      "en": "In floods the heaviest load is dropped right next to the channel. Many floods build these deposits into raised banks.",
-      "zh": "洪水时最重的负载放在紧挨河道的地方。多次洪水后堆成高河岸。"
-     },
-     "wrong": {
-      "deep pools under waterfalls": {
-       "en": "Those are plunge pools.",
-       "zh": "那是跌水潭。"
-      },
-      "small rivers that join a big one": {
-       "en": "Those are tributaries.",
-       "zh": "那是支流。"
-      }
-     }
-    },
-    {
-     "q": "Which of these is a lower course landform?",
-     "qzh": "哪个是下游地貌？",
-     "options": [
-      "levee",
-      "waterfall",
-      "interlocking spur"
-     ],
-     "answer": 0,
-     "ozh": {
-      "levee": "天然堤",
-      "waterfall": "瀑布",
-      "interlocking spur": "交错山嘴"
-     },
-     "why": {
-      "en": "Levees form on the wide, flat floodplain of the lower course.",
-      "zh": "天然堤形成在下游宽阔平坦的河漫滩上。"
-     },
-     "wrong": {
-      "waterfall": {
-       "en": "Waterfalls are upper course landforms.",
-       "zh": "瀑布是上游地貌。"
-      },
-      "interlocking spur": {
-       "en": "Interlocking spurs are in the upper course.",
-       "zh": "交错山嘴在上游。"
-      }
-     }
-    },
-    {
-     "q": "Where would you find a river cliff?",
-     "qzh": "在哪里能找到河岸崖？",
-     "options": [
-      "on the outside of a meander",
-      "on the inside of a meander",
-      "at the source"
-     ],
-     "answer": 0,
-     "ozh": {
-      "on the outside of a meander": "曲流外侧",
-      "on the inside of a meander": "曲流内侧",
-      "at the source": "源头"
-     },
-     "why": {
-      "en": "The fast water on the outside of the bend erodes the bank into a steep cliff.",
-      "zh": "弯道外侧的快速水流把河岸侵蚀成陡崖。"
-     },
-     "wrong": {
-      "on the inside of a meander": {
-       "en": "The inside has a gentle slip-off slope.",
-       "zh": "内侧是平缓的滑走坡。"
-      },
-      "at the source": {
-       "en": "Meanders are not found at the source.",
-       "zh": "源头没有曲流。"
-      }
-     }
-    },
-    {
-     "q": "What is found on the INSIDE of a meander bend?",
-     "qzh": "曲流弯道内侧有什么？",
-     "options": [
-      "a slip-off slope",
-      "a river cliff",
-      "a waterfall"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a slip-off slope": "滑走坡",
-      "a river cliff": "河岸崖",
-      "a waterfall": "瀑布"
-     },
-     "why": {
-      "en": "Slow, shallow water on the inside drops sand and gravel, building a gentle slip-off slope.",
-      "zh": "内侧又慢又浅的水放下沙子和砾石，堆成平缓的滑走坡。"
-     },
-     "wrong": {
-      "a river cliff": {
-       "en": "The river cliff is on the OUTSIDE where erosion happens.",
-       "zh": "河岸崖在发生侵蚀的外侧。"
-      },
-      "a waterfall": {
-       "en": "Waterfalls are in the upper course.",
-       "zh": "瀑布在上游。"
-      }
-     }
-    },
-    {
-     "q": "Why is floodplain soil good for farming?",
-     "qzh": "为什么河漫滩的土壤适合种地？",
-     "options": [
-      "floods leave fertile silt on it",
-      "it is very steep",
-      "it is made of hard rock"
-     ],
-     "answer": 0,
-     "ozh": {
-      "floods leave fertile silt on it": "洪水留下肥沃的粉砂",
-      "it is very steep": "它很陡",
-      "it is made of hard rock": "它由硬岩构成"
-     },
-     "why": {
-      "en": "Each flood spreads a new layer of nutrient-rich silt (alluvium) over the land.",
-      "zh": "每次洪水都在土地上铺一层富含营养的新粉砂（冲积物）。"
-     },
-     "wrong": {
-      "it is very steep": {
-       "en": "Floodplains are flat, not steep.",
-       "zh": "河漫滩是平的，不陡。"
-      },
-      "it is made of hard rock": {
-       "en": "It is covered with soft, fertile silt, not bare rock.",
-       "zh": "它覆盖着松软肥沃的粉砂，不是裸露的岩石。"
-      }
-     }
-    },
-    {
-     "q": "Rocks in a river bang into each other and become smaller and rounder. Which process is this?",
-     "qzh": "河里的石头互相碰撞，变得更小更圆。这是哪种过程？",
-     "options": [
-      "attrition",
-      "abrasion",
-      "solution"
-     ],
-     "answer": 0,
-     "ozh": {
-      "attrition": "碰撞磨圆",
-      "abrasion": "刮擦",
-      "solution": "溶蚀"
-     },
-     "why": {
-      "en": "Attrition is when the rocks hit EACH OTHER. That is why stones downstream are small and round.",
-      "zh": "碰撞磨圆就是石头互相撞击。所以下游的石头又小又圆。"
-     },
-     "wrong": {
-      "abrasion": {
-       "en": "Abrasion is rocks scraping the BED and BANKS, not each other.",
-       "zh": "刮擦是石头擦河床和河岸，不是互相撞。"
-      },
-      "solution": {
-       "en": "Solution is dissolving rock in water.",
-       "zh": "溶蚀是岩石溶解在水里。"
-      }
-     }
-    }
-   ]
-  },
   {
    "id": "class-20270127-maths",
    "type": "hwquiz",
@@ -1726,682 +766,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "hw-20270128-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MG",
-   "title": {
-    "en": "Maths homework · MG3, MG4",
-    "zh": "数学作业 · MG3, MG4"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MG3, MG4), then answer.",
-    "zh": "先读数学课本页面（MG3, MG4），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on y = mx and gradient; y = x + c and y = mx + c.",
-    "zh": "我现在能回答关于y = mx 与斜率；y = x + c 与 y = mx + c的问题。"
-   },
-   "questions": [
-    {
-     "q": "What is the gradient of the line y = −2x + 5?",
-     "qzh": "直线 y = −2x + 5 的斜率是多少？",
-     "options": [
-      "5",
-      "2",
-      "3",
-      "−2"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "In y = mx + c, m is the gradient. Here m = −2: the line goes down 2 for every 1 to the right.",
-      "zh": "在 y = mx + c 中，m 是斜率。这里 m = −2：每向右 1，直线向下 2。"
-     },
-     "wrong": {
-      "5": {
-       "en": "5 is where the line crosses the y-axis (the intercept), not the gradient.",
-       "zh": "5 是直线和 y 轴的交点（截距），不是斜率。"
-      },
-      "2": {
-       "en": "Keep the sign: the gradient is the number in front of x, with its sign.",
-       "zh": "保留符号：斜率是 x 前面的数，连同符号。"
-      },
-      "3": {
-       "en": "Do not add them. The gradient is just the number multiplying x.",
-       "zh": "不要相加。斜率就是乘 x 的那个数。"
-      }
-     }
-    },
-    {
-     "q": "What is the gradient of the line y = 4x − 3?",
-     "qzh": "直线 y = 4x − 3 的斜率是多少？",
-     "options": [
-      "4",
-      "−3",
-      "−4",
-      "1"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "In y = mx + c, m is the gradient. Here m = 4: the line goes up 4 for every 1 to the right.",
-      "zh": "在 y = mx + c 中，m 是斜率。这里 m = 4：每向右 1，直线向上 4。"
-     },
-     "wrong": {
-      "−3": {
-       "en": "−3 is where the line crosses the y-axis (the intercept), not the gradient.",
-       "zh": "−3 是直线和 y 轴的交点（截距），不是斜率。"
-      },
-      "−4": {
-       "en": "Keep the sign: the gradient is the number in front of x, with its sign.",
-       "zh": "保留符号：斜率是 x 前面的数，连同符号。"
-      },
-      "1": {
-       "en": "Do not add them. The gradient is just the number multiplying x.",
-       "zh": "不要相加。斜率就是乘 x 的那个数。"
-      }
-     }
-    },
-    {
-     "q": "Is the point (1, 2) on the line y = −2x + 3?",
-     "qzh": "点 (1, 2) 在直线 y = −2x + 3 上吗？",
-     "options": [
-      "yes",
-      "no"
-     ],
-     "answer": 1,
-     "ozh": {
-      "yes": "是",
-      "no": "不是"
-     },
-     "why": {
-      "en": "Put x = 1 in: y = −2 × 1 + 3 = 1. That is not y = 2, so no.",
-      "zh": "代入 x = 1：y = −2 × 1 + 3 = 1。不等于 y = 2，所以不在。"
-     },
-     "wrong": {
-      "yes": {
-       "en": "Substitute x = 1: the rule gives y = 1.",
-       "zh": "代入 x = 1：规则得到 y = 1。"
-      }
-     }
-    },
-    {
-     "q": "What is the gradient of the line y = 5x − 2?",
-     "qzh": "直线 y = 5x − 2 的斜率是多少？",
-     "options": [
-      "−2",
-      "5",
-      "−5",
-      "3"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "In y = mx + c, m is the gradient. Here m = 5: the line goes up 5 for every 1 to the right.",
-      "zh": "在 y = mx + c 中，m 是斜率。这里 m = 5：每向右 1，直线向上 5。"
-     },
-     "wrong": {
-      "−2": {
-       "en": "−2 is where the line crosses the y-axis (the intercept), not the gradient.",
-       "zh": "−2 是直线和 y 轴的交点（截距），不是斜率。"
-      },
-      "−5": {
-       "en": "Keep the sign: the gradient is the number in front of x, with its sign.",
-       "zh": "保留符号：斜率是 x 前面的数，连同符号。"
-      },
-      "3": {
-       "en": "Do not add them. The gradient is just the number multiplying x.",
-       "zh": "不要相加。斜率就是乘 x 的那个数。"
-      }
-     }
-    },
-    {
-     "q": "Where does the line y = x + 4 cross the y-axis?",
-     "qzh": "直线 y = x + 4 和 y 轴交于哪里？",
-     "options": [
-      "(4, 0)",
-      "(0, 1)",
-      "(0, 4)",
-      "(0, −4)"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "When x = 0, y = 1 × 0 + 4 = 4. So it crosses at (0, 4).",
-      "zh": "当 x = 0 时，y = 1 × 0 + 4 = 4。所以交点是 (0, 4)。"
-     },
-     "wrong": {
-      "(4, 0)": {
-       "en": "That point is on the x-axis. The y-axis is where x = 0.",
-       "zh": "那个点在 x 轴上。y 轴上 x = 0。"
-      },
-      "(0, 1)": {
-       "en": "1 is the gradient. The intercept is the number on its own, c = 4.",
-       "zh": "1 是斜率。截距是单独的那个数，c = 4。"
-      },
-      "(0, −4)": {
-       "en": "Keep the sign of c.",
-       "zh": "保留 c 的符号。"
-      }
-     }
-    },
-    {
-     "q": "Where does the line y = −2x + 5 cross the y-axis?",
-     "qzh": "直线 y = −2x + 5 和 y 轴交于哪里？",
-     "options": [
-      "(5, 0)",
-      "(0, −2)",
-      "(0, 5)",
-      "(0, −5)"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "When x = 0, y = −2 × 0 + 5 = 5. So it crosses at (0, 5).",
-      "zh": "当 x = 0 时，y = −2 × 0 + 5 = 5。所以交点是 (0, 5)。"
-     },
-     "wrong": {
-      "(5, 0)": {
-       "en": "That point is on the x-axis. The y-axis is where x = 0.",
-       "zh": "那个点在 x 轴上。y 轴上 x = 0。"
-      },
-      "(0, −2)": {
-       "en": "−2 is the gradient. The intercept is the number on its own, c = 5.",
-       "zh": "−2 是斜率。截距是单独的那个数，c = 5。"
-      },
-      "(0, −5)": {
-       "en": "Keep the sign of c.",
-       "zh": "保留 c 的符号。"
-      }
-     }
-    },
-    {
-     "q": "What is the gradient of the line y = 3x + 1?",
-     "qzh": "直线 y = 3x + 1 的斜率是多少？",
-     "options": [
-      "1",
-      "−3",
-      "4",
-      "3"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "In y = mx + c, m is the gradient. Here m = 3: the line goes up 3 for every 1 to the right.",
-      "zh": "在 y = mx + c 中，m 是斜率。这里 m = 3：每向右 1，直线向上 3。"
-     },
-     "wrong": {
-      "1": {
-       "en": "1 is where the line crosses the y-axis (the intercept), not the gradient.",
-       "zh": "1 是直线和 y 轴的交点（截距），不是斜率。"
-      },
-      "−3": {
-       "en": "Keep the sign: the gradient is the number in front of x, with its sign.",
-       "zh": "保留符号：斜率是 x 前面的数，连同符号。"
-      },
-      "4": {
-       "en": "Do not add them. The gradient is just the number multiplying x.",
-       "zh": "不要相加。斜率就是乘 x 的那个数。"
-      }
-     }
-    },
-    {
-     "q": "Where does the line y = 3x − 2 cross the y-axis?",
-     "qzh": "直线 y = 3x − 2 和 y 轴交于哪里？",
-     "options": [
-      "(−2, 0)",
-      "(0, 3)",
-      "(0, −2)",
-      "(0, 2)"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "When x = 0, y = 3 × 0 − 2 = −2. So it crosses at (0, −2).",
-      "zh": "当 x = 0 时，y = 3 × 0 − 2 = −2。所以交点是 (0, −2)。"
-     },
-     "wrong": {
-      "(−2, 0)": {
-       "en": "That point is on the x-axis. The y-axis is where x = 0.",
-       "zh": "那个点在 x 轴上。y 轴上 x = 0。"
-      },
-      "(0, 3)": {
-       "en": "3 is the gradient. The intercept is the number on its own, c = −2.",
-       "zh": "3 是斜率。截距是单独的那个数，c = −2。"
-      },
-      "(0, 2)": {
-       "en": "Keep the sign of c.",
-       "zh": "保留 c 的符号。"
-      }
-     }
-    },
-    {
-     "q": "Is the point (2, 5) on the line y = 3x − 1?",
-     "qzh": "点 (2, 5) 在直线 y = 3x − 1 上吗？",
-     "options": [
-      "yes",
-      "no"
-     ],
-     "answer": 0,
-     "ozh": {
-      "yes": "是",
-      "no": "不是"
-     },
-     "why": {
-      "en": "Put x = 2 in: y = 3 × 2 − 1 = 5. That matches y = 5, so yes.",
-      "zh": "代入 x = 2：y = 3 × 2 − 1 = 5。和 y = 5相等，所以在。"
-     },
-     "wrong": {
-      "no": {
-       "en": "Substitute x = 2: the rule gives y = 5.",
-       "zh": "代入 x = 2：规则得到 y = 5。"
-      }
-     }
-    },
-    {
-     "q": "What is the gradient of the line y = −x − 4?",
-     "qzh": "直线 y = −x − 4 的斜率是多少？",
-     "options": [
-      "−4",
-      "1",
-      "−1",
-      "−5"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "In y = mx + c, m is the gradient. Here m = −1: the line goes down 1 for every 1 to the right.",
-      "zh": "在 y = mx + c 中，m 是斜率。这里 m = −1：每向右 1，直线向下 1。"
-     },
-     "wrong": {
-      "−4": {
-       "en": "−4 is where the line crosses the y-axis (the intercept), not the gradient.",
-       "zh": "−4 是直线和 y 轴的交点（截距），不是斜率。"
-      },
-      "1": {
-       "en": "Keep the sign: the gradient is the number in front of x, with its sign.",
-       "zh": "保留符号：斜率是 x 前面的数，连同符号。"
-      },
-      "−5": {
-       "en": "Do not add them. The gradient is just the number multiplying x.",
-       "zh": "不要相加。斜率就是乘 x 的那个数。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270129-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "D",
-   "title": {
-    "en": "Science homework · D3, B4",
-    "zh": "科学作业 · D3, B4"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (D3, B4), then answer.",
-    "zh": "先读科学课本页面（D3, B4），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on conservation of mass and balancing; light: sources and materials.",
-    "zh": "我现在能回答关于质量守恒与配平；光：光源和材料的问题。"
-   },
-   "questions": [
-    {
-     "q": "12 g of carbon burns with 32 g of oxygen. What mass of carbon dioxide is made?",
-     "qzh": "12 g 碳和 32 g 氧燃烧，生成多少克二氧化碳？",
-     "options": [
-      "44 g",
-      "20 g",
-      "32 g"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Mass is conserved: 12 + 32 = 44 g.",
-      "zh": "质量守恒：12 + 32 = 44 g。"
-     },
-     "wrong": {
-      "20 g": {
-       "en": "You subtracted (32 − 12). Atoms are added together, never taken away.",
-       "zh": "你用了减法（32 − 12）。原子是加在一起的，不会减少。"
-      },
-      "32 g": {
-       "en": "That is only the oxygen. The carbon atoms are in the product too.",
-       "zh": "那只是氧的质量。碳原子也在产物里。"
-      }
-     }
-    },
-    {
-     "q": "Is N₂ + H₂ → 2NH₃ balanced?",
-     "qzh": "N₂ + H₂ → 2NH₃ 配平了吗？",
-     "options": [
-      "no: hydrogen is 2 on the left, 6 on the right",
-      "yes",
-      "no: nitrogen is 1 on the left"
-     ],
-     "answer": 0,
-     "ozh": {
-      "no: hydrogen is 2 on the left, 6 on the right": "没有：氢左边 2 个，右边 6 个",
-      "yes": "是",
-      "no: nitrogen is 1 on the left": "没有：氮左边 1 个"
-     },
-     "why": {
-      "en": "N: 2 and 2, fine. H: left 2, right 2 × 3 = 6. Not balanced. (It needs 3H₂.)",
-      "zh": "N：2 和 2，没问题。H：左边 2，右边 2 × 3 = 6。没配平。（需要 3H₂。）"
-     },
-     "wrong": {
-      "yes": {
-       "en": "Count hydrogen: 2 on the left, 6 on the right.",
-       "zh": "数氢：左边 2 个，右边 6 个。"
-      },
-      "no: nitrogen is 1 on the left": {
-       "en": "N₂ has 2 nitrogen atoms, and 2NH₃ also has 2. Nitrogen is fine.",
-       "zh": "N₂ 有 2 个氮原子，2NH₃ 也有 2 个。氮没问题。"
-      }
-     }
-    },
-    {
-     "q": "The Sun is...",
-     "options": [
-      "luminous",
-      "non-luminous",
-      "opaque",
-      "laterally inverted"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The Sun produces its own light.",
-      "zh": "太阳自己发光。"
-     },
-     "wrong": {
-      "non-luminous": {
-       "en": "Non-luminous objects only REFLECT light. The Sun makes its own light by nuclear reactions.",
-       "zh": "不发光的物体只反射光。太阳靠核反应自己发光。"
-      },
-      "opaque": {
-       "en": "Opaque is about blocking light that passes through. The question is whether it makes light.",
-       "zh": "不透明讲的是挡住穿过的光。题目问的是它会不会发光。"
-      },
-      "laterally inverted": {
-       "en": "Laterally inverted describes a mirror image, not the Sun.",
-       "zh": "左右颠倒描述的是镜像，不是太阳。"
-      }
-     },
-     "qzh": "太阳是……",
-     "ozh": {
-      "luminous": "发光的",
-      "non-luminous": "不发光的",
-      "opaque": "不透明的",
-      "laterally inverted": "左右颠倒的"
-     },
-     "example": {
-      "en": "The Sun and a lamp make their own light (luminous). The Moon and this page only reflect light (non-luminous).",
-      "zh": "太阳和台灯自己发光（发光体）。月亮和书页只是反射光（非发光体）。"
-     }
-    },
-    {
-     "q": "The Moon is...",
-     "options": [
-      "luminous",
-      "non-luminous"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "It reflects sunlight. It does not make its own light.",
-      "zh": "它反射太阳光，自己不发光。"
-     },
-     "wrong": {
-      "luminous": {
-       "en": "Luminous objects MAKE their own light, like the Sun. The Moon only reflects sunlight.",
-       "zh": "发光体自己发光，比如太阳。月亮只是反射阳光。"
-      }
-     },
-     "qzh": "月亮是……",
-     "ozh": {
-      "luminous": "发光的",
-      "non-luminous": "不发光的"
-     }
-    },
-    {
-     "q": "A brick wall is...",
-     "options": [
-      "translucent",
-      "opaque"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Opaque materials let NO light through. A brick wall blocks all light and makes a sharp shadow.",
-      "zh": "不透明的材料一点光都不透。砖墙挡住所有光，形成清楚的影子。"
-     },
-     "wrong": {
-      "translucent": {
-       "en": "Translucent materials let SOME light through (like frosted glass). No light gets through bricks.",
-       "zh": "半透明材料会透一些光（像磨砂玻璃）。砖墙一点光都不透。"
-      }
-     },
-     "qzh": "砖墙是……",
-     "ozh": {
-      "translucent": "半透明的",
-      "opaque": "不透明的"
-     }
-    },
-    {
-     "q": "A material that lets light pass through clearly is...",
-     "options": [
-      "translucent",
-      "opaque",
-      "transparent",
-      "luminous"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Clearly through = transparent (like window glass).",
-      "zh": "能看清 = 透明（像窗玻璃）。"
-     },
-     "wrong": {
-      "translucent": {
-       "en": "Translucent lets SOME light through but scatters it, so you cannot see clearly (like frosted glass).",
-       "zh": "半透明让部分光通过但会散开，所以看不清（像磨砂玻璃）。"
-      },
-      "opaque": {
-       "en": "Opaque lets NO light through.",
-       "zh": "不透明一点光都不让通过。"
-      },
-      "luminous": {
-       "en": "Luminous means it makes its own light, not that light passes through it.",
-       "zh": "发光是自己会发光，不是光能穿过。"
-      }
-     },
-     "qzh": "能让光清楚地穿过的材料是……",
-     "ozh": {
-      "translucent": "半透明的",
-      "opaque": "不透明的",
-      "transparent": "透明的",
-      "luminous": "发光的"
-     },
-     "example": {
-      "en": "Clear window = transparent (see through clearly). Frosted bathroom glass = translucent (light through, blurry). Wooden door = opaque (no light through).",
-      "zh": "透明窗 = 透明。磨砂玻璃 = 半透明（有光但模糊）。木门 = 不透明。"
-     }
-    },
-    {
-     "q": "Magnesium 2.4 g makes 4.0 g of magnesium oxide. What mass of oxygen joined?",
-     "qzh": "2.4 g 镁生成 4.0 g 氧化镁。结合了多少克氧？",
-     "options": [
-      "1.6 g",
-      "6.4 g",
-      "4.0 g"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Oxygen = 4.0 − 2.4 = 1.6 g.",
-      "zh": "氧 = 4.0 − 2.4 = 1.6 g。"
-     },
-     "wrong": {
-      "6.4 g": {
-       "en": "You added 4.0 + 2.4. The 4.0 g already includes the magnesium, so subtract.",
-       "zh": "你算的是 4.0 + 2.4。4.0 g 已经包含镁，所以要减。"
-      },
-      "4.0 g": {
-       "en": "4.0 g is the whole product, magnesium and oxygen together.",
-       "zh": "4.0 g 是整个产物，镁和氧加在一起。"
-      }
-     }
-    },
-    {
-     "q": "Frosted glass lets light through but you cannot see clearly through it. It is...",
-     "options": [
-      "translucent",
-      "transparent",
-      "opaque",
-      "luminous"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Translucent = light passes through but scatters.",
-      "zh": "半透明 = 光能通过但会散开。"
-     },
-     "wrong": {
-      "transparent": {
-       "en": "Transparent means you can see clearly through it. Frosted glass is blurry on purpose.",
-       "zh": "透明是能清楚看过去。磨砂玻璃故意做成模糊的。"
-      },
-      "opaque": {
-       "en": "Opaque blocks ALL light, but frosted glass still lets light into the bathroom.",
-       "zh": "不透明会挡住所有光，但磨砂玻璃还是让光进到浴室。"
-      },
-      "luminous": {
-       "en": "Luminous means it makes its own light. Glass does not.",
-       "zh": "发光是自己发光，玻璃不会。"
-      }
-     },
-     "qzh": "磨砂玻璃能透光，但看不清楚后面。它是……",
-     "ozh": {
-      "translucent": "半透明的",
-      "transparent": "透明的",
-      "opaque": "不透明的",
-      "luminous": "发光的"
-     },
-     "example": {
-      "en": "Clear window = transparent (see through clearly). Frosted bathroom glass = translucent (light through, blurry). Wooden door = opaque (no light through).",
-      "zh": "透明窗 = 透明。磨砂玻璃 = 半透明（有光但模糊）。木门 = 不透明。"
-     }
-    },
-    {
-     "q": "Which is NON-luminous?",
-     "options": [
-      "the Sun",
-      "the Moon",
-      "a torch that is on",
-      "a candle flame"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The Moon does not make light. We see it by reflected sunlight.",
-      "zh": "月亮不发光，我们看到的是它反射的太阳光。"
-     },
-     "wrong": {
-      "the Sun": {
-       "en": "The Sun MAKES its own light, so it is luminous.",
-       "zh": "太阳自己发光，是光源。"
-      },
-      "a torch that is on": {
-       "en": "A torch that is on makes its own light: luminous.",
-       "zh": "开着的手电筒自己发光：是光源。"
-      },
-      "a candle flame": {
-       "en": "A flame makes its own light: luminous.",
-       "zh": "火焰自己发光：是光源。"
-      }
-     },
-     "qzh": "哪个不会自己发光？",
-     "ozh": {
-      "the Sun": "太阳",
-      "the Moon": "月亮",
-      "a torch that is on": "开着的手电筒",
-      "a candle flame": "蜡烛的火焰"
-     },
-     "example": {
-      "en": "The Sun and a lamp make their own light (luminous). The Moon and this page only reflect light (non-luminous).",
-      "zh": "太阳和台灯自己发光（发光体）。月亮和书页只是反射光（非发光体）。"
-     }
-    },
-    {
-     "q": "Which is balanced?",
-     "qzh": "哪个是配平的？",
-     "options": [
-      "2Mg + O₂ → 2MgO",
-      "Mg + O₂ → MgO",
-      "Mg + O₂ → MgO₂"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Left: 2 Mg, 2 O. Right: 2MgO = 2 Mg, 2 O. Same on both sides.",
-      "zh": "左边：2 个 Mg、2 个 O。右边：2MgO = 2 个 Mg、2 个 O。两边相同。"
-     },
-     "wrong": {
-      "Mg + O₂ → MgO": {
-       "en": "2 oxygen on the left but only 1 on the right: not balanced.",
-       "zh": "左边 2 个氧，右边只有 1 个：没有配平。"
-      },
-      "Mg + O₂ → MgO₂": {
-       "en": "This changes the formula of magnesium oxide. You may only change the big numbers in front.",
-       "zh": "这改了氧化镁的化学式。只能改前面的大数字。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "science-1217-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Light and materials · Write or draw",
-    "zh": "光与材料 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Light and materials",
-      "zh": "光与材料"
-     },
-     "q": "Compare what happens to light passing through clear glass and frosted glass.",
-     "qzh": "比较光通过透明玻璃和磨砂玻璃时的情况。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "Clear glass transmits light with little scattering, so you see clearly. Frosted glass transmits and scatters light, so the view is blurred.",
-       "zh": "透明玻璃透光，散射少，所以看得清楚。磨砂玻璃透光但会散射，所以看起来模糊。"
-      }
-     ],
-     "answer": "Clear glass transmits light with little scattering, so you see clearly. Frosted glass transmits and scatters light, so the view is blurred.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about light and materials.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   },
-   "subject": "science"
   },
   {
    "id": "class-20270131-maths",
@@ -3354,6 +1718,1984 @@
       "a lake at the end of a river": {
        "en": "A river ends at its mouth.",
        "zh": "河流在河口结束。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270125-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MG",
+   "title": {
+    "en": "Maths homework · MG1, MG2",
+    "zh": "数学作业 · MG1, MG2"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MG1, MG2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MG1, MG2），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on coordinates and lines parallel to the axes; tables of values and the line y = x.",
+    "zh": "我现在能回答关于坐标与平行于坐标轴的直线；取值表与直线 y = x的问题。"
+   },
+   "questions": [
+    {
+     "q": "Complete the table for y = 2x + 1. When x = −3, y = ?",
+     "qzh": "完成 y = 2x + 1 的表格。当 x = −3 时，y = ?",
+     "options": [
+      "−7",
+      "0",
+      "−5",
+      "7"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "y = 2 × (−3) + 1 = −6 + 1 = −5.",
+      "zh": "y = 2 × (−3) + 1 = −6 + 1 = −5。"
+     },
+     "wrong": {
+      "−7": {
+       "en": "Add the number at the end, do not subtract it.",
+       "zh": "最后的数要加，不是减。"
+      },
+      "0": {
+       "en": "2x means 2 × x.",
+       "zh": "2x 表示 2 × x。"
+      },
+      "7": {
+       "en": "Keep the sign of x when you multiply.",
+       "zh": "乘的时候保留 x 的符号。"
+      }
+     }
+    },
+    {
+     "q": "The points (1, −2), (4, −2) and (−2, −2) lie on a straight line. What is its equation?",
+     "qzh": "点 (1, −2)、(4, −2) 和 (−2, −2) 在一条直线上。它的方程是什么？",
+     "options": [
+      "y = −2",
+      "x = −2",
+      "y = x",
+      "y = −1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Every point has y = −2, so the line is y = −2. It is horizontal.",
+      "zh": "每个点的 y 都是 −2，所以直线是 y = −2，是一条横线。"
+     },
+     "wrong": {
+      "x = −2": {
+       "en": "Look at which coordinate stays the same: it is the y-coordinate.",
+       "zh": "看哪个坐标保持不变：是 y 坐标。"
+      },
+      "y = x": {
+       "en": "On y = x both coordinates are equal, like (1, 1), (4, 4).",
+       "zh": "在 y = x 上两个坐标相等，比如 (1, 1)、(4, 4)。"
+      },
+      "y = −1": {
+       "en": "Every point has y = −2.",
+       "zh": "每个点的 y 都是 −2。"
+      }
+     }
+    },
+    {
+     "q": "The points (3, 1), (3, 4) and (3, −2) lie on a straight line. What is its equation?",
+     "qzh": "点 (3, 1)、(3, 4) 和 (3, −2) 在一条直线上。它的方程是什么？",
+     "options": [
+      "y = 3",
+      "y = x",
+      "x = 3",
+      "x = 4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Every point has x = 3, so the line is x = 3. It is vertical.",
+      "zh": "每个点的 x 都是 3，所以直线是 x = 3，是一条竖线。"
+     },
+     "wrong": {
+      "y = 3": {
+       "en": "Look at which coordinate stays the same: it is the x-coordinate.",
+       "zh": "看哪个坐标保持不变：是 x 坐标。"
+      },
+      "y = x": {
+       "en": "On y = x both coordinates are equal, like (1, 1), (4, 4).",
+       "zh": "在 y = x 上两个坐标相等，比如 (1, 1)、(4, 4)。"
+      },
+      "x = 4": {
+       "en": "Every point has x = 3.",
+       "zh": "每个点的 x 都是 3。"
+      }
+     }
+    },
+    {
+     "q": "Is the point (3, 6) on the line y = 2x + 1?",
+     "qzh": "点 (3, 6) 在直线 y = 2x + 1 上吗？",
+     "options": [
+      "yes",
+      "no"
+     ],
+     "answer": 1,
+     "ozh": {
+      "yes": "是",
+      "no": "不是"
+     },
+     "why": {
+      "en": "Put x = 3 in: y = 2 × 3 + 1 = 7. That is not y = 6, so no.",
+      "zh": "代入 x = 3：y = 2 × 3 + 1 = 7。不等于 y = 6，所以不在。"
+     },
+     "wrong": {
+      "yes": {
+       "en": "Substitute x = 3: the rule gives y = 7.",
+       "zh": "代入 x = 3：规则得到 y = 7。"
+      }
+     }
+    },
+    {
+     "q": "Is the point (−2, −2) on the line y = x?",
+     "qzh": "点 (−2, −2) 在直线 y = x 上吗？",
+     "options": [
+      "yes",
+      "no"
+     ],
+     "answer": 0,
+     "ozh": {
+      "yes": "是",
+      "no": "不是"
+     },
+     "why": {
+      "en": "Put x = −2 in: y = 1 × −2 + 0 = −2. That matches y = −2, so yes.",
+      "zh": "代入 x = −2：y = 1 × −2 + 0 = −2。和 y = −2相等，所以在。"
+     },
+     "wrong": {
+      "no": {
+       "en": "Substitute x = −2: the rule gives y = −2.",
+       "zh": "代入 x = −2：规则得到 y = −2。"
+      }
+     }
+    },
+    {
+     "q": "Which quadrant is the point (−3, 2) in?",
+     "qzh": "点 (−3, 2) 在哪个象限？",
+     "options": [
+      "first quadrant (top right)",
+      "second quadrant (top left)",
+      "third quadrant (bottom left)",
+      "fourth quadrant (bottom right)"
+     ],
+     "answer": 1,
+     "ozh": {
+      "first quadrant (top right)": "第一象限（右上）",
+      "second quadrant (top left)": "第二象限（左上）",
+      "third quadrant (bottom left)": "第三象限（左下）",
+      "fourth quadrant (bottom right)": "第四象限（右下）"
+     },
+     "why": {
+      "en": "x = −3 is negative: left; y = 2 is positive: up. So it is in the second quadrant (top left).",
+      "zh": "x = −3 是负：向左；y = 2 是正：向上。所以在第二象限（左上）。"
+     },
+     "wrong": {
+      "first quadrant (top right)": {
+       "en": "That quadrant is right and up. (−3, 2) goes left 3 and up 2.",
+       "zh": "那个象限是右上。(−3, 2) 是向左 3、向上 2。"
+      },
+      "third quadrant (bottom left)": {
+       "en": "That quadrant is left and down. (−3, 2) goes left 3 and up 2.",
+       "zh": "那个象限是左下。(−3, 2) 是向左 3、向上 2。"
+      },
+      "fourth quadrant (bottom right)": {
+       "en": "That quadrant is right and down. (−3, 2) goes left 3 and up 2.",
+       "zh": "那个象限是右下。(−3, 2) 是向左 3、向上 2。"
+      }
+     }
+    },
+    {
+     "q": "Complete the table for y = 2x − 5. When x = 0, y = ?",
+     "qzh": "完成 y = 2x − 5 的表格。当 x = 0 时，y = ?",
+     "options": [
+      "5",
+      "−3",
+      "−5"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "y = 2 × (0) − 5 = 0 − 5 = −5.",
+      "zh": "y = 2 × (0) − 5 = 0 − 5 = −5。"
+     },
+     "wrong": {
+      "5": {
+       "en": "Check the sign of the number at the end.",
+       "zh": "检查最后那个数的符号。"
+      },
+      "−3": {
+       "en": "2x means 2 × x.",
+       "zh": "2x 表示 2 × x。"
+      }
+     }
+    },
+    {
+     "q": "Complete the table for y = 3x − 2. When x = 2, y = ?",
+     "qzh": "完成 y = 3x − 2 的表格。当 x = 2 时，y = ?",
+     "options": [
+      "8",
+      "4",
+      "3",
+      "−8"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "y = 3 × (2) − 2 = 6 − 2 = 4.",
+      "zh": "y = 3 × (2) − 2 = 6 − 2 = 4。"
+     },
+     "wrong": {
+      "8": {
+       "en": "Check the sign of the number at the end.",
+       "zh": "检查最后那个数的符号。"
+      },
+      "3": {
+       "en": "3x means 3 × x.",
+       "zh": "3x 表示 3 × x。"
+      },
+      "−8": {
+       "en": "Keep the sign of x when you multiply.",
+       "zh": "乘的时候保留 x 的符号。"
+      }
+     }
+    },
+    {
+     "q": "Which quadrant is the point (−2, −5) in?",
+     "qzh": "点 (−2, −5) 在哪个象限？",
+     "options": [
+      "first quadrant (top right)",
+      "second quadrant (top left)",
+      "third quadrant (bottom left)",
+      "fourth quadrant (bottom right)"
+     ],
+     "answer": 2,
+     "ozh": {
+      "first quadrant (top right)": "第一象限（右上）",
+      "second quadrant (top left)": "第二象限（左上）",
+      "third quadrant (bottom left)": "第三象限（左下）",
+      "fourth quadrant (bottom right)": "第四象限（右下）"
+     },
+     "why": {
+      "en": "x = −2 is negative: left; y = −5 is negative: down. So it is in the third quadrant (bottom left).",
+      "zh": "x = −2 是负：向左；y = −5 是负：向下。所以在第三象限（左下）。"
+     },
+     "wrong": {
+      "first quadrant (top right)": {
+       "en": "That quadrant is right and up. (−2, −5) goes left 2 and down 5.",
+       "zh": "那个象限是右上。(−2, −5) 是向左 2、向下 5。"
+      },
+      "second quadrant (top left)": {
+       "en": "That quadrant is left and up. (−2, −5) goes left 2 and down 5.",
+       "zh": "那个象限是左上。(−2, −5) 是向左 2、向下 5。"
+      },
+      "fourth quadrant (bottom right)": {
+       "en": "That quadrant is right and down. (−2, −5) goes left 2 and down 5.",
+       "zh": "那个象限是右下。(−2, −5) 是向左 2、向下 5。"
+      }
+     }
+    },
+    {
+     "q": "Complete the table for y = −x + 4. When x = −2, y = ?",
+     "qzh": "完成 y = −x + 4 的表格。当 x = −2 时，y = ?",
+     "options": [
+      "−2",
+      "6",
+      "1",
+      "2"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "y = −1 × (−2) + 4 = 2 + 4 = 6.",
+      "zh": "y = −1 × (−2) + 4 = 2 + 4 = 6。"
+     },
+     "wrong": {
+      "−2": {
+       "en": "Add the number at the end, do not subtract it.",
+       "zh": "最后的数要加，不是减。"
+      },
+      "1": {
+       "en": "−x means −1 × x.",
+       "zh": "−x 表示 −1 × x。"
+      },
+      "2": {
+       "en": "Keep the sign of x when you multiply.",
+       "zh": "乘的时候保留 x 的符号。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270126-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "B",
+   "title": {
+    "en": "Science homework · B3, D2",
+    "zh": "科学作业 · B3, D2"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (B3, D2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（B3, D2），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on the ear and hearing; reactants, products and equations.",
+    "zh": "我现在能回答关于耳朵和听觉；反应物、产物和方程式的问题。"
+   },
+   "questions": [
+    {
+     "q": "Zinc + sulfur → zinc sulfide. The reactants are...",
+     "qzh": "锌 + 硫 → 硫化锌。反应物是……",
+     "options": [
+      "zinc and sulfur",
+      "zinc sulfide",
+      "zinc and zinc sulfide"
+     ],
+     "answer": 0,
+     "ozh": {
+      "zinc and sulfur": "锌和硫",
+      "zinc sulfide": "硫化锌",
+      "zinc and zinc sulfide": "锌和硫化锌"
+     },
+     "why": {
+      "en": "Reactants are on the left: zinc and sulfur.",
+      "zh": "反应物在左边：锌和硫。"
+     },
+     "wrong": {
+      "zinc sulfide": {
+       "en": "Zinc sulfide is made, so it is the product.",
+       "zh": "硫化锌是生成的，所以是产物。"
+      },
+      "zinc and zinc sulfide": {
+       "en": "Zinc sulfide is on the right: it is a product.",
+       "zh": "硫化锌在右边：它是产物。"
+      }
+     }
+    },
+    {
+     "q": "Which order is correct for sound going into the ear?",
+     "options": [
+      "pinna → auditory canal → eardrum → ossicles → cochlea",
+      "eardrum → pinna → cochlea → ossicles → auditory canal",
+      "cochlea → ossicles → eardrum → auditory canal → pinna",
+      "pinna → eardrum → auditory canal → cochlea → ossicles"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Outside to inside: pinna, auditory canal, eardrum, ossicles, cochlea, then the auditory nerve to the brain.",
+      "zh": "从外到内：耳廓、外耳道、鼓膜、听小骨、耳蜗，再由听神经传到大脑。"
+     },
+     "wrong": {
+      "eardrum → pinna → cochlea → ossicles → auditory canal": {
+       "en": "Sound enters at the pinna (the outside part), not the eardrum.",
+       "zh": "声音从耳廓（外面的部分）进来，不是鼓膜。"
+      },
+      "cochlea → ossicles → eardrum → auditory canal → pinna": {
+       "en": "This is the right list but backwards, from inside to outside.",
+       "zh": "顺序对，但是反过来了，是从里到外。"
+      },
+      "pinna → eardrum → auditory canal → cochlea → ossicles": {
+       "en": "The auditory canal comes BEFORE the eardrum (it leads to it), and the ossicles come before the cochlea.",
+       "zh": "耳道在鼓膜前面（通向鼓膜），听小骨在耳蜗前面。"
+      }
+     },
+     "qzh": "声音进入耳朵的正确顺序是哪个？",
+     "ozh": {
+      "pinna → auditory canal → eardrum → ossicles → cochlea": "耳廓 → 耳道 → 鼓膜 → 听小骨 → 耳蜗",
+      "eardrum → pinna → cochlea → ossicles → auditory canal": "鼓膜 → 耳廓 → 耳蜗 → 听小骨 → 耳道",
+      "cochlea → ossicles → eardrum → auditory canal → pinna": "耳蜗 → 听小骨 → 鼓膜 → 耳道 → 耳廓",
+      "pinna → eardrum → auditory canal → cochlea → ossicles": "耳廓 → 鼓膜 → 耳道 → 耳蜗 → 听小骨"
+     },
+     "example": {
+      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
+      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
+     },
+     "img": "lyra/b3-ear.svg"
+    },
+    {
+     "q": "How many oxygen atoms are in 3CO₂?",
+     "qzh": "3CO₂ 中有几个氧原子？",
+     "options": [
+      "6",
+      "3",
+      "5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3 molecules × 2 oxygen atoms each = 6 oxygen atoms.",
+      "zh": "3 个分子 × 每个 2 个氧原子 = 6 个氧原子。"
+     },
+     "wrong": {
+      "3": {
+       "en": "3 is the number of molecules. Each one has 2 oxygen atoms.",
+       "zh": "3 是分子个数，每个分子有 2 个氧原子。"
+      },
+      "5": {
+       "en": "You added 3 + 2. Multiply instead: 3 × 2 = 6.",
+       "zh": "你算的是 3 + 2。应该相乘：3 × 2 = 6。"
+      }
+     }
+    },
+    {
+     "q": "Reactants are found on which side of an equation?",
+     "qzh": "反应物在方程式的哪一边？",
+     "options": [
+      "left",
+      "right",
+      "both sides"
+     ],
+     "answer": 0,
+     "ozh": {
+      "left": "左边",
+      "right": "右边",
+      "both sides": "两边"
+     },
+     "why": {
+      "en": "Reactants are what you start with, written on the left of the arrow.",
+      "zh": "反应物是开始时的物质，写在箭头左边。"
+     },
+     "wrong": {
+      "right": {
+       "en": "The right side shows the products.",
+       "zh": "右边是产物。"
+      },
+      "both sides": {
+       "en": "Reactants only appear before the arrow.",
+       "zh": "反应物只出现在箭头前面。"
+      }
+     }
+    },
+    {
+     "q": "Which part of the ear turns vibrations into electrical signals?",
+     "options": [
+      "pinna",
+      "eardrum",
+      "cochlea",
+      "auditory canal"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Cochlea: the spiral in the inner ear.",
+      "zh": "耳蜗：内耳里的螺旋。"
+     },
+     "wrong": {
+      "pinna": {
+       "en": "The pinna is the outer ear flap. It only collects sound.",
+       "zh": "耳廓是外耳，只负责收集声音。"
+      },
+      "eardrum": {
+       "en": "The eardrum VIBRATES when sound hits it, but it does not make electrical signals.",
+       "zh": "鼓膜被声音打到会振动，但不会产生电信号。"
+      },
+      "auditory canal": {
+       "en": "The auditory canal is the tube that carries sound to the eardrum.",
+       "zh": "耳道是把声音传到鼓膜的管子。"
+      }
+     },
+     "qzh": "耳朵的哪个部分把振动变成电信号？",
+     "ozh": {
+      "pinna": "耳廓",
+      "eardrum": "鼓膜",
+      "cochlea": "耳蜗",
+      "auditory canal": "耳道"
+     },
+     "example": {
+      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
+      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
+     },
+     "img": "lyra/b3-ear.svg"
+    },
+    {
+     "q": "Which comes FIRST when sound enters the ear?",
+     "options": [
+      "pinna",
+      "cochlea"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Sound is collected FIRST by the pinna, the outer ear flap you can see. Then: canal → eardrum → ossicles → cochlea → nerve.",
+      "zh": "声音最先被耳廓收集，就是你看得见的外耳。然后：耳道 → 鼓膜 → 听小骨 → 耳蜗 → 神经。"
+     },
+     "wrong": {
+      "cochlea": {
+       "en": "The cochlea is deep in the inner ear, near the END of the path.",
+       "zh": "耳蜗在内耳深处，在路线的末端附近。"
+      }
+     },
+     "qzh": "声音进入耳朵时，最先经过哪里？",
+     "ozh": {
+      "pinna": "耳廓",
+      "cochlea": "耳蜗"
+     }
+    },
+    {
+     "q": "In 5O₂, the 5 is called the...",
+     "qzh": "在 5O₂ 中，5 叫做……",
+     "options": [
+      "coefficient",
+      "subscript",
+      "product"
+     ],
+     "answer": 0,
+     "ozh": {
+      "coefficient": "系数",
+      "subscript": "下标",
+      "product": "产物"
+     },
+     "why": {
+      "en": "The big number in front of a formula is the coefficient: 5 molecules.",
+      "zh": "化学式前面的大数字是系数：5 个分子。"
+     },
+     "wrong": {
+      "subscript": {
+       "en": "The subscript is the SMALL 2 after the O.",
+       "zh": "下标是 O 后面的小 2。"
+      },
+      "product": {
+       "en": "Product is a substance made in a reaction, not a number.",
+       "zh": "产物是反应生成的物质，不是一个数字。"
+      }
+     }
+    },
+    {
+     "q": "The ossicles are...",
+     "options": [
+      "a spiral tube",
+      "three tiny bones"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Three tiny bones that pass on and amplify the vibrations.",
+      "zh": "三块小骨头，传递并放大振动。"
+     },
+     "wrong": {
+      "a spiral tube": {
+       "en": "The spiral tube is the COCHLEA, which turns vibrations into signals.",
+       "zh": "螺旋形的管子是耳蜗，把振动变成信号。"
+      }
+     },
+     "qzh": "听小骨是……",
+     "ozh": {
+      "a spiral tube": "一根螺旋形的管子",
+      "three tiny bones": "三块很小的骨头"
+     }
+    },
+    {
+     "q": "Which is the correct order as sound travels into the ear?",
+     "options": [
+      "pinna, auditory canal, eardrum, ossicles, cochlea, auditory nerve",
+      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve",
+      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve",
+      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Collect, carry, vibrate, amplify, convert, send to the brain.",
+      "zh": "收集、传送、振动、放大、转换、送到大脑。"
+     },
+     "wrong": {
+      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve": {
+       "en": "Sound enters at the PINNA first, then travels down the canal to the eardrum.",
+       "zh": "声音先进入耳廓，再沿耳道到鼓膜。"
+      },
+      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve": {
+       "en": "The canal comes BEFORE the eardrum (it leads to it), and the ossicles come before the cochlea.",
+       "zh": "耳道在鼓膜前面（通向鼓膜），听小骨在耳蜗前面。"
+      },
+      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna": {
+       "en": "This is the right list but backwards, from the brain outwards.",
+       "zh": "顺序对，但反过来了，是从大脑往外。"
+      }
+     },
+     "qzh": "声音进入耳朵的正确顺序是哪个？",
+     "ozh": {
+      "pinna, auditory canal, eardrum, ossicles, cochlea, auditory nerve": "耳廓、耳道、鼓膜、听小骨、耳蜗、听神经",
+      "eardrum, pinna, cochlea, ossicles, auditory canal, auditory nerve": "鼓膜、耳廓、耳蜗、听小骨、耳道、听神经",
+      "pinna, eardrum, auditory canal, cochlea, ossicles, auditory nerve": "耳廓、鼓膜、耳道、耳蜗、听小骨、听神经",
+      "auditory nerve, cochlea, ossicles, eardrum, auditory canal, pinna": "听神经、耳蜗、听小骨、鼓膜、耳道、耳廓"
+     },
+     "example": {
+      "en": "Path of sound: pinna catches it → ear canal → eardrum vibrates → ossicles make it bigger → cochlea turns it into electrical signals → nerve → brain.",
+      "zh": "声音路径：耳廓 → 耳道 → 鼓膜振动 → 听小骨放大 → 耳蜗变成电信号 → 神经 → 大脑。"
+     },
+     "img": "lyra/b3-ear.svg"
+    },
+    {
+     "q": "How many hydrogen atoms are in 2H₂O?",
+     "qzh": "2H₂O 中有几个氢原子？",
+     "options": [
+      "4",
+      "2",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "2 molecules × 2 hydrogen atoms = 4.",
+      "zh": "2 个分子 × 2 个氢原子 = 4。"
+     },
+     "wrong": {
+      "2": {
+       "en": "That is only one molecule's hydrogen. There are 2 molecules.",
+       "zh": "那只是一个分子的氢，一共有 2 个分子。"
+      },
+      "3": {
+       "en": "3 is the total atoms in ONE water molecule.",
+       "zh": "3 是一个水分子的总原子数。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270128-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MG",
+   "title": {
+    "en": "Maths homework · MG3, MG4",
+    "zh": "数学作业 · MG3, MG4"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MG3, MG4), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MG3, MG4），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on y = mx and gradient; y = x + c and y = mx + c.",
+    "zh": "我现在能回答关于y = mx 与斜率；y = x + c 与 y = mx + c的问题。"
+   },
+   "questions": [
+    {
+     "q": "What is the gradient of the line y = −2x + 5?",
+     "qzh": "直线 y = −2x + 5 的斜率是多少？",
+     "options": [
+      "5",
+      "2",
+      "3",
+      "−2"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "In y = mx + c, m is the gradient. Here m = −2: the line goes down 2 for every 1 to the right.",
+      "zh": "在 y = mx + c 中，m 是斜率。这里 m = −2：每向右 1，直线向下 2。"
+     },
+     "wrong": {
+      "5": {
+       "en": "5 is where the line crosses the y-axis (the intercept), not the gradient.",
+       "zh": "5 是直线和 y 轴的交点（截距），不是斜率。"
+      },
+      "2": {
+       "en": "Keep the sign: the gradient is the number in front of x, with its sign.",
+       "zh": "保留符号：斜率是 x 前面的数，连同符号。"
+      },
+      "3": {
+       "en": "Do not add them. The gradient is just the number multiplying x.",
+       "zh": "不要相加。斜率就是乘 x 的那个数。"
+      }
+     }
+    },
+    {
+     "q": "What is the gradient of the line y = −x − 4?",
+     "qzh": "直线 y = −x − 4 的斜率是多少？",
+     "options": [
+      "−4",
+      "1",
+      "−1",
+      "−5"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "In y = mx + c, m is the gradient. Here m = −1: the line goes down 1 for every 1 to the right.",
+      "zh": "在 y = mx + c 中，m 是斜率。这里 m = −1：每向右 1，直线向下 1。"
+     },
+     "wrong": {
+      "−4": {
+       "en": "−4 is where the line crosses the y-axis (the intercept), not the gradient.",
+       "zh": "−4 是直线和 y 轴的交点（截距），不是斜率。"
+      },
+      "1": {
+       "en": "Keep the sign: the gradient is the number in front of x, with its sign.",
+       "zh": "保留符号：斜率是 x 前面的数，连同符号。"
+      },
+      "−5": {
+       "en": "Do not add them. The gradient is just the number multiplying x.",
+       "zh": "不要相加。斜率就是乘 x 的那个数。"
+      }
+     }
+    },
+    {
+     "q": "Is the point (2, 5) on the line y = 3x − 1?",
+     "qzh": "点 (2, 5) 在直线 y = 3x − 1 上吗？",
+     "options": [
+      "yes",
+      "no"
+     ],
+     "answer": 0,
+     "ozh": {
+      "yes": "是",
+      "no": "不是"
+     },
+     "why": {
+      "en": "Put x = 2 in: y = 3 × 2 − 1 = 5. That matches y = 5, so yes.",
+      "zh": "代入 x = 2：y = 3 × 2 − 1 = 5。和 y = 5相等，所以在。"
+     },
+     "wrong": {
+      "no": {
+       "en": "Substitute x = 2: the rule gives y = 5.",
+       "zh": "代入 x = 2：规则得到 y = 5。"
+      }
+     }
+    },
+    {
+     "q": "Where does the line y = 3x − 2 cross the y-axis?",
+     "qzh": "直线 y = 3x − 2 和 y 轴交于哪里？",
+     "options": [
+      "(−2, 0)",
+      "(0, 3)",
+      "(0, −2)",
+      "(0, 2)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "When x = 0, y = 3 × 0 − 2 = −2. So it crosses at (0, −2).",
+      "zh": "当 x = 0 时，y = 3 × 0 − 2 = −2。所以交点是 (0, −2)。"
+     },
+     "wrong": {
+      "(−2, 0)": {
+       "en": "That point is on the x-axis. The y-axis is where x = 0.",
+       "zh": "那个点在 x 轴上。y 轴上 x = 0。"
+      },
+      "(0, 3)": {
+       "en": "3 is the gradient. The intercept is the number on its own, c = −2.",
+       "zh": "3 是斜率。截距是单独的那个数，c = −2。"
+      },
+      "(0, 2)": {
+       "en": "Keep the sign of c.",
+       "zh": "保留 c 的符号。"
+      }
+     }
+    },
+    {
+     "q": "Where does the line y = x + 4 cross the y-axis?",
+     "qzh": "直线 y = x + 4 和 y 轴交于哪里？",
+     "options": [
+      "(4, 0)",
+      "(0, 1)",
+      "(0, 4)",
+      "(0, −4)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "When x = 0, y = 1 × 0 + 4 = 4. So it crosses at (0, 4).",
+      "zh": "当 x = 0 时，y = 1 × 0 + 4 = 4。所以交点是 (0, 4)。"
+     },
+     "wrong": {
+      "(4, 0)": {
+       "en": "That point is on the x-axis. The y-axis is where x = 0.",
+       "zh": "那个点在 x 轴上。y 轴上 x = 0。"
+      },
+      "(0, 1)": {
+       "en": "1 is the gradient. The intercept is the number on its own, c = 4.",
+       "zh": "1 是斜率。截距是单独的那个数，c = 4。"
+      },
+      "(0, −4)": {
+       "en": "Keep the sign of c.",
+       "zh": "保留 c 的符号。"
+      }
+     }
+    },
+    {
+     "q": "Is the point (1, 2) on the line y = −2x + 3?",
+     "qzh": "点 (1, 2) 在直线 y = −2x + 3 上吗？",
+     "options": [
+      "yes",
+      "no"
+     ],
+     "answer": 1,
+     "ozh": {
+      "yes": "是",
+      "no": "不是"
+     },
+     "why": {
+      "en": "Put x = 1 in: y = −2 × 1 + 3 = 1. That is not y = 2, so no.",
+      "zh": "代入 x = 1：y = −2 × 1 + 3 = 1。不等于 y = 2，所以不在。"
+     },
+     "wrong": {
+      "yes": {
+       "en": "Substitute x = 1: the rule gives y = 1.",
+       "zh": "代入 x = 1：规则得到 y = 1。"
+      }
+     }
+    },
+    {
+     "q": "Where does the line y = −2x + 5 cross the y-axis?",
+     "qzh": "直线 y = −2x + 5 和 y 轴交于哪里？",
+     "options": [
+      "(5, 0)",
+      "(0, −2)",
+      "(0, 5)",
+      "(0, −5)"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "When x = 0, y = −2 × 0 + 5 = 5. So it crosses at (0, 5).",
+      "zh": "当 x = 0 时，y = −2 × 0 + 5 = 5。所以交点是 (0, 5)。"
+     },
+     "wrong": {
+      "(5, 0)": {
+       "en": "That point is on the x-axis. The y-axis is where x = 0.",
+       "zh": "那个点在 x 轴上。y 轴上 x = 0。"
+      },
+      "(0, −2)": {
+       "en": "−2 is the gradient. The intercept is the number on its own, c = 5.",
+       "zh": "−2 是斜率。截距是单独的那个数，c = 5。"
+      },
+      "(0, −5)": {
+       "en": "Keep the sign of c.",
+       "zh": "保留 c 的符号。"
+      }
+     }
+    },
+    {
+     "q": "What is the gradient of the line y = 3x + 1?",
+     "qzh": "直线 y = 3x + 1 的斜率是多少？",
+     "options": [
+      "1",
+      "−3",
+      "4",
+      "3"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "In y = mx + c, m is the gradient. Here m = 3: the line goes up 3 for every 1 to the right.",
+      "zh": "在 y = mx + c 中，m 是斜率。这里 m = 3：每向右 1，直线向上 3。"
+     },
+     "wrong": {
+      "1": {
+       "en": "1 is where the line crosses the y-axis (the intercept), not the gradient.",
+       "zh": "1 是直线和 y 轴的交点（截距），不是斜率。"
+      },
+      "−3": {
+       "en": "Keep the sign: the gradient is the number in front of x, with its sign.",
+       "zh": "保留符号：斜率是 x 前面的数，连同符号。"
+      },
+      "4": {
+       "en": "Do not add them. The gradient is just the number multiplying x.",
+       "zh": "不要相加。斜率就是乘 x 的那个数。"
+      }
+     }
+    },
+    {
+     "q": "What is the gradient of the line y = 4x − 3?",
+     "qzh": "直线 y = 4x − 3 的斜率是多少？",
+     "options": [
+      "4",
+      "−3",
+      "−4",
+      "1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "In y = mx + c, m is the gradient. Here m = 4: the line goes up 4 for every 1 to the right.",
+      "zh": "在 y = mx + c 中，m 是斜率。这里 m = 4：每向右 1，直线向上 4。"
+     },
+     "wrong": {
+      "−3": {
+       "en": "−3 is where the line crosses the y-axis (the intercept), not the gradient.",
+       "zh": "−3 是直线和 y 轴的交点（截距），不是斜率。"
+      },
+      "−4": {
+       "en": "Keep the sign: the gradient is the number in front of x, with its sign.",
+       "zh": "保留符号：斜率是 x 前面的数，连同符号。"
+      },
+      "1": {
+       "en": "Do not add them. The gradient is just the number multiplying x.",
+       "zh": "不要相加。斜率就是乘 x 的那个数。"
+      }
+     }
+    },
+    {
+     "q": "What is the gradient of the line y = 5x − 2?",
+     "qzh": "直线 y = 5x − 2 的斜率是多少？",
+     "options": [
+      "−2",
+      "5",
+      "−5",
+      "3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "In y = mx + c, m is the gradient. Here m = 5: the line goes up 5 for every 1 to the right.",
+      "zh": "在 y = mx + c 中，m 是斜率。这里 m = 5：每向右 1，直线向上 5。"
+     },
+     "wrong": {
+      "−2": {
+       "en": "−2 is where the line crosses the y-axis (the intercept), not the gradient.",
+       "zh": "−2 是直线和 y 轴的交点（截距），不是斜率。"
+      },
+      "−5": {
+       "en": "Keep the sign: the gradient is the number in front of x, with its sign.",
+       "zh": "保留符号：斜率是 x 前面的数，连同符号。"
+      },
+      "3": {
+       "en": "Do not add them. The gradient is just the number multiplying x.",
+       "zh": "不要相加。斜率就是乘 x 的那个数。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270129-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "D",
+   "title": {
+    "en": "Science homework · D3, B4",
+    "zh": "科学作业 · D3, B4"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (D3, B4), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（D3, B4），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on conservation of mass and balancing; light: sources and materials.",
+    "zh": "我现在能回答关于质量守恒与配平；光：光源和材料的问题。"
+   },
+   "questions": [
+    {
+     "q": "A material that lets light pass through clearly is...",
+     "options": [
+      "translucent",
+      "opaque",
+      "transparent",
+      "luminous"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Clearly through = transparent (like window glass).",
+      "zh": "能看清 = 透明（像窗玻璃）。"
+     },
+     "wrong": {
+      "translucent": {
+       "en": "Translucent lets SOME light through but scatters it, so you cannot see clearly (like frosted glass).",
+       "zh": "半透明让部分光通过但会散开，所以看不清（像磨砂玻璃）。"
+      },
+      "opaque": {
+       "en": "Opaque lets NO light through.",
+       "zh": "不透明一点光都不让通过。"
+      },
+      "luminous": {
+       "en": "Luminous means it makes its own light, not that light passes through it.",
+       "zh": "发光是自己会发光，不是光能穿过。"
+      }
+     },
+     "qzh": "能让光清楚地穿过的材料是……",
+     "ozh": {
+      "translucent": "半透明的",
+      "opaque": "不透明的",
+      "transparent": "透明的",
+      "luminous": "发光的"
+     },
+     "example": {
+      "en": "Clear window = transparent (see through clearly). Frosted bathroom glass = translucent (light through, blurry). Wooden door = opaque (no light through).",
+      "zh": "透明窗 = 透明。磨砂玻璃 = 半透明（有光但模糊）。木门 = 不透明。"
+     },
+     "img": "lyra/b4-translucent.svg"
+    },
+    {
+     "q": "12 g of carbon burns with 32 g of oxygen. What mass of carbon dioxide is made?",
+     "qzh": "12 g 碳和 32 g 氧燃烧，生成多少克二氧化碳？",
+     "options": [
+      "44 g",
+      "20 g",
+      "32 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Mass is conserved: 12 + 32 = 44 g.",
+      "zh": "质量守恒：12 + 32 = 44 g。"
+     },
+     "wrong": {
+      "20 g": {
+       "en": "You subtracted (32 − 12). Atoms are added together, never taken away.",
+       "zh": "你用了减法（32 − 12）。原子是加在一起的，不会减少。"
+      },
+      "32 g": {
+       "en": "That is only the oxygen. The carbon atoms are in the product too.",
+       "zh": "那只是氧的质量。碳原子也在产物里。"
+      }
+     }
+    },
+    {
+     "q": "A brick wall is...",
+     "options": [
+      "translucent",
+      "opaque"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Opaque materials let NO light through. A brick wall blocks all light and makes a sharp shadow.",
+      "zh": "不透明的材料一点光都不透。砖墙挡住所有光，形成清楚的影子。"
+     },
+     "wrong": {
+      "translucent": {
+       "en": "Translucent materials let SOME light through (like frosted glass). No light gets through bricks.",
+       "zh": "半透明材料会透一些光（像磨砂玻璃）。砖墙一点光都不透。"
+      }
+     },
+     "qzh": "砖墙是……",
+     "ozh": {
+      "translucent": "半透明的",
+      "opaque": "不透明的"
+     }
+    },
+    {
+     "q": "Magnesium 2.4 g makes 4.0 g of magnesium oxide. What mass of oxygen joined?",
+     "qzh": "2.4 g 镁生成 4.0 g 氧化镁。结合了多少克氧？",
+     "options": [
+      "1.6 g",
+      "6.4 g",
+      "4.0 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Oxygen = 4.0 − 2.4 = 1.6 g.",
+      "zh": "氧 = 4.0 − 2.4 = 1.6 g。"
+     },
+     "wrong": {
+      "6.4 g": {
+       "en": "You added 4.0 + 2.4. The 4.0 g already includes the magnesium, so subtract.",
+       "zh": "你算的是 4.0 + 2.4。4.0 g 已经包含镁，所以要减。"
+      },
+      "4.0 g": {
+       "en": "4.0 g is the whole product, magnesium and oxygen together.",
+       "zh": "4.0 g 是整个产物，镁和氧加在一起。"
+      }
+     }
+    },
+    {
+     "q": "When balancing, you are allowed to change...",
+     "qzh": "配平时，可以改……",
+     "options": [
+      "the big numbers in front of formulae",
+      "the small numbers in formulae",
+      "the names of the substances"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the big numbers in front of formulae": "化学式前面的大数字",
+      "the small numbers in formulae": "化学式里的小数字",
+      "the names of the substances": "物质的名称"
+     },
+     "why": {
+      "en": "Only the coefficients change. Changing small numbers would make a different substance.",
+      "zh": "只能改系数。改小数字就变成另一种物质了。"
+     },
+     "wrong": {
+      "the small numbers in formulae": {
+       "en": "H₂O is water but H₂O₂ is hydrogen peroxide: changing small numbers changes the substance.",
+       "zh": "H₂O 是水，H₂O₂ 是过氧化氢：改小数字就改变了物质。"
+      },
+      "the names of the substances": {
+       "en": "The substances are fixed by the experiment. You only change how many.",
+       "zh": "物质由实验决定，只能改数量。"
+      }
+     }
+    },
+    {
+     "q": "The Sun is...",
+     "options": [
+      "luminous",
+      "non-luminous",
+      "opaque",
+      "laterally inverted"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The Sun produces its own light.",
+      "zh": "太阳自己发光。"
+     },
+     "wrong": {
+      "non-luminous": {
+       "en": "Non-luminous objects only REFLECT light. The Sun makes its own light by nuclear reactions.",
+       "zh": "不发光的物体只反射光。太阳靠核反应自己发光。"
+      },
+      "opaque": {
+       "en": "Opaque is about blocking light that passes through. The question is whether it makes light.",
+       "zh": "不透明讲的是挡住穿过的光。题目问的是它会不会发光。"
+      },
+      "laterally inverted": {
+       "en": "Laterally inverted describes a mirror image, not the Sun.",
+       "zh": "左右颠倒描述的是镜像，不是太阳。"
+      }
+     },
+     "qzh": "太阳是……",
+     "ozh": {
+      "luminous": "发光的",
+      "non-luminous": "不发光的",
+      "opaque": "不透明的",
+      "laterally inverted": "左右颠倒的"
+     },
+     "example": {
+      "en": "The Sun and a lamp make their own light (luminous). The Moon and this page only reflect light (non-luminous).",
+      "zh": "太阳和台灯自己发光（发光体）。月亮和书页只是反射光（非发光体）。"
+     },
+     "img": "lyra/b4-luminous.svg"
+    },
+    {
+     "q": "The Moon is...",
+     "options": [
+      "luminous",
+      "non-luminous"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "It reflects sunlight. It does not make its own light.",
+      "zh": "它反射太阳光，自己不发光。"
+     },
+     "wrong": {
+      "luminous": {
+       "en": "Luminous objects MAKE their own light, like the Sun. The Moon only reflects sunlight.",
+       "zh": "发光体自己发光，比如太阳。月亮只是反射阳光。"
+      }
+     },
+     "qzh": "月亮是……",
+     "ozh": {
+      "luminous": "发光的",
+      "non-luminous": "不发光的"
+     }
+    },
+    {
+     "q": "Frosted glass lets light through but you cannot see clearly through it. It is...",
+     "options": [
+      "translucent",
+      "transparent",
+      "opaque",
+      "luminous"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Translucent = light passes through but scatters.",
+      "zh": "半透明 = 光能通过但会散开。"
+     },
+     "wrong": {
+      "transparent": {
+       "en": "Transparent means you can see clearly through it. Frosted glass is blurry on purpose.",
+       "zh": "透明是能清楚看过去。磨砂玻璃故意做成模糊的。"
+      },
+      "opaque": {
+       "en": "Opaque blocks ALL light, but frosted glass still lets light into the bathroom.",
+       "zh": "不透明会挡住所有光，但磨砂玻璃还是让光进到浴室。"
+      },
+      "luminous": {
+       "en": "Luminous means it makes its own light. Glass does not.",
+       "zh": "发光是自己发光，玻璃不会。"
+      }
+     },
+     "qzh": "磨砂玻璃能透光，但看不清楚后面。它是……",
+     "ozh": {
+      "translucent": "半透明的",
+      "transparent": "透明的",
+      "opaque": "不透明的",
+      "luminous": "发光的"
+     },
+     "example": {
+      "en": "Clear window = transparent (see through clearly). Frosted bathroom glass = translucent (light through, blurry). Wooden door = opaque (no light through).",
+      "zh": "透明窗 = 透明。磨砂玻璃 = 半透明（有光但模糊）。木门 = 不透明。"
+     },
+     "img": "lyra/b4-translucent.svg"
+    },
+    {
+     "q": "Is N₂ + H₂ → 2NH₃ balanced?",
+     "qzh": "N₂ + H₂ → 2NH₃ 配平了吗？",
+     "options": [
+      "no: hydrogen is 2 on the left, 6 on the right",
+      "yes",
+      "no: nitrogen is 1 on the left"
+     ],
+     "answer": 0,
+     "ozh": {
+      "no: hydrogen is 2 on the left, 6 on the right": "没有：氢左边 2 个，右边 6 个",
+      "yes": "是",
+      "no: nitrogen is 1 on the left": "没有：氮左边 1 个"
+     },
+     "why": {
+      "en": "N: 2 and 2, fine. H: left 2, right 2 × 3 = 6. Not balanced. (It needs 3H₂.)",
+      "zh": "N：2 和 2，没问题。H：左边 2，右边 2 × 3 = 6。没配平。（需要 3H₂。）"
+     },
+     "wrong": {
+      "yes": {
+       "en": "Count hydrogen: 2 on the left, 6 on the right.",
+       "zh": "数氢：左边 2 个，右边 6 个。"
+      },
+      "no: nitrogen is 1 on the left": {
+       "en": "N₂ has 2 nitrogen atoms, and 2NH₃ also has 2. Nitrogen is fine.",
+       "zh": "N₂ 有 2 个氮原子，2NH₃ 也有 2 个。氮没问题。"
+      }
+     }
+    },
+    {
+     "q": "Which is NON-luminous?",
+     "options": [
+      "the Sun",
+      "the Moon",
+      "a torch that is on",
+      "a candle flame"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The Moon does not make light. We see it by reflected sunlight.",
+      "zh": "月亮不发光，我们看到的是它反射的太阳光。"
+     },
+     "wrong": {
+      "the Sun": {
+       "en": "The Sun MAKES its own light, so it is luminous.",
+       "zh": "太阳自己发光，是光源。"
+      },
+      "a torch that is on": {
+       "en": "A torch that is on makes its own light: luminous.",
+       "zh": "开着的手电筒自己发光：是光源。"
+      },
+      "a candle flame": {
+       "en": "A flame makes its own light: luminous.",
+       "zh": "火焰自己发光：是光源。"
+      }
+     },
+     "qzh": "哪个不会自己发光？",
+     "ozh": {
+      "the Sun": "太阳",
+      "the Moon": "月亮",
+      "a torch that is on": "开着的手电筒",
+      "a candle flame": "蜡烛的火焰"
+     },
+     "example": {
+      "en": "The Sun and a lamp make their own light (luminous). The Moon and this page only reflect light (non-luminous).",
+      "zh": "太阳和台灯自己发光（发光体）。月亮和书页只是反射光（非发光体）。"
+     },
+     "img": "lyra/b4-luminous.svg"
+    }
+   ]
+  },
+  {
+   "id": "hw-20270130-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "A",
+   "title": {
+    "en": "Science homework · A6, A7, A8",
+    "zh": "科学作业 · A6, A7, A8"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (A6, A7, A8), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（A6, A7, A8），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on chemical and physical changes; states of matter, melting and boiling points; planning an investigation.",
+    "zh": "我现在能回答关于化学变化和物理变化；物质的状态、熔点和沸点；设计实验的问题。"
+   },
+   "questions": [
+    {
+     "q": "Aluminium melts at 660 °C, boils at 2520 °C. At 1500 °C it is...",
+     "options": [
+      "solid",
+      "liquid",
+      "gas",
+      "a compound"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1500 is above 660 (melted) but below 2520 (not boiling). Between = liquid.",
+      "zh": "1500 高于 660（已熔化），低于 2520（没沸腾）。在中间 = 液体。"
+     },
+     "wrong": {
+      "solid": {
+       "en": "Below 660 °C it would be solid. 1500 °C is ABOVE the melting point, so it has melted.",
+       "zh": "低于 660 °C 才是固体。1500 °C 高于熔点，已经熔化了。"
+      },
+      "gas": {
+       "en": "It only becomes a gas above 2520 °C. 1500 °C is below the boiling point.",
+       "zh": "要高于 2520 °C 才变成气体。1500 °C 低于沸点。"
+      },
+      "a compound": {
+       "en": "Aluminium is an element, and heating does not change that. The question is about its STATE.",
+       "zh": "铝是单质，加热不会改变这一点。题目问的是状态。"
+      }
+     },
+     "qzh": "铝在 660 °C 熔化，在 2520 °C 沸腾。在 1500 °C 时它是……",
+     "ozh": {
+      "solid": "固体",
+      "liquid": "液体",
+      "gas": "气体",
+      "a compound": "化合物"
+     },
+     "example": {
+      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
+      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
+     },
+     "img": "lyra/a7-rule.svg"
+    },
+    {
+     "q": "Bubbles of a new gas appear when two liquids are mixed. This is a sign of a...",
+     "options": [
+      "chemical change",
+      "physical change",
+      "melting point",
+      "fair test"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A new gas appearing means a NEW substance was made, which is the sign of a chemical change. (Other signs: colour change, heat or light given out, a new solid.)",
+      "zh": "出现新的气体表示生成了新物质，这是化学变化的标志。（其他标志：颜色变化、放热或发光、生成新固体。）"
+     },
+     "wrong": {
+      "physical change": {
+       "en": "A physical change makes no new substance. New gas bubbles mean something new was made.",
+       "zh": "物理变化不产生新物质。新的气泡表示有新东西生成。"
+      },
+      "melting point": {
+       "en": "Melting point is a temperature, not a sign of a reaction.",
+       "zh": "熔点是一个温度，不是反应的标志。"
+      },
+      "fair test": {
+       "en": "A fair test is a way of planning an experiment, not something you observe.",
+       "zh": "公平测试是设计实验的方法，不是观察到的现象。"
+      }
+     },
+     "qzh": "两种液体混合时冒出了新气体的气泡。这是……的标志。",
+     "ozh": {
+      "chemical change": "化学变化",
+      "physical change": "物理变化",
+      "melting point": "熔点",
+      "fair test": "公平测试"
+     },
+     "example": {
+      "en": "Melting ice = physical (it can go back, still water). Baking a cake = chemical (a new substance, you cannot un-bake it).",
+      "zh": "冰融化 = 物理变化（还能变回去，还是水）。烤蛋糕 = 化学变化（产生新物质，不能变回去）。"
+     },
+     "img": "lyra/a6-chemical.svg"
+    },
+    {
+     "q": "Gas turning into a liquid is called...",
+     "options": [
+      "condensing",
+      "freezing",
+      "melting",
+      "boiling"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Gas → liquid = condensing.",
+      "zh": "气体 → 液体 = 冷凝。"
+     },
+     "wrong": {
+      "freezing": {
+       "en": "Freezing is liquid → solid.",
+       "zh": "凝固是液体 → 固体。"
+      },
+      "melting": {
+       "en": "Melting is solid → liquid.",
+       "zh": "熔化是固体 → 液体。"
+      },
+      "boiling": {
+       "en": "Boiling is liquid → gas, the opposite.",
+       "zh": "沸腾是液体 → 气体，正相反。"
+      }
+     },
+     "qzh": "气体变成液体叫……",
+     "ozh": {
+      "condensing": "凝结",
+      "freezing": "凝固",
+      "melting": "熔化",
+      "boiling": "沸腾"
+     },
+     "example": {
+      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
+      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
+     },
+     "img": "lyra/a1-particles.svg"
+    },
+    {
+     "q": "Which TWO elements are liquids at 1000 °C?",
+     "options": [
+      "aluminium and magnesium",
+      "aluminium and aluminium",
+      "iron and mercury",
+      "mercury and magnesium"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Liquid = hotter than the melting point but colder than the boiling point. Aluminium: 660 to 2520. Magnesium: 650 to 1100. 1000 is inside both.",
+      "zh": "液体 = 比熔点高、比沸点低。铝：660 到 2520。镁：650 到 1100。1000 在两个范围里面。"
+     },
+     "context": "Melting point / boiling point (°C): aluminium 660 / 2520, iron 1540 / 2760, magnesium 650 / 1100, mercury -39 / 357",
+     "wrong": {
+      "aluminium and aluminium": {
+       "en": "This names the same element twice. The question asks for TWO different elements.",
+       "zh": "这把同一种元素说了两次。题目要两种不同的元素。"
+      },
+      "iron and mercury": {
+       "en": "Iron melts at about 1538 °C, so at 1000 °C it is still SOLID. Mercury boils at 357 °C, so at 1000 °C it is a GAS.",
+       "zh": "铁约 1538 °C 才熔化，1000 °C 时还是固体。汞 357 °C 就沸腾，1000 °C 时是气体。"
+      },
+      "mercury and magnesium": {
+       "en": "Magnesium is liquid at 1000 °C, but mercury boils at 357 °C, so it is a GAS by 1000 °C.",
+       "zh": "镁在 1000 °C 是液体，但汞 357 °C 就沸腾，到 1000 °C 是气体。"
+      }
+     },
+     "qzh": "在 1000 °C 时，哪两种元素是液体？",
+     "ozh": {
+      "aluminium and magnesium": "铝和镁",
+      "aluminium and aluminium": "铝和铝",
+      "iron and mercury": "铁和汞",
+      "mercury and magnesium": "汞和镁"
+     },
+     "example": {
+      "en": "Below the melting point = solid. Between melting and boiling point = liquid. Above the boiling point = gas. Water: melts at 0 °C, boils at 100 °C, so at 50 °C it is liquid.",
+      "zh": "低于熔点 = 固体。熔点到沸点之间 = 液体。高于沸点 = 气体。水 0 °C 熔化，100 °C 沸腾，所以 50 °C 是液体。"
+     },
+     "img": "lyra/a7-rule.svg"
+    },
+    {
+     "q": "Put in order, smallest first: 12, -39, 0, -100, -5",
+     "options": [
+      "-100, -39, -5, 0, 12",
+      "-100, 0, -39, -5, 12",
+      "0, -5, -39, -100, 12",
+      "-5, -39, -100, 0, 12"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Negative numbers are smaller than 0. The bigger the number after the minus sign, the SMALLER it is: -100 < -39 < -5 < 0 < 12.",
+      "zh": "负数比 0 小。负号后面的数越大，这个数越小：-100 < -39 < -5 < 0 < 12。"
+     },
+     "wrong": {
+      "-100, 0, -39, -5, 12": {
+       "en": "0 is bigger than every negative number, so it must come after −39 and −5.",
+       "zh": "0 比所有负数都大，所以要排在 −39 和 −5 后面。"
+      },
+      "0, -5, -39, -100, 12": {
+       "en": "This orders the negatives as if they were positive. On a number line, −100 is furthest LEFT, so it is the smallest.",
+       "zh": "这把负数当成正数来排了。在数轴上 −100 在最左边，所以最小。"
+      },
+      "-5, -39, -100, 0, 12": {
+       "en": "−5 is the BIGGEST negative here (closest to 0), not the smallest. −100 is the smallest.",
+       "zh": "−5 是这里最大的负数（最靠近 0），不是最小的。−100 最小。"
+      }
+     },
+     "qzh": "从小到大排列：12、-39、0、-100、-5"
+    },
+    {
+     "q": "In a fair test, the thing you CHANGE is the...",
+     "options": [
+      "independent variable",
+      "control variable"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "In a fair test you CHANGE one thing, the independent variable, MEASURE one thing (dependent), and keep everything else the SAME (control variables).",
+      "zh": "公平测试里你改变一样东西（自变量），测量一样东西（因变量），其他都保持不变（控制变量）。"
+     },
+     "wrong": {
+      "control variable": {
+       "en": "Control variables are the things you keep the SAME, not the one you change.",
+       "zh": "控制变量是保持不变的东西，不是你改变的那个。"
+      }
+     },
+     "qzh": "在公平测试里，你改变的东西叫……",
+     "ozh": {
+      "independent variable": "自变量",
+      "control variable": "控制变量"
+     }
+    },
+    {
+     "q": "In a liquid, the particles are...",
+     "options": [
+      "touching but random, and they slide",
+      "in neat rows, only wiggling",
+      "far apart and moving fast",
+      "not moving at all"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Solid = neat rows. Liquid = touching, random, sliding. Gas = far apart.",
+      "zh": "固体 = 整齐排列。液体 = 挨着、随机、滑动。气体 = 离得很远。"
+     },
+     "wrong": {
+      "in neat rows, only wiggling": {
+       "en": "Neat rows that only vibrate describes a SOLID.",
+       "zh": "整齐排列、只能振动的是固体。"
+      },
+      "far apart and moving fast": {
+       "en": "Far apart and fast describes a GAS.",
+       "zh": "离得远、运动快的是气体。"
+      },
+      "not moving at all": {
+       "en": "Particles are ALWAYS moving, even in a solid (they vibrate).",
+       "zh": "粒子一直在运动，就算在固体里也在振动。"
+      }
+     },
+     "qzh": "在液体里，粒子……",
+     "ozh": {
+      "touching but random, and they slide": "互相接触但杂乱，能滑动",
+      "in neat rows, only wiggling": "整齐排列，只能振动",
+      "far apart and moving fast": "离得很远，运动很快",
+      "not moving at all": "完全不动"
+     },
+     "example": {
+      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
+      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
+     },
+     "img": "lyra/a1-particles.svg"
+    },
+    {
+     "q": "Bubbles of a new gas appear. This is a sign of a...",
+     "options": [
+      "physical change",
+      "chemical change"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A new gas appearing means a NEW substance was made, which is a chemical change.",
+      "zh": "出现新气体表示生成了新物质，这是化学变化。"
+     },
+     "wrong": {
+      "physical change": {
+       "en": "A physical change makes no new substance. The bubbles here are a new gas that was not there before.",
+       "zh": "物理变化不产生新物质。这里的气泡是原来没有的新气体。"
+      }
+     },
+     "qzh": "出现了新气体的气泡。这是……的标志。",
+     "ozh": {
+      "physical change": "物理变化",
+      "chemical change": "化学变化"
+     }
+    },
+    {
+     "q": "What does a magnet show about the iron + sulfur MIXTURE and iron SULFIDE?",
+     "options": [
+      "It pulls iron out of both.",
+      "It pulls iron out of the mixture, but not out of iron sulfide.",
+      "It cannot pull iron out of either.",
+      "It pulls the sulfur out."
+     ],
+     "answer": 1,
+     "why": {
+      "en": "In the mixture the iron is not joined, so the magnet pulls it out. In iron sulfide the iron is joined to sulfur, so it is a new substance.",
+      "zh": "混合物里的铁没有结合，磁铁能吸出来。硫化亚铁里的铁和硫结合了，是新物质，吸不出来。"
+     },
+     "wrong": {
+      "It pulls iron out of both.": {
+       "en": "In iron sulfide the iron is chemically JOINED to sulfur. Iron sulfide is a new substance and is not magnetic.",
+       "zh": "硫化亚铁里的铁和硫是化学结合的。硫化亚铁是新物质，没有磁性。"
+      },
+      "It cannot pull iron out of either.": {
+       "en": "In the mixture the iron is free (not joined), so the magnet CAN pull it out.",
+       "zh": "混合物里的铁是自由的（没有结合），所以磁铁可以吸出来。"
+      },
+      "It pulls the sulfur out.": {
+       "en": "Sulfur is not magnetic. Only the iron is.",
+       "zh": "硫没有磁性，只有铁有。"
+      }
+     },
+     "qzh": "关于铁和硫的混合物以及硫化亚铁，磁铁能说明什么？",
+     "ozh": {
+      "It pulls iron out of both.": "两种里的铁都能吸出来。",
+      "It pulls iron out of the mixture, but not out of iron sulfide.": "能把混合物里的铁吸出来，但吸不出硫化亚铁里的铁。",
+      "It cannot pull iron out of either.": "两种里的铁都吸不出来。",
+      "It pulls the sulfur out.": "能把硫吸出来。"
+     },
+     "example": {
+      "en": "Iron + sulfur just mixed: a magnet still pulls the iron out. After heating they join into iron sulfide, a new compound, and the magnet no longer picks it up.",
+      "zh": "铁和硫只是混合时，磁铁能把铁吸出来。加热后变成硫化铁（新的化合物），磁铁就吸不动了。"
+     },
+     "img": "lyra/a6-iron-sulfur.svg"
+    },
+    {
+     "q": "In a fair test, the variables you keep the SAME are the...",
+     "options": [
+      "independent variable",
+      "dependent variable",
+      "results",
+      "control variables"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "C-M-S: Change one, Measure one, keep the rest the Same (control).",
+      "zh": "C-M-S：改变一个，测量一个，其他保持不变（控制变量）。"
+     },
+     "wrong": {
+      "independent variable": {
+       "en": "The independent variable is the ONE thing you CHANGE.",
+       "zh": "自变量是你改变的那一样。"
+      },
+      "dependent variable": {
+       "en": "The dependent variable is what you MEASURE.",
+       "zh": "因变量是你测量的东西。"
+      },
+      "results": {
+       "en": "Results are the measurements you record, not variables you hold steady.",
+       "zh": "结果是记录的测量值，不是保持不变的变量。"
+      }
+     },
+     "qzh": "在公平测试里，保持不变的变量叫……",
+     "ozh": {
+      "independent variable": "自变量",
+      "dependent variable": "因变量",
+      "results": "结果",
+      "control variables": "控制变量"
+     },
+     "example": {
+      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
+      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
+     },
+     "img": "lyra/a8-fair.svg"
+    }
+   ]
+  },
+  {
+   "id": "hw-20270130-geography",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🌍",
+   "subject": "geography",
+   "part": "GE",
+   "title": {
+    "en": "Geography homework · GE4",
+    "zh": "地理作业 · GE4"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Geography Book pages first (GE4), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读地理课本页面（GE4），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on meanders, floodplains and levees.",
+    "zh": "我现在能回答关于曲流、河漫滩和天然堤的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which of these is a lower course landform?",
+     "qzh": "哪个是下游地貌？",
+     "options": [
+      "levee",
+      "waterfall",
+      "interlocking spur"
+     ],
+     "answer": 0,
+     "ozh": {
+      "levee": "天然堤",
+      "waterfall": "瀑布",
+      "interlocking spur": "交错山嘴"
+     },
+     "why": {
+      "en": "Levees form on the wide, flat floodplain of the lower course.",
+      "zh": "天然堤形成在下游宽阔平坦的河漫滩上。"
+     },
+     "wrong": {
+      "waterfall": {
+       "en": "Waterfalls are upper course landforms.",
+       "zh": "瀑布是上游地貌。"
+      },
+      "interlocking spur": {
+       "en": "Interlocking spurs are in the upper course.",
+       "zh": "交错山嘴在上游。"
+      }
+     }
+    },
+    {
+     "q": "Why is floodplain soil good for farming?",
+     "qzh": "为什么河漫滩的土壤适合种地？",
+     "options": [
+      "floods leave fertile silt on it",
+      "it is very steep",
+      "it is made of hard rock"
+     ],
+     "answer": 0,
+     "ozh": {
+      "floods leave fertile silt on it": "洪水留下肥沃的粉砂",
+      "it is very steep": "它很陡",
+      "it is made of hard rock": "它由硬岩构成"
+     },
+     "why": {
+      "en": "Each flood spreads a new layer of nutrient-rich silt (alluvium) over the land.",
+      "zh": "每次洪水都在土地上铺一层富含营养的新粉砂（冲积物）。"
+     },
+     "wrong": {
+      "it is very steep": {
+       "en": "Floodplains are flat, not steep.",
+       "zh": "河漫滩是平的，不陡。"
+      },
+      "it is made of hard rock": {
+       "en": "It is covered with soft, fertile silt, not bare rock.",
+       "zh": "它覆盖着松软肥沃的粉砂，不是裸露的岩石。"
+      }
+     }
+    },
+    {
+     "q": "How does an oxbow lake finally form?",
+     "qzh": "牛轭湖最后是怎样形成的？",
+     "options": [
+      "a flood cuts through the neck and deposition seals off the old loop",
+      "a waterfall collapses",
+      "the river freezes in winter"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a flood cuts through the neck and deposition seals off the old loop": "洪水冲断曲流颈，沉积封住旧弯道",
+      "a waterfall collapses": "瀑布崩塌",
+      "the river freezes in winter": "河流冬天结冰"
+     },
+     "why": {
+      "en": "The neck of the meander is cut through in a flood. The river takes the short, straight path and deposition blocks off the old bend.",
+      "zh": "洪水冲断曲流颈。河流走又短又直的新路，沉积把旧弯道堵上。"
+     },
+     "wrong": {
+      "a waterfall collapses": {
+       "en": "Waterfalls are in the upper course and form gorges, not lakes.",
+       "zh": "瀑布在上游，形成峡谷，不是湖。"
+      },
+      "the river freezes in winter": {
+       "en": "Freezing does not make oxbow lakes.",
+       "zh": "结冰不会形成牛轭湖。"
+      }
+     }
+    },
+    {
+     "q": "What is an estuary?",
+     "qzh": "什么是河口湾？",
+     "options": [
+      "the mouth of a river where fresh water mixes with tidal sea water",
+      "a lake left by a meander",
+      "the edge of a drainage basin"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the mouth of a river where fresh water mixes with tidal sea water": "淡水与潮汐海水混合的河口",
+      "a lake left by a meander": "曲流留下的湖",
+      "the edge of a drainage basin": "流域的边缘"
+     },
+     "why": {
+      "en": "At an estuary the river meets the sea, and the tide goes in and out, mixing fresh and salt water.",
+      "zh": "在河口湾，河流与大海相接，潮水涨落，淡水和咸水混合。"
+     },
+     "wrong": {
+      "a lake left by a meander": {
+       "en": "That is an oxbow lake.",
+       "zh": "那是牛轭湖。"
+      },
+      "the edge of a drainage basin": {
+       "en": "That is the watershed.",
+       "zh": "那是分水岭。"
+      }
+     }
+    },
+    {
+     "q": "What is found on the INSIDE of a meander bend?",
+     "qzh": "曲流弯道内侧有什么？",
+     "options": [
+      "a slip-off slope",
+      "a river cliff",
+      "a waterfall"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a slip-off slope": "滑走坡",
+      "a river cliff": "河岸崖",
+      "a waterfall": "瀑布"
+     },
+     "why": {
+      "en": "Slow, shallow water on the inside drops sand and gravel, building a gentle slip-off slope.",
+      "zh": "内侧又慢又浅的水放下沙子和砾石，堆成平缓的滑走坡。"
+     },
+     "wrong": {
+      "a river cliff": {
+       "en": "The river cliff is on the OUTSIDE where erosion happens.",
+       "zh": "河岸崖在发生侵蚀的外侧。"
+      },
+      "a waterfall": {
+       "en": "Waterfalls are in the upper course.",
+       "zh": "瀑布在上游。"
+      }
+     }
+    },
+    {
+     "q": "What are levees?",
+     "qzh": "什么是天然堤？",
+     "options": [
+      "raised banks built up by deposits from floods",
+      "deep pools under waterfalls",
+      "small rivers that join a big one"
+     ],
+     "answer": 0,
+     "ozh": {
+      "raised banks built up by deposits from floods": "洪水沉积堆起的高河岸",
+      "deep pools under waterfalls": "瀑布下的深潭",
+      "small rivers that join a big one": "汇入大河的小河"
+     },
+     "why": {
+      "en": "In floods the heaviest load is dropped right next to the channel. Many floods build these deposits into raised banks.",
+      "zh": "洪水时最重的负载放在紧挨河道的地方。多次洪水后堆成高河岸。"
+     },
+     "wrong": {
+      "deep pools under waterfalls": {
+       "en": "Those are plunge pools.",
+       "zh": "那是跌水潭。"
+      },
+      "small rivers that join a big one": {
+       "en": "Those are tributaries.",
+       "zh": "那是支流。"
+      }
+     }
+    },
+    {
+     "q": "Where would you find a river cliff?",
+     "qzh": "在哪里能找到河岸崖？",
+     "options": [
+      "on the outside of a meander",
+      "on the inside of a meander",
+      "at the source"
+     ],
+     "answer": 0,
+     "ozh": {
+      "on the outside of a meander": "曲流外侧",
+      "on the inside of a meander": "曲流内侧",
+      "at the source": "源头"
+     },
+     "why": {
+      "en": "The fast water on the outside of the bend erodes the bank into a steep cliff.",
+      "zh": "弯道外侧的快速水流把河岸侵蚀成陡崖。"
+     },
+     "wrong": {
+      "on the inside of a meander": {
+       "en": "The inside has a gentle slip-off slope.",
+       "zh": "内侧是平缓的滑走坡。"
+      },
+      "at the source": {
+       "en": "Meanders are not found at the source.",
+       "zh": "源头没有曲流。"
+      }
+     }
+    },
+    {
+     "q": "Why is the heaviest material dropped right next to the river in a flood?",
+     "qzh": "为什么洪水时最重的物质放在紧挨河边的地方？",
+     "options": [
+      "the water slows down as soon as it leaves the channel",
+      "the water speeds up on the floodplain",
+      "heavy material floats"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the water slows down as soon as it leaves the channel": "水一离开河道就变慢",
+      "the water speeds up on the floodplain": "水在河漫滩上变快",
+      "heavy material floats": "重的物质会浮起来"
+     },
+     "why": {
+      "en": "Leaving the deep channel, the water spreads out, becomes shallow and slows, so it drops the heaviest load first.",
+      "zh": "离开深河道后，水散开变浅变慢，所以先放下最重的负载。"
+     },
+     "wrong": {
+      "the water speeds up on the floodplain": {
+       "en": "It slows down, which is why it deposits.",
+       "zh": "水是变慢，所以才沉积。"
+      },
+      "heavy material floats": {
+       "en": "Heavy material sinks first.",
+       "zh": "重的物质先沉下去。"
+      }
+     }
+    },
+    {
+     "q": "What happens on the OUTSIDE of a meander bend?",
+     "qzh": "曲流弯道外侧发生什么？",
+     "options": [
+      "fast water erodes the bank, making a river cliff",
+      "slow water deposits sand, making a slip-off slope",
+      "the river stops flowing"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fast water erodes the bank, making a river cliff": "快速的水侵蚀河岸，形成河岸崖",
+      "slow water deposits sand, making a slip-off slope": "缓慢的水沉积沙子，形成滑走坡",
+      "the river stops flowing": "河流停止流动"
+     },
+     "why": {
+      "en": "The fastest, deepest water swings to the outside of the bend and erodes it.",
+      "zh": "最快最深的水甩向弯道外侧并侵蚀它。"
+     },
+     "wrong": {
+      "slow water deposits sand, making a slip-off slope": {
+       "en": "That is the INSIDE of the bend.",
+       "zh": "那是弯道内侧。"
+      },
+      "the river stops flowing": {
+       "en": "The river keeps flowing. It is fastest on the outside.",
+       "zh": "河流一直在流，外侧最快。"
+      }
+     }
+    },
+    {
+     "q": "Why does river water often look brown after heavy rain?",
+     "qzh": "为什么大雨后河水常常是棕色的？",
+     "options": [
+      "lots of silt and clay carried in suspension",
+      "the river is carrying boulders by traction",
+      "the water has dissolved the fish"
+     ],
+     "answer": 0,
+     "ozh": {
+      "lots of silt and clay carried in suspension": "大量悬移的粉砂和黏土",
+      "the river is carrying boulders by traction": "河流在推移大石头",
+      "the water has dissolved the fish": "水把鱼溶解了"
+     },
+     "why": {
+      "en": "Fast flood water picks up fine soil and carries it floating in the water: suspension.",
+      "zh": "湍急的洪水卷起细土，让它浮在水里：悬移。"
+     },
+     "wrong": {
+      "the river is carrying boulders by traction": {
+       "en": "Boulders roll on the bed. They do not colour the water.",
+       "zh": "大石头在河底滚，不会让水变色。"
+      },
+      "the water has dissolved the fish": {
+       "en": "Rivers do not dissolve fish!",
+       "zh": "河水不会溶解鱼！"
       }
      }
     }

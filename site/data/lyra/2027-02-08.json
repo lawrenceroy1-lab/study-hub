@@ -36,9 +36,7 @@
     "B8"
    ],
    "activities": [
-    "hw-20270209-science",
-    "science-1225-task",
-    "science-1224-task"
+    "hw-20270209-science"
    ]
   },
   {
@@ -63,16 +61,14 @@
    "date": "2027-02-11",
    "kind": "homework",
    "title": {
-    "en": "Geography: Globalisation and TNCs + Maths: Algebraic Fractions (Extend); Area of 2-D Shapes",
-    "zh": "地理：全球化与跨国公司 + 数学：代数分式（拓展）；平面图形的面积"
+    "en": "Maths: Algebraic Fractions (Extend); Area of 2-D Shapes",
+    "zh": "数学：代数分式（拓展）；平面图形的面积"
    },
    "book": [
-    "GE6",
     "MF5",
     "MV1"
    ],
    "activities": [
-    "hw-20270211-geography",
     "hw-20270211-maths"
    ]
   },
@@ -88,8 +84,24 @@
     "A2"
    ],
    "activities": [
-    "hw-20270212-science",
-    "science-1226-task"
+    "hw-20270212-science"
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "kind": "homework",
+   "title": {
+    "en": "Science: Chemical Symbols and Formulae; Word Equations and Naming Compounds + Geography: Globalisation and TNCs",
+    "zh": "科学：化学符号和化学式；文字方程式和化合物命名 + 地理：全球化与跨国公司"
+   },
+   "book": [
+    "A4",
+    "A5",
+    "GE6"
+   ],
+   "activities": [
+    "hw-20270213-science",
+    "hw-20270213-geography"
    ]
   },
   {
@@ -113,1061 +125,6 @@
   }
  ],
  "activities": [
-  {
-   "id": "hw-20270208-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MF",
-   "title": {
-    "en": "Maths homework · MF3, MF4",
-    "zh": "数学作业 · MF3, MF4"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MF3, MF4), then answer.",
-    "zh": "先读数学课本页面（MF3, MF4），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on divide fractions; multiply and divide mixed numbers.",
-    "zh": "我现在能回答关于分数除法；带分数乘除的问题。"
-   },
-   "questions": [
-    {
-     "q": "Work out 7/10 ÷ 2/5",
-     "qzh": "计算 7/10 ÷ 2/5",
-     "options": [
-      "1 3/4",
-      "7/25",
-      "4/7",
-      "1"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Keep 7/10, change ÷ to ×, flip 2/5 to 5/2: 7/10 × 5/2 = 35/20 = 1 3/4.",
-      "zh": "保留 7/10，÷ 变 ×，2/5 倒过来是 5/2：7/10 × 5/2 = 35/20 = 1 3/4。"
-     },
-     "wrong": {
-      "7/25": {
-       "en": "Do not multiply straight. Keep, change ÷ to ×, flip the second.",
-       "zh": "不要直接乘。保留第一个，÷ 变 ×，第二个倒过来。"
-      },
-      "4/7": {
-       "en": "Flip the SECOND fraction, not the first.",
-       "zh": "倒过来的是第二个分数，不是第一个。"
-      },
-      "1": {
-       "en": "Division of fractions is not subtracting tops and bottoms.",
-       "zh": "分数除法不是分子分母相减。"
-      }
-     }
-    },
-    {
-     "q": "Work out 2 1/4 ÷ 1 1/2",
-     "qzh": "计算 2 1/4 ÷ 1 1/2",
-     "options": [
-      "1 1/2",
-      "2 1/2",
-      "3 3/8"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Improper fractions: 2 1/4 = 9/4, 1 1/2 = 3/2. 9/4 ÷ 3/2 = 3/2 = 1 1/2.",
-      "zh": "化成假分数：2 1/4 = 9/4，1 1/2 = 3/2。9/4 ÷ 3/2 = 3/2 = 1 1/2。"
-     },
-     "wrong": {
-      "2 1/2": {
-       "en": "Recheck the multiplication of the improper fractions.",
-       "zh": "重新检查假分数的乘法。"
-      },
-      "3 3/8": {
-       "en": "Check the operation.",
-       "zh": "检查运算符号。"
-      }
-     }
-    },
-    {
-     "q": "Work out 3 1/3 ÷ 1 2/3",
-     "qzh": "计算 3 1/3 ÷ 1 2/3",
-     "options": [
-      "3 1/2",
-      "5 5/9",
-      "2",
-      "3"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Improper fractions: 3 1/3 = 10/3, 1 2/3 = 5/3. 10/3 ÷ 5/3 = 2 = 2.",
-      "zh": "化成假分数：3 1/3 = 10/3，1 2/3 = 5/3。10/3 ÷ 5/3 = 2 = 2。"
-     },
-     "wrong": {
-      "3 1/2": {
-       "en": "Do not work on the whole numbers and fractions separately. Change to improper fractions first.",
-       "zh": "不要把整数部分和分数部分分开算。先化成假分数。"
-      },
-      "5 5/9": {
-       "en": "Check the operation.",
-       "zh": "检查运算符号。"
-      },
-      "3": {
-       "en": "Recheck the multiplication of the improper fractions.",
-       "zh": "重新检查假分数的乘法。"
-      }
-     }
-    },
-    {
-     "q": "Work out 3/4 ÷ 1/8",
-     "qzh": "计算 3/4 ÷ 1/8",
-     "options": [
-      "3/32",
-      "6",
-      "1/6",
-      "1/2"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Keep 3/4, change ÷ to ×, flip 1/8 to 8/1: 3/4 × 8/1 = 24/4 = 6.",
-      "zh": "保留 3/4，÷ 变 ×，1/8 倒过来是 8/1：3/4 × 8/1 = 24/4 = 6。"
-     },
-     "wrong": {
-      "3/32": {
-       "en": "Do not multiply straight. Keep, change ÷ to ×, flip the second.",
-       "zh": "不要直接乘。保留第一个，÷ 变 ×，第二个倒过来。"
-      },
-      "1/6": {
-       "en": "Flip the SECOND fraction, not the first.",
-       "zh": "倒过来的是第二个分数，不是第一个。"
-      },
-      "1/2": {
-       "en": "Division of fractions is not subtracting tops and bottoms.",
-       "zh": "分数除法不是分子分母相减。"
-      }
-     }
-    },
-    {
-     "q": "Work out 3/4 ÷ 2",
-     "qzh": "计算 3/4 ÷ 2",
-     "options": [
-      "3/8",
-      "1 1/2",
-      "1/3"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "3/4 ÷ 2 = 3/4 × 1/2 = 3/8 = 3/8.",
-      "zh": "3/4 ÷ 2 = 3/4 × 1/2 = 3/8 = 3/8。"
-     },
-     "wrong": {
-      "1 1/2": {
-       "en": "Multiply the BOTTOM by the whole number, not the top.",
-       "zh": "用整数乘分母，不是分子。"
-      },
-      "1/3": {
-       "en": "Check: × 1/k means multiply the bottom by k.",
-       "zh": "检查：× 1/k 就是分母乘 k。"
-      }
-     }
-    },
-    {
-     "q": "Work out 1 2/3 × 1 1/5",
-     "qzh": "计算 1 2/3 × 1 1/5",
-     "options": [
-      "1 2/15",
-      "1 7/18",
-      "2",
-      "3"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Improper fractions: 1 2/3 = 5/3, 1 1/5 = 6/5. 5/3 × 6/5 = 2 = 2.",
-      "zh": "化成假分数：1 2/3 = 5/3，1 1/5 = 6/5。5/3 × 6/5 = 2 = 2。"
-     },
-     "wrong": {
-      "1 2/15": {
-       "en": "Do not work on the whole numbers and fractions separately. Change to improper fractions first.",
-       "zh": "不要把整数部分和分数部分分开算。先化成假分数。"
-      },
-      "1 7/18": {
-       "en": "Check the operation.",
-       "zh": "检查运算符号。"
-      },
-      "3": {
-       "en": "Recheck the multiplication of the improper fractions.",
-       "zh": "重新检查假分数的乘法。"
-      }
-     }
-    },
-    {
-     "q": "Work out 2/5 ÷ 4",
-     "qzh": "计算 2/5 ÷ 4",
-     "options": [
-      "1/10",
-      "1 3/5",
-      "2/21"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "2/5 ÷ 4 = 2/5 × 1/4 = 2/20 = 1/10.",
-      "zh": "2/5 ÷ 4 = 2/5 × 1/4 = 2/20 = 1/10。"
-     },
-     "wrong": {
-      "1 3/5": {
-       "en": "Multiply the BOTTOM by the whole number, not the top.",
-       "zh": "用整数乘分母，不是分子。"
-      },
-      "2/21": {
-       "en": "Check: × 1/k means multiply the bottom by k.",
-       "zh": "检查：× 1/k 就是分母乘 k。"
-      }
-     }
-    },
-    {
-     "q": "Work out 5/6 ÷ 1/3",
-     "qzh": "计算 5/6 ÷ 1/3",
-     "options": [
-      "5/18",
-      "2/5",
-      "1 1/3",
-      "2 1/2"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Keep 5/6, change ÷ to ×, flip 1/3 to 3/1: 5/6 × 3/1 = 15/6 = 2 1/2.",
-      "zh": "保留 5/6，÷ 变 ×，1/3 倒过来是 3/1：5/6 × 3/1 = 15/6 = 2 1/2。"
-     },
-     "wrong": {
-      "5/18": {
-       "en": "Do not multiply straight. Keep, change ÷ to ×, flip the second.",
-       "zh": "不要直接乘。保留第一个，÷ 变 ×，第二个倒过来。"
-      },
-      "2/5": {
-       "en": "Flip the SECOND fraction, not the first.",
-       "zh": "倒过来的是第二个分数，不是第一个。"
-      },
-      "1 1/3": {
-       "en": "Division of fractions is not subtracting tops and bottoms.",
-       "zh": "分数除法不是分子分母相减。"
-      }
-     }
-    },
-    {
-     "q": "Work out 1 1/2 × 2 1/3",
-     "qzh": "计算 1 1/2 × 2 1/3",
-     "options": [
-      "2 1/6",
-      "9/14",
-      "3 1/2",
-      "4 1/2"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Improper fractions: 1 1/2 = 3/2, 2 1/3 = 7/3. 3/2 × 7/3 = 7/2 = 3 1/2.",
-      "zh": "化成假分数：1 1/2 = 3/2，2 1/3 = 7/3。3/2 × 7/3 = 7/2 = 3 1/2。"
-     },
-     "wrong": {
-      "2 1/6": {
-       "en": "Do not work on the whole numbers and fractions separately. Change to improper fractions first.",
-       "zh": "不要把整数部分和分数部分分开算。先化成假分数。"
-      },
-      "9/14": {
-       "en": "Check the operation.",
-       "zh": "检查运算符号。"
-      },
-      "4 1/2": {
-       "en": "Recheck the multiplication of the improper fractions.",
-       "zh": "重新检查假分数的乘法。"
-      }
-     }
-    },
-    {
-     "q": "Work out 2/3 ÷ 4/5",
-     "qzh": "计算 2/3 ÷ 4/5",
-     "options": [
-      "5/6",
-      "8/15",
-      "1 1/5",
-      "1"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Keep 2/3, change ÷ to ×, flip 4/5 to 5/4: 2/3 × 5/4 = 10/12 = 5/6.",
-      "zh": "保留 2/3，÷ 变 ×，4/5 倒过来是 5/4：2/3 × 5/4 = 10/12 = 5/6。"
-     },
-     "wrong": {
-      "8/15": {
-       "en": "Do not multiply straight. Keep, change ÷ to ×, flip the second.",
-       "zh": "不要直接乘。保留第一个，÷ 变 ×，第二个倒过来。"
-      },
-      "1 1/5": {
-       "en": "Flip the SECOND fraction, not the first.",
-       "zh": "倒过来的是第二个分数，不是第一个。"
-      },
-      "1": {
-       "en": "Division of fractions is not subtracting tops and bottoms.",
-       "zh": "分数除法不是分子分母相减。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270209-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "B",
-   "title": {
-    "en": "Science homework · B7, B8",
-    "zh": "科学作业 · B7, B8"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (B7, B8), then answer.",
-    "zh": "先读科学课本页面（B7, B8），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on colour; the electromagnetic spectrum.",
-    "zh": "我现在能回答关于颜色；电磁波谱的问题。"
-   },
-   "questions": [
-    {
-     "q": "A TV remote control and a thermal camera both use...",
-     "options": [
-      "infrared",
-      "ultraviolet",
-      "gamma rays",
-      "X-rays"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Infrared is linked to heat and used in thermal imaging and remote controls.",
-      "zh": "红外线和热有关，用于热成像和遥控器。"
-     },
-     "wrong": {
-      "ultraviolet": {
-       "en": "Ultraviolet causes sunburn and is used for security marks.",
-       "zh": "紫外线会晒伤，用于防伪标记。"
-      },
-      "gamma rays": {
-       "en": "Gamma rays treat cancer; they would be dangerous in a TV remote.",
-       "zh": "伽马射线用于治疗癌症，用在遥控器里会很危险。"
-      },
-      "X-rays": {
-       "en": "X-rays are for medical images of bones.",
-       "zh": "X 光用于拍骨头的医学影像。"
-      }
-     },
-     "qzh": "电视遥控器和热成像相机都用……",
-     "ozh": {
-      "infrared": "红外线",
-      "ultraviolet": "紫外线",
-      "gamma rays": "伽马射线",
-      "X-rays": "X 光"
-     },
-     "example": {
-      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
-      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
-     }
-    },
-    {
-     "q": "Which EM wave has the HIGHEST frequency?",
-     "options": [
-      "gamma ray",
-      "radio wave",
-      "microwave",
-      "infrared"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "EM spectrum from low to high frequency: Radio, Microwave, Infrared, Visible, Ultraviolet, X-ray, Gamma. Gamma is at the TOP end (highest frequency, most energy).",
-      "zh": "电磁波谱从低频到高频：无线电波、微波、红外线、可见光、紫外线、X 光、伽马射线。伽马射线在最高端（频率最高、能量最大）。"
-     },
-     "wrong": {
-      "radio wave": {
-       "en": "Radio waves are at the LOWEST frequency end.",
-       "zh": "无线电波在最低频的一端。"
-      },
-      "microwave": {
-       "en": "Microwaves are low frequency, second from the bottom.",
-       "zh": "微波频率低，倒数第二。"
-      },
-      "infrared": {
-       "en": "Infrared is below visible light, in the lower half.",
-       "zh": "红外线在可见光下面，在低频那一半。"
-      }
-     },
-     "qzh": "哪种电磁波的频率最高？",
-     "ozh": {
-      "gamma ray": "伽马射线",
-      "radio wave": "无线电波",
-      "microwave": "微波",
-      "infrared": "红外线"
-     },
-     "example": {
-      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
-      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
-     }
-    },
-    {
-     "q": "X-rays can make pictures of bones because they...",
-     "options": [
-      "pass through soft tissue",
-      "are seen by the human eye",
-      "are low-frequency waves",
-      "need a medium to travel"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "X-rays pass through soft tissue, so medical images show the bones.",
-      "zh": "X 射线能穿过软组织，所以医学影像能看到骨头。"
-     },
-     "wrong": {
-      "are seen by the human eye": {
-       "en": "We cannot see X-rays. The image is made on a detector or film.",
-       "zh": "我们看不见 X 光，影像是在探测器或胶片上形成的。"
-      },
-      "are low-frequency waves": {
-       "en": "X-rays are HIGH frequency, near the top of the spectrum.",
-       "zh": "X 光是高频的，在波谱的高端附近。"
-      },
-      "need a medium to travel": {
-       "en": "X-rays are EM waves, so they need no medium.",
-       "zh": "X 光是电磁波，不需要介质。"
-      }
-     },
-     "qzh": "X 光能拍到骨头的照片，因为它们……",
-     "ozh": {
-      "pass through soft tissue": "能穿过软组织",
-      "are seen by the human eye": "人眼能看见",
-      "are low-frequency waves": "是低频的波",
-      "need a medium to travel": "需要介质才能传播"
-     },
-     "example": {
-      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
-      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
-     }
-    },
-    {
-     "q": "The primary colours of LIGHT are red, green and...",
-     "options": [
-      "blue",
-      "yellow"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Light ADDS colours together, and its three primaries are red, green and blue. (That is why screens are made of red, green and blue dots.)",
-      "zh": "光是颜色相加，三原色是红、绿、蓝。（所以屏幕是由红、绿、蓝的小点组成的。）"
-     },
-     "wrong": {
-      "yellow": {
-       "en": "Yellow is a primary colour of PAINT. For light, yellow is made by red + green.",
-       "zh": "黄色是颜料的原色。对光来说，黄色是红 + 绿混出来的。"
-      }
-     },
-     "qzh": "光的三原色是红、绿和……",
-     "ozh": {
-      "blue": "蓝",
-      "yellow": "黄"
-     }
-    },
-    {
-     "q": "Which has the HIGHER frequency (and more energy)?",
-     "qzh": "哪个的频率更高（能量更大）？",
-     "options": [
-      "gamma ray",
-      "radio wave"
-     ],
-     "answer": 0,
-     "ozh": {
-      "gamma ray": "伽马射线",
-      "radio wave": "无线电波"
-     },
-     "why": {
-      "en": "Gamma rays are at the HIGH end of the spectrum: shortest wavelength, highest frequency, most energy.",
-      "zh": "伽马射线在波谱的高端：波长最短、频率最高、能量最大。"
-     },
-     "wrong": {
-      "radio wave": {
-       "en": "Radio waves are at the LOW end: longest wavelength, lowest frequency, least energy.",
-       "zh": "无线电波在低端：波长最长、频率最低、能量最小。"
-      }
-     }
-    },
-    {
-     "q": "Which can travel through a vacuum?",
-     "options": [
-      "light",
-      "sound",
-      "a water wave",
-      "a wave on a slinky"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Light is an EM wave. Sound needs a medium (B1).",
-      "zh": "光是电磁波。声音需要介质（B1）。"
-     },
-     "wrong": {
-      "sound": {
-       "en": "Sound needs particles (a medium). A vacuum has none.",
-       "zh": "声音需要粒子（介质），真空里没有。"
-      },
-      "a water wave": {
-       "en": "A water wave is a disturbance OF water, so it needs water.",
-       "zh": "水波是水的扰动，需要水。"
-      },
-      "a wave on a slinky": {
-       "en": "A slinky wave travels through the slinky's coils; it needs the slinky.",
-       "zh": "弹簧上的波要靠弹簧的圈传播，需要弹簧。"
-      }
-     },
-     "qzh": "哪个能在真空中传播？",
-     "ozh": {
-      "light": "光",
-      "sound": "声音",
-      "a water wave": "水波",
-      "a wave on a slinky": "弹簧上的波"
-     },
-     "example": {
-      "en": "Sound needs particles to pass the vibration along, so it cannot cross empty space. Light from the Sun reaches us through space, but we never hear the Sun.",
-      "zh": "声音要靠粒子传递振动，不能穿过真空。阳光能穿过太空到达地球，但我们听不到太阳。"
-     }
-    },
-    {
-     "q": "UV can cause...",
-     "options": [
-      "sunburn",
-      "echoes"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Ultraviolet has a higher frequency (more energy) than visible light. It can damage skin cells and cause sunburn.",
-      "zh": "紫外线的频率（能量）比可见光高，会伤害皮肤细胞，造成晒伤。"
-     },
-     "wrong": {
-      "echoes": {
-       "en": "Echoes are reflected SOUND. UV is light, an EM wave.",
-       "zh": "回声是反射的声音。紫外线是光，是电磁波。"
-      }
-     },
-     "qzh": "紫外线会造成……",
-     "ozh": {
-      "sunburn": "晒伤",
-      "echoes": "回声"
-     }
-    },
-    {
-     "q": "Red light + green light = ?",
-     "options": [
-      "yellow",
-      "cyan",
-      "magenta",
-      "white"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Adding coloured LIGHT: red + green = yellow, red + blue = magenta, green + blue = cyan, and all three = white.",
-      "zh": "光的颜色相加：红 + 绿 = 黄，红 + 蓝 = 品红，绿 + 蓝 = 青，三种都加 = 白。"
-     },
-     "wrong": {
-      "cyan": {
-       "en": "Cyan is green + BLUE.",
-       "zh": "青色是绿 + 蓝。"
-      },
-      "magenta": {
-       "en": "Magenta is red + BLUE.",
-       "zh": "品红是红 + 蓝。"
-      },
-      "white": {
-       "en": "White needs all THREE primaries: red + green + blue.",
-       "zh": "白光要三种原色都有：红 + 绿 + 蓝。"
-      }
-     },
-     "qzh": "红光 + 绿光 = ？",
-     "ozh": {
-      "yellow": "青色",
-      "cyan": "黄色",
-      "magenta": "品红色",
-      "white": "白色"
-     },
-     "example": {
-      "en": "Red + green light = yellow. Red + blue = magenta. Green + blue = cyan. All three = white.",
-      "zh": "红光 + 绿光 = 黄光。红 + 蓝 = 品红。绿 + 蓝 = 青。三种一起 = 白光。"
-     }
-    },
-    {
-     "q": "Which has the LOWER frequency?",
-     "options": [
-      "radio waves",
-      "gamma rays"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "EM spectrum, low to high frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. Radio is at the LOW end.",
-      "zh": "电磁波谱从低频到高频：无线电波、微波、红外线、可见光、紫外线、X 光、伽马射线。无线电波在低频端。"
-     },
-     "wrong": {
-      "gamma rays": {
-       "en": "Gamma rays are at the HIGHEST frequency end.",
-       "zh": "伽马射线在最高频的一端。"
-      }
-     },
-     "qzh": "哪个的频率更低？",
-     "ozh": {
-      "radio waves": "无线电波",
-      "gamma rays": "伽马射线"
-     }
-    },
-    {
-     "q": "Ionising radiation is dangerous because it...",
-     "options": [
-      "removes electrons from atoms and can damage cells and DNA",
-      "is too quiet to hear",
-      "cannot travel through a vacuum",
-      "is always visible"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "It has enough energy to remove electrons from atoms, which can damage cells and DNA.",
-      "zh": "它的能量足以从原子中移走电子，会伤害细胞和 DNA。"
-     },
-     "wrong": {
-      "is too quiet to hear": {
-       "en": "Radiation is not sound at all. Its danger is energy hitting cells.",
-       "zh": "辐射根本不是声音，危险在于能量打到细胞上。"
-      },
-      "cannot travel through a vacuum": {
-       "en": "All EM waves CAN cross a vacuum. That is not the danger.",
-       "zh": "所有电磁波都能穿过真空，这不是危险所在。"
-      },
-      "is always visible": {
-       "en": "Ionising radiation (UV, X-ray, gamma) is INVISIBLE, which makes it more dangerous.",
-       "zh": "电离辐射（紫外线、X 光、伽马射线）是看不见的，所以更危险。"
-      }
-     },
-     "qzh": "电离辐射很危险，因为它……",
-     "ozh": {
-      "removes electrons from atoms and can damage cells and DNA": "能把电子从原子里打出来，会伤害细胞和 DNA",
-      "is too quiet to hear": "太小声听不到",
-      "cannot travel through a vacuum": "不能在真空中传播",
-      "is always visible": "总是看得见"
-     },
-     "example": {
-      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
-      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
-     }
-    }
-   ]
-  },
-  {
-   "id": "science-1225-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Explaining colour under coloured light · Write or draw",
-    "zh": "解释彩色光下的颜色 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Explaining colour under coloured light",
-      "zh": "解释彩色光下的颜色"
-     },
-     "q": "A red apple is lit only by blue light. Predict how it looks and explain why.",
-     "qzh": "红苹果只被蓝光照亮。预测它看起来怎样，并解释原因。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "It looks dark. There is no red light to reflect, and it absorbs most of the blue light.",
-       "zh": "它看起来很暗。没有红光可反射，而它吸收了大部分蓝光。"
-      }
-     ],
-     "answer": "It looks dark. There is no red light to reflect, and it absorbs most of the blue light.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about explaining colour under coloured light.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   },
-   "subject": "science"
-  },
-  {
-   "id": "science-1224-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Using the EM spectrum · Write or draw",
-    "zh": "电磁波谱的应用 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Using the EM spectrum",
-      "zh": "电磁波谱的应用"
-     },
-     "q": "Compare infrared used in a thermal camera with X-rays used to make a picture of bones. Give a reason each is useful.",
-     "qzh": "比较热成像相机用的红外线和骨骼成像用的 X 射线，各说明为什么有用。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "Warm objects emit infrared, so a thermal camera can detect them. Bone absorbs more X-rays than surrounding soft tissue, so bones stand out on an X-ray image.",
-       "zh": "温暖物体会发出红外线，热成像相机能探测到。骨吸收的 X 射线比周围软组织多，所以骨骼在图像中更明显。"
-      }
-     ],
-     "answer": "Warm objects emit infrared, so a thermal camera can detect them. Bone absorbs more X-rays than surrounding soft tissue, so bones stand out on an X-ray image.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about using the EM spectrum.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   },
-   "subject": "science"
-  },
-  {
-   "id": "hw-20270211-geography",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🌍",
-   "subject": "geography",
-   "part": "GE",
-   "title": {
-    "en": "Geography homework · GE6",
-    "zh": "地理作业 · GE6"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Geography Book pages first (GE6), then answer.",
-    "zh": "先读地理课本页面（GE6），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on globalisation and tncs.",
-    "zh": "我现在能回答关于全球化与跨国公司的问题。"
-   },
-   "questions": [
-    {
-     "q": "Which is NOT a reason a TNC might choose a country for a factory?",
-     "qzh": "哪个不是跨国公司选择在某国建厂的理由？",
-     "options": [
-      "the country has the most rain",
-      "lower wages",
-      "close to customers"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the country has the most rain": "那个国家雨最多",
-      "lower wages": "工资较低",
-      "close to customers": "靠近顾客"
-     },
-     "why": {
-      "en": "TNCs choose places for costs, materials, customers, taxes and transport. Rainfall is not a business reason.",
-      "zh": "跨国公司根据成本、原材料、顾客、税收和交通选址。降雨量不是商业理由。"
-     },
-     "wrong": {
-      "lower wages": {
-       "en": "Lower wages IS a common reason.",
-       "zh": "工资低确实是常见理由。"
-      },
-      "close to customers": {
-       "en": "Being close to customers IS a reason: it saves transport.",
-       "zh": "靠近顾客确实是理由：节省运输。"
-      }
-     }
-    },
-    {
-     "q": "Which of these helps the world to be more connected?",
-     "qzh": "哪个让世界联系更紧密？",
-     "options": [
-      "the internet",
-      "fewer flights",
-      "higher trade barriers"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the internet": "互联网",
-      "fewer flights": "更少的航班",
-      "higher trade barriers": "更高的贸易壁垒"
-     },
-     "why": {
-      "en": "The internet lets people and companies communicate and sell around the world instantly.",
-      "zh": "互联网让人们和公司可以即时在全世界交流和销售。"
-     },
-     "wrong": {
-      "fewer flights": {
-       "en": "Fewer flights would make the world LESS connected.",
-       "zh": "航班减少会让世界联系更少。"
-      },
-      "higher trade barriers": {
-       "en": "Trade barriers make trade harder.",
-       "zh": "贸易壁垒让贸易更难。"
-      }
-     }
-    },
-    {
-     "q": "Why do many TNCs build factories in lower-income countries?",
-     "qzh": "为什么很多跨国公司在低收入国家建工厂？",
-     "options": [
-      "wages and costs are lower",
-      "there are no customers there",
-      "it is colder there"
-     ],
-     "answer": 0,
-     "ozh": {
-      "wages and costs are lower": "工资和成本更低",
-      "there are no customers there": "那里没有顾客",
-      "it is colder there": "那里更冷"
-     },
-     "why": {
-      "en": "Lower wages and costs mean the TNC can make products more cheaply and earn more profit.",
-      "zh": "工资和成本低意味着跨国公司生产更便宜，赚更多利润。"
-     },
-     "wrong": {
-      "there are no customers there": {
-       "en": "That is not a reason to build there. TNCs also want new customers.",
-       "zh": "这不是建厂的理由。跨国公司也想要新顾客。"
-      },
-      "it is colder there": {
-       "en": "Weather is not the main reason.",
-       "zh": "天气不是主要原因。"
-      }
-     }
-    },
-    {
-     "q": "What is a company's headquarters?",
-     "qzh": "公司的总部是什么？",
-     "options": [
-      "its main office",
-      "its biggest shop",
-      "its newest factory"
-     ],
-     "answer": 0,
-     "ozh": {
-      "its main office": "它的主要办公室",
-      "its biggest shop": "它最大的商店",
-      "its newest factory": "它最新的工厂"
-     },
-     "why": {
-      "en": "The headquarters is the main office where the top managers make decisions.",
-      "zh": "总部是高层管理人员做决定的主要办公室。"
-     },
-     "wrong": {
-      "its biggest shop": {
-       "en": "Shops sell products. The headquarters runs the company.",
-       "zh": "商店卖产品，总部管理公司。"
-      },
-      "its newest factory": {
-       "en": "Factories make products. The headquarters runs the company.",
-       "zh": "工厂生产产品，总部管理公司。"
-      }
-     }
-    },
-    {
-     "q": "In which country is Toyota's headquarters?",
-     "qzh": "丰田的总部在哪个国家？",
-     "options": [
-      "Japan",
-      "USA",
-      "Germany"
-     ],
-     "answer": 0,
-     "ozh": {
-      "Japan": "日本",
-      "USA": "美国",
-      "Germany": "德国"
-     },
-     "why": {
-      "en": "Toyota is a Japanese car company, with factories in many other countries.",
-      "zh": "丰田是日本汽车公司，在很多其他国家有工厂。"
-     },
-     "wrong": {
-      "USA": {
-       "en": "Nike, Apple and Coca-Cola are based in the USA, not Toyota.",
-       "zh": "耐克、苹果和可口可乐总部在美国，丰田不是。"
-      },
-      "Germany": {
-       "en": "Adidas is German. Toyota is Japanese.",
-       "zh": "阿迪达斯是德国的，丰田是日本的。"
-      }
-     }
-    },
-    {
-     "q": "What is a supply chain?",
-     "qzh": "什么是供应链？",
-     "options": [
-      "all the steps and places from raw materials to the customer",
-      "a chain used to lock a factory",
-      "a list of shops in one city"
-     ],
-     "answer": 0,
-     "ozh": {
-      "all the steps and places from raw materials to the customer": "从原材料到顾客的所有步骤和地点",
-      "a chain used to lock a factory": "锁工厂的链子",
-      "a list of shops in one city": "一个城市的商店名单"
-     },
-     "why": {
-      "en": "A supply chain links raw materials, factories, transport and shops until the product reaches the customer.",
-      "zh": "供应链把原材料、工厂、运输和商店连起来，直到产品到达顾客手中。"
-     },
-     "wrong": {
-      "a chain used to lock a factory": {
-       "en": "It is not a real chain. It is a series of steps.",
-       "zh": "不是真的链子，是一系列步骤。"
-      },
-      "a list of shops in one city": {
-       "en": "Shops are only the last step.",
-       "zh": "商店只是最后一步。"
-      }
-     }
-    },
-    {
-     "q": "What is globalisation?",
-     "qzh": "什么是全球化？",
-     "options": [
-      "countries becoming more connected through trade, travel and communication",
-      "a country closing its borders",
-      "the study of maps only"
-     ],
-     "answer": 0,
-     "ozh": {
-      "countries becoming more connected through trade, travel and communication": "国家通过贸易、旅行和通信联系更紧密",
-      "a country closing its borders": "一个国家关闭边境",
-      "the study of maps only": "只研究地图"
-     },
-     "why": {
-      "en": "Globalisation means the world is getting more connected: goods, people, money and ideas move between countries.",
-      "zh": "全球化意味着世界联系更紧密：商品、人、钱和思想在国家之间流动。"
-     },
-     "wrong": {
-      "a country closing its borders": {
-       "en": "That is the opposite: less connection.",
-       "zh": "那正相反：联系更少。"
-      },
-      "the study of maps only": {
-       "en": "That is cartography, not globalisation.",
-       "zh": "那是地图学，不是全球化。"
-      }
-     }
-    },
-    {
-     "q": "What is a TNC?",
-     "qzh": "什么是跨国公司（TNC）？",
-     "options": [
-      "a company that operates in more than one country",
-      "a company that only sells in one town",
-      "a government department"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a company that operates in more than one country": "在多个国家经营的公司",
-      "a company that only sells in one town": "只在一个镇卖东西的公司",
-      "a government department": "政府部门"
-     },
-     "why": {
-      "en": "Transnational means across nations: a TNC works in many countries.",
-      "zh": "跨国就是跨越国家：跨国公司在很多国家经营。"
-     },
-     "wrong": {
-      "a company that only sells in one town": {
-       "en": "That is a local business.",
-       "zh": "那是本地企业。"
-      },
-      "a government department": {
-       "en": "TNCs are private companies, not governments.",
-       "zh": "跨国公司是私人公司，不是政府。"
-      }
-     }
-    },
-    {
-     "q": "What is the watershed?",
-     "qzh": "什么是分水岭？",
-     "options": [
-      "the high edge of a drainage basin",
-      "the place where a river starts",
-      "a lake at the end of a river"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the high edge of a drainage basin": "流域的高地边缘",
-      "the place where a river starts": "河流开始的地方",
-      "a lake at the end of a river": "河流末端的湖"
-     },
-     "why": {
-      "en": "The watershed is the high ground that separates one drainage basin from another. Rain on each side flows to a different river.",
-      "zh": "分水岭是把一个流域和另一个流域分开的高地。两边的雨流向不同的河。"
-     },
-     "wrong": {
-      "the place where a river starts": {
-       "en": "That is the source. The watershed is the edge of the whole basin.",
-       "zh": "那是源头。分水岭是整个流域的边缘。"
-      },
-      "a lake at the end of a river": {
-       "en": "A river ends at its mouth.",
-       "zh": "河流在河口结束。"
-      }
-     }
-    },
-    {
-     "q": "A small stream flows into the River Severn. The small stream is a...",
-     "qzh": "一条小溪流入塞文河。这条小溪是……",
-     "options": [
-      "tributary",
-      "mouth",
-      "watershed"
-     ],
-     "answer": 0,
-     "ozh": {
-      "tributary": "支流",
-      "mouth": "河口",
-      "watershed": "分水岭"
-     },
-     "why": {
-      "en": "A smaller river that joins a bigger one is a tributary.",
-      "zh": "汇入大河的小河是支流。"
-     },
-     "wrong": {
-      "mouth": {
-       "en": "The mouth is where a river reaches the sea.",
-       "zh": "河口是河流入海的地方。"
-      },
-      "watershed": {
-       "en": "The watershed is high land at the edge of a basin.",
-       "zh": "分水岭是流域边缘的高地。"
-      }
-     }
-    }
-   ]
-  },
   {
    "id": "class-20270210-maths",
    "type": "hwquiz",
@@ -1754,639 +711,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "hw-20270211-maths",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "📐",
-   "subject": "maths",
-   "part": "MF",
-   "title": {
-    "en": "Maths homework · MF5, MV1",
-    "zh": "数学作业 · MF5, MV1"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Maths Book pages first (MF5, MV1), then answer.",
-    "zh": "先读数学课本页面（MF5, MV1），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on algebraic fractions (extend); area of 2-d shapes.",
-    "zh": "我现在能回答关于代数分式（拓展）；平面图形的面积的问题。"
-   },
-   "questions": [
-    {
-     "q": "A trapezium has parallel sides 3 cm and 8 cm and height 6 cm. Find its area.",
-     "qzh": "梯形的平行边是 3 cm 和 8 cm，高 6 cm。求面积。",
-     "options": [
-      "66 cm²",
-      "33 cm²",
-      "144 cm²",
-      "17 cm²"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Area = (a + b) × h ÷ 2 = (3 + 8) × 6 ÷ 2 = 11 × 6 ÷ 2 = 33 cm².",
-      "zh": "面积 = (a + b) × h ÷ 2 = (3 + 8) × 6 ÷ 2 = 11 × 6 ÷ 2 = 33 cm²。"
-     },
-     "wrong": {
-      "66 cm²": {
-       "en": "You forgot to halve.",
-       "zh": "你忘了除以 2。"
-      },
-      "144 cm²": {
-       "en": "Add the parallel sides first, do not multiply all three.",
-       "zh": "先把平行边相加，不是三个数相乘。"
-      },
-      "17 cm²": {
-       "en": "Use (a + b) × h ÷ 2 with brackets.",
-       "zh": "用 (a + b) × h ÷ 2，注意括号。"
-      }
-     }
-    },
-    {
-     "q": "Find the area of a rectangle 9 cm long and 7 cm wide.",
-     "qzh": "求长 9 cm、宽 7 cm 的长方形面积。",
-     "options": [
-      "32 cm²",
-      "16 cm²",
-      "63 cm",
-      "63 cm²"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Area of a rectangle = length × width = 9 × 7 = 63 cm².",
-      "zh": "长方形面积 = 长 × 宽 = 9 × 7 = 63 cm²。"
-     },
-     "wrong": {
-      "32 cm²": {
-       "en": "That is the perimeter (adding all the sides). Area = length × width.",
-       "zh": "那是周长（把各边相加）。面积 = 长 × 宽。"
-      },
-      "16 cm²": {
-       "en": "Multiply, do not add.",
-       "zh": "要相乘，不是相加。"
-      },
-      "63 cm": {
-       "en": "Area is in SQUARE units: cm².",
-       "zh": "面积用平方单位：cm²。"
-      }
-     }
-    },
-    {
-     "q": "Simplify 2a/5 × 10/a",
-     "qzh": "化简 2a/5 × 10/a",
-     "options": [
-      "20a/5",
-      "4",
-      "12a/5a",
-      "4a"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "2a × 10 = 20a, 5 × a = 5a. 20a/5a = 4.",
-      "zh": "2a × 10 = 20a，5 × a = 5a。20a/5a = 4。"
-     },
-     "wrong": {
-      "20a/5": {
-       "en": "The a on the bottom cancels with the a on top.",
-       "zh": "分母的 a 和分子的 a 约掉了。"
-      },
-      "12a/5a": {
-       "en": "Multiply the tops (2a × 10 = 20a) and bottoms (5 × a = 5a), do not add.",
-       "zh": "分子相乘（2a × 10 = 20a），分母相乘（5 × a = 5a），不要相加。"
-      },
-      "4a": {
-       "en": "a/a = 1, so no a is left.",
-       "zh": "a/a = 1，所以没有 a 了。"
-      }
-     }
-    },
-    {
-     "q": "A trapezium has parallel sides 6 cm and 10 cm and height 5 cm. Find its area.",
-     "qzh": "梯形的平行边是 6 cm 和 10 cm，高 5 cm。求面积。",
-     "options": [
-      "40 cm²",
-      "80 cm²",
-      "300 cm²",
-      "25 cm²"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Area = (a + b) × h ÷ 2 = (6 + 10) × 5 ÷ 2 = 16 × 5 ÷ 2 = 40 cm².",
-      "zh": "面积 = (a + b) × h ÷ 2 = (6 + 10) × 5 ÷ 2 = 16 × 5 ÷ 2 = 40 cm²。"
-     },
-     "wrong": {
-      "80 cm²": {
-       "en": "You forgot to halve.",
-       "zh": "你忘了除以 2。"
-      },
-      "300 cm²": {
-       "en": "Add the parallel sides first, do not multiply all three.",
-       "zh": "先把平行边相加，不是三个数相乘。"
-      },
-      "25 cm²": {
-       "en": "Use (a + b) × h ÷ 2 with brackets.",
-       "zh": "用 (a + b) × h ÷ 2，注意括号。"
-      }
-     }
-    },
-    {
-     "q": "A trapezium has parallel sides 5 cm and 9 cm and height 4 cm. Find its area.",
-     "qzh": "梯形的平行边是 5 cm 和 9 cm，高 4 cm。求面积。",
-     "options": [
-      "56 cm²",
-      "180 cm²",
-      "19 cm²",
-      "28 cm²"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Area = (a + b) × h ÷ 2 = (5 + 9) × 4 ÷ 2 = 14 × 4 ÷ 2 = 28 cm².",
-      "zh": "面积 = (a + b) × h ÷ 2 = (5 + 9) × 4 ÷ 2 = 14 × 4 ÷ 2 = 28 cm²。"
-     },
-     "wrong": {
-      "56 cm²": {
-       "en": "You forgot to halve.",
-       "zh": "你忘了除以 2。"
-      },
-      "180 cm²": {
-       "en": "Add the parallel sides first, do not multiply all three.",
-       "zh": "先把平行边相加，不是三个数相乘。"
-      },
-      "19 cm²": {
-       "en": "Use (a + b) × h ÷ 2 with brackets.",
-       "zh": "用 (a + b) × h ÷ 2，注意括号。"
-      }
-     }
-    },
-    {
-     "q": "Find the area of a rectangle 12 cm long and 5 cm wide.",
-     "qzh": "求长 12 cm、宽 5 cm 的长方形面积。",
-     "options": [
-      "34 cm²",
-      "17 cm²",
-      "60 cm²",
-      "60 cm"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Area of a rectangle = length × width = 12 × 5 = 60 cm².",
-      "zh": "长方形面积 = 长 × 宽 = 12 × 5 = 60 cm²。"
-     },
-     "wrong": {
-      "34 cm²": {
-       "en": "That is the perimeter (adding all the sides). Area = length × width.",
-       "zh": "那是周长（把各边相加）。面积 = 长 × 宽。"
-      },
-      "17 cm²": {
-       "en": "Multiply, do not add.",
-       "zh": "要相乘，不是相加。"
-      },
-      "60 cm": {
-       "en": "Area is in SQUARE units: cm².",
-       "zh": "面积用平方单位：cm²。"
-      }
-     }
-    },
-    {
-     "q": "Work out x/3 × 2/5",
-     "qzh": "计算 x/3 × 2/5",
-     "options": [
-      "2x/8",
-      "5x/6",
-      "2x/3",
-      "2x/15"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "x × 2 = 2x on top, 3 × 5 = 15 on the bottom: 2x/15.",
-      "zh": "分子 x × 2 = 2x，分母 3 × 5 = 15：2x/15。"
-     },
-     "wrong": {
-      "2x/8": {
-       "en": "Do not add the bottoms. Multiply: 3 × 5 = 15.",
-       "zh": "不要把分母相加。要乘：3 × 5 = 15。"
-      },
-      "5x/6": {
-       "en": "That is dividing (flipped). Here multiply straight across.",
-       "zh": "那是除法（倒过来了）。这里直接横着乘。"
-      },
-      "2x/3": {
-       "en": "Multiply the bottoms too: 3 × 5.",
-       "zh": "分母也要乘：3 × 5。"
-      }
-     }
-    },
-    {
-     "q": "A triangle has base 14 cm and perpendicular height 5 cm. Find its area.",
-     "qzh": "三角形底 14 cm，垂直高 5 cm。求面积。",
-     "options": [
-      "35 cm²",
-      "70 cm²",
-      "19 cm²",
-      "9.5 cm²"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Area = base × height ÷ 2 = 14 × 5 ÷ 2 = 70 ÷ 2 = 35 cm².",
-      "zh": "面积 = 底 × 高 ÷ 2 = 14 × 5 ÷ 2 = 70 ÷ 2 = 35 cm²。"
-     },
-     "wrong": {
-      "70 cm²": {
-       "en": "You forgot to halve. A triangle is half of a rectangle.",
-       "zh": "你忘了除以 2。三角形是长方形的一半。"
-      },
-      "19 cm²": {
-       "en": "Multiply base by height, then halve.",
-       "zh": "底乘高，再除以 2。"
-      },
-      "9.5 cm²": {
-       "en": "Multiply base × height, do not add.",
-       "zh": "底 × 高，不是相加。"
-      }
-     }
-    },
-    {
-     "q": "A triangle has base 7 cm and perpendicular height 4 cm. Find its area.",
-     "qzh": "三角形底 7 cm，垂直高 4 cm。求面积。",
-     "options": [
-      "28 cm²",
-      "14 cm²",
-      "11 cm²",
-      "5.5 cm²"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Area = base × height ÷ 2 = 7 × 4 ÷ 2 = 28 ÷ 2 = 14 cm².",
-      "zh": "面积 = 底 × 高 ÷ 2 = 7 × 4 ÷ 2 = 28 ÷ 2 = 14 cm²。"
-     },
-     "wrong": {
-      "28 cm²": {
-       "en": "You forgot to halve. A triangle is half of a rectangle.",
-       "zh": "你忘了除以 2。三角形是长方形的一半。"
-      },
-      "11 cm²": {
-       "en": "Multiply base by height, then halve.",
-       "zh": "底乘高，再除以 2。"
-      },
-      "5.5 cm²": {
-       "en": "Multiply base × height, do not add.",
-       "zh": "底 × 高，不是相加。"
-      }
-     }
-    },
-    {
-     "q": "A parallelogram has base 9 cm, perpendicular height 4 cm and slanted side 5 cm. Find its area.",
-     "qzh": "平行四边形底 9 cm，垂直高 4 cm，斜边 5 cm。求面积。",
-     "options": [
-      "36 cm²",
-      "45 cm²",
-      "18 cm²",
-      "28 cm²"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Area = base × perpendicular height = 9 × 4 = 36 cm².",
-      "zh": "面积 = 底 × 垂直高 = 9 × 4 = 36 cm²。"
-     },
-     "wrong": {
-      "45 cm²": {
-       "en": "Use the PERPENDICULAR height, not the slanted side.",
-       "zh": "用垂直高，不是斜边。"
-      },
-      "18 cm²": {
-       "en": "Do not halve: a parallelogram is not a triangle.",
-       "zh": "不要除以 2：平行四边形不是三角形。"
-      },
-      "28 cm²": {
-       "en": "That is the perimeter.",
-       "zh": "那是周长。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "hw-20270212-science",
-   "type": "hwquiz",
-   "timed": false,
-   "icon": "🔬",
-   "subject": "science",
-   "part": "A",
-   "title": {
-    "en": "Science homework · A1, A2",
-    "zh": "科学作业 · A1, A2"
-   },
-   "subtitle": {
-    "en": "10 questions",
-    "zh": "10 道题"
-   },
-   "intro": {
-    "en": "Read the Science Book pages first (A1, A2), then answer.",
-    "zh": "先读科学课本页面（A1, A2），再答题。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on atoms, elements and molecules; elements, compounds and mixtures.",
-    "zh": "我现在能回答关于原子、元素和分子；元素、化合物和混合物的问题。"
-   },
-   "questions": [
-    {
-     "q": "A substance made of only ONE type of atom is...",
-     "options": [
-      "an element",
-      "a mixture"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "An element is made of only ONE type of atom.",
-      "zh": "单质只由一种原子组成。"
-     },
-     "wrong": {
-      "a mixture": {
-       "en": "A mixture contains at least two different substances, so more than one type of particle.",
-       "zh": "混合物至少有两种不同的物质，所以不止一种粒子。"
-      }
-     },
-     "qzh": "只由一种原子组成的物质是……",
-     "ozh": {
-      "an element": "单质",
-      "a mixture": "混合物"
-     }
-    },
-    {
-     "q": "Sand and water stirred together is a...",
-     "options": [
-      "compound",
-      "mixture"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Not chemically joined, so a mixture.",
-      "zh": "没有化学结合，所以是混合物。"
-     },
-     "wrong": {
-      "compound": {
-       "en": "Sand and water are not chemically joined; you can separate them by filtering. A compound would need a reaction.",
-       "zh": "沙和水没有化学结合，过滤就能分开。化合物需要化学反应。"
-      }
-     },
-     "qzh": "沙和水搅在一起是……",
-     "ozh": {
-      "compound": "化合物",
-      "mixture": "混合物"
-     }
-    },
-    {
-     "q": "Co (small o) is...",
-     "options": [
-      "cobalt, an element",
-      "carbon monoxide, a compound"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "One capital letter = one element: cobalt.",
-      "zh": "一个大写字母 = 一种元素：钴。"
-     },
-     "wrong": {
-      "carbon monoxide, a compound": {
-       "en": "Carbon monoxide is CO, with two CAPITAL letters. A small o belongs to the same symbol: Co = cobalt.",
-       "zh": "一氧化碳是 CO，两个大写字母。小写的 o 属于同一个符号：Co = 钴。"
-      }
-     },
-     "qzh": "Co（小写 o）是……",
-     "ozh": {
-      "cobalt, an element": "钴，一种单质",
-      "carbon monoxide, a compound": "一氧化碳，一种化合物"
-     }
-    },
-    {
-     "q": "O₂ is...",
-     "options": [
-      "a compound",
-      "an element"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Both atoms are oxygen, so it is still an element.",
-      "zh": "两个原子都是氧，所以还是元素。"
-     },
-     "wrong": {
-      "a compound": {
-       "en": "A compound needs two DIFFERENT elements. Both atoms in O₂ are oxygen.",
-       "zh": "化合物需要两种不同的元素。O₂ 的两个原子都是氧。"
-      }
-     },
-     "qzh": "O₂ 是……",
-     "ozh": {
-      "a compound": "化合物",
-      "an element": "单质"
-     }
-    },
-    {
-     "q": "Brass (copper + zinc) is...",
-     "options": [
-      "a mixture",
-      "a compound"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "An alloy is a mixture of metals.",
-      "zh": "合金是金属的混合物。"
-     },
-     "wrong": {
-      "a compound": {
-       "en": "A compound has a fixed formula. Brass can have different amounts of copper and zinc, so it is a mixture.",
-       "zh": "化合物有固定的化学式。黄铜里铜和锌的比例可以不同，所以是混合物。"
-      }
-     },
-     "qzh": "黄铜（铜 + 锌）是……",
-     "ozh": {
-      "a mixture": "混合物",
-      "a compound": "化合物"
-     }
-    },
-    {
-     "q": "Which metal is magnetic?",
-     "options": [
-      "copper",
-      "iron"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Only three common metals are magnetic: iron, nickel and cobalt. Iron is one of them.",
-      "zh": "只有三种常见金属有磁性：铁、镍、钴。铁是其中之一。"
-     },
-     "wrong": {
-      "copper": {
-       "en": "Copper is a metal but NOT magnetic. Most metals are not.",
-       "zh": "铜是金属，但没有磁性。大多数金属都没有。"
-      }
-     },
-     "qzh": "哪种金属有磁性？",
-     "ozh": {
-      "copper": "铜",
-      "iron": "铁"
-     }
-    },
-    {
-     "q": "Zinc + sulfur → zinc sulfide. The reactants are...",
-     "qzh": "锌 + 硫 → 硫化锌。反应物是……",
-     "options": [
-      "zinc and sulfur",
-      "zinc sulfide",
-      "zinc and zinc sulfide"
-     ],
-     "answer": 0,
-     "ozh": {
-      "zinc and sulfur": "锌和硫",
-      "zinc sulfide": "硫化锌",
-      "zinc and zinc sulfide": "锌和硫化锌"
-     },
-     "why": {
-      "en": "Reactants are on the left: zinc and sulfur.",
-      "zh": "反应物在左边：锌和硫。"
-     },
-     "wrong": {
-      "zinc sulfide": {
-       "en": "Zinc sulfide is made, so it is the product.",
-       "zh": "硫化锌是生成的，所以是产物。"
-      },
-      "zinc and zinc sulfide": {
-       "en": "Zinc sulfide is on the right: it is a product.",
-       "zh": "硫化锌在右边：它是产物。"
-      }
-     }
-    },
-    {
-     "q": "Red light + green light + blue light = ?",
-     "options": [
-      "black",
-      "white"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Adding all three primary colours of light gives white light.",
-      "zh": "光的三原色加在一起就是白光。"
-     },
-     "wrong": {
-      "black": {
-       "en": "Black is NO light. Adding more light makes it brighter, not darker. (Mixing paints is different, because paint absorbs light.)",
-       "zh": "黑色是没有光。加更多的光只会更亮，不会更暗。（颜料混合不一样，因为颜料吸收光。）"
-      }
-     },
-     "qzh": "红光 + 绿光 + 蓝光 = ？",
-     "ozh": {
-      "black": "黑色",
-      "white": "白色"
-     }
-    },
-    {
-     "q": "Which nutrient is needed for growth and repair?",
-     "qzh": "哪种营养素用于生长和修复？",
-     "options": [
-      "protein",
-      "carbohydrate",
-      "fibre"
-     ],
-     "answer": 0,
-     "ozh": {
-      "protein": "蛋白质",
-      "carbohydrate": "碳水化合物",
-      "fibre": "纤维"
-     },
-     "why": {
-      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
-      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
-     },
-     "wrong": {
-      "carbohydrate": {
-       "en": "Carbohydrate gives ENERGY, not growth and repair.",
-       "zh": "碳水化合物提供能量，不是生长和修复。"
-      },
-      "fibre": {
-       "en": "Fibre cannot even be digested. It helps food move through the gut.",
-       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
-      }
-     }
-    },
-    {
-     "q": "Reactants are found on which side of an equation?",
-     "qzh": "反应物在方程式的哪一边？",
-     "options": [
-      "left",
-      "right",
-      "both sides"
-     ],
-     "answer": 0,
-     "ozh": {
-      "left": "左边",
-      "right": "右边",
-      "both sides": "两边"
-     },
-     "why": {
-      "en": "Reactants are what you start with, written on the left of the arrow.",
-      "zh": "反应物是开始时的物质，写在箭头左边。"
-     },
-     "wrong": {
-      "right": {
-       "en": "The right side shows the products.",
-       "zh": "右边是产物。"
-      },
-      "both sides": {
-       "en": "Reactants only appear before the arrow.",
-       "zh": "反应物只出现在箭头前面。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "science-1226-task",
-   "type": "guided",
-   "icon": "✏️",
-   "title": {
-    "en": "Compare pure substances and mixtures · Write or draw",
-    "zh": "对比纯净物与混合物 · 书写或绘图"
-   },
-   "intro": {
-    "en": "Try on paper before revealing the model answer.",
-    "zh": "先在纸上作答，再查看示范答案。"
-   },
-   "items": [
-    {
-     "section": {
-      "en": "Compare pure substances and mixtures",
-      "zh": "对比纯净物与混合物"
-     },
-     "q": "Compare salt water with pure water. Use the words mixture and compound.",
-     "qzh": "比较盐水和纯水，使用 mixture 和 compound 两个词。",
-     "hint": {
-      "en": "Use the Main Book linked on this day.",
-      "zh": "查看当天链接的主课本章节。"
-     },
-     "steps": [
-      {
-       "en": "Salt water is a mixture of dissolved salt and water. Pure water is a compound made of chemically joined hydrogen and oxygen.",
-       "zh": "盐水是盐溶在水里形成的混合物。纯水是氢和氧以化学方式结合形成的化合物。"
-      }
-     ],
-     "answer": "Salt water is a mixture of dissolved salt and water. Pure water is a compound made of chemically joined hydrogen and oxygen.",
-     "why": {
-      "en": "Compare your reasoning with the model answer.",
-      "zh": "把你的思路与示范答案比较。"
-     }
-    }
-   ],
-   "canNow": {
-    "en": "I can now explain my reasoning about compare pure substances and mixtures.",
-    "zh": "我现在能用科学词汇解释自己的思路。"
-   },
-   "subject": "science"
   },
   {
    "id": "class-20270214-maths",
@@ -3372,6 +1696,1936 @@
       "small rivers that join a big one": {
        "en": "Those are tributaries.",
        "zh": "那是支流。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270208-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MF",
+   "title": {
+    "en": "Maths homework · MF3, MF4",
+    "zh": "数学作业 · MF3, MF4"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MF3, MF4), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MF3, MF4），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on divide fractions; multiply and divide mixed numbers.",
+    "zh": "我现在能回答关于分数除法；带分数乘除的问题。"
+   },
+   "questions": [
+    {
+     "q": "Work out 3/4 ÷ 1/8",
+     "qzh": "计算 3/4 ÷ 1/8",
+     "options": [
+      "3/32",
+      "6",
+      "1/6",
+      "1/2"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Keep 3/4, change ÷ to ×, flip 1/8 to 8/1: 3/4 × 8/1 = 24/4 = 6.",
+      "zh": "保留 3/4，÷ 变 ×，1/8 倒过来是 8/1：3/4 × 8/1 = 24/4 = 6。"
+     },
+     "wrong": {
+      "3/32": {
+       "en": "Do not multiply straight. Keep, change ÷ to ×, flip the second.",
+       "zh": "不要直接乘。保留第一个，÷ 变 ×，第二个倒过来。"
+      },
+      "1/6": {
+       "en": "Flip the SECOND fraction, not the first.",
+       "zh": "倒过来的是第二个分数，不是第一个。"
+      },
+      "1/2": {
+       "en": "Division of fractions is not subtracting tops and bottoms.",
+       "zh": "分数除法不是分子分母相减。"
+      }
+     }
+    },
+    {
+     "q": "Work out 5/6 ÷ 1/3",
+     "qzh": "计算 5/6 ÷ 1/3",
+     "options": [
+      "5/18",
+      "2/5",
+      "1 1/3",
+      "2 1/2"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Keep 5/6, change ÷ to ×, flip 1/3 to 3/1: 5/6 × 3/1 = 15/6 = 2 1/2.",
+      "zh": "保留 5/6，÷ 变 ×，1/3 倒过来是 3/1：5/6 × 3/1 = 15/6 = 2 1/2。"
+     },
+     "wrong": {
+      "5/18": {
+       "en": "Do not multiply straight. Keep, change ÷ to ×, flip the second.",
+       "zh": "不要直接乘。保留第一个，÷ 变 ×，第二个倒过来。"
+      },
+      "2/5": {
+       "en": "Flip the SECOND fraction, not the first.",
+       "zh": "倒过来的是第二个分数，不是第一个。"
+      },
+      "1 1/3": {
+       "en": "Division of fractions is not subtracting tops and bottoms.",
+       "zh": "分数除法不是分子分母相减。"
+      }
+     }
+    },
+    {
+     "q": "Work out 1 2/3 × 1 1/5",
+     "qzh": "计算 1 2/3 × 1 1/5",
+     "options": [
+      "1 2/15",
+      "1 7/18",
+      "2",
+      "3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Improper fractions: 1 2/3 = 5/3, 1 1/5 = 6/5. 5/3 × 6/5 = 2 = 2.",
+      "zh": "化成假分数：1 2/3 = 5/3，1 1/5 = 6/5。5/3 × 6/5 = 2 = 2。"
+     },
+     "wrong": {
+      "1 2/15": {
+       "en": "Do not work on the whole numbers and fractions separately. Change to improper fractions first.",
+       "zh": "不要把整数部分和分数部分分开算。先化成假分数。"
+      },
+      "1 7/18": {
+       "en": "Check the operation.",
+       "zh": "检查运算符号。"
+      },
+      "3": {
+       "en": "Recheck the multiplication of the improper fractions.",
+       "zh": "重新检查假分数的乘法。"
+      }
+     }
+    },
+    {
+     "q": "Work out 1 1/2 × 2 1/3",
+     "qzh": "计算 1 1/2 × 2 1/3",
+     "options": [
+      "2 1/6",
+      "9/14",
+      "3 1/2",
+      "4 1/2"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Improper fractions: 1 1/2 = 3/2, 2 1/3 = 7/3. 3/2 × 7/3 = 7/2 = 3 1/2.",
+      "zh": "化成假分数：1 1/2 = 3/2，2 1/3 = 7/3。3/2 × 7/3 = 7/2 = 3 1/2。"
+     },
+     "wrong": {
+      "2 1/6": {
+       "en": "Do not work on the whole numbers and fractions separately. Change to improper fractions first.",
+       "zh": "不要把整数部分和分数部分分开算。先化成假分数。"
+      },
+      "9/14": {
+       "en": "Check the operation.",
+       "zh": "检查运算符号。"
+      },
+      "4 1/2": {
+       "en": "Recheck the multiplication of the improper fractions.",
+       "zh": "重新检查假分数的乘法。"
+      }
+     }
+    },
+    {
+     "q": "Work out 2/5 ÷ 4",
+     "qzh": "计算 2/5 ÷ 4",
+     "options": [
+      "1/10",
+      "1 3/5",
+      "2/21"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "2/5 ÷ 4 = 2/5 × 1/4 = 2/20 = 1/10.",
+      "zh": "2/5 ÷ 4 = 2/5 × 1/4 = 2/20 = 1/10。"
+     },
+     "wrong": {
+      "1 3/5": {
+       "en": "Multiply the BOTTOM by the whole number, not the top.",
+       "zh": "用整数乘分母，不是分子。"
+      },
+      "2/21": {
+       "en": "Check: × 1/k means multiply the bottom by k.",
+       "zh": "检查：× 1/k 就是分母乘 k。"
+      }
+     }
+    },
+    {
+     "q": "Work out 3 1/3 ÷ 1 2/3",
+     "qzh": "计算 3 1/3 ÷ 1 2/3",
+     "options": [
+      "3 1/2",
+      "5 5/9",
+      "2",
+      "3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Improper fractions: 3 1/3 = 10/3, 1 2/3 = 5/3. 10/3 ÷ 5/3 = 2 = 2.",
+      "zh": "化成假分数：3 1/3 = 10/3，1 2/3 = 5/3。10/3 ÷ 5/3 = 2 = 2。"
+     },
+     "wrong": {
+      "3 1/2": {
+       "en": "Do not work on the whole numbers and fractions separately. Change to improper fractions first.",
+       "zh": "不要把整数部分和分数部分分开算。先化成假分数。"
+      },
+      "5 5/9": {
+       "en": "Check the operation.",
+       "zh": "检查运算符号。"
+      },
+      "3": {
+       "en": "Recheck the multiplication of the improper fractions.",
+       "zh": "重新检查假分数的乘法。"
+      }
+     }
+    },
+    {
+     "q": "Work out 2 1/4 ÷ 1 1/2",
+     "qzh": "计算 2 1/4 ÷ 1 1/2",
+     "options": [
+      "1 1/2",
+      "2 1/2",
+      "3 3/8"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Improper fractions: 2 1/4 = 9/4, 1 1/2 = 3/2. 9/4 ÷ 3/2 = 3/2 = 1 1/2.",
+      "zh": "化成假分数：2 1/4 = 9/4，1 1/2 = 3/2。9/4 ÷ 3/2 = 3/2 = 1 1/2。"
+     },
+     "wrong": {
+      "2 1/2": {
+       "en": "Recheck the multiplication of the improper fractions.",
+       "zh": "重新检查假分数的乘法。"
+      },
+      "3 3/8": {
+       "en": "Check the operation.",
+       "zh": "检查运算符号。"
+      }
+     }
+    },
+    {
+     "q": "Work out 2/3 ÷ 4/5",
+     "qzh": "计算 2/3 ÷ 4/5",
+     "options": [
+      "5/6",
+      "8/15",
+      "1 1/5",
+      "1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep 2/3, change ÷ to ×, flip 4/5 to 5/4: 2/3 × 5/4 = 10/12 = 5/6.",
+      "zh": "保留 2/3，÷ 变 ×，4/5 倒过来是 5/4：2/3 × 5/4 = 10/12 = 5/6。"
+     },
+     "wrong": {
+      "8/15": {
+       "en": "Do not multiply straight. Keep, change ÷ to ×, flip the second.",
+       "zh": "不要直接乘。保留第一个，÷ 变 ×，第二个倒过来。"
+      },
+      "1 1/5": {
+       "en": "Flip the SECOND fraction, not the first.",
+       "zh": "倒过来的是第二个分数，不是第一个。"
+      },
+      "1": {
+       "en": "Division of fractions is not subtracting tops and bottoms.",
+       "zh": "分数除法不是分子分母相减。"
+      }
+     }
+    },
+    {
+     "q": "Work out 7/10 ÷ 2/5",
+     "qzh": "计算 7/10 ÷ 2/5",
+     "options": [
+      "1 3/4",
+      "7/25",
+      "4/7",
+      "1"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Keep 7/10, change ÷ to ×, flip 2/5 to 5/2: 7/10 × 5/2 = 35/20 = 1 3/4.",
+      "zh": "保留 7/10，÷ 变 ×，2/5 倒过来是 5/2：7/10 × 5/2 = 35/20 = 1 3/4。"
+     },
+     "wrong": {
+      "7/25": {
+       "en": "Do not multiply straight. Keep, change ÷ to ×, flip the second.",
+       "zh": "不要直接乘。保留第一个，÷ 变 ×，第二个倒过来。"
+      },
+      "4/7": {
+       "en": "Flip the SECOND fraction, not the first.",
+       "zh": "倒过来的是第二个分数，不是第一个。"
+      },
+      "1": {
+       "en": "Division of fractions is not subtracting tops and bottoms.",
+       "zh": "分数除法不是分子分母相减。"
+      }
+     }
+    },
+    {
+     "q": "Work out 3/4 ÷ 2",
+     "qzh": "计算 3/4 ÷ 2",
+     "options": [
+      "3/8",
+      "1 1/2",
+      "1/3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3/4 ÷ 2 = 3/4 × 1/2 = 3/8 = 3/8.",
+      "zh": "3/4 ÷ 2 = 3/4 × 1/2 = 3/8 = 3/8。"
+     },
+     "wrong": {
+      "1 1/2": {
+       "en": "Multiply the BOTTOM by the whole number, not the top.",
+       "zh": "用整数乘分母，不是分子。"
+      },
+      "1/3": {
+       "en": "Check: × 1/k means multiply the bottom by k.",
+       "zh": "检查：× 1/k 就是分母乘 k。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270209-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "B",
+   "title": {
+    "en": "Science homework · B7, B8",
+    "zh": "科学作业 · B7, B8"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (B7, B8), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（B7, B8），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on colour; the electromagnetic spectrum.",
+    "zh": "我现在能回答关于颜色；电磁波谱的问题。"
+   },
+   "questions": [
+    {
+     "q": "Ionising radiation is dangerous because it...",
+     "options": [
+      "removes electrons from atoms and can damage cells and DNA",
+      "is too quiet to hear",
+      "cannot travel through a vacuum",
+      "is always visible"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "It has enough energy to remove electrons from atoms, which can damage cells and DNA.",
+      "zh": "它的能量足以从原子中移走电子，会伤害细胞和 DNA。"
+     },
+     "wrong": {
+      "is too quiet to hear": {
+       "en": "Radiation is not sound at all. Its danger is energy hitting cells.",
+       "zh": "辐射根本不是声音，危险在于能量打到细胞上。"
+      },
+      "cannot travel through a vacuum": {
+       "en": "All EM waves CAN cross a vacuum. That is not the danger.",
+       "zh": "所有电磁波都能穿过真空，这不是危险所在。"
+      },
+      "is always visible": {
+       "en": "Ionising radiation (UV, X-ray, gamma) is INVISIBLE, which makes it more dangerous.",
+       "zh": "电离辐射（紫外线、X 光、伽马射线）是看不见的，所以更危险。"
+      }
+     },
+     "qzh": "电离辐射很危险，因为它……",
+     "ozh": {
+      "removes electrons from atoms and can damage cells and DNA": "能把电子从原子里打出来，会伤害细胞和 DNA",
+      "is too quiet to hear": "太小声听不到",
+      "cannot travel through a vacuum": "不能在真空中传播",
+      "is always visible": "总是看得见"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "A TV remote control and a thermal camera both use...",
+     "options": [
+      "infrared",
+      "ultraviolet",
+      "gamma rays",
+      "X-rays"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Infrared is linked to heat and used in thermal imaging and remote controls.",
+      "zh": "红外线和热有关，用于热成像和遥控器。"
+     },
+     "wrong": {
+      "ultraviolet": {
+       "en": "Ultraviolet causes sunburn and is used for security marks.",
+       "zh": "紫外线会晒伤，用于防伪标记。"
+      },
+      "gamma rays": {
+       "en": "Gamma rays treat cancer; they would be dangerous in a TV remote.",
+       "zh": "伽马射线用于治疗癌症，用在遥控器里会很危险。"
+      },
+      "X-rays": {
+       "en": "X-rays are for medical images of bones.",
+       "zh": "X 光用于拍骨头的医学影像。"
+      }
+     },
+     "qzh": "电视遥控器和热成像相机都用……",
+     "ozh": {
+      "infrared": "红外线",
+      "ultraviolet": "紫外线",
+      "gamma rays": "伽马射线",
+      "X-rays": "X 光"
+     },
+     "example": {
+      "en": "Testing which metal heats fastest: change ONLY the metal (independent), measure the temperature (dependent), keep the size, flame and time the same (control).",
+      "zh": "测哪种金属升温最快：只改变金属（自变量），测温度（因变量），大小、火焰、时间不变（控制变量）。"
+     },
+     "img": "lyra/a8-fair.svg"
+    },
+    {
+     "q": "Red light + blue light = ?",
+     "options": [
+      "cyan",
+      "magenta"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Adding coloured light: red + blue = magenta (pinky purple).",
+      "zh": "光的颜色相加：红 + 蓝 = 品红（粉紫色）。"
+     },
+     "wrong": {
+      "cyan": {
+       "en": "Cyan is GREEN + blue, not red + blue.",
+       "zh": "青色是绿 + 蓝，不是红 + 蓝。"
+      }
+     },
+     "qzh": "红光 + 蓝光 = ？",
+     "ozh": {
+      "cyan": "青色",
+      "magenta": "品红色"
+     }
+    },
+    {
+     "q": "UV can cause...",
+     "options": [
+      "sunburn",
+      "echoes"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Ultraviolet has a higher frequency (more energy) than visible light. It can damage skin cells and cause sunburn.",
+      "zh": "紫外线的频率（能量）比可见光高，会伤害皮肤细胞，造成晒伤。"
+     },
+     "wrong": {
+      "echoes": {
+       "en": "Echoes are reflected SOUND. UV is light, an EM wave.",
+       "zh": "回声是反射的声音。紫外线是光，是电磁波。"
+      }
+     },
+     "qzh": "紫外线会造成……",
+     "ozh": {
+      "sunburn": "晒伤",
+      "echoes": "回声"
+     }
+    },
+    {
+     "q": "The primary colours of LIGHT are red, green and...",
+     "options": [
+      "blue",
+      "yellow"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Light ADDS colours together, and its three primaries are red, green and blue. (That is why screens are made of red, green and blue dots.)",
+      "zh": "光是颜色相加，三原色是红、绿、蓝。（所以屏幕是由红、绿、蓝的小点组成的。）"
+     },
+     "wrong": {
+      "yellow": {
+       "en": "Yellow is a primary colour of PAINT. For light, yellow is made by red + green.",
+       "zh": "黄色是颜料的原色。对光来说，黄色是红 + 绿混出来的。"
+      }
+     },
+     "qzh": "光的三原色是红、绿和……",
+     "ozh": {
+      "blue": "蓝",
+      "yellow": "黄"
+     }
+    },
+    {
+     "q": "Red light + green light + blue light = ?",
+     "options": [
+      "black",
+      "white"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Adding all three primary colours of light gives white light.",
+      "zh": "光的三原色加在一起就是白光。"
+     },
+     "wrong": {
+      "black": {
+       "en": "Black is NO light. Adding more light makes it brighter, not darker. (Mixing paints is different, because paint absorbs light.)",
+       "zh": "黑色是没有光。加更多的光只会更亮，不会更暗。（颜料混合不一样，因为颜料吸收光。）"
+      }
+     },
+     "qzh": "红光 + 绿光 + 蓝光 = ？",
+     "ozh": {
+      "black": "黑色",
+      "white": "白色"
+     }
+    },
+    {
+     "q": "A red apple looks red because it...",
+     "options": [
+      "absorbs red light",
+      "makes its own red light",
+      "reflects red light and absorbs the other colours",
+      "transmits all colours"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "We see the colour that is reflected into our eyes.",
+      "zh": "我们看到的是反射进眼睛的颜色。"
+     },
+     "wrong": {
+      "absorbs red light": {
+       "en": "If it absorbed red, no red would reach your eyes. We see the colour that is REFLECTED.",
+       "zh": "如果它吸收了红光，就没有红光进入眼睛。我们看到的是被反射的颜色。"
+      },
+      "makes its own red light": {
+       "en": "An apple is non-luminous; it makes no light. It reflects light from the Sun or a lamp.",
+       "zh": "苹果不发光，它反射太阳或灯的光。"
+      },
+      "transmits all colours": {
+       "en": "Transmitting all colours means light goes straight through, so it would look clear like glass.",
+       "zh": "让所有颜色通过就是光直接穿过去，它会像玻璃一样透明。"
+      }
+     },
+     "qzh": "红苹果看起来是红色的，因为它……",
+     "ozh": {
+      "absorbs red light": "吸收红光",
+      "makes its own red light": "自己发出红光",
+      "reflects red light and absorbs the other colours": "反射红光，吸收其他颜色",
+      "transmits all colours": "让所有颜色都穿过去"
+     },
+     "example": {
+      "en": "A red apple reflects red light and absorbs the rest. Under green light there is no red to reflect, so it looks black.",
+      "zh": "红苹果反射红光、吸收其他颜色。在绿光下没有红光可反射，所以看起来是黑的。"
+     },
+     "img": "lyra/b7-apple.svg"
+    },
+    {
+     "q": "Which EM wave has the LOWEST frequency?",
+     "options": [
+      "radio wave",
+      "gamma ray",
+      "X-ray",
+      "ultraviolet"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "EM spectrum from lowest to highest frequency: Radio, Microwave, Infrared, Visible, Ultraviolet, X-ray, Gamma. Radio waves are at the LOW end (and have the longest wavelength).",
+      "zh": "电磁波谱从低频到高频：无线电波、微波、红外线、可见光、紫外线、X 光、伽马射线。无线电波在低频端（波长最长）。"
+     },
+     "wrong": {
+      "gamma ray": {
+       "en": "Gamma rays are at the HIGHEST frequency end.",
+       "zh": "伽马射线在最高频的一端。"
+      },
+      "X-ray": {
+       "en": "X-rays are very high frequency, second only to gamma.",
+       "zh": "X 光频率很高，仅次于伽马射线。"
+      },
+      "ultraviolet": {
+       "en": "Ultraviolet is higher than visible light, near the top end.",
+       "zh": "紫外线比可见光高，接近高频端。"
+      }
+     },
+     "qzh": "哪种电磁波的频率最低？",
+     "ozh": {
+      "radio wave": "无线电波",
+      "gamma ray": "伽马射线",
+      "X-ray": "X 光",
+      "ultraviolet": "紫外线"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "Which EM wave has the HIGHEST frequency?",
+     "options": [
+      "gamma ray",
+      "radio wave",
+      "microwave",
+      "infrared"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "EM spectrum from low to high frequency: Radio, Microwave, Infrared, Visible, Ultraviolet, X-ray, Gamma. Gamma is at the TOP end (highest frequency, most energy).",
+      "zh": "电磁波谱从低频到高频：无线电波、微波、红外线、可见光、紫外线、X 光、伽马射线。伽马射线在最高端（频率最高、能量最大）。"
+     },
+     "wrong": {
+      "radio wave": {
+       "en": "Radio waves are at the LOWEST frequency end.",
+       "zh": "无线电波在最低频的一端。"
+      },
+      "microwave": {
+       "en": "Microwaves are low frequency, second from the bottom.",
+       "zh": "微波频率低，倒数第二。"
+      },
+      "infrared": {
+       "en": "Infrared is below visible light, in the lower half.",
+       "zh": "红外线在可见光下面，在低频那一半。"
+      }
+     },
+     "qzh": "哪种电磁波的频率最高？",
+     "ozh": {
+      "gamma ray": "伽马射线",
+      "radio wave": "无线电波",
+      "microwave": "微波",
+      "infrared": "红外线"
+     },
+     "example": {
+      "en": "Order from long wave to short: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (\"Rich Men In Vegas Use eXpensive Gadgets\"). Shorter waves carry more energy, so UV, X-rays and gamma can harm cells.",
+      "zh": "从长波到短波：无线电、微波、红外、可见光、紫外、X 射线、伽马。波越短能量越大，紫外、X 射线和伽马会伤害细胞。"
+     },
+     "img": "lyra/b8-spectrum.svg"
+    },
+    {
+     "q": "Which can travel through a vacuum?",
+     "options": [
+      "light",
+      "sound",
+      "a water wave",
+      "a wave on a slinky"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Light is an EM wave. Sound needs a medium (B1).",
+      "zh": "光是电磁波。声音需要介质（B1）。"
+     },
+     "wrong": {
+      "sound": {
+       "en": "Sound needs particles (a medium). A vacuum has none.",
+       "zh": "声音需要粒子（介质），真空里没有。"
+      },
+      "a water wave": {
+       "en": "A water wave is a disturbance OF water, so it needs water.",
+       "zh": "水波是水的扰动，需要水。"
+      },
+      "a wave on a slinky": {
+       "en": "A slinky wave travels through the slinky's coils; it needs the slinky.",
+       "zh": "弹簧上的波要靠弹簧的圈传播，需要弹簧。"
+      }
+     },
+     "qzh": "哪个能在真空中传播？",
+     "ozh": {
+      "light": "光",
+      "sound": "声音",
+      "a water wave": "水波",
+      "a wave on a slinky": "弹簧上的波"
+     },
+     "example": {
+      "en": "Sound needs particles to pass the vibration along, so it cannot cross empty space. Light from the Sun reaches us through space, but we never hear the Sun.",
+      "zh": "声音要靠粒子传递振动，不能穿过真空。阳光能穿过太空到达地球，但我们听不到太阳。"
+     },
+     "img": "lyra/b8-emwave.svg"
+    }
+   ]
+  },
+  {
+   "id": "hw-20270211-maths",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "📐",
+   "subject": "maths",
+   "part": "MF",
+   "title": {
+    "en": "Maths homework · MF5, MV1",
+    "zh": "数学作业 · MF5, MV1"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Maths Book pages first (MF5, MV1), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读数学课本页面（MF5, MV1），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on algebraic fractions (extend); area of 2-d shapes.",
+    "zh": "我现在能回答关于代数分式（拓展）；平面图形的面积的问题。"
+   },
+   "questions": [
+    {
+     "q": "Work out x/4 ÷ 3/8",
+     "qzh": "计算 x/4 ÷ 3/8",
+     "options": [
+      "3x/32",
+      "8x/3",
+      "2x/3",
+      "x/2"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "x/4 × 8/3 = 8x/12 = 2x/3.",
+      "zh": "x/4 × 8/3 = 8x/12 = 2x/3。"
+     },
+     "wrong": {
+      "3x/32": {
+       "en": "That is multiplying straight. To divide, flip the second fraction.",
+       "zh": "那是直接乘。除法要把第二个分数倒过来。"
+      },
+      "8x/3": {
+       "en": "Simplify: 8x/12 = 2x/3.",
+       "zh": "要化简：8x/12 = 2x/3。"
+      },
+      "x/2": {
+       "en": "Keep, change, flip: x/4 × 8/3 = 8x/12.",
+       "zh": "保留、改变、倒过来：x/4 × 8/3 = 8x/12。"
+      }
+     }
+    },
+    {
+     "q": "A trapezium has parallel sides 5 cm and 9 cm and height 4 cm. Find its area.",
+     "qzh": "梯形的平行边是 5 cm 和 9 cm，高 4 cm。求面积。",
+     "options": [
+      "56 cm²",
+      "180 cm²",
+      "19 cm²",
+      "28 cm²"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Area = (a + b) × h ÷ 2 = (5 + 9) × 4 ÷ 2 = 14 × 4 ÷ 2 = 28 cm².",
+      "zh": "面积 = (a + b) × h ÷ 2 = (5 + 9) × 4 ÷ 2 = 14 × 4 ÷ 2 = 28 cm²。"
+     },
+     "wrong": {
+      "56 cm²": {
+       "en": "You forgot to halve.",
+       "zh": "你忘了除以 2。"
+      },
+      "180 cm²": {
+       "en": "Add the parallel sides first, do not multiply all three.",
+       "zh": "先把平行边相加，不是三个数相乘。"
+      },
+      "19 cm²": {
+       "en": "Use (a + b) × h ÷ 2 with brackets.",
+       "zh": "用 (a + b) × h ÷ 2，注意括号。"
+      }
+     }
+    },
+    {
+     "q": "Simplify 2a/5 × 10/a",
+     "qzh": "化简 2a/5 × 10/a",
+     "options": [
+      "20a/5",
+      "4",
+      "12a/5a",
+      "4a"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "2a × 10 = 20a, 5 × a = 5a. 20a/5a = 4.",
+      "zh": "2a × 10 = 20a，5 × a = 5a。20a/5a = 4。"
+     },
+     "wrong": {
+      "20a/5": {
+       "en": "The a on the bottom cancels with the a on top.",
+       "zh": "分母的 a 和分子的 a 约掉了。"
+      },
+      "12a/5a": {
+       "en": "Multiply the tops (2a × 10 = 20a) and bottoms (5 × a = 5a), do not add.",
+       "zh": "分子相乘（2a × 10 = 20a），分母相乘（5 × a = 5a），不要相加。"
+      },
+      "4a": {
+       "en": "a/a = 1, so no a is left.",
+       "zh": "a/a = 1，所以没有 a 了。"
+      }
+     }
+    },
+    {
+     "q": "A triangle has base 14 cm and perpendicular height 5 cm. Find its area.",
+     "qzh": "三角形底 14 cm，垂直高 5 cm。求面积。",
+     "options": [
+      "35 cm²",
+      "70 cm²",
+      "19 cm²",
+      "9.5 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Area = base × height ÷ 2 = 14 × 5 ÷ 2 = 70 ÷ 2 = 35 cm².",
+      "zh": "面积 = 底 × 高 ÷ 2 = 14 × 5 ÷ 2 = 70 ÷ 2 = 35 cm²。"
+     },
+     "wrong": {
+      "70 cm²": {
+       "en": "You forgot to halve. A triangle is half of a rectangle.",
+       "zh": "你忘了除以 2。三角形是长方形的一半。"
+      },
+      "19 cm²": {
+       "en": "Multiply base by height, then halve.",
+       "zh": "底乘高，再除以 2。"
+      },
+      "9.5 cm²": {
+       "en": "Multiply base × height, do not add.",
+       "zh": "底 × 高，不是相加。"
+      }
+     }
+    },
+    {
+     "q": "A trapezium has parallel sides 6 cm and 10 cm and height 5 cm. Find its area.",
+     "qzh": "梯形的平行边是 6 cm 和 10 cm，高 5 cm。求面积。",
+     "options": [
+      "40 cm²",
+      "80 cm²",
+      "300 cm²",
+      "25 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Area = (a + b) × h ÷ 2 = (6 + 10) × 5 ÷ 2 = 16 × 5 ÷ 2 = 40 cm².",
+      "zh": "面积 = (a + b) × h ÷ 2 = (6 + 10) × 5 ÷ 2 = 16 × 5 ÷ 2 = 40 cm²。"
+     },
+     "wrong": {
+      "80 cm²": {
+       "en": "You forgot to halve.",
+       "zh": "你忘了除以 2。"
+      },
+      "300 cm²": {
+       "en": "Add the parallel sides first, do not multiply all three.",
+       "zh": "先把平行边相加，不是三个数相乘。"
+      },
+      "25 cm²": {
+       "en": "Use (a + b) × h ÷ 2 with brackets.",
+       "zh": "用 (a + b) × h ÷ 2，注意括号。"
+      }
+     }
+    },
+    {
+     "q": "A parallelogram has base 9 cm, perpendicular height 4 cm and slanted side 5 cm. Find its area.",
+     "qzh": "平行四边形底 9 cm，垂直高 4 cm，斜边 5 cm。求面积。",
+     "options": [
+      "36 cm²",
+      "45 cm²",
+      "18 cm²",
+      "28 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Area = base × perpendicular height = 9 × 4 = 36 cm².",
+      "zh": "面积 = 底 × 垂直高 = 9 × 4 = 36 cm²。"
+     },
+     "wrong": {
+      "45 cm²": {
+       "en": "Use the PERPENDICULAR height, not the slanted side.",
+       "zh": "用垂直高，不是斜边。"
+      },
+      "18 cm²": {
+       "en": "Do not halve: a parallelogram is not a triangle.",
+       "zh": "不要除以 2：平行四边形不是三角形。"
+      },
+      "28 cm²": {
+       "en": "That is the perimeter.",
+       "zh": "那是周长。"
+      }
+     }
+    },
+    {
+     "q": "Find the area of a rectangle 12 cm long and 5 cm wide.",
+     "qzh": "求长 12 cm、宽 5 cm 的长方形面积。",
+     "options": [
+      "34 cm²",
+      "17 cm²",
+      "60 cm²",
+      "60 cm"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Area of a rectangle = length × width = 12 × 5 = 60 cm².",
+      "zh": "长方形面积 = 长 × 宽 = 12 × 5 = 60 cm²。"
+     },
+     "wrong": {
+      "34 cm²": {
+       "en": "That is the perimeter (adding all the sides). Area = length × width.",
+       "zh": "那是周长（把各边相加）。面积 = 长 × 宽。"
+      },
+      "17 cm²": {
+       "en": "Multiply, do not add.",
+       "zh": "要相乘，不是相加。"
+      },
+      "60 cm": {
+       "en": "Area is in SQUARE units: cm².",
+       "zh": "面积用平方单位：cm²。"
+      }
+     }
+    },
+    {
+     "q": "Work out x/3 × 2/5",
+     "qzh": "计算 x/3 × 2/5",
+     "options": [
+      "2x/8",
+      "5x/6",
+      "2x/3",
+      "2x/15"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "x × 2 = 2x on top, 3 × 5 = 15 on the bottom: 2x/15.",
+      "zh": "分子 x × 2 = 2x，分母 3 × 5 = 15：2x/15。"
+     },
+     "wrong": {
+      "2x/8": {
+       "en": "Do not add the bottoms. Multiply: 3 × 5 = 15.",
+       "zh": "不要把分母相加。要乘：3 × 5 = 15。"
+      },
+      "5x/6": {
+       "en": "That is dividing (flipped). Here multiply straight across.",
+       "zh": "那是除法（倒过来了）。这里直接横着乘。"
+      },
+      "2x/3": {
+       "en": "Multiply the bottoms too: 3 × 5.",
+       "zh": "分母也要乘：3 × 5。"
+      }
+     }
+    },
+    {
+     "q": "A parallelogram has base 12 cm, perpendicular height 6 cm and slanted side 7 cm. Find its area.",
+     "qzh": "平行四边形底 12 cm，垂直高 6 cm，斜边 7 cm。求面积。",
+     "options": [
+      "84 cm²",
+      "36 cm²",
+      "72 cm²",
+      "38 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Area = base × perpendicular height = 12 × 6 = 72 cm².",
+      "zh": "面积 = 底 × 垂直高 = 12 × 6 = 72 cm²。"
+     },
+     "wrong": {
+      "84 cm²": {
+       "en": "Use the PERPENDICULAR height, not the slanted side.",
+       "zh": "用垂直高，不是斜边。"
+      },
+      "36 cm²": {
+       "en": "Do not halve: a parallelogram is not a triangle.",
+       "zh": "不要除以 2：平行四边形不是三角形。"
+      },
+      "38 cm²": {
+       "en": "That is the perimeter.",
+       "zh": "那是周长。"
+      }
+     }
+    },
+    {
+     "q": "A triangle has base 7 cm and perpendicular height 4 cm. Find its area.",
+     "qzh": "三角形底 7 cm，垂直高 4 cm。求面积。",
+     "options": [
+      "28 cm²",
+      "14 cm²",
+      "11 cm²",
+      "5.5 cm²"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Area = base × height ÷ 2 = 7 × 4 ÷ 2 = 28 ÷ 2 = 14 cm².",
+      "zh": "面积 = 底 × 高 ÷ 2 = 7 × 4 ÷ 2 = 28 ÷ 2 = 14 cm²。"
+     },
+     "wrong": {
+      "28 cm²": {
+       "en": "You forgot to halve. A triangle is half of a rectangle.",
+       "zh": "你忘了除以 2。三角形是长方形的一半。"
+      },
+      "11 cm²": {
+       "en": "Multiply base by height, then halve.",
+       "zh": "底乘高，再除以 2。"
+      },
+      "5.5 cm²": {
+       "en": "Multiply base × height, do not add.",
+       "zh": "底 × 高，不是相加。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270212-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "A",
+   "title": {
+    "en": "Science homework · A1, A2",
+    "zh": "科学作业 · A1, A2"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (A1, A2), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（A1, A2），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on atoms, elements and molecules; elements, compounds and mixtures.",
+    "zh": "我现在能回答关于原子、元素和分子；元素、化合物和混合物的问题。"
+   },
+   "questions": [
+    {
+     "q": "Co (small o) is...",
+     "options": [
+      "cobalt, an element",
+      "carbon monoxide, a compound"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "One capital letter = one element: cobalt.",
+      "zh": "一个大写字母 = 一种元素：钴。"
+     },
+     "wrong": {
+      "carbon monoxide, a compound": {
+       "en": "Carbon monoxide is CO, with two CAPITAL letters. A small o belongs to the same symbol: Co = cobalt.",
+       "zh": "一氧化碳是 CO，两个大写字母。小写的 o 属于同一个符号：Co = 钴。"
+      }
+     },
+     "qzh": "Co（小写 o）是……",
+     "ozh": {
+      "cobalt, an element": "钴，一种单质",
+      "carbon monoxide, a compound": "一氧化碳，一种化合物"
+     }
+    },
+    {
+     "q": "Which metal is magnetic?",
+     "options": [
+      "copper",
+      "iron"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Only three common metals are magnetic: iron, nickel and cobalt. Iron is one of them.",
+      "zh": "只有三种常见金属有磁性：铁、镍、钴。铁是其中之一。"
+     },
+     "wrong": {
+      "copper": {
+       "en": "Copper is a metal but NOT magnetic. Most metals are not.",
+       "zh": "铜是金属，但没有磁性。大多数金属都没有。"
+      }
+     },
+     "qzh": "哪种金属有磁性？",
+     "ozh": {
+      "copper": "铜",
+      "iron": "铁"
+     }
+    },
+    {
+     "q": "Sand and water stirred together is a...",
+     "options": [
+      "compound",
+      "mixture"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Not chemically joined, so a mixture.",
+      "zh": "没有化学结合，所以是混合物。"
+     },
+     "wrong": {
+      "compound": {
+       "en": "Sand and water are not chemically joined; you can separate them by filtering. A compound would need a reaction.",
+       "zh": "沙和水没有化学结合，过滤就能分开。化合物需要化学反应。"
+      }
+     },
+     "qzh": "沙和水搅在一起是……",
+     "ozh": {
+      "compound": "化合物",
+      "mixture": "混合物"
+     }
+    },
+    {
+     "q": "O₂ is...",
+     "options": [
+      "a compound",
+      "an element"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Both atoms are oxygen, so it is still an element.",
+      "zh": "两个原子都是氧，所以还是元素。"
+     },
+     "wrong": {
+      "a compound": {
+       "en": "A compound needs two DIFFERENT elements. Both atoms in O₂ are oxygen.",
+       "zh": "化合物需要两种不同的元素。O₂ 的两个原子都是氧。"
+      }
+     },
+     "qzh": "O₂ 是……",
+     "ozh": {
+      "a compound": "化合物",
+      "an element": "单质"
+     }
+    },
+    {
+     "q": "Brass (copper + zinc) is...",
+     "options": [
+      "a mixture",
+      "a compound"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "An alloy is a mixture of metals.",
+      "zh": "合金是金属的混合物。"
+     },
+     "wrong": {
+      "a compound": {
+       "en": "A compound has a fixed formula. Brass can have different amounts of copper and zinc, so it is a mixture.",
+       "zh": "化合物有固定的化学式。黄铜里铜和锌的比例可以不同，所以是混合物。"
+      }
+     },
+     "qzh": "黄铜（铜 + 锌）是……",
+     "ozh": {
+      "a mixture": "混合物",
+      "a compound": "化合物"
+     }
+    },
+    {
+     "q": "A substance made of only ONE type of atom is...",
+     "options": [
+      "an element",
+      "a mixture"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "An element is made of only ONE type of atom.",
+      "zh": "单质只由一种原子组成。"
+     },
+     "wrong": {
+      "a mixture": {
+       "en": "A mixture contains at least two different substances, so more than one type of particle.",
+       "zh": "混合物至少有两种不同的物质，所以不止一种粒子。"
+      }
+     },
+     "qzh": "只由一种原子组成的物质是……",
+     "ozh": {
+      "an element": "单质",
+      "a mixture": "混合物"
+     }
+    },
+    {
+     "q": "Which enzyme breaks down protein?",
+     "qzh": "哪种酶分解蛋白质？",
+     "options": [
+      "protease",
+      "lipase",
+      "amylase"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protease": "蛋白酶",
+      "lipase": "脂肪酶",
+      "amylase": "淀粉酶"
+     },
+     "why": {
+      "en": "PROTease works on PROTein, making amino acids.",
+      "zh": "蛋白酶作用于蛋白质，产生氨基酸。"
+     },
+     "wrong": {
+      "lipase": {
+       "en": "Lipase breaks down fats (lipids).",
+       "zh": "脂肪酶分解脂肪（脂质）。"
+      },
+      "amylase": {
+       "en": "Amylase breaks down starch.",
+       "zh": "淀粉酶分解淀粉。"
+      }
+     }
+    },
+    {
+     "q": "A box has blue-blue molecules and single red atoms, not joined to each other. What is the FULL name?",
+     "options": [
+      "mixture",
+      "mixture of two elements",
+      "mixture of two compounds",
+      "compound"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Blue-blue = an element (same atoms). Red atoms = another element. Two elements, not joined. Always write the FULL name in a test.",
+      "zh": "蓝蓝 = 一种元素，红原子 = 另一种元素，没有结合。考试要写完整的名称。"
+     },
+     "wrong": {
+      "mixture": {
+       "en": "Correct idea but not the FULL name. Tests want what is mixed: two elements.",
+       "zh": "思路对了，但不是完整的名称。考试要写出混合的是什么：两种单质。"
+      },
+      "mixture of two compounds": {
+       "en": "A compound needs DIFFERENT atoms joined. Blue-blue is the same atoms, and the red atoms are single, so both are elements.",
+       "zh": "化合物需要不同的原子结合。蓝-蓝是同种原子，红色是单个原子，所以两者都是单质。"
+      },
+      "compound": {
+       "en": "In a compound the different atoms are JOINED. Here blue and red are not joined to each other.",
+       "zh": "化合物里不同的原子是结合的。这里蓝和红没有连在一起。"
+      }
+     },
+     "qzh": "一个盒子里有“蓝-蓝”分子和单个的红色原子，彼此没有连在一起。它的完整名称是什么？",
+     "ozh": {
+      "mixture": "混合物",
+      "mixture of two elements": "两种单质的混合物",
+      "mixture of two compounds": "两种化合物的混合物",
+      "compound": "化合物"
+     },
+     "example": {
+      "en": "Element = one kind of atom (oxygen, O₂). Compound = different atoms joined (water, H₂O). Mixture = things mixed but not joined (air, salty water).",
+      "zh": "单质 = 一种原子（氧气 O₂）。化合物 = 不同原子连在一起（水 H₂O）。混合物 = 混在一起但没连接（空气、盐水）。"
+     },
+     "img": "lyra/a2-sort.svg"
+    },
+    {
+     "q": "A green leaf looks green because it...",
+     "options": [
+      "reflects green light and absorbs the other colours",
+      "absorbs green light",
+      "makes its own green light",
+      "reflects all colours"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Objects reflect their own colour and absorb the rest.",
+      "zh": "物体反射自己的颜色，吸收其他颜色。"
+     },
+     "wrong": {
+      "absorbs green light": {
+       "en": "If it absorbed green, no green would reach your eyes. We see the colour that is REFLECTED.",
+       "zh": "如果吸收了绿光，就没有绿光进入眼睛。我们看到的是被反射的颜色。"
+      },
+      "makes its own green light": {
+       "en": "A leaf is non-luminous; it does not glow in the dark.",
+       "zh": "叶子不发光，在黑暗里不会亮。"
+      },
+      "reflects all colours": {
+       "en": "Reflecting all colours makes something look WHITE.",
+       "zh": "反射所有颜色的东西看起来是白的。"
+      }
+     },
+     "qzh": "绿叶看起来是绿色的，因为它……",
+     "ozh": {
+      "reflects green light and absorbs the other colours": "反射绿光，吸收其他颜色",
+      "absorbs green light": "吸收绿光",
+      "makes its own green light": "自己发出绿光",
+      "reflects all colours": "反射所有颜色"
+     },
+     "example": {
+      "en": "A red apple reflects red light and absorbs the rest. Under green light there is no red to reflect, so it looks black.",
+      "zh": "红苹果反射红光、吸收其他颜色。在绿光下没有红光可反射，所以看起来是黑的。"
+     },
+     "img": "lyra/b7-apple.svg"
+    },
+    {
+     "q": "In a liquid, the particles are...",
+     "options": [
+      "touching but random, and they slide",
+      "in neat rows, only wiggling",
+      "far apart and moving fast",
+      "not moving at all"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Solid = neat rows. Liquid = touching, random, sliding. Gas = far apart.",
+      "zh": "固体 = 整齐排列。液体 = 挨着、随机、滑动。气体 = 离得很远。"
+     },
+     "wrong": {
+      "in neat rows, only wiggling": {
+       "en": "Neat rows that only vibrate describes a SOLID.",
+       "zh": "整齐排列、只能振动的是固体。"
+      },
+      "far apart and moving fast": {
+       "en": "Far apart and fast describes a GAS.",
+       "zh": "离得远、运动快的是气体。"
+      },
+      "not moving at all": {
+       "en": "Particles are ALWAYS moving, even in a solid (they vibrate).",
+       "zh": "粒子一直在运动，就算在固体里也在振动。"
+      }
+     },
+     "qzh": "在液体里，粒子……",
+     "ozh": {
+      "touching but random, and they slide": "互相接触但杂乱，能滑动",
+      "in neat rows, only wiggling": "整齐排列，只能振动",
+      "far apart and moving fast": "离得很远，运动很快",
+      "not moving at all": "完全不动"
+     },
+     "example": {
+      "en": "Solid: particles packed in rows, only wobble. Liquid: close but slide past each other. Gas: far apart, zoom everywhere.",
+      "zh": "固体：粒子排列整齐，只能振动。液体：挨得近但能滑动。气体：相距很远，四处乱飞。"
+     },
+     "img": "lyra/a1-particles.svg"
+    }
+   ]
+  },
+  {
+   "id": "hw-20270213-science",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🔬",
+   "subject": "science",
+   "part": "A",
+   "title": {
+    "en": "Science homework · A4, A5",
+    "zh": "科学作业 · A4, A5"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Science Book pages first (A4, A5), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读科学课本页面（A4, A5），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on chemical symbols and formulae; word equations and naming compounds.",
+    "zh": "我现在能回答关于化学符号和化学式；文字方程式和化合物命名的问题。"
+   },
+   "questions": [
+    {
+     "q": "How many hydrogen atoms are in 3H₂O?",
+     "options": [
+      "6",
+      "5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The big 3 means 3 molecules. Each H₂O has 2 hydrogens, so 3 × 2 = 6 hydrogen atoms.",
+      "zh": "大的 3 表示 3 个分子。每个 H₂O 有 2 个氢，所以 3 × 2 = 6 个氢原子。"
+     },
+     "wrong": {
+      "5": {
+       "en": "5 is 3 + 2, adding. There are 3 molecules with 2 hydrogens EACH, so multiply.",
+       "zh": "5 是 3 + 2，加了。3 个分子每个有 2 个氢，要相乘。"
+      }
+     },
+     "qzh": "3H₂O 里有几个氢原子？"
+    },
+    {
+     "q": "zinc + sulfur → ?",
+     "options": [
+      "zinc sulfate",
+      "zinc sulfide",
+      "sulfur zinc",
+      "zincur"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Metal first, then sulfur → sulfide. No oxygen, so not \"-ate\".",
+      "zh": "先写金属，sulfur 变 sulfide。没有氧，所以不是 \"-ate\"。"
+     },
+     "wrong": {
+      "zinc sulfate": {
+       "en": "-ate means oxygen is ALSO in it (sulfate = sulfur + oxygen). Only zinc and sulfur reacted, so -ide.",
+       "zh": "-ate 表示里面还有氧（sulfate = 硫 + 氧）。只有锌和硫反应，所以用 -ide。"
+      },
+      "sulfur zinc": {
+       "en": "The metal comes FIRST, and the non-metal ending changes to -ide.",
+       "zh": "金属在前，非金属的词尾改成 -ide。"
+      },
+      "zincur": {
+       "en": "Chemical names are never squashed together like this. Metal name, then non-metal with -ide.",
+       "zh": "化学名称不会这样拼在一起。金属名称，再加非金属 -ide。"
+      }
+     },
+     "qzh": "锌 + 硫 → ?（选正确的英文名称）",
+     "ozh": {
+      "zinc sulfate": "",
+      "zinc sulfide": "",
+      "sulfur zinc": "",
+      "zincur": ""
+     },
+     "example": {
+      "en": "magnesium + oxygen → magnesium oxide. Left side = what you start with (reactants), right side = what you make (product).",
+      "zh": "镁 + 氧气 → 氧化镁。左边是开始的物质（反应物），右边是生成的物质（产物）。"
+     },
+     "img": "lyra/a5-equations.svg"
+    },
+    {
+     "q": "SO₂ is called...",
+     "options": [
+      "sulfur dioxide",
+      "sulfur monoxide",
+      "sulfur oxide",
+      "sulfide dioxide"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Name the first element, then the second with -ide, and add a prefix to count the atoms: mono = 1, di = 2, tri = 3. SO₂ has 2 oxygens, so sulfur DIoxide.",
+      "zh": "先写第一种元素，第二种改成 -ide，再加前缀表示原子数：mono = 1，di = 2，tri = 3。SO₂ 有 2 个氧，所以是 sulfur dioxide（二氧化硫）。"
+     },
+     "wrong": {
+      "sulfur monoxide": {
+       "en": "Mono = 1. SO₂ has TWO oxygens, so di-.",
+       "zh": "mono = 1。SO₂ 有两个氧，所以用 di-。"
+      },
+      "sulfur oxide": {
+       "en": "This does not say HOW MANY oxygens. The small 2 needs the prefix di-.",
+       "zh": "这没说有几个氧。小的 2 要用前缀 di-。"
+      },
+      "sulfide dioxide": {
+       "en": "The FIRST element keeps its normal name (sulfur). Only the second gets -ide.",
+       "zh": "第一种元素用原名（sulfur），只有第二种加 -ide。"
+      }
+     },
+     "qzh": "SO₂ 叫……（选正确的英文名称）",
+     "ozh": {
+      "sulfur dioxide": "",
+      "sulfur monoxide": "",
+      "sulfur oxide": "",
+      "sulfide dioxide": ""
+     },
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "Ratio of carbon : oxygen in CO₂?",
+     "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "3 : 1"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Read the formula: CO₂ = 1 carbon (no number means 1) and 2 oxygens. Write the ratio in the same order as the question: carbon : oxygen = 1 : 2.",
+      "zh": "看化学式：CO₂ = 1 个碳（没写数字就是 1）和 2 个氧。按题目的顺序写比：碳 : 氧 = 1 : 2。"
+     },
+     "wrong": {
+      "2 : 1": {
+       "en": "This is oxygen : carbon, the wrong order. The question asks carbon first.",
+       "zh": "这是氧 : 碳，顺序反了。题目要碳在前。"
+      },
+      "1 : 1": {
+       "en": "That would be CO (carbon monoxide). The small 2 means two oxygens.",
+       "zh": "那是 CO（一氧化碳）。小的 2 表示两个氧。"
+      },
+      "3 : 1": {
+       "en": "There are 3 atoms in TOTAL, but the ratio compares carbon (1) with oxygen (2).",
+       "zh": "总共有 3 个原子，但比是碳（1）比氧（2）。"
+      }
+     },
+     "qzh": "CO₂ 里碳 : 氧的比是多少？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "How many atoms are in ONE molecule of H₂SO₄?",
+     "options": [
+      "7",
+      "6",
+      "4",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Add up every small number (no number means 1): H₂ = 2, S = 1, O₄ = 4. 2 + 1 + 4 = 7 atoms.",
+      "zh": "把所有小数字加起来（没写数字就是 1）：H₂ = 2，S = 1，O₄ = 4。2 + 1 + 4 = 7 个原子。"
+     },
+     "wrong": {
+      "6": {
+       "en": "6 forgets the S, which counts as 1 even though no number is written.",
+       "zh": "6 漏了 S，没写数字也算 1 个。"
+      },
+      "4": {
+       "en": "4 counts only the oxygens.",
+       "zh": "4 只数了氧。"
+      },
+      "3": {
+       "en": "3 counts the number of different ELEMENTS (H, S, O), not atoms.",
+       "zh": "3 是元素种类数（H、S、O），不是原子数。"
+      }
+     },
+     "qzh": "一个 H₂SO₄ 分子里有几个原子？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "CO₂ is called carbon...",
+     "options": [
+      "monoxide",
+      "dioxide"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "CO₂ has 2 oxygens. The prefix for 2 is di-: carbon DIoxide.",
+      "zh": "CO₂ 有 2 个氧。表示 2 的前缀是 di-：carbon dioxide（二氧化碳）。"
+     },
+     "wrong": {
+      "monoxide": {
+       "en": "Mono = 1. Carbon monoxide is CO, with only one oxygen.",
+       "zh": "mono = 1。一氧化碳是 CO，只有一个氧。"
+      }
+     },
+     "qzh": "CO₂ 叫 carbon……（二氧化碳）",
+     "ozh": {
+      "monoxide": "",
+      "dioxide": ""
+     }
+    },
+    {
+     "q": "How many OXYGEN atoms are in 6 molecules of CO₂?",
+     "options": [
+      "2",
+      "6",
+      "12",
+      "18"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Each CO₂ molecule has 2 oxygen atoms. 6 molecules × 2 oxygens each = 12 oxygen atoms.",
+      "zh": "每个 CO₂ 分子有 2 个氧原子。6 个分子 × 每个 2 个氧 = 12 个氧原子。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 is the oxygens in ONE molecule. There are 6 molecules.",
+       "zh": "2 是一个分子里的氧。这里有 6 个分子。"
+      },
+      "6": {
+       "en": "6 is the number of molecules. Each one has 2 oxygens, so multiply.",
+       "zh": "6 是分子数。每个有 2 个氧，要相乘。"
+      },
+      "18": {
+       "en": "18 is 6 × 3, counting ALL the atoms (C and O). The question asks only for oxygen.",
+       "zh": "18 是 6 × 3，把所有原子（C 和 O）都算了。题目只问氧。"
+      }
+     },
+     "qzh": "6 个 CO₂ 分子里有几个氧原子？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "How many atoms are in 3 molecules of CO₂?",
+     "options": [
+      "9",
+      "6",
+      "5",
+      "3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "One CO₂ has 1 carbon + 2 oxygens = 3 atoms. Three molecules: 3 × 3 = 9 atoms.",
+      "zh": "一个 CO₂ 有 1 个碳 + 2 个氧 = 3 个原子。三个分子：3 × 3 = 9 个原子。"
+     },
+     "wrong": {
+      "6": {
+       "en": "6 is only the OXYGEN atoms (3 × 2). Add the 3 carbons too.",
+       "zh": "6 只是氧原子（3 × 2），还要加上 3 个碳。"
+      },
+      "5": {
+       "en": "5 is 3 + 2, adding instead of multiplying. Each of the 3 molecules has 3 atoms.",
+       "zh": "5 是 3 + 2，加了而没有乘。3 个分子每个有 3 个原子。"
+      },
+      "3": {
+       "en": "3 is the atoms in ONE molecule, or the number of molecules. There are 3 molecules of 3 atoms.",
+       "zh": "3 是一个分子的原子数，或者是分子数。这里是 3 个分子，每个 3 个原子。"
+      }
+     },
+     "qzh": "3 个 CO₂ 分子里有几个原子？",
+     "example": {
+      "en": "H₂O: 2 H + 1 O = 3 atoms in one molecule. 3H₂O: multiply everything by 3 → 6 H + 3 O = 9 atoms.",
+      "zh": "H₂O：2 个 H + 1 个 O = 3 个原子。3H₂O：全部乘 3 → 6 个 H + 3 个 O = 9 个原子。"
+     },
+     "img": "lyra/a4-count-many.svg"
+    },
+    {
+     "q": "How many atoms are in ONE molecule of H₂O?",
+     "options": [
+      "2",
+      "3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "H₂O = 2 hydrogens + 1 oxygen (no number means 1). 2 + 1 = 3 atoms.",
+      "zh": "H₂O = 2 个氢 + 1 个氧（没写数字就是 1）。2 + 1 = 3 个原子。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 counts only the hydrogens, or the number of elements. Add the 1 oxygen.",
+       "zh": "2 只数了氢，或者是元素种类数。还要加 1 个氧。"
+      }
+     },
+     "qzh": "一个 H₂O 分子里有几个原子？"
+    },
+    {
+     "q": "In magnesium + oxygen → magnesium oxide, the product is...",
+     "options": [
+      "magnesium oxide",
+      "oxygen"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Products are what is MADE, written on the right of the arrow. Magnesium oxide is on the right.",
+      "zh": "生成物是生成的东西，写在箭头右边。氧化镁在右边。"
+     },
+     "wrong": {
+      "oxygen": {
+       "en": "Oxygen is on the LEFT: it is a reactant, something you start with.",
+       "zh": "氧在左边：是反应物，是开始时就有的。"
+      }
+     },
+     "qzh": "在“镁 + 氧 → 氧化镁”里，生成物是……",
+     "ozh": {
+      "magnesium oxide": "氧化镁",
+      "oxygen": "氧"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hw-20270213-geography",
+   "type": "hwquiz",
+   "timed": false,
+   "icon": "🌍",
+   "subject": "geography",
+   "part": "GE",
+   "title": {
+    "en": "Geography homework · GE6",
+    "zh": "地理作业 · GE6"
+   },
+   "subtitle": {
+    "en": "10 questions",
+    "zh": "10 道题"
+   },
+   "intro": {
+    "en": "Read the Geography Book pages first (GE6), then answer. Look at the review, then try again until you get full marks.",
+    "zh": "先读地理课本页面（GE6），再答题。看讲评，再重做，直到满分。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on globalisation and tncs.",
+    "zh": "我现在能回答关于全球化与跨国公司的问题。"
+   },
+   "questions": [
+    {
+     "q": "What is a company's headquarters?",
+     "qzh": "公司的总部是什么？",
+     "options": [
+      "its main office",
+      "its biggest shop",
+      "its newest factory"
+     ],
+     "answer": 0,
+     "ozh": {
+      "its main office": "它的主要办公室",
+      "its biggest shop": "它最大的商店",
+      "its newest factory": "它最新的工厂"
+     },
+     "why": {
+      "en": "The headquarters is the main office where the top managers make decisions.",
+      "zh": "总部是高层管理人员做决定的主要办公室。"
+     },
+     "wrong": {
+      "its biggest shop": {
+       "en": "Shops sell products. The headquarters runs the company.",
+       "zh": "商店卖产品，总部管理公司。"
+      },
+      "its newest factory": {
+       "en": "Factories make products. The headquarters runs the company.",
+       "zh": "工厂生产产品，总部管理公司。"
+      }
+     }
+    },
+    {
+     "q": "What is globalisation?",
+     "qzh": "什么是全球化？",
+     "options": [
+      "countries becoming more connected through trade, travel and communication",
+      "a country closing its borders",
+      "the study of maps only"
+     ],
+     "answer": 0,
+     "ozh": {
+      "countries becoming more connected through trade, travel and communication": "国家通过贸易、旅行和通信联系更紧密",
+      "a country closing its borders": "一个国家关闭边境",
+      "the study of maps only": "只研究地图"
+     },
+     "why": {
+      "en": "Globalisation means the world is getting more connected: goods, people, money and ideas move between countries.",
+      "zh": "全球化意味着世界联系更紧密：商品、人、钱和思想在国家之间流动。"
+     },
+     "wrong": {
+      "a country closing its borders": {
+       "en": "That is the opposite: less connection.",
+       "zh": "那正相反：联系更少。"
+      },
+      "the study of maps only": {
+       "en": "That is cartography, not globalisation.",
+       "zh": "那是地图学，不是全球化。"
+      }
+     }
+    },
+    {
+     "q": "Why do many TNCs build factories in lower-income countries?",
+     "qzh": "为什么很多跨国公司在低收入国家建工厂？",
+     "options": [
+      "wages and costs are lower",
+      "there are no customers there",
+      "it is colder there"
+     ],
+     "answer": 0,
+     "ozh": {
+      "wages and costs are lower": "工资和成本更低",
+      "there are no customers there": "那里没有顾客",
+      "it is colder there": "那里更冷"
+     },
+     "why": {
+      "en": "Lower wages and costs mean the TNC can make products more cheaply and earn more profit.",
+      "zh": "工资和成本低意味着跨国公司生产更便宜，赚更多利润。"
+     },
+     "wrong": {
+      "there are no customers there": {
+       "en": "That is not a reason to build there. TNCs also want new customers.",
+       "zh": "这不是建厂的理由。跨国公司也想要新顾客。"
+      },
+      "it is colder there": {
+       "en": "Weather is not the main reason.",
+       "zh": "天气不是主要原因。"
+      }
+     }
+    },
+    {
+     "q": "What is a supply chain?",
+     "qzh": "什么是供应链？",
+     "options": [
+      "all the steps and places from raw materials to the customer",
+      "a chain used to lock a factory",
+      "a list of shops in one city"
+     ],
+     "answer": 0,
+     "ozh": {
+      "all the steps and places from raw materials to the customer": "从原材料到顾客的所有步骤和地点",
+      "a chain used to lock a factory": "锁工厂的链子",
+      "a list of shops in one city": "一个城市的商店名单"
+     },
+     "why": {
+      "en": "A supply chain links raw materials, factories, transport and shops until the product reaches the customer.",
+      "zh": "供应链把原材料、工厂、运输和商店连起来，直到产品到达顾客手中。"
+     },
+     "wrong": {
+      "a chain used to lock a factory": {
+       "en": "It is not a real chain. It is a series of steps.",
+       "zh": "不是真的链子，是一系列步骤。"
+      },
+      "a list of shops in one city": {
+       "en": "Shops are only the last step.",
+       "zh": "商店只是最后一步。"
+      }
+     }
+    },
+    {
+     "q": "What is a TNC?",
+     "qzh": "什么是跨国公司（TNC）？",
+     "options": [
+      "a company that operates in more than one country",
+      "a company that only sells in one town",
+      "a government department"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a company that operates in more than one country": "在多个国家经营的公司",
+      "a company that only sells in one town": "只在一个镇卖东西的公司",
+      "a government department": "政府部门"
+     },
+     "why": {
+      "en": "Transnational means across nations: a TNC works in many countries.",
+      "zh": "跨国就是跨越国家：跨国公司在很多国家经营。"
+     },
+     "wrong": {
+      "a company that only sells in one town": {
+       "en": "That is a local business.",
+       "zh": "那是本地企业。"
+      },
+      "a government department": {
+       "en": "TNCs are private companies, not governments.",
+       "zh": "跨国公司是私人公司，不是政府。"
+      }
+     }
+    },
+    {
+     "q": "Which is NOT a reason a TNC might choose a country for a factory?",
+     "qzh": "哪个不是跨国公司选择在某国建厂的理由？",
+     "options": [
+      "the country has the most rain",
+      "lower wages",
+      "close to customers"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the country has the most rain": "那个国家雨最多",
+      "lower wages": "工资较低",
+      "close to customers": "靠近顾客"
+     },
+     "why": {
+      "en": "TNCs choose places for costs, materials, customers, taxes and transport. Rainfall is not a business reason.",
+      "zh": "跨国公司根据成本、原材料、顾客、税收和交通选址。降雨量不是商业理由。"
+     },
+     "wrong": {
+      "lower wages": {
+       "en": "Lower wages IS a common reason.",
+       "zh": "工资低确实是常见理由。"
+      },
+      "close to customers": {
+       "en": "Being close to customers IS a reason: it saves transport.",
+       "zh": "靠近顾客确实是理由：节省运输。"
+      }
+     }
+    },
+    {
+     "q": "In which country is Toyota's headquarters?",
+     "qzh": "丰田的总部在哪个国家？",
+     "options": [
+      "Japan",
+      "USA",
+      "Germany"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Japan": "日本",
+      "USA": "美国",
+      "Germany": "德国"
+     },
+     "why": {
+      "en": "Toyota is a Japanese car company, with factories in many other countries.",
+      "zh": "丰田是日本汽车公司，在很多其他国家有工厂。"
+     },
+     "wrong": {
+      "USA": {
+       "en": "Nike, Apple and Coca-Cola are based in the USA, not Toyota.",
+       "zh": "耐克、苹果和可口可乐总部在美国，丰田不是。"
+      },
+      "Germany": {
+       "en": "Adidas is German. Toyota is Japanese.",
+       "zh": "阿迪达斯是德国的，丰田是日本的。"
+      }
+     }
+    },
+    {
+     "q": "Which of these helps the world to be more connected?",
+     "qzh": "哪个让世界联系更紧密？",
+     "options": [
+      "the internet",
+      "fewer flights",
+      "higher trade barriers"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the internet": "互联网",
+      "fewer flights": "更少的航班",
+      "higher trade barriers": "更高的贸易壁垒"
+     },
+     "why": {
+      "en": "The internet lets people and companies communicate and sell around the world instantly.",
+      "zh": "互联网让人们和公司可以即时在全世界交流和销售。"
+     },
+     "wrong": {
+      "fewer flights": {
+       "en": "Fewer flights would make the world LESS connected.",
+       "zh": "航班减少会让世界联系更少。"
+      },
+      "higher trade barriers": {
+       "en": "Trade barriers make trade harder.",
+       "zh": "贸易壁垒让贸易更难。"
+      }
+     }
+    },
+    {
+     "q": "The force of the water hits the bank and pushes air into cracks. Which erosion process is this?",
+     "qzh": "水的力量撞击河岸，把空气压进裂缝。这是哪种侵蚀过程？",
+     "options": [
+      "hydraulic action",
+      "attrition",
+      "saltation"
+     ],
+     "answer": 0,
+     "ozh": {
+      "hydraulic action": "水力作用",
+      "attrition": "碰撞磨圆",
+      "saltation": "跃移"
+     },
+     "why": {
+      "en": "Hydraulic action is the power of the water itself. Air squeezed into cracks makes them bigger.",
+      "zh": "水力作用就是水本身的力量。被压进裂缝的空气让裂缝变大。"
+     },
+     "wrong": {
+      "attrition": {
+       "en": "Attrition is rocks hitting each other.",
+       "zh": "碰撞是石头互相撞击。"
+      },
+      "saltation": {
+       "en": "Saltation is a way of TRANSPORTING, not eroding.",
+       "zh": "跃移是搬运方式，不是侵蚀。"
+      }
+     }
+    },
+    {
+     "q": "A TNC builds a new road to its factory that villagers can also use. This is an example of...",
+     "qzh": "跨国公司修了一条通往工厂的新路，村民也能用。这是……的例子",
+     "options": [
+      "investment in infrastructure (positive)",
+      "pollution (negative)",
+      "job losses (negative)"
+     ],
+     "answer": 0,
+     "ozh": {
+      "investment in infrastructure (positive)": "基础设施投资（积极）",
+      "pollution (negative)": "污染（消极）",
+      "job losses (negative)": "失业（消极）"
+     },
+     "why": {
+      "en": "Roads, power and water supplies are infrastructure. Local people benefit too, so it is positive.",
+      "zh": "道路、电力和供水是基础设施。当地人也受益，所以是积极的。"
+     },
+     "wrong": {
+      "pollution (negative)": {
+       "en": "A road for villagers is not pollution.",
+       "zh": "村民用的路不是污染。"
+      },
+      "job losses (negative)": {
+       "en": "Building a road does not take jobs away.",
+       "zh": "修路不会让人失业。"
       }
      }
     }
