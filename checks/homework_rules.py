@@ -7,7 +7,9 @@ From each student's start date to the end of the module plan, fails (exit 1) whe
  3. a class day's big quiz is not 25, 30 or 35 questions;
  4. a homework (holiday) day is not exactly 1 module + its 5-question quiz, or is over 30 minutes;
  5. the same module pages come twice in one Mon-Sun week (classes and homework together): no repeats in a week, never;
- 6. a day between the start and the end is missing (every day has work).
+ 6. a day between the start and the end is missing (every day has work);
+ 7. NEVER REPEAT (Lawrence, 10 Dec 2026): a module page that was already on ANY earlier day (old days included) comes back.
+    Checked from the start date up to NOREPEAT_UNTIL, which moves forward as each batch of new chapters is written.
 Holidays (Lawrence, 10 Dec 2026): LIGHT days for Daisy and Lyra = 1 module of at most 3 pages + a 3-question quiz, 10 minutes or less
 (the drawing of the day stays). Issie's REST days (her family break 18 Dec to 3 Jan) have no work at all.
 Days before the start date are history only, so finished work and its scores stay as they are."""
@@ -16,7 +18,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site', 'd
 def D(s): return dt.date.fromisoformat(s)
 # Start date per student. Before it: Daisy tests 10-11 Dec and school catch-up 12-14 Dec, Issie midterms to 10 Dec,
 # Lyra last class 9 Dec. Those days are left as they were on purpose.
-START = {'daisy': '2026-12-15', 'issie': '2026-12-11', 'lyra': '2026-12-10'}
+START = {'daisy': '2026-12-10', 'issie': '2026-12-11', 'lyra': '2026-12-10'}
 # End of the module plan (holiday + first week back). Lyra's days after this are still in the older format.
 END = {'daisy': '2027-01-10', 'issie': '2027-01-10', 'lyra': '2027-01-10'}
 SPLIT = {'daisy': {'Maths': 2, 'Science': 2, 'English': 2},
@@ -24,6 +26,25 @@ SPLIT = {'daisy': {'Maths': 2, 'Science': 2, 'English': 2},
          'lyra': {'Science': 3, 'Maths': 2, 'Geography': 2}}   # 1 history + 1 geography; history = geography until added
 LIGHT = {'lyra': ('2026-12-11', '2027-01-02'), 'daisy': ('2026-12-19', '2027-01-02')}
 REST = {'issie': ('2026-12-18', '2027-01-03')}
+# Rule 7 is checked up to this date (batches of brand-new chapters, nearest days first).
+NOREPEAT_UNTIL = {'daisy': '2026-12-18'}
+def pages_of(day, pages):
+    items = [it for m in day['modules'] for it in m['book']] if day.get('modules') else (day.get('book') or [])
+    out = []
+    for it in items:
+        mm = re.match(r'(\w+):(\d+)-(\d+)$', it); code = mm[1] if mm else it
+        out += [(code, p) for p in (range(int(mm[2]), int(mm[3]) + 1) if mm else range(1, pages.get(code, 0) + 1))]
+    return out
+def norepeat(st, pages):
+    if st not in NOREPEAT_UNTIL: return []
+    errs, first = [], {}
+    alld = sorted((x for f in glob.glob(os.path.join(ROOT, st, '20*.json')) for x in json.load(open(f)).get('days', [])), key=lambda x: x['date'])
+    for x in alld:
+        for k in pages_of(x, pages):
+            if k in first and first[k] != x['date'] and START[st] <= x['date'] <= NOREPEAT_UNTIL[st]:
+                errs.append(f"rule 7: {x['date']} repeats {k[0]} page {k[1]} (already on {first[k]})")
+            first.setdefault(k, x['date'])
+    return errs
 def check(st):
     errs = []; first, last = START[st], END[st]
     mb = json.load(open(os.path.join(ROOT, st, 'mainbook.json'))); pages = {c['code']: len(c['slides']) for c in mb['chapters']}
@@ -75,6 +96,7 @@ def check(st):
         else:
             if len(mods) != 1: errs.append(f"rule 4: {ds} homework has {len(mods)} modules")
             if sum(m.get('min', 0) for m in mods) > 30: errs.append(f"rule 4: {ds} is over 30 minutes")
+    errs += norepeat(st, pages)
     for (mon, code, p), ds in sorted(week.items()):
         if len(ds) > 1: errs.append(f"rule 5: {code} page {p} twice in week {mon}: {', '.join(ds)}")
     return errs
