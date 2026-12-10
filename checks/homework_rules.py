@@ -8,6 +8,8 @@ From each student's start date to the end of the module plan, fails (exit 1) whe
  4. a homework (holiday) day is not exactly 1 module + its 5-question quiz, or is over 30 minutes;
  5. the same module pages come twice in one Mon-Sun week (classes and homework together): no repeats in a week, never;
  6. a day between the start and the end is missing (every day has work).
+Holidays (Lawrence, 10 Dec 2026): LIGHT days for Daisy and Lyra = 1 module of at most 3 pages + a 3-question quiz, 10 minutes or less
+(the drawing of the day stays). Issie's REST days (her family break 18 Dec to 3 Jan) have no work at all.
 Days before the start date are history only, so finished work and its scores stay as they are."""
 import json, glob, os, sys, re, collections, datetime as dt
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site', 'data')
@@ -20,6 +22,8 @@ END = {'daisy': '2027-01-10', 'issie': '2027-01-10', 'lyra': '2027-01-10'}
 SPLIT = {'daisy': {'Maths': 2, 'Science': 2, 'English': 2},
          'issie': {'Science': 3, 'Maths': 2, 'Social Studies': 1},
          'lyra': {'Science': 3, 'Maths': 2, 'Geography': 2}}   # 1 history + 1 geography; history = geography until added
+LIGHT = {'lyra': ('2026-12-11', '2027-01-02'), 'daisy': ('2026-12-19', '2027-01-02')}
+REST = {'issie': ('2026-12-18', '2027-01-03')}
 def check(st):
     errs = []; first, last = START[st], END[st]
     mb = json.load(open(os.path.join(ROOT, st, 'mainbook.json'))); pages = {c['code']: len(c['slides']) for c in mb['chapters']}
@@ -32,17 +36,27 @@ def check(st):
     have = {x['date'] for x, A in days}
     d = D(first)
     while d <= D(last):
-        if d.isoformat() not in have: errs.append(f"rule 6: {d} has no work")
+        rest = st in REST and REST[st][0] <= d.isoformat() <= REST[st][1]
+        if rest and d.isoformat() in have: errs.append(f"rest: {d} is in the holiday break but has work")
+        if not rest and d.isoformat() not in have: errs.append(f"rule 6: {d} has no work")
         d += dt.timedelta(days=1)
     week = collections.defaultdict(list)
     for x, A in days:
         ds = x['date']; mods = x.get('modules')
         if not mods: errs.append(f"{ds}: not in modules"); continue
         cls = x.get('kind') != 'homework'
+        light = st in LIGHT and LIGHT[st][0] <= ds <= LIGHT[st][1]
+        if light:
+            q = A.get(mods[0]['quiz']) if len(mods) == 1 else None
+            if not q or len(q.get('questions', [])) != 3: errs.append(f"light: {ds} needs 1 module with a 3-question quiz")
+            if sum(m.get('min', 0) for m in mods) > 10: errs.append(f"light: {ds} is over 10 minutes")
         for m in mods:
-            if not 10 <= m.get('min', 0) <= 15: errs.append(f"rule 2: {ds} {'+'.join(m['book'])} is {m.get('min')} min")
+            if light: pass
+            elif not 10 <= m.get('min', 0) <= 15: errs.append(f"rule 2: {ds} {'+'.join(m['book'])} is {m.get('min')} min")
             q = A.get(m['quiz'])
-            if not q or len(q.get('questions', [])) != 5: errs.append(f"rule 2: {ds} {m['quiz']} does not have 5 questions")
+            if light: pass
+            elif not q or len(q.get('questions', [])) != 5: errs.append(f"rule 2: {ds} {m['quiz']} does not have 5 questions")
+            npg = 0
             for it in m['book']:
                 mm = re.match(r'(\w+):(\d+)-(\d+)$', it)
                 code = mm[1] if mm else it
@@ -50,6 +64,8 @@ def check(st):
                 pg = range(int(mm[2]), int(mm[3]) + 1) if mm else range(1, pages.get(code, 0) + 1)
                 mon = (D(ds) - dt.timedelta(days=D(ds).weekday())).isoformat()
                 for p in pg: week[(mon, code, p)].append(ds)
+                npg += len(pg)
+            if light and npg > 3: errs.append(f"light: {ds} has {npg} pages to read (max 3)")
         if cls:
             cnt = collections.Counter(m['subject']['en'].split(':')[0] for m in mods)
             if dict(cnt) != SPLIT[st]: errs.append(f"rule 1: {ds} class has {dict(cnt)}, needs {SPLIT[st]}")
