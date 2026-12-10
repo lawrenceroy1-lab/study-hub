@@ -27,7 +27,7 @@ SPLIT = {'daisy': {'Maths': 2, 'Science': 2, 'English': 2},
 LIGHT = {'lyra': ('2026-12-11', '2027-01-02'), 'daisy': ('2026-12-19', '2027-01-02')}
 REST = {'issie': ('2026-12-18', '2027-01-03')}
 # Rule 7 is checked up to this date (batches of brand-new chapters, nearest days first).
-NOREPEAT_UNTIL = {'daisy': '2027-01-10', 'issie': '2026-12-17', 'lyra': '2027-01-03'}
+NOREPEAT_UNTIL = {'daisy': '2027-01-10', 'issie': '2027-01-10', 'lyra': '2027-01-03'}
 def pages_of(day, pages):
     items = [it for m in day['modules'] for it in m['book']] if day.get('modules') else (day.get('book') or [])
     out = []
