@@ -1176,6 +1176,15 @@
       });
     });
     if (!left.length) return null;
+    /* Mix subjects (Lawrence 10 Dec: spread unfinished class work sensibly): take one module of each subject in turn, oldest class first,
+       so a day gets e.g. maths + science instead of two maths. */
+    var subj = function (o) { return String((o.m.subject && o.m.subject.en) || '').split(':')[0]; }, mixed = [];
+    while (left.length) {
+      var used = {}, rest = [];
+      left.forEach(function (o) { var k = o.x.d.date + '|' + subj(o); if (used[k]) rest.push(o); else { used[k] = 1; mixed.push(o); } });
+      left = rest;
+    }
+    left = mixed;
     var show = left.slice(0, light ? 1 : 2);
     return h('div', { class: 'card carry' },
       h('h2', null, '🔁 ' + L('Finish from class', '把课上没做完的做完')),
@@ -1596,26 +1605,45 @@
     if (/Grammar|Run-on|Context|Story Parts|Conjunction|Fill in|Point of View|Fix the/.test(t)) return 'grammar';
     return 'words';
   }
-  function mpTile(w, a, col) {
-    var k = MP_KIND[a.type] || ['⭐', 'Practice', '练习'];
-    return h('a', { class: 'mp-tile', href: '#/w/' + w + '/' + a.id, style: 'border-color:' + col },
+  /* Tile (10 Dec 2026 polish): soft white card, tinted icon bubble, English title bold with Chinese underneath, small type pill. */
+  function mpClean(t, zh) {
+    var r = zh ? String(t || '').replace(/^[^：:]{1,8}[：:]\s*/, '') : String(t || '').replace(/^(Flashcards|Spelling|Reading|Grammar|Match Game|Match|Quiz|Science Words|Social Studies|Maths|Typing)\s*:\s*/i, '');
+    return r.length > 2 ? r : t;
+  }
+  function mpTile(w, a, col, tint) {
+    var k = MP_KIND[a.type] || ['⭐', 'Practice', '练习'], t = a.title || {};
+    return h('a', { class: 'mp-tile', href: '#/w/' + w + '/' + a.id, style: '--mp:' + col + ';--mpt:' + tint },
       h('span', { class: 'mp-ico', 'aria-hidden': 'true' }, a.icon || k[0]),
-      h('span', { class: 'mp-name' }, tx(a.title)),
-      h('span', { class: 'mp-chip', style: 'background:' + col }, L(k[1], k[2])));
+      h('span', { class: 'mp-txt' },
+        h('span', { class: 'mp-name' }, mpClean(t.en || tx(t))),
+        t.zh && dual() ? h('span', { class: 'mp-zh' }, mpClean(t.zh, true)) : null,
+        h('span', { class: 'mp-chip' }, k[1] + ' · ' + k[2])),
+      h('span', { class: 'mp-go', 'aria-hidden': 'true' }, '›'));
+  }
+  function mpFav(href, ico, en, zh, col, tint) {
+    return h('a', { class: 'mp-fav', href: href, style: '--mp:' + col + ';--mpt:' + tint },
+      h('span', { class: 'mp-fico', 'aria-hidden': 'true' }, ico),
+      h('span', { class: 'mp-txt' }, h('span', { class: 'mp-name' }, en), h('span', { class: 'mp-zh' }, zh)),
+      h('span', { class: 'mp-go', 'aria-hidden': 'true' }, '›'));
   }
   function renderPractice() {
     var ids = weekIds();
     var cats = h('div', { class: 'mp-cats' }, h('p', { class: 'muted' }, '…'));
-    var typingLink = h('a', { class: 'mp-fav', style: 'background:#1d7fc4', href: '#/practice' }, h('span', { class: 'mp-fico' }, '⌨️'), h('span', null, E('Type sentences', '打字练句子')));
+    var pills = h('div', { class: 'mp-pills' });
+    var typingLink = mpFav('#/practice', '⌨️', 'Type sentences', '打字练句子', '#1d7fc4', '#e3f2fd');
     show(h('div', { class: 'mp-hero' },
-        h('div', { class: 'mp-hero-ico', 'aria-hidden': 'true' }, '🎉'),
-        h('div', null, h('h1', null, E('Pick a game, ' + S.student.name + '!', '选一个游戏吧，' + S.student.name + '！')),
-          h('p', null, E('Fun extra practice. It is not homework, so play as much as you like.', '好玩的额外练习，不是作业，想玩多少都可以。')))),
+        h('div', { class: 'mp-hero-ico', 'aria-hidden': 'true' }, '🎮'),
+        h('div', null, h('h1', null, 'Pick a game, ' + S.student.name + '!'),
+          h('p', { class: 'mp-hero-zh' }, '选一个游戏吧，' + S.student.name + '！'),
+          h('p', null, 'Extra practice for fun. It is not homework, so play as much as you like.'),
+          h('p', { class: 'mp-hero-zh' }, '好玩的额外练习，不是作业，想玩多少都可以。'))),
+      h('h2', { class: 'mp-label' }, '⭐ Favourites', h('small', null, '最常用')),
       h('div', { class: 'mp-favs' },
-        h('a', { class: 'mp-fav', style: 'background:#7b3fe4', href: '#/tables' }, h('span', { class: 'mp-fico' }, '✖️'), h('span', null, E('Times tables', '乘法表'))),
-        h('a', { class: 'mp-fav', style: 'background:#d63aa6', href: '#/bank/spelling' }, h('span', { class: 'mp-fico' }, '🔤'), h('span', null, E('All my spelling words', '我所有的拼写单词'))),
+        mpFav('#/tables', '✖️', 'Times tables', '乘法表', '#7b3fe4', '#f1eaff'),
+        mpFav('#/bank/spelling', '🔤', 'All my spelling words', '我所有的拼写单词', '#d63aa6', '#ffe9f5'),
         typingLink),
-      cats);
+      h('h2', { class: 'mp-label' }, '🗂️ Choose a subject', h('small', null, '选一个科目')),
+      pills, cats);
     Promise.all(ids.map(function (id) { return loadWeek(id).catch(function () { return null; }); })).then(function (weeks) {
       var seen = {}, groups = {};
       weeks.forEach(function (w) {
@@ -1628,14 +1656,19 @@
       var typ = (groups.typing || [])[0]; if (typ) typingLink.setAttribute('href', '#/w/' + typ[0] + '/' + typ[1].id);
       clear(cats);
       MP_CATS.forEach(function (c) {
-        var list = groups[c[0]]; if (!list || !list.length) return;
+        var list = groups[c[0]]; if (!list || !list.length || c[0] === 'typing') return;
         var grid = h('div', { class: 'mp-grid' }), more = null;
-        list.forEach(function (x, i) { var t = mpTile(x[0], x[1], c[5]); if (i >= 4) t.classList.add('hidden'); grid.appendChild(t); });
-        if (list.length > 4) more = h('button', { class: 'btn ghost mp-more', onclick: function () {
+        list.forEach(function (x, i) { var t = mpTile(x[0], x[1], c[5], c[4]); if (i >= 4) t.classList.add('hidden'); grid.appendChild(t); });
+        if (list.length > 4) more = h('button', { class: 'mp-more', style: 'color:' + c[5] + ';border-color:' + c[5], onclick: function () {
           [].forEach.call(grid.querySelectorAll('.mp-tile.hidden'), function (t) { t.classList.remove('hidden'); }); more.remove(); } },
-          L('Show all ' + list.length, '显示全部 ' + list.length + ' 个'));
-        cats.appendChild(h('section', { class: 'mp-cat', style: 'background:' + c[4] },
-          h('h2', { style: 'color:' + c[5] }, h('span', { class: 'mp-cico' }, c[1]), h('span', null, E(c[2], c[3]))), grid, more));
+          'Show all ' + list.length + ' · 显示全部 ' + list.length + ' 个');
+        var sec = h('section', { class: 'mp-cat', style: '--mp:' + c[5] + ';--mpt:' + c[4] },
+          h('div', { class: 'mp-cat-head' }, h('span', { class: 'mp-cico', 'aria-hidden': 'true' }, c[1]),
+            h('span', { class: 'mp-txt' }, h('span', { class: 'mp-cat-name' }, c[2]), h('span', { class: 'mp-zh' }, c[3])),
+            h('span', { class: 'mp-count' }, String(list.length))), grid, more);
+        cats.appendChild(sec);
+        pills.appendChild(h('button', { class: 'mp-pill', style: '--mp:' + c[5] + ';--mpt:' + c[4], onclick: function () { sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } },
+          h('span', { 'aria-hidden': 'true' }, c[1]), h('span', null, c[2])));
       });
     });
   }
