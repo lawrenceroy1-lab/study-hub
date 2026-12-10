@@ -1175,7 +1175,7 @@
       holder);
     allDays().then(function (all) {
       var today = todayISO();
-      var late = all.filter(function (x) { return x.d.date < today && x.s && !x.s.done; });
+      var late = all.filter(function (x) { return x.d.date < today && x.d.date >= (S.student.lateFrom || '') && x.s && !x.s.done; });
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
@@ -2569,7 +2569,7 @@
       weeks.forEach(function (w) { if (w) (w.days || []).forEach(function (d) { all.push({ w: w, d: d, s: dayStatus(w, d) }); }); });
       all.sort(function (a, b) { return a.d.date > b.d.date ? 1 : -1; });
       var today = todayISO();
-      var late = all.filter(function (x) { return x.d.date < today && x.s && !x.s.done; });
+      var late = all.filter(function (x) { return x.d.date < today && x.d.date >= (S.student.lateFrom || '') && x.s && !x.s.done; });
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       function row(x, lead) {

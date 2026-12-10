@@ -14,8 +14,8 @@
   {
    "id": "M",
    "title": {
-    "en": "Maths: Fractions and Units (Chapter 4)",
-    "zh": "数学：分数和单位（第 4 章）"
+    "en": "Maths: Fractions, Decimals and Percents",
+    "zh": "数学：分数、小数和百分数"
    }
   },
   {
@@ -4146,6 +4146,514 @@
    "canNow": {
     "en": "I can now change between feet and inches, pounds and ounces, and cups, pints, quarts and gallons.",
     "zh": "我现在可以换算英尺和英寸、磅和盎司，以及杯、品脱、夸脱和加仑。"
+   }
+  },
+  {
+   "code": "M8",
+   "part": "M",
+   "title": {
+    "en": "Fractions and Decimals",
+    "zh": "分数和小数"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "What is a decimal?",
+      "zh": "什么是小数？"
+     },
+     "points": [
+      {
+       "en": "A decimal is another way to write a fraction with 10 or 100 at the bottom.",
+       "zh": "小数是另一种写分数的方法，分母是 10 或 100。"
+      },
+      {
+       "en": "The dot is called the decimal point. The first place after it is TENTHS.",
+       "zh": "那个点叫小数点。小数点后面第一位是十分位。"
+      },
+      {
+       "en": "1/10 = 0.1 (one tenth). 3/10 = 0.3 (three tenths).",
+       "zh": "1/10 = 0.1（十分之一）。3/10 = 0.3（十分之三）。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "3/10 = 0.3",
+       "zh": "3/10 = 0.3"
+      },
+      "example": {
+       "en": "3 tenths",
+       "zh": "十分之三"
+      }
+     },
+     "quick": {
+      "q": "7/10 = ?",
+      "options": [
+       "0.7",
+       "7.10"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "7 tenths is 0.7. The 7 goes in the tenths place, just after the point.",
+       "zh": "十分之七是 0.7。7 写在小数点后面第一位。"
+      },
+      "wrong": {
+       "7.10": {
+        "en": "7.10 means 7 whole ones and a bit more. 7/10 is less than 1, so it is 0.7.",
+        "zh": "7.10 是 7 个整数还多一点。7/10 比 1 小，所以是 0.7。"
+       }
+      },
+      "qzh": "7/10 = ?",
+      "ozh": {
+       "0.7": "0.7",
+       "7.10": "7.10"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A pizza is cut into 10 slices. Daisy eats 4. She ate 4/10 = 0.4 of the pizza.",
+       "zh": "披萨切成 10 片，Daisy 吃了 4 片。她吃了 4/10 = 0.4 个披萨。"
+      },
+      "more": [
+       {
+        "en": "1/10 = 0.1",
+        "zh": "1/10 = 0.1"
+       },
+       {
+        "en": "5/10 = 0.5",
+        "zh": "5/10 = 0.5"
+       },
+       {
+        "en": "9/10 = 0.9",
+        "zh": "9/10 = 0.9"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Tenths are 10 equal parts. 0.3 says \"3 of the 10 parts\".",
+       "zh": "十分之几就是分成 10 等份。0.3 表示 10 份里的 3 份。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Hundredths: two places",
+      "zh": "百分位：两位小数"
+     },
+     "points": [
+      {
+       "en": "The second place after the point is HUNDREDTHS (100 equal parts).",
+       "zh": "小数点后面第二位是百分位（分成 100 等份）。"
+      },
+      {
+       "en": "25/100 = 0.25. 99/100 = 0.99.",
+       "zh": "25/100 = 0.25。99/100 = 0.99。"
+      },
+      {
+       "en": "5/100 = 0.05. The 0 keeps the tenths place empty.",
+       "zh": "5/100 = 0.05。这个 0 让十分位空着。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "25/100 = 0.25",
+       "zh": "25/100 = 0.25"
+      },
+      "example": {
+       "en": "5/100 = 0.05",
+       "zh": "5/100 = 0.05"
+      }
+     },
+     "quick": {
+      "q": "9/100 = ?",
+      "options": [
+       "0.9",
+       "0.09"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "9 hundredths is 0.09. Hundredths need two places, so a 0 goes in the tenths place.",
+       "zh": "百分之九是 0.09。百分位要两位，所以十分位写 0。"
+      },
+      "wrong": {
+       "0.9": {
+        "en": "0.9 is 9 TENTHS (9/10). 9/100 is much smaller: 0.09.",
+        "zh": "0.9 是十分之九（9/10）。9/100 小得多：0.09。"
+       }
+      },
+      "qzh": "9/100 = ?",
+      "ozh": {
+       "0.9": "0.9",
+       "0.09": "0.09"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A bubble tea costs 1 dollar. A sweet costs 35 cents. 35 cents is 35/100 of a dollar = 0.35 dollars.",
+       "zh": "一杯奶茶 1 美元，一颗糖 35 美分。35 美分是 35/100 美元 = 0.35 美元。"
+      },
+      "more": [
+       {
+        "en": "50/100 = 0.50 = 0.5",
+        "zh": "50/100 = 0.50 = 0.5"
+       },
+       {
+        "en": "7/100 = 0.07",
+        "zh": "7/100 = 0.07"
+       },
+       {
+        "en": "60/100 = 0.60 = 0.6",
+        "zh": "60/100 = 0.60 = 0.6"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Use money: 1 dollar = 100 cents, so cents are hundredths.",
+       "zh": "用钱来想：1 美元 = 100 美分，所以美分就是百分之几。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Make the bottom 10 or 100",
+      "zh": "把分母变成 10 或 100"
+     },
+     "points": [
+      {
+       "en": "If the bottom is not 10 or 100, make an equivalent fraction (same value).",
+       "zh": "如果分母不是 10 或 100，就先写一个相等的分数（大小一样）。"
+      },
+      {
+       "en": "1/2 = 5/10 = 0.5 (times 5 on top and bottom).",
+       "zh": "1/2 = 5/10 = 0.5（上下都乘 5）。"
+      },
+      {
+       "en": "1/4 = 25/100 = 0.25 (times 25). 3/5 = 6/10 = 0.6 (times 2).",
+       "zh": "1/4 = 25/100 = 0.25（乘 25）。3/5 = 6/10 = 0.6（乘 2）。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "1/4 = 25/100 = 0.25",
+       "zh": "1/4 = 25/100 = 0.25"
+      },
+      "example": {
+       "en": "× 25 on top and bottom",
+       "zh": "上下都乘 25"
+      }
+     },
+     "quick": {
+      "q": "1/4 = ?",
+      "options": [
+       "0.4",
+       "0.25"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "1/4 = 25/100 (times 25 on top and bottom) = 0.25.",
+       "zh": "1/4 = 25/100（上下都乘 25）= 0.25。"
+      },
+      "wrong": {
+       "0.4": {
+        "en": "0.4 just uses the 4 from the bottom. 0.4 is 4/10, which is bigger than 1/4.",
+        "zh": "0.4 只是用了分母的 4。0.4 是 4/10，比 1/4 大。"
+       }
+      },
+      "qzh": "1/4 = ?",
+      "ozh": {
+       "0.4": "0.4",
+       "0.25": "0.25"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Emma ran 3/4 of a mile. 3/4 = 75/100 (times 25 on top and bottom) = 0.75 miles.",
+       "zh": "Emma 跑了 3/4 英里。3/4 = 75/100（上下都乘 25）= 0.75 英里。"
+      },
+      "more": [
+       {
+        "en": "2/5 = 4/10 = 0.4",
+        "zh": "2/5 = 4/10 = 0.4"
+       },
+       {
+        "en": "1/5 = 2/10 = 0.2",
+        "zh": "1/5 = 2/10 = 0.2"
+       },
+       {
+        "en": "7/20 = 35/100 = 0.35",
+        "zh": "7/20 = 35/100 = 0.35"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Ask: what times the bottom makes 10 or 100? Do the same to the top.",
+       "zh": "问自己：分母乘几会变成 10 或 100？分子也乘同样的数。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now change fractions into decimals.",
+    "zh": "我现在会把分数变成小数。"
+   }
+  },
+  {
+   "code": "M9",
+   "part": "M",
+   "title": {
+    "en": "Percents",
+    "zh": "百分数"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Percent means \"out of 100\"",
+      "zh": "百分数就是“每 100 份里有几份”"
+     },
+     "points": [
+      {
+       "en": "The sign % means percent: out of 100.",
+       "zh": "% 这个符号叫百分号：每 100 份里有几份。"
+      },
+      {
+       "en": "45% = 45/100 = 0.45.",
+       "zh": "45% = 45/100 = 0.45。"
+      },
+      {
+       "en": "100% = all of it. 50% = half of it.",
+       "zh": "100% = 全部。50% = 一半。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "45% = 45/100 = 0.45",
+       "zh": "45% = 45/100 = 0.45"
+      },
+      "example": {
+       "en": "45 out of 100",
+       "zh": "100 份里的 45 份"
+      }
+     },
+     "quick": {
+      "q": "30% = ?",
+      "options": [
+       "3/100",
+       "30/100"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "Percent means out of 100, so 30% = 30/100.",
+       "zh": "百分数就是每 100 份里有几份，所以 30% = 30/100。"
+      },
+      "wrong": {
+       "3/100": {
+        "en": "3/100 is 3%. 30% has 30 on top: 30/100.",
+        "zh": "3/100 是 3%。30% 的分子是 30：30/100。"
+       }
+      },
+      "qzh": "30% = ?",
+      "ozh": {
+       "3/100": "3/100",
+       "30/100": "30/100"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Daisy's phone battery shows 80%. That means 80 out of 100 parts are full: 80/100 = 0.8.",
+       "zh": "Daisy 的手机电量显示 80%，表示 100 份里有 80 份是满的：80/100 = 0.8。"
+      },
+      "more": [
+       {
+        "en": "7% = 7/100 = 0.07",
+        "zh": "7% = 7/100 = 0.07"
+       },
+       {
+        "en": "50% = 50/100 = 0.5",
+        "zh": "50% = 50/100 = 0.5"
+       },
+       {
+        "en": "100% = 100/100 = 1",
+        "zh": "100% = 100/100 = 1"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Look at a phone battery: 100% is full, 50% is half.",
+       "zh": "看手机电量：100% 是满的，50% 是一半。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Decimal to percent",
+      "zh": "小数变百分数"
+     },
+     "points": [
+      {
+       "en": "Multiply by 100: move the decimal point 2 places to the right.",
+       "zh": "乘 100：把小数点向右移两位。"
+      },
+      {
+       "en": "0.25 = 25%. 0.5 = 0.50 = 50%.",
+       "zh": "0.25 = 25%。0.5 = 0.50 = 50%。"
+      },
+      {
+       "en": "0.07 = 7%. Percent to decimal: go back 2 places. 60% = 0.6.",
+       "zh": "0.07 = 7%。百分数变小数：向左移回两位。60% = 0.6。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "0.6 = 0.60 = 60%",
+       "zh": "0.6 = 0.60 = 60%"
+      },
+      "example": {
+       "en": "× 100",
+       "zh": "× 100"
+      }
+     },
+     "quick": {
+      "q": "0.6 = ?",
+      "options": [
+       "6%",
+       "60%"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "0.6 = 0.60. Move the point 2 places right: 60%.",
+       "zh": "0.6 = 0.60，小数点向右移两位：60%。"
+      },
+      "wrong": {
+       "6%": {
+        "en": "6% is 0.06. 0.6 is 6 TENTHS = 60 hundredths = 60%.",
+        "zh": "6% 是 0.06。0.6 是十分之六 = 百分之六十 = 60%。"
+       }
+      },
+      "qzh": "0.6 = ?",
+      "ozh": {
+       "6%": "6%",
+       "60%": "60%"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "James answered 0.9 of the quiz right. 0.9 = 0.90 = 90%. Great job, James!",
+       "zh": "James 答对了测验的 0.9。0.9 = 0.90 = 90%。真棒！"
+      },
+      "more": [
+       {
+        "en": "0.35 = 35%",
+        "zh": "0.35 = 35%"
+       },
+       {
+        "en": "0.04 = 4%",
+        "zh": "0.04 = 4%"
+       },
+       {
+        "en": "1 = 100%",
+        "zh": "1 = 100%"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Decimal to percent: point jumps 2 places right. Percent to decimal: 2 places left.",
+       "zh": "小数变百分数：小数点向右跳两位。百分数变小数：向左跳两位。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Fraction to percent",
+      "zh": "分数变百分数"
+     },
+     "points": [
+      {
+       "en": "Make the bottom 100. The top is the percent.",
+       "zh": "把分母变成 100，分子就是百分数。"
+      },
+      {
+       "en": "1/2 = 50/100 = 50%. 1/4 = 25/100 = 25%.",
+       "zh": "1/2 = 50/100 = 50%。1/4 = 25/100 = 25%。"
+      },
+      {
+       "en": "3/4 = 75/100 = 75%. 1/5 = 20/100 = 20%.",
+       "zh": "3/4 = 75/100 = 75%。1/5 = 20/100 = 20%。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "3/4 = 75/100 = 75%",
+       "zh": "3/4 = 75/100 = 75%"
+      },
+      "example": {
+       "en": "× 25 on top and bottom",
+       "zh": "上下都乘 25"
+      }
+     },
+     "quick": {
+      "q": "3/4 = ?",
+      "options": [
+       "75%",
+       "34%"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "3/4 = 75/100 (times 25 on top and bottom) = 75%.",
+       "zh": "3/4 = 75/100（上下都乘 25）= 75%。"
+      },
+      "wrong": {
+       "34%": {
+        "en": "34% just puts the 3 and 4 together. Make the bottom 100 first: 3/4 = 75/100 = 75%.",
+        "zh": "34% 只是把 3 和 4 放在一起。先把分母变成 100：3/4 = 75/100 = 75%。"
+       }
+      },
+      "qzh": "3/4 = ?",
+      "ozh": {
+       "75%": "75%",
+       "34%": "34%"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Sophie got 4 out of 5 spelling words right. 4/5 = 80/100 (times 20) = 80%.",
+       "zh": "Sophie 5 个单词对了 4 个。4/5 = 80/100（乘 20）= 80%。"
+      },
+      "more": [
+       {
+        "en": "2/5 = 40/100 = 40%",
+        "zh": "2/5 = 40/100 = 40%"
+       },
+       {
+        "en": "1/10 = 10/100 = 10%",
+        "zh": "1/10 = 10/100 = 10%"
+       },
+       {
+        "en": "9/20 = 45/100 = 45%",
+        "zh": "9/20 = 45/100 = 45%"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Fraction to percent: make the bottom 100, then read the top.",
+       "zh": "分数变百分数：把分母变成 100，再看分子。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now change decimals and fractions into percents.",
+    "zh": "我现在会把小数和分数变成百分数。"
    }
   },
   {
