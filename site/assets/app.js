@@ -1163,6 +1163,31 @@
     return box;
   }
 
+  /* Carry-over (Lawrence, 10 Dec 2026): class-day modules a student did not finish come back on the next homework days.
+     Up to 2 a day (1 on light holiday days, student.json "lightDays": [from, to]), oldest first, so a day never gets heavy. */
+  function carryOver(all, today) {
+    var from = S.student.carryFrom || '2026-12-10', ld = S.student.lightDays, light = ld && today >= ld[0] && today <= ld[1];
+    var left = [];
+    all.forEach(function (x) {
+      if (x.d.kind === 'homework' || !x.d.modules || x.d.date >= today || x.d.date < from) return;
+      x.d.modules.forEach(function (m) {
+        var a = actById(x.w, m.quiz);
+        if (a && !hwTries(x.w.week, a).length) left.push({ x: x, m: m, a: a });
+      });
+    });
+    if (!left.length) return null;
+    var show = left.slice(0, light ? 1 : 2);
+    return h('div', { class: 'card carry' },
+      h('h2', null, '🔁 ' + L('Finish from class', '把课上没做完的做完')),
+      h('p', { class: 'muted small' }, E('You did not finish these in class. Do them today, after today\'s homework.', '这些是课上没做完的。今天做完作业后再做这些。')),
+      h('ol', { class: 'steps' }, show.map(function (o) {
+        var bl = o.m.book.map(function (c) { var code = c.split(':')[0]; return h('a', { class: 'step-link', href: '#/book/' + code }, '📖 ' + c.replace(':', ' p. ')); });
+        return h('li', null, h('div', { class: 'step-t' }, (o.m.icon || '') + ' ', bi(o.m.subject), h('span', { class: 'muted small' }, ' · ' + dayLabel(o.x.d.date))),
+          h('div', { class: 'step-links' }, bl.concat([h('a', { class: 'step-link go', href: '#/w/' + o.x.w.week + '/' + o.a.id }, '▶️ ' + L('Start the quiz', '开始小测'))])));
+      })),
+      left.length > show.length ? h('p', { class: 'muted small' }, E((left.length - show.length) + ' more will come on your next homework days.', '还有 ' + (left.length - show.length) + ' 个会放到之后的作业日。')) : null);
+  }
+
   function renderToday() {
     var holder = h('div', null, h('p', { class: 'muted' }, '…'));
     show(h('div', { class: 'page-head' },
@@ -1181,6 +1206,7 @@
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
       var out = [window.TutComic && window.TutComic.hasComic ? window.TutComic.todayCard() : null, h('h2', { class: 'sec' }, E('Today', '今天'))];
       if (now) out.push(dayPlan(now, false, all));
+      if (now && now.d.kind === 'homework') out.push(carryOver(all, today));
       else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
       if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next, false, all));
       out.push(schoolToday());
