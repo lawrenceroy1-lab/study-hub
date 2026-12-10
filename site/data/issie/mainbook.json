@@ -28,8 +28,8 @@
   {
    "id": "M",
    "title": {
-    "en": "Maths: Equations (Chapter 8)",
-    "zh": "数学：方程（第 8 章）"
+    "en": "Maths: Equations and Area (Chapters 8 to 10)",
+    "zh": "数学：方程和面积（第 8 到 10 章）"
    }
   },
   {
@@ -7151,6 +7151,668 @@
    "canNow": {
     "en": "I can now find the independent and dependent variables, write an equation from a table and draw its graph.",
     "zh": "我现在能找出自变量和因变量，从表格写方程，并画出图。"
+   }
+  },
+  {
+   "code": "M7",
+   "part": "M",
+   "title": {
+    "en": "Area of Parallelograms (Chapter 10)",
+    "zh": "平行四边形的面积（第 10 章）"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "A parallelogram is a moved rectangle",
+      "zh": "平行四边形是“推歪”的长方形"
+     },
+     "points": [
+      {
+       "en": "A parallelogram has 2 pairs of parallel sides.",
+       "zh": "平行四边形有 2 组平行的边。"
+      },
+      {
+       "en": "Cut a triangle off one end and move it to the other end: you get a rectangle with the same area.",
+       "zh": "从一头剪下一个三角形，移到另一头：就变成一个面积一样的长方形。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "parallelogram → rectangle",
+       "zh": "parallelogram → rectangle"
+      },
+      "example": {
+       "en": "same area",
+       "zh": "面积一样"
+      }
+     },
+     "quick": {
+      "q": "When you cut and move the triangle, the area...",
+      "options": [
+       "stays the same",
+       "gets bigger"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "Nothing is added or taken away, so the area stays the same.",
+       "zh": "没有加也没有减，所以面积不变。"
+      },
+      "wrong": {
+       "gets bigger": {
+        "en": "You only moved a piece. Nothing new was added, so the area is the same.",
+        "zh": "只是移动了一块，没有增加，所以面积一样。"
+       }
+      },
+      "qzh": "剪下三角形再移过去，面积……",
+      "ozh": {
+       "stays the same": "不变",
+       "gets bigger": "变大"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A parallelogram with base 8 cm and height 5 cm becomes a rectangle 8 cm by 5 cm.",
+       "zh": "底 8 cm、高 5 cm 的平行四边形，可以变成 8 cm × 5 cm 的长方形。"
+      },
+      "more": [
+       {
+        "en": "base = the bottom side",
+        "zh": "底 = 下面那条边"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Cut, slide, and it is a rectangle.",
+       "zh": "剪一剪，移一移，就是长方形。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "A = b × h",
+      "zh": "A = 底 × 高"
+     },
+     "points": [
+      {
+       "en": "Area of a parallelogram = base × height.",
+       "zh": "平行四边形面积 = 底 × 高。"
+      },
+      {
+       "en": "The height is the STRAIGHT-UP distance (at a right angle to the base), not the slanted side.",
+       "zh": "高是垂直的距离（和底成直角），不是斜边。"
+      },
+      {
+       "en": "Base 8 cm, height 5 cm: A = 8 × 5 = 40 cm².",
+       "zh": "底 8 cm，高 5 cm：A = 8 × 5 = 40 cm²。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "A = b × h",
+       "zh": "A = b × h"
+      },
+      "example": {
+       "en": "8 × 5 = 40 cm²",
+       "zh": "8 × 5 = 40 cm²"
+      }
+     },
+     "quick": {
+      "q": "Base 9 m, height 4 m, slanted side 5 m. Area = ?",
+      "options": [
+       "36 m²",
+       "45 m²"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "Use the height, not the slanted side: 9 × 4 = 36 m².",
+       "zh": "用高，不用斜边：9 × 4 = 36 m²。"
+      },
+      "wrong": {
+       "45 m²": {
+        "en": "45 = 9 × 5 uses the slanted side. Use the height: 9 × 4 = 36 m².",
+        "zh": "45 = 9 × 5 用了斜边。要用高：9 × 4 = 36 m²。"
+       }
+      },
+      "qzh": "底 9 m，高 4 m，斜边 5 m。面积 = ?",
+      "ozh": {
+       "36 m²": "36 m²",
+       "45 m²": "45 m²"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A garden bed is a parallelogram: base 12 ft, height 7 ft. A = 12 × 7 = 84 ft².",
+       "zh": "花坛是平行四边形：底 12 ft，高 7 ft。A = 12 × 7 = 84 ft²。"
+      },
+      "more": [
+       {
+        "en": "b = 6, h = 3 → 18 cm²",
+        "zh": "b = 6，h = 3 → 18 cm²"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Height = straight up, like a ladder standing up.",
+       "zh": "高是笔直向上的，像竖起来的梯子。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Find a missing side",
+      "zh": "求缺少的边"
+     },
+     "points": [
+      {
+       "en": "If you know the area and the base, divide to find the height: h = A ÷ b.",
+       "zh": "知道面积和底，用除法求高：h = A ÷ b。"
+      },
+      {
+       "en": "A = 54 in², b = 9 in → h = 54 ÷ 9 = 6 in.",
+       "zh": "A = 54 in²，b = 9 in → h = 54 ÷ 9 = 6 in。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "h = A ÷ b",
+       "zh": "h = A ÷ b"
+      },
+      "example": {
+       "en": "54 ÷ 9 = 6 in",
+       "zh": "54 ÷ 9 = 6 in"
+      }
+     },
+     "quick": {
+      "q": "Area 48 cm², base 8 cm. Height = ?",
+      "options": [
+       "6 cm",
+       "40 cm"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "h = A ÷ b = 48 ÷ 8 = 6 cm.",
+       "zh": "h = A ÷ b = 48 ÷ 8 = 6 cm。"
+      },
+      "wrong": {
+       "40 cm": {
+        "en": "40 = 48 - 8. Use division: 48 ÷ 8 = 6 cm.",
+        "zh": "40 = 48 - 8。要用除法：48 ÷ 8 = 6 cm。"
+       }
+      },
+      "qzh": "面积 48 cm²，底 8 cm。高 = ?",
+      "ozh": {
+       "6 cm": "6 cm",
+       "40 cm": "40 cm"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Check: 8 × 6 = 48 cm². ✓",
+       "zh": "检查：8 × 6 = 48 cm²。✓"
+      },
+      "more": [
+       {
+        "en": "A = 35, h = 5 → b = 7",
+        "zh": "A = 35，h = 5 → b = 7"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Undo × with ÷.",
+       "zh": "用除法撤销乘法。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now find the area of a parallelogram.",
+    "zh": "我现在会求平行四边形的面积。"
+   }
+  },
+  {
+   "code": "M8",
+   "part": "M",
+   "title": {
+    "en": "Area of Triangles (Chapter 10)",
+    "zh": "三角形的面积（第 10 章）"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Half a parallelogram",
+      "zh": "平行四边形的一半"
+     },
+     "points": [
+      {
+       "en": "Two copies of the same triangle make a parallelogram.",
+       "zh": "两个一样的三角形能拼成一个平行四边形。"
+      },
+      {
+       "en": "So a triangle is HALF of that parallelogram: A = ½ × b × h.",
+       "zh": "所以三角形是平行四边形的一半：A = ½ × 底 × 高。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "A = ½ × b × h",
+       "zh": "A = ½ × b × h"
+      },
+      "example": {
+       "en": "half of b × h",
+       "zh": "b × h 的一半"
+      }
+     },
+     "quick": {
+      "q": "Two same triangles make a...",
+      "options": [
+       "parallelogram",
+       "circle"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "Two same triangles fit together into a parallelogram.",
+       "zh": "两个一样的三角形能拼成平行四边形。"
+      },
+      "wrong": {
+       "circle": {
+        "en": "Triangles have straight sides, so they cannot make a circle.",
+        "zh": "三角形是直边，拼不成圆。"
+       }
+      },
+      "qzh": "两个一样的三角形能拼成……",
+      "ozh": {
+       "parallelogram": "平行四边形",
+       "circle": "圆"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Fold a square sticky note corner to corner. Each half is a triangle with half the area.",
+       "zh": "把正方形便利贴沿对角线对折，每一半是三角形，面积是一半。"
+      },
+      "more": [
+       {
+        "en": "½ × 10 × 6 = 30",
+        "zh": "½ × 10 × 6 = 30"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Triangle = half.",
+       "zh": "三角形 = 一半。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Use the formula",
+      "zh": "用公式"
+     },
+     "points": [
+      {
+       "en": "Base 10 cm, height 6 cm: b × h = 60, half of 60 = 30 cm².",
+       "zh": "底 10 cm，高 6 cm：b × h = 60，60 的一半 = 30 cm²。"
+      },
+      {
+       "en": "The height can be outside the triangle for a wide triangle. It is still straight up from the base line.",
+       "zh": "很宽的三角形，高可能在三角形外面，但还是从底边那条线垂直向上。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "½ × 10 × 6 = 30 cm²",
+       "zh": "½ × 10 × 6 = 30 cm²"
+      },
+      "example": {
+       "en": "60 ÷ 2 = 30",
+       "zh": "60 ÷ 2 = 30"
+      }
+     },
+     "quick": {
+      "q": "Base 8 m, height 5 m. Area = ?",
+      "options": [
+       "40 m²",
+       "20 m²"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "8 × 5 = 40, ½ of 40 = 20 m².",
+       "zh": "8 × 5 = 40，40 的一半 = 20 m²。"
+      },
+      "wrong": {
+       "40 m²": {
+        "en": "40 m² is the parallelogram. Halve it: 20 m².",
+        "zh": "40 m² 是平行四边形。要除以 2：20 m²。"
+       }
+      },
+      "qzh": "底 8 m，高 5 m。面积 = ?",
+      "ozh": {
+       "40 m²": "40 m²",
+       "20 m²": "20 m²"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A triangle flag has base 12 in and height 9 in. 12 × 9 = 108, 108 ÷ 2 = 54 in².",
+       "zh": "三角旗底 12 in，高 9 in。12 × 9 = 108，108 ÷ 2 = 54 in²。"
+      },
+      "more": [
+       {
+        "en": "b = 4, h = 7 → 14 cm²",
+        "zh": "b = 4，h = 7 → 14 cm²"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Multiply, then halve.",
+       "zh": "先乘，再除以 2。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Find a missing height",
+      "zh": "求缺少的高"
+     },
+     "points": [
+      {
+       "en": "Double the area, then divide by the base: h = 2A ÷ b.",
+       "zh": "先把面积乘 2，再除以底：h = 2A ÷ b。"
+      },
+      {
+       "en": "A = 24 cm², b = 8 cm → 2 × 24 = 48, 48 ÷ 8 = 6 cm.",
+       "zh": "A = 24 cm²，b = 8 cm → 2 × 24 = 48，48 ÷ 8 = 6 cm。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "h = 2A ÷ b",
+       "zh": "h = 2A ÷ b"
+      },
+      "example": {
+       "en": "48 ÷ 8 = 6 cm",
+       "zh": "48 ÷ 8 = 6 cm"
+      }
+     },
+     "quick": {
+      "q": "A = 15 cm², b = 5 cm. Height = ?",
+      "options": [
+       "3 cm",
+       "6 cm"
+      ],
+      "answer": 1,
+      "why": {
+       "en": "2 × 15 = 30, 30 ÷ 5 = 6 cm. Check: ½ × 5 × 6 = 15 ✓",
+       "zh": "2 × 15 = 30，30 ÷ 5 = 6 cm。检查：½ × 5 × 6 = 15 ✓"
+      },
+      "wrong": {
+       "3 cm": {
+        "en": "3 forgets to double first. ½ × 5 × 3 = 7.5, not 15. Answer: 6 cm.",
+        "zh": "3 是忘了先乘 2。½ × 5 × 3 = 7.5，不是 15。答案：6 cm。"
+       }
+      },
+      "qzh": "A = 15 cm²，b = 5 cm。高 = ?",
+      "ozh": {
+       "3 cm": "3 cm",
+       "6 cm": "6 cm"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Check: ½ × 8 × 6 = 24 cm². ✓",
+       "zh": "检查：½ × 8 × 6 = 24 cm²。✓"
+      },
+      "more": [
+       {
+        "en": "A = 20, b = 10 → h = 4",
+        "zh": "A = 20，b = 10 → h = 4"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Undo the half first: double it.",
+       "zh": "先撤销“一半”：乘 2。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now find the area of a triangle.",
+    "zh": "我现在会求三角形的面积。"
+   }
+  },
+  {
+   "code": "M9",
+   "part": "M",
+   "title": {
+    "en": "Area of Trapezoids (Chapter 10)",
+    "zh": "梯形的面积（第 10 章）"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "What is a trapezoid?",
+      "zh": "什么是梯形？"
+     },
+     "points": [
+      {
+       "en": "A trapezoid has exactly 1 pair of parallel sides. They are the two bases: b₁ and b₂.",
+       "zh": "梯形只有 1 组平行的边，它们是两条底：b₁ 和 b₂。"
+      },
+      {
+       "en": "Two same trapezoids, one turned upside down, make a parallelogram with base b₁ + b₂.",
+       "zh": "两个一样的梯形，一个倒过来，拼成一个底是 b₁ + b₂ 的平行四边形。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "2 trapezoids = 1 parallelogram",
+       "zh": "2 trapezoids = 1 parallelogram"
+      },
+      "example": {
+       "en": "base = b₁ + b₂",
+       "zh": "底 = b₁ + b₂"
+      }
+     },
+     "quick": {
+      "q": "A trapezoid has how many pairs of parallel sides?",
+      "options": [
+       "1",
+       "2"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "Exactly 1 pair. These are the two bases.",
+       "zh": "只有 1 组，就是两条底。"
+      },
+      "wrong": {
+       "2": {
+        "en": "2 pairs would make a parallelogram. A trapezoid has 1 pair.",
+        "zh": "2 组就是平行四边形了。梯形只有 1 组。"
+       }
+      },
+      "qzh": "梯形有几组平行的边？",
+      "ozh": {
+       "1": "1",
+       "2": "2"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A bucket seen from the side looks like a trapezoid: wide top, narrow bottom, both flat.",
+       "zh": "从侧面看水桶像梯形：上面宽，下面窄，都是平的。"
+      },
+      "more": [
+       {
+        "en": "b₁ = top base, b₂ = bottom base",
+        "zh": "b₁ = 上底，b₂ = 下底"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "One pair of parallel sides.",
+       "zh": "一组平行边。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "A = ½ × (b₁ + b₂) × h",
+      "zh": "A = ½ ×（上底 + 下底）× 高"
+     },
+     "points": [
+      {
+       "en": "Add the two bases, multiply by the height, then halve.",
+       "zh": "两条底相加，乘高，再除以 2。"
+      },
+      {
+       "en": "b₁ = 6 cm, b₂ = 10 cm, h = 4 cm: 6 + 10 = 16, 16 × 4 = 64, 64 ÷ 2 = 32 cm².",
+       "zh": "b₁ = 6 cm，b₂ = 10 cm，h = 4 cm：6 + 10 = 16，16 × 4 = 64，64 ÷ 2 = 32 cm²。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "½ × (6 + 10) × 4 = 32 cm²",
+       "zh": "½ × (6 + 10) × 4 = 32 cm²"
+      },
+      "example": {
+       "en": "add, multiply, halve",
+       "zh": "加，乘，除以 2"
+      }
+     },
+     "quick": {
+      "q": "b₁ = 3 m, b₂ = 5 m, h = 2 m. Area = ?",
+      "options": [
+       "8 m²",
+       "16 m²"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "3 + 5 = 8, 8 × 2 = 16, 16 ÷ 2 = 8 m².",
+       "zh": "3 + 5 = 8，8 × 2 = 16，16 ÷ 2 = 8 m²。"
+      },
+      "wrong": {
+       "16 m²": {
+        "en": "16 forgets to halve. 16 ÷ 2 = 8 m².",
+        "zh": "16 忘了除以 2。16 ÷ 2 = 8 m²。"
+       }
+      },
+      "qzh": "b₁ = 3 m，b₂ = 5 m，h = 2 m。面积 = ?",
+      "ozh": {
+       "8 m²": "8 m²",
+       "16 m²": "16 m²"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A table top: bases 4 ft and 6 ft, height 3 ft. 4 + 6 = 10, 10 × 3 = 30, 30 ÷ 2 = 15 ft².",
+       "zh": "桌面：两底 4 ft 和 6 ft，高 3 ft。4 + 6 = 10，10 × 3 = 30，30 ÷ 2 = 15 ft²。"
+      },
+      "more": [
+       {
+        "en": "½ × (2 + 8) × 5 = 25",
+        "zh": "½ × (2 + 8) × 5 = 25"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Add the bases first (brackets!).",
+       "zh": "先把两底相加（括号！）。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Common mistakes",
+      "zh": "常见错误"
+     },
+     "points": [
+      {
+       "en": "Mistake 1: using only one base. Always add BOTH bases.",
+       "zh": "错误 1：只用一条底。一定要把两条底都加上。"
+      },
+      {
+       "en": "Mistake 2: forgetting the ½.",
+       "zh": "错误 2：忘了乘 ½。"
+      },
+      {
+       "en": "Mistake 3: using the slanted side instead of the height.",
+       "zh": "错误 3：用斜边代替高。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "both bases · ½ · height",
+       "zh": "both bases · ½ · height"
+      },
+      "example": {
+       "en": "check all three",
+       "zh": "三样都检查"
+      }
+     },
+     "quick": {
+      "q": "b₁ = 4, b₂ = 8, h = 5, slanted side 6. Area = ?",
+      "options": [
+       "30",
+       "36"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "½ × (4 + 8) × 5 = ½ × 12 × 5 = 30 square units.",
+       "zh": "½ × (4 + 8) × 5 = ½ × 12 × 5 = 30 平方单位。"
+      },
+      "wrong": {
+       "36": {
+        "en": "36 uses the slanted side (½ × 12 × 6). Use the height 5: 30.",
+        "zh": "36 用了斜边（½ × 12 × 6）。要用高 5：30。"
+       }
+      },
+      "qzh": "b₁ = 4，b₂ = 8，h = 5，斜边 6。面积 = ?",
+      "ozh": {
+       "30": "30",
+       "36": "36"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Check your units: the answer is always square units (cm², m², ft²).",
+       "zh": "检查单位：答案一定是平方单位（cm²、m²、ft²）。"
+      },
+      "more": [
+       {
+        "en": "½ × (5 + 7) × 2 = 12",
+        "zh": "½ × (5 + 7) × 2 = 12"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Both bases, times height, then half.",
+       "zh": "两底相加，乘高，再一半。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now find the area of a trapezoid.",
+    "zh": "我现在会求梯形的面积。"
    }
   },
   {
@@ -14337,6 +14999,466 @@
      }
     }
    ]
+  },
+  {
+   "code": "SS5",
+   "part": "SS",
+   "title": {
+    "en": "ASEAN Land, Rivers and Monsoons",
+    "zh": "东盟的土地、河流和季风"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Mainland and islands",
+      "zh": "大陆和岛屿"
+     },
+     "points": [
+      {
+       "en": "Southeast Asia has a mainland part (joined to Asia) and an island part.",
+       "zh": "东南亚有大陆部分（和亚洲连在一起）和岛屿部分。"
+      },
+      {
+       "en": "Indonesia and the Philippines are made of thousands of islands.",
+       "zh": "印度尼西亚和菲律宾由几千个岛屿组成。"
+      },
+      {
+       "en": "Most of the region is near the equator, so it is hot all year.",
+       "zh": "这个地区大部分靠近赤道，所以一年四季都很热。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "mainland + islands",
+       "zh": "mainland + islands"
+      },
+      "example": {
+       "en": "near the equator = hot",
+       "zh": "靠近赤道 = 热"
+      }
+     },
+     "quick": {
+      "q": "Which country is made of thousands of islands?",
+      "options": [
+       "Indonesia",
+       "Laos"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "Indonesia has thousands of islands.",
+       "zh": "印度尼西亚有几千个岛屿。"
+      },
+      "wrong": {
+       "Laos": {
+        "en": "Laos is on the mainland and has no sea at all (landlocked).",
+        "zh": "老挝在大陆上，没有海（内陆国）。"
+       }
+      },
+      "qzh": "哪个国家由几千个岛屿组成？",
+      "ozh": {
+       "Indonesia": "印度尼西亚",
+       "Laos": "老挝"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Laos is the only ASEAN country with no coast. It is landlocked.",
+       "zh": "老挝是唯一没有海岸线的东盟国家，是内陆国。"
+      },
+      "more": [
+       {
+        "en": "landlocked = no sea",
+        "zh": "landlocked = 不靠海"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Mainland or island? Check the map.",
+       "zh": "大陆还是岛屿？看地图。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "The Mekong River",
+      "zh": "湄公河"
+     },
+     "points": [
+      {
+       "en": "The Mekong is the longest river in Southeast Asia.",
+       "zh": "湄公河是东南亚最长的河。"
+      },
+      {
+       "en": "It starts in China and flows through Myanmar, Laos, Thailand, Cambodia and Vietnam to the sea.",
+       "zh": "它从中国发源，流经缅甸、老挝、泰国、柬埔寨和越南，最后入海。"
+      },
+      {
+       "en": "Millions of people use it for fish, water for rice fields, and boats.",
+       "zh": "几百万人靠它打鱼、灌溉稻田和行船。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "China → ... → Vietnam → sea",
+       "zh": "China → ... → Vietnam → sea"
+      },
+      "example": {
+       "en": "6 countries",
+       "zh": "6 个国家"
+      }
+     },
+     "quick": {
+      "q": "Where does the Mekong River start?",
+      "options": [
+       "China",
+       "Singapore"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "The Mekong starts in China (on the Tibetan Plateau) and flows south.",
+       "zh": "湄公河发源于中国（青藏高原），向南流。"
+      },
+      "wrong": {
+       "Singapore": {
+        "en": "Singapore is a small island far south. The Mekong starts in China.",
+        "zh": "新加坡是南边很远的小岛。湄公河发源于中国。"
+       }
+      },
+      "qzh": "湄公河从哪里发源？",
+      "ozh": {
+       "China": "中国",
+       "Singapore": "新加坡"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "The Mekong forms part of the border between Thailand and Laos.",
+       "zh": "湄公河是泰国和老挝边界的一部分。"
+      },
+      "more": [
+       {
+        "en": "rice fields need river water",
+        "zh": "稻田需要河水"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Follow the river south on a map.",
+       "zh": "在地图上顺着河往南走。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Monsoons: wet and dry seasons",
+      "zh": "季风：雨季和旱季"
+     },
+     "points": [
+      {
+       "en": "A monsoon is a seasonal wind that changes direction and brings a rainy season.",
+       "zh": "季风是随季节改变方向的风，会带来雨季。"
+      },
+      {
+       "en": "In mainland Southeast Asia, the wet season is about May to October, with heavy rain.",
+       "zh": "在东南亚大陆，雨季大约是 5 月到 10 月，雨很大。"
+      },
+      {
+       "en": "The dry season is about November to April. Farmers plant rice when the rains come.",
+       "zh": "旱季大约是 11 月到 4 月。雨季一来，农民就种水稻。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "wet: May–Oct · dry: Nov–Apr",
+       "zh": "wet: May–Oct · dry: Nov–Apr"
+      },
+      "example": {
+       "en": "monsoon wind brings rain",
+       "zh": "季风带来雨"
+      }
+     },
+     "quick": {
+      "q": "In mainland Southeast Asia, the wet season is about...",
+      "options": [
+       "May to October",
+       "December to February"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "The monsoon rains come about May to October.",
+       "zh": "季风雨大约在 5 月到 10 月。"
+      },
+      "wrong": {
+       "December to February": {
+        "en": "December to February is in the dry, cooler season.",
+        "zh": "12 月到 2 月是干燥、凉一点的季节。"
+       }
+      },
+      "qzh": "在东南亚大陆，雨季大约是……",
+      "ozh": {
+       "May to October": "5 月到 10 月",
+       "December to February": "12 月到 2 月"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Right now in December, Chiang Mai is in the dry, cool season.",
+       "zh": "现在是 12 月，清迈正处在干燥凉爽的季节。"
+      },
+      "more": [
+       {
+        "en": "monsoon = seasonal wind",
+        "zh": "monsoon = 季风"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Wet half, dry half.",
+       "zh": "一半雨季，一半旱季。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now describe ASEAN geography and climate.",
+    "zh": "我现在能描述东盟的地理和气候。"
+   }
+  },
+  {
+   "code": "SS6",
+   "part": "SS",
+   "title": {
+    "en": "ASEAN Working Together: Trade and Travel",
+    "zh": "东盟合作：贸易和旅行"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "What countries sell",
+      "zh": "各国卖什么"
+     },
+     "points": [
+      {
+       "en": "Trade means buying and selling between countries. Selling to other countries is called exporting.",
+       "zh": "贸易就是国家之间买卖东西。卖给其他国家叫出口。"
+      },
+      {
+       "en": "Thailand exports a lot of rice, cars and rubber.",
+       "zh": "泰国出口很多大米、汽车和橡胶。"
+      },
+      {
+       "en": "Vietnam exports coffee. Indonesia and Malaysia export palm oil.",
+       "zh": "越南出口咖啡。印度尼西亚和马来西亚出口棕榈油。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "export = sell to other countries",
+       "zh": "export = sell to other countries"
+      },
+      "example": {
+       "en": "rice · coffee · palm oil",
+       "zh": "大米 · 咖啡 · 棕榈油"
+      }
+     },
+     "quick": {
+      "q": "Selling goods to another country is called...",
+      "options": [
+       "exporting",
+       "importing"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "EXport = goods go OUT of the country.",
+       "zh": "出口 = 货物出去。"
+      },
+      "wrong": {
+       "importing": {
+        "en": "IMport = goods come IN. Selling out is exporting.",
+        "zh": "进口 = 货物进来。卖出去是出口。"
+       }
+      },
+      "qzh": "把货物卖给其他国家叫……",
+      "ozh": {
+       "exporting": "出口",
+       "importing": "进口"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "The rice you eat in Singapore may come from Thailand or Vietnam.",
+       "zh": "你在新加坡吃的米，可能来自泰国或越南。"
+      },
+      "more": [
+       {
+        "en": "import = buy from other countries",
+        "zh": "import = 从其他国家买"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "EX = exit (out). IM = in.",
+       "zh": "EX = 出去。IM = 进来。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "One community",
+      "zh": "一个共同体"
+     },
+     "points": [
+      {
+       "en": "ASEAN's motto is \"One Vision, One Identity, One Community\".",
+       "zh": "东盟的口号是“一个愿景，一个身份，一个共同体”。"
+      },
+      {
+       "en": "In 2015 the ASEAN Economic Community began, to make trade between members easier.",
+       "zh": "2015 年，东盟经济共同体成立，让成员国之间的贸易更容易。"
+      },
+      {
+       "en": "Lower taxes on goods mean things can be cheaper to sell between ASEAN countries.",
+       "zh": "货物的税更低，东盟国家之间买卖东西就更便宜。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "One Vision · One Identity · One Community",
+       "zh": "One Vision · One Identity · One Community"
+      },
+      "example": {
+       "en": "ASEAN motto",
+       "zh": "东盟口号"
+      }
+     },
+     "quick": {
+      "q": "ASEAN's motto is...",
+      "options": [
+       "One Vision, One Identity, One Community",
+       "Faster, Higher, Stronger"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "ASEAN's motto is \"One Vision, One Identity, One Community\".",
+       "zh": "东盟的口号是“一个愿景，一个身份，一个共同体”。"
+      },
+      "wrong": {
+       "Faster, Higher, Stronger": {
+        "en": "That is the Olympic motto.",
+        "zh": "那是奥运会的口号。"
+       }
+      },
+      "qzh": "东盟的口号是……",
+      "ozh": {
+       "One Vision, One Identity, One Community": "一个愿景，一个身份，一个共同体",
+       "Faster, Higher, Stronger": "更快、更高、更强"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A car made in Thailand can be sold in Indonesia with lower taxes because both are ASEAN members.",
+       "zh": "泰国造的汽车卖到印度尼西亚，税更低，因为两国都是东盟成员。"
+      },
+      "more": [
+       {
+        "en": "AEC = ASEAN Economic Community (2015)",
+        "zh": "AEC = 东盟经济共同体（2015）"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Working together makes trade easier.",
+       "zh": "合作让贸易更容易。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Travel and friendship",
+      "zh": "旅行和友谊"
+     },
+     "points": [
+      {
+       "en": "People from ASEAN countries can visit most other ASEAN countries for a short holiday without a visa.",
+       "zh": "东盟国家的人短期旅游去大部分其他东盟国家不需要签证。"
+      },
+      {
+       "en": "Countries share festivals, food and sport. The SEA Games are a sports event for Southeast Asian countries.",
+       "zh": "各国分享节日、美食和体育。东南亚运动会（SEA Games）是东南亚国家的体育盛会。"
+      },
+      {
+       "en": "ASEAN Day is 8 August, the day ASEAN began in 1967 in Bangkok.",
+       "zh": "东盟日是 8 月 8 日，东盟 1967 年在曼谷成立的日子。"
+      }
+     ],
+     "visual": {
+      "type": "formula",
+      "main": {
+       "en": "8 August = ASEAN Day",
+       "zh": "8 August = ASEAN Day"
+      },
+      "example": {
+       "en": "SEA Games 🏅",
+       "zh": "东南亚运动会 🏅"
+      }
+     },
+     "quick": {
+      "q": "When is ASEAN Day?",
+      "options": [
+       "8 August",
+       "1 January"
+      ],
+      "answer": 0,
+      "why": {
+       "en": "ASEAN began on 8 August 1967 in Bangkok, so ASEAN Day is 8 August.",
+       "zh": "东盟 1967 年 8 月 8 日在曼谷成立，所以东盟日是 8 月 8 日。"
+      },
+      "wrong": {
+       "1 January": {
+        "en": "1 January is New Year's Day. ASEAN Day is 8 August.",
+        "zh": "1 月 1 日是元旦。东盟日是 8 月 8 日。"
+       }
+      },
+      "qzh": "东盟日是哪一天？",
+      "ozh": {
+       "8 August": "8 月 8 日",
+       "1 January": "1 月 1 日"
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A Thai family can fly to Vietnam for a short holiday and does not need a visa.",
+       "zh": "泰国家庭可以飞去越南短期度假，不需要签证。"
+      },
+      "more": [
+       {
+        "en": "visa = permission paper to enter a country",
+        "zh": "visa = 进入一个国家的许可"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Friends travel, trade and play together.",
+       "zh": "朋友一起旅行、贸易和运动。"
+      }
+     }
+    }
+   ],
+   "canNow": {
+    "en": "I can now explain how ASEAN countries work together.",
+    "zh": "我现在能解释东盟国家怎样合作。"
+   }
   },
   {
    "code": "H1",
