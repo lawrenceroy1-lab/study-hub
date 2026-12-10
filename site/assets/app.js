@@ -1549,22 +1549,68 @@
   }
 
   /* ---------------- More practice ---------------- */
+  /* 10 Dec 2026 redesign (Lawrence: "make it pretty and nice for Daisy"): a friendly hero, three big favourite buttons,
+     then every extra activity from all weeks sorted into colourful subject boxes (no week lists). Each box shows 4 at first. */
+  var MP_KIND = { spelling: ['🔤', 'Spell it', '拼写'], wordweek: ['🔤', 'Words', '单词'], flashcards: ['🃏', 'Cards', '卡片'], match: ['🧩', 'Game', '游戏'],
+    quiz: ['⚡', 'Quiz', '测验'], reading: ['📖', 'Story', '故事'], guided: ['🪜', 'Step by step', '一步一步'], fillblank: ['✏️', 'Fill in', '填空'], sentences: ['⌨️', 'Type it', '打字'] };
+  var MP_CATS = [
+    ['words', '🔤', 'Spelling and words', '拼写和单词', '#f1eaff', '#7b3fe4'],
+    ['typing', '⌨️', 'Type sentences', '打字练句子', '#e8f6ff', '#1d7fc4'],
+    ['reading', '📖', 'Reading stories', '阅读故事', '#fff4e5', '#d97a00'],
+    ['grammar', '✍️', 'Grammar', '语法', '#ffeef6', '#d63aa6'],
+    ['maths', '🔢', 'Maths', '数学', '#e9f9ef', '#1f9d55'],
+    ['science', '🔭', 'Science and Social Studies', '科学和社会', '#eef1ff', '#4555c9']];
+  function mpCat(a) {
+    var t = (a.title && a.title.en) || '';
+    if (a.type === 'sentences') return 'typing';
+    if (a.type === 'reading') return 'reading';
+    if (a.type === 'spelling' || a.type === 'wordweek') return 'words';
+    if (a.type === 'guided' || /Fraction|Chapter 4|Maths|Mixed|Unit|Multiply|Divide/.test(t)) return 'maths';
+    if (/^(sci|ss)-/.test(a.id) || /Science|Social/.test(t)) return 'science';
+    if (/Grammar|Run-on|Context|Story Parts|Conjunction|Fill in|Point of View|Fix the/.test(t)) return 'grammar';
+    return 'words';
+  }
+  function mpTile(w, a, col) {
+    var k = MP_KIND[a.type] || ['⭐', 'Practice', '练习'];
+    return h('a', { class: 'mp-tile', href: '#/w/' + w + '/' + a.id, style: 'border-color:' + col },
+      h('span', { class: 'mp-ico', 'aria-hidden': 'true' }, a.icon || k[0]),
+      h('span', { class: 'mp-name' }, tx(a.title)),
+      h('span', { class: 'mp-chip', style: 'background:' + col }, L(k[1], k[2])));
+  }
   function renderPractice() {
     var ids = weekIds();
-    var weeksBox = h('div', null);
-    show(h('div', { class: 'page-head' }, h('h1', null, E('More practice', '更多练习')), h('p', { class: 'muted' }, E('Extra games and practice. Never homework.', '额外的游戏和练习，不是作业。'))),
-      h('div', { class: 'tiles' },
-        h('a', { class: 'tile', href: '#/tables' }, h('span', { class: 'ico' }, '✖️'), h('span', null, T('tables'))),
-        h('a', { class: 'tile', href: '#/bank/spelling' }, h('span', { class: 'ico' }, '🔤'), h('span', null, T('spellingBank'))),
-        h('a', { class: 'tile', href: '#/bank/cards' }, h('span', { class: 'ico' }, '🃏'), h('span', null, T('cardsBank')))),
-      weeksBox);
-    ids.forEach(function (id) {
-      var sec = h('section', null, h('h2', { class: 'sec' }, weekLabel(id)));
-      weeksBox.appendChild(sec);
-      loadWeek(id).then(function (w) {
-        var tiles = h('div', { class: 'tiles' }, (w.activities || []).filter(function (a) { return a.type !== 'hwquiz'; }).map(function (a) { return actTile(w, a.id); }));
-        sec.appendChild(tiles);
-      }).catch(function () {});
+    var cats = h('div', { class: 'mp-cats' }, h('p', { class: 'muted' }, '…'));
+    var typingLink = h('a', { class: 'mp-fav', style: 'background:#1d7fc4', href: '#/practice' }, h('span', { class: 'mp-fico' }, '⌨️'), h('span', null, E('Type sentences', '打字练句子')));
+    show(h('div', { class: 'mp-hero' },
+        h('div', { class: 'mp-hero-ico', 'aria-hidden': 'true' }, '🎉'),
+        h('div', null, h('h1', null, E('Pick a game, ' + S.student.name + '!', '选一个游戏吧，' + S.student.name + '！')),
+          h('p', null, E('Fun extra practice. It is not homework, so play as much as you like.', '好玩的额外练习，不是作业，想玩多少都可以。')))),
+      h('div', { class: 'mp-favs' },
+        h('a', { class: 'mp-fav', style: 'background:#7b3fe4', href: '#/tables' }, h('span', { class: 'mp-fico' }, '✖️'), h('span', null, E('Times tables', '乘法表'))),
+        h('a', { class: 'mp-fav', style: 'background:#d63aa6', href: '#/bank/spelling' }, h('span', { class: 'mp-fico' }, '🔤'), h('span', null, E('All my spelling words', '我所有的拼写单词'))),
+        typingLink),
+      cats);
+    Promise.all(ids.map(function (id) { return loadWeek(id).catch(function () { return null; }); })).then(function (weeks) {
+      var seen = {}, groups = {};
+      weeks.forEach(function (w) {
+        if (!w) return;
+        (w.activities || []).forEach(function (a) {
+          if (a.type === 'hwquiz' || a.type === 'lesson' || a.type === 'keypoints' || seen[a.id]) return;
+          seen[a.id] = 1; var c = mpCat(a); (groups[c] = groups[c] || []).push([w.week, a]);
+        });
+      });
+      var typ = (groups.typing || [])[0]; if (typ) typingLink.setAttribute('href', '#/w/' + typ[0] + '/' + typ[1].id);
+      clear(cats);
+      MP_CATS.forEach(function (c) {
+        var list = groups[c[0]]; if (!list || !list.length) return;
+        var grid = h('div', { class: 'mp-grid' }), more = null;
+        list.forEach(function (x, i) { var t = mpTile(x[0], x[1], c[5]); if (i >= 4) t.classList.add('hidden'); grid.appendChild(t); });
+        if (list.length > 4) more = h('button', { class: 'btn ghost mp-more', onclick: function () {
+          [].forEach.call(grid.querySelectorAll('.mp-tile.hidden'), function (t) { t.classList.remove('hidden'); }); more.remove(); } },
+          L('Show all ' + list.length, '显示全部 ' + list.length + ' 个'));
+        cats.appendChild(h('section', { class: 'mp-cat', style: 'background:' + c[4] },
+          h('h2', { style: 'color:' + c[5] }, h('span', { class: 'mp-cico' }, c[1]), h('span', null, E(c[2], c[3]))), grid, more));
+      });
     });
   }
 
