@@ -120,3 +120,11 @@
 2026-12-10 | daisy | school.json sci-41 question 19 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
 2026-12-10 | daisy | school.json sci-41 question 20 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
 2026-12-10 | daisy | school.json sci-41 question 29 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | issie | mainbook.json M1 slide 1 | kept | balance shows the same operation on both sides
+2026-12-10 | issie | mainbook.json M1 slide 3 | kept | balance shows the same operation on both sides
+2026-12-10 | issie | mainbook.json W2 slide 2 | kept | colour cards distinguish temperature and moisture
+2026-12-10 | issie | mainbook.json W3 slide 2 | kept | diagram illustrates the front or its map symbol
+2026-12-10 | issie | mainbook.json W3 slide 3 | kept | diagram illustrates the front or its map symbol
+2026-12-10 | issie | mainbook.json W3 slide 4 | kept | diagram illustrates the front or its map symbol
+2026-12-10 | issie | mainbook.json W3 slide 5 | kept | diagram illustrates the front or its map symbol
+2026-12-10 | issie | mainbook.json W4 slide 2 | swapped to gpt-w4-2.jpg | complete labels and a clear rising-air sequence
