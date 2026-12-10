@@ -1,5 +1,6 @@
 /* Daily songs (Issie, 9 Dec 2026).
-   One short rhyming song for each holiday homework day, about that day's topic, sung to a well-known tune.
+   One short rhyming song for each homework day (15-17 Dec), about that day's topic, sung to a well-known tune.
+   Songs with extra: true are optional holiday songs (she has no homework 18 Dec to 3 Jan): in My songs only.
    The songs are in data/<student>/songs.json. Each verse line matches one line of the tune.
    "Play the tune" plays the melody (and soft piano chords) and lights up the line to sing.
    She can record herself (kept on this device only) and tap "I sang it!", which goes to the score sheet
@@ -15,6 +16,7 @@
     .catch(function () { DATA = { tunes: {}, songs: [] }; WAIT.splice(0).forEach(function (f) { f(); }); });
   function ready(f) { if (DATA) f(); else WAIT.push(f); }
   function songOn(date) { return (DATA.songs || []).filter(function (s) { return s.date === date; })[0] || null; }
+  function hwSong(date) { var s = songOn(date); return s && !s.extra ? s : null; }
 
   /* ---------------- sung or not ---------------- */
   function sungKey() { return T().key('songs_sung'); }
@@ -119,7 +121,7 @@
   function dailyStep(date) {
     var t = T(), h = t.h, li = h('li', { style: 'display:none' });
     ready(function () {
-      var s = songOn(date); if (!s) return;
+      var s = hwSong(date); if (!s) return;
       var done = !!sungWhen(s), tn = tuneName(s);
       if (done) li.className = 'ok';
       t.add(li, h('div', { class: 'step-t' }, t.E('🎵 Song of the day (sing it!)', '🎵 每日一歌（唱出来！）'), done ? ' ✅' : ''),
@@ -134,24 +136,27 @@
     var t = T(), h = t.h, E = t.E, body = h('div', null, h('p', { class: 'muted' }, '…'));
     navOn('songs');
     t.show(h('div', { class: 'page-head' }, h('h1', null, E('🎵 My songs', '🎵 我的歌')),
-      h('p', { class: 'muted' }, E('One short song for each holiday homework day, about what you learn that day. Listen to the tune, sing along, record yourself, then tap "I sang it!".',
-        '假期每天的作业都有一首小歌，唱的是当天学的内容。先听曲调，跟着唱，录下自己的声音，然后点“我唱了！”。'))), body);
+      h('p', { class: 'muted' }, E('Short songs about what you learn. Listen to the tune, sing along, record yourself, then tap "I sang it!".',
+        '关于你学的内容的小歌。先听曲调，跟着唱，录下自己的声音，然后点“我唱了！”。'))), body);
     ready(function () {
       t.clear(body);
       var today = todayISO(), list = DATA.songs || [];
       if (!list.length) return t.add(body, h('div', { class: 'card' }, E('No songs yet.', '还没有歌。')));
       var n = list.filter(function (s) { return sungWhen(s); }).length;
-      t.add(body, h('p', { class: 'sg-count' }, E('⭐ Songs sung: ' + n + ' of ' + list.length, '⭐ 已唱：' + n + ' / ' + list.length)),
-        h('div', { class: 'card list sg-list' }, list.map(function (s) {
+      function rows(ls) { return h('div', { class: 'card list sg-list' }, ls.map(function (s) {
           var done = sungWhen(s), tn = tuneName(s);
           return h('a', { class: 'sg-row' + (s.date === today ? ' today' : ''), href: '#/songs/' + s.date },
             h('span', { class: 'sg-row-ico' }, done ? '✅' : '🎵'),
             h('span', { class: 'sg-row-body' },
-              h('span', { class: 'small muted' }, E(dateEn(s.date) + (s.date === today ? '  ·  Today' : ''), dateZh(s.date) + (s.date === today ? '  ·  今天' : ''))),
+              s.extra ? null : h('span', { class: 'small muted' }, E(dateEn(s.date) + (s.date === today ? '  ·  Today' : ''), dateZh(s.date) + (s.date === today ? '  ·  今天' : ''))),
               h('b', null, E(s.title.en, s.title.zh)),
               h('span', { class: 'small muted' }, E('Tune: ' + tn.en, '曲调：' + tn.zh))),
             h('span', { class: 'fr-go' }, '›'));
-        })));
+        })); }
+      var hw = list.filter(function (s) { return !s.extra; }), ex = list.filter(function (s) { return s.extra; });
+      t.add(body, h('p', { class: 'sg-count' }, E('⭐ Songs sung: ' + n + ' of ' + list.length, '⭐ 已唱：' + n + ' / ' + list.length)),
+        hw.length ? [h('h2', { class: 'sec' }, E('Homework songs', '作业歌')), rows(hw)] : null,
+        ex.length ? [h('h2', { class: 'sec' }, E('Extra songs for the holiday (just for fun, no homework)', '假期额外的歌（只是好玩，不是作业）')), rows(ex)] : null);
       if (t.S.who === 'roy') t.add(body, h('p', { class: 'small muted' }, E('✅ = sung (from this device or the score sheet). Recordings stay on her device.', '✅ = 已唱（来自这台设备或成绩表）。录音只保存在她的设备上。')));
     });
   }
@@ -268,7 +273,7 @@
 
       t.add(holder,
         h('div', { class: 'page-head' },
-          h('p', { class: 'muted small sg-when' }, E(dateEn(s.date), dateZh(s.date))),
+          h('p', { class: 'muted small sg-when' }, s.extra ? E('Extra song, just for fun', '额外的歌，只是好玩') : E(dateEn(s.date), dateZh(s.date))),
           h('h1', null, E('🎵 ' + s.title.en, s.title.zh)),
           h('p', { class: 'muted' }, E('Sing it to the tune of: ' + tn.en, '用这首歌的曲调唱：' + tn.zh))),
         h('div', { class: 'card sg-ctl' },

@@ -270,7 +270,8 @@ for student_dir in sorted(p for p in DATA.iterdir() if p.is_dir()):
                 w1 = f"{w0} [{sg.get('date')}]"
                 if sg.get("tune") not in tunes: bad(w1, "unknown tune"); continue
                 dd = days.get(sg["date"])
-                if not dd or dd.get("kind") != "homework": bad(w1, "not a homework day")
+                if sg.get("extra"): pass   # optional holiday song, not tied to a homework day
+                elif not dd or dd.get("kind") != "homework": bad(w1, "not a homework day")
                 elif not all(c in dd.get("book", []) for c in sg.get("book", "").split()): bad(w1, f"book {sg.get('book')} is not that day's chapter")
                 if not (sg["title"].get("en") and sg["title"].get("zh")): bad(w1, "title needs en and zh")
                 for v in sg["verses"]:
