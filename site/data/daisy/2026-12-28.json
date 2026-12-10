@@ -209,11 +209,12 @@
     "zh": "上课：数学·科学·英语"
    },
    "book": [
-    "M4",
-    "M7",
-    "S1",
-    "E7",
-    "R6"
+    "M22",
+    "M23",
+    "S10",
+    "S10",
+    "E17",
+    "R14"
    ],
    "activities": [
     "mod-20270103-1",
@@ -225,78 +226,78 @@
     "class-20270103m"
    ],
    "message": {
-    "en": "⏱ About 78 minutes. 6 modules, about 10 minutes each (read the pages, then a 5-question quiz). Then the big class quiz, 35 questions: about 18 min.",
-    "zh": "⏱ 大约 78 分钟。6 个单元，每个大约 10 分钟（读页面，再做 5 道题的小测）。最后是课堂大测，35 道题：大约 18 分钟。"
+    "en": "⏱ About 75 minutes. 6 modules, about 10 minutes each (read the pages, then a 5-question quiz). Then the big class quiz, 30 questions: about 15 min.",
+    "zh": "⏱ 大约 75 分钟。6 个单元，每个大约 10 分钟（读页面，再做 5 道题的小测）。最后是课堂大测，30 道题：大约 15 分钟。"
    },
    "modules": [
     {
      "subject": {
-      "en": "Maths: Fraction Word Problems",
-      "zh": "数学：分数应用题"
+      "en": "Maths: Rates and Unit Rates",
+      "zh": "数学：比率和单位比率"
      },
      "icon": "🔢",
      "book": [
-      "M4"
+      "M22"
      ],
      "quiz": "mod-20270103-1",
      "min": 10
     },
     {
      "subject": {
-      "en": "Maths: Convert Measurement Units",
-      "zh": "数学：单位换算"
+      "en": "Maths: Exponents (Powers)",
+      "zh": "数学：指数（乘方）"
      },
      "icon": "🔢",
      "book": [
-      "M7"
+      "M23"
      ],
      "quiz": "mod-20270103-2",
      "min": 10
     },
     {
      "subject": {
-      "en": "Science: Earth's Layers (pages 1-2)",
-      "zh": "科学：地球的分层（第 1-2 页）"
+      "en": "Science: Rocks and the Rock Cycle (pages 1-2)",
+      "zh": "科学：岩石和岩石循环（第 1-2 页）"
      },
-     "icon": "🌋",
+     "icon": "🪨",
      "book": [
-      "S1:1-2"
+      "S10:1-2"
      ],
      "quiz": "mod-20270103-3",
      "min": 10
     },
     {
      "subject": {
-      "en": "Science: Earth's Layers (pages 3-4)",
-      "zh": "科学：地球的分层（第 3-4 页）"
+      "en": "Science: Rocks and the Rock Cycle (pages 3-4)",
+      "zh": "科学：岩石和岩石循环（第 3-4 页）"
      },
-     "icon": "🌋",
+     "icon": "🪨",
      "book": [
-      "S1:3-4"
+      "S10:3-4"
      ],
      "quiz": "mod-20270103-4",
      "min": 10
     },
     {
      "subject": {
-      "en": "English: Prefixes im-, in-, ir-, il-",
-      "zh": "英语：前缀 im-、in-、ir-、il-"
+      "en": "English: Words of the Week: -ful and -less",
+      "zh": "英语：本周单词：-ful 和 -less"
      },
      "icon": "✍️",
      "book": [
-      "E7"
+      "E17"
      ],
      "quiz": "mod-20270103-5",
      "min": 10
     },
     {
      "subject": {
-      "en": "English: Context Clues (pages 1-4)",
-      "zh": "英语：上下文线索（第 1-4 页）"
+      "en": "English: Reading, Daisy at the Cat Café",
+      "zh": "英语：阅读，Daisy 在猫咪咖啡馆"
      },
-     "icon": "✍️",
+     "icon": "📖",
      "book": [
-      "R6:1-4"
+      "R14"
      ],
      "quiz": "mod-20270103-6",
      "min": 10
@@ -4834,8 +4835,8 @@
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 1 quiz: Maths: Fraction Word Problems",
-    "zh": "第 1 单元小测：数学：分数应用题"
+    "en": "Quiz: Maths: Rates and Unit Rates",
+    "zh": "小测：数学：比率和单位比率"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -4846,179 +4847,147 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Maths: Fraction Word Problems.",
-    "zh": "我现在能回答关于数学：分数应用题的问题。"
+    "en": "I can now answer questions on Maths: Rates and Unit Rates.",
+    "zh": "我现在能回答关于数学：比率和单位比率的问题。"
    },
    "questions": [
     {
-     "q": "Amy has 3/4 of a pizza. She eats 1/3 of it. What fraction of the WHOLE pizza does she eat?",
+     "q": "A car goes 8 km in 2 hours. How far in 1 hour?",
      "options": [
-      "1/4",
-      "4/7",
-      "3/7",
-      "1 1/4"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Of means ×: 3/4 × 1/3 = 3/12 = 1/4.",
-      "zh": "of 就是 ×：3/4 × 1/3 = 3/12 = 1/4。"
-     },
-     "wrong": {
-      "4/7": {
-       "en": "Multiply fractions straight across: top × top, bottom × bottom. Never add them.",
-       "zh": "分数相乘直接横着乘：分子乘分子，分母乘分母。不能相加。"
-      },
-      "3/7": {
-       "en": "3/7 adds the bottoms (4 + 3). Bottoms must be multiplied: 12.",
-       "zh": "3/7 是分母相加（4 + 3）。分母要相乘：12。"
-      },
-      "1 1/4": {
-       "en": "1 1/4 is MORE than a whole pizza, but she only had 3/4. She eats part of what she had, so it must be less than 3/4.",
-       "zh": "1 1/4 比一整个披萨还多，但她只有 3/4。她吃的是一部分，一定少于 3/4。"
-      }
-     },
-     "qzh": "Amy 有 3/4 个披萨，她吃了其中的 1/3。她吃了整个披萨的几分之几？",
-     "example": {
-      "en": "\"of\" means ×. 1/2 of 10 = 1/2 × 10 = 10/2 = 5.",
-      "zh": "\"of\" 表示乘。10 的 1/2 = 1/2 × 10 = 5。"
-     }
-    },
-    {
-     "q": "Tom has 4 m of ribbon. Each bow needs 1/2 m. How many bows can he make?",
-     "options": [
-      "2",
-      "4 1/2",
-      "8",
-      "6"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "How many ... in ... = divide: 4 ÷ 1/2 = 4 × 2 = 8 bows.",
-      "zh": "“……里有几个” = 除法：4 ÷ 1/2 = 4 × 2 = 8 个。"
-     },
-     "wrong": {
-      "2": {
-       "en": "2 is 4 × 1/2: it multiplied. \"How many halves in 4?\" means divide: 4 ÷ 1/2 = 8.",
-       "zh": "2 是 4 × 1/2，乘了。“4 里有几个一半”是除：4 ÷ 1/2 = 8。"
-      },
-      "4 1/2": {
-       "en": "4 1/2 is 4 + 1/2: adding. Each metre makes 2 bows, so 4 metres make 8.",
-       "zh": "4 1/2 是 4 + 1/2，加了。每米做 2 个蝴蝶结，4 米做 8 个。"
-      },
-      "6": {
-       "en": "Check: 6 bows × 1/2 m = 3 m, but he has 4 m. 8 × 1/2 = 4 ✓.",
-       "zh": "检查：6 个 × 1/2 米 = 3 米，但他有 4 米。8 × 1/2 = 4 ✓。"
-      }
-     },
-     "qzh": "Tom 有 4 米丝带，每个蝴蝶结要 1/2 米。他能做几个蝴蝶结？",
-     "example": {
-      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
-      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
-     }
-    },
-    {
-     "q": "Emma swims 2/5 km every day. How far does she swim in 5 days?",
-     "options": [
-      "2/25 km",
-      "2 km",
-      "7/5 km",
+      "4 km",
+      "16 km",
       "10 km"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
-      "en": "The same amount every day means MULTIPLY: 2/5 × 5 = 10/5 = 2 km.",
-      "zh": "每天一样多就用乘法：2/5 × 5 = 10/5 = 2 公里。"
+      "en": "8 ÷ 2 = 4 km in 1 hour.",
+      "zh": "8 ÷ 2 = 1 小时 4 千米。"
      },
      "wrong": {
-      "2/25 km": {
-       "en": "2/25 multiplies the BOTTOM by 5. 5 = 5/1, so the 5 multiplies the top: 10/5.",
-       "zh": "2/25 是把分母乘了 5。5 = 5/1，所以 5 乘的是分子：10/5。"
-      },
-      "7/5 km": {
-       "en": "7/5 adds 5 to the top (2 + 5). The 5 days MULTIPLY: 2 × 5 = 10.",
-       "zh": "7/5 是分子加了 5（2 + 5）。5 天是乘：2 × 5 = 10。"
+      "16 km": {
+       "en": "That is 8 × 2. For 1 hour we divide: 8 ÷ 2 = 4.",
+       "zh": "这是 8 × 2。求 1 小时要除：8 ÷ 2 = 4。"
       },
       "10 km": {
-       "en": "10 is 2 × 5 but forgets the bottom: 10/5 = 2. She swims less than 1 km a day, so 5 days must be less than 5 km.",
-       "zh": "10 是 2 × 5，但忘了分母：10/5 = 2。她每天不到 1 公里，5 天一定不到 5 公里。"
+       "en": "That is 8 + 2. Divide: 8 ÷ 2 = 4.",
+       "zh": "这是 8 + 2。要除：8 ÷ 2 = 4。"
       }
      },
-     "qzh": "Emma 每天游 2/5 公里。她 5 天游多远？",
-     "example": {
-      "en": "2/3 × 3/4: top × top = 6, bottom × bottom = 12. 6/12 = 1/2.",
-      "zh": "2/3 × 3/4：分子乘分子 = 6，分母乘分母 = 12，6/12 = 1/2。"
+     "qzh": "一辆车 2 小时走 8 千米。1 小时走多远？",
+     "ozh": {
+      "4 km": "4 千米",
+      "16 km": "16 千米",
+      "10 km": "10 千米"
      }
     },
     {
-     "q": "3 friends share 3/4 kg of sweets equally. How much does each get?",
+     "q": "120 baht for 4 pens. How much is 1 pen?",
      "options": [
-      "1/4 kg",
-      "9/4 kg",
-      "1/3 kg",
-      "1 kg"
+      "30 baht",
+      "480 baht",
+      "116 baht"
      ],
      "answer": 0,
      "why": {
-      "en": "Shared equally = DIVIDE: 3/4 ÷ 3 = 3/4 × 1/3 = 3/12 = 1/4 kg each.",
-      "zh": "平均分就用除法：3/4 ÷ 3 = 3/4 × 1/3 = 3/12 = 1/4 千克。"
+      "en": "120 ÷ 4 = 30 baht for 1 pen.",
+      "zh": "120 ÷ 4 = 1 支 30 泰铢。"
      },
      "wrong": {
-      "9/4 kg": {
-       "en": "9/4 is 3/4 × 3: it multiplied. Sharing makes each part SMALLER, so divide.",
-       "zh": "9/4 是 3/4 × 3，乘了。分东西每份会变小，要用除法。"
+      "480 baht": {
+       "en": "That is 120 × 4. Divide for 1 pen.",
+       "zh": "这是 120 × 4。求 1 支要除。"
       },
-      "1/3 kg": {
-       "en": "1/3 is \"one of three people\", not the amount. Check: 3 × 1/3 = 1 kg, but there is only 3/4 kg.",
-       "zh": "1/3 是“三个人中的一个”，不是数量。检查：3 × 1/3 = 1 千克，但只有 3/4 千克。"
-      },
-      "1 kg": {
-       "en": "1 kg is MORE than all the sweets (3/4 kg). Each share must be smaller than the whole.",
-       "zh": "1 千克比全部糖果（3/4 千克）还多。每份一定比总数小。"
+      "116 baht": {
+       "en": "That is 120 − 4. Divide: 120 ÷ 4 = 30.",
+       "zh": "这是 120 − 4。要除：120 ÷ 4 = 30。"
       }
      },
-     "qzh": "3 个朋友平分 3/4 千克糖果。每人分到多少？",
-     "example": {
-      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
-      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
+     "qzh": "4 支笔 120 泰铢。1 支笔多少钱？",
+     "ozh": {
+      "30 baht": "30 泰铢",
+      "480 baht": "480 泰铢",
+      "116 baht": "116 泰铢"
      }
     },
     {
-     "q": "Sophie has 200 baht. She spends 3/4 of it on a phone case. How much does she spend?",
+     "q": "Which is the better buy?",
      "options": [
-      "50 baht",
-      "75 baht",
-      "800 baht",
-      "150 baht"
+      "5 stickers for 25 baht",
+      "2 stickers for 12 baht"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
-      "en": "3/4 of 200: first find 1/4: 200 ÷ 4 = 50. Then 3 quarters: 50 × 3 = 150 baht.",
-      "zh": "200 的 3/4：先算 1/4：200 ÷ 4 = 50，再乘 3：50 × 3 = 150 泰铢。"
+      "en": "25 ÷ 5 = 5 baht each. 12 ÷ 2 = 6 baht each. 5 is less, so 5 for 25 is better.",
+      "zh": "25 ÷ 5 = 每张 5 泰铢。12 ÷ 2 = 每张 6 泰铢。5 更少，所以 5 张 25 更划算。"
      },
      "wrong": {
-      "50 baht": {
-       "en": "50 is only 1/4. She spends 3 quarters: 50 × 3.",
-       "zh": "50 只是 1/4。她花了 3 个四分之一：50 × 3。"
-      },
-      "75 baht": {
-       "en": "Check: 75 is only 3/8 of 200. 3/4 of 200 is 150.",
-       "zh": "检查：75 只是 200 的 3/8。200 的 3/4 是 150。"
-      },
-      "800 baht": {
-       "en": "800 is 200 × 4. She cannot spend more than the 200 baht she has.",
-       "zh": "800 是 200 × 4。她不可能花得比她有的 200 泰铢还多。"
+      "2 stickers for 12 baht": {
+       "en": "12 looks small, but each sticker is 6 baht. The other is 5 baht each.",
+       "zh": "12 看起来小，但每张 6 泰铢。另一个每张 5 泰铢。"
       }
      },
-     "qzh": "Sophie 有 200 泰铢，她把其中的 3/4 用来买手机壳。她花了多少钱？",
+     "qzh": "哪个更划算？",
      "ozh": {
-      "50 baht": "50 泰铢",
-      "75 baht": "75 泰铢",
-      "800 baht": "800 泰铢",
-      "150 baht": "150 泰铢"
+      "5 stickers for 25 baht": "5 张贴纸 25 泰铢",
+      "2 stickers for 12 baht": "2 张贴纸 12 泰铢"
+     }
+    },
+    {
+     "q": "Daisy swims 100 m in 2 minutes. How far does she swim in 1 minute?",
+     "options": [
+      "50 m",
+      "200 m",
+      "98 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "100 ÷ 2 = 50 m in 1 minute.",
+      "zh": "100 ÷ 2 = 1 分钟 50 米。"
      },
-     "example": {
-      "en": "\"of\" means ×. 1/2 of 10 = 1/2 × 10 = 10/2 = 5.",
-      "zh": "\"of\" 表示乘。10 的 1/2 = 1/2 × 10 = 5。"
+     "wrong": {
+      "200 m": {
+       "en": "That is 100 × 2. For 1 minute we divide.",
+       "zh": "这是 100 × 2。求 1 分钟要除。"
+      },
+      "98 m": {
+       "en": "That is 100 − 2. Divide: 100 ÷ 2 = 50.",
+       "zh": "这是 100 − 2。要除：100 ÷ 2 = 50。"
+      }
+     },
+     "qzh": "Daisy 2 分钟游 100 米。她 1 分钟游多远？",
+     "ozh": {
+      "50 m": "50 米",
+      "200 m": "200 米",
+      "98 m": "98 米"
+     }
+    },
+    {
+     "q": "Daisy swims 50 m per minute. How far in 5 minutes?",
+     "options": [
+      "250 m",
+      "10 m",
+      "55 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "50 m each minute for 5 minutes: 50 × 5 = 250 m.",
+      "zh": "每分钟 50 米，游 5 分钟：50 × 5 = 250 米。"
+     },
+     "wrong": {
+      "10 m": {
+       "en": "That is 50 ÷ 5. She swims MORE in more minutes, so multiply.",
+       "zh": "这是 50 ÷ 5。时间越多游得越多，所以要乘。"
+      },
+      "55 m": {
+       "en": "That is 50 + 5. Multiply: 50 × 5 = 250.",
+       "zh": "这是 50 + 5。要乘：50 × 5 = 250。"
+      }
+     },
+     "qzh": "Daisy 每分钟游 50 米。5 分钟游多远？",
+     "ozh": {
+      "250 m": "250 米",
+      "10 m": "10 米",
+      "55 m": "55 米"
      }
     }
    ]
@@ -5028,8 +4997,8 @@
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 2 quiz: Maths: Convert Measurement Units",
-    "zh": "第 2 单元小测：数学：单位换算"
+    "en": "Quiz: Maths: Exponents (Powers)",
+    "zh": "小测：数学：指数（乘方）"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -5040,175 +5009,153 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Maths: Convert Measurement Units.",
-    "zh": "我现在能回答关于数学：单位换算的问题。"
+    "en": "I can now answer questions on Maths: Exponents (Powers).",
+    "zh": "我现在能回答关于数学：指数（乘方）的问题。"
    },
    "questions": [
     {
-     "q": "2 1/2 yd = ? ft",
+     "q": "What is 3²?",
      "options": [
-      "5 1/2 ft",
-      "7 1/2 ft",
-      "6 ft",
-      "30 ft"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "1 yd = 3 ft. Big to small: multiply. 2 1/2 × 3 = 5/2 × 3/1 = 15/2 = 7 1/2 ft.",
-      "zh": "1 码 = 3 英尺。大换小：乘。2 1/2 × 3 = 5/2 × 3/1 = 15/2 = 7 1/2 英尺。"
-     },
-     "wrong": {
-      "5 1/2 ft": {
-       "en": "5 1/2 is 2 1/2 + 3: it adds. Multiply by 3.",
-       "zh": "5 1/2 是 2 1/2 + 3，加了。要乘 3。"
-      },
-      "6 ft": {
-       "en": "6 is only 2 × 3. The 1/2 yard is 1 1/2 ft more.",
-       "zh": "6 只是 2 × 3。那 1/2 码还有 1 1/2 英尺。"
-      },
-      "30 ft": {
-       "en": "30 uses 12 (inches in a foot). A yard is 3 FEET.",
-       "zh": "30 是用 12 算的（英寸）。1 码是 3 英尺。"
-      }
-     },
-     "qzh": "2 1/2 码 = ? 英尺",
-     "example": {
-      "en": "Big unit → small unit: multiply. 2 m = 2 × 100 = 200 cm. Small unit → big unit: divide. 3000 g = 3000 ÷ 1000 = 3 kg.",
-      "zh": "大单位变小单位：乘。2 m = 200 cm。小单位变大单位：除。3000 g = 3 kg。"
-     }
-    },
-    {
-     "q": "1 1/2 c = ? fl oz",
-     "options": [
-      "9 fl oz",
-      "10 fl oz",
-      "16 fl oz",
-      "12 fl oz"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "1 c = 8 fl oz. Big to small: multiply. 1 1/2 × 8 = 3/2 × 8/1 = 24/2 = 12 fl oz.",
-      "zh": "1 杯 = 8 液量盎司。大换小：乘。1 1/2 × 8 = 3/2 × 8/1 = 24/2 = 12 液量盎司。"
-     },
-     "wrong": {
-      "9 fl oz": {
-       "en": "9 multiplies only the 1 and adds the 1/2 on. 1/2 cup is 4 fl oz: 8 + 4 = 12.",
-       "zh": "9 只乘了 1 再加上 1/2。半杯是 4 液量盎司：8 + 4 = 12。"
-      },
-      "10 fl oz": {
-       "en": "Check: 1 cup = 8, half a cup = 4, so 8 + 4 = 12, not 10.",
-       "zh": "检查：1 杯 = 8，半杯 = 4，8 + 4 = 12，不是 10。"
-      },
-      "16 fl oz": {
-       "en": "16 fl oz is 2 cups. 1 1/2 cups is less.",
-       "zh": "16 液量盎司是 2 杯。1 1/2 杯更少。"
-      }
-     },
-     "qzh": "1 1/2 杯 = ? 液量盎司",
-     "example": {
-      "en": "Big unit → small unit: multiply. 2 m = 2 × 100 = 200 cm. Small unit → big unit: divide. 3000 g = 3000 ÷ 1000 = 3 kg.",
-      "zh": "大单位变小单位：乘。2 m = 200 cm。小单位变大单位：除。3000 g = 3 kg。"
-     }
-    },
-    {
-     "q": "To change pounds to ounces you...",
-     "options": [
-      "multiply by 16",
-      "divide by 16",
-      "multiply by 12",
-      "divide by 12"
+      "9",
+      "6",
+      "5"
      ],
      "answer": 0,
      "why": {
-      "en": "A pound is BIGGER than an ounce (1 lb = 16 oz), so changing pounds to ounces gives more: multiply by 16.",
-      "zh": "磅比盎司大（1 磅 = 16 盎司），磅换成盎司数会变多：乘以 16。"
+      "en": "3² = 3 × 3 = 9.",
+      "zh": "3² = 3 × 3 = 9。"
      },
      "wrong": {
-      "divide by 16": {
-       "en": "Dividing makes the number smaller. That is for ounces → pounds.",
-       "zh": "除会让数变小，那是盎司换磅用的。"
+      "6": {
+       "en": "6 is 3 × 2. Squared means 3 × 3.",
+       "zh": "6 是 3 × 2。平方表示 3 × 3。"
       },
-      "multiply by 12": {
-       "en": "12 is for feet → inches. Pounds use 16.",
-       "zh": "12 是英尺换英寸。磅用 16。"
-      },
-      "divide by 12": {
-       "en": "12 is for length, and dividing is the wrong direction.",
-       "zh": "12 是长度用的，而且除方向也错了。"
+      "5": {
+       "en": "5 is 3 + 2. Multiply 3 by itself: 9.",
+       "zh": "5 是 3 + 2。3 乘它自己：9。"
       }
      },
-     "qzh": "把磅换成盎司，你要……",
+     "qzh": "3² 是多少？",
      "ozh": {
-      "multiply by 16": "乘以 16",
-      "divide by 16": "除以 16",
-      "multiply by 12": "乘以 12",
-      "divide by 12": "除以 12"
-     },
-     "example": {
-      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
-      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
+      "9": "9",
+      "6": "6",
+      "5": "5"
      }
     },
     {
-     "q": "A baby elephant weighs 1/4 T. How many pounds is that?",
+     "q": "What is 10³?",
      "options": [
-      "8,000 lb",
-      "250 lb",
-      "500 lb",
-      "400 lb"
+      "1000",
+      "30",
+      "100"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
-      "en": "1 ton = 2,000 lb. \"1/4 of\" means multiply: 1/4 × 2,000 = 2,000 ÷ 4 = 500 lb.",
-      "zh": "1 吨 = 2,000 磅。“1/4 吨”就是乘：1/4 × 2,000 = 2,000 ÷ 4 = 500 磅。"
+      "en": "10³ = 10 × 10 × 10 = 1000 (3 zeros).",
+      "zh": "10³ = 10 × 10 × 10 = 1000（3 个零）。"
      },
      "wrong": {
-      "8,000 lb": {
-       "en": "8,000 is 2,000 × 4: it multiplied by 4. A quarter means divide by 4.",
-       "zh": "8,000 是 2,000 × 4，乘了 4。四分之一要除以 4。"
+      "30": {
+       "en": "30 is 10 × 3. 10³ means three 10s multiplied.",
+       "zh": "30 是 10 × 3。10³ 表示三个 10 相乘。"
       },
-      "250 lb": {
-       "en": "250 is 2,000 ÷ 8 (an eighth), not a quarter.",
-       "zh": "250 是 2,000 ÷ 8（八分之一），不是四分之一。"
-      },
-      "400 lb": {
-       "en": "400 is 2,000 ÷ 5. A quarter is ÷ 4: 500.",
-       "zh": "400 是 2,000 ÷ 5。四分之一是 ÷ 4：500。"
+      "100": {
+       "en": "100 is 10². 10³ has 3 zeros: 1000.",
+       "zh": "100 是 10²。10³ 有 3 个零：1000。"
       }
      },
-     "qzh": "一头小象重 1/4 吨。那是多少磅？"
+     "qzh": "10³ 是多少？",
+     "ozh": {
+      "1000": "1000",
+      "30": "30",
+      "100": "100"
+     }
     },
     {
-     "q": "5 ft = ? in",
+     "q": "Write 5 × 5 × 5 with an exponent.",
      "options": [
-      "17 in",
-      "60 in",
-      "50 in",
-      "5/12 in"
+      "5³",
+      "3⁵",
+      "15"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
-      "en": "1 ft = 12 in. Big to small: multiply. 5 × 12 = 60 in.",
-      "zh": "1 英尺 = 12 英寸。大换小：乘。5 × 12 = 60 英寸。"
+      "en": "Base 5, multiplied 3 times: 5³.",
+      "zh": "底数 5，乘 3 次：5³。"
      },
      "wrong": {
-      "17 in": {
-       "en": "17 is 5 + 12: it adds. Multiply.",
-       "zh": "17 是 5 + 12，加了。要乘。"
+      "3⁵": {
+       "en": "3⁵ means 3 × 3 × 3 × 3 × 3. The base must be 5.",
+       "zh": "3⁵ 表示 3 × 3 × 3 × 3 × 3。底数应该是 5。"
       },
-      "50 in": {
-       "en": "50 uses 10 inches in a foot. There are 12.",
-       "zh": "50 是用 1 英尺 = 10 英寸算的。其实是 12。"
-      },
-      "5/12 in": {
-       "en": "5/12 is 5 ÷ 12: it divides. Feet → inches gives MORE, so multiply.",
-       "zh": "5/12 是 5 ÷ 12，除了。英尺换英寸会变多，要乘。"
+      "15": {
+       "en": "15 is 5 + 5 + 5. This is multiplying, and 5 × 5 × 5 = 125.",
+       "zh": "15 是 5 + 5 + 5。这里是相乘，5 × 5 × 5 = 125。"
       }
      },
-     "qzh": "5 英尺 = ? 英寸",
-     "example": {
-      "en": "Big unit → small unit: multiply. 2 m = 2 × 100 = 200 cm. Small unit → big unit: divide. 3000 g = 3000 ÷ 1000 = 3 kg.",
-      "zh": "大单位变小单位：乘。2 m = 200 cm。小单位变大单位：除。3000 g = 3 kg。"
+     "qzh": "用指数写出 5 × 5 × 5。",
+     "ozh": {
+      "5³": "5³",
+      "3⁵": "3⁵",
+      "15": "15"
+     }
+    },
+    {
+     "q": "What is 2⁴?",
+     "options": [
+      "16",
+      "8",
+      "6"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "2 × 2 × 2 × 2 = 4 × 2 × 2 = 8 × 2 = 16.",
+      "zh": "2 × 2 × 2 × 2 = 4 × 2 × 2 = 8 × 2 = 16。"
+     },
+     "wrong": {
+      "8": {
+       "en": "8 is 2 × 4 or 2³. 2⁴ needs one more 2: 16.",
+       "zh": "8 是 2 × 4 或 2³。2⁴ 还要再乘一个 2：16。"
+      },
+      "6": {
+       "en": "6 is 2 + 4. Multiply 2 four times: 16.",
+       "zh": "6 是 2 + 4。2 乘 4 次：16。"
+      }
+     },
+     "qzh": "2⁴ 是多少？",
+     "ozh": {
+      "16": "16",
+      "8": "8",
+      "6": "6"
+     }
+    },
+    {
+     "q": "In 7², which number is the exponent?",
+     "options": [
+      "2",
+      "7",
+      "49"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The small raised number is the exponent: 2.",
+      "zh": "右上角的小数字是指数：2。"
+     },
+     "wrong": {
+      "7": {
+       "en": "7 is the base, the big number.",
+       "zh": "7 是底数，大的数字。"
+      },
+      "49": {
+       "en": "49 is the answer, 7 × 7.",
+       "zh": "49 是答案，7 × 7。"
+      }
+     },
+     "qzh": "在 7² 里，哪个数是指数？",
+     "ozh": {
+      "2": "2",
+      "7": "7",
+      "49": "49"
      }
     }
    ]
@@ -5218,8 +5165,8 @@
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 3 quiz: Science: Earth's Layers (pages 1-2)",
-    "zh": "第 3 单元小测：科学：地球的分层（第 1-2 页）"
+    "en": "Quiz: Science: Rocks and the Rock Cycle (pages 1-2)",
+    "zh": "小测：科学：岩石和岩石循环（第 1-2 页）"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -5230,141 +5177,153 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: Earth's Layers (pages 1-2).",
-    "zh": "我现在能回答关于科学：地球的分层（第 1-2 页）的问题。"
+    "en": "I can now answer questions on Science: Rocks and the Rock Cycle (pages 1-2).",
+    "zh": "我现在能回答关于科学：岩石和岩石循环（第 1-2 页）的问题。"
    },
    "questions": [
     {
-     "q": "Which layer do we live on?",
+     "q": "Melted rock underground is called...",
      "options": [
-      "the crust",
-      "the core"
+      "magma",
+      "lava",
+      "sand"
      ],
      "answer": 0,
      "why": {
-      "en": "We live on the crust, the thin outside layer of rock.",
-      "zh": "我们住在地壳上，它是最外面薄薄的一层岩石。"
+      "en": "Underground it is magma. Above ground it is lava.",
+      "zh": "在地下叫岩浆。在地面上叫熔岩。"
      },
      "wrong": {
-      "the core": {
-       "en": "The core is the centre of Earth, far below us.",
-       "zh": "地核在地球的中心，离我们非常远。"
-      }
-     },
-     "qzh": "我们住在哪一层上？",
-     "ozh": {
-      "the crust": "地壳",
-      "the core": "地核"
-     }
-    },
-    {
-     "q": "The lithosphere is made of...",
-     "options": [
-      "the crust and the uppermost mantle",
-      "the outer core and the inner core"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The lithosphere is the crust plus the uppermost part of the mantle.",
-      "zh": "岩石圈是地壳加上地幔最上面的一部分。"
-     },
-     "wrong": {
-      "the outer core and the inner core": {
-       "en": "The cores are deep in the centre. The lithosphere is the outside shell.",
-       "zh": "地核在很深的中心。岩石圈是最外面的壳。"
-      }
-     },
-     "qzh": "岩石圈由……组成",
-     "ozh": {
-      "the crust and the uppermost mantle": "地壳和地幔最上部",
-      "the outer core and the inner core": "外核和内核"
-     }
-    },
-    {
-     "q": "The tectonic plates are pieces of the...",
-     "options": [
-      "lithosphere",
-      "inner core",
-      "asthenosphere"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The lithosphere is broken into large pieces: these are the tectonic plates.",
-      "zh": "岩石圈裂成很多大块，这些就是构造板块。"
-     },
-     "wrong": {
-      "inner core": {
-       "en": "The inner core is solid metal deep in the centre. It is not broken into plates.",
-       "zh": "内核是地球中心的固态金属，不会分成板块。"
+      "lava": {
+       "en": "Lava is melted rock that has come OUT of a volcano.",
+       "zh": "熔岩是从火山里流出来的熔化岩石。"
       },
-      "asthenosphere": {
-       "en": "The asthenosphere is the soft layer the plates move on. The plates themselves are lithosphere.",
-       "zh": "软流圈是板块下面那层软的。板块本身是岩石圈。"
+      "sand": {
+       "en": "Sand is tiny bits of rock, not melted rock.",
+       "zh": "沙子是岩石的小碎块，不是熔化的岩石。"
       }
      },
-     "qzh": "构造板块是……的碎块",
+     "qzh": "地下熔化的岩石叫……",
      "ozh": {
-      "lithosphere": "岩石圈",
-      "inner core": "内核",
-      "asthenosphere": "软流圈"
+      "magma": "岩浆",
+      "lava": "熔岩",
+      "sand": "沙子"
      }
     },
     {
-     "q": "Which layer is liquid metal?",
+     "q": "Granite and basalt are...",
      "options": [
-      "outer core",
-      "crust",
-      "lithosphere"
+      "igneous rocks",
+      "sedimentary rocks",
+      "fossils"
      ],
      "answer": 0,
      "why": {
-      "en": "The outer core is liquid metal. The inner core is solid metal.",
-      "zh": "外核是液态金属，内核是固态金属。"
+      "en": "Both form from melted rock that cooled.",
+      "zh": "两者都由冷却的熔岩形成。"
      },
      "wrong": {
-      "crust": {
-       "en": "The crust is solid rock that we live on.",
-       "zh": "地壳是我们住的坚硬岩石。"
+      "sedimentary rocks": {
+       "en": "Sedimentary examples are sandstone and limestone.",
+       "zh": "沉积岩的例子是砂岩和石灰岩。"
       },
-      "lithosphere": {
-       "en": "The lithosphere is hard, rigid rock, not liquid.",
-       "zh": "岩石圈是坚硬的岩石，不是液体。"
+      "fossils": {
+       "en": "Fossils are remains of old living things.",
+       "zh": "化石是古代生物的遗迹。"
       }
      },
-     "qzh": "哪一层是液态金属？",
+     "qzh": "花岗岩和玄武岩是……",
      "ozh": {
-      "outer core": "外核",
-      "crust": "地壳",
-      "lithosphere": "岩石圈"
+      "igneous rocks": "火成岩",
+      "sedimentary rocks": "沉积岩",
+      "fossils": "化石"
      }
     },
     {
-     "q": "Which layer is the thick layer of hot rock under the crust?",
+     "q": "What is sediment?",
      "options": [
-      "mantle",
-      "inner core",
-      "ocean"
+      "tiny bits of rock, sand and mud",
+      "melted rock",
+      "a kind of crystal"
      ],
      "answer": 0,
      "why": {
-      "en": "The mantle is the very thick layer of hot rock under the crust.",
-      "zh": "地幔是地壳下面很厚的一层热岩石。"
+      "en": "Sediment is the small bits that wind and water carry and drop.",
+      "zh": "沉积物是风和水带走又放下的小碎块。"
      },
      "wrong": {
-      "inner core": {
-       "en": "The inner core is solid metal at the very centre.",
-       "zh": "内核是最中心的固态金属。"
+      "melted rock": {
+       "en": "Melted rock is magma or lava.",
+       "zh": "熔化的岩石是岩浆或熔岩。"
       },
-      "ocean": {
-       "en": "The ocean is water on top of the crust, not a layer of rock under it.",
-       "zh": "海洋是地壳上面的水，不是下面的岩石层。"
+      "a kind of crystal": {
+       "en": "Crystals form in igneous rock. Sediment is small bits.",
+       "zh": "晶体在火成岩里形成。沉积物是小碎块。"
       }
      },
-     "qzh": "地壳下面那层很厚的热岩石是哪一层？",
+     "qzh": "什么是沉积物？",
      "ozh": {
-      "mantle": "地幔",
-      "inner core": "内核",
-      "ocean": "海洋"
+      "tiny bits of rock, sand and mud": "岩石、沙子和泥的小碎块",
+      "melted rock": "熔化的岩石",
+      "a kind of crystal": "一种晶体"
+     }
+    },
+    {
+     "q": "Where might you find a fossil?",
+     "options": [
+      "in sedimentary rock",
+      "in lava",
+      "in magma"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Animals and plants get buried in layers of sediment, so fossils are in sedimentary rock.",
+      "zh": "动植物被埋在沉积物层里，所以化石在沉积岩里。"
+     },
+     "wrong": {
+      "in lava": {
+       "en": "Lava is far too hot. It would burn any living thing.",
+       "zh": "熔岩太烫了，会烧掉任何生物。"
+      },
+      "in magma": {
+       "en": "Magma is melted rock. Nothing can last in it.",
+       "zh": "岩浆是熔化的岩石，什么都留不下来。"
+      }
+     },
+     "qzh": "你可能在哪里找到化石？",
+     "ozh": {
+      "in sedimentary rock": "在沉积岩里",
+      "in lava": "在熔岩里",
+      "in magma": "在岩浆里"
+     }
+    },
+    {
+     "q": "Granite has big crystals because...",
+     "options": [
+      "it cooled slowly underground",
+      "it cooled fast in the air",
+      "it was pressed in layers"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Slow cooling gives crystals time to grow big.",
+      "zh": "慢慢冷却让晶体有时间长大。"
+     },
+     "wrong": {
+      "it cooled fast in the air": {
+       "en": "Fast cooling makes TINY crystals, like basalt.",
+       "zh": "冷却快形成很小的晶体，比如玄武岩。"
+      },
+      "it was pressed in layers": {
+       "en": "Pressing layers makes sedimentary rock, not crystals.",
+       "zh": "压成层形成沉积岩，不是晶体。"
+      }
+     },
+     "qzh": "花岗岩的晶体大，是因为……",
+     "ozh": {
+      "it cooled slowly underground": "它在地下慢慢冷却",
+      "it cooled fast in the air": "它在空气中很快冷却",
+      "it was pressed in layers": "它被压成层"
      }
     }
    ]
@@ -5374,8 +5333,8 @@
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 4 quiz: Science: Earth's Layers (pages 3-4)",
-    "zh": "第 4 单元小测：科学：地球的分层（第 3-4 页）"
+    "en": "Quiz: Science: Rocks and the Rock Cycle (pages 3-4)",
+    "zh": "小测：科学：岩石和岩石循环（第 3-4 页）"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -5386,141 +5345,153 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: Earth's Layers (pages 3-4).",
-    "zh": "我现在能回答关于科学：地球的分层（第 3-4 页）的问题。"
+    "en": "I can now answer questions on Science: Rocks and the Rock Cycle (pages 3-4).",
+    "zh": "我现在能回答关于科学：岩石和岩石循环（第 3-4 页）的问题。"
    },
    "questions": [
     {
-     "q": "How is the asthenosphere different from the lithosphere?",
+     "q": "\"Metamorphic\" means...",
      "options": [
-      "It is hotter and can bend easily.",
-      "It is colder and harder."
+      "changed",
+      "melted",
+      "layered"
      ],
      "answer": 0,
      "why": {
-      "en": "The asthenosphere is hotter, partly melted, and bends more easily than the lithosphere.",
-      "zh": "软流圈更热、部分熔化，比岩石圈更容易弯曲。"
+      "en": "Metamorphic rock is rock that has been changed.",
+      "zh": "变质岩是被改变过的岩石。"
      },
      "wrong": {
-      "It is colder and harder.": {
-       "en": "That describes the lithosphere better: it is the hard, rigid layer.",
-       "zh": "这更像岩石圈：它才是坚硬的那一层。"
-      }
-     },
-     "qzh": "软流圈和岩石圈有什么不同？",
-     "ozh": {
-      "It is hotter and can bend easily.": "它更热，容易弯曲。",
-      "It is colder and harder.": "它更冷、更硬。"
-     }
-    },
-    {
-     "q": "Which is the innermost (deepest) layer?",
-     "options": [
-      "core",
-      "asthenosphere"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The core is the centre of Earth, so it is the innermost layer.",
-      "zh": "地核在地球中心，所以是最里面的一层。"
-     },
-     "wrong": {
-      "asthenosphere": {
-       "en": "The asthenosphere is near the top of the mantle, not the centre.",
-       "zh": "软流圈靠近地幔上部，不在中心。"
-      }
-     },
-     "qzh": "哪一层在最里面（最深）？",
-     "ozh": {
-      "core": "地核",
-      "asthenosphere": "软流圈"
-     }
-    },
-    {
-     "q": "Which list goes from outermost to innermost?",
-     "options": [
-      "crust, lithosphere, asthenosphere, mantle, core",
-      "core, mantle, asthenosphere, lithosphere, crust",
-      "crust, asthenosphere, lithosphere, core, mantle"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Outermost to innermost: crust, lithosphere, asthenosphere, mantle, core (Cool Lions Always Munch Carrots).",
-      "zh": "从最外到最里：地壳、岩石圈、软流圈、地幔、地核。"
-     },
-     "wrong": {
-      "core, mantle, asthenosphere, lithosphere, crust": {
-       "en": "This is the right order but backwards: it goes from innermost to outermost.",
-       "zh": "顺序对了，但是反了：这是从最里到最外。"
+      "melted": {
+       "en": "Metamorphic rock does NOT melt. It changes without melting.",
+       "zh": "变质岩不会熔化，它不熔化就改变了。"
       },
-      "crust, asthenosphere, lithosphere, core, mantle": {
-       "en": "The lithosphere is above the asthenosphere, and the core is the very centre, so it comes last.",
-       "zh": "岩石圈在软流圈上面；地核在最中心，要排最后。"
+      "layered": {
+       "en": "Layered rock is sedimentary.",
+       "zh": "成层的岩石是沉积岩。"
       }
      },
-     "qzh": "哪一组是从最外到最里？",
+     "qzh": "\"metamorphic\" 的意思是……",
      "ozh": {
-      "crust, lithosphere, asthenosphere, mantle, core": "地壳、岩石圈、软流圈、地幔、地核",
-      "core, mantle, asthenosphere, lithosphere, crust": "地核、地幔、软流圈、岩石圈、地壳",
-      "crust, asthenosphere, lithosphere, core, mantle": "地壳、软流圈、岩石圈、地核、地幔"
+      "changed": "变化的",
+      "melted": "熔化的",
+      "layered": "成层的"
      }
     },
     {
-     "q": "Why can the plates move over the asthenosphere?",
+     "q": "Limestone changes into...",
      "options": [
-      "The asthenosphere is hot and can bend and flow slowly.",
-      "The asthenosphere is made of water.",
-      "The asthenosphere is the hardest layer."
+      "marble",
+      "granite",
+      "sand"
      ],
      "answer": 0,
      "why": {
-      "en": "The asthenosphere is partly melted and bends easily, so the rigid plates on top can move.",
-      "zh": "软流圈部分熔化、容易弯曲，所以上面坚硬的板块能移动。"
+      "en": "Heat and pressure change limestone into marble.",
+      "zh": "高温和压力把石灰岩变成大理石。"
      },
      "wrong": {
-      "The asthenosphere is made of water.": {
-       "en": "It is hot rock that is partly melted, not water.",
-       "zh": "它是部分熔化的热岩石，不是水。"
+      "granite": {
+       "en": "Granite is igneous, from magma.",
+       "zh": "花岗岩是火成岩，来自岩浆。"
       },
-      "The asthenosphere is the hardest layer.": {
-       "en": "It is soft, not hard. The lithosphere is the hard, rigid layer.",
-       "zh": "它是软的，不是硬的。坚硬的是岩石圈。"
+      "sand": {
+       "en": "Weathering can break rock into sand, but heat and pressure make marble.",
+       "zh": "风化能把岩石变成沙子，但高温和压力形成大理石。"
       }
      },
-     "qzh": "为什么板块能在软流圈上移动？",
+     "qzh": "石灰岩会变成……",
      "ozh": {
-      "The asthenosphere is hot and can bend and flow slowly.": "软流圈很热，能弯曲，能慢慢流动。",
-      "The asthenosphere is made of water.": "软流圈是水做的。",
-      "The asthenosphere is the hardest layer.": "软流圈是最硬的一层。"
+      "marble": "大理石",
+      "granite": "花岗岩",
+      "sand": "沙子"
      }
     },
     {
-     "q": "Which word describes the lithosphere?",
+     "q": "What makes metamorphic rock?",
      "options": [
-      "rigid",
-      "partly melted",
-      "liquid"
+      "heat and pressure deep underground",
+      "waves on a beach",
+      "plants growing"
      ],
      "answer": 0,
      "why": {
-      "en": "The lithosphere is rigid: its rocks are strong and do not bend easily.",
-      "zh": "岩石圈是坚硬的：岩石很结实，不容易弯。"
+      "en": "Great heat and squeezing deep underground change rock.",
+      "zh": "地下深处的高温和挤压改变岩石。"
      },
      "wrong": {
-      "partly melted": {
-       "en": "Partly melted describes the asthenosphere below it.",
-       "zh": "部分熔化说的是下面的软流圈。"
+      "waves on a beach": {
+       "en": "Waves break rock into sediment.",
+       "zh": "海浪把岩石变成沉积物。"
       },
-      "liquid": {
-       "en": "The lithosphere is solid rock. The liquid layer is the outer core.",
-       "zh": "岩石圈是固体岩石。液态的是外核。"
+      "plants growing": {
+       "en": "Plant roots can crack rock, but they do not make metamorphic rock.",
+       "zh": "植物的根能让岩石裂开，但不会形成变质岩。"
       }
      },
-     "qzh": "哪个词能描述岩石圈？",
+     "qzh": "什么形成变质岩？",
      "ozh": {
-      "rigid": "坚硬的",
-      "partly melted": "部分熔化的",
-      "liquid": "液态的"
+      "heat and pressure deep underground": "地下深处的高温和压力",
+      "waves on a beach": "海滩上的浪",
+      "plants growing": "植物生长"
+     }
+    },
+    {
+     "q": "Melted rock cools down. It becomes...",
+     "options": [
+      "igneous rock",
+      "metamorphic rock",
+      "sediment"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Cooled magma or lava = igneous rock.",
+      "zh": "冷却的岩浆或熔岩 = 火成岩。"
+     },
+     "wrong": {
+      "metamorphic rock": {
+       "en": "Metamorphic rock is changed by heat and pressure without melting.",
+       "zh": "变质岩是被高温和压力改变的，不熔化。"
+      },
+      "sediment": {
+       "en": "Sediment is small bits from weathering.",
+       "zh": "沉积物是风化产生的小碎块。"
+      }
+     },
+     "qzh": "熔化的岩石冷却后变成……",
+     "ozh": {
+      "igneous rock": "火成岩",
+      "metamorphic rock": "变质岩",
+      "sediment": "沉积物"
+     }
+    },
+    {
+     "q": "Which is TRUE about the rock cycle?",
+     "options": [
+      "It never stops and is very slow",
+      "It happens in one day",
+      "Rocks never change"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Rocks keep changing type, but it takes millions of years.",
+      "zh": "岩石一直在变换类型，但要几百万年。"
+     },
+     "wrong": {
+      "It happens in one day": {
+       "en": "The rock cycle takes millions of years.",
+       "zh": "岩石循环要几百万年。"
+      },
+      "Rocks never change": {
+       "en": "Rocks do change, just very slowly.",
+       "zh": "岩石确实会变，只是很慢。"
+      }
+     },
+     "qzh": "关于岩石循环，哪个是对的？",
+     "ozh": {
+      "It never stops and is very slow": "它从不停止，而且很慢",
+      "It happens in one day": "它一天就完成",
+      "Rocks never change": "岩石从不变化"
      }
     }
    ]
@@ -5530,8 +5501,8 @@
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 5 quiz: English: Prefixes im-, in-, ir-, il-",
-    "zh": "第 5 单元小测：英语：前缀 im-、in-、ir-、il-"
+    "en": "Quiz: English: Words of the Week: -ful and -less",
+    "zh": "小测：英语：本周单词：-ful 和 -less"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -5542,175 +5513,153 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on English: Prefixes im-, in-, ir-, il-.",
-    "zh": "我现在能回答关于英语：前缀 im-、in-、ir-、il-的问题。"
+    "en": "I can now answer questions on English: Words of the Week: -ful and -less.",
+    "zh": "我现在能回答关于英语：本周单词：-ful 和 -less的问题。"
    },
    "questions": [
     {
-     "q": "What does impatient mean?",
+     "q": "help + ful = ?",
      "options": [
-      "not patient",
-      "very patient",
-      "a doctor's patient"
+      "helpful",
+      "helpfull",
+      "helpfel"
      ],
      "answer": 0,
      "why": {
-      "en": "im- means NOT, so impatient = not patient.",
-      "zh": "im- 表示 \"不\"，所以 impatient = 不耐心。"
+      "en": "-ful has one l: helpful.",
+      "zh": "-ful 只有一个 l：helpful。"
      },
      "wrong": {
-      "very patient": {
-       "en": "The prefix im- makes it the OPPOSITE, not more.",
-       "zh": "im- 让意思变成相反，不是 \"更\"。"
+      "helpfull": {
+       "en": "Only one l at the end.",
+       "zh": "结尾只有一个 l。"
       },
-      "a doctor's patient": {
-       "en": "Here patient means calm when waiting, and im- makes it NOT calm.",
-       "zh": "这里 patient 是 \"耐心\"，im- 让它变成 \"不耐心\"。"
+      "helpfel": {
+       "en": "The ending is -ful, not -fel.",
+       "zh": "结尾是 -ful，不是 -fel。"
       }
      },
-     "qzh": "impatient 是什么意思？",
+     "qzh": "help + ful = ?",
      "ozh": {
-      "not patient": "",
-      "very patient": "",
-      "a doctor's patient": ""
+      "helpful": "helpful",
+      "helpfull": "helpfull",
+      "helpfel": "helpfel"
      }
     },
     {
-     "q": "Which is correct for 'not logical'?",
+     "q": "\"Careless\" means...",
      "options": [
-      "illogical",
-      "inlogical",
-      "irlogical",
-      "imlogical"
+      "without care",
+      "full of care",
+      "a lot of cars"
      ],
      "answer": 0,
      "why": {
-      "en": "logical starts with l, so use il-: illogical.",
-      "zh": "logical 以 l 开头，所以用 il-：illogical。"
+      "en": "-less means without.",
+      "zh": "-less 表示没有。"
      },
      "wrong": {
-      "inlogical": {
-       "en": "Before an l, in- changes to il-.",
-       "zh": "在 l 前面，in- 要变成 il-。"
+      "full of care": {
+       "en": "That is careful. -less means without.",
+       "zh": "那是 careful。-less 表示没有。"
       },
-      "irlogical": {
-       "en": "ir- is only for words starting with r.",
-       "zh": "ir- 只用在 r 开头的词前。"
-      },
-      "imlogical": {
-       "en": "im- is for words starting with m or p.",
-       "zh": "im- 用在 m 或 p 开头的词前。"
+      "a lot of cars": {
+       "en": "Care is not car. -less means without.",
+       "zh": "care 不是 car。-less 表示没有。"
       }
      },
-     "qzh": "\"不合逻辑的\" 哪个拼写正确？",
+     "qzh": "\"careless\" 的意思是……",
      "ozh": {
-      "illogical": "",
-      "inlogical": "",
-      "irlogical": "",
-      "imlogical": ""
+      "without care": "不小心",
+      "full of care": "很小心",
+      "a lot of cars": "很多车"
      }
     },
     {
-     "q": "Which spelling is correct?",
+     "q": "A broken umbrella is ___ in the rain.",
      "options": [
-      "irresistible",
-      "iresistible",
-      "irresistable"
+      "useless",
+      "useful",
+      "careful"
      ],
      "answer": 0,
      "why": {
-      "en": "ir + resistible keeps both r's: irresistible.",
-      "zh": "ir + resistible 两个 r 都保留：irresistible。"
+      "en": "A broken umbrella cannot help you, so it is useless (no use).",
+      "zh": "坏伞帮不了你，所以没用（useless）。"
      },
      "wrong": {
-      "iresistible": {
-       "en": "One r is missing. ir- plus resistible gives TWO r's.",
-       "zh": "少了一个 r。ir- 加 resistible 有两个 r。"
+      "useful": {
+       "en": "Useful means it helps. A broken one does not.",
+       "zh": "useful 是有用。坏的伞没用。"
       },
-      "irresistable": {
-       "en": "The ending is -ible, not -able, in this word.",
-       "zh": "这个词的结尾是 -ible，不是 -able。"
+      "careful": {
+       "en": "Careful is about people being safe, not umbrellas.",
+       "zh": "careful 是说人小心，不是说伞。"
       }
      },
-     "qzh": "哪个拼写正确？",
+     "qzh": "A broken umbrella is ___ in the rain.（坏伞在雨里……）",
      "ozh": {
-      "irresistible": "",
-      "iresistible": "",
-      "irresistable": ""
+      "useless": "useless",
+      "useful": "useful",
+      "careful": "careful"
      }
     },
     {
-     "q": "Which word does NOT use in- to mean 'not'?",
+     "q": "What is the opposite of \"hopeful\"?",
      "options": [
-      "individual",
-      "insecure",
-      "inaudible",
-      "ineffective"
+      "hopeless",
+      "hoping",
+      "hopefull"
      ],
      "answer": 0,
      "why": {
-      "en": "individual means one person. Take off in- and 'dividual' is not a real word, so in- is not 'not' here.",
-      "zh": "individual 是 \"个人\"。去掉 in- 后 dividual 不是真实的词，所以这里 in- 不是 \"不\"。"
+      "en": "-ful ↔ -less: hopeful ↔ hopeless.",
+      "zh": "-ful ↔ -less：hopeful ↔ hopeless。"
      },
      "wrong": {
-      "insecure": {
-       "en": "insecure = not secure, so here in- DOES mean not.",
-       "zh": "insecure = 不安全，这里 in- 是 \"不\"。"
+      "hoping": {
+       "en": "Hoping is a verb, not the opposite.",
+       "zh": "hoping 是动词，不是反义词。"
       },
-      "inaudible": {
-       "en": "inaudible = not audible (cannot be heard), so in- means not.",
-       "zh": "inaudible = 听不见，in- 是 \"不\"。"
-      },
-      "ineffective": {
-       "en": "ineffective = not effective, so in- means not.",
-       "zh": "ineffective = 无效，in- 是 \"不\"。"
+      "hopefull": {
+       "en": "That is a misspelling of hopeful, not its opposite.",
+       "zh": "那是 hopeful 的错误拼写，不是反义词。"
       }
      },
-     "qzh": "哪个词里的 in- 不表示 \"不\"？",
+     "qzh": "\"hopeful\" 的反义词是什么？",
      "ozh": {
-      "individual": "",
-      "insecure": "",
-      "inaudible": "",
-      "ineffective": ""
+      "hopeless": "hopeless",
+      "hoping": "hoping",
+      "hopefull": "hopefull"
      }
     },
     {
-     "q": "Not legal: which spelling?",
+     "q": "The brave cat was ___. It was not scared of the big dog.",
      "options": [
-      "illegal",
-      "inlegal",
-      "ilegal",
-      "irlegal"
+      "fearless",
+      "fearful",
+      "helpless"
      ],
      "answer": 0,
      "why": {
-      "en": "legal starts with l, so il- + legal = illegal (two l's).",
-      "zh": "legal 以 l 开头，il- + legal = illegal（两个 l）。"
+      "en": "Not scared = without fear = fearless.",
+      "zh": "不害怕 = 没有恐惧 = fearless。"
      },
      "wrong": {
-      "inlegal": {
-       "en": "in- becomes il- before l.",
-       "zh": "在 l 前 in- 变成 il-。"
+      "fearful": {
+       "en": "Fearful means full of fear, but the cat was not scared.",
+       "zh": "fearful 是充满恐惧，但猫并不害怕。"
       },
-      "ilegal": {
-       "en": "Keep both l's: one from il-, one from legal.",
-       "zh": "两个 l 都要保留。"
-      },
-      "irlegal": {
-       "en": "ir- is only before r.",
-       "zh": "ir- 只在 r 前。"
+      "helpless": {
+       "en": "Helpless means without help. The sentence is about not being scared.",
+       "zh": "helpless 是无助。这句话说的是不害怕。"
       }
      },
-     "qzh": "\"不合法\"：哪个拼写对？",
+     "qzh": "The brave cat was ___. It was not scared of the big dog.",
      "ozh": {
-      "illegal": "",
-      "inlegal": "",
-      "ilegal": "",
-      "irlegal": ""
-     },
-     "example": {
-      "en": "im-, in-, ir-, il- can mean NOT: possible → impossible, legal → illegal, regular → irregular, secure → insecure.",
-      "zh": "im-, in-, ir-, il- 表示\"不\"：impossible, illegal, irregular, insecure。"
+      "fearless": "fearless",
+      "fearful": "fearful",
+      "helpless": "helpless"
      }
     }
    ]
@@ -5720,8 +5669,8 @@
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 6 quiz: English: Context Clues (pages 1-4)",
-    "zh": "第 6 单元小测：英语：上下文线索（第 1-4 页）"
+    "en": "Quiz: English: Reading, Daisy at the Cat Café",
+    "zh": "小测：英语：阅读，Daisy 在猫咪咖啡馆"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -5732,155 +5681,154 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on English: Context Clues (pages 1-4).",
-    "zh": "我现在能回答关于英语：上下文线索（第 1-4 页）的问题。"
+    "en": "I can now answer questions on English: Reading, Daisy at the Cat Café.",
+    "zh": "我现在能回答关于英语：阅读，Daisy 在猫咪咖啡馆的问题。"
    },
    "questions": [
     {
-     "q": "A context clue is...",
+     "q": "What do the girls do first?",
      "options": [
-      "a page at the back of a dictionary",
-      "a hint in the words around a new word"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Context = the words around it. The clue is right there in the sentence.",
-      "zh": "上下文就是词的前后。线索就在句子里。"
-     },
-     "wrong": {
-      "a page at the back of a dictionary": {
-       "en": "That is a glossary or index. A context clue is in the sentence around the word.",
-       "zh": "那是词汇表或索引。上下文线索就在这个词周围的句子里。"
-      }
-     },
-     "qzh": "上下文线索是……",
-     "ozh": {
-      "a page at the back of a dictionary": "字典后面的一页",
-      "a hint in the words around a new word": "新词周围的词语给出的提示"
-     }
-    },
-    {
-     "q": "\"The room was silent. It was so quiet you could hear a pin drop.\" Silent means...",
-     "options": [
-      "very messy",
-      "very quiet"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The next sentence says \"so quiet\": that is the same meaning.",
-      "zh": "下一句说 so quiet（很安静），意思一样。"
-     },
-     "wrong": {
-      "very messy": {
-       "en": "Messy is about being untidy. The clue says \"so quiet\", which is about sound.",
-       "zh": "messy 是乱。线索说 so quiet，是关于声音的。"
-      }
-     },
-     "qzh": "“房间很 silent。安静得连针掉下来都听得到。”silent 的意思是……",
-     "ozh": {
-      "very messy": "很乱",
-      "very quiet": "很安静"
-     }
-    },
-    {
-     "q": "Which clue word tells you an opposite is coming?",
-     "options": [
-      "but",
-      "such as"
+      "wash their hands",
+      "eat cake",
+      "take photos"
      ],
      "answer": 0,
      "why": {
-      "en": "But = opposite. Such as = examples.",
-      "zh": "but = 相反；such as = 举例。"
+      "en": "\"The girls wash their hands first.\"",
+      "zh": "\"The girls wash their hands first.\""
      },
      "wrong": {
-      "such as": {
-       "en": "\"Such as\" gives EXAMPLES, not an opposite.",
-       "zh": "such as 引出例子，不是相反的意思。"
+      "eat cake": {
+       "en": "The story does not say they ate cake. They washed their hands first.",
+       "zh": "故事没说她们吃蛋糕。她们先洗了手。"
+      },
+      "take photos": {
+       "en": "The story does not say that. They washed their hands first.",
+       "zh": "故事没这么说。她们先洗了手。"
       }
      },
-     "qzh": "哪个线索词告诉你后面是相反的意思？",
+     "qzh": "两个女孩先做了什么？",
      "ozh": {
-      "but": "but（但是）",
-      "such as": "such as（比如）"
+      "wash their hands": "洗手",
+      "eat cake": "吃蛋糕",
+      "take photos": "拍照"
+     },
+     "img": "daisy/r14-cafe.svg"
+    },
+    {
+     "q": "What does Daisy order?",
+     "options": [
+      "a mango smoothie",
+      "bubble tea",
+      "a cat toy"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "\"Daisy orders a mango smoothie.\"",
+      "zh": "\"Daisy orders a mango smoothie.\""
+     },
+     "wrong": {
+      "bubble tea": {
+       "en": "She likes bubble tea, but here she orders a mango smoothie.",
+       "zh": "她喜欢珍珠奶茶，但这里她点的是芒果冰沙。"
+      },
+      "a cat toy": {
+       "en": "She orders a drink: a mango smoothie.",
+       "zh": "她点的是饮料：芒果冰沙。"
+      }
+     },
+     "qzh": "Daisy 点了什么？",
+     "ozh": {
+      "a mango smoothie": "一杯芒果冰沙",
+      "bubble tea": "珍珠奶茶",
+      "a cat toy": "一个猫玩具"
      }
     },
     {
-     "q": "After two hours of swimming, Sia was FAMISHED. She ate three bowls of noodles!\nFAMISHED means...",
+     "q": "Why does Mochi purr?",
      "options": [
-      "very tired",
-      "very cold",
-      "very happy",
-      "very hungry"
+      "She is happy",
+      "She is hungry",
+      "She is scared"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
-      "en": "Clue: she ate three bowls of noodles.",
-      "zh": "线索：她吃了三碗面。"
+      "en": "\"She is happy.\" Cats purr when they are happy.",
+      "zh": "\"She is happy.\" 猫开心时会呼噜。"
      },
      "wrong": {
-      "very tired": {
-       "en": "Swimming can make you tired, but the clue is that she ATE three bowls. That shows hunger.",
-       "zh": "游泳会累，但线索是她吃了三碗，说明是饿。"
+      "She is hungry": {
+       "en": "The story says she is happy.",
+       "zh": "故事说她很开心。"
       },
-      "very cold": {
-       "en": "Being cold does not explain eating three bowls of noodles.",
-       "zh": "冷不能解释吃了三碗面。"
-      },
-      "very happy": {
-       "en": "The clue is about food, not about feelings.",
-       "zh": "线索是关于吃的，不是感受。"
+      "She is scared": {
+       "en": "Daisy is gentle and Mochi closes her eyes. She is happy, not scared.",
+       "zh": "Daisy 很温柔，Mochi 闭上了眼睛。她很开心，不是害怕。"
       }
      },
-     "qzh": "游了两个小时泳后，Sia 感到 FAMISHED。她吃了三碗面！\nFAMISHED 的意思是……",
+     "qzh": "Mochi 为什么发出呼噜声？",
      "ozh": {
-      "very tired": "很累",
-      "very cold": "很冷",
-      "very happy": "很开心",
-      "very hungry": "很饿"
-     },
-     "example": {
-      "en": "\"The puppy was tiny, so small it fit in my hand.\" The words after the comma tell you tiny = very small.",
-      "zh": "\"The puppy was tiny, so small it fit in my hand.\" 逗号后的话告诉你 tiny = 很小。"
+      "She is happy": "她很开心",
+      "She is hungry": "她饿了",
+      "She is scared": "她害怕"
      }
     },
     {
-     "q": "Tom is usually TIMID, but on stage he was brave and loud.\nTIMID means...",
+     "q": "\"Please be gentle\" means...",
      "options": [
-      "very loud",
-      "shy and easily scared",
-      "very tall",
-      "angry"
+      "be soft and kind",
+      "be very fast",
+      "be loud"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
-      "en": "Clue word \"but\": timid is the opposite of brave and loud.",
-      "zh": "线索词 but：timid 和 brave、loud 相反。"
+      "en": "Gentle means soft and kind, not rough.",
+      "zh": "gentle 是温柔友善，不粗鲁。"
      },
      "wrong": {
-      "very loud": {
-       "en": "\"But\" shows an OPPOSITE. On stage he was loud, so usually he is the opposite: quiet and shy.",
-       "zh": "but 表示相反。他在台上很大声，所以平时正相反：安静害羞。"
+      "be very fast": {
+       "en": "Gentle is not about speed. It means soft and kind.",
+       "zh": "gentle 和速度无关，是温柔友善。"
       },
-      "very tall": {
-       "en": "Height has nothing to do with being brave or loud.",
-       "zh": "身高跟勇敢或大声无关。"
-      },
+      "be loud": {
+       "en": "Loud noises scare cats. Gentle means soft.",
+       "zh": "大声会吓到猫。gentle 是轻轻的。"
+      }
+     },
+     "qzh": "\"Please be gentle\" 的意思是……",
+     "ozh": {
+      "be soft and kind": "要温柔友善",
+      "be very fast": "要很快",
+      "be loud": "要大声"
+     }
+    },
+    {
+     "q": "How does Daisy feel at the end?",
+     "options": [
+      "hopeful",
+      "angry",
+      "bored"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "She smiles and hopes the answer is yes, so she feels hopeful.",
+      "zh": "她笑了，希望答案是可以，所以她充满希望。"
+     },
+     "wrong": {
       "angry": {
-       "en": "The opposite of brave is scared, not angry.",
-       "zh": "勇敢的反义是害怕，不是生气。"
+       "en": "She smiles, so she is not angry.",
+       "zh": "她笑了，所以不生气。"
+      },
+      "bored": {
+       "en": "She really wants Mochi, so she is not bored.",
+       "zh": "她真的很想要 Mochi，所以不无聊。"
       }
      },
-     "qzh": "Tom 平时很 TIMID，但在台上他又勇敢又大声。\nTIMID 的意思是……",
+     "qzh": "最后 Daisy 感觉怎么样？",
      "ozh": {
-      "very loud": "很大声",
-      "shy and easily scared": "害羞、容易害怕",
-      "very tall": "很高",
-      "angry": "生气"
-     },
-     "example": {
-      "en": "\"The puppy was tiny, so small it fit in my hand.\" The words after the comma tell you tiny = very small.",
-      "zh": "\"The puppy was tiny, so small it fit in my hand.\" 逗号后的话告诉你 tiny = 很小。"
+      "hopeful": "充满希望",
+      "angry": "生气",
+      "bored": "无聊"
      }
     }
    ]
@@ -5896,12 +5844,12 @@
     "zh": "课堂大测：所有单元"
    },
    "subtitle": {
-    "en": "35 questions from today's modules",
-    "zh": "35 道题，来自今天的单元"
+    "en": "30 questions from today's modules",
+    "zh": "30 道题，来自今天的单元"
    },
    "intro": {
-    "en": "All the module questions and a few more important ones. The ones you get wrong come back at the end.",
-    "zh": "所有单元小测的题，再加几道重要的题。做错的题最后会再出现。"
+    "en": "All the questions from today's 6 modules. The ones you get wrong come back at the end.",
+    "zh": "今天 6 个单元的所有题目。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions from all of today's modules.",
@@ -5909,1094 +5857,868 @@
    },
    "questions": [
     {
-     "q": "Amy has 3/4 of a pizza. She eats 1/3 of it. What fraction of the WHOLE pizza does she eat?",
+     "q": "A car goes 8 km in 2 hours. How far in 1 hour?",
      "options": [
-      "1/4",
-      "4/7",
-      "3/7",
-      "1 1/4"
+      "4 km",
+      "16 km",
+      "10 km"
      ],
      "answer": 0,
      "why": {
-      "en": "Of means ×: 3/4 × 1/3 = 3/12 = 1/4.",
-      "zh": "of 就是 ×：3/4 × 1/3 = 3/12 = 1/4。"
+      "en": "8 ÷ 2 = 4 km in 1 hour.",
+      "zh": "8 ÷ 2 = 1 小时 4 千米。"
      },
      "wrong": {
-      "4/7": {
-       "en": "Multiply fractions straight across: top × top, bottom × bottom. Never add them.",
-       "zh": "分数相乘直接横着乘：分子乘分子，分母乘分母。不能相加。"
+      "16 km": {
+       "en": "That is 8 × 2. For 1 hour we divide: 8 ÷ 2 = 4.",
+       "zh": "这是 8 × 2。求 1 小时要除：8 ÷ 2 = 4。"
       },
-      "3/7": {
-       "en": "3/7 adds the bottoms (4 + 3). Bottoms must be multiplied: 12.",
-       "zh": "3/7 是分母相加（4 + 3）。分母要相乘：12。"
-      },
-      "1 1/4": {
-       "en": "1 1/4 is MORE than a whole pizza, but she only had 3/4. She eats part of what she had, so it must be less than 3/4.",
-       "zh": "1 1/4 比一整个披萨还多，但她只有 3/4。她吃的是一部分，一定少于 3/4。"
+      "10 km": {
+       "en": "That is 8 + 2. Divide: 8 ÷ 2 = 4.",
+       "zh": "这是 8 + 2。要除：8 ÷ 2 = 4。"
       }
      },
-     "qzh": "Amy 有 3/4 个披萨，她吃了其中的 1/3。她吃了整个披萨的几分之几？",
-     "example": {
-      "en": "\"of\" means ×. 1/2 of 10 = 1/2 × 10 = 10/2 = 5.",
-      "zh": "\"of\" 表示乘。10 的 1/2 = 1/2 × 10 = 5。"
+     "qzh": "一辆车 2 小时走 8 千米。1 小时走多远？",
+     "ozh": {
+      "4 km": "4 千米",
+      "16 km": "16 千米",
+      "10 km": "10 千米"
      }
     },
     {
-     "q": "Tom has 4 m of ribbon. Each bow needs 1/2 m. How many bows can he make?",
+     "q": "120 baht for 4 pens. How much is 1 pen?",
      "options": [
-      "2",
-      "4 1/2",
+      "30 baht",
+      "480 baht",
+      "116 baht"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "120 ÷ 4 = 30 baht for 1 pen.",
+      "zh": "120 ÷ 4 = 1 支 30 泰铢。"
+     },
+     "wrong": {
+      "480 baht": {
+       "en": "That is 120 × 4. Divide for 1 pen.",
+       "zh": "这是 120 × 4。求 1 支要除。"
+      },
+      "116 baht": {
+       "en": "That is 120 − 4. Divide: 120 ÷ 4 = 30.",
+       "zh": "这是 120 − 4。要除：120 ÷ 4 = 30。"
+      }
+     },
+     "qzh": "4 支笔 120 泰铢。1 支笔多少钱？",
+     "ozh": {
+      "30 baht": "30 泰铢",
+      "480 baht": "480 泰铢",
+      "116 baht": "116 泰铢"
+     }
+    },
+    {
+     "q": "Which is the better buy?",
+     "options": [
+      "5 stickers for 25 baht",
+      "2 stickers for 12 baht"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "25 ÷ 5 = 5 baht each. 12 ÷ 2 = 6 baht each. 5 is less, so 5 for 25 is better.",
+      "zh": "25 ÷ 5 = 每张 5 泰铢。12 ÷ 2 = 每张 6 泰铢。5 更少，所以 5 张 25 更划算。"
+     },
+     "wrong": {
+      "2 stickers for 12 baht": {
+       "en": "12 looks small, but each sticker is 6 baht. The other is 5 baht each.",
+       "zh": "12 看起来小，但每张 6 泰铢。另一个每张 5 泰铢。"
+      }
+     },
+     "qzh": "哪个更划算？",
+     "ozh": {
+      "5 stickers for 25 baht": "5 张贴纸 25 泰铢",
+      "2 stickers for 12 baht": "2 张贴纸 12 泰铢"
+     }
+    },
+    {
+     "q": "Daisy swims 100 m in 2 minutes. How far does she swim in 1 minute?",
+     "options": [
+      "50 m",
+      "200 m",
+      "98 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "100 ÷ 2 = 50 m in 1 minute.",
+      "zh": "100 ÷ 2 = 1 分钟 50 米。"
+     },
+     "wrong": {
+      "200 m": {
+       "en": "That is 100 × 2. For 1 minute we divide.",
+       "zh": "这是 100 × 2。求 1 分钟要除。"
+      },
+      "98 m": {
+       "en": "That is 100 − 2. Divide: 100 ÷ 2 = 50.",
+       "zh": "这是 100 − 2。要除：100 ÷ 2 = 50。"
+      }
+     },
+     "qzh": "Daisy 2 分钟游 100 米。她 1 分钟游多远？",
+     "ozh": {
+      "50 m": "50 米",
+      "200 m": "200 米",
+      "98 m": "98 米"
+     }
+    },
+    {
+     "q": "Daisy swims 50 m per minute. How far in 5 minutes?",
+     "options": [
+      "250 m",
+      "10 m",
+      "55 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "50 m each minute for 5 minutes: 50 × 5 = 250 m.",
+      "zh": "每分钟 50 米，游 5 分钟：50 × 5 = 250 米。"
+     },
+     "wrong": {
+      "10 m": {
+       "en": "That is 50 ÷ 5. She swims MORE in more minutes, so multiply.",
+       "zh": "这是 50 ÷ 5。时间越多游得越多，所以要乘。"
+      },
+      "55 m": {
+       "en": "That is 50 + 5. Multiply: 50 × 5 = 250.",
+       "zh": "这是 50 + 5。要乘：50 × 5 = 250。"
+      }
+     },
+     "qzh": "Daisy 每分钟游 50 米。5 分钟游多远？",
+     "ozh": {
+      "250 m": "250 米",
+      "10 m": "10 米",
+      "55 m": "55 米"
+     }
+    },
+    {
+     "q": "What is 3²?",
+     "options": [
+      "9",
+      "6",
+      "5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3² = 3 × 3 = 9.",
+      "zh": "3² = 3 × 3 = 9。"
+     },
+     "wrong": {
+      "6": {
+       "en": "6 is 3 × 2. Squared means 3 × 3.",
+       "zh": "6 是 3 × 2。平方表示 3 × 3。"
+      },
+      "5": {
+       "en": "5 is 3 + 2. Multiply 3 by itself: 9.",
+       "zh": "5 是 3 + 2。3 乘它自己：9。"
+      }
+     },
+     "qzh": "3² 是多少？",
+     "ozh": {
+      "9": "9",
+      "6": "6",
+      "5": "5"
+     }
+    },
+    {
+     "q": "What is 10³?",
+     "options": [
+      "1000",
+      "30",
+      "100"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "10³ = 10 × 10 × 10 = 1000 (3 zeros).",
+      "zh": "10³ = 10 × 10 × 10 = 1000（3 个零）。"
+     },
+     "wrong": {
+      "30": {
+       "en": "30 is 10 × 3. 10³ means three 10s multiplied.",
+       "zh": "30 是 10 × 3。10³ 表示三个 10 相乘。"
+      },
+      "100": {
+       "en": "100 is 10². 10³ has 3 zeros: 1000.",
+       "zh": "100 是 10²。10³ 有 3 个零：1000。"
+      }
+     },
+     "qzh": "10³ 是多少？",
+     "ozh": {
+      "1000": "1000",
+      "30": "30",
+      "100": "100"
+     }
+    },
+    {
+     "q": "Write 5 × 5 × 5 with an exponent.",
+     "options": [
+      "5³",
+      "3⁵",
+      "15"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Base 5, multiplied 3 times: 5³.",
+      "zh": "底数 5，乘 3 次：5³。"
+     },
+     "wrong": {
+      "3⁵": {
+       "en": "3⁵ means 3 × 3 × 3 × 3 × 3. The base must be 5.",
+       "zh": "3⁵ 表示 3 × 3 × 3 × 3 × 3。底数应该是 5。"
+      },
+      "15": {
+       "en": "15 is 5 + 5 + 5. This is multiplying, and 5 × 5 × 5 = 125.",
+       "zh": "15 是 5 + 5 + 5。这里是相乘，5 × 5 × 5 = 125。"
+      }
+     },
+     "qzh": "用指数写出 5 × 5 × 5。",
+     "ozh": {
+      "5³": "5³",
+      "3⁵": "3⁵",
+      "15": "15"
+     }
+    },
+    {
+     "q": "What is 2⁴?",
+     "options": [
+      "16",
       "8",
       "6"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
-      "en": "How many ... in ... = divide: 4 ÷ 1/2 = 4 × 2 = 8 bows.",
-      "zh": "“……里有几个” = 除法：4 ÷ 1/2 = 4 × 2 = 8 个。"
+      "en": "2 × 2 × 2 × 2 = 4 × 2 × 2 = 8 × 2 = 16.",
+      "zh": "2 × 2 × 2 × 2 = 4 × 2 × 2 = 8 × 2 = 16。"
      },
      "wrong": {
-      "2": {
-       "en": "2 is 4 × 1/2: it multiplied. \"How many halves in 4?\" means divide: 4 ÷ 1/2 = 8.",
-       "zh": "2 是 4 × 1/2，乘了。“4 里有几个一半”是除：4 ÷ 1/2 = 8。"
-      },
-      "4 1/2": {
-       "en": "4 1/2 is 4 + 1/2: adding. Each metre makes 2 bows, so 4 metres make 8.",
-       "zh": "4 1/2 是 4 + 1/2，加了。每米做 2 个蝴蝶结，4 米做 8 个。"
+      "8": {
+       "en": "8 is 2 × 4 or 2³. 2⁴ needs one more 2: 16.",
+       "zh": "8 是 2 × 4 或 2³。2⁴ 还要再乘一个 2：16。"
       },
       "6": {
-       "en": "Check: 6 bows × 1/2 m = 3 m, but he has 4 m. 8 × 1/2 = 4 ✓.",
-       "zh": "检查：6 个 × 1/2 米 = 3 米，但他有 4 米。8 × 1/2 = 4 ✓。"
+       "en": "6 is 2 + 4. Multiply 2 four times: 16.",
+       "zh": "6 是 2 + 4。2 乘 4 次：16。"
       }
      },
-     "qzh": "Tom 有 4 米丝带，每个蝴蝶结要 1/2 米。他能做几个蝴蝶结？",
-     "example": {
-      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
-      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
-     }
-    },
-    {
-     "q": "Emma swims 2/5 km every day. How far does she swim in 5 days?",
-     "options": [
-      "2/25 km",
-      "2 km",
-      "7/5 km",
-      "10 km"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The same amount every day means MULTIPLY: 2/5 × 5 = 10/5 = 2 km.",
-      "zh": "每天一样多就用乘法：2/5 × 5 = 10/5 = 2 公里。"
-     },
-     "wrong": {
-      "2/25 km": {
-       "en": "2/25 multiplies the BOTTOM by 5. 5 = 5/1, so the 5 multiplies the top: 10/5.",
-       "zh": "2/25 是把分母乘了 5。5 = 5/1，所以 5 乘的是分子：10/5。"
-      },
-      "7/5 km": {
-       "en": "7/5 adds 5 to the top (2 + 5). The 5 days MULTIPLY: 2 × 5 = 10.",
-       "zh": "7/5 是分子加了 5（2 + 5）。5 天是乘：2 × 5 = 10。"
-      },
-      "10 km": {
-       "en": "10 is 2 × 5 but forgets the bottom: 10/5 = 2. She swims less than 1 km a day, so 5 days must be less than 5 km.",
-       "zh": "10 是 2 × 5，但忘了分母：10/5 = 2。她每天不到 1 公里，5 天一定不到 5 公里。"
-      }
-     },
-     "qzh": "Emma 每天游 2/5 公里。她 5 天游多远？",
-     "example": {
-      "en": "2/3 × 3/4: top × top = 6, bottom × bottom = 12. 6/12 = 1/2.",
-      "zh": "2/3 × 3/4：分子乘分子 = 6，分母乘分母 = 12，6/12 = 1/2。"
-     }
-    },
-    {
-     "q": "3 friends share 3/4 kg of sweets equally. How much does each get?",
-     "options": [
-      "1/4 kg",
-      "9/4 kg",
-      "1/3 kg",
-      "1 kg"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Shared equally = DIVIDE: 3/4 ÷ 3 = 3/4 × 1/3 = 3/12 = 1/4 kg each.",
-      "zh": "平均分就用除法：3/4 ÷ 3 = 3/4 × 1/3 = 3/12 = 1/4 千克。"
-     },
-     "wrong": {
-      "9/4 kg": {
-       "en": "9/4 is 3/4 × 3: it multiplied. Sharing makes each part SMALLER, so divide.",
-       "zh": "9/4 是 3/4 × 3，乘了。分东西每份会变小，要用除法。"
-      },
-      "1/3 kg": {
-       "en": "1/3 is \"one of three people\", not the amount. Check: 3 × 1/3 = 1 kg, but there is only 3/4 kg.",
-       "zh": "1/3 是“三个人中的一个”，不是数量。检查：3 × 1/3 = 1 千克，但只有 3/4 千克。"
-      },
-      "1 kg": {
-       "en": "1 kg is MORE than all the sweets (3/4 kg). Each share must be smaller than the whole.",
-       "zh": "1 千克比全部糖果（3/4 千克）还多。每份一定比总数小。"
-      }
-     },
-     "qzh": "3 个朋友平分 3/4 千克糖果。每人分到多少？",
-     "example": {
-      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
-      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
-     }
-    },
-    {
-     "q": "Sophie has 200 baht. She spends 3/4 of it on a phone case. How much does she spend?",
-     "options": [
-      "50 baht",
-      "75 baht",
-      "800 baht",
-      "150 baht"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "3/4 of 200: first find 1/4: 200 ÷ 4 = 50. Then 3 quarters: 50 × 3 = 150 baht.",
-      "zh": "200 的 3/4：先算 1/4：200 ÷ 4 = 50，再乘 3：50 × 3 = 150 泰铢。"
-     },
-     "wrong": {
-      "50 baht": {
-       "en": "50 is only 1/4. She spends 3 quarters: 50 × 3.",
-       "zh": "50 只是 1/4。她花了 3 个四分之一：50 × 3。"
-      },
-      "75 baht": {
-       "en": "Check: 75 is only 3/8 of 200. 3/4 of 200 is 150.",
-       "zh": "检查：75 只是 200 的 3/8。200 的 3/4 是 150。"
-      },
-      "800 baht": {
-       "en": "800 is 200 × 4. She cannot spend more than the 200 baht she has.",
-       "zh": "800 是 200 × 4。她不可能花得比她有的 200 泰铢还多。"
-      }
-     },
-     "qzh": "Sophie 有 200 泰铢，她把其中的 3/4 用来买手机壳。她花了多少钱？",
+     "qzh": "2⁴ 是多少？",
      "ozh": {
-      "50 baht": "50 泰铢",
-      "75 baht": "75 泰铢",
-      "800 baht": "800 泰铢",
-      "150 baht": "150 泰铢"
-     },
-     "example": {
-      "en": "\"of\" means ×. 1/2 of 10 = 1/2 × 10 = 10/2 = 5.",
-      "zh": "\"of\" 表示乘。10 的 1/2 = 1/2 × 10 = 5。"
+      "16": "16",
+      "8": "8",
+      "6": "6"
      }
     },
     {
-     "q": "2 1/2 yd = ? ft",
+     "q": "In 7², which number is the exponent?",
      "options": [
-      "5 1/2 ft",
-      "7 1/2 ft",
-      "6 ft",
-      "30 ft"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "1 yd = 3 ft. Big to small: multiply. 2 1/2 × 3 = 5/2 × 3/1 = 15/2 = 7 1/2 ft.",
-      "zh": "1 码 = 3 英尺。大换小：乘。2 1/2 × 3 = 5/2 × 3/1 = 15/2 = 7 1/2 英尺。"
-     },
-     "wrong": {
-      "5 1/2 ft": {
-       "en": "5 1/2 is 2 1/2 + 3: it adds. Multiply by 3.",
-       "zh": "5 1/2 是 2 1/2 + 3，加了。要乘 3。"
-      },
-      "6 ft": {
-       "en": "6 is only 2 × 3. The 1/2 yard is 1 1/2 ft more.",
-       "zh": "6 只是 2 × 3。那 1/2 码还有 1 1/2 英尺。"
-      },
-      "30 ft": {
-       "en": "30 uses 12 (inches in a foot). A yard is 3 FEET.",
-       "zh": "30 是用 12 算的（英寸）。1 码是 3 英尺。"
-      }
-     },
-     "qzh": "2 1/2 码 = ? 英尺",
-     "example": {
-      "en": "Big unit → small unit: multiply. 2 m = 2 × 100 = 200 cm. Small unit → big unit: divide. 3000 g = 3000 ÷ 1000 = 3 kg.",
-      "zh": "大单位变小单位：乘。2 m = 200 cm。小单位变大单位：除。3000 g = 3 kg。"
-     }
-    },
-    {
-     "q": "1 1/2 c = ? fl oz",
-     "options": [
-      "9 fl oz",
-      "10 fl oz",
-      "16 fl oz",
-      "12 fl oz"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "1 c = 8 fl oz. Big to small: multiply. 1 1/2 × 8 = 3/2 × 8/1 = 24/2 = 12 fl oz.",
-      "zh": "1 杯 = 8 液量盎司。大换小：乘。1 1/2 × 8 = 3/2 × 8/1 = 24/2 = 12 液量盎司。"
-     },
-     "wrong": {
-      "9 fl oz": {
-       "en": "9 multiplies only the 1 and adds the 1/2 on. 1/2 cup is 4 fl oz: 8 + 4 = 12.",
-       "zh": "9 只乘了 1 再加上 1/2。半杯是 4 液量盎司：8 + 4 = 12。"
-      },
-      "10 fl oz": {
-       "en": "Check: 1 cup = 8, half a cup = 4, so 8 + 4 = 12, not 10.",
-       "zh": "检查：1 杯 = 8，半杯 = 4，8 + 4 = 12，不是 10。"
-      },
-      "16 fl oz": {
-       "en": "16 fl oz is 2 cups. 1 1/2 cups is less.",
-       "zh": "16 液量盎司是 2 杯。1 1/2 杯更少。"
-      }
-     },
-     "qzh": "1 1/2 杯 = ? 液量盎司",
-     "example": {
-      "en": "Big unit → small unit: multiply. 2 m = 2 × 100 = 200 cm. Small unit → big unit: divide. 3000 g = 3000 ÷ 1000 = 3 kg.",
-      "zh": "大单位变小单位：乘。2 m = 200 cm。小单位变大单位：除。3000 g = 3 kg。"
-     }
-    },
-    {
-     "q": "To change pounds to ounces you...",
-     "options": [
-      "multiply by 16",
-      "divide by 16",
-      "multiply by 12",
-      "divide by 12"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A pound is BIGGER than an ounce (1 lb = 16 oz), so changing pounds to ounces gives more: multiply by 16.",
-      "zh": "磅比盎司大（1 磅 = 16 盎司），磅换成盎司数会变多：乘以 16。"
-     },
-     "wrong": {
-      "divide by 16": {
-       "en": "Dividing makes the number smaller. That is for ounces → pounds.",
-       "zh": "除会让数变小，那是盎司换磅用的。"
-      },
-      "multiply by 12": {
-       "en": "12 is for feet → inches. Pounds use 16.",
-       "zh": "12 是英尺换英寸。磅用 16。"
-      },
-      "divide by 12": {
-       "en": "12 is for length, and dividing is the wrong direction.",
-       "zh": "12 是长度用的，而且除方向也错了。"
-      }
-     },
-     "qzh": "把磅换成盎司，你要……",
-     "ozh": {
-      "multiply by 16": "乘以 16",
-      "divide by 16": "除以 16",
-      "multiply by 12": "乘以 12",
-      "divide by 12": "除以 12"
-     },
-     "example": {
-      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
-      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
-     }
-    },
-    {
-     "q": "A baby elephant weighs 1/4 T. How many pounds is that?",
-     "options": [
-      "8,000 lb",
-      "250 lb",
-      "500 lb",
-      "400 lb"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "1 ton = 2,000 lb. \"1/4 of\" means multiply: 1/4 × 2,000 = 2,000 ÷ 4 = 500 lb.",
-      "zh": "1 吨 = 2,000 磅。“1/4 吨”就是乘：1/4 × 2,000 = 2,000 ÷ 4 = 500 磅。"
-     },
-     "wrong": {
-      "8,000 lb": {
-       "en": "8,000 is 2,000 × 4: it multiplied by 4. A quarter means divide by 4.",
-       "zh": "8,000 是 2,000 × 4，乘了 4。四分之一要除以 4。"
-      },
-      "250 lb": {
-       "en": "250 is 2,000 ÷ 8 (an eighth), not a quarter.",
-       "zh": "250 是 2,000 ÷ 8（八分之一），不是四分之一。"
-      },
-      "400 lb": {
-       "en": "400 is 2,000 ÷ 5. A quarter is ÷ 4: 500.",
-       "zh": "400 是 2,000 ÷ 5。四分之一是 ÷ 4：500。"
-      }
-     },
-     "qzh": "一头小象重 1/4 吨。那是多少磅？"
-    },
-    {
-     "q": "5 ft = ? in",
-     "options": [
-      "17 in",
-      "60 in",
-      "50 in",
-      "5/12 in"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "1 ft = 12 in. Big to small: multiply. 5 × 12 = 60 in.",
-      "zh": "1 英尺 = 12 英寸。大换小：乘。5 × 12 = 60 英寸。"
-     },
-     "wrong": {
-      "17 in": {
-       "en": "17 is 5 + 12: it adds. Multiply.",
-       "zh": "17 是 5 + 12，加了。要乘。"
-      },
-      "50 in": {
-       "en": "50 uses 10 inches in a foot. There are 12.",
-       "zh": "50 是用 1 英尺 = 10 英寸算的。其实是 12。"
-      },
-      "5/12 in": {
-       "en": "5/12 is 5 ÷ 12: it divides. Feet → inches gives MORE, so multiply.",
-       "zh": "5/12 是 5 ÷ 12，除了。英尺换英寸会变多，要乘。"
-      }
-     },
-     "qzh": "5 英尺 = ? 英寸",
-     "example": {
-      "en": "Big unit → small unit: multiply. 2 m = 2 × 100 = 200 cm. Small unit → big unit: divide. 3000 g = 3000 ÷ 1000 = 3 kg.",
-      "zh": "大单位变小单位：乘。2 m = 200 cm。小单位变大单位：除。3000 g = 3 kg。"
-     }
-    },
-    {
-     "q": "Which layer do we live on?",
-     "options": [
-      "the crust",
-      "the core"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "We live on the crust, the thin outside layer of rock.",
-      "zh": "我们住在地壳上，它是最外面薄薄的一层岩石。"
-     },
-     "wrong": {
-      "the core": {
-       "en": "The core is the centre of Earth, far below us.",
-       "zh": "地核在地球的中心，离我们非常远。"
-      }
-     },
-     "qzh": "我们住在哪一层上？",
-     "ozh": {
-      "the crust": "地壳",
-      "the core": "地核"
-     }
-    },
-    {
-     "q": "The lithosphere is made of...",
-     "options": [
-      "the crust and the uppermost mantle",
-      "the outer core and the inner core"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The lithosphere is the crust plus the uppermost part of the mantle.",
-      "zh": "岩石圈是地壳加上地幔最上面的一部分。"
-     },
-     "wrong": {
-      "the outer core and the inner core": {
-       "en": "The cores are deep in the centre. The lithosphere is the outside shell.",
-       "zh": "地核在很深的中心。岩石圈是最外面的壳。"
-      }
-     },
-     "qzh": "岩石圈由……组成",
-     "ozh": {
-      "the crust and the uppermost mantle": "地壳和地幔最上部",
-      "the outer core and the inner core": "外核和内核"
-     }
-    },
-    {
-     "q": "The tectonic plates are pieces of the...",
-     "options": [
-      "lithosphere",
-      "inner core",
-      "asthenosphere"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The lithosphere is broken into large pieces: these are the tectonic plates.",
-      "zh": "岩石圈裂成很多大块，这些就是构造板块。"
-     },
-     "wrong": {
-      "inner core": {
-       "en": "The inner core is solid metal deep in the centre. It is not broken into plates.",
-       "zh": "内核是地球中心的固态金属，不会分成板块。"
-      },
-      "asthenosphere": {
-       "en": "The asthenosphere is the soft layer the plates move on. The plates themselves are lithosphere.",
-       "zh": "软流圈是板块下面那层软的。板块本身是岩石圈。"
-      }
-     },
-     "qzh": "构造板块是……的碎块",
-     "ozh": {
-      "lithosphere": "岩石圈",
-      "inner core": "内核",
-      "asthenosphere": "软流圈"
-     }
-    },
-    {
-     "q": "Which layer is liquid metal?",
-     "options": [
-      "outer core",
-      "crust",
-      "lithosphere"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The outer core is liquid metal. The inner core is solid metal.",
-      "zh": "外核是液态金属，内核是固态金属。"
-     },
-     "wrong": {
-      "crust": {
-       "en": "The crust is solid rock that we live on.",
-       "zh": "地壳是我们住的坚硬岩石。"
-      },
-      "lithosphere": {
-       "en": "The lithosphere is hard, rigid rock, not liquid.",
-       "zh": "岩石圈是坚硬的岩石，不是液体。"
-      }
-     },
-     "qzh": "哪一层是液态金属？",
-     "ozh": {
-      "outer core": "外核",
-      "crust": "地壳",
-      "lithosphere": "岩石圈"
-     }
-    },
-    {
-     "q": "Which layer is the thick layer of hot rock under the crust?",
-     "options": [
-      "mantle",
-      "inner core",
-      "ocean"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The mantle is the very thick layer of hot rock under the crust.",
-      "zh": "地幔是地壳下面很厚的一层热岩石。"
-     },
-     "wrong": {
-      "inner core": {
-       "en": "The inner core is solid metal at the very centre.",
-       "zh": "内核是最中心的固态金属。"
-      },
-      "ocean": {
-       "en": "The ocean is water on top of the crust, not a layer of rock under it.",
-       "zh": "海洋是地壳上面的水，不是下面的岩石层。"
-      }
-     },
-     "qzh": "地壳下面那层很厚的热岩石是哪一层？",
-     "ozh": {
-      "mantle": "地幔",
-      "inner core": "内核",
-      "ocean": "海洋"
-     }
-    },
-    {
-     "q": "How is the asthenosphere different from the lithosphere?",
-     "options": [
-      "It is hotter and can bend easily.",
-      "It is colder and harder."
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The asthenosphere is hotter, partly melted, and bends more easily than the lithosphere.",
-      "zh": "软流圈更热、部分熔化，比岩石圈更容易弯曲。"
-     },
-     "wrong": {
-      "It is colder and harder.": {
-       "en": "That describes the lithosphere better: it is the hard, rigid layer.",
-       "zh": "这更像岩石圈：它才是坚硬的那一层。"
-      }
-     },
-     "qzh": "软流圈和岩石圈有什么不同？",
-     "ozh": {
-      "It is hotter and can bend easily.": "它更热，容易弯曲。",
-      "It is colder and harder.": "它更冷、更硬。"
-     }
-    },
-    {
-     "q": "Which is the innermost (deepest) layer?",
-     "options": [
-      "core",
-      "asthenosphere"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The core is the centre of Earth, so it is the innermost layer.",
-      "zh": "地核在地球中心，所以是最里面的一层。"
-     },
-     "wrong": {
-      "asthenosphere": {
-       "en": "The asthenosphere is near the top of the mantle, not the centre.",
-       "zh": "软流圈靠近地幔上部，不在中心。"
-      }
-     },
-     "qzh": "哪一层在最里面（最深）？",
-     "ozh": {
-      "core": "地核",
-      "asthenosphere": "软流圈"
-     }
-    },
-    {
-     "q": "Which list goes from outermost to innermost?",
-     "options": [
-      "crust, lithosphere, asthenosphere, mantle, core",
-      "core, mantle, asthenosphere, lithosphere, crust",
-      "crust, asthenosphere, lithosphere, core, mantle"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Outermost to innermost: crust, lithosphere, asthenosphere, mantle, core (Cool Lions Always Munch Carrots).",
-      "zh": "从最外到最里：地壳、岩石圈、软流圈、地幔、地核。"
-     },
-     "wrong": {
-      "core, mantle, asthenosphere, lithosphere, crust": {
-       "en": "This is the right order but backwards: it goes from innermost to outermost.",
-       "zh": "顺序对了，但是反了：这是从最里到最外。"
-      },
-      "crust, asthenosphere, lithosphere, core, mantle": {
-       "en": "The lithosphere is above the asthenosphere, and the core is the very centre, so it comes last.",
-       "zh": "岩石圈在软流圈上面；地核在最中心，要排最后。"
-      }
-     },
-     "qzh": "哪一组是从最外到最里？",
-     "ozh": {
-      "crust, lithosphere, asthenosphere, mantle, core": "地壳、岩石圈、软流圈、地幔、地核",
-      "core, mantle, asthenosphere, lithosphere, crust": "地核、地幔、软流圈、岩石圈、地壳",
-      "crust, asthenosphere, lithosphere, core, mantle": "地壳、软流圈、岩石圈、地核、地幔"
-     }
-    },
-    {
-     "q": "Why can the plates move over the asthenosphere?",
-     "options": [
-      "The asthenosphere is hot and can bend and flow slowly.",
-      "The asthenosphere is made of water.",
-      "The asthenosphere is the hardest layer."
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The asthenosphere is partly melted and bends easily, so the rigid plates on top can move.",
-      "zh": "软流圈部分熔化、容易弯曲，所以上面坚硬的板块能移动。"
-     },
-     "wrong": {
-      "The asthenosphere is made of water.": {
-       "en": "It is hot rock that is partly melted, not water.",
-       "zh": "它是部分熔化的热岩石，不是水。"
-      },
-      "The asthenosphere is the hardest layer.": {
-       "en": "It is soft, not hard. The lithosphere is the hard, rigid layer.",
-       "zh": "它是软的，不是硬的。坚硬的是岩石圈。"
-      }
-     },
-     "qzh": "为什么板块能在软流圈上移动？",
-     "ozh": {
-      "The asthenosphere is hot and can bend and flow slowly.": "软流圈很热，能弯曲，能慢慢流动。",
-      "The asthenosphere is made of water.": "软流圈是水做的。",
-      "The asthenosphere is the hardest layer.": "软流圈是最硬的一层。"
-     }
-    },
-    {
-     "q": "Which word describes the lithosphere?",
-     "options": [
-      "rigid",
-      "partly melted",
-      "liquid"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The lithosphere is rigid: its rocks are strong and do not bend easily.",
-      "zh": "岩石圈是坚硬的：岩石很结实，不容易弯。"
-     },
-     "wrong": {
-      "partly melted": {
-       "en": "Partly melted describes the asthenosphere below it.",
-       "zh": "部分熔化说的是下面的软流圈。"
-      },
-      "liquid": {
-       "en": "The lithosphere is solid rock. The liquid layer is the outer core.",
-       "zh": "岩石圈是固体岩石。液态的是外核。"
-      }
-     },
-     "qzh": "哪个词能描述岩石圈？",
-     "ozh": {
-      "rigid": "坚硬的",
-      "partly melted": "部分熔化的",
-      "liquid": "液态的"
-     }
-    },
-    {
-     "q": "What does impatient mean?",
-     "options": [
-      "not patient",
-      "very patient",
-      "a doctor's patient"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "im- means NOT, so impatient = not patient.",
-      "zh": "im- 表示 \"不\"，所以 impatient = 不耐心。"
-     },
-     "wrong": {
-      "very patient": {
-       "en": "The prefix im- makes it the OPPOSITE, not more.",
-       "zh": "im- 让意思变成相反，不是 \"更\"。"
-      },
-      "a doctor's patient": {
-       "en": "Here patient means calm when waiting, and im- makes it NOT calm.",
-       "zh": "这里 patient 是 \"耐心\"，im- 让它变成 \"不耐心\"。"
-      }
-     },
-     "qzh": "impatient 是什么意思？",
-     "ozh": {
-      "not patient": "",
-      "very patient": "",
-      "a doctor's patient": ""
-     }
-    },
-    {
-     "q": "Which is correct for 'not logical'?",
-     "options": [
-      "illogical",
-      "inlogical",
-      "irlogical",
-      "imlogical"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "logical starts with l, so use il-: illogical.",
-      "zh": "logical 以 l 开头，所以用 il-：illogical。"
-     },
-     "wrong": {
-      "inlogical": {
-       "en": "Before an l, in- changes to il-.",
-       "zh": "在 l 前面，in- 要变成 il-。"
-      },
-      "irlogical": {
-       "en": "ir- is only for words starting with r.",
-       "zh": "ir- 只用在 r 开头的词前。"
-      },
-      "imlogical": {
-       "en": "im- is for words starting with m or p.",
-       "zh": "im- 用在 m 或 p 开头的词前。"
-      }
-     },
-     "qzh": "\"不合逻辑的\" 哪个拼写正确？",
-     "ozh": {
-      "illogical": "",
-      "inlogical": "",
-      "irlogical": "",
-      "imlogical": ""
-     }
-    },
-    {
-     "q": "Which spelling is correct?",
-     "options": [
-      "irresistible",
-      "iresistible",
-      "irresistable"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "ir + resistible keeps both r's: irresistible.",
-      "zh": "ir + resistible 两个 r 都保留：irresistible。"
-     },
-     "wrong": {
-      "iresistible": {
-       "en": "One r is missing. ir- plus resistible gives TWO r's.",
-       "zh": "少了一个 r。ir- 加 resistible 有两个 r。"
-      },
-      "irresistable": {
-       "en": "The ending is -ible, not -able, in this word.",
-       "zh": "这个词的结尾是 -ible，不是 -able。"
-      }
-     },
-     "qzh": "哪个拼写正确？",
-     "ozh": {
-      "irresistible": "",
-      "iresistible": "",
-      "irresistable": ""
-     }
-    },
-    {
-     "q": "Which word does NOT use in- to mean 'not'?",
-     "options": [
-      "individual",
-      "insecure",
-      "inaudible",
-      "ineffective"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "individual means one person. Take off in- and 'dividual' is not a real word, so in- is not 'not' here.",
-      "zh": "individual 是 \"个人\"。去掉 in- 后 dividual 不是真实的词，所以这里 in- 不是 \"不\"。"
-     },
-     "wrong": {
-      "insecure": {
-       "en": "insecure = not secure, so here in- DOES mean not.",
-       "zh": "insecure = 不安全，这里 in- 是 \"不\"。"
-      },
-      "inaudible": {
-       "en": "inaudible = not audible (cannot be heard), so in- means not.",
-       "zh": "inaudible = 听不见，in- 是 \"不\"。"
-      },
-      "ineffective": {
-       "en": "ineffective = not effective, so in- means not.",
-       "zh": "ineffective = 无效，in- 是 \"不\"。"
-      }
-     },
-     "qzh": "哪个词里的 in- 不表示 \"不\"？",
-     "ozh": {
-      "individual": "",
-      "insecure": "",
-      "inaudible": "",
-      "ineffective": ""
-     }
-    },
-    {
-     "q": "Not legal: which spelling?",
-     "options": [
-      "illegal",
-      "inlegal",
-      "ilegal",
-      "irlegal"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "legal starts with l, so il- + legal = illegal (two l's).",
-      "zh": "legal 以 l 开头，il- + legal = illegal（两个 l）。"
-     },
-     "wrong": {
-      "inlegal": {
-       "en": "in- becomes il- before l.",
-       "zh": "在 l 前 in- 变成 il-。"
-      },
-      "ilegal": {
-       "en": "Keep both l's: one from il-, one from legal.",
-       "zh": "两个 l 都要保留。"
-      },
-      "irlegal": {
-       "en": "ir- is only before r.",
-       "zh": "ir- 只在 r 前。"
-      }
-     },
-     "qzh": "\"不合法\"：哪个拼写对？",
-     "ozh": {
-      "illegal": "",
-      "inlegal": "",
-      "ilegal": "",
-      "irlegal": ""
-     },
-     "example": {
-      "en": "im-, in-, ir-, il- can mean NOT: possible → impossible, legal → illegal, regular → irregular, secure → insecure.",
-      "zh": "im-, in-, ir-, il- 表示\"不\"：impossible, illegal, irregular, insecure。"
-     }
-    },
-    {
-     "q": "A context clue is...",
-     "options": [
-      "a page at the back of a dictionary",
-      "a hint in the words around a new word"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Context = the words around it. The clue is right there in the sentence.",
-      "zh": "上下文就是词的前后。线索就在句子里。"
-     },
-     "wrong": {
-      "a page at the back of a dictionary": {
-       "en": "That is a glossary or index. A context clue is in the sentence around the word.",
-       "zh": "那是词汇表或索引。上下文线索就在这个词周围的句子里。"
-      }
-     },
-     "qzh": "上下文线索是……",
-     "ozh": {
-      "a page at the back of a dictionary": "字典后面的一页",
-      "a hint in the words around a new word": "新词周围的词语给出的提示"
-     }
-    },
-    {
-     "q": "\"The room was silent. It was so quiet you could hear a pin drop.\" Silent means...",
-     "options": [
-      "very messy",
-      "very quiet"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The next sentence says \"so quiet\": that is the same meaning.",
-      "zh": "下一句说 so quiet（很安静），意思一样。"
-     },
-     "wrong": {
-      "very messy": {
-       "en": "Messy is about being untidy. The clue says \"so quiet\", which is about sound.",
-       "zh": "messy 是乱。线索说 so quiet，是关于声音的。"
-      }
-     },
-     "qzh": "“房间很 silent。安静得连针掉下来都听得到。”silent 的意思是……",
-     "ozh": {
-      "very messy": "很乱",
-      "very quiet": "很安静"
-     }
-    },
-    {
-     "q": "Which clue word tells you an opposite is coming?",
-     "options": [
-      "but",
-      "such as"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "But = opposite. Such as = examples.",
-      "zh": "but = 相反；such as = 举例。"
-     },
-     "wrong": {
-      "such as": {
-       "en": "\"Such as\" gives EXAMPLES, not an opposite.",
-       "zh": "such as 引出例子，不是相反的意思。"
-      }
-     },
-     "qzh": "哪个线索词告诉你后面是相反的意思？",
-     "ozh": {
-      "but": "but（但是）",
-      "such as": "such as（比如）"
-     }
-    },
-    {
-     "q": "After two hours of swimming, Sia was FAMISHED. She ate three bowls of noodles!\nFAMISHED means...",
-     "options": [
-      "very tired",
-      "very cold",
-      "very happy",
-      "very hungry"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Clue: she ate three bowls of noodles.",
-      "zh": "线索：她吃了三碗面。"
-     },
-     "wrong": {
-      "very tired": {
-       "en": "Swimming can make you tired, but the clue is that she ATE three bowls. That shows hunger.",
-       "zh": "游泳会累，但线索是她吃了三碗，说明是饿。"
-      },
-      "very cold": {
-       "en": "Being cold does not explain eating three bowls of noodles.",
-       "zh": "冷不能解释吃了三碗面。"
-      },
-      "very happy": {
-       "en": "The clue is about food, not about feelings.",
-       "zh": "线索是关于吃的，不是感受。"
-      }
-     },
-     "qzh": "游了两个小时泳后，Sia 感到 FAMISHED。她吃了三碗面！\nFAMISHED 的意思是……",
-     "ozh": {
-      "very tired": "很累",
-      "very cold": "很冷",
-      "very happy": "很开心",
-      "very hungry": "很饿"
-     },
-     "example": {
-      "en": "\"The puppy was tiny, so small it fit in my hand.\" The words after the comma tell you tiny = very small.",
-      "zh": "\"The puppy was tiny, so small it fit in my hand.\" 逗号后的话告诉你 tiny = 很小。"
-     }
-    },
-    {
-     "q": "Tom is usually TIMID, but on stage he was brave and loud.\nTIMID means...",
-     "options": [
-      "very loud",
-      "shy and easily scared",
-      "very tall",
-      "angry"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Clue word \"but\": timid is the opposite of brave and loud.",
-      "zh": "线索词 but：timid 和 brave、loud 相反。"
-     },
-     "wrong": {
-      "very loud": {
-       "en": "\"But\" shows an OPPOSITE. On stage he was loud, so usually he is the opposite: quiet and shy.",
-       "zh": "but 表示相反。他在台上很大声，所以平时正相反：安静害羞。"
-      },
-      "very tall": {
-       "en": "Height has nothing to do with being brave or loud.",
-       "zh": "身高跟勇敢或大声无关。"
-      },
-      "angry": {
-       "en": "The opposite of brave is scared, not angry.",
-       "zh": "勇敢的反义是害怕，不是生气。"
-      }
-     },
-     "qzh": "Tom 平时很 TIMID，但在台上他又勇敢又大声。\nTIMID 的意思是……",
-     "ozh": {
-      "very loud": "很大声",
-      "shy and easily scared": "害羞、容易害怕",
-      "very tall": "很高",
-      "angry": "生气"
-     },
-     "example": {
-      "en": "\"The puppy was tiny, so small it fit in my hand.\" The words after the comma tell you tiny = very small.",
-      "zh": "\"The puppy was tiny, so small it fit in my hand.\" 逗号后的话告诉你 tiny = 很小。"
-     }
-    },
-    {
-     "q": "A bottle holds 2 litres. Each glass holds 1/4 litre. How many glasses can you fill?",
-     "options": [
-      "1/2",
-      "6",
-      "8",
-      "4"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "\"How many 1/4 in 2?\" = divide: 2 ÷ 1/4 = 2 × 4 = 8 glasses. (Each litre fills 4 glasses.)",
-      "zh": "“2 里面有几个 1/4”就是除：2 ÷ 1/4 = 2 × 4 = 8 杯。（每升装 4 杯。）"
-     },
-     "wrong": {
-      "1/2": {
-       "en": "1/2 is 2 × 1/4: it multiplied. You cannot fill half a glass as the answer to \"how many glasses\".",
-       "zh": "1/2 是 2 × 1/4，乘了。“能装几杯”不会是半杯。"
-      },
-      "6": {
-       "en": "Check: 6 × 1/4 = 1 1/2 litres, but the bottle has 2 litres.",
-       "zh": "检查：6 × 1/4 = 1 1/2 升，但瓶子有 2 升。"
-      },
-      "4": {
-       "en": "4 glasses is only 1 litre (4 × 1/4). There are 2 litres.",
-       "zh": "4 杯只有 1 升（4 × 1/4）。这里有 2 升。"
-      }
-     },
-     "qzh": "一个瓶子装 2 升，每个杯子装 1/4 升。能装满几杯？"
-    },
-    {
-     "q": "Which word problem needs DIVIDING?",
-     "options": [
-      "How many 1/3 cups are in 2 cups?",
-      "What is 1/2 of 6?",
-      "She runs 1/4 km each day for 3 days.",
-      "What is 2/3 of 9?"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "\"How many ... in ...\" = divide. \"Of\" and \"each day for\" = multiply.",
-      "zh": "“……里有几个” = 除法；of 和“每天……共几天” = 乘法。"
-     },
-     "wrong": {
-      "What is 1/2 of 6?": {
-       "en": "\"Of\" means MULTIPLY: 1/2 × 6.",
-       "zh": "of 表示乘：1/2 × 6。"
-      },
-      "She runs 1/4 km each day for 3 days.": {
-       "en": "The same amount each day for 3 days means MULTIPLY: 1/4 × 3.",
-       "zh": "3 天每天一样多就用乘：1/4 × 3。"
-      },
-      "What is 2/3 of 9?": {
-       "en": "\"Of\" means MULTIPLY: 2/3 × 9.",
-       "zh": "of 表示乘：2/3 × 9。"
-      }
-     },
-     "qzh": "哪一道应用题要用除法？",
-     "ozh": {
-      "How many 1/3 cups are in 2 cups?": "2 杯里有几个 1/3 杯？",
-      "What is 1/2 of 6?": "6 的 1/2 是多少？",
-      "She runs 1/4 km each day for 3 days.": "她每天跑 1/4 公里，跑了 3 天。",
-      "What is 2/3 of 9?": "9 的 2/3 是多少？"
-     },
-     "example": {
-      "en": "3 ÷ 1/4 means: how many quarters fit in 3? Keep, change, flip: 3/1 × 4/1 = 12.",
-      "zh": "3 ÷ 1/4：3 里有几个 1/4？不变、变号、颠倒：3/1 × 4/1 = 12。"
-     }
-    },
-    {
-     "q": "A cat eats 1 1/3 cans of food a day. How many cans in 6 days?",
-     "options": [
-      "6 1/3",
+      "2",
       "7",
-      "6 1/18",
-      "8"
+      "49"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
-      "en": "Same amount each day = multiply: 1 1/3 × 6 = 4/3 × 6/1 = 24/3 = 8 cans.",
-      "zh": "每天一样多就用乘：1 1/3 × 6 = 4/3 × 6/1 = 24/3 = 8 罐。"
+      "en": "The small raised number is the exponent: 2.",
+      "zh": "右上角的小数字是指数：2。"
      },
      "wrong": {
-      "6 1/3": {
-       "en": "6 1/3 multiplies only the 1 by 6 and forgets the 1/3: 1/3 × 6 = 2 more.",
-       "zh": "6 1/3 只把 1 乘了 6，忘了 1/3 也要乘：1/3 × 6 = 2。"
-      },
       "7": {
-       "en": "Check: 4/3 × 6 = 24/3 = 8, not 7.",
-       "zh": "检查：4/3 × 6 = 24/3 = 8，不是 7。"
+       "en": "7 is the base, the big number.",
+       "zh": "7 是底数，大的数字。"
       },
-      "6 1/18": {
-       "en": "6 1/18 divides the 1/3 by 6 instead of multiplying it.",
-       "zh": "6 1/18 是把 1/3 除以 6 了，应该乘。"
+      "49": {
+       "en": "49 is the answer, 7 × 7.",
+       "zh": "49 是答案，7 × 7。"
       }
      },
-     "qzh": "一只猫每天吃 1 1/3 罐猫粮。6 天吃几罐？",
-     "example": {
-      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
-      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
-     }
-    },
-    {
-     "q": "Sia's gel pen is 5 1/2 inches long. Her ruler is 2 times as long. How long is the ruler?",
-     "options": [
-      "10 1/2 inches",
-      "10 inches",
-      "11 inches",
-      "7 1/2 inches"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "\"2 times as long\" = multiply: 5 1/2 × 2 = 11/2 × 2/1 = 22/2 = 11 inches.",
-      "zh": "“2 倍长”就是乘：5 1/2 × 2 = 11/2 × 2/1 = 22/2 = 11 英寸。"
-     },
-     "wrong": {
-      "10 1/2 inches": {
-       "en": "10 1/2 multiplies the 5 but forgets to multiply the 1/2: 1/2 × 2 = 1 more.",
-       "zh": "10 1/2 只乘了 5，忘了 1/2 也要乘：1/2 × 2 = 1。"
-      },
-      "10 inches": {
-       "en": "10 is only 5 × 2. The extra 1/2 inch also doubles: + 1.",
-       "zh": "10 只是 5 × 2。多出来的 1/2 也要翻倍：再加 1。"
-      },
-      "7 1/2 inches": {
-       "en": "7 1/2 is 5 1/2 + 2: it adds instead of multiplying.",
-       "zh": "7 1/2 是 5 1/2 + 2，加了而不是乘。"
-      }
-     },
-     "qzh": "Sia 的中性笔长 5 1/2 英寸。她的尺子是笔的 2 倍长。尺子有多长？",
+     "qzh": "在 7² 里，哪个数是指数？",
      "ozh": {
-      "10 1/2 inches": "10 1/2 英寸",
-      "10 inches": "10 英寸",
-      "11 inches": "11 英寸",
-      "7 1/2 inches": "7 1/2 英寸"
-     },
-     "example": {
-      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
-      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
+      "2": "2",
+      "7": "7",
+      "49": "49"
      }
     },
     {
-     "q": "Emma has 6 cups of flour. Each cake needs 1 1/2 cups. How many cakes?",
+     "q": "Melted rock underground is called...",
      "options": [
-      "9",
-      "3",
-      "4",
-      "5"
+      "magma",
+      "lava",
+      "sand"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
-      "en": "\"How many 1 1/2 in 6?\" = divide: 6 ÷ 1 1/2 = 6/1 × 2/3 = 12/3 = 4 cakes.",
-      "zh": "“6 里有几个 1 1/2”就是除：6 ÷ 1 1/2 = 6/1 × 2/3 = 12/3 = 4 个蛋糕。"
+      "en": "Underground it is magma. Above ground it is lava.",
+      "zh": "在地下叫岩浆。在地面上叫熔岩。"
      },
      "wrong": {
-      "9": {
-       "en": "9 is 6 × 1 1/2: it multiplied. Each cake USES flour, so divide.",
-       "zh": "9 是 6 × 1 1/2，乘了。每个蛋糕用掉面粉，要用除。"
+      "lava": {
+       "en": "Lava is melted rock that has come OUT of a volcano.",
+       "zh": "熔岩是从火山里流出来的熔化岩石。"
       },
-      "3": {
-       "en": "Check: 3 cakes × 1 1/2 = 4 1/2 cups, but she has 6.",
-       "zh": "检查：3 个 × 1 1/2 = 4 1/2 杯，但她有 6 杯。"
-      },
-      "5": {
-       "en": "Check: 5 cakes × 1 1/2 = 7 1/2 cups, more than her 6 cups.",
-       "zh": "检查：5 个 × 1 1/2 = 7 1/2 杯，比她的 6 杯多。"
+      "sand": {
+       "en": "Sand is tiny bits of rock, not melted rock.",
+       "zh": "沙子是岩石的小碎块，不是熔化的岩石。"
       }
      },
-     "qzh": "Emma 有 6 杯面粉，每个蛋糕要 1 1/2 杯。能做几个蛋糕？",
-     "example": {
-      "en": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3. Step 1: change mixed numbers to improper fractions. Step 2: multiply. Step 3: simplify.",
-      "zh": "1 1/2 × 2 = 3/2 × 2/1 = 6/2 = 3。先把带分数变假分数，再乘，最后约分。"
+     "qzh": "地下熔化的岩石叫……",
+     "ozh": {
+      "magma": "岩浆",
+      "lava": "熔岩",
+      "sand": "沙子"
+     }
+    },
+    {
+     "q": "Granite and basalt are...",
+     "options": [
+      "igneous rocks",
+      "sedimentary rocks",
+      "fossils"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Both form from melted rock that cooled.",
+      "zh": "两者都由冷却的熔岩形成。"
+     },
+     "wrong": {
+      "sedimentary rocks": {
+       "en": "Sedimentary examples are sandstone and limestone.",
+       "zh": "沉积岩的例子是砂岩和石灰岩。"
+      },
+      "fossils": {
+       "en": "Fossils are remains of old living things.",
+       "zh": "化石是古代生物的遗迹。"
+      }
+     },
+     "qzh": "花岗岩和玄武岩是……",
+     "ozh": {
+      "igneous rocks": "火成岩",
+      "sedimentary rocks": "沉积岩",
+      "fossils": "化石"
+     }
+    },
+    {
+     "q": "What is sediment?",
+     "options": [
+      "tiny bits of rock, sand and mud",
+      "melted rock",
+      "a kind of crystal"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Sediment is the small bits that wind and water carry and drop.",
+      "zh": "沉积物是风和水带走又放下的小碎块。"
+     },
+     "wrong": {
+      "melted rock": {
+       "en": "Melted rock is magma or lava.",
+       "zh": "熔化的岩石是岩浆或熔岩。"
+      },
+      "a kind of crystal": {
+       "en": "Crystals form in igneous rock. Sediment is small bits.",
+       "zh": "晶体在火成岩里形成。沉积物是小碎块。"
+      }
+     },
+     "qzh": "什么是沉积物？",
+     "ozh": {
+      "tiny bits of rock, sand and mud": "岩石、沙子和泥的小碎块",
+      "melted rock": "熔化的岩石",
+      "a kind of crystal": "一种晶体"
+     }
+    },
+    {
+     "q": "Where might you find a fossil?",
+     "options": [
+      "in sedimentary rock",
+      "in lava",
+      "in magma"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Animals and plants get buried in layers of sediment, so fossils are in sedimentary rock.",
+      "zh": "动植物被埋在沉积物层里，所以化石在沉积岩里。"
+     },
+     "wrong": {
+      "in lava": {
+       "en": "Lava is far too hot. It would burn any living thing.",
+       "zh": "熔岩太烫了，会烧掉任何生物。"
+      },
+      "in magma": {
+       "en": "Magma is melted rock. Nothing can last in it.",
+       "zh": "岩浆是熔化的岩石，什么都留不下来。"
+      }
+     },
+     "qzh": "你可能在哪里找到化石？",
+     "ozh": {
+      "in sedimentary rock": "在沉积岩里",
+      "in lava": "在熔岩里",
+      "in magma": "在岩浆里"
+     }
+    },
+    {
+     "q": "Granite has big crystals because...",
+     "options": [
+      "it cooled slowly underground",
+      "it cooled fast in the air",
+      "it was pressed in layers"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Slow cooling gives crystals time to grow big.",
+      "zh": "慢慢冷却让晶体有时间长大。"
+     },
+     "wrong": {
+      "it cooled fast in the air": {
+       "en": "Fast cooling makes TINY crystals, like basalt.",
+       "zh": "冷却快形成很小的晶体，比如玄武岩。"
+      },
+      "it was pressed in layers": {
+       "en": "Pressing layers makes sedimentary rock, not crystals.",
+       "zh": "压成层形成沉积岩，不是晶体。"
+      }
+     },
+     "qzh": "花岗岩的晶体大，是因为……",
+     "ozh": {
+      "it cooled slowly underground": "它在地下慢慢冷却",
+      "it cooled fast in the air": "它在空气中很快冷却",
+      "it was pressed in layers": "它被压成层"
+     }
+    },
+    {
+     "q": "\"Metamorphic\" means...",
+     "options": [
+      "changed",
+      "melted",
+      "layered"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Metamorphic rock is rock that has been changed.",
+      "zh": "变质岩是被改变过的岩石。"
+     },
+     "wrong": {
+      "melted": {
+       "en": "Metamorphic rock does NOT melt. It changes without melting.",
+       "zh": "变质岩不会熔化，它不熔化就改变了。"
+      },
+      "layered": {
+       "en": "Layered rock is sedimentary.",
+       "zh": "成层的岩石是沉积岩。"
+      }
+     },
+     "qzh": "\"metamorphic\" 的意思是……",
+     "ozh": {
+      "changed": "变化的",
+      "melted": "熔化的",
+      "layered": "成层的"
+     }
+    },
+    {
+     "q": "Limestone changes into...",
+     "options": [
+      "marble",
+      "granite",
+      "sand"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Heat and pressure change limestone into marble.",
+      "zh": "高温和压力把石灰岩变成大理石。"
+     },
+     "wrong": {
+      "granite": {
+       "en": "Granite is igneous, from magma.",
+       "zh": "花岗岩是火成岩，来自岩浆。"
+      },
+      "sand": {
+       "en": "Weathering can break rock into sand, but heat and pressure make marble.",
+       "zh": "风化能把岩石变成沙子，但高温和压力形成大理石。"
+      }
+     },
+     "qzh": "石灰岩会变成……",
+     "ozh": {
+      "marble": "大理石",
+      "granite": "花岗岩",
+      "sand": "沙子"
+     }
+    },
+    {
+     "q": "What makes metamorphic rock?",
+     "options": [
+      "heat and pressure deep underground",
+      "waves on a beach",
+      "plants growing"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Great heat and squeezing deep underground change rock.",
+      "zh": "地下深处的高温和挤压改变岩石。"
+     },
+     "wrong": {
+      "waves on a beach": {
+       "en": "Waves break rock into sediment.",
+       "zh": "海浪把岩石变成沉积物。"
+      },
+      "plants growing": {
+       "en": "Plant roots can crack rock, but they do not make metamorphic rock.",
+       "zh": "植物的根能让岩石裂开，但不会形成变质岩。"
+      }
+     },
+     "qzh": "什么形成变质岩？",
+     "ozh": {
+      "heat and pressure deep underground": "地下深处的高温和压力",
+      "waves on a beach": "海滩上的浪",
+      "plants growing": "植物生长"
+     }
+    },
+    {
+     "q": "Melted rock cools down. It becomes...",
+     "options": [
+      "igneous rock",
+      "metamorphic rock",
+      "sediment"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Cooled magma or lava = igneous rock.",
+      "zh": "冷却的岩浆或熔岩 = 火成岩。"
+     },
+     "wrong": {
+      "metamorphic rock": {
+       "en": "Metamorphic rock is changed by heat and pressure without melting.",
+       "zh": "变质岩是被高温和压力改变的，不熔化。"
+      },
+      "sediment": {
+       "en": "Sediment is small bits from weathering.",
+       "zh": "沉积物是风化产生的小碎块。"
+      }
+     },
+     "qzh": "熔化的岩石冷却后变成……",
+     "ozh": {
+      "igneous rock": "火成岩",
+      "metamorphic rock": "变质岩",
+      "sediment": "沉积物"
+     }
+    },
+    {
+     "q": "Which is TRUE about the rock cycle?",
+     "options": [
+      "It never stops and is very slow",
+      "It happens in one day",
+      "Rocks never change"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Rocks keep changing type, but it takes millions of years.",
+      "zh": "岩石一直在变换类型，但要几百万年。"
+     },
+     "wrong": {
+      "It happens in one day": {
+       "en": "The rock cycle takes millions of years.",
+       "zh": "岩石循环要几百万年。"
+      },
+      "Rocks never change": {
+       "en": "Rocks do change, just very slowly.",
+       "zh": "岩石确实会变，只是很慢。"
+      }
+     },
+     "qzh": "关于岩石循环，哪个是对的？",
+     "ozh": {
+      "It never stops and is very slow": "它从不停止，而且很慢",
+      "It happens in one day": "它一天就完成",
+      "Rocks never change": "岩石从不变化"
+     }
+    },
+    {
+     "q": "help + ful = ?",
+     "options": [
+      "helpful",
+      "helpfull",
+      "helpfel"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "-ful has one l: helpful.",
+      "zh": "-ful 只有一个 l：helpful。"
+     },
+     "wrong": {
+      "helpfull": {
+       "en": "Only one l at the end.",
+       "zh": "结尾只有一个 l。"
+      },
+      "helpfel": {
+       "en": "The ending is -ful, not -fel.",
+       "zh": "结尾是 -ful，不是 -fel。"
+      }
+     },
+     "qzh": "help + ful = ?",
+     "ozh": {
+      "helpful": "helpful",
+      "helpfull": "helpfull",
+      "helpfel": "helpfel"
+     }
+    },
+    {
+     "q": "\"Careless\" means...",
+     "options": [
+      "without care",
+      "full of care",
+      "a lot of cars"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "-less means without.",
+      "zh": "-less 表示没有。"
+     },
+     "wrong": {
+      "full of care": {
+       "en": "That is careful. -less means without.",
+       "zh": "那是 careful。-less 表示没有。"
+      },
+      "a lot of cars": {
+       "en": "Care is not car. -less means without.",
+       "zh": "care 不是 car。-less 表示没有。"
+      }
+     },
+     "qzh": "\"careless\" 的意思是……",
+     "ozh": {
+      "without care": "不小心",
+      "full of care": "很小心",
+      "a lot of cars": "很多车"
+     }
+    },
+    {
+     "q": "A broken umbrella is ___ in the rain.",
+     "options": [
+      "useless",
+      "useful",
+      "careful"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A broken umbrella cannot help you, so it is useless (no use).",
+      "zh": "坏伞帮不了你，所以没用（useless）。"
+     },
+     "wrong": {
+      "useful": {
+       "en": "Useful means it helps. A broken one does not.",
+       "zh": "useful 是有用。坏的伞没用。"
+      },
+      "careful": {
+       "en": "Careful is about people being safe, not umbrellas.",
+       "zh": "careful 是说人小心，不是说伞。"
+      }
+     },
+     "qzh": "A broken umbrella is ___ in the rain.（坏伞在雨里……）",
+     "ozh": {
+      "useless": "useless",
+      "useful": "useful",
+      "careful": "careful"
+     }
+    },
+    {
+     "q": "What is the opposite of \"hopeful\"?",
+     "options": [
+      "hopeless",
+      "hoping",
+      "hopefull"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "-ful ↔ -less: hopeful ↔ hopeless.",
+      "zh": "-ful ↔ -less：hopeful ↔ hopeless。"
+     },
+     "wrong": {
+      "hoping": {
+       "en": "Hoping is a verb, not the opposite.",
+       "zh": "hoping 是动词，不是反义词。"
+      },
+      "hopefull": {
+       "en": "That is a misspelling of hopeful, not its opposite.",
+       "zh": "那是 hopeful 的错误拼写，不是反义词。"
+      }
+     },
+     "qzh": "\"hopeful\" 的反义词是什么？",
+     "ozh": {
+      "hopeless": "hopeless",
+      "hoping": "hoping",
+      "hopefull": "hopefull"
+     }
+    },
+    {
+     "q": "The brave cat was ___. It was not scared of the big dog.",
+     "options": [
+      "fearless",
+      "fearful",
+      "helpless"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Not scared = without fear = fearless.",
+      "zh": "不害怕 = 没有恐惧 = fearless。"
+     },
+     "wrong": {
+      "fearful": {
+       "en": "Fearful means full of fear, but the cat was not scared.",
+       "zh": "fearful 是充满恐惧，但猫并不害怕。"
+      },
+      "helpless": {
+       "en": "Helpless means without help. The sentence is about not being scared.",
+       "zh": "helpless 是无助。这句话说的是不害怕。"
+      }
+     },
+     "qzh": "The brave cat was ___. It was not scared of the big dog.",
+     "ozh": {
+      "fearless": "fearless",
+      "fearful": "fearful",
+      "helpless": "helpless"
+     }
+    },
+    {
+     "q": "What do the girls do first?",
+     "options": [
+      "wash their hands",
+      "eat cake",
+      "take photos"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "\"The girls wash their hands first.\"",
+      "zh": "\"The girls wash their hands first.\""
+     },
+     "wrong": {
+      "eat cake": {
+       "en": "The story does not say they ate cake. They washed their hands first.",
+       "zh": "故事没说她们吃蛋糕。她们先洗了手。"
+      },
+      "take photos": {
+       "en": "The story does not say that. They washed their hands first.",
+       "zh": "故事没这么说。她们先洗了手。"
+      }
+     },
+     "qzh": "两个女孩先做了什么？",
+     "ozh": {
+      "wash their hands": "洗手",
+      "eat cake": "吃蛋糕",
+      "take photos": "拍照"
+     },
+     "img": "daisy/r14-cafe.svg"
+    },
+    {
+     "q": "What does Daisy order?",
+     "options": [
+      "a mango smoothie",
+      "bubble tea",
+      "a cat toy"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "\"Daisy orders a mango smoothie.\"",
+      "zh": "\"Daisy orders a mango smoothie.\""
+     },
+     "wrong": {
+      "bubble tea": {
+       "en": "She likes bubble tea, but here she orders a mango smoothie.",
+       "zh": "她喜欢珍珠奶茶，但这里她点的是芒果冰沙。"
+      },
+      "a cat toy": {
+       "en": "She orders a drink: a mango smoothie.",
+       "zh": "她点的是饮料：芒果冰沙。"
+      }
+     },
+     "qzh": "Daisy 点了什么？",
+     "ozh": {
+      "a mango smoothie": "一杯芒果冰沙",
+      "bubble tea": "珍珠奶茶",
+      "a cat toy": "一个猫玩具"
+     }
+    },
+    {
+     "q": "Why does Mochi purr?",
+     "options": [
+      "She is happy",
+      "She is hungry",
+      "She is scared"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "\"She is happy.\" Cats purr when they are happy.",
+      "zh": "\"She is happy.\" 猫开心时会呼噜。"
+     },
+     "wrong": {
+      "She is hungry": {
+       "en": "The story says she is happy.",
+       "zh": "故事说她很开心。"
+      },
+      "She is scared": {
+       "en": "Daisy is gentle and Mochi closes her eyes. She is happy, not scared.",
+       "zh": "Daisy 很温柔，Mochi 闭上了眼睛。她很开心，不是害怕。"
+      }
+     },
+     "qzh": "Mochi 为什么发出呼噜声？",
+     "ozh": {
+      "She is happy": "她很开心",
+      "She is hungry": "她饿了",
+      "She is scared": "她害怕"
+     }
+    },
+    {
+     "q": "\"Please be gentle\" means...",
+     "options": [
+      "be soft and kind",
+      "be very fast",
+      "be loud"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Gentle means soft and kind, not rough.",
+      "zh": "gentle 是温柔友善，不粗鲁。"
+     },
+     "wrong": {
+      "be very fast": {
+       "en": "Gentle is not about speed. It means soft and kind.",
+       "zh": "gentle 和速度无关，是温柔友善。"
+      },
+      "be loud": {
+       "en": "Loud noises scare cats. Gentle means soft.",
+       "zh": "大声会吓到猫。gentle 是轻轻的。"
+      }
+     },
+     "qzh": "\"Please be gentle\" 的意思是……",
+     "ozh": {
+      "be soft and kind": "要温柔友善",
+      "be very fast": "要很快",
+      "be loud": "要大声"
+     }
+    },
+    {
+     "q": "How does Daisy feel at the end?",
+     "options": [
+      "hopeful",
+      "angry",
+      "bored"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "She smiles and hopes the answer is yes, so she feels hopeful.",
+      "zh": "她笑了，希望答案是可以，所以她充满希望。"
+     },
+     "wrong": {
+      "angry": {
+       "en": "She smiles, so she is not angry.",
+       "zh": "她笑了，所以不生气。"
+      },
+      "bored": {
+       "en": "She really wants Mochi, so she is not bored.",
+       "zh": "她真的很想要 Mochi，所以不无聊。"
+      }
+     },
+     "qzh": "最后 Daisy 感觉怎么样？",
+     "ozh": {
+      "hopeful": "充满希望",
+      "angry": "生气",
+      "bored": "无聊"
      }
     }
    ]
