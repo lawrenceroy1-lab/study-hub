@@ -79,25 +79,25 @@
    "date": "2026-12-16",
    "kind": "homework",
    "title": {
-    "en": "Holiday (light): Science: Waves: The Basics (pages 1-3)",
-    "zh": "假期（轻松版）：科学：波的基础知识（第 1-3 页）"
+    "en": "Holiday (light): Science: Speed",
+    "zh": "假期（轻松版）：科学：速度"
    },
    "message": {
     "en": "⏱ About 9 minutes. Light holiday day! 1) Read 3 short pages: about 6 min. 2) Tap \"Are you ready for the quiz?\": 3 questions, about 3 min. 3) Then have fun with your drawing.",
     "zh": "⏱ 大约 9 分钟。轻松的假期日！1）读 3 页短短的内容：大约 6 分钟。2）点“准备好做小测了吗？”：3 道题，大约 3 分钟。3）然后开心地画画吧。"
    },
    "book": [
-    "B1"
+    "E1"
    ],
    "modules": [
     {
      "subject": {
-      "en": "Science: Waves: The Basics (pages 1-3)",
-      "zh": "科学：波的基础知识（第 1-3 页）"
+      "en": "Science: Speed",
+      "zh": "科学：速度"
      },
      "icon": "🔬",
      "book": [
-      "B1:1-3"
+      "E1"
      ],
      "quiz": "mod-20261216-1",
      "min": 9
@@ -111,11 +111,11 @@
    "date": "2026-12-17",
    "kind": "homework",
    "title": {
-    "en": "Holiday (light): Science: Waves: The Basics (pages 6-8)",
-    "zh": "假期（轻松版）：科学：波的基础知识（第 6-8 页）"
+    "en": "Holiday (light): Science: Balanced and Unbalanced Forces",
+    "zh": "假期（轻松版）：科学：平衡力与不平衡力"
    },
    "book": [
-    "B1"
+    "E2"
    ],
    "activities": [
     "mod-20261217-1"
@@ -127,12 +127,12 @@
    "modules": [
     {
      "subject": {
-      "en": "Science: Waves: The Basics (pages 6-8)",
-      "zh": "科学：波的基础知识（第 6-8 页）"
+      "en": "Science: Balanced and Unbalanced Forces",
+      "zh": "科学：平衡力与不平衡力"
      },
      "icon": "🔬",
      "book": [
-      "B1:6-8"
+      "E2"
      ],
      "quiz": "mod-20261217-1",
      "min": 9
@@ -209,25 +209,25 @@
    "date": "2026-12-20",
    "kind": "homework",
    "title": {
-    "en": "Holiday (light): Science: Waves: The Basics (pages 11-13)",
-    "zh": "假期（轻松版）：科学：波的基础知识（第 11-13 页）"
+    "en": "Holiday (light): Science: Pressure",
+    "zh": "假期（轻松版）：科学：压强"
    },
    "message": {
     "en": "⏱ About 9 minutes. Light holiday day! 1) Read 3 short pages: about 6 min. 2) Tap \"Are you ready for the quiz?\": 3 questions, about 3 min. 3) Then have fun with your drawing.",
     "zh": "⏱ 大约 9 分钟。轻松的假期日！1）读 3 页短短的内容：大约 6 分钟。2）点“准备好做小测了吗？”：3 道题，大约 3 分钟。3）然后开心地画画吧。"
    },
    "book": [
-    "B1"
+    "E3"
    ],
    "modules": [
     {
      "subject": {
-      "en": "Science: Waves: The Basics (pages 11-13)",
-      "zh": "科学：波的基础知识（第 11-13 页）"
+      "en": "Science: Pressure",
+      "zh": "科学：压强"
      },
      "icon": "🔬",
      "book": [
-      "B1:11-13"
+      "E3"
      ],
      "quiz": "mod-20261220-1",
      "min": 9
@@ -2091,225 +2091,6 @@
    "light": true
   },
   {
-   "id": "mod-20261216-1",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Quiz: Science: Waves: The Basics (pages 1-3)",
-    "zh": "小测：科学：波的基础知识（第 1-3 页）"
-   },
-   "subtitle": {
-    "en": "3 questions, try as often as you like",
-    "zh": "3 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Waves: The Basics (pages 1-3).",
-    "zh": "我现在能回答关于科学：波的基础知识（第 1-3 页）的问题。"
-   },
-   "questions": [
-    {
-     "q": "Water waves on a pond are...",
-     "options": [
-      "longitudinal",
-      "transverse"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The water moves up and down, at 90° to the way the wave travels.",
-      "zh": "水上下运动，和波传播方向成 90°。"
-     },
-     "wrong": {
-      "longitudinal": {
-       "en": "In a longitudinal wave particles move back and forth ALONG the direction of travel. The water moves up and down, at 90°.",
-       "zh": "纵波的粒子沿着传播方向前后动。水是上下动的，成 90°。"
-      }
-     },
-     "qzh": "池塘上的水波是……",
-     "ozh": {
-      "longitudinal": "纵波",
-      "transverse": "横波"
-     }
-    },
-    {
-     "q": "A wave transfers ___ from one place to another.",
-     "options": [
-      "energy",
-      "particles",
-      "water",
-      "air"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A wave carries ENERGY from one place to another, but the particles only vibrate and stay where they are. (A duck on a wave bobs up and down; it does not travel with the wave.)",
-      "zh": "波把能量从一个地方传到另一个地方，但粒子只是振动，留在原地。（水面上的鸭子只是上下浮动，不会跟着波走。）"
-     },
-     "wrong": {
-      "particles": {
-       "en": "The particles only vibrate about one spot. They do not travel along with the wave.",
-       "zh": "粒子只在一个位置附近振动，不会跟着波一起走。"
-      },
-      "water": {
-       "en": "In a water wave the water moves up and down, but it does not travel across the ocean. Energy does.",
-       "zh": "水波里的水只是上下动，不会横穿大海。传过去的是能量。"
-      },
-      "air": {
-       "en": "In sound, air particles vibrate back and forth but stay in place. Only the energy moves along.",
-       "zh": "声音里的空气粒子前后振动但留在原地，只有能量往前传。"
-      }
-     },
-     "qzh": "波把 ___ 从一个地方传到另一个地方。",
-     "ozh": {
-      "energy": "能量",
-      "particles": "粒子",
-      "water": "水",
-      "air": "空气"
-     },
-     "example": {
-      "en": "Drop a stone in a pond: ripples spread out, but the water itself stays in place. A wave carries energy, not stuff.",
-      "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
-     },
-     "img": "lyra/b1-wave.svg"
-    },
-    {
-     "q": "In a transverse wave, the vibrations are ___ to the direction of travel.",
-     "options": [
-      "perpendicular",
-      "parallel",
-      "opposite",
-      "unrelated"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Perpendicular means at 90° (a right angle). In a transverse wave the particles move up and down while the wave travels forward.",
-      "zh": "perpendicular 是“垂直的”（90°）。横波的粒子上下振动，而波往前传。"
-     },
-     "wrong": {
-      "parallel": {
-       "en": "Parallel (same direction) describes a LONGITUDINAL wave.",
-       "zh": "parallel（同方向）描述的是纵波。"
-      },
-      "opposite": {
-       "en": "Opposite would be backwards along the line, which is still parallel, not at 90°.",
-       "zh": "相反是沿着直线往回，还是平行，不是 90°。"
-      },
-      "unrelated": {
-       "en": "The vibration direction is always related to the travel direction: 90° for transverse, parallel for longitudinal.",
-       "zh": "振动方向和传播方向一定有关系：横波是 90°，纵波是平行。"
-      }
-     },
-     "qzh": "横波的振动方向和传播方向是 ___ 的。",
-     "ozh": {
-      "perpendicular": "垂直",
-      "parallel": "平行",
-      "opposite": "相反",
-      "unrelated": "没有关系"
-     },
-     "example": {
-      "en": "Shake a rope up and down: the wave goes along but the rope moves up and down (transverse, 90°). Push a slinky: coils move the same way the wave goes (longitudinal, like sound).",
-      "zh": "上下抖绳子：波向前走，绳子上下动（横波，90°）。推弹簧：线圈和波同方向动（纵波，像声音）。"
-     },
-     "img": "lyra/b1-transverse.svg"
-    }
-   ],
-   "light": true
-  },
-  {
-   "id": "mod-20261217-1",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Quiz: Science: Waves: The Basics (pages 6-8)",
-    "zh": "小测：科学：波的基础知识（第 6-8 页）"
-   },
-   "subtitle": {
-    "en": "3 questions, try as often as you like",
-    "zh": "3 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Waves: The Basics (pages 6-8).",
-    "zh": "我现在能回答关于科学：波的基础知识（第 6-8 页）的问题。"
-   },
-   "questions": [
-    {
-     "q": "Can sound travel through a vacuum?",
-     "options": [
-      "Yes",
-      "No"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Sound needs particles (a medium). A vacuum has none.",
-      "zh": "声音需要粒子（介质），真空里没有。"
-     },
-     "wrong": {
-      "Yes": {
-       "en": "Sound is passed from particle to particle. A vacuum has no particles, so there is nothing to carry it. That is why space is silent.",
-       "zh": "声音靠粒子一个传一个。真空里没有粒子，没有东西能传它。所以太空是寂静的。"
-      }
-     },
-     "qzh": "声音能在真空中传播吗？",
-     "ozh": {
-      "Yes": "能"
-     }
-    },
-    {
-     "q": "Water waves on a pond are...",
-     "options": [
-      "longitudinal",
-      "transverse"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The water moves up and down, at 90° to the way the wave travels.",
-      "zh": "水上下运动，和波传播方向成 90°。"
-     },
-     "wrong": {
-      "longitudinal": {
-       "en": "In a longitudinal wave particles move back and forth ALONG the direction of travel. The water moves up and down, at 90°.",
-       "zh": "纵波的粒子沿着传播方向前后动。水是上下动的，成 90°。"
-      }
-     },
-     "qzh": "池塘上的水波是……",
-     "ozh": {
-      "longitudinal": "纵波",
-      "transverse": "横波"
-     }
-    },
-    {
-     "q": "Sound waves are...",
-     "options": [
-      "longitudinal",
-      "transverse"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Particles vibrate parallel to the direction of travel.",
-      "zh": "粒子振动方向和传播方向平行。"
-     },
-     "wrong": {
-      "transverse": {
-       "en": "In a transverse wave particles move at 90° (up and down). Sound particles move back and forth along the direction of travel.",
-       "zh": "横波的粒子成 90°（上下）振动。声音的粒子是沿着传播方向前后振动。"
-      }
-     },
-     "qzh": "声波是……",
-     "ozh": {
-      "longitudinal": "纵波",
-      "transverse": "横波"
-     }
-    }
-   ],
-   "light": true
-  },
-  {
    "id": "mod-20261218-1",
    "type": "hwquiz",
    "icon": "📘",
@@ -2532,12 +2313,12 @@
    "light": true
   },
   {
-   "id": "mod-20261220-1",
+   "id": "mod-20261216-1",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Science: Waves: The Basics (pages 11-13)",
-    "zh": "小测：科学：波的基础知识（第 11-13 页）"
+    "en": "Quiz: Science: Speed",
+    "zh": "小测：科学：速度"
    },
    "subtitle": {
     "en": "3 questions, try as often as you like",
@@ -2548,112 +2329,375 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: Waves: The Basics (pages 11-13).",
-    "zh": "我现在能回答关于科学：波的基础知识（第 11-13 页）的问题。"
+    "en": "I can now answer questions on Science: Speed.",
+    "zh": "我现在能回答关于科学：速度的问题。"
    },
    "questions": [
     {
-     "q": "Sound waves are...",
+     "q": "Lyra walks 1200 m in 600 s. What is her average speed?",
      "options": [
-      "longitudinal",
-      "transverse"
+      "2 m/s",
+      "0.5 m/s",
+      "720000 m/s",
+      "1800 m/s"
      ],
      "answer": 0,
      "why": {
-      "en": "Particles vibrate parallel to the direction of travel.",
-      "zh": "粒子振动方向和传播方向平行。"
+      "en": "speed = distance ÷ time = 1200 m ÷ 600 s = 2 m/s.",
+      "zh": "速度 = 距离 ÷ 时间 = 1200 米 ÷ 600 秒 = 2 m/s。"
      },
      "wrong": {
-      "transverse": {
-       "en": "In a transverse wave particles move at 90° (up and down). Sound particles move back and forth along the direction of travel.",
-       "zh": "横波的粒子成 90°（上下）振动。声音的粒子是沿着传播方向前后振动。"
+      "0.5 m/s": {
+       "en": "That is 600 ÷ 1200, upside down. Distance goes on top.",
+       "zh": "这是 600 ÷ 1200，倒过来了。距离在上面。"
+      },
+      "720000 m/s": {
+       "en": "That is 1200 × 600. Speed means divide, not multiply.",
+       "zh": "这是 1200 × 600。速度要除，不是乘。"
+      },
+      "1800 m/s": {
+       "en": "That is 1200 + 600. Divide distance by time.",
+       "zh": "这是 1200 + 600。要用距离除以时间。"
       }
      },
-     "qzh": "声波是……",
+     "qzh": "Lyra 600 秒走了 1200 米。她的平均速度是多少？",
      "ozh": {
-      "longitudinal": "纵波",
-      "transverse": "横波"
+      "2 m/s": "2 m/s",
+      "0.5 m/s": "0.5 m/s",
+      "720000 m/s": "720000 m/s",
+      "1800 m/s": "1800 m/s"
+     },
+     "img": "lyra/e1-speed.svg"
+    },
+    {
+     "q": "A train travels at 50 m/s for 120 s. How far does it go?",
+     "options": [
+      "6000 m",
+      "2.4 m",
+      "170 m",
+      "70 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "distance = speed × time = 50 m/s × 120 s = 6000 m.",
+      "zh": "距离 = 速度 × 时间 = 50 m/s × 120 秒 = 6000 米。"
+     },
+     "wrong": {
+      "2.4 m": {
+       "en": "That is 120 ÷ 50. For distance, multiply speed by time.",
+       "zh": "这是 120 ÷ 50。求距离要用速度乘时间。"
+      },
+      "170 m": {
+       "en": "That is 50 + 120. Multiply, do not add.",
+       "zh": "这是 50 + 120。要乘，不是加。"
+      },
+      "70 m": {
+       "en": "That is 120 − 50. Multiply speed by time.",
+       "zh": "这是 120 − 50。要用速度乘时间。"
+      }
+     },
+     "qzh": "一列火车以 50 m/s 的速度行驶 120 秒。它走了多远？",
+     "ozh": {
+      "6000 m": "6000 米",
+      "2.4 m": "2.4 米",
+      "170 m": "170 米",
+      "70 m": "70 米"
      }
     },
     {
-     "q": "A wave transfers ___ from one place to another.",
+     "q": "On a distance-time graph, a steeper straight line means...",
      "options": [
-      "energy",
-      "particles",
-      "water",
-      "air"
+      "a faster steady speed",
+      "a slower speed",
+      "the object has stopped",
+      "the object is getting heavier"
      ],
      "answer": 0,
      "why": {
-      "en": "A wave carries ENERGY from one place to another, but the particles only vibrate and stay where they are. (A duck on a wave bobs up and down; it does not travel with the wave.)",
-      "zh": "波把能量从一个地方传到另一个地方，但粒子只是振动，留在原地。（水面上的鸭子只是上下浮动，不会跟着波走。）"
+      "en": "The gradient is the speed, so a steeper line covers more distance each second: faster.",
+      "zh": "斜率就是速度，所以越陡的线每秒走的距离越多：更快。"
      },
      "wrong": {
-      "particles": {
-       "en": "The particles only vibrate about one spot. They do not travel along with the wave.",
-       "zh": "粒子只在一个位置附近振动，不会跟着波一起走。"
+      "a slower speed": {
+       "en": "A slower speed is a LESS steep line.",
+       "zh": "更慢的速度是一条没那么陡的线。"
       },
-      "water": {
-       "en": "In a water wave the water moves up and down, but it does not travel across the ocean. Energy does.",
-       "zh": "水波里的水只是上下动，不会横穿大海。传过去的是能量。"
+      "the object has stopped": {
+       "en": "Stopped is a FLAT line.",
+       "zh": "停住是一条平线。"
       },
-      "air": {
-       "en": "In sound, air particles vibrate back and forth but stay in place. Only the energy moves along.",
-       "zh": "声音里的空气粒子前后振动但留在原地，只有能量往前传。"
+      "the object is getting heavier": {
+       "en": "A distance-time graph shows distance and time, not mass.",
+       "zh": "距离-时间图表示距离和时间，不表示质量。"
       }
      },
-     "qzh": "波把 ___ 从一个地方传到另一个地方。",
+     "qzh": "在距离-时间图上，一条更陡的直线表示……",
      "ozh": {
-      "energy": "能量",
-      "particles": "粒子",
-      "water": "水",
-      "air": "空气"
+      "a faster steady speed": "更快的匀速",
+      "a slower speed": "更慢的速度",
+      "the object has stopped": "物体停住了",
+      "the object is getting heavier": "物体变重了"
+     }
+    }
+   ],
+   "light": true
+  },
+  {
+   "id": "mod-20261217-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Science: Balanced and Unbalanced Forces",
+    "zh": "小测：科学：平衡力与不平衡力"
+   },
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Science: Balanced and Unbalanced Forces.",
+    "zh": "我现在能回答关于科学：平衡力与不平衡力的问题。"
+   },
+   "questions": [
+    {
+     "q": "What is the unit of force?",
+     "options": [
+      "newton (N)",
+      "kilogram (kg)",
+      "joule (J)",
+      "metre per second (m/s)"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Forces are measured in newtons (N), with a newtonmeter.",
+      "zh": "力的单位是牛顿（N），用测力计测量。"
      },
-     "example": {
-      "en": "Drop a stone in a pond: ripples spread out, but the water itself stays in place. A wave carries energy, not stuff.",
-      "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
+     "wrong": {
+      "kilogram (kg)": {
+       "en": "Kilograms measure MASS, not force.",
+       "zh": "千克是质量的单位，不是力的。"
+      },
+      "joule (J)": {
+       "en": "Joules measure ENERGY.",
+       "zh": "焦耳是能量的单位。"
+      },
+      "metre per second (m/s)": {
+       "en": "m/s is the unit of SPEED.",
+       "zh": "m/s 是速度的单位。"
+      }
      },
-     "img": "lyra/b1-wave.svg"
+     "qzh": "力的单位是什么？",
+     "ozh": {
+      "newton (N)": "牛顿（N）",
+      "kilogram (kg)": "千克（kg）",
+      "joule (J)": "焦耳（J）",
+      "metre per second (m/s)": "米每秒（m/s）"
+     },
+     "img": "lyra/e2-forces.svg"
     },
     {
-     "q": "In a transverse wave, the vibrations are ___ to the direction of travel.",
+     "q": "A boat has 300 N of forward thrust and 300 N of drag. What happens?",
      "options": [
-      "perpendicular",
-      "parallel",
-      "opposite",
-      "unrelated"
+      "It keeps moving at the same speed",
+      "It speeds up",
+      "It slows down",
+      "It sinks"
      ],
      "answer": 0,
      "why": {
-      "en": "Perpendicular means at 90° (a right angle). In a transverse wave the particles move up and down while the wave travels forward.",
-      "zh": "perpendicular 是“垂直的”（90°）。横波的粒子上下振动，而波往前传。"
+      "en": "300 N − 300 N = 0 N, so the forces are balanced and the speed does not change.",
+      "zh": "300 牛 − 300 牛 = 0 牛，所以力是平衡的，速度不变。"
      },
      "wrong": {
-      "parallel": {
-       "en": "Parallel (same direction) describes a LONGITUDINAL wave.",
-       "zh": "parallel（同方向）描述的是纵波。"
+      "It speeds up": {
+       "en": "Speeding up needs a bigger forward force. Here thrust and drag are equal.",
+       "zh": "加速需要更大的向前的力。这里推力和阻力相等。"
       },
-      "opposite": {
-       "en": "Opposite would be backwards along the line, which is still parallel, not at 90°.",
-       "zh": "相反是沿着直线往回，还是平行，不是 90°。"
+      "It slows down": {
+       "en": "Slowing down needs drag bigger than thrust. They are equal.",
+       "zh": "减速需要阻力大于推力。它们相等。"
       },
-      "unrelated": {
-       "en": "The vibration direction is always related to the travel direction: 90° for transverse, parallel for longitudinal.",
-       "zh": "振动方向和传播方向一定有关系：横波是 90°，纵波是平行。"
+      "It sinks": {
+       "en": "Thrust and drag act forwards and backwards, not up and down.",
+       "zh": "推力和阻力是前后方向的，不是上下的。"
       }
      },
-     "qzh": "横波的振动方向和传播方向是 ___ 的。",
+     "qzh": "一艘船有 300 牛的向前推力和 300 牛的阻力。会怎样？",
      "ozh": {
-      "perpendicular": "垂直",
-      "parallel": "平行",
-      "opposite": "相反",
-      "unrelated": "没有关系"
+      "It keeps moving at the same speed": "保持同样的速度前进",
+      "It speeds up": "加速",
+      "It slows down": "减速",
+      "It sinks": "下沉"
+     }
+    },
+    {
+     "q": "A trolley has 20 N pulling right and 12 N pulling left. What is the resultant force?",
+     "options": [
+      "8 N to the right",
+      "32 N to the right",
+      "8 N to the left",
+      "0 N"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Opposite directions: 20 N − 12 N = 8 N, in the direction of the bigger force, to the right.",
+      "zh": "方向相反：20 牛 − 12 牛 = 8 牛，方向和大的力一样，向右。"
      },
-     "example": {
-      "en": "Shake a rope up and down: the wave goes along but the rope moves up and down (transverse, 90°). Push a slinky: coils move the same way the wave goes (longitudinal, like sound).",
-      "zh": "上下抖绳子：波向前走，绳子上下动（横波，90°）。推弹簧：线圈和波同方向动（纵波，像声音）。"
+     "wrong": {
+      "32 N to the right": {
+       "en": "That adds them. Opposite forces are subtracted.",
+       "zh": "这是相加了。反方向的力要相减。"
+      },
+      "8 N to the left": {
+       "en": "The bigger force (20 N) is to the right, so the resultant is to the right.",
+       "zh": "大的力（20 牛）向右，所以合力向右。"
+      },
+      "0 N": {
+       "en": "0 N only when the forces are equal. 20 N and 12 N are not equal.",
+       "zh": "只有两个力相等时才是 0 牛。20 牛和 12 牛不相等。"
+      }
      },
-     "img": "lyra/b1-transverse.svg"
+     "qzh": "一辆推车受 20 牛向右的拉力和 12 牛向左的拉力。合力是多少？",
+     "ozh": {
+      "8 N to the right": "向右 8 牛",
+      "32 N to the right": "向右 32 牛",
+      "8 N to the left": "向左 8 牛",
+      "0 N": "0 牛"
+     }
+    }
+   ],
+   "light": true
+  },
+  {
+   "id": "mod-20261220-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Science: Pressure",
+    "zh": "小测：科学：压强"
+   },
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Science: Pressure.",
+    "zh": "我现在能回答关于科学：压强的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which is the formula for pressure?",
+     "options": [
+      "pressure = force ÷ area",
+      "pressure = area ÷ force",
+      "pressure = force × area",
+      "pressure = force + area"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Pressure is force per unit area, so you divide the force by the area.",
+      "zh": "压强是单位面积上的力，所以用力除以面积。"
+     },
+     "wrong": {
+      "pressure = area ÷ force": {
+       "en": "This is upside down. Force goes on top.",
+       "zh": "这是倒过来的。力在上面。"
+      },
+      "pressure = force × area": {
+       "en": "Multiplying would make bigger areas give bigger pressure, which is wrong.",
+       "zh": "相乘的话面积越大压强越大，这是错的。"
+      },
+      "pressure = force + area": {
+       "en": "You cannot add a force to an area. Divide.",
+       "zh": "力和面积不能相加。要相除。"
+      }
+     },
+     "qzh": "压强的公式是哪个？",
+     "ozh": {
+      "pressure = force ÷ area": "压强 = 力 ÷ 面积",
+      "pressure = area ÷ force": "压强 = 面积 ÷ 力",
+      "pressure = force × area": "压强 = 力 × 面积",
+      "pressure = force + area": "压强 = 力 + 面积"
+     },
+     "img": "lyra/e3-pressure.svg"
+    },
+    {
+     "q": "A girl weighing 500 N stands on 0.025 m² of shoe. What is the pressure on the floor?",
+     "options": [
+      "20000 N/m²",
+      "12.5 N/m²",
+      "2000 N/m²",
+      "0.00005 N/m²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "pressure = force ÷ area = 500 N ÷ 0.025 m² = 20000 N/m².",
+      "zh": "压强 = 力 ÷ 面积 = 500 牛 ÷ 0.025 m² = 20000 N/m²。"
+     },
+     "wrong": {
+      "12.5 N/m²": {
+       "en": "That is 500 × 0.025. Pressure means divide.",
+       "zh": "这是 500 × 0.025。压强要除。"
+      },
+      "2000 N/m²": {
+       "en": "A place-value slip. 500 ÷ 0.025 = 500 × 40 = 20000.",
+       "zh": "数位出错了。500 ÷ 0.025 = 500 × 40 = 20000。"
+      },
+      "0.00005 N/m²": {
+       "en": "That is 0.025 ÷ 500, upside down. Force goes on top.",
+       "zh": "这是 0.025 ÷ 500，倒过来了。力在上面。"
+      }
+     },
+     "qzh": "一个重 500 牛的女孩站着，鞋底面积 0.025 m²。对地面的压强是多少？",
+     "ozh": {
+      "20000 N/m²": "20000 N/m²",
+      "12.5 N/m²": "12.5 N/m²",
+      "2000 N/m²": "2000 N/m²",
+      "0.00005 N/m²": "0.00005 N/m²"
+     }
+    },
+    {
+     "q": "Why does a sharp knife cut better than a blunt one?",
+     "options": [
+      "Smaller area, so bigger pressure",
+      "Bigger area, so bigger pressure",
+      "A sharp knife has more weight",
+      "Smaller area, so less pressure"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The sharp edge touches a tiny area, so the same push gives a much bigger pressure.",
+      "zh": "锋利的刀刃接触面积很小，所以同样的力产生大得多的压强。"
+     },
+     "wrong": {
+      "Bigger area, so bigger pressure": {
+       "en": "A bigger area gives LESS pressure, and a sharp edge has a smaller area.",
+       "zh": "面积越大压强越小，而且锋利的刀刃面积更小。"
+      },
+      "A sharp knife has more weight": {
+       "en": "Sharpening does not add weight. It makes the edge area smaller.",
+       "zh": "磨刀不会让它变重，只是让刀刃面积更小。"
+      },
+      "Smaller area, so less pressure": {
+       "en": "Smaller area gives MORE pressure, not less.",
+       "zh": "面积更小压强更大，不是更小。"
+      }
+     },
+     "qzh": "为什么锋利的刀比钝刀切得更好？",
+     "ozh": {
+      "Smaller area, so bigger pressure": "面积更小，所以压强更大",
+      "Bigger area, so bigger pressure": "面积更大，所以压强更大",
+      "A sharp knife has more weight": "锋利的刀更重",
+      "Smaller area, so less pressure": "面积更小，所以压强更小"
+     }
     }
    ],
    "light": true

@@ -33,6 +33,20 @@
    }
   },
   {
+   "id": "E",
+   "title": {
+    "en": "Part E: Forces, Energy, Electricity and Magnets",
+    "zh": "E 部分：力、能量、电和磁"
+   }
+  },
+  {
+   "id": "F",
+   "title": {
+    "en": "Part F: Plants, Acids and Alkalis",
+    "zh": "F 部分：植物、酸和碱"
+   }
+  },
+  {
    "id": "GE",
    "title": {
     "en": "Part G: Geography",
@@ -14984,6 +14998,2070 @@
    ]
   },
   {
+   "code": "E1",
+   "part": "E",
+   "title": {
+    "en": "Speed",
+    "zh": "速度"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "What speed means",
+      "zh": "速度是什么意思"
+     },
+     "points": [
+      {
+       "en": "Speed tells you how far something travels in a certain amount of time.",
+       "zh": "速度告诉你一个物体在一定时间内走了多远。"
+      },
+      {
+       "en": "The formula is: speed = distance ÷ time.",
+       "zh": "公式是：速度 = 距离 ÷ 时间。"
+      },
+      {
+       "en": "Units: metres per second (m/s) or kilometres per hour (km/h). Distance in metres and time in seconds gives m/s.",
+       "zh": "单位：米每秒（m/s）或千米每小时（km/h）。距离用米、时间用秒，得到的就是 m/s。"
+      }
+     ],
+     "remember": {
+      "en": "speed = distance ÷ time",
+      "zh": "速度 = 距离 ÷ 时间"
+     },
+     "quick": {
+      "q": "A cyclist rides 100 m in 20 s. What is her speed?",
+      "qzh": "一个骑车的人 20 秒骑了 100 米。她的速度是多少？",
+      "options": [
+       "5 m/s",
+       "2000 m/s",
+       "0.2 m/s"
+      ],
+      "answer": 0,
+      "ozh": {
+       "5 m/s": "5 m/s",
+       "2000 m/s": "2000 m/s",
+       "0.2 m/s": "0.2 m/s"
+      },
+      "why": {
+       "en": "speed = distance ÷ time = 100 m ÷ 20 s = 5 m/s.",
+       "zh": "速度 = 距离 ÷ 时间 = 100 米 ÷ 20 秒 = 5 m/s。"
+      },
+      "wrong": {
+       "2000 m/s": {
+        "en": "That is 100 × 20. Speed means DIVIDE distance by time.",
+        "zh": "这是 100 × 20。速度要用距离除以时间。"
+       },
+       "0.2 m/s": {
+        "en": "That is 20 ÷ 100, the wrong way round. Distance goes on top: 100 ÷ 20.",
+        "zh": "这是 20 ÷ 100，反了。距离在上面：100 ÷ 20。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A sprinter runs 100 m in 10 s. Speed = 100 ÷ 10 = 10 m/s. A car on a motorway at 30 m/s is three times faster.",
+       "zh": "一个短跑运动员 10 秒跑 100 米。速度 = 100 ÷ 10 = 10 m/s。高速公路上 30 m/s 的汽车快 3 倍。"
+      },
+      "more": [
+       {
+        "en": "Walking speed is about 1.5 m/s",
+        "zh": "走路速度大约是 1.5 m/s"
+       },
+       {
+        "en": "Always write the unit: m/s",
+        "zh": "一定要写单位：m/s"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Speed is distance divided by time. If you go 100 metres in 20 seconds, your speed is 5 metres per second.",
+       "zh": "速度是距离除以时间。如果你 20 秒走 100 米，速度就是每秒 5 米。"
+      },
+      "show": {
+       "en": "Write the speed formula and work out the speed of someone who walks 60 m in 30 s.",
+       "zh": "写出速度公式，算出 30 秒走 60 米的人的速度。"
+      }
+     },
+     "img": {
+      "src": "lyra/e1-speed.svg",
+      "alt": {
+       "en": "Distance-time graph with three lines",
+       "zh": "有三条线的距离-时间图"
+      },
+      "caption": {
+       "en": "Steeper line = faster.",
+       "zh": "线越陡 = 越快。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Rearranging the formula",
+      "zh": "变换公式"
+     },
+     "points": [
+      {
+       "en": "If you know speed and time, find distance: distance = speed × time.",
+       "zh": "知道速度和时间，求距离：距离 = 速度 × 时间。"
+      },
+      {
+       "en": "If you know distance and speed, find time: time = distance ÷ speed.",
+       "zh": "知道距离和速度，求时间：时间 = 距离 ÷ 速度。"
+      },
+      {
+       "en": "A formula triangle helps: distance on top, speed and time on the bottom. Cover the one you want.",
+       "zh": "公式三角形可以帮忙：距离在上，速度和时间在下。遮住你要求的那一个。"
+      }
+     ],
+     "remember": {
+      "en": "d = s × t,  s = d ÷ t,  t = d ÷ s",
+      "zh": "距离 = 速度 × 时间，速度 = 距离 ÷ 时间，时间 = 距离 ÷ 速度"
+     },
+     "quick": {
+      "q": "A car travels at 20 m/s for 30 s. How far does it go?",
+      "qzh": "一辆车以 20 m/s 的速度行驶了 30 秒。它走了多远？",
+      "options": [
+       "600 m",
+       "1.5 m",
+       "50 m"
+      ],
+      "answer": 0,
+      "ozh": {
+       "600 m": "600 米",
+       "1.5 m": "1.5 米",
+       "50 m": "50 米"
+      },
+      "why": {
+       "en": "distance = speed × time = 20 m/s × 30 s = 600 m.",
+       "zh": "距离 = 速度 × 时间 = 20 m/s × 30 秒 = 600 米。"
+      },
+      "wrong": {
+       "1.5 m": {
+        "en": "That is 30 ÷ 20. For distance you MULTIPLY speed by time.",
+        "zh": "这是 30 ÷ 20。求距离要用速度乘时间。"
+       },
+       "50 m": {
+        "en": "That is 20 + 30. Speed and time are multiplied, not added.",
+        "zh": "这是 20 + 30。速度和时间要相乘，不是相加。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A bus goes 1800 m at 12 m/s. time = distance ÷ speed = 1800 ÷ 12 = 150 s, which is 2 minutes 30 seconds.",
+       "zh": "一辆公交车以 12 m/s 走了 1800 米。时间 = 距离 ÷ 速度 = 1800 ÷ 12 = 150 秒，也就是 2 分 30 秒。"
+      },
+      "more": [
+       {
+        "en": "Check the units match before you calculate",
+        "zh": "计算前先检查单位是否一致"
+       },
+       {
+        "en": "Change minutes to seconds: 1 min = 60 s",
+        "zh": "把分钟换成秒：1 分钟 = 60 秒"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Distance is speed times time. Time is distance divided by speed. The formula triangle helps you remember.",
+       "zh": "距离是速度乘时间。时间是距离除以速度。公式三角形帮你记住。"
+      },
+      "show": {
+       "en": "Draw the formula triangle and use it to find how far you go at 4 m/s for 50 s.",
+       "zh": "画出公式三角形，用它算出以 4 m/s 走 50 秒能走多远。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Distance-time graphs",
+      "zh": "距离-时间图"
+     },
+     "points": [
+      {
+       "en": "Distance goes up the side (y-axis) and time goes along the bottom (x-axis).",
+       "zh": "距离在竖轴（y 轴），时间在横轴（x 轴）。"
+      },
+      {
+       "en": "A flat (horizontal) line means the object has STOPPED. A straight sloping line means a steady speed.",
+       "zh": "平的（水平）线表示物体停住了。斜的直线表示匀速。"
+      },
+      {
+       "en": "The steeper the line, the faster it is going. The gradient (slope) of the line is the speed.",
+       "zh": "线越陡，走得越快。线的斜率就是速度。"
+      }
+     ],
+     "remember": {
+      "en": "Flat = stopped. Steep = fast. Gradient = speed.",
+      "zh": "平 = 停住。陡 = 快。斜率 = 速度。"
+     },
+     "quick": {
+      "q": "On a distance-time graph, a flat horizontal line means...",
+      "qzh": "在距离-时间图上，一条水平的线表示……",
+      "options": [
+       "the object has stopped",
+       "the object moves at a steady speed",
+       "the object is speeding up"
+      ],
+      "answer": 0,
+      "ozh": {
+       "the object has stopped": "物体停住了",
+       "the object moves at a steady speed": "物体匀速运动",
+       "the object is speeding up": "物体在加速"
+      },
+      "why": {
+       "en": "Time goes on but the distance does not change, so the object is not moving.",
+       "zh": "时间在走，但距离没变，所以物体没在动。"
+      },
+      "wrong": {
+       "the object moves at a steady speed": {
+        "en": "A steady speed is a straight SLOPING line. A flat line shows no distance gained.",
+        "zh": "匀速是一条斜的直线。平线表示距离没有增加。"
+       },
+       "the object is speeding up": {
+        "en": "Speeding up shows as a CURVE getting steeper. A flat line means no movement.",
+        "zh": "加速是一条越来越陡的曲线。平线表示没动。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Lyra walks to the shop (sloping line), waits 5 minutes in a queue (flat line), then runs home (steeper line going back down).",
+       "zh": "Lyra 走去商店（斜线），排队等了 5 分钟（平线），然后跑回家（更陡、往下的线）。"
+      },
+      "more": [
+       {
+        "en": "Line going back down = coming back to the start",
+        "zh": "线往下 = 回到起点"
+       },
+       {
+        "en": "Gradient = change in distance ÷ change in time",
+        "zh": "斜率 = 距离的变化 ÷ 时间的变化"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "On a distance-time graph, flat means stopped, a straight slope means steady speed, and steeper means faster.",
+       "zh": "在距离-时间图上，平表示停住，直的斜线表示匀速，越陡越快。"
+      },
+      "show": {
+       "en": "Sketch a distance-time graph of your journey to a friend's house with one stop on the way.",
+       "zh": "画一个你去朋友家的距离-时间图，路上停一次。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "E2",
+   "part": "E",
+   "title": {
+    "en": "Balanced and Unbalanced Forces",
+    "zh": "平衡力与不平衡力"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Forces are pushes and pulls",
+      "zh": "力就是推和拉"
+     },
+     "points": [
+      {
+       "en": "A force is a push or a pull. It is measured in newtons (N) with a newtonmeter (a spring balance).",
+       "zh": "力是推或拉。单位是牛顿（N），用测力计（弹簧秤）测量。"
+      },
+      {
+       "en": "Contact forces need touching: friction, air resistance, upthrust, normal (reaction) force.",
+       "zh": "接触力需要接触：摩擦力、空气阻力、浮力、支持力（反作用力）。"
+      },
+      {
+       "en": "Non-contact forces act at a distance: gravity (weight), magnetic force, electrostatic force.",
+       "zh": "非接触力隔着距离起作用：重力（重量）、磁力、静电力。"
+      }
+     ],
+     "remember": {
+      "en": "Force in newtons (N). Arrow length shows size, arrow points the way it acts.",
+      "zh": "力的单位是牛顿（N）。箭头长短表示大小，箭头方向表示力的方向。"
+     },
+     "quick": {
+      "q": "Which of these is a non-contact force?",
+      "qzh": "下面哪个是非接触力？",
+      "options": [
+       "gravity",
+       "friction",
+       "air resistance"
+      ],
+      "answer": 0,
+      "ozh": {
+       "gravity": "重力",
+       "friction": "摩擦力",
+       "air resistance": "空气阻力"
+      },
+      "why": {
+       "en": "Gravity pulls you down even when you are in the air, without touching the Earth.",
+       "zh": "就算你在空中，不接触地球，重力也把你往下拉。"
+      },
+      "wrong": {
+       "friction": {
+        "en": "Friction needs two surfaces touching, so it is a contact force.",
+        "zh": "摩擦力需要两个表面接触，所以是接触力。"
+       },
+       "air resistance": {
+        "en": "Air resistance needs the air to touch the moving object, so it is a contact force.",
+        "zh": "空气阻力需要空气接触运动的物体，所以是接触力。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Kicking a football: your foot pushes it (contact). As it flies, gravity pulls it down (non-contact) and air resistance slows it (contact).",
+       "zh": "踢足球：脚推球（接触力）。球飞的时候，重力把它往下拉（非接触力），空气阻力让它变慢（接触力）。"
+      },
+      "more": [
+       {
+        "en": "Weight is a force, so it is in newtons, not kg",
+        "zh": "重量是力，单位是牛顿，不是千克"
+       },
+       {
+        "en": "On Earth, 1 kg weighs about 10 N",
+        "zh": "在地球上，1 千克大约重 10 牛"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "A force is a push or pull measured in newtons. Some forces need touching, like friction. Some act at a distance, like gravity.",
+       "zh": "力是推或拉，单位是牛顿。有的力需要接触，比如摩擦力。有的力隔着距离，比如重力。"
+      },
+      "show": {
+       "en": "Draw a falling apple and label the forces on it with arrows.",
+       "zh": "画一个正在掉落的苹果，用箭头标出它受到的力。"
+      }
+     },
+     "img": {
+      "src": "lyra/e2-forces.svg",
+      "alt": {
+       "en": "Force arrows on a box",
+       "zh": "箱子上的力的箭头"
+      },
+      "caption": {
+       "en": "Add arrows the same way, subtract opposite ways.",
+       "zh": "同方向相加，反方向相减。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Resultant force",
+      "zh": "合力"
+     },
+     "points": [
+      {
+       "en": "The resultant force is the single force that has the same effect as all the forces together.",
+       "zh": "合力是和所有的力加在一起效果一样的那一个力。"
+      },
+      {
+       "en": "Forces in the SAME direction: add them. Forces in OPPOSITE directions: subtract the smaller from the bigger.",
+       "zh": "同方向的力：相加。反方向的力：大的减小的。"
+      },
+      {
+       "en": "The resultant acts in the direction of the bigger force.",
+       "zh": "合力的方向和较大的那个力一样。"
+      }
+     ],
+     "remember": {
+      "en": "Same way: add. Opposite ways: subtract. Direction of the bigger one.",
+      "zh": "同向相加，反向相减，方向跟大的那个。"
+     },
+     "quick": {
+      "q": "A box has 15 N pushing left and 9 N pushing right. What is the resultant force?",
+      "qzh": "一个箱子受 15 牛向左的推力和 9 牛向右的推力。合力是多少？",
+      "options": [
+       "6 N to the left",
+       "24 N to the left",
+       "6 N to the right"
+      ],
+      "answer": 0,
+      "ozh": {
+       "6 N to the left": "向左 6 牛",
+       "24 N to the left": "向左 24 牛",
+       "6 N to the right": "向右 6 牛"
+      },
+      "why": {
+       "en": "Opposite directions, so subtract: 15 N − 9 N = 6 N. The bigger force is to the left, so 6 N to the left.",
+       "zh": "方向相反，所以相减：15 牛 − 9 牛 = 6 牛。大的力向左，所以是向左 6 牛。"
+      },
+      "wrong": {
+       "24 N to the left": {
+        "en": "That adds them. The forces are opposite, so you subtract.",
+        "zh": "这是相加了。两个力方向相反，要相减。"
+       },
+       "6 N to the right": {
+        "en": "The size is right, but the bigger force (15 N) is to the left.",
+        "zh": "大小对了，但大的力（15 牛）是向左的。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Tug of war: Team A pulls with 500 N, Team B with 450 N. Resultant = 500 − 450 = 50 N towards Team A, so Team A wins.",
+       "zh": "拔河：A 队用 500 牛拉，B 队用 450 牛拉。合力 = 500 − 450 = 50 牛，朝 A 队，所以 A 队赢。"
+      },
+      "more": [
+       {
+        "en": "Two people pushing a car the same way: 200 N + 300 N = 500 N",
+        "zh": "两个人同方向推车：200 牛 + 300 牛 = 500 牛"
+       },
+       {
+        "en": "Always give the direction too",
+        "zh": "一定也要写方向"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "To find the resultant force, add forces going the same way and subtract forces going opposite ways.",
+       "zh": "求合力：同方向的力相加，反方向的力相减。"
+      },
+      "show": {
+       "en": "Draw a tug of war with two arrows and work out the resultant force.",
+       "zh": "画一场拔河，画两个箭头，算出合力。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Balanced or unbalanced?",
+      "zh": "平衡还是不平衡？"
+     },
+     "points": [
+      {
+       "en": "BALANCED forces: the resultant is 0 N. A still object stays still. A moving object keeps the same speed in the same direction.",
+       "zh": "平衡力：合力是 0 牛。静止的物体保持静止。运动的物体保持同样的速度和方向。"
+      },
+      {
+       "en": "UNBALANCED forces: the resultant is not zero. The object speeds up, slows down or changes direction.",
+       "zh": "不平衡力：合力不是零。物体会加速、减速或改变方向。"
+      },
+      {
+       "en": "A skydiver falling at a steady speed (terminal velocity) has balanced forces: weight = air resistance.",
+       "zh": "以稳定速度下落的跳伞者（终端速度）受平衡力：重力 = 空气阻力。"
+      }
+     ],
+     "remember": {
+      "en": "Balanced = no change in motion. Unbalanced = change in speed or direction.",
+      "zh": "平衡 = 运动不变。不平衡 = 速度或方向改变。"
+     },
+     "quick": {
+      "q": "A book is resting on a table. The forces on it are...",
+      "qzh": "一本书放在桌子上。它受的力是……",
+      "options": [
+       "balanced",
+       "unbalanced",
+       "there are no forces on it"
+      ],
+      "answer": 0,
+      "ozh": {
+       "balanced": "平衡的",
+       "unbalanced": "不平衡的",
+       "there are no forces on it": "它不受任何力"
+      },
+      "why": {
+       "en": "Its weight pulls down and the table pushes up with an equal force, so the resultant is 0 N and it stays still.",
+       "zh": "重力向下拉，桌子用同样大的力向上推，所以合力是 0 牛，书保持静止。"
+      },
+      "wrong": {
+       "unbalanced": {
+        "en": "Unbalanced forces would make the book start to move. It stays still, so the forces are balanced.",
+        "zh": "不平衡的力会让书动起来。书没动，所以力是平衡的。"
+       },
+       "there are no forces on it": {
+        "en": "Gravity always pulls on the book. The table pushes back up with the same size force.",
+        "zh": "重力一直拉着书。桌子用同样大的力往上推。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A plane flying level at a steady speed: thrust = drag and lift = weight. All forces balanced, so the speed does not change.",
+       "zh": "一架水平匀速飞行的飞机：推力 = 阻力，升力 = 重力。所有的力都平衡，所以速度不变。"
+      },
+      "more": [
+       {
+        "en": "Balanced does NOT always mean still",
+        "zh": "平衡不一定是静止"
+       },
+       {
+        "en": "A car braking has an unbalanced force backwards",
+        "zh": "刹车的汽车受到向后的不平衡力"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "When forces are balanced, motion does not change. When they are unbalanced, the object speeds up, slows down or turns.",
+       "zh": "力平衡时，运动不变。力不平衡时，物体会加速、减速或转弯。"
+      },
+      "show": {
+       "en": "Draw a skydiver at steady speed with two equal arrows, and explain why the speed stays the same.",
+       "zh": "画一个匀速下落的跳伞者，画两个一样长的箭头，解释为什么速度不变。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "E3",
+   "part": "E",
+   "title": {
+    "en": "Pressure",
+    "zh": "压强"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "What is pressure?",
+      "zh": "什么是压强？"
+     },
+     "points": [
+      {
+       "en": "Pressure is how much force presses on each unit of area.",
+       "zh": "压强是每单位面积上受到多大的力。"
+      },
+      {
+       "en": "pressure = force ÷ area. Units: N/m² (also called pascals, Pa) or N/cm².",
+       "zh": "压强 = 力 ÷ 面积。单位：N/m²（也叫帕斯卡，Pa）或 N/cm²。"
+      },
+      {
+       "en": "The SAME force on a SMALLER area gives a BIGGER pressure. On a bigger area, the pressure is smaller.",
+       "zh": "同样的力压在更小的面积上，压强更大。压在更大的面积上，压强更小。"
+      }
+     ],
+     "remember": {
+      "en": "pressure = force ÷ area",
+      "zh": "压强 = 力 ÷ 面积"
+     },
+     "quick": {
+      "q": "Why do snowshoes stop you sinking into snow?",
+      "qzh": "为什么雪鞋能让你不陷进雪里？",
+      "options": [
+       "Bigger area, so less pressure",
+       "They make you lighter",
+       "Smaller area, so more pressure"
+      ],
+      "answer": 0,
+      "ozh": {
+       "Bigger area, so less pressure": "面积更大，所以压强更小",
+       "They make you lighter": "它们让你变轻",
+       "Smaller area, so more pressure": "面积更小，所以压强更大"
+      },
+      "why": {
+       "en": "Your weight is spread over a bigger area, so the pressure on the snow is smaller.",
+       "zh": "你的重量分散在更大的面积上，所以对雪的压强更小。"
+      },
+      "wrong": {
+       "They make you lighter": {
+        "en": "Your weight (force) stays the same. Only the area changes.",
+        "zh": "你的重量（力）不变，只是面积变了。"
+       },
+       "Smaller area, so more pressure": {
+        "en": "Snowshoes have a BIGGER area, not smaller. More pressure would make you sink more.",
+        "zh": "雪鞋的面积更大，不是更小。压强更大会让你陷得更深。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A drawing pin: you push the wide flat end (big area, low pressure on your thumb). The sharp point has a tiny area, so the pressure is huge and it goes into the board.",
+       "zh": "图钉：你按宽平的那头（面积大，拇指受的压强小）。尖头面积很小，压强很大，所以能扎进木板。"
+      },
+      "more": [
+       {
+        "en": "Camels have wide feet for sand",
+        "zh": "骆驼的脚很宽，适合走沙地"
+       },
+       {
+        "en": "Tractors have wide tyres for soft fields",
+        "zh": "拖拉机的轮胎很宽，适合软田地"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Pressure is force divided by area. The same force on a small area gives a big pressure.",
+       "zh": "压强是力除以面积。同样的力压在小面积上，压强就大。"
+      },
+      "show": {
+       "en": "Draw a high-heeled shoe and a flat trainer and explain which presses harder on the floor.",
+       "zh": "画一只高跟鞋和一只平底运动鞋，解释哪个对地面的压强更大。"
+      }
+     },
+     "img": {
+      "src": "lyra/e3-pressure.svg",
+      "alt": {
+       "en": "Same weight on a small and a large area",
+       "zh": "同样的重量压在小面积和大面积上"
+      },
+      "caption": {
+       "en": "Small area, big pressure.",
+       "zh": "面积小，压强大。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Calculating pressure",
+      "zh": "计算压强"
+     },
+     "points": [
+      {
+       "en": "Step 1: write the formula, pressure = force ÷ area.",
+       "zh": "第 1 步：写公式，压强 = 力 ÷ 面积。"
+      },
+      {
+       "en": "Step 2: put the numbers in. Step 3: give the unit. Force in N and area in m² gives N/m².",
+       "zh": "第 2 步：代入数字。第 3 步：写单位。力用牛、面积用 m²，得到 N/m²。"
+      },
+      {
+       "en": "Example: a box of weight 600 N on a base of 2 m². Pressure = 600 ÷ 2 = 300 N/m².",
+       "zh": "例子：一个重 600 牛的箱子，底面积 2 m²。压强 = 600 ÷ 2 = 300 N/m²。"
+      }
+     ],
+     "remember": {
+      "en": "Formula, numbers, unit.",
+      "zh": "公式，数字，单位。"
+     },
+     "quick": {
+      "q": "A force of 80 N acts on an area of 4 m². What is the pressure?",
+      "qzh": "80 牛的力作用在 4 m² 的面积上。压强是多少？",
+      "options": [
+       "20 N/m²",
+       "320 N/m²",
+       "0.05 N/m²"
+      ],
+      "answer": 0,
+      "ozh": {
+       "20 N/m²": "20 N/m²",
+       "320 N/m²": "320 N/m²",
+       "0.05 N/m²": "0.05 N/m²"
+      },
+      "why": {
+       "en": "pressure = force ÷ area = 80 N ÷ 4 m² = 20 N/m².",
+       "zh": "压强 = 力 ÷ 面积 = 80 牛 ÷ 4 m² = 20 N/m²。"
+      },
+      "wrong": {
+       "320 N/m²": {
+        "en": "That is 80 × 4. Pressure means DIVIDE force by area.",
+        "zh": "这是 80 × 4。压强要用力除以面积。"
+       },
+       "0.05 N/m²": {
+        "en": "That is 4 ÷ 80, the wrong way round. Force goes on top.",
+        "zh": "这是 4 ÷ 80，反了。力在上面。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A brick weighing 50 N stands on an end of 10 cm². Pressure = 50 ÷ 10 = 5 N/cm². Laid flat on a 200 cm² face, pressure = 50 ÷ 200 = 0.25 N/cm².",
+       "zh": "一块重 50 牛的砖竖着放，底面 10 cm²。压强 = 50 ÷ 10 = 5 N/cm²。平放在 200 cm² 的面上，压强 = 50 ÷ 200 = 0.25 N/cm²。"
+      },
+      "more": [
+       {
+        "en": "Area in cm² gives N/cm²",
+        "zh": "面积用 cm²，得到 N/cm²"
+       },
+       {
+        "en": "1 Pa = 1 N/m²",
+        "zh": "1 帕 = 1 N/m²"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "To calculate pressure, divide the force in newtons by the area. Always finish with the unit.",
+       "zh": "计算压强，就用力（牛）除以面积。最后一定要写单位。"
+      },
+      "show": {
+       "en": "Work out the pressure of a 600 N person standing on 0.03 m² of shoe sole.",
+       "zh": "算出一个 600 牛的人站在 0.03 m² 鞋底上的压强。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Pressure in liquids and gases",
+      "zh": "液体和气体中的压强"
+     },
+     "points": [
+      {
+       "en": "Pressure in a liquid gets bigger the deeper you go, because there is more water above pushing down.",
+       "zh": "液体中越深压强越大，因为上面压着的水更多。"
+      },
+      {
+       "en": "Liquid pressure pushes in ALL directions. Water squirts furthest from the lowest hole in a bottle.",
+       "zh": "液体压强向各个方向推。瓶子上最低的孔喷水最远。"
+      },
+      {
+       "en": "Air pressure (atmospheric pressure) gets SMALLER as you go higher, because there is less air above you.",
+       "zh": "大气压越往高处越小，因为你上面的空气更少。"
+      }
+     ],
+     "remember": {
+      "en": "Deeper = more liquid pressure. Higher = less air pressure.",
+      "zh": "越深液体压强越大。越高气压越小。"
+     },
+     "quick": {
+      "q": "A tall bottle has three holes. Water squirts furthest from which hole?",
+      "qzh": "一个高瓶子上有三个孔。哪个孔喷水最远？",
+      "options": [
+       "the bottom hole",
+       "the top hole",
+       "the middle hole"
+      ],
+      "answer": 0,
+      "ozh": {
+       "the bottom hole": "最下面的孔",
+       "the top hole": "最上面的孔",
+       "the middle hole": "中间的孔"
+      },
+      "why": {
+       "en": "The bottom hole is deepest, with the most water above it, so the pressure there is biggest.",
+       "zh": "最下面的孔最深，上面的水最多，所以那里的压强最大。"
+      },
+      "wrong": {
+       "the top hole": {
+        "en": "The top hole has the least water above it, so the pressure is smallest there.",
+        "zh": "最上面的孔上方水最少，所以压强最小。"
+       },
+       "the middle hole": {
+        "en": "The middle hole has some water above it, but the bottom hole has more.",
+        "zh": "中间的孔上方有一些水，但最下面的孔上方更多。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Dams are thicker at the bottom than at the top, because the water pressure is biggest at the bottom.",
+       "zh": "水坝底部比顶部厚，因为底部的水压最大。"
+      },
+      "more": [
+       {
+        "en": "Your ears pop on a plane as air pressure changes",
+        "zh": "坐飞机时气压变化，耳朵会“嘭”一下"
+       },
+       {
+        "en": "Divers feel more pressure the deeper they go",
+        "zh": "潜水员越往下压力越大"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "In liquids, pressure grows with depth and pushes every way. In air, pressure falls as you go higher.",
+       "zh": "在液体中，压强随深度增大，向各个方向推。在空气中，越高气压越小。"
+      },
+      "show": {
+       "en": "Draw a dam and show why it is thicker at the bottom.",
+       "zh": "画一座水坝，说明为什么它底部更厚。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "E4",
+   "part": "E",
+   "title": {
+    "en": "Energy Stores and Transfers",
+    "zh": "能量的储存与转移"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Energy stores",
+      "zh": "能量的储存方式"
+     },
+     "points": [
+      {
+       "en": "Energy is measured in joules (J). It is kept in different STORES.",
+       "zh": "能量的单位是焦耳（J）。能量存放在不同的“储存方式”里。"
+      },
+      {
+       "en": "Kinetic (anything moving), gravitational potential (anything raised up), elastic (stretched or squashed), thermal (hot things).",
+       "zh": "动能（运动的物体）、重力势能（被举高的物体）、弹性势能（被拉长或压缩的物体）、热能（热的物体）。"
+      },
+      {
+       "en": "Chemical (food, fuel, batteries), nuclear (inside atoms), magnetic and electrostatic.",
+       "zh": "化学能（食物、燃料、电池）、核能（原子内部）、磁能和静电能。"
+      }
+     ],
+     "remember": {
+      "en": "Moving = kinetic. High up = gravitational potential. Stretched = elastic. Food and fuel = chemical.",
+      "zh": "运动 = 动能。高处 = 重力势能。拉伸 = 弹性势能。食物和燃料 = 化学能。"
+     },
+     "quick": {
+      "q": "A stretched rubber band stores energy in which store?",
+      "qzh": "一根拉长的橡皮筋把能量存在哪种储存方式里？",
+      "options": [
+       "elastic",
+       "kinetic",
+       "chemical"
+      ],
+      "answer": 0,
+      "ozh": {
+       "elastic": "弹性势能",
+       "kinetic": "动能",
+       "chemical": "化学能"
+      },
+      "why": {
+       "en": "Anything stretched or squashed has energy in its elastic store.",
+       "zh": "任何被拉长或压缩的东西都有弹性势能。"
+      },
+      "wrong": {
+       "kinetic": {
+        "en": "Kinetic is for moving things. The band is still while you hold it stretched.",
+        "zh": "动能是运动物体的。你拉着它时橡皮筋是静止的。"
+       },
+       "chemical": {
+        "en": "Chemical stores are in food, fuels and batteries, not in a stretched band.",
+        "zh": "化学能在食物、燃料和电池里，不在拉长的橡皮筋里。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A bow and arrow: the pulled bow has an elastic store. When released, the energy goes to the kinetic store of the arrow.",
+       "zh": "弓箭：拉开的弓有弹性势能。放开后，能量转到箭的动能里。"
+      },
+      "more": [
+       {
+        "en": "A hot cup of tea: thermal store",
+        "zh": "一杯热茶：热能"
+       },
+       {
+        "en": "A book on a high shelf: gravitational potential store",
+        "zh": "高架子上的书：重力势能"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Energy is kept in stores like kinetic, gravitational potential, elastic, thermal and chemical. It is measured in joules.",
+       "zh": "能量存在动能、重力势能、弹性势能、热能、化学能等储存方式里，单位是焦耳。"
+      },
+      "show": {
+       "en": "Draw 4 things in your room and label which energy store each one has.",
+       "zh": "画出你房间里的 4 样东西，标出每样的能量储存方式。"
+      }
+     },
+     "img": {
+      "src": "lyra/e4-energy.svg",
+      "alt": {
+       "en": "Energy flow in a torch",
+       "zh": "手电筒里的能量流动"
+      },
+      "caption": {
+       "en": "Chemical store to light and thermal.",
+       "zh": "化学能变成光和热。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Energy transfers",
+      "zh": "能量转移"
+     },
+     "points": [
+      {
+       "en": "Energy moves between stores in four ways: by heating, by forces (mechanical work), by electricity and by waves (light and sound).",
+       "zh": "能量在储存方式之间用四种方法转移：加热、力做功、电流、波（光和声音）。"
+      },
+      {
+       "en": "A torch: chemical store (battery) → by electricity → light, and the thermal store of the surroundings.",
+       "zh": "手电筒：化学能（电池）→ 通过电流 → 光，以及周围环境的热能。"
+      },
+      {
+       "en": "Lifting a bag onto a shelf: chemical store (your muscles) → by a force → gravitational potential store of the bag.",
+       "zh": "把包举到架子上：化学能（你的肌肉）→ 通过力 → 包的重力势能。"
+      }
+     ],
+     "remember": {
+      "en": "Store → transfer → store.",
+      "zh": "储存 → 转移 → 储存。"
+     },
+     "quick": {
+      "q": "When you lift a bag onto a high shelf, energy goes into which store of the bag?",
+      "qzh": "你把一个包举到高架子上，能量进入包的哪种储存方式？",
+      "options": [
+       "gravitational potential",
+       "elastic",
+       "nuclear"
+      ],
+      "answer": 0,
+      "ozh": {
+       "gravitational potential": "重力势能",
+       "elastic": "弹性势能",
+       "nuclear": "核能"
+      },
+      "why": {
+       "en": "The bag is now higher up, so it has more energy in its gravitational potential store.",
+       "zh": "包被举得更高了，所以它的重力势能更多了。"
+      },
+      "wrong": {
+       "elastic": {
+        "en": "Nothing is stretched or squashed. The bag is raised up.",
+        "zh": "没有东西被拉长或压缩。包是被举高了。"
+       },
+       "nuclear": {
+        "en": "Nuclear stores are inside atoms and do not change when you lift something.",
+        "zh": "核能在原子内部，举起东西不会改变它。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A kettle: energy is transferred by electricity to the thermal store of the water. Some also goes to the thermal store of the air around it.",
+       "zh": "电水壶：能量通过电流转移到水的热能里。一部分也到了周围空气的热能里。"
+      },
+      "more": [
+       {
+        "en": "A ball rolling uphill: kinetic → gravitational potential",
+        "zh": "球往上坡滚：动能 → 重力势能"
+       },
+       {
+        "en": "Rubbing hands: kinetic → thermal by friction",
+        "zh": "搓手：动能通过摩擦 → 热能"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Energy moves from one store to another by heating, forces, electricity or waves like light and sound.",
+       "zh": "能量通过加热、力、电流或光和声音这样的波，从一种储存方式转到另一种。"
+      },
+      "show": {
+       "en": "Draw an energy flow diagram for a phone charging and then playing music.",
+       "zh": "画一个手机充电再放音乐的能量流动图。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Energy is never used up",
+      "zh": "能量不会用完"
+     },
+     "points": [
+      {
+       "en": "Conservation of energy: energy cannot be created or destroyed, only transferred from one store to another.",
+       "zh": "能量守恒：能量不能被创造或消灭，只能从一种储存方式转移到另一种。"
+      },
+      {
+       "en": "Useful energy goes where we want it. Wasted energy usually spreads out as heat to the surroundings.",
+       "zh": "有用的能量去了我们想要的地方。浪费的能量通常以热的形式散到周围。"
+      },
+      {
+       "en": "Efficiency = useful energy out ÷ total energy in × 100%. A lamp that turns 100 J into 20 J of light is 20% efficient.",
+       "zh": "效率 = 输出的有用能量 ÷ 输入的总能量 × 100%。一盏灯把 100 焦变成 20 焦的光，效率是 20%。"
+      }
+     ],
+     "remember": {
+      "en": "Total in = useful out + wasted out.",
+      "zh": "总输入 = 有用输出 + 浪费输出。"
+     },
+     "quick": {
+      "q": "A motor takes in 200 J and gives out 150 J of useful energy. How much is wasted?",
+      "qzh": "一个电动机输入 200 焦，输出 150 焦有用能量。浪费了多少？",
+      "options": [
+       "50 J",
+       "350 J",
+       "150 J"
+      ],
+      "answer": 0,
+      "ozh": {
+       "50 J": "50 焦",
+       "350 J": "350 焦",
+       "150 J": "150 焦"
+      },
+      "why": {
+       "en": "Total in = useful + wasted, so wasted = 200 J − 150 J = 50 J.",
+       "zh": "总输入 = 有用 + 浪费，所以浪费 = 200 焦 − 150 焦 = 50 焦。"
+      },
+      "wrong": {
+       "350 J": {
+        "en": "That adds them. The useful and wasted parts together make the 200 J that went in.",
+        "zh": "这是相加了。有用和浪费加起来才是输入的 200 焦。"
+       },
+       "150 J": {
+        "en": "150 J is the useful energy, not the wasted energy.",
+        "zh": "150 焦是有用能量，不是浪费的能量。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "An LED bulb wastes much less energy as heat than an old filament bulb, so it is more efficient and cheaper to run.",
+       "zh": "LED 灯以热的形式浪费的能量比老式钨丝灯少得多，所以效率更高，用起来更省钱。"
+      },
+      "more": [
+       {
+        "en": "Energy is not lost, it spreads out",
+        "zh": "能量没有消失，只是散开了"
+       },
+       {
+        "en": "Efficiency is never more than 100%",
+        "zh": "效率永远不会超过 100%"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Energy is never created or destroyed. Some becomes useful and some is wasted, usually as heat.",
+       "zh": "能量不会被创造或消灭。一部分变成有用的，一部分被浪费，通常变成热。"
+      },
+      "show": {
+       "en": "Draw a lamp with arrows: 100 J in, 20 J light out, 80 J heat out.",
+       "zh": "画一盏灯，画箭头：输入 100 焦，输出 20 焦光，80 焦热。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "E5",
+   "part": "E",
+   "title": {
+    "en": "Electric Circuits",
+    "zh": "电路"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Current and circuit symbols",
+      "zh": "电流和电路符号"
+     },
+     "points": [
+      {
+       "en": "Current is the flow of electric charge around a circuit. It needs a complete loop with no gaps.",
+       "zh": "电流是电荷在电路里的流动。电路必须是一个没有缺口的完整回路。"
+      },
+      {
+       "en": "Current is measured in amps (A) with an AMMETER, connected in series (in the loop).",
+       "zh": "电流的单位是安培（A），用电流表测量，电流表要串联在回路里。"
+      },
+      {
+       "en": "Learn the symbols: cell, battery (two or more cells), lamp, switch, ammeter, voltmeter.",
+       "zh": "要记住这些符号：电池、电池组（两个或更多电池）、灯泡、开关、电流表、电压表。"
+      }
+     ],
+     "remember": {
+      "en": "Current = flow of charge, in amps (A), ammeter in series.",
+      "zh": "电流 = 电荷的流动，单位安培（A），电流表串联。"
+     },
+     "quick": {
+      "q": "An ammeter measures...",
+      "qzh": "电流表测量的是……",
+      "options": [
+       "current",
+       "voltage",
+       "resistance"
+      ],
+      "answer": 0,
+      "ozh": {
+       "current": "电流",
+       "voltage": "电压",
+       "resistance": "电阻"
+      },
+      "why": {
+       "en": "An AMmeter measures current in AMps. It goes in series, in the loop.",
+       "zh": "电流表（ammeter）测电流，单位安培（amps）。它要串联在回路里。"
+      },
+      "wrong": {
+       "voltage": {
+        "en": "Voltage is measured by a voltmeter, connected in parallel.",
+        "zh": "电压用电压表测量，要并联。"
+       },
+       "resistance": {
+        "en": "Resistance is worked out from voltage ÷ current. An ammeter only gives current.",
+        "zh": "电阻是用电压 ÷ 电流算出来的。电流表只测电流。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Open the switch and the loop has a gap: no current flows and the lamp goes off. Close it and the lamp lights.",
+       "zh": "打开开关，回路有了缺口：没有电流，灯就灭了。闭合开关，灯就亮了。"
+      },
+      "more": [
+       {
+        "en": "Charge is not used up by a lamp",
+        "zh": "电荷不会被灯泡用完"
+       },
+       {
+        "en": "The cell gives the push, the charge flows round",
+        "zh": "电池提供推动力，电荷绕着流动"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Current is charge flowing round a complete circuit. It is measured in amps with an ammeter in series.",
+       "zh": "电流是电荷在完整电路里流动。用串联的电流表测量，单位是安培。"
+      },
+      "show": {
+       "en": "Draw a circuit with a cell, a switch, a lamp and an ammeter using the proper symbols.",
+       "zh": "用正确的符号画一个有电池、开关、灯泡和电流表的电路。"
+      }
+     },
+     "img": {
+      "src": "lyra/e5-circuits.svg",
+      "alt": {
+       "en": "A series circuit and a parallel circuit",
+       "zh": "串联电路和并联电路"
+      },
+      "caption": {
+       "en": "One loop, or branches.",
+       "zh": "一个回路，或者分支。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Series and parallel circuits",
+      "zh": "串联和并联电路"
+     },
+     "points": [
+      {
+       "en": "SERIES: one loop. The current is the same everywhere. If one lamp breaks, they ALL go out.",
+       "zh": "串联：只有一个回路。各处电流都一样。一个灯坏了，所有灯都灭。"
+      },
+      {
+       "en": "PARALLEL: two or more branches. The current splits, and the branch currents add up to the main current.",
+       "zh": "并联：两条或更多支路。电流分开，各支路电流加起来等于干路电流。"
+      },
+      {
+       "en": "In parallel, if one lamp breaks the others stay on. That is why house lights are wired in parallel.",
+       "zh": "并联时，一个灯坏了其他的还亮着。所以家里的灯是并联的。"
+      }
+     ],
+     "remember": {
+      "en": "Series: same current everywhere. Parallel: current splits and adds up.",
+      "zh": "串联：各处电流相同。并联：电流分开，再加起来。"
+     },
+     "quick": {
+      "q": "In a parallel circuit, the branches carry 2 A and 3 A. What is the main current?",
+      "qzh": "在一个并联电路里，两条支路的电流是 2 安和 3 安。干路电流是多少？",
+      "options": [
+       "5 A",
+       "1 A",
+       "6 A"
+      ],
+      "answer": 0,
+      "ozh": {
+       "5 A": "5 安",
+       "1 A": "1 安",
+       "6 A": "6 安"
+      },
+      "why": {
+       "en": "The branch currents add up to the main current: 2 A + 3 A = 5 A.",
+       "zh": "支路电流加起来等于干路电流：2 安 + 3 安 = 5 安。"
+      },
+      "wrong": {
+       "1 A": {
+        "en": "That is 3 − 2. In parallel the branch currents ADD up.",
+        "zh": "这是 3 − 2。并联时支路电流要相加。"
+       },
+       "6 A": {
+        "en": "That is 2 × 3. You add the branch currents, not multiply.",
+        "zh": "这是 2 × 3。支路电流要相加，不是相乘。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Old fairy lights were in series: one broken bulb and the whole string went dark. Room lights are in parallel, so each one works on its own.",
+       "zh": "老式的串串灯是串联的：坏一个灯泡，整串都灭。房间里的灯是并联的，所以每个都能单独工作。"
+      },
+      "more": [
+       {
+        "en": "Series: switch anywhere turns all off",
+        "zh": "串联：任何位置的开关都能关掉全部"
+       },
+       {
+        "en": "Parallel: each branch can have its own switch",
+        "zh": "并联：每条支路可以有自己的开关"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "In series there is one loop and the same current everywhere. In parallel the current splits between branches.",
+       "zh": "串联只有一个回路，各处电流相同。并联时电流分到各条支路。"
+      },
+      "show": {
+       "en": "Draw two lamps in series and two lamps in parallel side by side, and label what happens if one breaks.",
+       "zh": "并排画两个串联的灯和两个并联的灯，标出一个灯坏了会怎样。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Voltage and resistance",
+      "zh": "电压和电阻"
+     },
+     "points": [
+      {
+       "en": "Potential difference (voltage) is the \"push\" that makes the charge flow. It is measured in volts (V).",
+       "zh": "电势差（电压）是推动电荷流动的“推力”，单位是伏特（V）。"
+      },
+      {
+       "en": "A VOLTMETER is connected in PARALLEL, across the component, on its own little loop.",
+       "zh": "电压表要并联，接在元件的两端，自成一个小回路。"
+      },
+      {
+       "en": "Resistance slows the current down. It is measured in ohms (Ω). resistance = voltage ÷ current.",
+       "zh": "电阻会减小电流，单位是欧姆（Ω）。电阻 = 电压 ÷ 电流。"
+      }
+     ],
+     "remember": {
+      "en": "R = V ÷ I. Voltmeter across, ammeter in the loop.",
+      "zh": "电阻 = 电压 ÷ 电流。电压表并在两端，电流表串在回路里。"
+     },
+     "quick": {
+      "q": "A lamp has 12 V across it and 4 A through it. What is its resistance?",
+      "qzh": "一个灯泡两端电压 12 伏，电流 4 安。它的电阻是多少？",
+      "options": [
+       "3 Ω",
+       "48 Ω",
+       "16 Ω"
+      ],
+      "answer": 0,
+      "ozh": {
+       "3 Ω": "3 Ω",
+       "48 Ω": "48 Ω",
+       "16 Ω": "16 Ω"
+      },
+      "why": {
+       "en": "resistance = voltage ÷ current = 12 V ÷ 4 A = 3 Ω.",
+       "zh": "电阻 = 电压 ÷ 电流 = 12 伏 ÷ 4 安 = 3 Ω。"
+      },
+      "wrong": {
+       "48 Ω": {
+        "en": "That is 12 × 4. Resistance means DIVIDE voltage by current.",
+        "zh": "这是 12 × 4。电阻要用电压除以电流。"
+       },
+       "16 Ω": {
+        "en": "That is 12 + 4. Divide the voltage by the current.",
+        "zh": "这是 12 + 4。要用电压除以电流。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A 6 V battery pushes 2 A through a heater. Resistance = 6 ÷ 2 = 3 Ω. A bigger resistance would let less current through.",
+       "zh": "一个 6 伏电池让 2 安电流通过加热器。电阻 = 6 ÷ 2 = 3 Ω。电阻更大，电流就更小。"
+      },
+      "more": [
+       {
+        "en": "Thin, long wires have more resistance",
+        "zh": "又细又长的电线电阻更大"
+       },
+       {
+        "en": "More cells = more voltage = more current",
+        "zh": "电池越多 = 电压越大 = 电流越大"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Voltage is the push, measured in volts with a voltmeter across the part. Resistance equals voltage divided by current.",
+       "zh": "电压是推力，用并在元件两端的电压表测，单位伏特。电阻等于电压除以电流。"
+      },
+      "show": {
+       "en": "Draw a lamp with a voltmeter across it and an ammeter in series. Label the units.",
+       "zh": "画一个灯泡，两端并一个电压表，串一个电流表，标出单位。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "E6",
+   "part": "E",
+   "title": {
+    "en": "Magnets and Electromagnets",
+    "zh": "磁铁与电磁铁"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Magnets and poles",
+      "zh": "磁铁和磁极"
+     },
+     "points": [
+      {
+       "en": "Every magnet has a north pole (N) and a south pole (S).",
+       "zh": "每块磁铁都有北极（N）和南极（S）。"
+      },
+      {
+       "en": "LIKE poles repel (push apart): N and N, or S and S. UNLIKE poles attract: N and S.",
+       "zh": "同极相斥（互相推开）：N 和 N，或 S 和 S。异极相吸：N 和 S。"
+      },
+      {
+       "en": "Only a few metals are magnetic: iron, steel, nickel and cobalt. Copper, aluminium and gold are NOT.",
+       "zh": "只有少数金属有磁性：铁、钢、镍和钴。铜、铝和金没有磁性。"
+      }
+     ],
+     "remember": {
+      "en": "Like poles repel, unlike poles attract. Magnetic: iron, steel, nickel, cobalt.",
+      "zh": "同极相斥，异极相吸。有磁性的：铁、钢、镍、钴。"
+     },
+     "quick": {
+      "q": "Two north poles are pushed together. What happens?",
+      "qzh": "两个北极被推到一起。会怎样？",
+      "options": [
+       "They repel",
+       "They attract",
+       "Nothing happens"
+      ],
+      "answer": 0,
+      "ozh": {
+       "They repel": "互相排斥",
+       "They attract": "互相吸引",
+       "Nothing happens": "什么也不发生"
+      },
+      "why": {
+       "en": "Like poles (north and north) repel, so they push each other apart.",
+       "zh": "同极（北极和北极）相斥，所以互相推开。"
+      },
+      "wrong": {
+       "They attract": {
+        "en": "Attraction is for UNLIKE poles, north and south.",
+        "zh": "相吸是异极之间，北极和南极。"
+       },
+       "Nothing happens": {
+        "en": "Two magnets always push or pull on each other when they are close.",
+        "zh": "两块磁铁靠近时总会互相推或拉。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A fridge magnet sticks to the steel door, but not to an aluminium drink can.",
+       "zh": "冰箱贴能吸在钢做的冰箱门上，但吸不住铝做的饮料罐。"
+      },
+      "more": [
+       {
+        "en": "Steel is mostly iron, so it is magnetic",
+        "zh": "钢主要是铁，所以有磁性"
+       },
+       {
+        "en": "A magnet can separate steel cans from aluminium cans",
+        "zh": "磁铁可以把钢罐和铝罐分开"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Magnets have north and south poles. Like poles repel and unlike poles attract. Only iron, steel, nickel and cobalt are magnetic.",
+       "zh": "磁铁有北极和南极。同极相斥，异极相吸。只有铁、钢、镍、钴有磁性。"
+      },
+      "show": {
+       "en": "Draw two pairs of bar magnets: one pair repelling, one pair attracting. Label the poles.",
+       "zh": "画两对条形磁铁：一对相斥，一对相吸。标出磁极。"
+      }
+     },
+     "img": {
+      "src": "lyra/e6-magnet.svg",
+      "alt": {
+       "en": "Magnetic field lines around a bar magnet",
+       "zh": "条形磁铁周围的磁感线"
+      },
+      "caption": {
+       "en": "Lines go from N to S.",
+       "zh": "磁感线从 N 到 S。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Magnetic fields",
+      "zh": "磁场"
+     },
+     "points": [
+      {
+       "en": "A magnetic field is the area around a magnet where it pushes or pulls magnetic materials.",
+       "zh": "磁场是磁铁周围能推或拉有磁性物质的区域。"
+      },
+      {
+       "en": "We draw field lines with arrows going from NORTH to SOUTH. Lines closer together mean a stronger field, so it is strongest at the poles.",
+       "zh": "我们画磁感线，箭头从北极指向南极。线越密，磁场越强，所以磁极处最强。"
+      },
+      {
+       "en": "A compass needle is a tiny magnet. It lines up with the field lines. The Earth has its own magnetic field.",
+       "zh": "指南针的指针是一块小磁铁，它沿着磁感线排列。地球也有自己的磁场。"
+      }
+     ],
+     "remember": {
+      "en": "Field lines N to S. Closest lines = strongest field = at the poles.",
+      "zh": "磁感线从 N 到 S。线最密 = 磁场最强 = 在磁极。"
+     },
+     "quick": {
+      "q": "Where is the magnetic field of a bar magnet strongest?",
+      "qzh": "条形磁铁的磁场在哪里最强？",
+      "options": [
+       "at the poles",
+       "in the middle",
+       "far away from it"
+      ],
+      "answer": 0,
+      "ozh": {
+       "at the poles": "在两极",
+       "in the middle": "在中间",
+       "far away from it": "离它很远的地方"
+      },
+      "why": {
+       "en": "The field lines are closest together at the poles, so the field is strongest there.",
+       "zh": "磁感线在两极最密，所以那里的磁场最强。"
+      },
+      "wrong": {
+       "in the middle": {
+        "en": "The middle of a bar magnet is the weakest part. Paper clips stick to the ends.",
+        "zh": "条形磁铁的中间最弱。回形针会吸在两端。"
+       },
+       "far away from it": {
+        "en": "The field gets weaker the further you go from the magnet.",
+        "zh": "离磁铁越远，磁场越弱。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Sprinkle iron filings on paper over a magnet and they line up into curved lines, showing the shape of the field.",
+       "zh": "在磁铁上方的纸上撒铁屑，铁屑会排成弯弯的线，显示出磁场的形状。"
+      },
+      "more": [
+       {
+        "en": "A compass points to Earth's magnetic north",
+        "zh": "指南针指向地球的磁北"
+       },
+       {
+        "en": "Field lines never cross",
+        "zh": "磁感线从不交叉"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "A magnetic field is drawn with lines from north to south. Where the lines are close, the field is strong.",
+       "zh": "磁场用从北到南的线来画。线密的地方，磁场强。"
+      },
+      "show": {
+       "en": "Draw the field lines around one bar magnet, with arrows, and mark where it is strongest.",
+       "zh": "画出一块条形磁铁周围的磁感线，加箭头，标出最强的地方。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Electromagnets",
+      "zh": "电磁铁"
+     },
+     "points": [
+      {
+       "en": "When current flows through a wire, it makes a magnetic field. A coil of wire (a solenoid) makes a field like a bar magnet.",
+       "zh": "电流通过导线时会产生磁场。一圈圈的导线（螺线管）产生的磁场像条形磁铁。"
+      },
+      {
+       "en": "Make it STRONGER with more turns of wire, more current, or an iron core inside the coil.",
+       "zh": "要让它更强：线圈圈数更多、电流更大，或在线圈里放铁芯。"
+      },
+      {
+       "en": "It can be switched OFF. That is why electromagnets are used in scrapyard cranes, electric door locks and speakers.",
+       "zh": "它可以关掉。所以电磁铁用在废品场的起重机、电子门锁和扬声器里。"
+      }
+     ],
+     "remember": {
+      "en": "More turns, more current, iron core = stronger. Switch off = no magnet.",
+      "zh": "圈数多、电流大、有铁芯 = 更强。关掉 = 没有磁性。"
+     },
+     "quick": {
+      "q": "Which change makes an electromagnet stronger?",
+      "qzh": "哪种改变能让电磁铁更强？",
+      "options": [
+       "more turns of wire",
+       "less current",
+       "a plastic core"
+      ],
+      "answer": 0,
+      "ozh": {
+       "more turns of wire": "更多圈导线",
+       "less current": "更小的电流",
+       "a plastic core": "塑料芯"
+      },
+      "why": {
+       "en": "Each extra turn adds to the magnetic field, so more turns make a stronger electromagnet.",
+       "zh": "每多一圈都会增加磁场，所以圈数越多电磁铁越强。"
+      },
+      "wrong": {
+       "less current": {
+        "en": "Less current makes a WEAKER field. More current makes it stronger.",
+        "zh": "电流越小磁场越弱。电流越大才越强。"
+       },
+       "a plastic core": {
+        "en": "Plastic is not magnetic, so it does not help. An IRON core makes it stronger.",
+        "zh": "塑料没有磁性，帮不上忙。铁芯才能让它更强。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A scrapyard crane switches its electromagnet on to lift old cars, then switches it off to drop them in the right place.",
+       "zh": "废品场的起重机打开电磁铁吊起旧车，再关掉电磁铁把车放到对的地方。"
+      },
+      "more": [
+       {
+        "en": "Reverse the current: the poles swap",
+        "zh": "电流反向：磁极互换"
+       },
+       {
+        "en": "A permanent magnet cannot be switched off",
+        "zh": "永磁铁关不掉"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "An electromagnet is a coil of wire with current in it. More turns, more current and an iron core make it stronger, and it can be switched off.",
+       "zh": "电磁铁是通电的线圈。圈数多、电流大、有铁芯会更强，而且可以关掉。"
+      },
+      "show": {
+       "en": "Draw an electromagnet: a cell, a switch, and a coil of wire around an iron nail picking up paper clips.",
+       "zh": "画一个电磁铁：电池、开关、绕在铁钉上的线圈，吸起回形针。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "F1",
+   "part": "F",
+   "title": {
+    "en": "Photosynthesis",
+    "zh": "光合作用"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "How plants make food",
+      "zh": "植物怎样制造食物"
+     },
+     "points": [
+      {
+       "en": "Plants make their own food (glucose) by PHOTOSYNTHESIS.",
+       "zh": "植物通过光合作用自己制造食物（葡萄糖）。"
+      },
+      {
+       "en": "Word equation: carbon dioxide + water → glucose + oxygen. Light energy is needed, and chlorophyll absorbs it.",
+       "zh": "文字方程式：二氧化碳 + 水 → 葡萄糖 + 氧气。需要光能，叶绿素吸收光能。"
+      },
+      {
+       "en": "It happens in CHLOROPLASTS, the green parts of plant cells, mostly in the leaves.",
+       "zh": "它发生在叶绿体里，叶绿体是植物细胞里绿色的部分，主要在叶子里。"
+      }
+     ],
+     "remember": {
+      "en": "carbon dioxide + water → glucose + oxygen (light, chlorophyll)",
+      "zh": "二氧化碳 + 水 → 葡萄糖 + 氧气（光，叶绿素）"
+     },
+     "quick": {
+      "q": "Which gas do plants take in for photosynthesis?",
+      "qzh": "植物进行光合作用时吸入哪种气体？",
+      "options": [
+       "carbon dioxide",
+       "oxygen",
+       "nitrogen"
+      ],
+      "answer": 0,
+      "ozh": {
+       "carbon dioxide": "二氧化碳",
+       "oxygen": "氧气",
+       "nitrogen": "氮气"
+      },
+      "why": {
+       "en": "Carbon dioxide and water are the reactants. The plant takes carbon dioxide in from the air.",
+       "zh": "二氧化碳和水是反应物。植物从空气中吸入二氧化碳。"
+      },
+      "wrong": {
+       "oxygen": {
+        "en": "Oxygen is a PRODUCT of photosynthesis. The plant gives it out.",
+        "zh": "氧气是光合作用的产物，是植物放出来的。"
+       },
+       "nitrogen": {
+        "en": "Nitrogen is in the air but is not used in photosynthesis.",
+        "zh": "氮气在空气中，但光合作用不用它。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Pondweed in sunlight gives off bubbles. The bubbles are oxygen, made by photosynthesis. More light gives more bubbles.",
+       "zh": "阳光下的水草会冒气泡。气泡是光合作用产生的氧气。光越强，气泡越多。"
+      },
+      "more": [
+       {
+        "en": "Light is energy, not a reactant",
+        "zh": "光是能量，不是反应物"
+       },
+       {
+        "en": "Chlorophyll makes leaves green",
+        "zh": "叶绿素让叶子是绿色的"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "In photosynthesis, plants use light to turn carbon dioxide and water into glucose and oxygen, inside chloroplasts.",
+       "zh": "在光合作用中，植物在叶绿体里用光把二氧化碳和水变成葡萄糖和氧气。"
+      },
+      "show": {
+       "en": "Draw a plant with arrows showing what goes in and what comes out in photosynthesis.",
+       "zh": "画一棵植物，用箭头表示光合作用中什么进去、什么出来。"
+      }
+     },
+     "img": {
+      "src": "lyra/f1-leaf.svg",
+      "alt": {
+       "en": "What goes in and out of a leaf",
+       "zh": "叶子的进与出"
+      },
+      "caption": {
+       "en": "In: carbon dioxide, water, light. Out: oxygen.",
+       "zh": "进：二氧化碳、水、光。出：氧气。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Leaves built for the job",
+      "zh": "为光合作用而生的叶子"
+     },
+     "points": [
+      {
+       "en": "Leaves are broad and flat: a large surface area to absorb lots of light.",
+       "zh": "叶子又宽又平：表面积大，能吸收很多光。"
+      },
+      {
+       "en": "Leaves are thin, so gases only travel a short distance. Palisade cells near the top are packed with chloroplasts.",
+       "zh": "叶子很薄，所以气体只需走很短的距离。靠近上面的栅栏细胞里有很多叶绿体。"
+      },
+      {
+       "en": "Tiny holes called STOMATA on the underside let carbon dioxide in and oxygen out. Veins (xylem) bring water up from the roots.",
+       "zh": "叶子背面的小孔叫气孔，让二氧化碳进来、氧气出去。叶脉（木质部）把水从根部运上来。"
+      }
+     ],
+     "remember": {
+      "en": "Broad = light. Thin = short path for gases. Stomata = gas doors.",
+      "zh": "宽 = 吸光。薄 = 气体路短。气孔 = 气体的门。"
+     },
+     "quick": {
+      "q": "What are the tiny holes on the underside of a leaf called?",
+      "qzh": "叶子背面的小孔叫什么？",
+      "options": [
+       "stomata",
+       "chloroplasts",
+       "roots"
+      ],
+      "answer": 0,
+      "ozh": {
+       "stomata": "气孔",
+       "chloroplasts": "叶绿体",
+       "roots": "根"
+      },
+      "why": {
+       "en": "Stomata are the small openings that let carbon dioxide in and oxygen and water vapour out.",
+       "zh": "气孔是让二氧化碳进来、氧气和水蒸气出去的小开口。"
+      },
+      "wrong": {
+       "chloroplasts": {
+        "en": "Chloroplasts are inside cells, where photosynthesis happens. They are not holes.",
+        "zh": "叶绿体在细胞里面，是进行光合作用的地方，不是孔。"
+       },
+       "roots": {
+        "en": "Roots are under the ground. They take in water, not gases through the leaf.",
+        "zh": "根在地下，吸收水分，不是叶子上的气体通道。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Under a microscope, a leaf peel from the underside shows many stomata, each between two guard cells that open and close it.",
+       "zh": "在显微镜下，叶子背面的表皮有很多气孔，每个气孔两边有两个保卫细胞来开关它。"
+      },
+      "more": [
+       {
+        "en": "Stomata close at night and in very hot weather",
+        "zh": "晚上和很热的天气里气孔会关闭"
+       },
+       {
+        "en": "Water travels up in xylem",
+        "zh": "水通过木质部往上运"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Leaves are broad to catch light, thin so gases move quickly, and have stomata to let gases in and out.",
+       "zh": "叶子宽大来吸收光，薄薄的让气体快速移动，还有气孔让气体进出。"
+      },
+      "show": {
+       "en": "Draw a leaf and label: broad and flat, veins, stomata (underneath).",
+       "zh": "画一片叶子，标出：宽而平、叶脉、气孔（在背面）。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "What the glucose is for",
+      "zh": "葡萄糖有什么用"
+     },
+     "points": [
+      {
+       "en": "Plants use glucose for RESPIRATION, to release energy in every cell.",
+       "zh": "植物用葡萄糖进行呼吸作用，在每个细胞里释放能量。"
+      },
+      {
+       "en": "Glucose is turned into STARCH for storage, and into CELLULOSE to build strong cell walls.",
+       "zh": "葡萄糖变成淀粉储存起来，或变成纤维素来建造坚固的细胞壁。"
+      },
+      {
+       "en": "With nitrates from the soil, plants make PROTEINS for growth. We test a leaf for starch with iodine: it turns blue-black if starch is there.",
+       "zh": "加上土壤里的硝酸盐，植物能制造蛋白质来生长。我们用碘液检验叶子里的淀粉：有淀粉就变成蓝黑色。"
+      }
+     ],
+     "remember": {
+      "en": "Glucose → energy, starch, cellulose, proteins. Iodine: orange → blue-black = starch.",
+      "zh": "葡萄糖 → 能量、淀粉、纤维素、蛋白质。碘液：橙色 → 蓝黑色 = 有淀粉。"
+     },
+     "quick": {
+      "q": "Iodine turns blue-black on a leaf. What does this show?",
+      "qzh": "碘液在叶子上变成蓝黑色。这说明什么？",
+      "options": [
+       "starch is present",
+       "oxygen is present",
+       "the leaf is dead"
+      ],
+      "answer": 0,
+      "ozh": {
+       "starch is present": "有淀粉",
+       "oxygen is present": "有氧气",
+       "the leaf is dead": "叶子死了"
+      },
+      "why": {
+       "en": "Iodine changes from orange-brown to blue-black when starch is there, so the leaf has been photosynthesising.",
+       "zh": "有淀粉时碘液从橙褐色变成蓝黑色，说明这片叶子一直在进行光合作用。"
+      },
+      "wrong": {
+       "oxygen is present": {
+        "en": "Iodine is a test for starch, not for oxygen. Oxygen relights a glowing splint.",
+        "zh": "碘液检验的是淀粉，不是氧气。检验氧气要用带火星的木条复燃。"
+       },
+       "the leaf is dead": {
+        "en": "The colour shows starch, which a living, photosynthesising leaf stores.",
+        "zh": "颜色说明有淀粉，那是活的、进行光合作用的叶子储存的。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "A plant kept in the dark for 2 days uses up its starch. Its leaf stays orange-brown with iodine. Leave it in light again and the starch comes back.",
+       "zh": "一棵植物在黑暗里放 2 天，淀粉被用完了，叶子遇碘液保持橙褐色。再放到光下，淀粉又回来了。"
+      },
+      "more": [
+       {
+        "en": "Potatoes are full of stored starch",
+        "zh": "土豆里储存了很多淀粉"
+       },
+       {
+        "en": "Nitrates come from the soil through the roots",
+        "zh": "硝酸盐通过根从土壤里来"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Plants use glucose for energy, store it as starch, build cell walls with cellulose and make proteins with nitrates.",
+       "zh": "植物用葡萄糖获得能量，以淀粉储存，用纤维素建造细胞壁，用硝酸盐制造蛋白质。"
+      },
+      "show": {
+       "en": "Draw a glucose spider diagram with 4 legs: respiration, starch, cellulose, proteins.",
+       "zh": "画一个葡萄糖蜘蛛图，4 条腿：呼吸作用、淀粉、纤维素、蛋白质。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "F2",
+   "part": "F",
+   "title": {
+    "en": "Acids and Alkalis",
+    "zh": "酸和碱"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "The pH scale",
+      "zh": "pH 值"
+     },
+     "points": [
+      {
+       "en": "The pH scale goes from 0 to 14. Below 7 is ACID, 7 is NEUTRAL, above 7 is ALKALI.",
+       "zh": "pH 值从 0 到 14。小于 7 是酸性，7 是中性，大于 7 是碱性。"
+      },
+      {
+       "en": "The further from 7, the stronger it is. pH 1 is a strong acid; pH 13 is a strong alkali.",
+       "zh": "离 7 越远越强。pH 1 是强酸；pH 13 是强碱。"
+      },
+      {
+       "en": "Universal indicator shows the pH by colour: red (strong acid), orange and yellow (weak acid), green (neutral), blue (weak alkali), purple (strong alkali).",
+       "zh": "通用指示剂用颜色显示 pH：红色（强酸）、橙色和黄色（弱酸）、绿色（中性）、蓝色（弱碱）、紫色（强碱）。"
+      }
+     ],
+     "remember": {
+      "en": "0 to 6 acid, 7 neutral, 8 to 14 alkali.",
+      "zh": "0 到 6 是酸，7 是中性，8 到 14 是碱。"
+     },
+     "quick": {
+      "q": "A solution with pH 7 is...",
+      "qzh": "pH 为 7 的溶液是……",
+      "options": [
+       "neutral",
+       "an acid",
+       "an alkali"
+      ],
+      "answer": 0,
+      "ozh": {
+       "neutral": "中性",
+       "an acid": "酸性",
+       "an alkali": "碱性"
+      },
+      "why": {
+       "en": "pH 7 is exactly in the middle of the scale: neither acid nor alkali, so neutral. Pure water is pH 7.",
+       "zh": "pH 7 正好在中间：既不是酸也不是碱，所以是中性。纯水的 pH 是 7。"
+      },
+      "wrong": {
+       "an acid": {
+        "en": "Acids are BELOW 7.",
+        "zh": "酸的 pH 小于 7。"
+       },
+       "an alkali": {
+        "en": "Alkalis are ABOVE 7.",
+        "zh": "碱的 pH 大于 7。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Lemon juice is about pH 2 (acid), pure water pH 7 (neutral), soap about pH 10 (alkali), oven cleaner about pH 13 (strong alkali).",
+       "zh": "柠檬汁大约 pH 2（酸），纯水 pH 7（中性），肥皂大约 pH 10（碱），烤箱清洁剂大约 pH 13（强碱）。"
+      },
+      "more": [
+       {
+        "en": "Stomach acid is about pH 2",
+        "zh": "胃酸大约是 pH 2"
+       },
+       {
+        "en": "Green on universal indicator = neutral",
+        "zh": "通用指示剂显绿色 = 中性"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "The pH scale runs from 0 to 14. Below 7 is acid, 7 is neutral and above 7 is alkali.",
+       "zh": "pH 值从 0 到 14。小于 7 是酸，7 是中性，大于 7 是碱。"
+      },
+      "show": {
+       "en": "Draw a pH scale from 0 to 14 in the universal indicator colours and add 4 everyday things.",
+       "zh": "用通用指示剂的颜色画一条 0 到 14 的 pH 尺，再加上 4 样日常物品。"
+      }
+     },
+     "img": {
+      "src": "lyra/f2-ph.svg",
+      "alt": {
+       "en": "The pH scale with universal indicator colours",
+       "zh": "带通用指示剂颜色的 pH 尺"
+      },
+      "caption": {
+       "en": "Red acid, green neutral, purple alkali.",
+       "zh": "红色酸，绿色中性，紫色碱。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Indicators and safety",
+      "zh": "指示剂和安全"
+     },
+     "points": [
+      {
+       "en": "An INDICATOR changes colour to show if something is an acid or an alkali.",
+       "zh": "指示剂会变颜色，告诉你一种东西是酸还是碱。"
+      },
+      {
+       "en": "Litmus paper: acids turn BLUE litmus RED. Alkalis turn RED litmus BLUE.",
+       "zh": "石蕊试纸：酸让蓝色石蕊变红。碱让红色石蕊变蓝。"
+      },
+      {
+       "en": "Strong acids and alkalis are CORROSIVE: they can burn skin and eyes. Wear safety goggles and look for the hazard symbol.",
+       "zh": "强酸和强碱有腐蚀性：会灼伤皮肤和眼睛。要戴护目镜，注意危险标志。"
+      }
+     ],
+     "remember": {
+      "en": "Acid: blue litmus → red. Alkali: red litmus → blue.",
+      "zh": "酸：蓝色石蕊 → 红。碱：红色石蕊 → 蓝。"
+     },
+     "quick": {
+      "q": "An alkali is dropped on red litmus paper. What colour does it turn?",
+      "qzh": "把碱滴在红色石蕊试纸上，它会变成什么颜色？",
+      "options": [
+       "blue",
+       "it stays red",
+       "green"
+      ],
+      "answer": 0,
+      "ozh": {
+       "blue": "蓝色",
+       "it stays red": "保持红色",
+       "green": "绿色"
+      },
+      "why": {
+       "en": "Alkalis turn red litmus blue.",
+       "zh": "碱让红色石蕊变蓝。"
+      },
+      "wrong": {
+       "it stays red": {
+        "en": "Red litmus stays red with an ACID. An alkali turns it blue.",
+        "zh": "遇到酸，红色石蕊保持红色。遇到碱会变蓝。"
+       },
+       "green": {
+        "en": "Litmus only goes red or blue. Green is the universal indicator colour for neutral.",
+        "zh": "石蕊只会变红或变蓝。绿色是通用指示剂的中性颜色。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Red cabbage juice is a home-made indicator: it goes pink in vinegar and green-blue in baking soda water.",
+       "zh": "紫甘蓝汁是自制的指示剂：在醋里变粉红，在小苏打水里变蓝绿。"
+      },
+      "more": [
+       {
+        "en": "Bleach is a corrosive alkali",
+        "zh": "漂白剂是有腐蚀性的碱"
+       },
+       {
+        "en": "Wash spills off skin with lots of water",
+        "zh": "溅到皮肤上要用大量水冲洗"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Indicators change colour in acids and alkalis. Acids turn blue litmus red, and alkalis turn red litmus blue.",
+       "zh": "指示剂在酸和碱里会变颜色。酸让蓝色石蕊变红，碱让红色石蕊变蓝。"
+      },
+      "show": {
+       "en": "Draw two strips of litmus paper, one in an acid and one in an alkali, and colour what happens.",
+       "zh": "画两条石蕊试纸，一条放在酸里，一条放在碱里，涂出会发生的颜色。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Neutralisation",
+      "zh": "中和反应"
+     },
+     "points": [
+      {
+       "en": "When an acid reacts with an alkali, they cancel each other out. This is NEUTRALISATION.",
+       "zh": "酸和碱反应时会互相抵消，这叫中和反应。"
+      },
+      {
+       "en": "acid + alkali → salt + water. Example: hydrochloric acid + sodium hydroxide → sodium chloride + water.",
+       "zh": "酸 + 碱 → 盐 + 水。例子：盐酸 + 氢氧化钠 → 氯化钠 + 水。"
+      },
+      {
+       "en": "Uses: indigestion tablets neutralise extra stomach acid; farmers add lime to acid soil; toothpaste neutralises acid from bacteria on teeth.",
+       "zh": "用途：胃药中和多余的胃酸；农民在酸性土壤里加石灰；牙膏中和牙齿上细菌产生的酸。"
+      }
+     ],
+     "remember": {
+      "en": "acid + alkali → salt + water",
+      "zh": "酸 + 碱 → 盐 + 水"
+     },
+     "quick": {
+      "q": "What are the products when an acid reacts with an alkali?",
+      "qzh": "酸和碱反应的产物是什么？",
+      "options": [
+       "a salt and water",
+       "only a gas",
+       "a stronger acid"
+      ],
+      "answer": 0,
+      "ozh": {
+       "a salt and water": "盐和水",
+       "only a gas": "只有一种气体",
+       "a stronger acid": "更强的酸"
+      },
+      "why": {
+       "en": "Neutralisation always makes a salt and water.",
+       "zh": "中和反应总是生成盐和水。"
+      },
+      "wrong": {
+       "only a gas": {
+        "en": "No gas is made when an acid meets an alkali. (Acids with metals or carbonates make gases.)",
+        "zh": "酸和碱反应不产生气体。（酸和金属或碳酸盐反应才会产生气体。）"
+       },
+       "a stronger acid": {
+        "en": "The acid is cancelled out, so the pH moves towards 7, not stronger.",
+        "zh": "酸被抵消了，所以 pH 向 7 靠近，不会更强。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Add sodium hydroxide drop by drop to hydrochloric acid with universal indicator: red → orange → yellow → green. Green (pH 7) means it is neutral.",
+       "zh": "在加了通用指示剂的盐酸里一滴一滴加氢氧化钠：红 → 橙 → 黄 → 绿。绿色（pH 7）表示中性了。"
+      },
+      "more": [
+       {
+        "en": "Sodium chloride is table salt",
+        "zh": "氯化钠就是食盐"
+       },
+       {
+        "en": "A bee sting is acidic; baking soda can neutralise it",
+        "zh": "蜜蜂蜇伤是酸性的，小苏打可以中和"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "An acid and an alkali react to make a salt and water. This is called neutralisation and it moves the pH to 7.",
+       "zh": "酸和碱反应生成盐和水，这叫中和反应，它让 pH 变成 7。"
+      },
+      "show": {
+       "en": "Draw a beaker going from red to green as alkali is added, and write the word equation.",
+       "zh": "画一个烧杯，加碱后从红色变成绿色，并写出文字方程式。"
+      }
+     }
+    }
+   ]
+  },
+  {
    "code": "GE1",
    "part": "GE",
    "title": {
@@ -17680,6 +19758,522 @@
       "ask the reader a question": {
        "en": "A judgement should answer the question, not ask one.",
        "zh": "判断应该回答问题，不是提问题。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "GE9",
+   "part": "GE",
+   "title": {
+    "en": "Weather and Climate",
+    "zh": "天气与气候"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Weather or climate?",
+      "zh": "天气还是气候？"
+     },
+     "points": [
+      {
+       "en": "WEATHER is the day-to-day state of the air: temperature, rain, wind, cloud and sunshine.",
+       "zh": "天气是每天的大气状况：气温、降雨、风、云和日照。"
+      },
+      {
+       "en": "CLIMATE is the average weather of a place, measured over about 30 years.",
+       "zh": "气候是一个地方的平均天气，大约要测 30 年。"
+      },
+      {
+       "en": "Instruments: thermometer (temperature, °C), rain gauge (rainfall, mm), anemometer (wind speed), wind vane (wind direction), barometer (air pressure).",
+       "zh": "仪器：温度计（气温，°C）、雨量计（降雨，毫米）、风速计（风速）、风向标（风向）、气压计（气压）。"
+      }
+     ],
+     "remember": {
+      "en": "Weather = today. Climate = 30-year average.",
+      "zh": "天气 = 今天。气候 = 30 年的平均。"
+     },
+     "quick": {
+      "q": "\"Chiang Mai is hot and wet from May to October.\" This describes...",
+      "qzh": "“清迈从五月到十月又热又湿。”这描述的是……",
+      "options": [
+       "climate",
+       "weather",
+       "neither"
+      ],
+      "answer": 0,
+      "ozh": {
+       "climate": "气候",
+       "weather": "天气",
+       "neither": "都不是"
+      },
+      "why": {
+       "en": "It describes the usual pattern over many years, so it is climate, not one day's weather.",
+       "zh": "它描述的是很多年来的常见规律，所以是气候，不是某一天的天气。"
+      },
+      "wrong": {
+       "weather": {
+        "en": "Weather would be one day, like \"It is raining in Chiang Mai today\".",
+        "zh": "天气是某一天的，比如“今天清迈在下雨”。"
+       },
+       "neither": {
+        "en": "Talking about the normal conditions over months and years is climate.",
+        "zh": "谈论几个月、几年的正常状况，就是气候。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Weather: \"Today it is 31 °C and sunny.\" Climate: \"The UK has mild, wet winters and warm summers.\"",
+       "zh": "天气：“今天 31 °C，晴天。”气候：“英国冬天温和多雨，夏天温暖。”"
+      },
+      "more": [
+       {
+        "en": "Rainfall is measured in millimetres (mm)",
+        "zh": "降雨量用毫米（mm）计量"
+       },
+       {
+        "en": "An anemometer has spinning cups",
+        "zh": "风速计有会转的小杯子"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Weather is what the air is like today. Climate is the average weather over about 30 years.",
+       "zh": "天气是今天的大气状况。气候是大约 30 年的平均天气。"
+      },
+      "show": {
+       "en": "Draw a weather station with a rain gauge, thermometer, anemometer and wind vane, and label each one.",
+       "zh": "画一个气象站，有雨量计、温度计、风速计和风向标，给每样贴标签。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Why it rains: three types",
+      "zh": "为什么下雨：三种类型"
+     },
+     "points": [
+      {
+       "en": "All rain forms when warm, moist air RISES, COOLS and the water vapour CONDENSES into clouds and rain.",
+       "zh": "所有的雨都是这样形成的：温暖潮湿的空气上升、冷却，水蒸气凝结成云和雨。"
+      },
+      {
+       "en": "RELIEF rain: air is forced up over mountains. The far side gets little rain (a rain shadow). CONVECTIONAL rain: the sun heats the ground, warm air rises fast, giving afternoon thunderstorms in the tropics.",
+       "zh": "地形雨：空气被迫爬上山。山的另一边雨很少（雨影区）。对流雨：太阳晒热地面，暖空气快速上升，在热带地区造成午后雷雨。"
+      },
+      {
+       "en": "FRONTAL rain: warm air meets cold air and is pushed up over it. Common in the UK.",
+       "zh": "锋面雨：暖空气遇到冷空气，被推到冷空气上面。在英国很常见。"
+      }
+     ],
+     "remember": {
+      "en": "Rise, cool, condense, rain. Relief = mountains. Convectional = hot ground. Frontal = warm meets cold.",
+      "zh": "上升、冷却、凝结、下雨。地形雨 = 山。对流雨 = 热地面。锋面雨 = 冷暖相遇。"
+     },
+     "quick": {
+      "q": "Afternoon thunderstorms in Chiang Mai's rainy season are mostly...",
+      "qzh": "清迈雨季的午后雷雨大多是……",
+      "options": [
+       "convectional rain",
+       "relief rain",
+       "frontal rain"
+      ],
+      "answer": 0,
+      "ozh": {
+       "convectional rain": "对流雨",
+       "relief rain": "地形雨",
+       "frontal rain": "锋面雨"
+      },
+      "why": {
+       "en": "The strong sun heats the ground in the morning, warm air rises quickly, and storms build in the afternoon. That is convectional rain.",
+       "zh": "早上强烈的阳光晒热地面，暖空气快速上升，下午形成暴雨。这就是对流雨。"
+      },
+      "wrong": {
+       "relief rain": {
+        "en": "Relief rain needs air pushed up over mountains. Afternoon storms come from heated ground.",
+        "zh": "地形雨需要空气被推上山。午后雷雨来自被晒热的地面。"
+       },
+       "frontal rain": {
+        "en": "Frontal rain needs warm and cold air masses meeting, which is more common in places like the UK.",
+        "zh": "锋面雨需要冷暖气团相遇，在英国这样的地方更常见。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "In the UK, the west (with mountains facing winds from the Atlantic) gets much more rain than the east. That is relief rain and a rain shadow.",
+       "zh": "在英国，西部（有山面对大西洋吹来的风）比东部雨多得多。这就是地形雨和雨影区。"
+      },
+      "more": [
+       {
+        "en": "Rain shadow = the dry side of a mountain",
+        "zh": "雨影区 = 山的干燥一侧"
+       },
+       {
+        "en": "Condensation = gas turning into liquid",
+        "zh": "凝结 = 气体变成液体"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Rain comes when moist air rises and cools. It can rise over mountains, from hot ground, or over cold air at a front.",
+       "zh": "潮湿空气上升冷却就会下雨。它可以爬上山、从热地面升起，或在锋面爬上冷空气。"
+      },
+      "show": {
+       "en": "Draw relief rain: wind, a mountain, clouds and rain on one side, a dry rain shadow on the other.",
+       "zh": "画地形雨：风、一座山，一边有云和雨，另一边是干燥的雨影区。"
+      }
+     },
+     "img": {
+      "src": "lyra/ge9-relief.svg",
+      "alt": {
+       "en": "Relief rainfall over a mountain",
+       "zh": "山上的地形雨"
+      },
+      "caption": {
+       "en": "Wet side and rain shadow.",
+       "zh": "湿润的一边和雨影区。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Reading a climate graph",
+      "zh": "看懂气候图"
+     },
+     "points": [
+      {
+       "en": "A climate graph shows a place's average rainfall and temperature for each month.",
+       "zh": "气候图显示一个地方每个月的平均降雨量和气温。"
+      },
+      {
+       "en": "Rainfall is shown as BARS (mm, one axis). Temperature is shown as a LINE (°C, the other axis).",
+       "zh": "降雨量用柱子表示（毫米，一条轴）。气温用线表示（°C，另一条轴）。"
+      },
+      {
+       "en": "Chiang Mai: hottest in April, wettest in August and September, driest from December to February. London: rain spread across the year and cooler.",
+       "zh": "清迈：四月最热，八月和九月雨最多，十二月到二月最干。伦敦：雨分布在全年，而且更凉爽。"
+      }
+     ],
+     "remember": {
+      "en": "Bars = rain (mm). Line = temperature (°C).",
+      "zh": "柱子 = 雨（毫米）。线 = 气温（°C）。"
+     },
+     "quick": {
+      "q": "On a climate graph, rainfall is usually shown as...",
+      "qzh": "在气候图上，降雨量通常用什么表示？",
+      "options": [
+       "bars",
+       "a line",
+       "a pie chart"
+      ],
+      "answer": 0,
+      "ozh": {
+       "bars": "柱子",
+       "a line": "一条线",
+       "a pie chart": "饼图"
+      },
+      "why": {
+       "en": "Rainfall is a total for each month, so it is drawn as bars. Temperature is the line.",
+       "zh": "降雨量是每个月的总数，所以画成柱子。气温是线。"
+      },
+      "wrong": {
+       "a line": {
+        "en": "The line shows temperature, which changes smoothly from month to month.",
+        "zh": "线表示气温，气温一个月一个月平稳变化。"
+       },
+       "a pie chart": {
+        "en": "A pie chart shows parts of a whole, not 12 months of data.",
+        "zh": "饼图表示整体的各部分，不是 12 个月的数据。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Read a bar: if the August bar reaches 220 mm, Chiang Mai gets about 220 mm of rain in an average August.",
+       "zh": "读柱子：如果八月的柱子到 220 毫米，清迈平均每年八月大约下 220 毫米雨。"
+      },
+      "more": [
+       {
+        "en": "Check which axis is which before reading",
+        "zh": "读图前先看清哪条轴表示什么"
+       },
+       {
+        "en": "Range = highest minus lowest",
+        "zh": "温差 = 最高减最低"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "A climate graph uses bars for rainfall and a line for temperature. It shows the average for each month.",
+       "zh": "气候图用柱子表示降雨量，用线表示气温，显示每个月的平均值。"
+      },
+      "show": {
+       "en": "Sketch a climate graph for Chiang Mai with tall rain bars in the rainy season and a temperature line peaking in April.",
+       "zh": "画一张清迈的气候图，雨季的雨柱高，气温线在四月最高。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "GE10",
+   "part": "GE",
+   "title": {
+    "en": "Volcanoes and Earthquakes",
+    "zh": "火山与地震"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Tectonic plates",
+      "zh": "板块"
+     },
+     "points": [
+      {
+       "en": "The Earth's crust is broken into huge pieces called TECTONIC PLATES.",
+       "zh": "地球的地壳裂成很多巨大的块，叫板块。"
+      },
+      {
+       "en": "The plates move a few centimetres a year, pushed by CONVECTION CURRENTS in the hot mantle below.",
+       "zh": "板块每年移动几厘米，被下面炽热地幔中的对流推动。"
+      },
+      {
+       "en": "Most volcanoes and earthquakes happen at PLATE BOUNDARIES, where plates meet. The \"Ring of Fire\" circles the Pacific Ocean.",
+       "zh": "大多数火山和地震发生在板块边界，也就是板块相遇的地方。“环太平洋火山带”围绕着太平洋。"
+      }
+     ],
+     "remember": {
+      "en": "Plates move a few cm a year. Hazards happen at the edges.",
+      "zh": "板块每年移动几厘米。灾害发生在板块边缘。"
+     },
+     "quick": {
+      "q": "How fast do tectonic plates move?",
+      "qzh": "板块移动得有多快？",
+      "options": [
+       "a few centimetres a year",
+       "a few metres a day",
+       "they do not move"
+      ],
+      "answer": 0,
+      "ozh": {
+       "a few centimetres a year": "每年几厘米",
+       "a few metres a day": "每天几米",
+       "they do not move": "它们不动"
+      },
+      "why": {
+       "en": "Plates move slowly, about as fast as your fingernails grow: a few centimetres a year.",
+       "zh": "板块移动得很慢，大约和指甲长得一样快：每年几厘米。"
+      },
+      "wrong": {
+       "a few metres a day": {
+        "en": "That is far too fast. Plate movement is only a few centimetres a year.",
+        "zh": "太快了。板块每年只移动几厘米。"
+       },
+       "they do not move": {
+        "en": "They do move, slowly. Over millions of years they move whole continents.",
+        "zh": "它们确实在动，只是很慢。几百万年下来能移动整个大陆。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Japan, Indonesia and Chile are on the Ring of Fire, so they have many volcanoes and earthquakes.",
+       "zh": "日本、印度尼西亚和智利都在环太平洋火山带上，所以有很多火山和地震。"
+      },
+      "more": [
+       {
+        "en": "Crust = thin outer layer",
+        "zh": "地壳 = 薄薄的外层"
+       },
+       {
+        "en": "Mantle = hot, slowly moving rock below",
+        "zh": "地幔 = 下面炽热、缓慢流动的岩石"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "The crust is broken into plates that move a few centimetres a year. Most volcanoes and earthquakes happen where plates meet.",
+       "zh": "地壳裂成板块，每年移动几厘米。大多数火山和地震发生在板块相遇的地方。"
+      },
+      "show": {
+       "en": "Draw a cut-away Earth showing crust, mantle and core, with convection arrows in the mantle.",
+       "zh": "画一个剖开的地球，标出地壳、地幔和地核，在地幔里画对流箭头。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Three kinds of plate boundary",
+      "zh": "三种板块边界"
+     },
+     "points": [
+      {
+       "en": "CONSTRUCTIVE: plates move APART. Magma rises to fill the gap, making gentle volcanoes. Example: Iceland on the Mid-Atlantic Ridge.",
+       "zh": "建设性边界：板块分开。岩浆上升填补缝隙，形成温和的火山。例子：大西洋中脊上的冰岛。"
+      },
+      {
+       "en": "DESTRUCTIVE: a heavy oceanic plate sinks under a continental plate (subduction). It melts, giving explosive volcanoes and strong earthquakes. Example: Japan, the Andes.",
+       "zh": "破坏性边界：较重的大洋板块俯冲到大陆板块下面，熔化后形成猛烈爆发的火山和强烈地震。例子：日本、安第斯山脉。"
+      },
+      {
+       "en": "CONSERVATIVE: plates slide PAST each other. They stick, then jerk, causing earthquakes but no volcanoes. Example: the San Andreas Fault, California.",
+       "zh": "保守性边界：板块互相擦过。它们卡住又突然滑动，造成地震，但没有火山。例子：美国加州的圣安德烈亚斯断层。"
+      }
+     ],
+     "remember": {
+      "en": "Apart = constructive. Sink under = destructive. Slide past = conservative (no volcanoes).",
+      "zh": "分开 = 建设性。俯冲 = 破坏性。擦过 = 保守性（没有火山）。"
+     },
+     "quick": {
+      "q": "The San Andreas Fault, where two plates slide past each other, is a...",
+      "qzh": "圣安德烈亚斯断层是两个板块互相擦过的地方，它是……",
+      "options": [
+       "conservative boundary",
+       "constructive boundary",
+       "destructive boundary"
+      ],
+      "answer": 0,
+      "ozh": {
+       "conservative boundary": "保守性边界",
+       "constructive boundary": "建设性边界",
+       "destructive boundary": "破坏性边界"
+      },
+      "why": {
+       "en": "Plates sliding past each other make a conservative boundary: earthquakes, but no volcanoes.",
+       "zh": "板块互相擦过形成保守性边界：有地震，但没有火山。"
+      },
+      "wrong": {
+       "constructive boundary": {
+        "en": "Constructive means plates moving APART, like at Iceland.",
+        "zh": "建设性是板块分开，比如冰岛。"
+       },
+       "destructive boundary": {
+        "en": "Destructive means one plate sinking UNDER another, like at Japan.",
+        "zh": "破坏性是一个板块俯冲到另一个下面，比如日本。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "Iceland is splitting slowly apart: one half is on the North American Plate and the other on the Eurasian Plate.",
+       "zh": "冰岛正在慢慢裂开：一半在北美板块上，另一半在亚欧板块上。"
+      },
+      "more": [
+       {
+        "en": "Subduction = one plate sinking under another",
+        "zh": "俯冲 = 一个板块沉到另一个下面"
+       },
+       {
+        "en": "Conservative boundaries: earthquakes only",
+        "zh": "保守性边界：只有地震"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "At constructive boundaries plates move apart, at destructive ones one plate sinks under another, and at conservative ones they slide past.",
+       "zh": "在建设性边界板块分开，在破坏性边界一个板块俯冲到另一个下面，在保守性边界它们互相擦过。"
+      },
+      "show": {
+       "en": "Draw the three boundaries as three small diagrams with arrows, and name one example for each.",
+       "zh": "用三个小图加箭头画出三种边界，每种写一个例子。"
+      }
+     },
+     "img": {
+      "src": "lyra/ge10-boundary.svg",
+      "alt": {
+       "en": "A destructive plate boundary",
+       "zh": "破坏性板块边界"
+      },
+      "caption": {
+       "en": "Oceanic plate sinks, magma rises.",
+       "zh": "大洋板块俯冲，岩浆上升。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Living with volcanoes and earthquakes",
+      "zh": "与火山和地震共存"
+     },
+     "points": [
+      {
+       "en": "An earthquake starts at the FOCUS underground. The point on the surface directly above it is the EPICENTRE. It is measured with a seismometer.",
+       "zh": "地震从地下的震源开始。震源正上方的地面点叫震中。用地震仪测量。"
+      },
+      {
+       "en": "People prepare with earthquake-proof buildings, drills (drop, cover, hold on), monitoring volcanoes and evacuation plans.",
+       "zh": "人们这样做准备：抗震建筑、演练（趴下、掩护、抓牢）、监测火山和疏散计划。"
+      },
+      {
+       "en": "People live near volcanoes for fertile soil, tourism and geothermal energy. Northern Thailand has some active faults, so small earthquakes are sometimes felt in Chiang Mai.",
+       "zh": "人们住在火山附近是因为土壤肥沃、有旅游业和地热能。泰国北部有一些活断层，所以清迈有时能感到小地震。"
+      }
+     ],
+     "remember": {
+      "en": "Focus underground, epicentre above. Prepare, predict, protect.",
+      "zh": "震源在地下，震中在上方。准备、预测、保护。"
+     },
+     "quick": {
+      "q": "The point on the surface directly above where an earthquake starts is the...",
+      "qzh": "地震开始的地方正上方的地面点叫……",
+      "options": [
+       "epicentre",
+       "crater",
+       "magma chamber"
+      ],
+      "answer": 0,
+      "ozh": {
+       "epicentre": "震中",
+       "crater": "火山口",
+       "magma chamber": "岩浆房"
+      },
+      "why": {
+       "en": "The focus is underground; the epicentre is the spot on the surface right above it, where shaking is usually strongest.",
+       "zh": "震源在地下；震中是它正上方的地面点，通常那里摇得最厉害。"
+      },
+      "wrong": {
+       "crater": {
+        "en": "A crater is the opening at the top of a volcano.",
+        "zh": "火山口是火山顶上的开口。"
+       },
+       "magma chamber": {
+        "en": "A magma chamber is the store of molten rock under a volcano.",
+        "zh": "岩浆房是火山下面储存熔岩的地方。"
+       }
+      }
+     },
+     "example": {
+      "explain": {
+       "en": "In Japan, buildings sit on rubber pads that absorb shaking, and children practise \"drop, cover, hold on\" at school.",
+       "zh": "在日本，大楼建在能吸收震动的橡胶垫上，孩子们在学校练习“趴下、掩护、抓牢”。"
+      },
+      "more": [
+       {
+        "en": "Volcanic ash makes soil rich for farming",
+        "zh": "火山灰让土壤肥沃，适合种地"
+       },
+       {
+        "en": "Geothermal power heats homes in Iceland",
+        "zh": "冰岛用地热能给家里供暖"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Earthquakes start at the focus, with the epicentre above. People prepare with strong buildings, drills and monitoring, and some live near volcanoes for the fertile soil.",
+       "zh": "地震从震源开始，震中在上方。人们用坚固的建筑、演练和监测来准备，有些人住在火山旁是因为土壤肥沃。"
+      },
+      "show": {
+       "en": "Draw the focus and epicentre of an earthquake with shock waves spreading out.",
+       "zh": "画出地震的震源和震中，以及向外扩散的地震波。"
       }
      }
     }

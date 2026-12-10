@@ -79,25 +79,25 @@
    "date": "2026-12-23",
    "kind": "homework",
    "title": {
-    "en": "Holiday (light): Science: Waves: The Basics (pages 16-18)",
-    "zh": "假期（轻松版）：科学：波的基础知识（第 16-18 页）"
+    "en": "Holiday (light): Science: Energy Stores and Transfers",
+    "zh": "假期（轻松版）：科学：能量的储存与转移"
    },
    "message": {
     "en": "⏱ About 9 minutes. Light holiday day! 1) Read 3 short pages: about 6 min. 2) Tap \"Are you ready for the quiz?\": 3 questions, about 3 min. 3) Then have fun with your drawing.",
     "zh": "⏱ 大约 9 分钟。轻松的假期日！1）读 3 页短短的内容：大约 6 分钟。2）点“准备好做小测了吗？”：3 道题，大约 3 分钟。3）然后开心地画画吧。"
    },
    "book": [
-    "B1"
+    "E4"
    ],
    "modules": [
     {
      "subject": {
-      "en": "Science: Waves: The Basics (pages 16-18)",
-      "zh": "科学：波的基础知识（第 16-18 页）"
+      "en": "Science: Energy Stores and Transfers",
+      "zh": "科学：能量的储存与转移"
      },
      "icon": "🔬",
      "book": [
-      "B1:16-18"
+      "E4"
      ],
      "quiz": "mod-20261223-1",
      "min": 9
@@ -111,11 +111,11 @@
    "date": "2026-12-24",
    "kind": "homework",
    "title": {
-    "en": "Holiday (light): Science: Sound: Pitch and Loudness (pages 1-3)",
-    "zh": "假期（轻松版）：科学：声音：音调和响度（第 1-3 页）"
+    "en": "Holiday (light): Science: Electric Circuits",
+    "zh": "假期（轻松版）：科学：电路"
    },
    "book": [
-    "B2"
+    "E5"
    ],
    "activities": [
     "mod-20261224-1"
@@ -127,12 +127,12 @@
    "modules": [
     {
      "subject": {
-      "en": "Science: Sound: Pitch and Loudness (pages 1-3)",
-      "zh": "科学：声音：音调和响度（第 1-3 页）"
+      "en": "Science: Electric Circuits",
+      "zh": "科学：电路"
      },
      "icon": "🔬",
      "book": [
-      "B2:1-3"
+      "E5"
      ],
      "quiz": "mod-20261224-1",
      "min": 9
@@ -209,11 +209,11 @@
    "date": "2026-12-27",
    "kind": "homework",
    "title": {
-    "en": "Holiday (light): Science: Sound: Pitch and Loudness (pages 6-8)",
-    "zh": "假期（轻松版）：科学：声音：音调和响度（第 6-8 页）"
+    "en": "Holiday (light): Science: Magnets and Electromagnets",
+    "zh": "假期（轻松版）：科学：磁铁与电磁铁"
    },
    "book": [
-    "B2"
+    "E6"
    ],
    "activities": [
     "mod-20261227-1"
@@ -225,12 +225,12 @@
    "modules": [
     {
      "subject": {
-      "en": "Science: Sound: Pitch and Loudness (pages 6-8)",
-      "zh": "科学：声音：音调和响度（第 6-8 页）"
+      "en": "Science: Magnets and Electromagnets",
+      "zh": "科学：磁铁与电磁铁"
      },
      "icon": "🔬",
      "book": [
-      "B2:6-8"
+      "E6"
      ],
      "quiz": "mod-20261227-1",
      "min": 9
@@ -2078,242 +2078,6 @@
    "light": true
   },
   {
-   "id": "mod-20261223-1",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Quiz: Science: Waves: The Basics (pages 16-18)",
-    "zh": "小测：科学：波的基础知识（第 16-18 页）"
-   },
-   "subtitle": {
-    "en": "3 questions, try as often as you like",
-    "zh": "3 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Waves: The Basics (pages 16-18).",
-    "zh": "我现在能回答关于科学：波的基础知识（第 16-18 页）的问题。"
-   },
-   "questions": [
-    {
-     "q": "Sound is a ___ wave.",
-     "options": [
-      "longitudinal",
-      "transverse",
-      "electromagnetic",
-      "light"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "In sound, the particles vibrate backwards and forwards ALONG the direction the wave travels (compressions and rarefactions). Vibrations parallel to the direction of travel make a longitudinal wave.",
-      "zh": "声音里，粒子沿着波传播的方向前后振动（疏部和密部）。振动方向和传播方向平行的是纵波。"
-     },
-     "wrong": {
-      "transverse": {
-       "en": "In a transverse wave (light, water ripples), particles move UP and DOWN, at right angles to the direction of travel. Sound particles move back and forth along it.",
-       "zh": "横波（光、水波）的粒子上下振动，和传播方向垂直。声音的粒子是沿着方向前后振动。"
-      },
-      "electromagnetic": {
-       "en": "Electromagnetic waves (light, radio) can travel through a vacuum. Sound cannot, because it needs particles.",
-       "zh": "电磁波（光、无线电）能在真空中传播。声音不能，因为它需要粒子。"
-      },
-      "light": {
-       "en": "Light is a transverse, electromagnetic wave, a different kind from sound.",
-       "zh": "光是横波、电磁波，和声音不是一类。"
-      }
-     },
-     "qzh": "声音是一种 ___ 波。",
-     "ozh": {
-      "longitudinal": "纵",
-      "transverse": "横",
-      "electromagnetic": "电磁",
-      "light": "光"
-     },
-     "example": {
-      "en": "Drop a stone in a pond: ripples spread out, but the water itself stays in place. A wave carries energy, not stuff.",
-      "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
-     },
-     "img": "lyra/b1-wave.svg"
-    },
-    {
-     "q": "Can sound travel through a vacuum?",
-     "options": [
-      "Yes",
-      "No"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Sound needs particles (a medium). A vacuum has none.",
-      "zh": "声音需要粒子（介质），真空里没有。"
-     },
-     "wrong": {
-      "Yes": {
-       "en": "Sound is passed from particle to particle. A vacuum has no particles, so there is nothing to carry it. That is why space is silent.",
-       "zh": "声音靠粒子一个传一个。真空里没有粒子，没有东西能传它。所以太空是寂静的。"
-      }
-     },
-     "qzh": "声音能在真空中传播吗？",
-     "ozh": {
-      "Yes": "能"
-     }
-    },
-    {
-     "q": "In a transverse wave, the vibrations are ___ to the direction of travel.",
-     "options": [
-      "perpendicular",
-      "parallel",
-      "opposite",
-      "unrelated"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Perpendicular means at 90° (a right angle). In a transverse wave the particles move up and down while the wave travels forward.",
-      "zh": "perpendicular 是“垂直的”（90°）。横波的粒子上下振动，而波往前传。"
-     },
-     "wrong": {
-      "parallel": {
-       "en": "Parallel (same direction) describes a LONGITUDINAL wave.",
-       "zh": "parallel（同方向）描述的是纵波。"
-      },
-      "opposite": {
-       "en": "Opposite would be backwards along the line, which is still parallel, not at 90°.",
-       "zh": "相反是沿着直线往回，还是平行，不是 90°。"
-      },
-      "unrelated": {
-       "en": "The vibration direction is always related to the travel direction: 90° for transverse, parallel for longitudinal.",
-       "zh": "振动方向和传播方向一定有关系：横波是 90°，纵波是平行。"
-      }
-     },
-     "qzh": "横波的振动方向和传播方向是 ___ 的。",
-     "ozh": {
-      "perpendicular": "垂直",
-      "parallel": "平行",
-      "opposite": "相反",
-      "unrelated": "没有关系"
-     },
-     "example": {
-      "en": "Shake a rope up and down: the wave goes along but the rope moves up and down (transverse, 90°). Push a slinky: coils move the same way the wave goes (longitudinal, like sound).",
-      "zh": "上下抖绳子：波向前走，绳子上下动（横波，90°）。推弹簧：线圈和波同方向动（纵波，像声音）。"
-     },
-     "img": "lyra/b1-transverse.svg"
-    }
-   ],
-   "light": true
-  },
-  {
-   "id": "mod-20261224-1",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Quiz: Science: Sound: Pitch and Loudness (pages 1-3)",
-    "zh": "小测：科学：声音：音调和响度（第 1-3 页）"
-   },
-   "subtitle": {
-    "en": "3 questions, try as often as you like",
-    "zh": "3 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Sound: Pitch and Loudness (pages 1-3).",
-    "zh": "我现在能回答关于科学：声音：音调和响度（第 1-3 页）的问题。"
-   },
-   "questions": [
-    {
-     "q": "A higher frequency gives a...",
-     "options": [
-      "higher pitch",
-      "louder sound"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Pitch depends on frequency: more vibrations each second = a higher note.",
-      "zh": "音调取决于频率：每秒振动越多，音越高。"
-     },
-     "wrong": {
-      "louder sound": {
-       "en": "Loudness depends on AMPLITUDE, not frequency.",
-       "zh": "响度取决于振幅，不是频率。"
-      }
-     },
-     "qzh": "频率越高，……",
-     "ozh": {
-      "higher pitch": "音调越高",
-      "louder sound": "声音越响"
-     }
-    },
-    {
-     "q": "A bigger amplitude gives a...",
-     "options": [
-      "louder sound",
-      "higher pitch"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Loudness depends on amplitude: bigger vibrations carry more energy, so the sound is louder.",
-      "zh": "响度取决于振幅：振动越大能量越多，声音越响。"
-     },
-     "wrong": {
-      "higher pitch": {
-       "en": "Pitch depends on FREQUENCY, not amplitude.",
-       "zh": "音调取决于频率，不是振幅。"
-      }
-     },
-     "qzh": "振幅越大，……",
-     "ozh": {
-      "louder sound": "声音越响",
-      "higher pitch": "音调越高"
-     }
-    },
-    {
-     "q": "Which kind of wave is SOUND?",
-     "options": [
-      "transverse",
-      "longitudinal",
-      "electromagnetic",
-      "light"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "In sound, the particles vibrate backwards and forwards ALONG the direction the wave travels (compressions and rarefactions). Vibrations parallel to the direction of travel make a longitudinal wave.",
-      "zh": "声音里，粒子沿着波传播的方向前后振动（疏部和密部）。振动方向和传播方向平行的是纵波。"
-     },
-     "wrong": {
-      "transverse": {
-       "en": "In a transverse wave (light, water ripples), particles move UP and DOWN, at right angles to the direction of travel. Sound particles move back and forth along it.",
-       "zh": "横波（光、水波）的粒子上下振动，和传播方向垂直。声音的粒子是沿着方向前后振动。"
-      },
-      "electromagnetic": {
-       "en": "Electromagnetic waves (light, radio) can travel through a vacuum. Sound cannot, because it needs particles.",
-       "zh": "电磁波（光、无线电）能在真空中传播。声音不能，因为它需要粒子。"
-      },
-      "light": {
-       "en": "Light is a transverse, electromagnetic wave, a different kind from sound.",
-       "zh": "光是横波、电磁波，和声音不是一类。"
-      }
-     },
-     "qzh": "声音是哪种波？",
-     "ozh": {
-      "transverse": "横波",
-      "longitudinal": "纵波",
-      "electromagnetic": "电磁波",
-      "light": "光"
-     },
-     "example": {
-      "en": "Drop a stone in a pond: ripples spread out, but the water itself stays in place. A wave carries energy, not stuff.",
-      "zh": "往池塘扔石头，水波向外扩散，但水没有跟着走。波传递的是能量，不是物质。"
-     },
-     "img": "lyra/b1-wave.svg"
-    }
-   ],
-   "light": true
-  },
-  {
    "id": "mod-20261225-1",
    "type": "hwquiz",
    "icon": "📘",
@@ -2536,12 +2300,12 @@
    "light": true
   },
   {
-   "id": "mod-20261227-1",
+   "id": "mod-20261223-1",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Science: Sound: Pitch and Loudness (pages 6-8)",
-    "zh": "小测：科学：声音：音调和响度（第 6-8 页）"
+    "en": "Quiz: Science: Energy Stores and Transfers",
+    "zh": "小测：科学：能量的储存与转移"
    },
    "subtitle": {
     "en": "3 questions, try as often as you like",
@@ -2552,89 +2316,375 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: Sound: Pitch and Loudness (pages 6-8).",
-    "zh": "我现在能回答关于科学：声音：音调和响度（第 6-8 页）的问题。"
+    "en": "I can now answer questions on Science: Energy Stores and Transfers.",
+    "zh": "我现在能回答关于科学：能量的储存与转移的问题。"
    },
    "questions": [
     {
-     "q": "A higher frequency gives a...",
+     "q": "Food and batteries store energy in which store?",
      "options": [
-      "higher pitch",
-      "louder sound"
+      "chemical",
+      "kinetic",
+      "thermal",
+      "elastic"
      ],
      "answer": 0,
      "why": {
-      "en": "Pitch depends on frequency: more vibrations each second = a higher note.",
-      "zh": "音调取决于频率：每秒振动越多，音越高。"
+      "en": "Food, fuels and batteries have energy in their chemical store, released by reactions.",
+      "zh": "食物、燃料和电池的能量储存在化学能里，通过化学反应释放。"
      },
      "wrong": {
-      "louder sound": {
-       "en": "Loudness depends on AMPLITUDE, not frequency.",
-       "zh": "响度取决于振幅，不是频率。"
+      "kinetic": {
+       "en": "Kinetic is for moving objects.",
+       "zh": "动能是运动物体的。"
+      },
+      "thermal": {
+       "en": "Thermal is for hot objects.",
+       "zh": "热能是热的物体的。"
+      },
+      "elastic": {
+       "en": "Elastic is for stretched or squashed objects.",
+       "zh": "弹性势能是被拉长或压缩的物体的。"
       }
      },
-     "qzh": "频率越高，……",
+     "qzh": "食物和电池把能量储存在哪种方式里？",
      "ozh": {
-      "higher pitch": "音调越高",
-      "louder sound": "声音越响"
+      "chemical": "化学能",
+      "kinetic": "动能",
+      "thermal": "热能",
+      "elastic": "弹性势能"
+     },
+     "img": "lyra/e4-energy.svg"
+    },
+    {
+     "q": "A ball falls off a shelf. Energy is transferred from...",
+     "options": [
+      "the gravitational potential store to the kinetic store",
+      "the kinetic store to the gravitational potential store",
+      "the chemical store to the nuclear store",
+      "the elastic store to the chemical store"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "As it falls it loses height (gravitational potential) and gains speed (kinetic).",
+      "zh": "它下落时高度减少（重力势能），速度增加（动能）。"
+     },
+     "wrong": {
+      "the kinetic store to the gravitational potential store": {
+       "en": "That is the wrong way round. That happens when a ball is thrown UP.",
+       "zh": "方向反了。这是球被往上扔的时候。"
+      },
+      "the chemical store to the nuclear store": {
+       "en": "No chemical or nuclear change happens when a ball falls.",
+       "zh": "球掉下来时没有化学或核的变化。"
+      },
+      "the elastic store to the chemical store": {
+       "en": "Nothing is stretched, and no chemical store is filled.",
+       "zh": "没有东西被拉长，也没有化学能增加。"
+      }
+     },
+     "qzh": "一个球从架子上掉下来。能量从……",
+     "ozh": {
+      "the gravitational potential store to the kinetic store": "重力势能转到动能",
+      "the kinetic store to the gravitational potential store": "动能转到重力势能",
+      "the chemical store to the nuclear store": "化学能转到核能",
+      "the elastic store to the chemical store": "弹性势能转到化学能"
      }
     },
     {
-     "q": "A bigger amplitude gives a...",
+     "q": "A kettle takes in 2000 J and transfers 1800 J to the water. How much energy is wasted?",
      "options": [
-      "louder sound",
-      "higher pitch"
+      "200 J",
+      "3800 J",
+      "1800 J",
+      "0 J, because energy cannot be wasted"
      ],
      "answer": 0,
      "why": {
-      "en": "Loudness depends on amplitude: bigger vibrations carry more energy, so the sound is louder.",
-      "zh": "响度取决于振幅：振动越大能量越多，声音越响。"
+      "en": "wasted = total in − useful out = 2000 J − 1800 J = 200 J (heating the kettle and the air).",
+      "zh": "浪费 = 总输入 − 有用输出 = 2000 焦 − 1800 焦 = 200 焦（加热了水壶和空气）。"
      },
      "wrong": {
-      "higher pitch": {
-       "en": "Pitch depends on FREQUENCY, not amplitude.",
-       "zh": "音调取决于频率，不是振幅。"
+      "3800 J": {
+       "en": "That adds them. Useful plus wasted makes the 2000 J in.",
+       "zh": "这是相加了。有用加浪费等于输入的 2000 焦。"
+      },
+      "1800 J": {
+       "en": "1800 J is the useful part that heats the water.",
+       "zh": "1800 焦是加热水的有用部分。"
+      },
+      "0 J, because energy cannot be wasted": {
+       "en": "Energy cannot be DESTROYED, but it can be wasted by spreading out as heat where we do not want it.",
+       "zh": "能量不能被消灭，但会以热的形式散到我们不需要的地方，被浪费掉。"
       }
      },
-     "qzh": "振幅越大，……",
+     "qzh": "一个电水壶输入 2000 焦，转移 1800 焦给水。浪费了多少能量？",
      "ozh": {
-      "louder sound": "声音越响",
-      "higher pitch": "音调越高"
+      "200 J": "200 焦",
+      "3800 J": "3800 焦",
+      "1800 J": "1800 焦",
+      "0 J, because energy cannot be wasted": "0 焦，因为能量不会浪费"
+     }
+    }
+   ],
+   "light": true
+  },
+  {
+   "id": "mod-20261224-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Science: Electric Circuits",
+    "zh": "小测：科学：电路"
+   },
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Science: Electric Circuits.",
+    "zh": "我现在能回答关于科学：电路的问题。"
+   },
+   "questions": [
+    {
+     "q": "In a series circuit, the current is...",
+     "options": [
+      "the same everywhere",
+      "biggest next to the cell",
+      "zero after the first lamp",
+      "used up by each lamp"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "There is only one path, so the same current flows through every part of a series circuit.",
+      "zh": "只有一条路，所以串联电路各处的电流都一样。"
+     },
+     "wrong": {
+      "biggest next to the cell": {
+       "en": "The current does not change round a single loop.",
+       "zh": "在一个回路里电流不会变。"
+      },
+      "zero after the first lamp": {
+       "en": "If it were zero, the second lamp would not light. It does.",
+       "zh": "如果是零，第二个灯泡就不会亮。可它亮了。"
+      },
+      "used up by each lamp": {
+       "en": "Current is not used up. Lamps transfer ENERGY, but the charge keeps flowing.",
+       "zh": "电流不会被用掉。灯泡转移的是能量，电荷一直在流动。"
+      }
+     },
+     "qzh": "在串联电路里，电流……",
+     "ozh": {
+      "the same everywhere": "各处都一样",
+      "biggest next to the cell": "在电池旁边最大",
+      "zero after the first lamp": "过了第一个灯泡就是零",
+      "used up by each lamp": "被每个灯泡用掉"
+     },
+     "img": "lyra/e5-circuits.svg"
+    },
+    {
+     "q": "Why are the lights in a house wired in parallel?",
+     "options": [
+      "One broken bulb does not turn off the others",
+      "It uses only one loop of wire",
+      "It stops any current flowing",
+      "The bulbs then need no electricity"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Each lamp is on its own branch, so if one breaks the other branches still have a complete loop.",
+      "zh": "每个灯在自己的支路上，一个坏了，其他支路仍然是完整的回路。"
+     },
+     "wrong": {
+      "It uses only one loop of wire": {
+       "en": "One loop is SERIES. Parallel has several branches.",
+       "zh": "一个回路是串联。并联有几条支路。"
+      },
+      "It stops any current flowing": {
+       "en": "Then no lights would work at all.",
+       "zh": "那样所有的灯都不会亮了。"
+      },
+      "The bulbs then need no electricity": {
+       "en": "Every bulb needs current to light.",
+       "zh": "每个灯泡都需要电流才能亮。"
+      }
+     },
+     "qzh": "为什么家里的灯是并联的？",
+     "ozh": {
+      "One broken bulb does not turn off the others": "一个灯泡坏了不会让其他灯灭",
+      "It uses only one loop of wire": "只用一个回路的电线",
+      "It stops any current flowing": "它让电流不能流动",
+      "The bulbs then need no electricity": "这样灯泡就不需要电了"
      }
     },
     {
-     "q": "50 waves pass a point in 2 seconds. What is the frequency?",
+     "q": "How is a voltmeter connected to measure the voltage across a lamp?",
      "options": [
-      "25 Hz",
-      "100 Hz",
-      "52 Hz",
-      "48 Hz"
+      "in parallel, across the lamp",
+      "in series, in the main loop",
+      "not touching the circuit",
+      "instead of the cell"
      ],
      "answer": 0,
      "why": {
-      "en": "Frequency = number of waves ÷ time in seconds. 50 ÷ 2 = 25 waves every second = 25 Hz (hertz means waves per second).",
-      "zh": "频率 = 波的数量 ÷ 时间（秒）。50 ÷ 2 = 每秒 25 个波 = 25 Hz（赫兹就是每秒几个波）。"
+      "en": "A voltmeter compares the two ends of the lamp, so it goes across it, in parallel.",
+      "zh": "电压表比较灯泡两端，所以要跨接在两端，也就是并联。"
      },
      "wrong": {
-      "100 Hz": {
-       "en": "100 is 50 × 2: it multiplied by the time. Frequency is per second, so divide by the time.",
-       "zh": "100 是 50 × 2，乘了时间。频率是每秒多少，要除以时间。"
+      "in series, in the main loop": {
+       "en": "That is how an AMMETER is connected.",
+       "zh": "那是电流表的接法。"
       },
-      "52 Hz": {
-       "en": "52 is 50 + 2. The formula divides waves by time.",
-       "zh": "52 是 50 + 2。公式是波数除以时间。"
+      "not touching the circuit": {
+       "en": "A meter must be connected to measure anything.",
+       "zh": "仪表必须接上才能测量。"
       },
-      "48 Hz": {
-       "en": "48 is 50 − 2. The formula divides waves by time.",
-       "zh": "48 是 50 − 2。公式是波数除以时间。"
+      "instead of the cell": {
+       "en": "Without the cell there is no voltage to measure.",
+       "zh": "没有电池就没有电压可测。"
       }
      },
-     "qzh": "2 秒内有 50 个波经过一个点。频率是多少？",
-     "example": {
-      "en": "Frequency = waves per second. 5 waves pass you in 1 second = 5 Hz.",
-      "zh": "频率 = 每秒经过的波数。1 秒有 5 个波经过 = 5 Hz。"
+     "qzh": "要测灯泡两端的电压，电压表怎样连接？",
+     "ozh": {
+      "in parallel, across the lamp": "并联，接在灯泡两端",
+      "in series, in the main loop": "串联，接在干路里",
+      "not touching the circuit": "不接触电路",
+      "instead of the cell": "代替电池"
+     }
+    }
+   ],
+   "light": true
+  },
+  {
+   "id": "mod-20261227-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Science: Magnets and Electromagnets",
+    "zh": "小测：科学：磁铁与电磁铁"
+   },
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Science: Magnets and Electromagnets.",
+    "zh": "我现在能回答关于科学：磁铁与电磁铁的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which metal is magnetic?",
+     "options": [
+      "iron",
+      "copper",
+      "aluminium",
+      "gold"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Iron, steel, nickel and cobalt are the magnetic metals.",
+      "zh": "铁、钢、镍和钴是有磁性的金属。"
      },
-     "img": "lyra/b1-frequency.svg"
+     "wrong": {
+      "copper": {
+       "en": "Copper is a metal but it is not magnetic.",
+       "zh": "铜是金属，但没有磁性。"
+      },
+      "aluminium": {
+       "en": "Aluminium is not magnetic: a magnet will not pick up a drinks can.",
+       "zh": "铝没有磁性：磁铁吸不起饮料罐。"
+      },
+      "gold": {
+       "en": "Gold is not magnetic.",
+       "zh": "金没有磁性。"
+      }
+     },
+     "qzh": "哪种金属有磁性？",
+     "ozh": {
+      "iron": "铁",
+      "copper": "铜",
+      "aluminium": "铝",
+      "gold": "金"
+     },
+     "img": "lyra/e6-magnet.svg"
+    },
+    {
+     "q": "Why does a scrapyard crane use an electromagnet, not a permanent magnet?",
+     "options": [
+      "It can be switched off to drop the metal",
+      "It is always on",
+      "It can pick up plastic",
+      "It needs no electricity"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Switching the current off turns the magnet off, so the crane can drop the scrap where it wants.",
+      "zh": "关掉电流磁性就没了，起重机就能把废品放到想放的地方。"
+     },
+     "wrong": {
+      "It is always on": {
+       "en": "A permanent magnet is always on. That is the problem: it would never let go.",
+       "zh": "永磁铁才一直开着，这正是问题：它永远放不下来。"
+      },
+      "It can pick up plastic": {
+       "en": "Plastic is not magnetic. No magnet picks it up.",
+       "zh": "塑料没有磁性，什么磁铁都吸不起。"
+      },
+      "It needs no electricity": {
+       "en": "An electromagnet NEEDS current to work.",
+       "zh": "电磁铁需要电流才能工作。"
+      }
+     },
+     "qzh": "为什么废品场的起重机用电磁铁，而不用永磁铁？",
+     "ozh": {
+      "It can be switched off to drop the metal": "可以关掉，把金属放下",
+      "It is always on": "它一直开着",
+      "It can pick up plastic": "它能吸起塑料",
+      "It needs no electricity": "它不需要电"
+     }
+    },
+    {
+     "q": "Magnetic field lines are drawn going...",
+     "options": [
+      "from the north pole to the south pole",
+      "from the south pole to the north pole",
+      "only inside the magnet",
+      "straight out of the middle"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Outside the magnet, field lines go from N to S, the way a compass north end would point.",
+      "zh": "在磁铁外面，磁感线从 N 到 S，就是指南针北极所指的方向。"
+     },
+     "wrong": {
+      "from the south pole to the north pole": {
+       "en": "That is the wrong way. Arrows point from N to S.",
+       "zh": "方向反了。箭头从 N 指向 S。"
+      },
+      "only inside the magnet": {
+       "en": "The field spreads out around the magnet. That is why a compass nearby moves.",
+       "zh": "磁场分布在磁铁周围，所以旁边的指南针会动。"
+      },
+      "straight out of the middle": {
+       "en": "The lines come out of the poles and curve round. The middle is the weakest part.",
+       "zh": "磁感线从磁极出来再弯回去。中间是最弱的部分。"
+      }
+     },
+     "qzh": "磁感线的方向是……",
+     "ozh": {
+      "from the north pole to the south pole": "从北极到南极",
+      "from the south pole to the north pole": "从南极到北极",
+      "only inside the magnet": "只在磁铁里面",
+      "straight out of the middle": "从中间直直地出来"
+     }
     }
    ],
    "light": true
