@@ -97,3 +97,26 @@
 2026-12-09 | lyra | mainbook.json MS2 slide 2 | swapped to gpt-ms2-2.jpg | five-spoke wheel illustrates the example without showing the hexagon answer
 2026-12-09 | lyra | mainbook.json MS3 slide 1 | kept | supports the class topic
 2026-12-09 | lyra | mainbook.json MS3 slide 2 | kept | supports the class topic
+2026-12-10 | daisy | mainbook.json R6 slide 1 | kept | highlighted context and a concrete clue
+2026-12-10 | daisy | mainbook.json R6 slide 2 | kept | arrow connects a definition to its clue words
+2026-12-10 | daisy | mainbook.json R6 slide 3 | kept | comparison illustrates two words with similar meanings
+2026-12-10 | daisy | mainbook.json R6 slide 4 | kept | contrast is clear; quick-check overlap flagged
+2026-12-10 | daisy | mainbook.json R6 slide 5 | kept | icons connect examples to a category
+2026-12-10 | daisy | mainbook.json E8 slide 4 | kept | new diagram separates subject and predicate
+2026-12-10 | daisy | mainbook.json S5 slide 4 | kept | cutaway shows how the sinking slab pulls the same plate
+2026-12-10 | daisy | school.json sci-41 question 2 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 3 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 4 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 5 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 6 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 7 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 10 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 12 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 13 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 15 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 16 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 17 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 18 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 19 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 20 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
+2026-12-10 | daisy | school.json sci-41 question 29 | kept | labelled reference diagram; answer visibility flagged for worksheet owner
