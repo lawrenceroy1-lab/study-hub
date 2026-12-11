@@ -36,7 +36,7 @@ REST = {'issie': ('2026-12-18', '2027-01-03')}
 # Rule 7 is checked up to this date (batches of brand-new chapters, nearest days first).
 NEW_FROM = {'issie': '2026-12-11'}
 # Last day already rebuilt to the new rules (days after it are still in the 10 Dec format until rebuilt).
-NEW_TO = {'issie': '2026-12-17'}
+NEW_TO = {'issie': '2027-01-10'}
 SUBJECTS = {'issie': ['Science', 'Maths', 'Social Studies'], 'daisy': ['Maths', 'Science', 'English', 'Social Studies'], 'lyra': ['Maths', 'Science']}
 NOREPEAT_UNTIL = {'daisy': '2027-01-10', 'issie': '2027-01-10', 'lyra': '2027-01-10'}
 def pages_of(day, pages):
