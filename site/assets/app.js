@@ -658,7 +658,9 @@
         var f = h('details', { class: 'fold' }, h('summary', null, h('span', null, title), h('span', { class: 'fold-n' }, String(list.length))), h('div', { class: 'fold-body' }, list.map(function (x) { return row(x, dates); })));
         f.open = !!open; return f;
       }
-      var top = h('details', { class: 'card fold-card' }, h('summary', null, h('span', null, '🏫 ' + L('School homework', '学校作业'))),
+      var todo = before.length + passed.length;
+      var top = h('details', { class: 'card fold-card' + (todo ? ' sch-todo' : '') }, h('summary', null, h('span', null, '🏫 ' + L('School homework', '学校作业') + (todo ? ': ' + L(todo + ' to finish', '还有 ' + todo + ' 份要完成') : ''))),
+        todo ? h('p', { class: 'small muted', style: 'margin:6px 0 0' }, L('These stay here every day until you finish them and press Done.', '这些作业每天都会在这里，直到你完成并按“完成”。')) : null,
         before.length ? folder(L('Before the due date', '还没到截止日期'), before, true, true) : null,
         passed.length ? folder(L('Due date passed', '已过截止日期'), passed, true) : null,
         g.done.length ? folder(L('Done', '已完成'), g.done, false) : null);
@@ -1214,11 +1216,11 @@
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
       var out = [window.TutComic && window.TutComic.hasComic ? window.TutComic.todayCard() : null, h('h2', { class: 'sec' }, E('Today', '今天'))];
+      out.push(schoolToday());
       if (now) out.push(dayPlan(now, false, all));
       if (now && now.d.kind === 'homework') out.push(carryOver(all, today));
       else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
       if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next, false, all));
-      out.push(schoolToday());
       if (late.length) out.push(h('h2', { class: 'sec' }, '📌 ' + L('Not finished yet (do the oldest first)', '还没完成（先做最早的）')), h('div', { class: 'card list' }, late.map(dayRow)));
       out.push(reviewScoreCard(all, today), testsCard(today), wordsToday(all, today), midtermPrep(all, today));
       var thisMonday = mondayOf(today);
@@ -3720,7 +3722,13 @@
   /* =========== SCHOOL HOMEWORK: learn each question together, then copy the answer onto the school sheet =========== */
   var SCHOOL = null;
   function loadSchool() { return SCHOOL ? Promise.resolve(SCHOOL) : getJSON(DATA + 'school.json').then(function (b) { SCHOOL = b; return b; }); }
-  function sheetDone(id) { return lsGet(key('sch_' + id), null); }
+  /* 11 Dec 2026: a sheet with "again": "YYYY-MM-DD" in school.json comes back on Today even if it was marked Done earlier
+     (a new Done key), e.g. work the teacher handed back. It stays until she presses Done again. */
+  function schKey(id) {
+    var x = SCHOOL ? (SCHOOL.sheets || []).filter(function (s) { return s.id === id; })[0] : null;
+    return key('sch_' + id + (x && x.again ? '_' + x.again : ''));
+  }
+  function sheetDone(id) { return lsGet(schKey(id), null); }
   function renderSchool(id) {
     show(backLink(), h('p', { class: 'muted' }, '…'));
     loadSchool().then(function (b) {
@@ -3737,9 +3745,9 @@
         clear(doneBox);
         var d = sheetDone(sh.id);
         add(doneBox, h('div', { class: 'row center' }, d
-          ? h('button', { class: 'btn ghost', onclick: function () { lsSet(key('sch_' + sh.id), null); paintDone(); } }, '✅ ' + L('Done on ', '完成于 ') + d.when + ' (' + L('tap to undo', '点击撤销') + ')')
+          ? h('button', { class: 'btn ghost', onclick: function () { lsSet(schKey(sh.id), null); paintDone(); } }, '✅ ' + L('Done on ', '完成于 ') + d.when + ' (' + L('tap to undo', '点击撤销') + ')')
           : h('button', { class: 'btn big green', onclick: function () {
-              lsSet(key('sch_' + sh.id), { when: localTime() }); record('School homework done: ' + enText(sh.title), 'school', 1, 1, 0, []); paintDone();
+              lsSet(schKey(sh.id), { when: localTime() }); record('School homework done: ' + enText(sh.title), 'school', 1, 1, 0, []); paintDone();
             } }, '✅ ' + L('Done: I copied it onto my paper', '完成：我已经抄到作业纸上了'))));
       }
       paintDone();
