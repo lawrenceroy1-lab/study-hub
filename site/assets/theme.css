@@ -42,7 +42,7 @@ html.t-lyra {
   --hero: url("img/theme/lyra-hero.svg?v=2");
   --mark: url("img/theme/lyra-mark.svg");
 }
-html.season-xmas.t-daisy { --hero: url("img/theme/daisy-hero-xmas.svg"); }
+html.season-xmas.t-daisy { --hero: url("img/theme/daisy-hero-xmas.webp?v=1"); }
 html.season-xmas.t-issie { --hero: url("img/theme/issie-hero-xmas.svg"); }
 html.season-xmas.t-lyra  { --hero: url("img/theme/lyra-hero-xmas.svg?v=2"); }
 
@@ -170,3 +170,11 @@ html[class*="t-"] .who-logo {
   width: 190px; height: 146px; border-radius: 0; box-shadow: none;
   background: var(--hero) center / contain no-repeat;
 }
+
+/* 3D icons (icons.js swaps leading emoji for these pictures) */
+img.fx { width: 1.3em; height: 1.3em; vertical-align: -.3em; object-fit: contain; display: inline-block; }
+.nav .ni img.fx { width: 26px; height: 26px; vertical-align: middle; }
+.tile .ico img.fx, .mp-ico img.fx { width: 1.15em; height: 1.15em; }
+.subj-ico img.fx { width: 1.1em; height: 1.1em; vertical-align: -.15em; }
+h1 img.fx { width: 1.15em; height: 1.15em; vertical-align: -.2em; }
+.btn img.fx, .step-link img.fx { width: 1.35em; height: 1.35em; margin-right: .1em; }
