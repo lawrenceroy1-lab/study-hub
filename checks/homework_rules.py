@@ -27,7 +27,7 @@ def D(s): return dt.date.fromisoformat(s)
 # Lyra last class 9 Dec. Those days are left as they were on purpose.
 START = {'daisy': '2026-12-10', 'issie': '2026-12-11', 'lyra': '2026-12-10'}
 # End of the module plan (holiday + first week back). Lyra's days after this are still in the older format.
-END = {'daisy': '2027-01-10', 'issie': '2027-01-10', 'lyra': '2027-01-10'}
+END = {'daisy': '2027-01-10', 'issie': '2027-01-09', 'lyra': '2027-01-10'}
 SPLIT = {'daisy': {'Maths': 2, 'Science': 2, 'English': 2},
          'issie': {'Science': 3, 'Maths': 2, 'Social Studies': 1},
          'lyra': {'Science': 3, 'Maths': 2, 'Geography': 2}}   # 1 history + 1 geography; history = geography until added
@@ -36,9 +36,10 @@ REST = {'issie': ('2026-12-18', '2027-01-03')}
 # Rule 7 is checked up to this date (batches of brand-new chapters, nearest days first).
 NEW_FROM = {'issie': '2026-12-11'}
 # Last day already rebuilt to the new rules (days after it are still in the 10 Dec format until rebuilt).
-NEW_TO = {'issie': '2027-01-10'}
+NEW_TO = {'issie': '2027-01-09'}
 SUBJECTS = {'issie': ['Science', 'Maths', 'Social Studies'], 'daisy': ['Maths', 'Science', 'English', 'Social Studies'], 'lyra': ['Maths', 'Science']}
-NOREPEAT_UNTIL = {'daisy': '2027-01-10', 'issie': '2027-01-10', 'lyra': '2027-01-10'}
+EXTRA_DAYS = {('issie', '2026-12-11')}
+NOREPEAT_UNTIL = {'daisy': '2027-01-10', 'issie': '2027-01-09', 'lyra': '2027-01-10'}
 def pages_of(day, pages):
     items = [it for m in day['modules'] for it in m['book']] if day.get('modules') else (day.get('book') or [])
     out = []
@@ -77,6 +78,8 @@ def check(st):
     for x, A in days:
         ds = x['date']; mods = x.get('modules')
         if not mods: errs.append(f"{ds}: not in modules"); continue
+        if (st, ds) in EXTRA_DAYS:  # Lawrence 11 Dec 2026: extra class time, 6 modules today only
+            continue
         if st in NEW_FROM and NEW_FROM[st] <= ds <= NEW_TO.get(st, '9999'):
             errs += new_rules(st, x, A, chap, pages, week); continue
         cls = x.get('kind') != 'homework'
