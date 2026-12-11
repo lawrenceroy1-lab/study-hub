@@ -39,12 +39,12 @@ html.t-lyra {
   --pattern: radial-gradient(circle at 1px 1px, rgba(120, 95, 80, .16) 1px, transparent 1.4px) 0 0 / 22px 22px;
   --side-bg: rgba(255, 253, 249, .9);
   --hero-bg: linear-gradient(120deg, #fffdf9 0%, #fbf1ea 55%, #f8e4e2 100%);
-  --hero: url("img/theme/lyra-hero.svg");
+  --hero: url("img/theme/lyra-hero.svg?v=2");
   --mark: url("img/theme/lyra-mark.svg");
 }
 html.season-xmas.t-daisy { --hero: url("img/theme/daisy-hero-xmas.svg"); }
 html.season-xmas.t-issie { --hero: url("img/theme/issie-hero-xmas.svg"); }
-html.season-xmas.t-lyra  { --hero: url("img/theme/lyra-hero-xmas.svg"); }
+html.season-xmas.t-lyra  { --hero: url("img/theme/lyra-hero-xmas.svg?v=2"); }
 
 /* ---- Page background ---- */
 html[class*="t-"] body {
