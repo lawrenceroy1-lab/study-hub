@@ -1111,7 +1111,7 @@
 
   /* ---------------- Today ---------------- */
   function midtermPrep(all, today) {
-    if (S.student.id !== 'issie' || today < '2026-11-30' || today > '2026-12-11') return null;
+    if (S.student.id !== 'issie' || today < '2026-11-30' || today > '2026-12-10') return null;
     var entry = all.filter(function (x) { return x.w.week === '2026-11-30'; })[0];
     if (!entry) return null;
     var week = entry.w;
