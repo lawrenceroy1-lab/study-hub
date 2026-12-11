@@ -2096,7 +2096,8 @@
           '   ', (wrong ? '❌ ' + wrong + L(' word(s) to fix', ' 个词要改') : '✅ ' + L('all words right', '每个词都对'))),
         h('div', { class: 'small muted' }, L('You typed: ', '你打的：') + typed)), !perfect && it.card ? wordCard(it.card) : null);
       add(fb, h('div', { class: 'row center' },
-        perfect ? null : h('button', { class: 'btn ghost', onclick: look }, '🔁 ' + L('Look, cover and try again', '再看一次，盖住再试')),
+        perfect ? null : h('button', { class: 'btn big green', onclick: type }, '🔁 ' + L('Try again', '再试一次')),
+        perfect ? null : h('button', { class: 'btn ghost', onclick: look }, '👀 ' + L('Look again first', '先再看一次')),
         h('button', { class: 'btn big', onclick: next }, i < items.length - 1 ? T('next') : '🏁 ' + L('Finish', '完成'))));
       input.disabled = true;
     }
@@ -2159,7 +2160,7 @@
       var list = shuffle(words().slice());
       if (a.__g && a.__g.n) list = list.slice(0, a.__g.n);
       var total = list.length, queue = list.slice(), done = 0, cur = null, hintN = 0, waiting = false;
-      var missed = [], results = [], t0 = Date.now();
+      var missed = [], results = [], t0 = Date.now(), tryN = 0;
       clear(area);
       var prog = h('div', { class: 'progress' }, h('div'));
       var stats = h('div', { class: 'stats' });
@@ -2192,7 +2193,7 @@
         input.focus();
       }
       function next() {
-        waiting = false; clear(fb); hintN = 0; hintBox.classList.add('hidden');
+        waiting = false; tryN = 0; clear(fb); hintN = 0; hintBox.classList.add('hidden');
         if (!queue.length) return finish();
         cur = queue.shift();
         input.value = ''; input.disabled = false; checkBtn.disabled = false;
@@ -2219,13 +2220,27 @@
         if (ok) {
           done++; paintStats();
           add(fb, h('div', { class: 'box ans pop' }, h('div', { class: 'praise' }, '⭐ ' + praise()), h('div', null, cur.word)));
+        } else if (tryN === 0) {
+          /* first slip: no word shown yet, so a hurried typo can be fixed. The letter hint still works. */
+          tryN = 1; waiting = false; input.disabled = false;
+          add(fb, h('div', { class: 'box bad shake' }, h('div', { class: 'oops' }, L('Not quite. Check your typing and try again!', '还不对。检查一下再试一次！'))),
+            h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: function () { clear(fb); input.value = ''; input.focus(); } }, '🔁 ' + L('Try again', '再试一次')),
+              h('button', { class: 'btn ghost', onclick: function () { tryN = 2; input.value = ''; showWord(); } }, L('Show me the word', '告诉我答案'))));
+          input.focus();
+          return;
         } else {
-          if (missed.indexOf(cur.word) < 0) missed.push(cur.word);
-          queue.push(cur);
-          add(fb, h('div', { class: 'box bad shake' }, h('div', { class: 'oops' }, T('wordIs')), h('div', { class: 'spell-input' }, cur.word), h('div', { class: 'small' }, T('tryLater'))));
+          showWord(); return;
         }
         add(fb, h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: next }, T('next'))));
         fb.querySelector('button').focus();
+        function showWord() {
+          waiting = true; input.disabled = true; clear(fb);
+          if (missed.indexOf(cur.word) < 0) missed.push(cur.word);
+          queue.push(cur);
+          add(fb, h('div', { class: 'box bad shake' }, h('div', { class: 'oops' }, T('wordIs')), h('div', { class: 'spell-input' }, cur.word), h('div', { class: 'small' }, T('tryLater'))));
+          add(fb, h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: next }, T('next'))));
+          fb.querySelector('button').focus();
+        }
       }
       function finish(timeUp) {
         if (a.__g) a.__g.stop = null;
@@ -3873,6 +3888,14 @@
       if (st.ans[i] != null) result();
       function choose(wd) {
         if (st.ans[i] != null) return;
+        st.tried = st.tried || {};
+        if (String(wd).toLowerCase() !== String(it.answer).toLowerCase() && !st.tried[i]) {
+          st.tried[i] = 1; clear(fb);
+          chips.forEach(function (c) { c.disabled = true; });
+          add(fb, h('div', { class: 'box bad shake' }, h('b', null, L('Not quite. Try again!', '还不对。再试一次！'))),
+            h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: function () { clear(fb); chips.forEach(function (c) { c.disabled = false; }); } }, '🔁 ' + L('Try again', '再试一次'))));
+          return;
+        }
         st.ans[i] = wd;
         if (isOk(i)) st.correct++;
         result();
@@ -3999,7 +4022,14 @@
       function check() {
         var ok = built.map(function (t) { return t.c; }).join('') === word;
         clear(fb);
-        if (ok) { if (!x.missed) first++; queue.shift(); }
+        if (ok) { if (!x.missed && !x.tried) first++; delete x.tried; queue.shift(); }
+        else if (!x.tried) {
+          x.tried = true;
+          add(fb, h('div', { class: 'box bad shake' }, h('b', null, L('Not quite. Try again!', '还不对。再试一次！'))),
+            h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: ask }, '🔁 ' + L('Try again', '再试一次'))));
+          Array.prototype.forEach.call(tiles.querySelectorAll('button'), function (b) { b.disabled = true; });
+          return;
+        }
         else { x.missed = true; if (missed.indexOf(word) < 0) missed.push(word); queue.push(queue.shift()); }
         add(fb, h('div', { class: 'box ' + (ok ? 'ans pop' : 'bad') }, ok ? h('div', { class: 'praise' }, '⭐ ' + praise()) : h('div', null, h('b', null, T('notQuite') + ' '), word, h('div', { class: 'small' }, L('It will come back at the end.', '它最后会再出现。')))), ok ? null : wordCard(x),
           h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: function () { queue.length ? ask() : end(); } }, queue.length ? T('next') : T('finish'))));
@@ -4009,7 +4039,7 @@
     function end() {
       if (a.__g) a.__g.stop = null;
       record(ctx.en, ctx.week, first, total, (Date.now() - t0) / 1000, missed);
-      a.words.forEach(function (x) { delete x.missed; });
+      a.words.forEach(function (x) { delete x.missed; delete x.tried; });
       clear(area);
       add(area, h('div', { class: 'card center' }, h('h2', null, '🏆 ' + praise()), h('div', { class: 'bigscore' }, scoreText(first, total)),
         h('p', { class: 'small muted' }, L('Right on the first try.', '第一次就拼对的词。')),
@@ -4157,7 +4187,12 @@
         if (!input.value.trim()) return;
         var ok = +input.value === cur.a * cur.b, k = cur.a + ' × ' + cur.b;
         if (ok) { done++; if (!wrongSet[k + '#' + cur.id]) firstTry++; add(fb, h('div', { class: 'praise pop center' }, '⭐ ' + praise())); setTimeout(next, 600); waiting = true; }
-        else {
+        else if (!cur.slip) {
+          /* first slip: no answer shown, just try again (hurried typos) */
+          cur.slip = 1; clear(fb);
+          add(fb, h('div', { class: 'box bad shake center' }, L('Not quite. Check and try again!', '还不对。检查一下再试一次！')));
+          input.select(); input.focus();
+        } else {
           cur.id = cur.id || Math.random(); wrongSet[k + '#' + cur.id] = 1; if (missed.indexOf(k) < 0) missed.push(k);
           queue.push(cur); waiting = true;
           add(fb, h('div', { class: 'box bad shake center' }, k + ' = ' + (cur.a * cur.b)));
