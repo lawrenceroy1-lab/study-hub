@@ -467,6 +467,7 @@
     if (parts[0] === 'results' || parts[0] === 'log') return renderResults();
     if (parts[0] === 'practice') return renderPractice();
     if (parts[0] === 'words') return renderWords();
+    if (parts[0] === 'mw' && parts[1]) return renderModWords(parts[1], parts[2]);
     if (parts[0] === 'mm' && S.student.mathsMidterm) return renderMM(parts);
     if (parts[0] === 'w' && parts[1]) {
       return loadWeek(parts[1]).then(function (w) {
@@ -1039,6 +1040,7 @@
       var used = {}, bk = function (it) { var m2 = /^(\w+):(\d+-\d+)$/.exec(it); return '#/book/' + (m2 ? m2[1] + '/' + m2[2] : it); };
       if (!hw) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Look back: last class and your homework mistakes, with Roy', '回顾：上节课和作业错题，和 Roy 一起')),
         h('div', { class: 'step-links' }, link('#/review', '📋 ' + L('Open Homework Review', '打开作业讲评'), 'go'))));
+      var wordsOn = S.student.wordsFrom && d.date >= S.student.wordsFrom;
       d.modules.forEach(function (m, k) {
         var qa = actById(w, m.quiz), n = qa ? (qa.questions || []).length : 0;
         if (qa) used[qa.id] = 1;
@@ -1052,7 +1054,7 @@
           h('div', { class: 'step-t' }, (m.icon || '📘') + ' ', E((d.modules.length > 1 ? 'Module ' + (k + 1) + ': ' : '') + (m.subject ? m.subject.en : ''), (d.modules.length > 1 ? '第 ' + (k + 1) + ' 单元：' : '') + (m.subject ? m.subject.zh : '')),
             m.min ? h('span', { class: 'chip' }, minsText(m.min)) : null),
           h('div', { class: 'small muted' }, E('Read the pages. At the end, tap "Are you ready for the quiz?"' + (n ? ' (' + n + ' questions).' : '.'), '读完这些页面，最后点“准备好做小测了吗？”' + (n ? '（' + n + ' 道题）。' : '。'))),
-          h('div', { class: 'step-links' }, reads.concat(qa ? quizBtns(qa) : []))));
+          h('div', { class: 'step-links' }, reads.concat(qa ? quizBtns(qa) : [], wordsOn ? items.map(function (it) { var c = it.split(':')[0]; return link('#/mw/' + c, '🔤 ' + L('Words and games', '单词和游戏') + (items.length > 1 ? ' ' + c : '')); }) : []))));
       });
       quizzes.filter(function (a) { return !used[a.id]; }).forEach(function (a) {
         var n = (a.questions || []).length;
@@ -2091,7 +2093,7 @@
         h('div', { class: 'sent-big' }, shown),
         h('div', { class: 'small' }, (cap ? '✅' : '❌') + ' ' + L('capital letter at the start', '开头大写'), '   ', (stop ? '✅' : '❌') + ' ' + L('full stop at the end', '结尾句号'),
           '   ', (wrong ? '❌ ' + wrong + L(' word(s) to fix', ' 个词要改') : '✅ ' + L('all words right', '每个词都对'))),
-        h('div', { class: 'small muted' }, L('You typed: ', '你打的：') + typed)));
+        h('div', { class: 'small muted' }, L('You typed: ', '你打的：') + typed)), !perfect && it.card ? wordCard(it.card) : null);
       add(fb, h('div', { class: 'row center' },
         perfect ? null : h('button', { class: 'btn ghost', onclick: look }, '🔁 ' + L('Look, cover and try again', '再看一次，盖住再试')),
         h('button', { class: 'btn big', onclick: next }, i < items.length - 1 ? T('next') : '🏁 ' + L('Finish', '完成'))));
@@ -3584,7 +3586,7 @@
       function setPages(visible) {
         open = visible; panel.classList.toggle('open', open); toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       }
-      var checkPage = s.check ? understandBox(a.code, slides) : null;
+      var checkPage = s.check ? h('div', null, understandBox(a.code, slides), a.words ? wordsNote(a.code) : null) : null;
       var card = h('div', { class: 'card slide pop' },
         dots,
         h('div', { class: 'slide-head' }, h('span', { class: 'slide-num' }, (i + 1) + ' / ' + slides.length),
@@ -3697,7 +3699,7 @@
         var chk = (endOfCh && !mq ? ch.check || [] : []).map(function (q, k, all) { return { icon: '📝', isCheck: true, title: { en: 'Check quiz: question ' + (k + 1) + ' of ' + all.length, zh: '检查小测：第 ' + (k + 1) + ' 题，共 ' + all.length + ' 题' }, quick: q }; });
         var endSlides = endOfCh ? [{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }] : [];
         var bk = function (it) { var m2 = /^(\w+):(\d+-\d+)$/.exec(it); return '#/book/' + (m2 ? m2[1] + '/' + m2[2] : it); };
-        return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh ? ch.canNow : null, code: ch.code }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code,
+        return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh ? ch.canNow : null, code: ch.code, words: ch.words && ch.words.length ? 1 : 0 }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code,
           doneText: mq ? (nextIn ? { en: 'Done! Next in this module: ' + nextIn.replace(':', ' pages '), zh: '完成！本单元下一部分：' + nextIn.replace(':', ' 第 ') } : { en: 'Are you ready for the quiz? Start the ' + mq.n + '-question quiz', zh: '准备好做小测了吗？开始 ' + mq.n + ' 道题的小测' }) : ret ? { en: 'Done! Back to ' + ret.label, zh: '完成！回到 ' + ret.label } : nx ? { en: 'Done! Next chapter: ' + nx.code, zh: '完成！下一章：' + nx.code } : mine ? { en: 'Done! Back to the ' + mine.book.en, zh: '完成！回到' + mine.book.zh } : { en: 'Done! Back to the Main Book', zh: '完成！回到主课本' },
           panelExtra: function () {
             return h('div', { class: 'pp-chapters' },
@@ -3856,7 +3858,7 @@
         var left = nextFree(st.items.length, i, function (n) { return st.ans[n] != null; });
         add(fb, h('div', { class: 'box ' + (ok ? 'ans pop' : 'hint') },
           h('div', { class: ok ? 'praise' : 'oops' }, ok ? '⭐ ' + praise() : h('span', null, T('notQuite') + ' ', rich(it.answer))),
-          it.why ? h('div', null, h('b', null, T('why') + ': '), bi(it.why, true)) : null),
+          it.why && !(it.card && !ok) ? h('div', null, h('b', null, T('why') + ': '), bi(it.why, true)) : null), it.card && !ok ? wordCard(it.card) : null,
           h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: function () { left < 0 ? end() : go(left); } }, left >= 0 ? T('next') : T('finish'))));
       }
     }
@@ -3869,6 +3871,122 @@
         h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: start }, T('again')))));
     }
     if (st) return ask();
+    clear(area);
+    add(area, h('div', { class: 'card center' }, h('button', { class: 'btn big', onclick: start }, '▶️ ' + T('start'))));
+  };
+
+  /* ================= MODULE WORDS (Lawrence, 11 Dec 2026) =================
+     Every module (Main Book chapter) has its own words: chapter.words = [{ w, en, zh, pic (emoji), s (example sentence with the word), szh }].
+     #/mw/<CODE> = the words with pictures and sound, then 4 games built from the same words:
+     match, jumbled words, fill the blank, type the sentence. Scores go to the score sheet (week "words"). */
+  var WORD_SKILLS = [
+    { mode: 'cards', icon: '🃏', t: { en: 'Flashcards', zh: '闪卡' }, k: { en: 'Vocabulary and memory: say the meaning before you flip.', zh: '词汇和记忆：翻卡之前先说出意思。' } },
+    { mode: 'match', icon: '🧩', t: { en: 'Match the words', zh: '连连看' }, k: { en: 'Memory: you link each word to its meaning, against the clock.', zh: '记忆力：把每个词和意思连起来，还要计时。' } },
+    { mode: 'jumble', icon: '🔀', t: { en: 'Jumbled words', zh: '打乱的字母' }, k: { en: 'Spelling: you build each word letter by letter.', zh: '拼写：一个字母一个字母地拼出单词。' } },
+    { mode: 'fill', icon: '✏️', t: { en: 'Fill the blank', zh: '填空' }, k: { en: 'Vocabulary and reading: you choose the word that makes the sentence make sense.', zh: '词汇和阅读：选出让句子说得通的词。' } },
+    { mode: 'type', icon: '⌨️', t: { en: 'Type the sentence', zh: '打出句子' }, k: { en: 'Typing speed and accuracy, spelling, capital letters and full stops. Read it out loud first to practise speaking English.', zh: '打字速度和准确度、拼写、大写字母和句号。先大声读出来，练习说英语。' } }];
+  function wordsNote(code) {
+    return h('div', { class: 'box teach words-note' },
+      h('b', null, '🔤 ' + L('Practise the words of this module', '练习本单元的词')),
+      h('div', { class: 'small' }, L('Each game uses the same words, so they stick. Pick one or do them all:', '每个游戏都用同样的词，这样记得更牢。选一个，或者全部做：')),
+      h('ul', { class: 'skills' }, [{ mode: '', icon: '🖼️', t: { en: 'Words with pictures', zh: '看图学词' }, k: { en: 'Vocabulary: see it, hear it, say it.', zh: '词汇：看一看，听一听，说一说。' } }].concat(WORD_SKILLS).map(function (x) {
+        return h('li', null, h('a', { href: '#/mw/' + code + (x.mode ? '/' + x.mode : '') }, x.icon + ' ', bi(x.t)), ': ', bi(x.k));
+      })));
+  }
+  function wordCard(x) {
+    return h('div', { class: 'box ans mw-card' }, h('div', { class: 'mw-pic' }, x.pic || '🔤'),
+      h('div', null, h('div', null, h('b', { class: 'ww-w' }, x.w), ' ', h('button', { class: 'btn ghost small', onclick: function () { say(x.w); } }, '🔊')),
+        bi({ en: x.en, zh: x.zh }), x.s ? h('div', { class: 'small' }, h('b', null, L('Example: ', '例句：')), bi({ en: x.s, zh: x.szh }, true)) : null));
+  }
+  function renderModWords(code, mode) {
+    show(backLink(), h('p', { class: 'muted' }, '…'));
+    loadBook().then(function (b) {
+      var ch = b.chapters.filter(function (c) { return c.code === code; })[0];
+      if (!ch) return renderError();
+      var W = ch.words || [], name = ch.code + ' ' + tx(ch.title);
+      var back = '#/mw/' + code;
+      if (!W.length) return show(backLink(), h('h1', null, '🔤 ' + name), h('p', { class: 'muted' }, E('No words for this module yet.', '这个单元还没有词。')));
+      var sk = WORD_SKILLS.filter(function (x) { return x.mode === mode; })[0];
+      if (sk) {
+        var a, area = h('div'), ctx = { week: 'words', name: name, en: 'Words ' + code + ' · ' + sk.t.en, back: back };
+        var byW = {}; W.forEach(function (x) { byW[x.w.toLowerCase()] = x; });
+        if (mode === 'cards') a = { type: 'flashcards', cards: W.map(function (x) { return { front: x.w, back: (x.pic ? x.pic + ' ' : '') + x.en, zh: x.zh }; }) };
+        if (mode === 'match') a = { type: 'match', size: Math.min(6, W.length), pairs: W.map(function (x) { return { a: x.w, b: x.en, bzh: x.zh }; }) };
+        if (mode === 'jumble') a = { type: 'jumble', words: W };
+        if (mode === 'fill') a = { type: 'fillblank', bank: W.map(function (x) { return x.w; }), items: W.filter(function (x) { return x.s && x.s.toLowerCase().indexOf(x.w.toLowerCase()) >= 0; }).map(function (x) {
+          var at = x.s.toLowerCase().indexOf(x.w.toLowerCase());
+          return { text: x.s.slice(0, at) + '___' + x.s.slice(at + x.w.length), answer: x.s.slice(at, at + x.w.length), card: x, why: { en: (x.pic ? x.pic + ' ' : '') + x.w + ' = ' + x.en, zh: x.w + ' = ' + x.zh } }; }) };
+        if (mode === 'type') a = { type: 'sentences', items: W.filter(function (x) { return x.s; }).map(function (x) { return { word: x.w, sentence: x.s, zh: x.szh, card: x }; }) };
+        var clock = h('span', { class: 'mw-clock' }, '⏱️ 0:00'), t0 = Date.now(), tick = setInterval(function () { if (!clock.isConnected) return clearInterval(tick); clock.textContent = '⏱️ ' + fmtTime((Date.now() - t0) / 1000); }, 500);
+        S.cleanup = function () { clearInterval(tick); };
+        show(h('a', { class: 'back', href: back }, '← ' + L('Back to the words', '回到单词')), h('h1', null, sk.icon + ' ' + tx(sk.t) + ': ' + ch.code),
+          h('div', { class: 'box teach small' }, '💪 ', bi(sk.k)), mode === 'match' ? null : h('div', { class: 'row' }, clock), area);
+        return ACT[a.type](a, ctx, area);
+      }
+      var list = h('div', { class: 'ww-list' });
+      W.forEach(function (x, n) {
+        add(list, h('div', { class: 'card ww-word mw-word' },
+          h('div', { class: 'mw-pic', 'aria-hidden': 'true' }, x.pic || '🔤'),
+          h('div', { class: 'mw-body' },
+            h('div', { class: 'ww-top' }, h('span', { class: 'ww-n' }, String(n + 1)), h('span', { class: 'ww-w' }, x.w),
+              h('button', { class: 'btn ghost small', 'aria-label': 'Hear ' + x.w, onclick: function () { say(x.w); } }, '🔊'),
+              h('button', { class: 'btn ghost small', 'aria-label': 'Slow', onclick: function () { say(x.w, true); } }, '🐢')),
+            h('div', { class: 'ww-mean' }, bi({ en: x.en, zh: x.zh })),
+            x.s ? h('div', { class: 'ww-sent small' }, h('b', null, L('Example: ', '例句：')), bi({ en: x.s, zh: x.szh }, true),
+              h('button', { class: 'btn ghost small', onclick: function () { say(x.s); } }, '🔊')) : null)));
+      });
+      show(backLink(), h('h1', null, '🔤 ' + L('Words', '单词') + ': ' + name),
+        h('div', { class: 'box teach' }, E('Tap 🔊 to hear each word, then say it out loud. Then play the games below.', '点 🔊 听每个词，然后大声说出来。再玩下面的游戏。')),
+        list,
+        h('div', { class: 'card' }, h('h3', null, '🎮 ' + L('Games with these words', '用这些词玩游戏')),
+          h('div', { class: 'mw-games' }, WORD_SKILLS.map(function (x) {
+            return h('a', { class: 'mw-game', href: '#/mw/' + code + '/' + x.mode }, h('b', null, x.icon + ' ', bi(x.t)), h('span', { class: 'small muted' }, '💪 ', bi(x.k)));
+          }))));
+    }).catch(renderError);
+  }
+  /* Jumbled words: tap the letters in the right order. A wrong word comes back at the end. */
+  ACT.jumble = function (a, ctx, area) {
+    var queue, first, missed, t0, total;
+    function start() { queue = shuffle(a.words.slice()); first = 0; missed = []; t0 = Date.now(); total = queue.length; ask(); }
+    function mix(w) { var l = w.split(''), m; for (var k = 0; k < 8; k++) { m = shuffle(l.slice()); if (m.join('') !== w) return m; } return m; }
+    function ask() {
+      clear(area);
+      var x = queue[0], word = x.w, letters = mix(word).map(function (c, k) { return { c: c, k: k, used: false }; }), built = [];
+      var slots = h('div', { class: 'jb-slots' }), fb = h('div', { 'aria-live': 'polite' }), tiles = h('div', { class: 'chips jb-tiles' });
+      function paint() {
+        clear(slots); clear(tiles);
+        for (var n = 0; n < word.length; n++) add(slots, h('span', { class: 'jb-slot' + (word[n] === ' ' ? ' sp' : '') }, built[n] ? built[n].c : ''));
+        letters.forEach(function (t) { add(tiles, h('button', { class: 'chip word jb-tile', disabled: t.used, onclick: function () { t.used = true; built.push(t); paint(); if (built.length === word.length) check(); } }, t.c === ' ' ? '␣' : t.c)); });
+      }
+      add(area, h('div', { class: 'card' },
+        h('div', { class: 'stats' }, (total - queue.length + 1 > total ? total : total - queue.length + 1) + ' / ' + total + '   ⭐ ' + first),
+        h('div', { class: 'mw-pic big', 'aria-hidden': 'true' }, x.pic || '🔤'),
+        h('div', { class: 'box q' }, bi({ en: x.en, zh: x.zh })),
+        h('div', { class: 'row center' }, h('button', { class: 'btn ghost', onclick: function () { say(word); } }, '🔊 ' + L('Hear it', '听'))),
+        slots, tiles,
+        h('div', { class: 'row center' }, h('button', { class: 'btn ghost', onclick: function () { var t = built.pop(); if (t) { t.used = false; paint(); } } }, '↩️ ' + L('Undo', '撤销')),
+          h('button', { class: 'btn ghost', onclick: function () { built.forEach(function (t) { t.used = false; }); built = []; paint(); } }, '🧹 ' + L('Clear', '清除'))),
+        fb));
+      paint();
+      function check() {
+        var ok = built.map(function (t) { return t.c; }).join('') === word;
+        clear(fb);
+        if (ok) { if (!x.missed) first++; queue.shift(); }
+        else { x.missed = true; if (missed.indexOf(word) < 0) missed.push(word); queue.push(queue.shift()); }
+        add(fb, h('div', { class: 'box ' + (ok ? 'ans pop' : 'bad') }, ok ? h('div', { class: 'praise' }, '⭐ ' + praise()) : h('div', null, h('b', null, T('notQuite') + ' '), word, h('div', { class: 'small' }, L('It will come back at the end.', '它最后会再出现。')))), ok ? null : wordCard(x),
+          h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: function () { queue.length ? ask() : end(); } }, queue.length ? T('next') : T('finish'))));
+        Array.prototype.forEach.call(tiles.querySelectorAll('button'), function (b) { b.disabled = true; });
+      }
+    }
+    function end() {
+      record(ctx.en, ctx.week, first, total, (Date.now() - t0) / 1000, missed);
+      a.words.forEach(function (x) { delete x.missed; });
+      clear(area);
+      add(area, h('div', { class: 'card center' }, h('h2', null, '🏆 ' + praise()), h('div', { class: 'bigscore' }, scoreText(first, total)),
+        h('p', { class: 'small muted' }, L('Right on the first try.', '第一次就拼对的词。')),
+        missed.length ? h('div', { class: 'box hint' }, h('b', null, L('Practise these again: ', '再练练这些：')), missed.join(', ')) : null,
+        h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: start }, T('again')))));
+    }
     clear(area);
     add(area, h('div', { class: 'card center' }, h('button', { class: 'btn big', onclick: start }, '▶️ ' + T('start'))));
   };

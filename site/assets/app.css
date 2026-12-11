@@ -926,3 +926,21 @@ button.res-line{cursor:pointer}
 
 /* 11 Dec 2026: school homework still to finish sits at the top of Today */
 .fold-card.sch-todo{border-left:5px solid #f59e0b}
+
+/* Module words (11 Dec 2026) */
+.mw-word { display: flex; gap: 14px; align-items: flex-start; }
+.mw-pic { font-size: 2.6em; line-height: 1; min-width: 64px; height: 64px; display: flex; align-items: center; justify-content: center; background: var(--accent-soft, #eef); border-radius: 14px; flex-shrink: 0; }
+.mw-pic.big { font-size: 3.4em; width: 96px; height: 96px; margin: 6px auto 10px; }
+.mw-body { flex: 1; min-width: 0; }
+.mw-games { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.mw-game { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border: 2px solid var(--line, #e3e6ee); border-radius: 12px; text-decoration: none; color: inherit; background: #fff; }
+.mw-game:hover { border-color: var(--accent); }
+.words-note ul.skills { margin: 8px 0 0; padding-left: 18px; }
+.words-note ul.skills li { margin: 4px 0; }
+.jb-slots { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 14px 0; }
+.jb-slot { width: 34px; height: 42px; border-bottom: 3px solid var(--accent); display: inline-flex; align-items: center; justify-content: center; font-size: 1.4em; font-weight: 800; }
+.jb-slot.sp { border-bottom-color: transparent; }
+.jb-tiles { justify-content: center; }
+.jb-tile { font-size: 1.25em; min-width: 44px; font-weight: 700; }
+.mw-card { display: flex; gap: 12px; align-items: flex-start; text-align: left; }
+.mw-clock { font-weight: 700; color: var(--title); }

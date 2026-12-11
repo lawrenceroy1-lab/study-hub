@@ -5,8 +5,8 @@
   "zh": "复习与练习"
  },
  "message": {
-  "en": "Class days: look back at homework, learn the Main Book pages on your own, then the class quiz. Homework days: read the pages, then the homework quiz.",
-  "zh": "上课日：回顾作业，自己学习主课本页面，然后做课堂小测。作业日：先读页面，再做作业小测。"
+  "en": "Every day: one science, one maths and one social studies module, 10 minutes each. After each module, play its word games.",
+  "zh": "每天：一个科学、一个数学、一个社会单元，每个 10 分钟。每个单元后面玩它的单词游戏。"
  },
  "days": [
   {
@@ -18,24 +18,18 @@
    },
    "book": [
     "W5",
-    "W6",
-    "W8",
     "M8",
-    "M9",
-    "SS6"
+    "SS10"
    ],
    "activities": [
-    "mod-20261214-1",
-    "mod-20261214-2",
-    "mod-20261214-3",
-    "mod-20261214-4",
-    "mod-20261214-5",
-    "mod-20261214-6",
-    "class-20261214m"
+    "i11-20261214-1",
+    "i11-20261214-2",
+    "i11-20261214-3",
+    "i11-20261214-class"
    ],
    "message": {
-    "en": "⏱ About 75 minutes. 6 modules, about 10 minutes each (read the pages, then a 5-question quiz). Then the big class quiz, 30 questions: about 15 min.",
-    "zh": "⏱ 大约 75 分钟。6 个单元，每个大约 10 分钟（读页面，再做 5 道题的小测）。最后是课堂大测，30 道题：大约 15 分钟。"
+    "en": "⏱ About 30 minutes of learning: 3 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module. Then the class quiz: 15 questions.",
+    "zh": "⏱ 学习大约 30 分钟：3 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。然后是课堂小测：15 道题。"
    },
    "modules": [
     {
@@ -47,32 +41,9 @@
      "book": [
       "W5"
      ],
-     "quiz": "mod-20261214-1",
-     "min": 10
-    },
-    {
-     "subject": {
-      "en": "Science: Station Models and Weather Maps",
-      "zh": "科学：气象站模型和天气图"
-     },
-     "icon": "🌍",
-     "book": [
-      "W6"
-     ],
-     "quiz": "mod-20261214-2",
-     "min": 10
-    },
-    {
-     "subject": {
-      "en": "Science: Climate Factors",
-      "zh": "科学：气候因素"
-     },
-     "icon": "🌍",
-     "book": [
-      "W8"
-     ],
-     "quiz": "mod-20261214-3",
-     "min": 10
+     "quiz": "i11-20261214-1",
+     "min": 10,
+     "words": true
     },
     {
      "subject": {
@@ -83,8 +54,59 @@
      "book": [
       "M8"
      ],
-     "quiz": "mod-20261214-4",
-     "min": 10
+     "quiz": "i11-20261214-2",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Social Studies: Needs, Wants and Money",
+      "zh": "社会：需要、想要和钱"
+     },
+     "icon": "🌏",
+     "book": [
+      "SS10"
+     ],
+     "quiz": "i11-20261214-3",
+     "min": 10,
+     "words": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "homework",
+   "title": {
+    "en": "Science · Maths · Social Studies",
+    "zh": "科学·数学·社会"
+   },
+   "book": [
+    "W6",
+    "M9",
+    "SS11"
+   ],
+   "activities": [
+    "i11-20261215-1",
+    "i11-20261215-2",
+    "i11-20261215-3"
+   ],
+   "message": {
+    "en": "⏱ About 30 minutes of learning: 3 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module.",
+    "zh": "⏱ 学习大约 30 分钟：3 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Science: Station Models and Weather Maps",
+      "zh": "科学：气象站模型和天气图"
+     },
+     "icon": "🌍",
+     "book": [
+      "W6"
+     ],
+     "quiz": "i11-20261215-1",
+     "min": 10,
+     "words": true
     },
     {
      "subject": {
@@ -95,52 +117,22 @@
      "book": [
       "M9"
      ],
-     "quiz": "mod-20261214-5",
-     "min": 10
+     "quiz": "i11-20261215-2",
+     "min": 10,
+     "words": true
     },
     {
      "subject": {
-      "en": "Social Studies: ASEAN Working Together: Trade and Travel",
-      "zh": "社会：东盟合作：贸易和旅行"
+      "en": "Social Studies: Natural Resources and Saving Them",
+      "zh": "社会：自然资源和保护资源"
      },
      "icon": "🌏",
      "book": [
-      "SS6"
+      "SS11"
      ],
-     "quiz": "mod-20261214-6",
-     "min": 10
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "kind": "homework",
-   "title": {
-    "en": "English: Proofreading: Sound-Alike Words",
-    "zh": "英语：校对：读音相同的词"
-   },
-   "book": [
-    "E2"
-   ],
-   "activities": [
-    "mod-20261215-1"
-   ],
-   "message": {
-    "en": "⏱ About 10 minutes. 1) Read the module pages: about 5 min. 2) Tap \"Are you ready for the quiz?\": 5 questions, about 5 min.",
-    "zh": "⏱ 大约 10 分钟。1）读这个单元的页面：大约 5 分钟。2）点“准备好做小测了吗？”：5 道题，大约 5 分钟。"
-   },
-   "modules": [
-    {
-     "subject": {
-      "en": "English: Proofreading: Sound-Alike Words",
-      "zh": "英语：校对：读音相同的词"
-     },
-     "icon": "✍️",
-     "book": [
-      "E2"
-     ],
-     "quiz": "mod-20261215-1",
-     "min": 10
+     "quiz": "i11-20261215-3",
+     "min": 10,
+     "words": true
     }
    ]
   },
@@ -148,31 +140,62 @@
    "date": "2026-12-16",
    "kind": "homework",
    "title": {
-    "en": "English: Writing a Flyer",
-    "zh": "英语：写一张宣传单"
+    "en": "Science · Maths · Social Studies",
+    "zh": "科学·数学·社会"
    },
    "book": [
-    "E3"
+    "W7",
+    "M15",
+    "SS12"
    ],
    "activities": [
-    "mod-20261216-1"
+    "i11-20261216-1",
+    "i11-20261216-2",
+    "i11-20261216-3"
    ],
    "message": {
-    "en": "⏱ About 10 minutes. 1) Read the module pages: about 5 min. 2) Tap \"Are you ready for the quiz?\": 5 questions, about 5 min.",
-    "zh": "⏱ 大约 10 分钟。1）读这个单元的页面：大约 5 分钟。2）点“准备好做小测了吗？”：5 道题，大约 5 分钟。"
+    "en": "⏱ About 30 minutes of learning: 3 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module.",
+    "zh": "⏱ 学习大约 30 分钟：3 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。"
    },
    "modules": [
     {
      "subject": {
-      "en": "English: Writing a Flyer",
-      "zh": "英语：写一张宣传单"
+      "en": "Science: Humidity and Dew Point",
+      "zh": "科学：湿度和露点"
      },
-     "icon": "✍️",
+     "icon": "🌍",
      "book": [
-      "E3"
+      "W7"
      ],
-     "quiz": "mod-20261216-1",
-     "min": 10
+     "quiz": "i11-20261216-1",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Maths: Area of Composite Figures (Chapter 10)",
+      "zh": "数学：组合图形的面积（第 10 章）"
+     },
+     "icon": "🧮",
+     "book": [
+      "M15"
+     ],
+     "quiz": "i11-20261216-2",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Social Studies: Reading Maps: Compass, Key and Scale",
+      "zh": "社会：看地图：指南针、图例和比例尺"
+     },
+     "icon": "🌏",
+     "book": [
+      "SS12"
+     ],
+     "quiz": "i11-20261216-3",
+     "min": 10,
+     "words": true
     }
    ]
   },
@@ -180,31 +203,62 @@
    "date": "2026-12-17",
    "kind": "homework",
    "title": {
-    "en": "English: Creative Writing: Three-Act Structure",
-    "zh": "英语：创意写作：三幕结构"
+    "en": "Science · Maths · Social Studies",
+    "zh": "科学·数学·社会"
    },
    "book": [
-    "E7"
+    "W8",
+    "M16",
+    "SS13"
    ],
    "activities": [
-    "mod-20261217-1"
+    "i11-20261217-1",
+    "i11-20261217-2",
+    "i11-20261217-3"
    ],
    "message": {
-    "en": "⏱ About 10 minutes. 1) Read the module pages: about 5 min. 2) Tap \"Are you ready for the quiz?\": 5 questions, about 5 min.",
-    "zh": "⏱ 大约 10 分钟。1）读这个单元的页面：大约 5 分钟。2）点“准备好做小测了吗？”：5 道题，大约 5 分钟。"
+    "en": "⏱ About 30 minutes of learning: 3 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module.",
+    "zh": "⏱ 学习大约 30 分钟：3 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。"
    },
    "modules": [
     {
      "subject": {
-      "en": "English: Creative Writing: Three-Act Structure",
-      "zh": "英语：创意写作：三幕结构"
+      "en": "Science: Climate Factors",
+      "zh": "科学：气候因素"
      },
-     "icon": "✍️",
+     "icon": "🌍",
      "book": [
-      "E7"
+      "W8"
      ],
-     "quiz": "mod-20261217-1",
-     "min": 10
+     "quiz": "i11-20261217-1",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Maths: Polygons on the Coordinate Plane (Chapter 10)",
+      "zh": "数学：坐标平面上的多边形（第 10 章）"
+     },
+     "icon": "🧮",
+     "book": [
+      "M16"
+     ],
+     "quiz": "i11-20261217-2",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Social Studies: Producers and Consumers",
+      "zh": "社会：生产者和消费者"
+     },
+     "icon": "🌏",
+     "book": [
+      "SS13"
+     ],
+     "quiz": "i11-20261217-3",
+     "min": 10,
+     "words": true
     }
    ]
   }
@@ -6485,12 +6539,12 @@
    ]
   },
   {
-   "id": "mod-20261214-1",
+   "id": "i11-20261214-1",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 1 quiz: Science: Air Pressure, Wind and Isobars",
-    "zh": "第 1 单元小测：科学：气压、风和等压线"
+    "en": "Quiz: Air Pressure, Wind and Isobars",
+    "zh": "小测：气压、风和等压线"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -6501,8 +6555,8 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: Air Pressure, Wind and Isobars.",
-    "zh": "我现在能回答关于科学：气压、风和等压线的问题。"
+    "en": "I can now explain the key words in W5.",
+    "zh": "我现在能解释 W5 的关键词。"
    },
    "questions": [
     {
@@ -6647,12 +6701,12 @@
    ]
   },
   {
-   "id": "mod-20261214-2",
+   "id": "i11-20261214-2",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 2 quiz: Science: Station Models and Weather Maps",
-    "zh": "第 2 单元小测：科学：气象站模型和天气图"
+    "en": "Quiz: Area of Triangles (Chapter 10)",
+    "zh": "小测：三角形的面积（第 10 章）"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -6663,350 +6717,8 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: Station Models and Weather Maps.",
-    "zh": "我现在能回答关于科学：气象站模型和天气图的问题。"
-   },
-   "questions": [
-    {
-     "q": "On a station model, the circle shows...",
-     "options": [
-      "wind speed",
-      "cloud cover"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The circle in the middle of a station model shows how much of the sky is covered by cloud: empty = clear, half shaded = half cloudy, fully shaded = overcast.",
-      "zh": "站点模型中间的圆表示天空被云遮住多少：空心 = 晴，涂一半 = 半阴，全涂黑 = 阴天。"
-     },
-     "wrong": {
-      "wind speed": {
-       "en": "Wind speed is shown by the FEATHERS on the stick, not the circle.",
-       "zh": "风速是看杆子上的羽毛，不是圆圈。"
-      }
-     },
-     "qzh": "在站点模型上，圆圈表示……",
-     "ozh": {
-      "wind speed": "风速",
-      "cloud cover": "云量"
-     }
-    },
-    {
-     "q": "Lines on a weather map that join places with the same air pressure are...",
-     "options": [
-      "isobars",
-      "fronts",
-      "station models",
-      "cold fronts"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Isobar = same pressure line.",
-      "zh": "等压线 = 气压相同的线。"
-     },
-     "wrong": {
-      "fronts": {
-       "en": "Fronts are the borders between two air masses, drawn with triangles or half circles.",
-       "zh": "锋是两个气团的边界，用三角形或半圆画。"
-      },
-      "station models": {
-       "en": "A station model is a small symbol for the weather at one place, not a line.",
-       "zh": "站点模型是表示一个地方天气的小符号，不是线。"
-      },
-      "cold fronts": {
-       "en": "A cold front is one kind of front, drawn with blue triangles. It does not join equal pressures.",
-       "zh": "冷锋是一种锋，用蓝色三角形画，不是连接相同气压的线。"
-      }
-     },
-     "qzh": "天气图上把气压相同的地方连起来的线叫……",
-     "ozh": {
-      "isobars": "等压线",
-      "fronts": "锋",
-      "station models": "站点模型",
-      "cold fronts": "冷锋"
-     }
-    },
-    {
-     "q": "A station model is like a weather...",
-     "options": [
-      "selfie of one place",
-      "group photo of many places",
-      "wardrobe",
-      "bulldozer"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "One station, one symbol: a weather selfie.",
-      "zh": "一个气象站，一个符号：天气自拍。"
-     },
-     "wrong": {
-      "group photo of many places": {
-       "en": "A weather MAP shows many places. A station model shows just one weather station.",
-       "zh": "天气图才显示很多地方。站点模型只显示一个气象站。"
-      },
-      "wardrobe": {
-       "en": "The wardrobe is the comparison for climate.",
-       "zh": "衣柜比喻的是气候。"
-      },
-      "bulldozer": {
-       "en": "The bulldozer is the comparison for a cold front.",
-       "zh": "推土机比喻的是冷锋。"
-      }
-     },
-     "qzh": "站点模型就像天气的……",
-     "ozh": {
-      "selfie of one place": "一个地方的自拍",
-      "group photo of many places": "很多地方的合照",
-      "wardrobe": "衣柜",
-      "bulldozer": "推土机"
-     }
-    },
-    {
-     "q": "On a station model, the number on the LEFT is the...",
-     "options": [
-      "temperature",
-      "air pressure",
-      "wind speed",
-      "cloud cover"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "On a station model the numbers have fixed places: temperature at the top LEFT, air pressure at the top RIGHT, and the dew point at the bottom left.",
-      "zh": "站点模型上的数字有固定位置：温度在左上，气压在右上，露点在左下。"
-     },
-     "wrong": {
-      "air pressure": {
-       "en": "Air pressure is the number on the RIGHT.",
-       "zh": "气压是右边的数字。"
-      },
-      "wind speed": {
-       "en": "Wind speed is not a number; it is shown by the feathers on the stick.",
-       "zh": "风速不是数字，是用杆子上的羽毛表示的。"
-      },
-      "cloud cover": {
-       "en": "Cloud cover is shown by how much of the middle circle is shaded.",
-       "zh": "云量是用中间圆圈涂黑多少来表示的。"
-      }
-     },
-     "qzh": "在站点模型上，左边的数字是……",
-     "ozh": {
-      "temperature": "温度",
-      "air pressure": "气压",
-      "wind speed": "风速",
-      "cloud cover": "云量"
-     }
-    },
-    {
-     "q": "On a station model, the feathers on the stick show...",
-     "options": [
-      "wind speed",
-      "wind direction",
-      "temperature",
-      "cloud cover"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The stick points the way the wind comes FROM (direction). The feathers (barbs) on the end show how STRONG it is: more feathers, faster wind.",
-      "zh": "杆子指向风吹来的方向。末端的羽毛表示风有多大：羽毛越多，风越大。"
-     },
-     "wrong": {
-      "wind direction": {
-       "en": "Direction is shown by which way the STICK points, not by the feathers.",
-       "zh": "风向是看杆子指向哪边，不是看羽毛。"
-      },
-      "temperature": {
-       "en": "Temperature is the number on the left.",
-       "zh": "温度是左边的数字。"
-      },
-      "cloud cover": {
-       "en": "Cloud cover is how much of the circle is shaded.",
-       "zh": "云量是圆圈涂黑了多少。"
-      }
-     },
-     "qzh": "在站点模型上，杆子上的羽毛表示……",
-     "ozh": {
-      "wind speed": "风速",
-      "wind direction": "风向",
-      "temperature": "温度",
-      "cloud cover": "云量"
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20261214-3",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 3 quiz: Science: Climate Factors",
-    "zh": "第 3 单元小测：科学：气候因素"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Climate Factors.",
-    "zh": "我现在能回答关于科学：气候因素的问题。"
-   },
-   "questions": [
-    {
-     "q": "Which city has the smaller temperature change?",
-     "options": [
-      "San Diego (by the ocean)",
-      "Phoenix (inland)"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Water heats up and cools down much more SLOWLY than land, so the ocean keeps a city by the sea mild all year. San Diego changes 15 °C; inland Phoenix changes 36 °C.",
-      "zh": "水升温和降温都比陆地慢得多，所以海洋让海边城市全年温和。圣迭戈只变化 15 °C；内陆的凤凰城变化 36 °C。"
-     },
-     "wrong": {
-      "Phoenix (inland)": {
-       "en": "Phoenix is far from the ocean, so nothing keeps it steady: 5 °C to 41 °C is a 36 °C change, much bigger.",
-       "zh": "凤凰城离海很远，没有东西让它稳定：5 °C 到 41 °C 变化了 36 °C，大得多。"
-      }
-     },
-     "qzh": "哪个城市的温度变化比较小？",
-     "ozh": {
-      "San Diego (by the ocean)": "圣迭戈（在海边）",
-      "Phoenix (inland)": "凤凰城（在内陆）"
-     }
-    },
-    {
-     "q": "The dry side of a mountain is the...",
-     "options": [
-      "rain shadow",
-      "rain forest"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Wet air rises up one side of the mountain, cools and drops its rain there. By the time it goes down the other side it is dry, so that side is in the mountain's \"shadow\": a rain shadow.",
-      "zh": "湿空气沿山的一侧上升，变冷后在那边下雨。等它翻到另一侧时已经很干了，所以那一侧就在山的“影子”里：雨影区。"
-     },
-     "wrong": {
-      "rain forest": {
-       "en": "A rainforest is a place with a LOT of rain. The dry side is the opposite.",
-       "zh": "雨林是雨非常多的地方。干燥的一侧正相反。"
-      }
-     },
-     "qzh": "山的干燥一侧叫……",
-     "ozh": {
-      "rain shadow": "雨影区",
-      "rain forest": "雨林"
-     }
-    },
-    {
-     "q": "A city is very close to the equator (latitude near 0°). Its climate is most likely...",
-     "options": [
-      "hot",
-      "cold",
-      "snowy all year"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Near the equator the sun shines straight down, so it is hot.",
-      "zh": "赤道附近太阳直射，所以很热。"
-     },
-     "wrong": {
-      "cold": {
-       "en": "Cold climates are near the poles (90°), where the sun is low.",
-       "zh": "寒冷的气候在两极附近（90°），那里太阳很低。"
-      },
-      "snowy all year": {
-       "en": "Snow all year happens near the poles or high on mountains, not at the equator.",
-       "zh": "全年下雪在两极或高山上，不在赤道。"
-      }
-     },
-     "qzh": "一个城市离赤道很近（纬度接近 0°）。它的气候最可能是……",
-     "ozh": {
-      "hot": "炎热",
-      "cold": "寒冷",
-      "snowy all year": "全年下雪"
-     }
-    },
-    {
-     "q": "Why do places on the coast have milder weather than places far inland?",
-     "options": [
-      "Water warms up and cools down slowly.",
-      "The sun never shines on the coast.",
-      "Coasts have no wind."
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Water changes temperature slowly, so the ocean keeps coastal weather gentle.",
-      "zh": "水温度变化慢，所以海洋让海边天气更温和。"
-     },
-     "wrong": {
-      "The sun never shines on the coast.": {
-       "en": "The sun shines on coasts too. The reason is the slow-changing water.",
-       "zh": "海边也有阳光，原因是水温变化慢。"
-      },
-      "Coasts have no wind.": {
-       "en": "Coasts are often windy. The reason is that water changes temperature slowly.",
-       "zh": "海边常常有风。原因是水的温度变化慢。"
-      }
-     },
-     "qzh": "为什么海边的地方比内陆的天气更温和？",
-     "ozh": {
-      "Water warms up and cools down slowly.": "水升温和降温都很慢。",
-      "The sun never shines on the coast.": "太阳从不照到海边。",
-      "Coasts have no wind.": "海边没有风。"
-     }
-    },
-    {
-     "q": "Winds that blow from a warm sea bring the land...",
-     "options": [
-      "warm, wet air",
-      "cold, dry air",
-      "no change at all"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Air over a warm sea becomes warm and wet, and global winds carry it over the land.",
-      "zh": "温暖海洋上的空气变得温暖潮湿，全球风带把它吹到陆地上。"
-     },
-     "wrong": {
-      "cold, dry air": {
-       "en": "Cold, dry air comes from cold land, not a warm sea.",
-       "zh": "寒冷干燥的空气来自寒冷的陆地，不是温暖的海洋。"
-      },
-      "no change at all": {
-       "en": "Global winds change the climate by carrying warm or cold air.",
-       "zh": "全球风带运送冷空气或暖空气，会改变气候。"
-      }
-     },
-     "qzh": "从温暖海洋吹来的风给陆地带来……",
-     "ozh": {
-      "warm, wet air": "温暖潮湿的空气",
-      "cold, dry air": "寒冷干燥的空气",
-      "no change at all": "完全没有变化"
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20261214-4",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 4 quiz: Maths: Area of Triangles (Chapter 10)",
-    "zh": "第 4 单元小测：数学：三角形的面积（第 10 章）"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Maths: Area of Triangles (Chapter 10).",
-    "zh": "我现在能回答关于数学：三角形的面积（第 10 章）的问题。"
+    "en": "I can now find the area of a triangle.",
+    "zh": "我现在会求三角形的面积。"
    },
    "questions": [
     {
@@ -7127,12 +6839,12 @@
    ]
   },
   {
-   "id": "mod-20261214-5",
+   "id": "i11-20261214-3",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 5 quiz: Maths: Area of Trapezoids (Chapter 10)",
-    "zh": "第 5 单元小测：数学：梯形的面积（第 10 章）"
+    "en": "Quiz: Needs, Wants and Money",
+    "zh": "小测：需要、想要和钱"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -7143,282 +6855,204 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Maths: Area of Trapezoids (Chapter 10).",
-    "zh": "我现在能回答关于数学：梯形的面积（第 10 章）的问题。"
+    "en": "I can now tell needs from wants, goods from services, and make a simple budget.",
+    "zh": "我现在能分清需要和想要、商品和服务，还能做简单的预算。"
    },
    "questions": [
     {
-     "q": "Area of a trapezoid = ?",
+     "q": "Which one is a need?",
      "options": [
-      "½ × (b₁ + b₂) × h",
-      "b₁ × b₂ × h"
+      "clean water",
+      "a new video game",
+      "a toy car",
+      "sweets"
      ],
      "answer": 0,
      "why": {
-      "en": "Add the bases, multiply by h, halve.",
-      "zh": "两底相加，乘高，再除以 2。"
+      "en": "You must have water to live.",
+      "zh": "活下去必须有水。"
      },
      "wrong": {
-      "b₁ × b₂ × h": {
-       "en": "The bases are ADDED, not multiplied, and you halve.",
-       "zh": "两条底是相加，不是相乘，而且要除以 2。"
+      "a new video game": {
+       "en": "A game is fun, but you can live without it. It is a want.",
+       "zh": "游戏好玩，但没有也能活。它是想要。"
+      },
+      "a toy car": {
+       "en": "A toy is a want.",
+       "zh": "玩具是想要。"
+      },
+      "sweets": {
+       "en": "Sweets are a want, not a need.",
+       "zh": "糖果是想要，不是需要。"
       }
      },
-     "qzh": "梯形面积 = ?",
+     "qzh": "哪一个是需要？",
      "ozh": {
-      "½ × (b₁ + b₂) × h": "½ × (b₁ + b₂) × h",
-      "b₁ × b₂ × h": "b₁ × b₂ × h"
+      "clean water": "干净的水",
+      "a new video game": "新的电子游戏",
+      "a toy car": "玩具车",
+      "sweets": "糖果"
      }
     },
     {
-     "q": "b₁ = 6 cm, b₂ = 10 cm, h = 4 cm. Area = ?",
+     "q": "Which one is a want?",
      "options": [
-      "64 cm²",
-      "32 cm²"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "6 + 10 = 16, 16 × 4 = 64, 64 ÷ 2 = 32 cm².",
-      "zh": "6 + 10 = 16，16 × 4 = 64，64 ÷ 2 = 32 cm²。"
-     },
-     "wrong": {
-      "64 cm²": {
-       "en": "64 forgets the ½. 64 ÷ 2 = 32 cm².",
-       "zh": "64 忘了乘 ½。64 ÷ 2 = 32 cm²。"
-      }
-     },
-     "qzh": "b₁ = 6 cm，b₂ = 10 cm，h = 4 cm。面积 = ?",
-     "ozh": {
-      "64 cm²": "64 cm²",
-      "32 cm²": "32 cm²"
-     }
-    },
-    {
-     "q": "b₁ = 2 m, b₂ = 8 m, h = 5 m. Area = ?",
-     "options": [
-      "25 m²",
-      "20 m²"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "2 + 8 = 10, 10 × 5 = 50, 50 ÷ 2 = 25 m².",
-      "zh": "2 + 8 = 10，10 × 5 = 50，50 ÷ 2 = 25 m²。"
-     },
-     "wrong": {
-      "20 m²": {
-       "en": "20 = ½ × 8 × 5 uses only one base. Add both: 25 m².",
-       "zh": "20 = ½ × 8 × 5 只用了一条底。两条底都加：25 m²。"
-      }
-     },
-     "qzh": "b₁ = 2 m，b₂ = 8 m，h = 5 m。面积 = ?",
-     "ozh": {
-      "25 m²": "25 m²",
-      "20 m²": "20 m²"
-     }
-    },
-    {
-     "q": "A trapezoid has exactly...",
-     "options": [
-      "1 pair of parallel sides",
-      "4 equal sides"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A trapezoid has exactly 1 pair of parallel sides.",
-      "zh": "梯形恰好有 1 组平行边。"
-     },
-     "wrong": {
-      "4 equal sides": {
-       "en": "4 equal sides is a rhombus or square.",
-       "zh": "4 条边相等的是菱形或正方形。"
-      }
-     },
-     "qzh": "梯形恰好有……",
-     "ozh": {
-      "1 pair of parallel sides": "1 组平行边",
-      "4 equal sides": "4 条相等的边"
-     }
-    },
-    {
-     "q": "b₁ = 5 ft, b₂ = 7 ft, h = 4 ft. Area = ?",
-     "options": [
-      "24 ft²",
-      "48 ft²"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "5 + 7 = 12, 12 × 4 = 48, 48 ÷ 2 = 24 ft².",
-      "zh": "5 + 7 = 12，12 × 4 = 48，48 ÷ 2 = 24 ft²。"
-     },
-     "wrong": {
-      "48 ft²": {
-       "en": "48 forgets the ½: 24 ft².",
-       "zh": "48 忘了乘 ½：24 ft²。"
-      }
-     },
-     "qzh": "b₁ = 5 ft，b₂ = 7 ft，h = 4 ft。面积 = ?",
-     "ozh": {
-      "24 ft²": "24 ft²",
-      "48 ft²": "48 ft²"
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20261214-6",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 6 quiz: Social Studies: ASEAN Working Together: Trade and Travel",
-    "zh": "第 6 单元小测：社会：东盟合作：贸易和旅行"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Social Studies: ASEAN Working Together: Trade and Travel.",
-    "zh": "我现在能回答关于社会：东盟合作：贸易和旅行的问题。"
-   },
-   "questions": [
-    {
-     "q": "Thailand exports a lot of...",
-     "options": [
+      "a new phone case",
       "rice",
-      "snow"
+      "a home",
+      "clothes"
      ],
      "answer": 0,
      "why": {
-      "en": "Thailand is one of the world's biggest rice exporters.",
-      "zh": "泰国是世界上最大的大米出口国之一。"
+      "en": "A phone case is nice to have, but you do not need it to live.",
+      "zh": "手机壳有了更好，但不是活下去必须的。"
      },
      "wrong": {
-      "snow": {
-       "en": "Thailand is hot and has no snow to sell.",
-       "zh": "泰国很热，没有雪可卖。"
+      "rice": {
+       "en": "Food is a need.",
+       "zh": "食物是需要。"
+      },
+      "a home": {
+       "en": "A home is a need.",
+       "zh": "住的地方是需要。"
+      },
+      "clothes": {
+       "en": "Clothes are a need.",
+       "zh": "衣服是需要。"
       }
      },
-     "qzh": "泰国出口很多……",
+     "qzh": "哪一个是想要？",
      "ozh": {
-      "rice": "大米",
-      "snow": "雪"
+      "a new phone case": "新手机壳",
+      "rice": "米饭",
+      "a home": "住的地方",
+      "clothes": "衣服"
      }
     },
     {
-     "q": "Buying goods FROM another country is called...",
+     "q": "A bus ride is a...",
      "options": [
-      "importing",
-      "exporting"
+      "service",
+      "good",
+      "need for every person every day",
+      "tax"
      ],
      "answer": 0,
      "why": {
-      "en": "IMport = goods come IN.",
-      "zh": "进口 = 货物进来。"
+      "en": "The driver does work for you, so a bus ride is a service.",
+      "zh": "司机为你工作，所以坐公交是服务。"
      },
      "wrong": {
-      "exporting": {
-       "en": "Exporting is selling OUT. Buying in is importing.",
-       "zh": "出口是卖出去。买进来是进口。"
+      "good": {
+       "en": "You cannot hold a bus ride in your hand. It is a service.",
+       "zh": "坐公交不能拿在手里，它是服务。"
+      },
+      "need for every person every day": {
+       "en": "Not everyone rides a bus every day. It is a service.",
+       "zh": "不是每个人每天都坐公交。它是服务。"
+      },
+      "tax": {
+       "en": "A tax is money paid to the government. A bus ride is a service.",
+       "zh": "税是交给政府的钱。坐公交是服务。"
       }
      },
-     "qzh": "从其他国家买东西叫……",
+     "qzh": "坐公交车是……",
      "ozh": {
-      "importing": "进口",
-      "exporting": "出口"
+      "service": "服务",
+      "good": "商品",
+      "need for every person every day": "每个人每天的需要",
+      "tax": "税"
      }
     },
     {
-     "q": "The ASEAN Economic Community began in...",
+     "q": "A budget is...",
      "options": [
-      "2015",
-      "1967"
+      "a plan for spending and saving money",
+      "a kind of bank",
+      "a type of coin",
+      "a shop"
      ],
      "answer": 0,
      "why": {
-      "en": "The ASEAN Economic Community began in 2015.",
-      "zh": "东盟经济共同体 2015 年成立。"
+      "en": "A budget is a plan for your money.",
+      "zh": "预算是用钱的计划。"
      },
      "wrong": {
-      "1967": {
-       "en": "1967 is when ASEAN itself began. The Economic Community began in 2015.",
-       "zh": "1967 年是东盟成立。经济共同体是 2015 年。"
+      "a kind of bank": {
+       "en": "A bank keeps money. A budget is a plan.",
+       "zh": "银行是存钱的地方。预算是计划。"
+      },
+      "a type of coin": {
+       "en": "A coin is money. A budget is a plan for money.",
+       "zh": "硬币是钱。预算是用钱的计划。"
+      },
+      "a shop": {
+       "en": "A shop sells things. A budget is a plan.",
+       "zh": "商店卖东西。预算是计划。"
       }
      },
-     "qzh": "东盟经济共同体成立于……",
+     "qzh": "预算是……",
      "ozh": {
-      "2015": "2015 年",
-      "1967": "1967 年"
+      "a plan for spending and saving money": "花钱和存钱的计划",
+      "a kind of bank": "一种银行",
+      "a type of coin": "一种硬币",
+      "a shop": "一家商店"
      }
     },
     {
-     "q": "Which country exports a lot of coffee?",
+     "q": "Tom has 200 baht. He saves 50 baht. How much can he spend?",
      "options": [
-      "Vietnam",
-      "Brunei"
+      "150 baht",
+      "250 baht",
+      "50 baht",
+      "100 baht"
      ],
      "answer": 0,
      "why": {
-      "en": "Vietnam is one of the world's biggest coffee exporters.",
-      "zh": "越南是世界上最大的咖啡出口国之一。"
+      "en": "200 − 50 = 150 baht.",
+      "zh": "200 − 50 = 150 泰铢。"
      },
      "wrong": {
-      "Brunei": {
-       "en": "Brunei is famous for oil and gas, not coffee.",
-       "zh": "文莱以石油和天然气出名，不是咖啡。"
+      "250 baht": {
+       "en": "250 adds the savings. Saved money is not spent: 200 − 50 = 150 baht.",
+       "zh": "250 是加上了存的钱。存的钱不花：200 − 50 = 150 泰铢。"
+      },
+      "50 baht": {
+       "en": "50 baht is what he saves, not what he spends. 200 − 50 = 150 baht.",
+       "zh": "50 泰铢是他存的，不是花的。200 − 50 = 150 泰铢。"
+      },
+      "100 baht": {
+       "en": "Check the subtraction: 200 − 50 = 150 baht.",
+       "zh": "检查减法：200 − 50 = 150 泰铢。"
       }
      },
-     "qzh": "哪个国家出口很多咖啡？",
+     "qzh": "Tom 有 200 泰铢，存了 50 泰铢。他可以花多少？",
      "ozh": {
-      "Vietnam": "越南",
-      "Brunei": "文莱"
-     }
-    },
-    {
-     "q": "The SEA Games are...",
-     "options": [
-      "a sports event for Southeast Asian countries",
-      "a video game"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The SEA Games are a big sports event for Southeast Asian countries.",
-      "zh": "SEA Games 是东南亚国家的大型体育盛会。"
-     },
-     "wrong": {
-      "a video game": {
-       "en": "It is a real sports event, not a video game.",
-       "zh": "它是真正的体育比赛，不是电子游戏。"
-      }
-     },
-     "qzh": "SEA Games 是……",
-     "ozh": {
-      "a sports event for Southeast Asian countries": "东南亚国家的体育盛会",
-      "a video game": "一个电子游戏"
+      "150 baht": "150 泰铢",
+      "250 baht": "250 泰铢",
+      "50 baht": "50 泰铢",
+      "100 baht": "100 泰铢"
      }
     }
    ]
   },
   {
-   "id": "class-20261214m",
+   "id": "i11-20261214-class",
    "type": "hwquiz",
    "icon": "🏆",
    "classQuiz": true,
    "timed": false,
    "title": {
-    "en": "Big class quiz: all the modules",
-    "zh": "课堂大测：所有单元"
+    "en": "Class quiz: all of today's modules",
+    "zh": "课堂小测：今天所有单元"
    },
    "subtitle": {
-    "en": "30 questions from today's modules",
-    "zh": "30 道题，来自今天的单元"
+    "en": "15 questions from today's modules",
+    "zh": "15 道题，来自今天的单元"
    },
    "intro": {
-    "en": "All the questions from today's 6 modules. The ones you get wrong come back at the end.",
-    "zh": "今天 6 个单元的所有题目。做错的题最后会再出现。"
+    "en": "All the questions from today's modules. The ones you get wrong come back at the end.",
+    "zh": "今天所有单元的题目。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions from all of today's modules.",
@@ -7565,6 +7199,319 @@
      }
     },
     {
+     "q": "Area of a triangle = ?",
+     "options": [
+      "½ × b × h",
+      "b × h"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A triangle is half a parallelogram: ½ × b × h.",
+      "zh": "三角形是平行四边形的一半：½ × b × h。"
+     },
+     "wrong": {
+      "b × h": {
+       "en": "b × h is the parallelogram. A triangle is half of it.",
+       "zh": "b × h 是平行四边形。三角形是它的一半。"
+      }
+     },
+     "qzh": "三角形面积 = ?",
+     "ozh": {
+      "½ × b × h": "½ × 底 × 高",
+      "b × h": "底 × 高"
+     }
+    },
+    {
+     "q": "Base 10 cm, height 4 cm. Area = ?",
+     "options": [
+      "20 cm²",
+      "40 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "10 × 4 = 40, half = 20 cm².",
+      "zh": "10 × 4 = 40，一半 = 20 cm²。"
+     },
+     "wrong": {
+      "40 cm²": {
+       "en": "Halve it: 40 ÷ 2 = 20 cm².",
+       "zh": "要除以 2：40 ÷ 2 = 20 cm²。"
+      }
+     },
+     "qzh": "底 10 cm，高 4 cm。面积 = ?",
+     "ozh": {
+      "20 cm²": "20 cm²",
+      "40 cm²": "40 cm²"
+     }
+    },
+    {
+     "q": "Base 6 ft, height 9 ft. Area = ?",
+     "options": [
+      "54 ft²",
+      "27 ft²"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "6 × 9 = 54, half = 27 ft².",
+      "zh": "6 × 9 = 54，一半 = 27 ft²。"
+     },
+     "wrong": {
+      "54 ft²": {
+       "en": "54 is b × h. Halve it: 27 ft².",
+       "zh": "54 是底 × 高。要除以 2：27 ft²。"
+      }
+     },
+     "qzh": "底 6 ft，高 9 ft。面积 = ?",
+     "ozh": {
+      "54 ft²": "54 ft²",
+      "27 ft²": "27 ft²"
+     }
+    },
+    {
+     "q": "A = 18 m², b = 6 m. Height = ?",
+     "options": [
+      "6 m",
+      "3 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "2 × 18 = 36, 36 ÷ 6 = 6 m.",
+      "zh": "2 × 18 = 36，36 ÷ 6 = 6 m。"
+     },
+     "wrong": {
+      "3 m": {
+       "en": "3 = 18 ÷ 6 forgets to double. ½ × 6 × 3 = 9, not 18. Answer: 6 m.",
+       "zh": "3 = 18 ÷ 6 忘了乘 2。½ × 6 × 3 = 9，不是 18。答案：6 m。"
+      }
+     },
+     "qzh": "A = 18 m²，b = 6 m。高 = ?",
+     "ozh": {
+      "6 m": "6 m",
+      "3 m": "3 m"
+     }
+    },
+    {
+     "q": "Which unit is right for the area of a triangle?",
+     "options": [
+      "cm",
+      "cm²"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Area is in square units: cm².",
+      "zh": "面积用平方单位：cm²。"
+     },
+     "wrong": {
+      "cm": {
+       "en": "cm is for length. Area needs cm².",
+       "zh": "cm 是长度单位。面积要用 cm²。"
+      }
+     },
+     "qzh": "三角形面积的单位是？",
+     "ozh": {
+      "cm": "cm",
+      "cm²": "cm²"
+     }
+    },
+    {
+     "q": "Which one is a need?",
+     "options": [
+      "clean water",
+      "a new video game",
+      "a toy car",
+      "sweets"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "You must have water to live.",
+      "zh": "活下去必须有水。"
+     },
+     "wrong": {
+      "a new video game": {
+       "en": "A game is fun, but you can live without it. It is a want.",
+       "zh": "游戏好玩，但没有也能活。它是想要。"
+      },
+      "a toy car": {
+       "en": "A toy is a want.",
+       "zh": "玩具是想要。"
+      },
+      "sweets": {
+       "en": "Sweets are a want, not a need.",
+       "zh": "糖果是想要，不是需要。"
+      }
+     },
+     "qzh": "哪一个是需要？",
+     "ozh": {
+      "clean water": "干净的水",
+      "a new video game": "新的电子游戏",
+      "a toy car": "玩具车",
+      "sweets": "糖果"
+     }
+    },
+    {
+     "q": "Which one is a want?",
+     "options": [
+      "a new phone case",
+      "rice",
+      "a home",
+      "clothes"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A phone case is nice to have, but you do not need it to live.",
+      "zh": "手机壳有了更好，但不是活下去必须的。"
+     },
+     "wrong": {
+      "rice": {
+       "en": "Food is a need.",
+       "zh": "食物是需要。"
+      },
+      "a home": {
+       "en": "A home is a need.",
+       "zh": "住的地方是需要。"
+      },
+      "clothes": {
+       "en": "Clothes are a need.",
+       "zh": "衣服是需要。"
+      }
+     },
+     "qzh": "哪一个是想要？",
+     "ozh": {
+      "a new phone case": "新手机壳",
+      "rice": "米饭",
+      "a home": "住的地方",
+      "clothes": "衣服"
+     }
+    },
+    {
+     "q": "A bus ride is a...",
+     "options": [
+      "service",
+      "good",
+      "need for every person every day",
+      "tax"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The driver does work for you, so a bus ride is a service.",
+      "zh": "司机为你工作，所以坐公交是服务。"
+     },
+     "wrong": {
+      "good": {
+       "en": "You cannot hold a bus ride in your hand. It is a service.",
+       "zh": "坐公交不能拿在手里，它是服务。"
+      },
+      "need for every person every day": {
+       "en": "Not everyone rides a bus every day. It is a service.",
+       "zh": "不是每个人每天都坐公交。它是服务。"
+      },
+      "tax": {
+       "en": "A tax is money paid to the government. A bus ride is a service.",
+       "zh": "税是交给政府的钱。坐公交是服务。"
+      }
+     },
+     "qzh": "坐公交车是……",
+     "ozh": {
+      "service": "服务",
+      "good": "商品",
+      "need for every person every day": "每个人每天的需要",
+      "tax": "税"
+     }
+    },
+    {
+     "q": "A budget is...",
+     "options": [
+      "a plan for spending and saving money",
+      "a kind of bank",
+      "a type of coin",
+      "a shop"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A budget is a plan for your money.",
+      "zh": "预算是用钱的计划。"
+     },
+     "wrong": {
+      "a kind of bank": {
+       "en": "A bank keeps money. A budget is a plan.",
+       "zh": "银行是存钱的地方。预算是计划。"
+      },
+      "a type of coin": {
+       "en": "A coin is money. A budget is a plan for money.",
+       "zh": "硬币是钱。预算是用钱的计划。"
+      },
+      "a shop": {
+       "en": "A shop sells things. A budget is a plan.",
+       "zh": "商店卖东西。预算是计划。"
+      }
+     },
+     "qzh": "预算是……",
+     "ozh": {
+      "a plan for spending and saving money": "花钱和存钱的计划",
+      "a kind of bank": "一种银行",
+      "a type of coin": "一种硬币",
+      "a shop": "一家商店"
+     }
+    },
+    {
+     "q": "Tom has 200 baht. He saves 50 baht. How much can he spend?",
+     "options": [
+      "150 baht",
+      "250 baht",
+      "50 baht",
+      "100 baht"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "200 − 50 = 150 baht.",
+      "zh": "200 − 50 = 150 泰铢。"
+     },
+     "wrong": {
+      "250 baht": {
+       "en": "250 adds the savings. Saved money is not spent: 200 − 50 = 150 baht.",
+       "zh": "250 是加上了存的钱。存的钱不花：200 − 50 = 150 泰铢。"
+      },
+      "50 baht": {
+       "en": "50 baht is what he saves, not what he spends. 200 − 50 = 150 baht.",
+       "zh": "50 泰铢是他存的，不是花的。200 − 50 = 150 泰铢。"
+      },
+      "100 baht": {
+       "en": "Check the subtraction: 200 − 50 = 150 baht.",
+       "zh": "检查减法：200 − 50 = 150 泰铢。"
+      }
+     },
+     "qzh": "Tom 有 200 泰铢，存了 50 泰铢。他可以花多少？",
+     "ozh": {
+      "150 baht": "150 泰铢",
+      "250 baht": "250 泰铢",
+      "50 baht": "50 泰铢",
+      "100 baht": "100 泰铢"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20261215-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Station Models and Weather Maps",
+    "zh": "小测：气象站模型和天气图"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now explain the key words in W6.",
+    "zh": "我现在能解释 W6 的关键词。"
+   },
+   "questions": [
+    {
      "q": "On a station model, the circle shows...",
      "options": [
       "wind speed",
@@ -7726,7 +7673,900 @@
       "temperature": "温度",
       "cloud cover": "云量"
      }
+    }
+   ]
+  },
+  {
+   "id": "i11-20261215-2",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Area of Trapezoids (Chapter 10)",
+    "zh": "小测：梯形的面积（第 10 章）"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now find the area of a trapezoid.",
+    "zh": "我现在会求梯形的面积。"
+   },
+   "questions": [
+    {
+     "q": "Area of a trapezoid = ?",
+     "options": [
+      "½ × (b₁ + b₂) × h",
+      "b₁ × b₂ × h"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Add the bases, multiply by h, halve.",
+      "zh": "两底相加，乘高，再除以 2。"
+     },
+     "wrong": {
+      "b₁ × b₂ × h": {
+       "en": "The bases are ADDED, not multiplied, and you halve.",
+       "zh": "两条底是相加，不是相乘，而且要除以 2。"
+      }
+     },
+     "qzh": "梯形面积 = ?",
+     "ozh": {
+      "½ × (b₁ + b₂) × h": "½ × (b₁ + b₂) × h",
+      "b₁ × b₂ × h": "b₁ × b₂ × h"
+     }
     },
+    {
+     "q": "b₁ = 6 cm, b₂ = 10 cm, h = 4 cm. Area = ?",
+     "options": [
+      "64 cm²",
+      "32 cm²"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "6 + 10 = 16, 16 × 4 = 64, 64 ÷ 2 = 32 cm².",
+      "zh": "6 + 10 = 16，16 × 4 = 64，64 ÷ 2 = 32 cm²。"
+     },
+     "wrong": {
+      "64 cm²": {
+       "en": "64 forgets the ½. 64 ÷ 2 = 32 cm².",
+       "zh": "64 忘了乘 ½。64 ÷ 2 = 32 cm²。"
+      }
+     },
+     "qzh": "b₁ = 6 cm，b₂ = 10 cm，h = 4 cm。面积 = ?",
+     "ozh": {
+      "64 cm²": "64 cm²",
+      "32 cm²": "32 cm²"
+     }
+    },
+    {
+     "q": "b₁ = 2 m, b₂ = 8 m, h = 5 m. Area = ?",
+     "options": [
+      "25 m²",
+      "20 m²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "2 + 8 = 10, 10 × 5 = 50, 50 ÷ 2 = 25 m².",
+      "zh": "2 + 8 = 10，10 × 5 = 50，50 ÷ 2 = 25 m²。"
+     },
+     "wrong": {
+      "20 m²": {
+       "en": "20 = ½ × 8 × 5 uses only one base. Add both: 25 m².",
+       "zh": "20 = ½ × 8 × 5 只用了一条底。两条底都加：25 m²。"
+      }
+     },
+     "qzh": "b₁ = 2 m，b₂ = 8 m，h = 5 m。面积 = ?",
+     "ozh": {
+      "25 m²": "25 m²",
+      "20 m²": "20 m²"
+     }
+    },
+    {
+     "q": "A trapezoid has exactly...",
+     "options": [
+      "1 pair of parallel sides",
+      "4 equal sides"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A trapezoid has exactly 1 pair of parallel sides.",
+      "zh": "梯形恰好有 1 组平行边。"
+     },
+     "wrong": {
+      "4 equal sides": {
+       "en": "4 equal sides is a rhombus or square.",
+       "zh": "4 条边相等的是菱形或正方形。"
+      }
+     },
+     "qzh": "梯形恰好有……",
+     "ozh": {
+      "1 pair of parallel sides": "1 组平行边",
+      "4 equal sides": "4 条相等的边"
+     }
+    },
+    {
+     "q": "b₁ = 5 ft, b₂ = 7 ft, h = 4 ft. Area = ?",
+     "options": [
+      "24 ft²",
+      "48 ft²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "5 + 7 = 12, 12 × 4 = 48, 48 ÷ 2 = 24 ft².",
+      "zh": "5 + 7 = 12，12 × 4 = 48，48 ÷ 2 = 24 ft²。"
+     },
+     "wrong": {
+      "48 ft²": {
+       "en": "48 forgets the ½: 24 ft².",
+       "zh": "48 忘了乘 ½：24 ft²。"
+      }
+     },
+     "qzh": "b₁ = 5 ft，b₂ = 7 ft，h = 4 ft。面积 = ?",
+     "ozh": {
+      "24 ft²": "24 ft²",
+      "48 ft²": "48 ft²"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20261215-3",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Natural Resources and Saving Them",
+    "zh": "小测：自然资源和保护资源"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now explain natural resources and how to save them.",
+    "zh": "我现在能解释自然资源以及怎样节约资源。"
+   },
+   "questions": [
+    {
+     "q": "A natural resource is...",
+     "options": [
+      "something from nature that people use",
+      "something made in a factory",
+      "a kind of money",
+      "a shop"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "It comes from nature and people use it.",
+      "zh": "它来自大自然，人们使用它。"
+     },
+     "wrong": {
+      "something made in a factory": {
+       "en": "Factory things are made by people, not nature.",
+       "zh": "工厂的东西是人做的，不是大自然的。"
+      },
+      "a kind of money": {
+       "en": "Money is not from nature.",
+       "zh": "钱不是来自大自然。"
+      },
+      "a shop": {
+       "en": "A shop is not from nature.",
+       "zh": "商店不是来自大自然。"
+      }
+     },
+     "qzh": "自然资源是……",
+     "ozh": {
+      "something from nature that people use": "人们使用的来自大自然的东西",
+      "something made in a factory": "工厂做的东西",
+      "a kind of money": "一种钱",
+      "a shop": "一家商店"
+     }
+    },
+    {
+     "q": "Which one is renewable?",
+     "options": [
+      "sunlight",
+      "oil",
+      "coal",
+      "natural gas"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Sunlight does not run out.",
+      "zh": "阳光用不完。"
+     },
+     "wrong": {
+      "oil": {
+       "en": "Oil takes millions of years to form, so it is non-renewable.",
+       "zh": "石油要几百万年形成，所以不可再生。"
+      },
+      "coal": {
+       "en": "Coal takes millions of years to form, so it is non-renewable.",
+       "zh": "煤要几百万年形成，所以不可再生。"
+      },
+      "natural gas": {
+       "en": "Natural gas takes millions of years to form, so it is non-renewable.",
+       "zh": "天然气要几百万年形成，所以不可再生。"
+      }
+     },
+     "qzh": "哪一个是可再生的？",
+     "ozh": {
+      "sunlight": "阳光",
+      "oil": "石油",
+      "coal": "煤",
+      "natural gas": "天然气"
+     }
+    },
+    {
+     "q": "Why can oil run out?",
+     "options": [
+      "it takes millions of years to form",
+      "it is too heavy",
+      "it is only in Thailand",
+      "it is a liquid"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Oil forms very slowly, over millions of years.",
+      "zh": "石油形成得很慢，要几百万年。"
+     },
+     "wrong": {
+      "it is too heavy": {
+       "en": "Weight does not matter. Oil runs out because it forms so slowly.",
+       "zh": "重量没有关系。石油会用完是因为它形成得太慢。"
+      },
+      "it is only in Thailand": {
+       "en": "Oil is found in many countries.",
+       "zh": "很多国家都有石油。"
+      },
+      "it is a liquid": {
+       "en": "Water is a liquid too and it is renewable.",
+       "zh": "水也是液体，但它是可再生的。"
+      }
+     },
+     "qzh": "为什么石油会用完？",
+     "ozh": {
+      "it takes millions of years to form": "它要几百万年才能形成",
+      "it is too heavy": "它太重了",
+      "it is only in Thailand": "它只在泰国有",
+      "it is a liquid": "它是液体"
+     }
+    },
+    {
+     "q": "Using a water bottle again and again is...",
+     "options": [
+      "reuse",
+      "recycle",
+      "reduce",
+      "export"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Using something again = reuse.",
+      "zh": "再用一次 = 再利用。"
+     },
+     "wrong": {
+      "recycle": {
+       "en": "Recycle means making it into something new.",
+       "zh": "回收是把它做成新东西。"
+      },
+      "reduce": {
+       "en": "Reduce means using less.",
+       "zh": "减少是少用。"
+      },
+      "export": {
+       "en": "Export means selling to other countries.",
+       "zh": "出口是卖给别的国家。"
+      }
+     },
+     "qzh": "一次又一次用同一个水瓶是……",
+     "ozh": {
+      "reuse": "再利用",
+      "recycle": "回收",
+      "reduce": "减少",
+      "export": "出口"
+     }
+    },
+    {
+     "q": "Turning off the lights when you leave a room helps to...",
+     "options": [
+      "save electricity",
+      "make more oil",
+      "recycle paper",
+      "grow rice"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Lights off = less electricity used.",
+      "zh": "关灯 = 少用电。"
+     },
+     "wrong": {
+      "make more oil": {
+       "en": "Nothing we do makes more oil quickly.",
+       "zh": "我们做什么都不能很快产生更多石油。"
+      },
+      "recycle paper": {
+       "en": "Recycling paper is a different job.",
+       "zh": "回收纸是另一件事。"
+      },
+      "grow rice": {
+       "en": "Lights do not grow rice.",
+       "zh": "关灯不能种大米。"
+      }
+     },
+     "qzh": "离开房间时关灯可以……",
+     "ozh": {
+      "save electricity": "节约用电",
+      "make more oil": "产生更多石油",
+      "recycle paper": "回收纸",
+      "grow rice": "种大米"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20261216-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Humidity and Dew Point",
+    "zh": "小测：湿度和露点"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now explain the key words in W7.",
+    "zh": "我现在能解释 W7 的关键词。"
+   },
+   "questions": [
+    {
+     "q": "Humidity is...",
+     "options": [
+      "how much water vapour is in the air",
+      "how hot the air is"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Humidity = how much water vapour is in the air.",
+      "zh": "湿度 = 空气中有多少水蒸气。"
+     },
+     "wrong": {
+      "how hot the air is": {
+       "en": "That is temperature. Humidity is about water vapour.",
+       "zh": "那是温度。湿度是关于水蒸气的。"
+      }
+     },
+     "qzh": "湿度是……",
+     "ozh": {
+      "how much water vapour is in the air": "空气中有多少水蒸气",
+      "how hot the air is": "空气有多热"
+     }
+    },
+    {
+     "q": "Relative humidity of 100% means the air is...",
+     "options": [
+      "completely full of water vapour",
+      "completely dry"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "100% = completely full, so water starts to come out as rain or dew.",
+      "zh": "100% = 完全满了，水开始以雨或露水的形式出来。"
+     },
+     "wrong": {
+      "completely dry": {
+       "en": "Dry air has LOW relative humidity, not 100%.",
+       "zh": "干燥的空气相对湿度低，不是 100%。"
+      }
+     },
+     "qzh": "相对湿度 100% 表示空气……",
+     "ozh": {
+      "completely full of water vapour": "完全充满水蒸气",
+      "completely dry": "完全干燥"
+     }
+    },
+    {
+     "q": "Dew is...",
+     "options": [
+      "water drops on cool grass in the early morning",
+      "frozen rain"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Dew is water vapour that condensed on a cool surface.",
+      "zh": "露水是水蒸气在凉的表面上凝结成的。"
+     },
+     "wrong": {
+      "frozen rain": {
+       "en": "Frozen rain is sleet or hail. Dew is condensed water vapour.",
+       "zh": "冻雨是冰雹或雨夹雪。露水是凝结的水蒸气。"
+      }
+     },
+     "qzh": "露水是……",
+     "ozh": {
+      "water drops on cool grass in the early morning": "清晨凉草上的水珠",
+      "frozen rain": "冻住的雨"
+     }
+    },
+    {
+     "q": "The dew point is the temperature where...",
+     "options": [
+      "water vapour starts turning into drops",
+      "water boils"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "At the dew point the air is full, and vapour condenses into drops.",
+      "zh": "到了露点，空气满了，水蒸气凝结成水珠。"
+     },
+     "wrong": {
+      "water boils": {
+       "en": "Water boils at 100 °C. The dew point is about vapour condensing.",
+       "zh": "水在 100 °C 沸腾。露点是关于水蒸气凝结的。"
+      }
+     },
+     "qzh": "露点是……的温度",
+     "ozh": {
+      "water vapour starts turning into drops": "水蒸气开始变成水珠",
+      "water boils": "水沸腾"
+     }
+    },
+    {
+     "q": "The bottom of a cloud is where the air has cooled to its...",
+     "options": [
+      "dew point",
+      "boiling point"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Cloud bottoms form where rising air cools to its dew point.",
+      "zh": "上升的空气冷却到露点的地方，就是云底。"
+     },
+     "wrong": {
+      "boiling point": {
+       "en": "Clouds form by cooling, not boiling.",
+       "zh": "云是冷却形成的，不是沸腾。"
+      }
+     },
+     "qzh": "云底是空气冷却到……的高度",
+     "ozh": {
+      "dew point": "露点",
+      "boiling point": "沸点"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20261216-2",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Area of Composite Figures (Chapter 10)",
+    "zh": "小测：组合图形的面积（第 10 章）"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now find the area of a shape made of rectangles and triangles.",
+    "zh": "我现在能求由长方形和三角形组成的图形的面积。"
+   },
+   "questions": [
+    {
+     "q": "To find the area of a composite figure, you...",
+     "options": [
+      "split it into simple shapes and add the areas",
+      "multiply all the side lengths",
+      "add all the side lengths",
+      "use only the biggest shape"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Split it into shapes you know, find each area, then add them.",
+      "zh": "分成你认识的图形，分别求面积，再相加。"
+     },
+     "wrong": {
+      "multiply all the side lengths": {
+       "en": "Multiplying every side does not give an area. Find each shape’s area, then add.",
+       "zh": "把所有边相乘得不到面积。先求每个图形的面积，再相加。"
+      },
+      "add all the side lengths": {
+       "en": "Adding the sides gives the perimeter, not the area.",
+       "zh": "把边相加得到的是周长，不是面积。"
+      },
+      "use only the biggest shape": {
+       "en": "Every part counts. Add the areas of all the parts.",
+       "zh": "每一部分都要算。把所有部分的面积加起来。"
+      }
+     },
+     "qzh": "求组合图形的面积，你要……",
+     "ozh": {
+      "split it into simple shapes and add the areas": "分成简单图形，再把面积相加",
+      "multiply all the side lengths": "把所有边长相乘",
+      "add all the side lengths": "把所有边长相加",
+      "use only the biggest shape": "只用最大的图形"
+     }
+    },
+    {
+     "q": "A 5 cm × 4 cm rectangle and a 3 cm × 2 cm rectangle join to make an L-shape. What is the area?",
+     "options": [
+      "26 cm²",
+      "14 cm²",
+      "120 cm²",
+      "20 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "5 × 4 = 20 and 3 × 2 = 6, so 20 + 6 = 26 cm².",
+      "zh": "5 × 4 = 20，3 × 2 = 6，所以 20 + 6 = 26 cm²。"
+     },
+     "wrong": {
+      "14 cm²": {
+       "en": "14 is 5 + 4 + 3 + 2, the sides added. Find each area: 20 + 6 = 26 cm².",
+       "zh": "14 是 5 + 4 + 3 + 2，是边长相加。要求每块面积：20 + 6 = 26 cm²。"
+      },
+      "120 cm²": {
+       "en": "120 is 5 × 4 × 3 × 2. Multiply inside each rectangle, then add: 20 + 6 = 26 cm².",
+       "zh": "120 是 5 × 4 × 3 × 2。每个长方形里面相乘，再相加：20 + 6 = 26 cm²。"
+      },
+      "20 cm²": {
+       "en": "20 cm² is only the big rectangle. Add the small one too: 20 + 6 = 26 cm².",
+       "zh": "20 cm² 只是大长方形。还要加上小的：20 + 6 = 26 cm²。"
+      }
+     },
+     "qzh": "一个 5 cm × 4 cm 的长方形和一个 3 cm × 2 cm 的长方形拼成 L 形。面积是多少？",
+     "ozh": {
+      "26 cm²": "26 cm²",
+      "14 cm²": "14 cm²",
+      "120 cm²": "120 cm²",
+      "20 cm²": "20 cm²"
+     }
+    },
+    {
+     "q": "A 6 m × 6 m square has a triangle on top with base 6 m and height 4 m. What is the total area?",
+     "options": [
+      "48 m²",
+      "60 m²",
+      "12 m²",
+      "36 m²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Square: 6 × 6 = 36 m². Triangle: ½ × 6 × 4 = 12 m². Total: 36 + 12 = 48 m².",
+      "zh": "正方形：6 × 6 = 36 m²。三角形：½ × 6 × 4 = 12 m²。总共：36 + 12 = 48 m²。"
+     },
+     "wrong": {
+      "60 m²": {
+       "en": "60 forgets the ½ for the triangle (6 × 4 = 24). The triangle is ½ × 6 × 4 = 12, so 36 + 12 = 48 m².",
+       "zh": "60 是忘了三角形的 ½（6 × 4 = 24）。三角形是 ½ × 6 × 4 = 12，所以 36 + 12 = 48 m²。"
+      },
+      "12 m²": {
+       "en": "12 m² is only the triangle. Add the square: 36 + 12 = 48 m².",
+       "zh": "12 m² 只是三角形。还要加正方形：36 + 12 = 48 m²。"
+      },
+      "36 m²": {
+       "en": "36 m² is only the square. Add the triangle: 36 + 12 = 48 m².",
+       "zh": "36 m² 只是正方形。还要加三角形：36 + 12 = 48 m²。"
+      }
+     },
+     "qzh": "一个 6 m × 6 m 的正方形上面有一个底 6 m、高 4 m 的三角形。总面积是多少？",
+     "ozh": {
+      "48 m²": "48 m²",
+      "60 m²": "60 m²",
+      "12 m²": "12 m²",
+      "36 m²": "36 m²"
+     }
+    },
+    {
+     "q": "A 10 cm × 7 cm rectangle has a 2 cm × 2 cm square cut out. What area is left?",
+     "options": [
+      "66 cm²",
+      "74 cm²",
+      "70 cm²",
+      "19 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "10 × 7 = 70 cm². The hole is 2 × 2 = 4 cm². Cut out = subtract: 70 − 4 = 66 cm².",
+      "zh": "10 × 7 = 70 cm²。洞是 2 × 2 = 4 cm²。剪掉 = 减：70 − 4 = 66 cm²。"
+     },
+     "wrong": {
+      "74 cm²": {
+       "en": "74 adds the hole. A cut-out part is taken away: 70 − 4 = 66 cm².",
+       "zh": "74 是把洞加上了。剪掉的部分要减去：70 − 4 = 66 cm²。"
+      },
+      "70 cm²": {
+       "en": "70 cm² forgets the hole. Take it away: 70 − 4 = 66 cm².",
+       "zh": "70 cm² 忘了洞。要减去：70 − 4 = 66 cm²。"
+      },
+      "19 cm²": {
+       "en": "19 is 10 + 7 + 2, the sides added. Area: 70 − 4 = 66 cm².",
+       "zh": "19 是 10 + 7 + 2，是边相加。面积：70 − 4 = 66 cm²。"
+      }
+     },
+     "qzh": "一个 10 cm × 7 cm 的长方形剪掉了一个 2 cm × 2 cm 的正方形。剩下的面积是多少？",
+     "ozh": {
+      "66 cm²": "66 cm²",
+      "74 cm²": "74 cm²",
+      "70 cm²": "70 cm²",
+      "19 cm²": "19 cm²"
+     }
+    },
+    {
+     "q": "A garden is an 8 m × 5 m rectangle plus a triangle with base 5 m and height 4 m. What is the area?",
+     "options": [
+      "50 m²",
+      "60 m²",
+      "17 m²",
+      "40 m²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Rectangle: 8 × 5 = 40 m². Triangle: ½ × 5 × 4 = 10 m². Total: 40 + 10 = 50 m².",
+      "zh": "长方形：8 × 5 = 40 m²。三角形：½ × 5 × 4 = 10 m²。总共：40 + 10 = 50 m²。"
+     },
+     "wrong": {
+      "60 m²": {
+       "en": "60 forgets the ½: 5 × 4 = 20. The triangle is ½ × 5 × 4 = 10, so 40 + 10 = 50 m².",
+       "zh": "60 是忘了 ½：5 × 4 = 20。三角形是 ½ × 5 × 4 = 10，所以 40 + 10 = 50 m²。"
+      },
+      "17 m²": {
+       "en": "17 is 8 + 5 + 4, the sides added. Area: 40 + 10 = 50 m².",
+       "zh": "17 是 8 + 5 + 4，是边相加。面积：40 + 10 = 50 m²。"
+      },
+      "40 m²": {
+       "en": "40 m² is only the rectangle. Add the triangle: 40 + 10 = 50 m².",
+       "zh": "40 m² 只是长方形。还要加三角形：40 + 10 = 50 m²。"
+      }
+     },
+     "qzh": "花园是一个 8 m × 5 m 的长方形，加上一个底 5 m、高 4 m 的三角形。面积是多少？",
+     "ozh": {
+      "50 m²": "50 m²",
+      "60 m²": "60 m²",
+      "17 m²": "17 m²",
+      "40 m²": "40 m²"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20261216-3",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Reading Maps: Compass, Key and Scale",
+    "zh": "小测：看地图：指南针、图例和比例尺"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now use a compass rose, a map key and a scale.",
+    "zh": "我现在会用方向标、图例和比例尺。"
+   },
+   "questions": [
+    {
+     "q": "The opposite of east is...",
+     "options": [
+      "west",
+      "north",
+      "south",
+      "northeast"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "East and west are opposite each other.",
+      "zh": "东和西是相反的。"
+     },
+     "wrong": {
+      "north": {
+       "en": "North is opposite south.",
+       "zh": "北和南相反。"
+      },
+      "south": {
+       "en": "South is opposite north.",
+       "zh": "南和北相反。"
+      },
+      "northeast": {
+       "en": "Northeast is between north and east.",
+       "zh": "东北在北和东中间。"
+      }
+     },
+     "qzh": "东的反方向是……",
+     "ozh": {
+      "west": "西",
+      "north": "北",
+      "south": "南",
+      "northeast": "东北"
+     }
+    },
+    {
+     "q": "Halfway between north and east is...",
+     "options": [
+      "northeast",
+      "southeast",
+      "northwest",
+      "southwest"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "North + east = northeast (NE).",
+      "zh": "北 + 东 = 东北（NE）。"
+     },
+     "wrong": {
+      "southeast": {
+       "en": "Southeast is between south and east.",
+       "zh": "东南在南和东中间。"
+      },
+      "northwest": {
+       "en": "Northwest is between north and west.",
+       "zh": "西北在北和西中间。"
+      },
+      "southwest": {
+       "en": "Southwest is between south and west.",
+       "zh": "西南在南和西中间。"
+      }
+     },
+     "qzh": "北和东中间是……",
+     "ozh": {
+      "northeast": "东北",
+      "southeast": "东南",
+      "northwest": "西北",
+      "southwest": "西南"
+     }
+    },
+    {
+     "q": "The map key tells you...",
+     "options": [
+      "what the symbols mean",
+      "the real distance",
+      "which way is north",
+      "who made the map"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The key (legend) explains the symbols.",
+      "zh": "图例解释符号。"
+     },
+     "wrong": {
+      "the real distance": {
+       "en": "The scale tells you the real distance.",
+       "zh": "比例尺告诉你实际距离。"
+      },
+      "which way is north": {
+       "en": "The compass rose shows north.",
+       "zh": "方向标表示北。"
+      },
+      "who made the map": {
+       "en": "The key explains the symbols.",
+       "zh": "图例解释符号。"
+      }
+     },
+     "qzh": "图例告诉你……",
+     "ozh": {
+      "what the symbols mean": "符号是什么意思",
+      "the real distance": "实际距离",
+      "which way is north": "哪边是北",
+      "who made the map": "谁做的地图"
+     }
+    },
+    {
+     "q": "Scale 1 cm = 10 km. Two towns are 3 cm apart on the map. How far apart are they really?",
+     "options": [
+      "30 km",
+      "13 km",
+      "3 km",
+      "300 km"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3 × 10 = 30 km.",
+      "zh": "3 × 10 = 30 km。"
+     },
+     "wrong": {
+      "13 km": {
+       "en": "13 is 3 + 10. Multiply: 3 × 10 = 30 km.",
+       "zh": "13 是 3 + 10。要乘：3 × 10 = 30 km。"
+      },
+      "3 km": {
+       "en": "3 is the map distance in cm. Multiply by 10: 30 km.",
+       "zh": "3 是地图上的厘米数。乘以 10：30 km。"
+      },
+      "300 km": {
+       "en": "300 is 3 × 100. The scale is 10 km: 3 × 10 = 30 km.",
+       "zh": "300 是 3 × 100。比例尺是 10 km：3 × 10 = 30 km。"
+      }
+     },
+     "qzh": "比例尺 1 cm = 10 km。两个城镇在地图上相距 3 cm。实际相距多远？",
+     "ozh": {
+      "30 km": "30 km",
+      "13 km": "13 km",
+      "3 km": "3 km",
+      "300 km": "300 km"
+     }
+    },
+    {
+     "q": "Scale 1 cm = 5 km. The beach is 6 cm away on the map. How far is it really?",
+     "options": [
+      "30 km",
+      "11 km",
+      "6 km",
+      "56 km"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "6 × 5 = 30 km.",
+      "zh": "6 × 5 = 30 km。"
+     },
+     "wrong": {
+      "11 km": {
+       "en": "11 is 6 + 5. Multiply: 6 × 5 = 30 km.",
+       "zh": "11 是 6 + 5。要乘：6 × 5 = 30 km。"
+      },
+      "6 km": {
+       "en": "6 is the map distance in cm. Multiply by 5: 30 km.",
+       "zh": "6 是地图上的厘米数。乘以 5：30 km。"
+      },
+      "56 km": {
+       "en": "56 puts the digits side by side. Multiply: 6 × 5 = 30 km.",
+       "zh": "56 是把两个数字放在一起了。要乘：6 × 5 = 30 km。"
+      }
+     },
+     "qzh": "比例尺 1 cm = 5 km。海滩在地图上 6 cm 远。实际有多远？",
+     "ozh": {
+      "30 km": "30 km",
+      "11 km": "11 km",
+      "6 km": "6 km",
+      "56 km": "56 km"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20261217-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Climate Factors",
+    "zh": "小测：气候因素"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now explain the key words in W8.",
+    "zh": "我现在能解释 W8 的关键词。"
+   },
+   "questions": [
     {
      "q": "Which city has the smaller temperature change?",
      "options": [
@@ -7859,361 +8699,16 @@
       "cold, dry air": "寒冷干燥的空气",
       "no change at all": "完全没有变化"
      }
-    },
-    {
-     "q": "Area of a triangle = ?",
-     "options": [
-      "½ × b × h",
-      "b × h"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A triangle is half a parallelogram: ½ × b × h.",
-      "zh": "三角形是平行四边形的一半：½ × b × h。"
-     },
-     "wrong": {
-      "b × h": {
-       "en": "b × h is the parallelogram. A triangle is half of it.",
-       "zh": "b × h 是平行四边形。三角形是它的一半。"
-      }
-     },
-     "qzh": "三角形面积 = ?",
-     "ozh": {
-      "½ × b × h": "½ × 底 × 高",
-      "b × h": "底 × 高"
-     }
-    },
-    {
-     "q": "Base 10 cm, height 4 cm. Area = ?",
-     "options": [
-      "20 cm²",
-      "40 cm²"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "10 × 4 = 40, half = 20 cm².",
-      "zh": "10 × 4 = 40，一半 = 20 cm²。"
-     },
-     "wrong": {
-      "40 cm²": {
-       "en": "Halve it: 40 ÷ 2 = 20 cm².",
-       "zh": "要除以 2：40 ÷ 2 = 20 cm²。"
-      }
-     },
-     "qzh": "底 10 cm，高 4 cm。面积 = ?",
-     "ozh": {
-      "20 cm²": "20 cm²",
-      "40 cm²": "40 cm²"
-     }
-    },
-    {
-     "q": "Base 6 ft, height 9 ft. Area = ?",
-     "options": [
-      "54 ft²",
-      "27 ft²"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "6 × 9 = 54, half = 27 ft².",
-      "zh": "6 × 9 = 54，一半 = 27 ft²。"
-     },
-     "wrong": {
-      "54 ft²": {
-       "en": "54 is b × h. Halve it: 27 ft².",
-       "zh": "54 是底 × 高。要除以 2：27 ft²。"
-      }
-     },
-     "qzh": "底 6 ft，高 9 ft。面积 = ?",
-     "ozh": {
-      "54 ft²": "54 ft²",
-      "27 ft²": "27 ft²"
-     }
-    },
-    {
-     "q": "A = 18 m², b = 6 m. Height = ?",
-     "options": [
-      "6 m",
-      "3 m"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "2 × 18 = 36, 36 ÷ 6 = 6 m.",
-      "zh": "2 × 18 = 36，36 ÷ 6 = 6 m。"
-     },
-     "wrong": {
-      "3 m": {
-       "en": "3 = 18 ÷ 6 forgets to double. ½ × 6 × 3 = 9, not 18. Answer: 6 m.",
-       "zh": "3 = 18 ÷ 6 忘了乘 2。½ × 6 × 3 = 9，不是 18。答案：6 m。"
-      }
-     },
-     "qzh": "A = 18 m²，b = 6 m。高 = ?",
-     "ozh": {
-      "6 m": "6 m",
-      "3 m": "3 m"
-     }
-    },
-    {
-     "q": "Which unit is right for the area of a triangle?",
-     "options": [
-      "cm",
-      "cm²"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Area is in square units: cm².",
-      "zh": "面积用平方单位：cm²。"
-     },
-     "wrong": {
-      "cm": {
-       "en": "cm is for length. Area needs cm².",
-       "zh": "cm 是长度单位。面积要用 cm²。"
-      }
-     },
-     "qzh": "三角形面积的单位是？",
-     "ozh": {
-      "cm": "cm",
-      "cm²": "cm²"
-     }
-    },
-    {
-     "q": "Area of a trapezoid = ?",
-     "options": [
-      "½ × (b₁ + b₂) × h",
-      "b₁ × b₂ × h"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Add the bases, multiply by h, halve.",
-      "zh": "两底相加，乘高，再除以 2。"
-     },
-     "wrong": {
-      "b₁ × b₂ × h": {
-       "en": "The bases are ADDED, not multiplied, and you halve.",
-       "zh": "两条底是相加，不是相乘，而且要除以 2。"
-      }
-     },
-     "qzh": "梯形面积 = ?",
-     "ozh": {
-      "½ × (b₁ + b₂) × h": "½ × (b₁ + b₂) × h",
-      "b₁ × b₂ × h": "b₁ × b₂ × h"
-     }
-    },
-    {
-     "q": "b₁ = 6 cm, b₂ = 10 cm, h = 4 cm. Area = ?",
-     "options": [
-      "64 cm²",
-      "32 cm²"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "6 + 10 = 16, 16 × 4 = 64, 64 ÷ 2 = 32 cm².",
-      "zh": "6 + 10 = 16，16 × 4 = 64，64 ÷ 2 = 32 cm²。"
-     },
-     "wrong": {
-      "64 cm²": {
-       "en": "64 forgets the ½. 64 ÷ 2 = 32 cm².",
-       "zh": "64 忘了乘 ½。64 ÷ 2 = 32 cm²。"
-      }
-     },
-     "qzh": "b₁ = 6 cm，b₂ = 10 cm，h = 4 cm。面积 = ?",
-     "ozh": {
-      "64 cm²": "64 cm²",
-      "32 cm²": "32 cm²"
-     }
-    },
-    {
-     "q": "b₁ = 2 m, b₂ = 8 m, h = 5 m. Area = ?",
-     "options": [
-      "25 m²",
-      "20 m²"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "2 + 8 = 10, 10 × 5 = 50, 50 ÷ 2 = 25 m².",
-      "zh": "2 + 8 = 10，10 × 5 = 50，50 ÷ 2 = 25 m²。"
-     },
-     "wrong": {
-      "20 m²": {
-       "en": "20 = ½ × 8 × 5 uses only one base. Add both: 25 m².",
-       "zh": "20 = ½ × 8 × 5 只用了一条底。两条底都加：25 m²。"
-      }
-     },
-     "qzh": "b₁ = 2 m，b₂ = 8 m，h = 5 m。面积 = ?",
-     "ozh": {
-      "25 m²": "25 m²",
-      "20 m²": "20 m²"
-     }
-    },
-    {
-     "q": "A trapezoid has exactly...",
-     "options": [
-      "1 pair of parallel sides",
-      "4 equal sides"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A trapezoid has exactly 1 pair of parallel sides.",
-      "zh": "梯形恰好有 1 组平行边。"
-     },
-     "wrong": {
-      "4 equal sides": {
-       "en": "4 equal sides is a rhombus or square.",
-       "zh": "4 条边相等的是菱形或正方形。"
-      }
-     },
-     "qzh": "梯形恰好有……",
-     "ozh": {
-      "1 pair of parallel sides": "1 组平行边",
-      "4 equal sides": "4 条相等的边"
-     }
-    },
-    {
-     "q": "b₁ = 5 ft, b₂ = 7 ft, h = 4 ft. Area = ?",
-     "options": [
-      "24 ft²",
-      "48 ft²"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "5 + 7 = 12, 12 × 4 = 48, 48 ÷ 2 = 24 ft².",
-      "zh": "5 + 7 = 12，12 × 4 = 48，48 ÷ 2 = 24 ft²。"
-     },
-     "wrong": {
-      "48 ft²": {
-       "en": "48 forgets the ½: 24 ft².",
-       "zh": "48 忘了乘 ½：24 ft²。"
-      }
-     },
-     "qzh": "b₁ = 5 ft，b₂ = 7 ft，h = 4 ft。面积 = ?",
-     "ozh": {
-      "24 ft²": "24 ft²",
-      "48 ft²": "48 ft²"
-     }
-    },
-    {
-     "q": "Thailand exports a lot of...",
-     "options": [
-      "rice",
-      "snow"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Thailand is one of the world's biggest rice exporters.",
-      "zh": "泰国是世界上最大的大米出口国之一。"
-     },
-     "wrong": {
-      "snow": {
-       "en": "Thailand is hot and has no snow to sell.",
-       "zh": "泰国很热，没有雪可卖。"
-      }
-     },
-     "qzh": "泰国出口很多……",
-     "ozh": {
-      "rice": "大米",
-      "snow": "雪"
-     }
-    },
-    {
-     "q": "Buying goods FROM another country is called...",
-     "options": [
-      "importing",
-      "exporting"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "IMport = goods come IN.",
-      "zh": "进口 = 货物进来。"
-     },
-     "wrong": {
-      "exporting": {
-       "en": "Exporting is selling OUT. Buying in is importing.",
-       "zh": "出口是卖出去。买进来是进口。"
-      }
-     },
-     "qzh": "从其他国家买东西叫……",
-     "ozh": {
-      "importing": "进口",
-      "exporting": "出口"
-     }
-    },
-    {
-     "q": "The ASEAN Economic Community began in...",
-     "options": [
-      "2015",
-      "1967"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The ASEAN Economic Community began in 2015.",
-      "zh": "东盟经济共同体 2015 年成立。"
-     },
-     "wrong": {
-      "1967": {
-       "en": "1967 is when ASEAN itself began. The Economic Community began in 2015.",
-       "zh": "1967 年是东盟成立。经济共同体是 2015 年。"
-      }
-     },
-     "qzh": "东盟经济共同体成立于……",
-     "ozh": {
-      "2015": "2015 年",
-      "1967": "1967 年"
-     }
-    },
-    {
-     "q": "Which country exports a lot of coffee?",
-     "options": [
-      "Vietnam",
-      "Brunei"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Vietnam is one of the world's biggest coffee exporters.",
-      "zh": "越南是世界上最大的咖啡出口国之一。"
-     },
-     "wrong": {
-      "Brunei": {
-       "en": "Brunei is famous for oil and gas, not coffee.",
-       "zh": "文莱以石油和天然气出名，不是咖啡。"
-      }
-     },
-     "qzh": "哪个国家出口很多咖啡？",
-     "ozh": {
-      "Vietnam": "越南",
-      "Brunei": "文莱"
-     }
-    },
-    {
-     "q": "The SEA Games are...",
-     "options": [
-      "a sports event for Southeast Asian countries",
-      "a video game"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The SEA Games are a big sports event for Southeast Asian countries.",
-      "zh": "SEA Games 是东南亚国家的大型体育盛会。"
-     },
-     "wrong": {
-      "a video game": {
-       "en": "It is a real sports event, not a video game.",
-       "zh": "它是真正的体育比赛，不是电子游戏。"
-      }
-     },
-     "qzh": "SEA Games 是……",
-     "ozh": {
-      "a sports event for Southeast Asian countries": "东南亚国家的体育盛会",
-      "a video game": "一个电子游戏"
-     }
     }
    ]
   },
   {
-   "id": "mod-20261215-1",
+   "id": "i11-20261217-2",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: English: Proofreading: Sound-Alike Words",
-    "zh": "小测：英语：校对：读音相同的词"
+    "en": "Quiz: Polygons on the Coordinate Plane (Chapter 10)",
+    "zh": "小测：坐标平面上的多边形（第 10 章）"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -8224,134 +8719,194 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on English: Proofreading: Sound-Alike Words.",
-    "zh": "我现在能回答关于英语：校对：读音相同的词的问题。"
+    "en": "I can now find side lengths, area and perimeter of shapes on a grid.",
+    "zh": "我现在能求方格上图形的边长、面积和周长。"
    },
    "questions": [
     {
-     "q": "\"___ going to the park.\" Which is right?",
+     "q": "In the point (4, 7), which number tells you how far ACROSS?",
      "options": [
-      "They're",
-      "Their"
+      "4",
+      "7",
+      "11",
+      "3"
      ],
      "answer": 0,
      "why": {
-      "en": "Say it in full: They are going. So write they're.",
-      "zh": "说完整：They are going。所以写 they're。"
+      "en": "x comes first: 4 across, then 7 up.",
+      "zh": "x 在前：向右 4，再向上 7。"
      },
      "wrong": {
-      "Their": {
-       "en": "Their means belongs to them. \"Their going\" makes no sense here.",
-       "zh": "their 表示“他们的”。这里说不通。"
+      "7": {
+       "en": "7 is y, how far UP.",
+       "zh": "7 是 y，表示向上多远。"
+      },
+      "11": {
+       "en": "11 is 4 + 7. Do not add them: the first number, 4, is across.",
+       "zh": "11 是 4 + 7。不要相加：第一个数 4 是横着的。"
+      },
+      "3": {
+       "en": "3 is 7 − 4. Do not subtract them: the first number, 4, is across.",
+       "zh": "3 是 7 − 4。不要相减：第一个数 4 是横着的。"
       }
      },
-     "qzh": "\"___ going to the park.\" 哪个对？",
+     "qzh": "在点 (4, 7) 里，哪个数表示横着走多远？",
      "ozh": {
-      "They're": "They're",
-      "Their": "Their"
+      "4": "4",
+      "7": "7",
+      "11": "11",
+      "3": "3"
      }
     },
     {
-     "q": "\"The dog wagged ___ tail.\" Which is right?",
+     "q": "How long is the side from (2, 5) to (9, 5)?",
      "options": [
-      "it's",
-      "its"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "The tail belongs to the dog: its (no apostrophe).",
-      "zh": "尾巴属于狗：its（没有撇号）。"
-     },
-     "wrong": {
-      "it's": {
-       "en": "it's = it is. \"wagged it is tail\" makes no sense.",
-       "zh": "it's = it is。\"wagged it is tail\" 说不通。"
-      }
-     },
-     "qzh": "\"The dog wagged ___ tail.\" 哪个对？",
-     "ozh": {
-      "it's": "it's",
-      "its": "its"
-     }
-    },
-    {
-     "q": "\"___ bag is this?\" Which is right?",
-     "options": [
-      "Who's",
-      "Whose"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Whose = belongs to whom.",
-      "zh": "whose = 谁的。"
-     },
-     "wrong": {
-      "Who's": {
-       "en": "Who's = who is. \"Who is bag\" makes no sense.",
-       "zh": "who's = who is。说不通。"
-      }
-     },
-     "qzh": "\"___ bag is this?\" 哪个对？",
-     "ozh": {
-      "Who's": "Who's",
-      "Whose": "Whose"
-     }
-    },
-    {
-     "q": "Which is correct?",
-     "options": [
-      "an apple",
-      "a apple"
+      "7 units",
+      "11 units",
+      "5 units",
+      "14 units"
      ],
      "answer": 0,
      "why": {
-      "en": "Use AN before a vowel sound: an apple.",
-      "zh": "元音开头用 an：an apple。"
+      "en": "Same y, so subtract the x numbers: 9 − 2 = 7 units.",
+      "zh": "y 相同，所以 x 相减：9 − 2 = 7 个单位。"
      },
      "wrong": {
-      "a apple": {
-       "en": "apple starts with a vowel sound, so use an.",
-       "zh": "apple 以元音开头，要用 an。"
+      "11 units": {
+       "en": "11 is 9 + 2. Subtract instead: 9 − 2 = 7 units.",
+       "zh": "11 是 9 + 2。要减：9 − 2 = 7 个单位。"
+      },
+      "5 units": {
+       "en": "5 is the y number, which is the same for both points. Use the x numbers: 9 − 2 = 7 units.",
+       "zh": "5 是 y，两个点一样。要用 x：9 − 2 = 7 个单位。"
+      },
+      "14 units": {
+       "en": "14 is 9 + 5. Subtract the x numbers: 9 − 2 = 7 units.",
+       "zh": "14 是 9 + 5。要用 x 相减：9 − 2 = 7 个单位。"
       }
      },
-     "qzh": "哪个对？",
+     "qzh": "从 (2, 5) 到 (9, 5) 的边有多长？",
      "ozh": {
-      "an apple": "an apple",
-      "a apple": "a apple"
+      "7 units": "7 个单位",
+      "11 units": "11 个单位",
+      "5 units": "5 个单位",
+      "14 units": "14 个单位"
      }
     },
     {
-     "q": "Which is correct?",
+     "q": "How long is the side from (3, 1) to (3, 8)?",
      "options": [
-      "Take the book off the shelf.",
-      "Take the book off of the shelf."
+      "7 units",
+      "9 units",
+      "3 units",
+      "8 units"
      ],
      "answer": 0,
      "why": {
-      "en": "Use \"off\", not \"off of\".",
-      "zh": "用 \"off\"，不用 \"off of\"。"
+      "en": "Same x, so subtract the y numbers: 8 − 1 = 7 units.",
+      "zh": "x 相同，所以 y 相减：8 − 1 = 7 个单位。"
      },
      "wrong": {
-      "Take the book off of the shelf.": {
-       "en": "\"off of\" is a usage mistake. Just say off.",
-       "zh": "\"off of\" 是用法错误，只说 off。"
+      "9 units": {
+       "en": "9 is 8 + 1. Subtract: 8 − 1 = 7 units.",
+       "zh": "9 是 8 + 1。要减：8 − 1 = 7 个单位。"
+      },
+      "3 units": {
+       "en": "3 is the x number, the same for both points. Use y: 8 − 1 = 7 units.",
+       "zh": "3 是 x，两个点一样。要用 y：8 − 1 = 7 个单位。"
+      },
+      "8 units": {
+       "en": "8 is where it ends, but it starts at 1. 8 − 1 = 7 units.",
+       "zh": "8 是终点，但起点是 1。8 − 1 = 7 个单位。"
       }
      },
-     "qzh": "哪个对？",
+     "qzh": "从 (3, 1) 到 (3, 8) 的边有多长？",
      "ozh": {
-      "Take the book off the shelf.": "Take the book off the shelf.",
-      "Take the book off of the shelf.": "Take the book off of the shelf."
+      "7 units": "7 个单位",
+      "9 units": "9 个单位",
+      "3 units": "3 个单位",
+      "8 units": "8 个单位"
+     }
+    },
+    {
+     "q": "A rectangle has vertices (0, 0), (4, 0), (4, 3) and (0, 3). What is its area?",
+     "options": [
+      "12 square units",
+      "14 square units",
+      "7 square units",
+      "4 square units"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Width 4 − 0 = 4, height 3 − 0 = 3. Area = 4 × 3 = 12 square units.",
+      "zh": "宽 4 − 0 = 4，高 3 − 0 = 3。面积 = 4 × 3 = 12 平方单位。"
+     },
+     "wrong": {
+      "14 square units": {
+       "en": "14 is the perimeter: 4 + 3 + 4 + 3. Area = 4 × 3 = 12 square units.",
+       "zh": "14 是周长：4 + 3 + 4 + 3。面积 = 4 × 3 = 12 平方单位。"
+      },
+      "7 square units": {
+       "en": "7 is 4 + 3. Area multiplies: 4 × 3 = 12 square units.",
+       "zh": "7 是 4 + 3。面积要乘：4 × 3 = 12 平方单位。"
+      },
+      "4 square units": {
+       "en": "4 is only the width. Area = 4 × 3 = 12 square units.",
+       "zh": "4 只是宽。面积 = 4 × 3 = 12 平方单位。"
+      }
+     },
+     "qzh": "一个长方形的顶点是 (0, 0)、(4, 0)、(4, 3)、(0, 3)。面积是多少？",
+     "ozh": {
+      "12 square units": "12 平方单位",
+      "14 square units": "14 平方单位",
+      "7 square units": "7 平方单位",
+      "4 square units": "4 平方单位"
+     }
+    },
+    {
+     "q": "A rectangle has vertices (1, 2), (6, 2), (6, 5) and (1, 5). What is its perimeter?",
+     "options": [
+      "16 units",
+      "15 units",
+      "8 units",
+      "11 units"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Width 6 − 1 = 5, height 5 − 2 = 3. Perimeter = 5 + 3 + 5 + 3 = 16 units.",
+      "zh": "宽 6 − 1 = 5，高 5 − 2 = 3。周长 = 5 + 3 + 5 + 3 = 16 个单位。"
+     },
+     "wrong": {
+      "15 units": {
+       "en": "15 is the area (5 × 3). Perimeter goes all the way round: 5 + 3 + 5 + 3 = 16 units.",
+       "zh": "15 是面积（5 × 3）。周长是绕一圈：5 + 3 + 5 + 3 = 16 个单位。"
+      },
+      "8 units": {
+       "en": "8 is only two sides (5 + 3). A rectangle has 4 sides: 5 + 3 + 5 + 3 = 16 units.",
+       "zh": "8 只是两条边（5 + 3）。长方形有 4 条边：5 + 3 + 5 + 3 = 16 个单位。"
+      },
+      "11 units": {
+       "en": "11 is 6 + 5, the biggest numbers. First find the sides: 5 and 3. Then 5 + 3 + 5 + 3 = 16 units.",
+       "zh": "11 是 6 + 5。先求边长：5 和 3。再算 5 + 3 + 5 + 3 = 16 个单位。"
+      }
+     },
+     "qzh": "一个长方形的顶点是 (1, 2)、(6, 2)、(6, 5)、(1, 5)。周长是多少？",
+     "ozh": {
+      "16 units": "16 个单位",
+      "15 units": "15 个单位",
+      "8 units": "8 个单位",
+      "11 units": "11 个单位"
      }
     }
    ]
   },
   {
-   "id": "mod-20261216-1",
+   "id": "i11-20261217-3",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: English: Writing a Flyer",
-    "zh": "小测：英语：写一张宣传单"
+    "en": "Quiz: Producers and Consumers",
+    "zh": "小测：生产者和消费者"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -8362,261 +8917,183 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on English: Writing a Flyer.",
-    "zh": "我现在能回答关于英语：写一张宣传单的问题。"
+    "en": "I can now explain producers, consumers and why prices change.",
+    "zh": "我现在能解释生产者、消费者以及价格为什么会变。"
    },
    "questions": [
     {
-     "q": "A flyer must say WHAT, WHEN, WHERE and the...",
+     "q": "A rice farmer is a...",
      "options": [
-      "activities",
-      "price of your shoes"
+      "producer",
+      "consumer only",
+      "service",
+      "tax"
      ],
      "answer": 0,
      "why": {
-      "en": "A flyer tells what, when, where and the activities.",
-      "zh": "传单要写什么、什么时候、在哪里和活动。"
+      "en": "The farmer grows rice to sell, so the farmer is a producer.",
+      "zh": "农民种大米来卖，所以是生产者。"
      },
      "wrong": {
-      "price of your shoes": {
-       "en": "That has nothing to do with the event.",
-       "zh": "那和活动没有关系。"
+      "consumer only": {
+       "en": "The farmer grows rice to sell, so the farmer is a producer.",
+       "zh": "农民种大米来卖，所以是生产者。"
+      },
+      "service": {
+       "en": "A service is work done for someone. The farmer is a person who produces.",
+       "zh": "服务是为别人做的工作。农民是生产的人。"
+      },
+      "tax": {
+       "en": "A tax is money paid to the government.",
+       "zh": "税是交给政府的钱。"
       }
      },
-     "qzh": "传单必须写什么、什么时候、在哪里，还有……",
+     "qzh": "种稻的农民是……",
      "ozh": {
-      "activities": "活动",
-      "price of your shoes": "你的鞋子价格"
+      "producer": "生产者",
+      "consumer only": "只是消费者",
+      "service": "服务",
+      "tax": "税"
      }
     },
     {
-     "q": "Which is the best headline?",
+     "q": "When you buy a mango, you are a...",
      "options": [
-      "Spring Science Fair!",
-      "There is going to be something on a day maybe."
+      "consumer",
+      "producer",
+      "farmer",
+      "factory"
      ],
      "answer": 0,
      "why": {
-      "en": "A headline is short, big and names the event.",
-      "zh": "标题要短、大，写出活动名称。"
+      "en": "Buying and using goods makes you a consumer.",
+      "zh": "购买和使用商品，你就是消费者。"
      },
      "wrong": {
-      "There is going to be something on a day maybe.": {
-       "en": "Too long and unclear. A headline names the event.",
-       "zh": "太长又不清楚。标题要写出活动名。"
+      "producer": {
+       "en": "A producer makes or grows things. You are buying, so you are a consumer.",
+       "zh": "生产者制造或种植东西。你在买，所以是消费者。"
+      },
+      "farmer": {
+       "en": "The farmer grew the mango. You are the consumer.",
+       "zh": "芒果是农民种的。你是消费者。"
+      },
+      "factory": {
+       "en": "A factory is a place, not a person who buys.",
+       "zh": "工厂是地方，不是买东西的人。"
       }
      },
-     "qzh": "哪个标题最好？",
+     "qzh": "你买芒果的时候，你是……",
      "ozh": {
-      "Spring Science Fair!": "Spring Science Fair!",
-      "There is going to be something on a day maybe.": "There is going to be something on a day maybe."
+      "consumer": "消费者",
+      "producer": "生产者",
+      "farmer": "农民",
+      "factory": "工厂"
      }
     },
     {
-     "q": "Which line is a call to action?",
+     "q": "Which order is right for rice?",
      "options": [
-      "Come and join us!",
-      "The hall is big."
+      "farm → factory → shop → home",
+      "shop → farm → home → factory",
+      "home → shop → factory → farm",
+      "factory → home → farm → shop"
      ],
      "answer": 0,
      "why": {
-      "en": "A call to action tells people what to do.",
-      "zh": "号召行动是告诉人们去做什么。"
+      "en": "It is grown first, then packed, then sold, then eaten.",
+      "zh": "先种，再包装，再卖，最后吃。"
      },
      "wrong": {
-      "The hall is big.": {
-       "en": "That only describes the place. It does not ask people to do anything.",
-       "zh": "那只是描述地点，没有叫人做什么。"
+      "shop → farm → home → factory": {
+       "en": "Rice must be grown before it can be sold.",
+       "zh": "大米要先种出来才能卖。"
+      },
+      "home → shop → factory → farm": {
+       "en": "This is backwards. It starts at the farm.",
+       "zh": "这是倒过来的。应该从农场开始。"
+      },
+      "factory → home → farm → shop": {
+       "en": "Rice is grown on the farm first.",
+       "zh": "大米先在农场种。"
       }
      },
-     "qzh": "哪一句是号召行动？",
+     "qzh": "大米的顺序哪个对？",
      "ozh": {
-      "Come and join us!": "Come and join us!",
-      "The hall is big.": "The hall is big."
+      "farm → factory → shop → home": "农场 → 工厂 → 商店 → 家",
+      "shop → farm → home → factory": "商店 → 农场 → 家 → 工厂",
+      "home → shop → factory → farm": "家 → 商店 → 工厂 → 农场",
+      "factory → home → farm → shop": "工厂 → 家 → 农场 → 商店"
      }
     },
     {
-     "q": "Why use bullet points on a flyer?",
+     "q": "Many people want durian, but there is very little. The price usually...",
      "options": [
-      "They are easier to read.",
-      "They make it longer."
+      "goes up",
+      "goes down",
+      "stays at zero",
+      "becomes free"
      ],
      "answer": 0,
      "why": {
-      "en": "Short lines with one idea each are easier to read than long paragraphs.",
-      "zh": "每行一个意思的短句比长段落更好读。"
+      "en": "Big demand + little supply = price goes up.",
+      "zh": "需求大 + 供给少 = 价格上涨。"
      },
      "wrong": {
-      "They make it longer.": {
-       "en": "Flyers should be short. Bullets keep it short and clear.",
-       "zh": "传单要短。项目符号让它简短清楚。"
+      "goes down": {
+       "en": "Price goes down when there is a lot and few want it.",
+       "zh": "东西多、想要的人少时价格才下降。"
+      },
+      "stays at zero": {
+       "en": "Durian is not free. With big demand, the price goes up.",
+       "zh": "榴莲不是免费的。需求大，价格上涨。"
+      },
+      "becomes free": {
+       "en": "Things people want a lot do not become free. The price goes up.",
+       "zh": "大家很想要的东西不会变免费，价格会上涨。"
       }
      },
-     "qzh": "传单上为什么用项目符号？",
+     "qzh": "很多人想买榴莲，但榴莲很少。价格通常会……",
      "ozh": {
-      "They are easier to read.": "更容易读。",
-      "They make it longer.": "让它更长。"
+      "goes up": "上涨",
+      "goes down": "下降",
+      "stays at zero": "一直是零",
+      "becomes free": "变成免费"
      }
     },
     {
-     "q": "Which sentence is correct for the flyer?",
+     "q": "A doctor gives a...",
      "options": [
-      "There will be a lot of experiments.",
-      "Their will be alot of experiments."
+      "service",
+      "good",
+      "natural resource",
+      "budget"
      ],
      "answer": 0,
      "why": {
-      "en": "\"There\" (a place / there will be) and \"a lot\" (two words).",
-      "zh": "\"There\"（表示“有”）和 \"a lot\"（两个词）。"
+      "en": "A doctor does work for you, so it is a service.",
+      "zh": "医生为你工作，所以是服务。"
      },
      "wrong": {
-      "Their will be alot of experiments.": {
-       "en": "Two mistakes: their should be there, and alot should be a lot.",
-       "zh": "两个错误：their 应该是 there，alot 应该是 a lot。"
+      "good": {
+       "en": "You cannot hold a doctor’s check in your hand. It is a service.",
+       "zh": "看病不能拿在手里，它是服务。"
+      },
+      "natural resource": {
+       "en": "A natural resource comes from nature.",
+       "zh": "自然资源来自大自然。"
+      },
+      "budget": {
+       "en": "A budget is a money plan.",
+       "zh": "预算是用钱的计划。"
       }
      },
-     "qzh": "哪句适合写在传单上？",
+     "qzh": "医生提供……",
      "ozh": {
-      "There will be a lot of experiments.": "There will be a lot of experiments.",
-      "Their will be alot of experiments.": "Their will be alot of experiments."
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20261217-1",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Quiz: English: Creative Writing: Three-Act Structure",
-    "zh": "小测：英语：创意写作：三幕结构"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on English: Creative Writing: Three-Act Structure.",
-    "zh": "我现在能回答关于英语：创意写作：三幕结构的问题。"
-   },
-   "questions": [
-    {
-     "q": "Act 1 of a story is the...",
-     "options": [
-      "setup: meet the character and the problem starts",
-      "ending"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Act 1 sets up the character, the setting and the start of the problem.",
-      "zh": "第一幕介绍人物、场景和问题的开始。"
-     },
-     "wrong": {
-      "ending": {
-       "en": "The ending is Act 3.",
-       "zh": "结尾是第三幕。"
-      }
-     },
-     "qzh": "故事的第一幕是……",
-     "ozh": {
-      "setup: meet the character and the problem starts": "开端：认识人物，问题开始",
-      "ending": "结尾"
-     }
-    },
-    {
-     "q": "The most exciting moment of a story is the...",
-     "options": [
-      "climax",
-      "title"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The climax is the top of the story mountain, at the end of Act 2.",
-      "zh": "高潮在故事山的山顶，在第二幕的最后。"
-     },
-     "wrong": {
-      "title": {
-       "en": "The title is the name of the story.",
-       "zh": "标题是故事的名字。"
-      }
-     },
-     "qzh": "故事最精彩的时刻是……",
-     "ozh": {
-      "climax": "高潮",
-      "title": "标题"
-     }
-    },
-    {
-     "q": "In Act 2, the character...",
-     "options": [
-      "tries to solve the problem, and it gets harder",
-      "is introduced for the first time"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Act 2 is the middle: trying, and things getting harder until the climax.",
-      "zh": "第二幕是中间：努力解决，越来越难，直到高潮。"
-     },
-     "wrong": {
-      "is introduced for the first time": {
-       "en": "We meet the character in Act 1.",
-       "zh": "我们在第一幕认识人物。"
-      }
-     },
-     "qzh": "在第二幕，人物……",
-     "ozh": {
-      "tries to solve the problem, and it gets harder": "想办法解决问题，越来越难",
-      "is introduced for the first time": "第一次出场"
-     }
-    },
-    {
-     "q": "In Act 3...",
-     "options": [
-      "the problem is solved and the character has changed",
-      "the problem begins"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Act 3 is the resolution: the problem is solved.",
-      "zh": "第三幕是结局：问题解决了。"
-     },
-     "wrong": {
-      "the problem begins": {
-       "en": "The problem begins in Act 1.",
-       "zh": "问题在第一幕开始。"
-      }
-     },
-     "qzh": "在第三幕……",
-     "ozh": {
-      "the problem is solved and the character has changed": "问题解决了，人物有了变化",
-      "the problem begins": "问题开始了"
-     }
-    },
-    {
-     "q": "In the Milo story, what is the climax?",
-     "options": [
-      "Emma hears a tiny meow from the shed at midnight.",
-      "Emma loves her cat."
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Hearing the meow is the most exciting moment.",
-      "zh": "听到喵声是最精彩的时刻。"
-     },
-     "wrong": {
-      "Emma loves her cat.": {
-       "en": "That is the setup in Act 1.",
-       "zh": "那是第一幕的开端。"
-      }
-     },
-     "qzh": "在 Milo 的故事里，高潮是什么？",
-     "ozh": {
-      "Emma hears a tiny meow from the shed at midnight.": "午夜时 Emma 听到棚子里一声小小的喵。",
-      "Emma loves her cat.": "Emma 喜欢她的猫。"
+      "service": "服务",
+      "good": "商品",
+      "natural resource": "自然资源",
+      "budget": "预算"
      }
     }
    ]
