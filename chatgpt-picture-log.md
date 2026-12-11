@@ -128,3 +128,5 @@
 2026-12-10 | issie | mainbook.json W3 slide 4 | kept | diagram illustrates the front or its map symbol
 2026-12-10 | issie | mainbook.json W3 slide 5 | kept | diagram illustrates the front or its map symbol
 2026-12-10 | issie | mainbook.json W4 slide 2 | swapped to gpt-w4-2.jpg | complete labels and a clear rising-air sequence
+2026-12-11 | lyra | mainbook.json GE1 slide 1 | kept | basin map clearly shows the joined rivers; quick-check overlap flagged
+2026-12-11 | lyra | mainbook.json GE1 slide 2 | kept | profile and cross-sections clearly show the course changes; quick-check overlap flagged
