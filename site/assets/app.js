@@ -96,7 +96,7 @@
       noNames: 'No names', sense: 'It makes sense (tick this yourself)', done: "I'm finished", model: 'Example answer',
       hint: '💡 Hint', step1: 'Show Step 1', nextStep: 'Show next step', answer: 'Answer', why: '✅ WHY', step: 'Step',
       prev: '← Previous', tryPaper: 'Try it on paper first. Then check each step.',
-      tables: 'Times Tables Sprint', chooseTables: 'Choose your tables', accRound: '1. Accuracy round (no timer)', speedRound: '2. Speed round (60 seconds)',
+      tables: 'Times Tables Sprint', chooseTables: 'Choose your tables', accRound: '1. Accuracy round', speedRound: '2. Speed round (60 seconds)',
       accFirst: 'Get the answers right first. Then go for speed!', spellingBank: 'All my spelling words', cardsBank: 'All my key words',
       noWeek: 'Your teacher will add this week soon.', loadError: 'Sorry, this page could not load. Check your internet and try again.',
       typeHere: 'Type the word here', saved: 'Your score is saved.', week: 'Week', firstTry: 'right first time',
@@ -117,7 +117,7 @@
       noNames: '没有写名字', sense: '句子通顺（自己打勾）', done: '我写完了', model: '参考答案',
       hint: '💡 提示', step1: '显示第 1 步', nextStep: '显示下一步', answer: '答案', why: '✅ 为什么', step: '第几步',
       prev: '← 上一题', tryPaper: '先在纸上做，再一步一步检查。',
-      tables: '乘法口诀冲刺', chooseTables: '选择乘法表', accRound: '1. 准确练习（不计时）', speedRound: '2. 速度挑战（60 秒）',
+      tables: '乘法口诀冲刺', chooseTables: '选择乘法表', accRound: '1. 准确练习', speedRound: '2. 速度挑战（60 秒）',
       accFirst: '先做对，再做快！', spellingBank: '我所有的拼写词', cardsBank: '我所有的关键词',
       noWeek: '老师很快会添加本周内容。', loadError: '对不起，页面没有打开。请检查网络再试一次。',
       typeHere: '在这里输入单词', saved: '你的成绩已保存。', week: '周', firstTry: '第一次就对',
@@ -2049,7 +2049,8 @@
 
   /* ---------- Sentence practice: look, cover, type, check (mistakes are OK, just try) ---------- */
   ACT.sentences = function (a, ctx, area) {
-    var items = a.items.slice(), i = 0, firstTry = 0, tries = {}, missed = [], t0 = Date.now();
+    var all = a.items.slice(), items = all.slice(), i = 0, firstTry = 0, tries = {}, missed = [], t0 = Date.now();
+    if (a.__g) a.__g.stop = function () { var k = Object.keys(tries).map(Number); items = items.slice(0, k.length ? Math.max.apply(null, k) + 1 : 1); finish(); };
     function clean(w) { return w.toLowerCase().replace(/[^a-z0-9'’-]/g, '').replace(/’/g, "'"); }
     function words(s) { return s.trim().split(/\s+/).filter(Boolean); }
     function look() {
@@ -2101,6 +2102,7 @@
     }
     function next() { if (i < items.length - 1) { i++; look(); } else finish(); }
     function finish() {
+      if (a.__g) a.__g.stop = null;
       var secs = (Date.now() - t0) / 1000;
       record(ctx.en, ctx.week, firstTry, items.length, secs, missed);
       clear(area);
@@ -2109,7 +2111,7 @@
         h('p', { class: 'small muted' }, L('Perfect on the first try. Every try helps your English grow!', '第一次就全对的句子数。每一次尝试都让你的英语进步！')),
         missed.length ? h('div', { class: 'box hint' }, h('b', null, L('Practise these again: ', '再练练这些：')), missed.join(', ')) : null,
         canNow(a),
-        h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: function () { i = 0; firstTry = 0; tries = {}; missed = []; t0 = Date.now(); look(); } }, T('again')))));
+        h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: function () { i = 0; firstTry = 0; tries = {}; missed = []; items = all.slice(); t0 = Date.now(); if (a.__g) a.__g.stop = function () { var k = Object.keys(tries).map(Number); items = items.slice(0, k.length ? Math.max.apply(null, k) + 1 : 1); finish(); }; look(); } }, T('again')))));
     }
     look();
   };
@@ -2155,6 +2157,7 @@
     }
     function run(test) {
       var list = shuffle(words().slice());
+      if (a.__g && a.__g.n) list = list.slice(0, a.__g.n);
       var total = list.length, queue = list.slice(), done = 0, cur = null, hintN = 0, waiting = false;
       var missed = [], results = [], t0 = Date.now();
       clear(area);
@@ -2224,7 +2227,9 @@
         add(fb, h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: next }, T('next'))));
         fb.querySelector('button').focus();
       }
-      function finish() {
+      function finish(timeUp) {
+        if (a.__g) a.__g.stop = null;
+        if (timeUp) total = test ? results.length : done;
         var secs = (Date.now() - t0) / 1000;
         clear(area);
         if (test) {
@@ -2239,11 +2244,12 @@
             wrong.map(function (r) { return h('div', { class: 'box bad' }, h('b', null, r.word), h('span', { class: 'small' }, '  (' + r.typed + ')')); })));
         } else {
           record(ctx.en + ' (practice)', ctx.week, total, total, secs, missed);
-          add(area, h('div', { class: 'card center' }, h('h2', null, '🏆 ' + T('allCorrect')), h('p', { class: 'praise' }, praise()),
+          add(area, h('div', { class: 'card center' }, h('h2', null, timeUp ? '⏰ ' + L('Time is up! You spelled ' + done + ' of ' + list.length + ' words right.', '时间到！' + list.length + ' 个词里你拼对了 ' + done + ' 个。') : '🏆 ' + T('allCorrect')), h('p', { class: 'praise' }, praise()),
             missed.length ? h('div', { class: 'box hint' }, h('b', null, T('missedWords') + ': '), missed.join(', ')) : null, canNow(a)));
         }
         add(area, h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: startScreen }, T('again'))));
       }
+      if (a.__g) a.__g.stop = function () { finish(true); };
       next();
     }
     startScreen();
@@ -2254,6 +2260,7 @@
     var st = keep('cards');
     function round(cards) {
       st = keep('cards', function () { return { deck: shuffle(cards.slice()), i: 0, marks: {}, flipped: false }; }, true);
+      if (a.__g) a.__g.stop = function () { st.ended = true; end(); };
       paint();
     }
     function nextOpen() { return nextFree(st.deck.length, st.i, function (k) { return st.marks[k] != null; }); }
@@ -2291,10 +2298,11 @@
     }
     function end() {
       var deck = st.deck, learnList = deck.filter(function (_, k) { return st.marks[k] === false; });
-      var know = deck.length - learnList.length;
+      var know = Object.keys(st.marks).filter(function (k) { return st.marks[k]; }).length;
+      if (a.__g) a.__g.stop = null;
       clear(area);
       add(area, h('div', { class: 'card center' },
-        h('h2', null, learnList.length ? '👍 ' + know + ' / ' + deck.length : '🏆 ' + T('knowAll')),
+        h('h2', null, learnList.length || know < deck.length ? '👍 ' + know + ' / ' + deck.length : '🏆 ' + T('knowAll')),
         h('p', { class: 'praise' }, praise()), canNow(a),
         learnList.length ? h('div', { class: 'box hint' }, h('b', null, T('learning') + ': '), learnList.map(function (c) { return c.front; }).join(', ')) : null,
         h('div', { class: 'row center' },
@@ -2311,7 +2319,8 @@
       var n = Math.min(a.size || 6, a.pairs.length);
       var pairs = shuffle(a.pairs.slice()).slice(0, n).map(function (p, idx) { return { id: idx, a: p.a, b: p.b, bzh: p.bzh }; });
       var left = shuffle(pairs.slice()), right = shuffle(pairs.slice());
-      var sel = null, matched = 0, mistakes = 0, missed = [], t0 = Date.now(), timer;
+      var sel = null, matched = 0, mistakes = 0, missed = [], t0 = Date.now(), timer, over = false;
+      if (a.__g) a.__g.stop = function () { finish(true); };
       clear(area);
       var clock = h('span', null, '0:00');
       var best = lsGet(bestKey, null);
@@ -2333,7 +2342,7 @@
         return t;
       }
       function tap(t) {
-        if (t.done) return;
+        if (t.done || over) return;
         if (!sel) { sel = t; t.el.classList.add('sel'); return; }
         if (sel === t) { t.el.classList.remove('sel'); sel = null; return; }
         if (sel.kind === t.kind) { sel.el.classList.remove('sel'); sel = t; t.el.classList.add('sel'); return; }
@@ -2352,18 +2361,19 @@
           setTimeout(function () { [s, t].forEach(function (x) { x.el.classList.remove('wrong', 'shake'); }); }, 600);
         }
       }
-      function finish() {
-        clearInterval(timer);
+      function finish(timeUp) {
+        clearInterval(timer); over = true;
+        if (a.__g) a.__g.stop = null;
         var secs = (Date.now() - t0) / 1000;
-        var isBest = !best || secs < best;
+        var isBest = !timeUp && (!best || secs < best);
         if (isBest) lsSet(bestKey, Math.round(secs));
-        record(ctx.en, ctx.week, n, n, secs, missed);
+        record(ctx.en, ctx.week, matched, n, secs, missed);
         setTimeout(function () {
           clear(area);
           add(area, h('div', { class: 'card center' },
             h('h2', null, '🎉 ' + praise()),
-            h('div', { class: 'bigscore' }, fmtTime(secs)),
-            h('p', { class: 'praise' }, isBest ? '🏅 ' + T('newBest') : T('best') + ': ' + fmtTime(best)),
+            h('div', { class: 'bigscore' }, timeUp ? matched + ' / ' + n : fmtTime(secs)),
+            h('p', { class: 'praise' }, timeUp ? L('Pairs matched before the time ran out.', '时间到之前连对的组数。') : isBest ? '🏅 ' + T('newBest') : T('best') + ': ' + fmtTime(best)),
             h('p', null, T('mistakes') + ': ' + mistakes), canNow(a),
             h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: game }, T('again')))));
         }, 400);
@@ -2387,6 +2397,7 @@
         var qs = pool.slice(0, Math.min(a.count || pool.length, pool.length));
         return { qs: qs, i: 0, points: 0, streak: 0, correct: 0, ans: {}, gain: {}, order: {}, used: {}, t0: Date.now() };
       }, true);
+      if (a.__g) a.__g.stop = function () { st.qs.forEach(function (q, k) { if (!st.order[k]) st.order[k] = q.options.map(function (_, j) { return j; }); }); end(); };
       ask();
     }
     function go(k) { leave(); st.i = k; ask(); window.scrollTo(0, 0); }
@@ -2448,6 +2459,7 @@
     }
     function end() {
       leave();
+      if (a.__g) a.__g.stop = null;
       var qs = st.qs, missed = [];
       qs.forEach(function (q, k) { if (st.ans[k] !== st.order[k].indexOf(q.answer)) missed.push('Q' + (k + 1) + ' ' + String(q.q).slice(0, 40)); });
       if (!st.ended) {
@@ -3838,6 +3850,7 @@
     var st = keep('fill');
     function start() {
       st = keep('fill', function () { return { items: a.shuffle === false ? a.items.slice() : shuffle(a.items.slice()), i: 0, ans: {}, banks: {}, correct: 0, t0: Date.now() }; }, true);
+      if (a.__g) a.__g.stop = function () { end(); };
       ask();
     }
     function isOk(k) { return String(st.ans[k]).toLowerCase() === String(st.items[k].answer).toLowerCase(); }
@@ -3877,6 +3890,7 @@
       }
     }
     function end() {
+      if (a.__g) a.__g.stop = null;
       var missed = st.items.filter(function (_, k) { return !isOk(k); }).map(function (x) { return x.answer; });
       if (!st.ended) { st.ended = true; record(ctx.en, ctx.week, st.correct, st.items.length, (Date.now() - st.t0) / 1000, missed); }
       clear(area);
@@ -3961,7 +3975,7 @@
   /* Jumbled words: tap the letters in the right order. A wrong word comes back at the end. */
   ACT.jumble = function (a, ctx, area) {
     var queue, first, missed, t0, total;
-    function start() { queue = shuffle(a.words.slice()); first = 0; missed = []; t0 = Date.now(); total = queue.length; ask(); }
+    function start() { queue = shuffle(a.words.slice()); first = 0; missed = []; t0 = Date.now(); total = queue.length; if (a.__g) a.__g.stop = function () { total = Math.max(total - queue.length, 0); end(); }; ask(); }
     function mix(w) { var l = w.split(''), m; for (var k = 0; k < 8; k++) { m = shuffle(l.slice()); if (m.join('') !== w) return m; } return m; }
     function ask() {
       clear(area);
@@ -3993,6 +4007,7 @@
       }
     }
     function end() {
+      if (a.__g) a.__g.stop = null;
       record(ctx.en, ctx.week, first, total, (Date.now() - t0) / 1000, missed);
       a.words.forEach(function (x) { delete x.missed; });
       clear(area);
@@ -4005,9 +4020,88 @@
     add(area, h('div', { class: 'card center' }, h('button', { class: 'btn big', onclick: start }, '▶️ ' + T('start'))));
   };
 
+  /* ---------- Game options (Lawrence, 11 Dec 2026): every game asks first "how many?" and "countdown?" ----------
+     How many questions (or words, cards, pairs) and an optional countdown for the whole game. When the time runs out
+     the game ends and keeps what was done so far. Each game registers its end function in a.__g.stop. */
+  function mmss(sec) { sec = Math.max(0, Math.ceil(sec)); return Math.floor(sec / 60) + ':' + pad(sec % 60); }
+  function optRows(counts, times, sel, onChange, countLabel) {
+    var box = h('div');
+    function paint() {
+      clear(box);
+      add(box, [
+        h('h3', null, countLabel),
+        h('div', { class: 'chips' }, counts.map(function (c) { return h('button', { class: 'chip' + (sel.n === c[0] ? ' on' : ''), onclick: function () { sel.n = c[0]; paint(); onChange && onChange(); } }, c[1]); })),
+        h('h3', null, '⏳ ' + L('Countdown (to challenge yourself)', '倒计时（挑战自己）')),
+        h('div', { class: 'chips' }, times.map(function (t) { return h('button', { class: 'chip' + (sel.secs === t[0] ? ' on' : ''), onclick: function () { sel.secs = t[0]; paint(); onChange && onChange(); } }, t[1]); }))]);
+    }
+    paint();
+    return box;
+  }
+  function timeChoices() { return [[0, L('No timer', '不限时')], [60, '1 ' + L('min', '分钟')], [120, '2 ' + L('min', '分钟')], [180, '3 ' + L('min', '分钟')], [300, '5 ' + L('min', '分钟')]]; }
+  /* a countdown bar; calls onEnd once at zero. Stops by itself when the page is left. */
+  function countdownBar(secs, g, onEnd) {
+    var t0 = Date.now(), txt = h('span', { class: 'cd-txt' }, '⏳ ' + mmss(secs)), bar = h('div', { class: 'progress timerbar' }, h('div', { style: 'width:100%' }));
+    var el = h('div', { class: 'cd-bar' }, h('div', { class: 'cd-row' }, h('b', null, L('Time left', '剩余时间')), txt), bar), iv;
+    el.title = '';
+    iv = setInterval(function () {
+      if (!el.isConnected) return clearInterval(iv);
+      if (!g.begun) { if (!g.stop) return; g.begun = true; t0 = Date.now(); } /* the clock starts when the game really starts */
+      var left = secs - (Date.now() - t0) / 1000;
+      txt.textContent = '⏳ ' + mmss(left); bar.firstChild.style.width = Math.max(0, 100 * left / secs) + '%';
+      if (left < 10) el.classList.add('low');
+      if (!g.stop && g.begun) { clearInterval(iv); el.classList.add('done'); return; }
+      if (left <= 0) { clearInterval(iv); var f = g.stop; if (f) { g.stop = null; el.classList.add('done'); txt.textContent = '⏰ ' + L("Time's up!", '时间到！'); f(); } }
+    }, 250);
+    return el;
+  }
+  function withOptions(type, field, counts) {
+    var orig = ACT[type];
+    ACT[type] = function (a, ctx, area) {
+      var total = (a[field] || []).length, pk = location.hash + '|gopt';
+      var saved = S.relang === location.hash ? S.pos[pk] : null;
+      if (total < 4 || a.noOptions) return orig(a, ctx, area);
+      function play(sel) {
+        S.pos[pk] = sel;
+        var g = { n: sel.n || 0, stop: null, begun: false }, a2 = {};
+        for (var k in a) a2[k] = a[k];
+        a2.__g = g;
+        if (sel.n && sel.n < total) {
+          if (type === 'match') a2.size = sel.n;
+          else if (type === 'quiz') a2.count = sel.n;
+          else if (type === 'spelling') { /* trimmed inside the game, after the group is chosen */ }
+          else a2[field] = (type === 'flashcards' || type === 'fillblank' || type === 'jumble' || type === 'sentences') ? shuffle(a[field].slice()).slice(0, sel.n) : a[field];
+        }
+        var inner = h('div');
+        clear(area);
+        if (sel.secs) {
+          /* the game sets g.stop when it really starts; 'begun' is set the first time we see it */
+          add(area, countdownBar(sel.secs, g));
+        }
+        add(area, inner);
+        orig(a2, ctx, inner);
+      }
+      if (saved) return play(saved);
+      var sel = { n: 0, secs: 0 };
+      var cs = field === 'pairs' ? [4, 6, 8, 10, 12] : [5, 10, 15, 20, 30];
+      var counts = cs.filter(function (c) { return c < total; }).map(function (c) { return [c, String(c)]; });
+      counts.push([0, L('All', '全部') + ' (' + (field === 'pairs' ? Math.min(a.size || 6, total) : total) + ')']);
+      if (field === 'pairs') { counts = counts.filter(function (c) { return c[0] === 0 || c[0] <= total; }); }
+      var what = { spelling: L('How many words?', '多少个单词？'), flashcards: L('How many cards?', '多少张卡片？'), match: L('How many pairs?', '多少组配对？'), quiz: L('How many questions?', '多少道题？'), fillblank: L('How many questions?', '多少道题？'), jumble: L('How many words?', '多少个单词？'), sentences: L('How many sentences?', '多少个句子？') }[type];
+      clear(area);
+      add(area, h('div', { class: 'card gopt' },
+        h('h2', null, '🎛️ ' + L('Set up your game', '设置你的游戏')),
+        optRows(counts, timeChoices(), sel, null, '🔢 ' + what),
+        h('p', { class: 'small muted' }, L('Not sure? Leave it on "All" and "No timer". When the countdown ends, the game stops and keeps your score so far.', '不确定？保持“全部”和“不限时”就好。倒计时结束，游戏会停下来，并保留到目前为止的成绩。')),
+        h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: function () { play(sel); } }, '▶️ ' + T('start')))));
+    };
+  }
+  withOptions('spelling', 'words'); withOptions('flashcards', 'cards'); withOptions('match', 'pairs'); withOptions('quiz', 'questions');
+  withOptions('fillblank', 'items'); withOptions('jumble', 'words'); withOptions('sentences', 'items');
+
   /* ---------- 7. TIMES TABLES SPRINT ---------- */
   function renderTables() {
     var sel = lsGet(key('tables'), [2, 3, 4, 5]);
+    var opt = { n: 20, secs: 0 }, G = { stop: null, begun: false };
     var area = h('div');
     show(backLink(), h('h1', null, '✖️ ' + T('tables')), h('div', { class: 'box teach' }, T('accFirst')), area);
     function setup() {
@@ -4023,10 +4117,15 @@
         })(n);
       }
       paint();
-      var best = lsGet(key('tt_best_' + sel.join('-')), null);
+      var best = lsGet(key('tt_best_' + sel.join('-')), null); /* 60 s record */
+      var speedBtn = h('button', { class: 'btn big ghost', onclick: speed }, '');
+      function speedLabel() { speedBtn.textContent = opt.secs ? '2. ' + L('Speed round (' + mmss(opt.secs) + ')', '速度回合（' + mmss(opt.secs) + '）') : T('speedRound'); }
+      speedLabel();
       add(area, h('div', { class: 'card' }, h('h3', null, T('chooseTables')), chips,
+        optRows([[10, '10'], [20, '20'], [30, '30'], [50, '50']], [[0, L('No timer', '不限时')], [30, '30 ' + L('sec', '秒')], [60, '1 ' + L('min', '分钟')], [120, '2 ' + L('min', '分钟')], [180, '3 ' + L('min', '分钟')]], opt, speedLabel, '🔢 ' + L('How many questions? (accuracy round)', '多少道题？（准确回合）')),
+        h('p', { class: 'small muted' }, L('The countdown is optional. In the speed round it is how long you have (no timer = 60 seconds).', '倒计时可选。速度回合里，它就是你的时间（不限时＝60 秒）。')),
         h('div', { class: 'row' }, h('button', { class: 'btn big', onclick: accuracy }, T('accRound'))),
-        h('div', { class: 'row' }, h('button', { class: 'btn big ghost', onclick: speed }, T('speedRound'))),
+        h('div', { class: 'row' }, speedBtn),
         best ? h('p', { class: 'muted' }, '🏅 ' + T('best') + ': ' + best) : null));
     }
     function makeQ() { var a = pick(sel), b = 1 + Math.floor(Math.random() * 12); return Math.random() < .5 ? { a: a, b: b } : { a: b, b: a }; }
@@ -4034,10 +4133,12 @@
       add(area, h('div', { class: 'card' }, extra, h('div', { class: 'tt-q' }, qEl), input, fb));
     }
     function accuracy() {
-      var N = 20, list = [], seen = {};
+      var N = opt.n || 20, list = [], seen = {};
       while (list.length < N) { var q = makeQ(); var k = q.a + 'x' + q.b; if (!seen[k] || Object.keys(seen).length >= sel.length * 12) { seen[k] = 1; list.push(q); } }
       var queue = list.slice(), firstTry = 0, wrongSet = {}, missed = [], done = 0, cur, t0 = Date.now(), waiting = false;
       clear(area);
+      G = { stop: function () { G.stop = null; end(true); }, begun: false };
+      if (opt.secs) add(area, countdownBar(opt.secs, G));
       var prog = h('div', { class: 'progress' }, h('div'));
       var qEl = h('span');
       var input = h('input', { type: 'text', inputmode: 'numeric', pattern: '[0-9]*', class: 'spell-input', autocomplete: 'off', 'aria-label': 'answer' });
@@ -4062,18 +4163,19 @@
           add(fb, h('div', { class: 'box bad shake center' }, k + ' = ' + (cur.a * cur.b)));
         }
       }
-      function end() {
-        var secs = (Date.now() - t0) / 1000;
-        record('Times tables accuracy (' + sel.join(',') + ')', 'anytime', firstTry, N, secs, missed);
+      function end(timeUp) {
+        G.stop = null;
+        var secs = (Date.now() - t0) / 1000, tot = timeUp ? Math.max(done, firstTry) : N;
+        record('Times tables accuracy (' + sel.join(',') + ')', 'anytime', firstTry, tot, secs, missed);
         clear(area);
-        add(area, h('div', { class: 'card center' }, h('h2', null, '🎯 ' + praise()), h('div', { class: 'bigscore' }, firstTry + ' / ' + N),
-          h('p', null, T('firstTry')), missed.length ? h('div', { class: 'box hint' }, missed.join(', ')) : null,
+        add(area, h('div', { class: 'card center' }, h('h2', null, '🎯 ' + praise()), h('div', { class: 'bigscore' }, firstTry + ' / ' + tot),
+          timeUp ? h('p', { class: 'praise' }, '⏰ ' + L('Time is up! You answered ' + done + ' of ' + N + '.', '时间到！' + N + ' 题里你答了 ' + done + ' 题。')) : null, h('p', null, T('firstTry')), missed.length ? h('div', { class: 'box hint' }, missed.join(', ')) : null,
           h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: speed }, T('speedRound')), h('button', { class: 'btn ghost', onclick: setup }, T('back')))));
       }
       next();
     }
     function speed() {
-      var SECS = 60, right = 0, wrong = 0, missed = [], cur, t0 = Date.now(), timer;
+      var SECS = opt.secs || 60, right = 0, wrong = 0, missed = [], cur, t0 = Date.now(), timer;
       clear(area);
       var bar = h('div', { class: 'progress timerbar' }, h('div', { style: 'width:100%' }));
       var stat = h('div', { class: 'stats' });
@@ -4099,12 +4201,12 @@
       }, 200);
       S.cleanup = function () { clearInterval(timer); };
       function end() {
-        var bk = key('tt_best_' + sel.join('-')), best = lsGet(bk, 0), isBest = right > best;
+        var bk = key('tt_best_' + sel.join('-') + (SECS === 60 ? '' : '_' + SECS)), best = lsGet(bk, 0), isBest = right > best;
         if (isBest) lsSet(bk, right);
         record('Times tables speed (' + sel.join(',') + ')', 'anytime', right, right + wrong, SECS, missed);
         clear(area);
         add(area, h('div', { class: 'card center' }, h('h2', null, '⚡ ' + praise()), h('div', { class: 'bigscore' }, right),
-          h('p', null, bi({ en: 'correct answers in 60 seconds', zh: '60 秒内答对的题数' })),
+          h('p', null, bi({ en: 'correct answers in ' + (SECS >= 60 && SECS % 60 === 0 ? SECS / 60 + (SECS === 60 ? ' minute' : ' minutes') : SECS + ' seconds'), zh: (SECS >= 60 && SECS % 60 === 0 ? SECS / 60 + ' 分钟' : SECS + ' 秒') + '内答对的题数' })),
           h('p', { class: 'praise' }, isBest ? '🏅 ' + T('newBest') : T('best') + ': ' + best),
           missed.length ? h('div', { class: 'box hint' }, missed.join(', ')) : null,
           h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: speed }, T('again')), h('button', { class: 'btn ghost', onclick: setup }, T('back')))));

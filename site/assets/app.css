@@ -944,3 +944,13 @@ button.res-line{cursor:pointer}
 .jb-tile { font-size: 1.25em; min-width: 44px; font-weight: 700; }
 .mw-card { display: flex; gap: 12px; align-items: flex-start; text-align: left; }
 .mw-clock { font-weight: 700; color: var(--title); }
+
+/* Game options and countdown (11 Dec 2026) */
+.gopt h3 { margin: 16px 0 8px; font-size: 1em; }
+.gopt .chips { gap: 8px; }
+.gopt .chip { min-width: 52px; }
+.cd-bar { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px 2px; margin-bottom: 12px; }
+.cd-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.cd-txt { font-weight: 800; font-variant-numeric: tabular-nums; font-size: 1.15em; }
+.cd-bar.low .cd-txt { color: #c62828; }
+.cd-bar.done { opacity: .75; }
