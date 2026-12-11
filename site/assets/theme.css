@@ -1,0 +1,172 @@
+/* ============ Themes (11 Dec 2026): one look per girl, built from what she loves ============
+   Daisy: cats, bubble tea, K-pop, stationery (cute, pastel lavender and pink).
+   Issie: singing and the sea (fresh aqua, whale, music notes).
+   Lyra: drawing, sketchbook (grown-up: warm paper, ink, rose, serif titles).
+   Seasons: html.season-xmas (December) and html.season-ny (New Year) add garland, snow or confetti.
+   Only looks change here. The colour meanings (orange question, yellow hint, green answer,
+   blue teaching, red wrong) are NOT touched. */
+
+html.t-daisy {
+  --accent: #7b3fe4; --accent-2: #ff7fb3; --accent-soft: #f3ecff;
+  --title: #2e2357; --text: #2a2440; --muted: #6d6789; --line: #ebe4fb;
+  --glow: rgba(123, 63, 228, .16);
+  --head-font: "Fredoka", "Plus Jakarta Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --page-bg: linear-gradient(160deg, #f6f0ff 0%, #fff3f9 55%, #f1f6ff 100%);
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='%237b3fe4' opacity='.07'%3E%3Cellipse cx='30' cy='36' rx='7' ry='6'/%3E%3Ccircle cx='20' cy='24' r='3'/%3E%3Ccircle cx='28' cy='19' r='3'/%3E%3Ccircle cx='37' cy='20' r='3'/%3E%3Ccircle cx='43' cy='27' r='3'/%3E%3Cpath d='M118 104c-5-5-12 1-5 7l5 4 5-4c7-6 0-12-5-7z'/%3E%3Cpath d='M112 30l3 7 7 3-7 3-3 7-3-7-7-3 7-3z'/%3E%3Ccircle cx='60' cy='120' r='4'/%3E%3Ccircle cx='70' cy='126' r='4'/%3E%3Ccircle cx='64' cy='134' r='4'/%3E%3C/g%3E%3C/svg%3E");
+  --side-bg: rgba(255, 255, 255, .82);
+  --hero-bg: linear-gradient(120deg, #ffffff 0%, #f7f0ff 45%, #ffe9f4 100%);
+  --hero: url("img/theme/daisy-hero.svg");
+  --mark: url("img/theme/daisy-mark.svg");
+}
+html.t-issie {
+  --accent: #0b7a75; --accent-2: #2bb3c0; --accent-soft: #e2f6f3;
+  --title: #12384a; --text: #1d3340; --muted: #5d7380; --line: #d9eeee;
+  --glow: rgba(11, 122, 117, .16);
+  --head-font: "Nunito", "Plus Jakarta Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --page-bg: linear-gradient(170deg, #eafaf8 0%, #f3fbff 60%, #fff8ef 100%);
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='140' viewBox='0 0 180 140'%3E%3Cg fill='none' stroke='%230b7a75' stroke-width='2' stroke-linecap='round' opacity='.08'%3E%3Cpath d='M10 40q10-8 20 0t20 0 20 0'/%3E%3Cpath d='M100 110q10-8 20 0t20 0 20 0'/%3E%3Ccircle cx='150' cy='30' r='5'/%3E%3Ccircle cx='160' cy='16' r='3'/%3E%3Ccircle cx='40' cy='110' r='4'/%3E%3C/g%3E%3Cg fill='%230b7a75' opacity='.08'%3E%3Cpath d='M96 50V30l14-4v20' fill='none' stroke='%230b7a75' stroke-width='2.5'/%3E%3Cellipse cx='92' cy='51' rx='5' ry='4'/%3E%3Cellipse cx='106' cy='47' rx='5' ry='4'/%3E%3C/g%3E%3C/svg%3E");
+  --side-bg: rgba(255, 255, 255, .8);
+  --hero-bg: linear-gradient(120deg, #ffffff 0%, #ecfbf8 50%, #e3f4ff 100%);
+  --hero: url("img/theme/issie-hero.svg");
+  --mark: url("img/theme/issie-mark.svg");
+}
+html.t-lyra {
+  --accent: #c2255c; --accent-2: #e8735f; --accent-soft: #fbecef;
+  --title: #2f2430; --text: #2f2a30; --muted: #6e6468; --line: #ece4dc;
+  --glow: rgba(110, 60, 50, .14);
+  --head-font: "Fraunces", Georgia, "Songti SC", "PingFang SC", serif;
+  --page-bg: linear-gradient(180deg, #fbf8f3 0%, #f8f2ec 100%);
+  --pattern: radial-gradient(circle at 1px 1px, rgba(120, 95, 80, .16) 1px, transparent 1.4px) 0 0 / 22px 22px;
+  --side-bg: rgba(255, 253, 249, .9);
+  --hero-bg: linear-gradient(120deg, #fffdf9 0%, #fbf1ea 55%, #f8e4e2 100%);
+  --hero: url("img/theme/lyra-hero.svg");
+  --mark: url("img/theme/lyra-mark.svg");
+}
+html.season-xmas.t-daisy { --hero: url("img/theme/daisy-hero-xmas.svg"); }
+html.season-xmas.t-issie { --hero: url("img/theme/issie-hero-xmas.svg"); }
+html.season-xmas.t-lyra  { --hero: url("img/theme/lyra-hero-xmas.svg"); }
+
+/* ---- Page background ---- */
+html[class*="t-"] body {
+  background: var(--pattern), var(--page-bg);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+html.t-daisy body, html.t-issie body { background-size: auto, cover; }
+
+/* ---- Side menu ---- */
+html[class*="t-"] .side {
+  background: var(--side-bg);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-color: var(--line);
+}
+html[class*="t-"] .brand b { font-family: var(--head-font); font-size: 1.2em; color: var(--title); }
+html[class*="t-"] .brand-dot, html[class*="t-"] .who-logo {
+  background: var(--mark) center / cover no-repeat; color: transparent; font-size: 0;
+  box-shadow: 0 4px 12px var(--glow);
+}
+html[class*="t-"] .nav a:hover, html[class*="t-"] .who-chip:hover { background: var(--accent-soft); }
+html[class*="t-"] .nav a.on {
+  background: linear-gradient(120deg, var(--accent), var(--accent-2)); color: #fff;
+  box-shadow: 0 6px 16px -6px var(--accent);
+}
+html[class*="t-"] .nav a.on .ez small { color: #fff; opacity: .9; }
+html[class*="t-"] .nav-group { color: var(--accent); opacity: .75; }
+
+/* ---- Page header banner with her picture ---- */
+html[class*="t-"] .page-head {
+  position: relative; overflow: hidden;
+  background: var(--hero-bg);
+  border: 1px solid rgba(255, 255, 255, .9);
+  border-radius: 26px;
+  padding: 26px 240px 24px 30px;
+  min-height: 170px;
+  margin-bottom: 20px;
+  box-shadow: 0 14px 34px -18px var(--glow), 0 1px 2px rgba(0, 0, 0, .03);
+}
+html[class*="t-"] .page-head::after {
+  content: ""; position: absolute; right: 14px; bottom: 4px; width: 220px; height: 170px;
+  background: var(--hero) right bottom / contain no-repeat; pointer-events: none;
+}
+html[class*="t-"] .page-head h1 {
+  font-family: var(--head-font); font-size: 2.1em; margin-top: .1em;
+  color: var(--title);
+}
+html[class*="t-"] .page-head .btn.ghost { background: rgba(255, 255, 255, .85); }
+@media (max-width: 640px) {
+  html[class*="t-"] .page-head { padding: 18px 118px 18px 18px; min-height: 128px; border-radius: 22px; }
+  html[class*="t-"] .page-head::after { width: 112px; height: 92px; right: 6px; bottom: 6px; }
+  html[class*="t-"] .page-head h1 { font-size: 1.6em; }
+}
+
+/* ---- Section titles ---- */
+html[class*="t-"] h2, html[class*="t-"] h3 { font-family: var(--head-font); }
+html[class*="t-"] .sec { display: flex; align-items: baseline; gap: 10px; font-size: 1.15em; }
+html[class*="t-"] .sec::before {
+  content: ""; flex-shrink: 0; width: 10px; height: 10px; border-radius: 3px; transform: rotate(45deg) translateY(-1px);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+}
+
+/* ---- Cards ---- */
+html[class*="t-"] .card, html[class*="t-"] .list-link, html[class*="t-"] .tile {
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, .9);
+  box-shadow: 0 10px 30px -18px var(--glow), 0 1px 3px rgba(0, 0, 0, .04);
+}
+html[class*="t-"] .tile { border: 2px solid transparent; }
+html[class*="t-"] .tile:hover, html[class*="t-"] .tile:focus { border-color: var(--accent); transform: translateY(-2px); }
+html[class*="t-"] .tile, html[class*="t-"] .list-link { transition: transform .15s, border-color .15s; }
+
+/* ---- Main buttons (only the plain accent ones; coloured meaning buttons stay as they are) ---- */
+html[class*="t-"] .btn:not(.ghost):not(.green):not(.yellow):not(.blue):not(.red),
+html[class*="t-"] .step-link.go {
+  background: linear-gradient(120deg, var(--accent), var(--accent-2));
+  border-color: transparent;
+  box-shadow: 0 8px 18px -10px var(--accent);
+}
+html[class*="t-"] .btn:not(:disabled):active, html[class*="t-"] .step-link.go:active { transform: translateY(1px); }
+html[class*="t-"] .progress > div { background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+
+/* ---- Who is working? screen ---- */
+html[class*="t-"] .who-btn { border-radius: 20px; border-color: var(--line); box-shadow: 0 10px 26px -18px var(--glow); }
+
+/* ---- Lyra: calmer, grown-up details ---- */
+html.t-lyra .page-head h1 { font-weight: 600; letter-spacing: -.01em; }
+html.t-lyra h2, html.t-lyra h3 { font-weight: 600; }
+html.t-lyra .sec::before { width: 22px; height: 2px; border-radius: 2px; transform: translateY(-5px); }
+html.t-lyra .card, html.t-lyra .list-link, html.t-lyra .tile { border-radius: 16px; border-color: #efe6dc; }
+html.t-lyra .nav a.on { background: #2f2430; box-shadow: none; }
+html.t-lyra .btn:not(.ghost):not(.green):not(.yellow):not(.blue):not(.red),
+html.t-lyra .step-link.go { background: linear-gradient(120deg, #b31f53, #d4485a); }
+
+/* ---- Daisy and Issie: rounder, playful details ---- */
+html.t-daisy .page-head h1, html.t-issie .page-head h1 { font-weight: 700; }
+html.t-issie h2, html.t-issie h3 { font-weight: 800; }
+
+/* ---- Seasons ---- */
+html.season-xmas[class*="t-"] .page-head { padding-top: 44px; }
+html.season-xmas[class*="t-"] .page-head::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 40px; pointer-events: none;
+  background: url("img/theme/xmas-garland.svg") 0 0 / 160px 44px repeat-x;
+}
+html.season-xmas.t-daisy body, html.season-xmas.t-issie body {
+  background: url("img/theme/snow.svg") 0 0 / 180px 140px, var(--pattern), var(--page-bg);
+  background-attachment: fixed;
+}
+html.season-xmas.t-daisy { --page-bg: linear-gradient(160deg, #efe6ff 0%, #ffeef6 55%, #eaf1ff 100%); }
+html.season-xmas.t-issie { --page-bg: linear-gradient(170deg, #def5f2 0%, #eaf6ff 60%, #fff6ea 100%); }
+html.season-ny[class*="t-"] .page-head { background: url("img/theme/confetti.svg") 0 0 / 160px 120px, var(--hero-bg); }
+@media (max-width: 640px) {
+  html.season-xmas[class*="t-"] .page-head { padding-top: 40px; }
+}
+@media print {
+  html[class*="t-"] body { background: #fff; }
+  html[class*="t-"] .page-head { background: none; box-shadow: none; padding: 0; min-height: 0; }
+  html[class*="t-"] .page-head::before, html[class*="t-"] .page-head::after { display: none; }
+}
+
+/* Log in screen: her picture says hello */
+html[class*="t-"] .who-logo {
+  width: 190px; height: 146px; border-radius: 0; box-shadow: none;
+  background: var(--hero) center / contain no-repeat;
+}
