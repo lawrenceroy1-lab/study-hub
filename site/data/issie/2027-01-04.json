@@ -5,8 +5,8 @@
   "zh": "复习与练习"
  },
  "message": {
-  "en": "Class days: look back at homework, learn the Main Book pages on your own, then the class quiz. Homework days: read the pages, then the homework quiz.",
-  "zh": "上课日：回顾作业，自己学习主课本页面，然后做课堂小测。作业日：先读页面，再做作业小测。"
+  "en": "Every day: one science, one maths and one social studies module, 10 minutes each. After each module, play its word games.",
+  "zh": "每天：一个科学、一个数学、一个社会单元，每个 10 分钟。每个单元后面玩它的单词游戏。"
  },
  "days": [
   {
@@ -18,24 +18,18 @@
    },
    "book": [
     "S7",
-    "S8",
-    "S9",
     "M10",
-    "M11",
     "SS7"
    ],
    "activities": [
-    "mod-20270104-1",
-    "mod-20270104-2",
-    "mod-20270104-3",
-    "mod-20270104-4",
-    "mod-20270104-5",
-    "mod-20270104-6",
-    "class-20270104m"
+    "i11-20270104-1",
+    "i11-20270104-2",
+    "i11-20270104-3",
+    "i11-20270104-class"
    ],
    "message": {
-    "en": "⏱ About 75 minutes. 6 modules, about 10 minutes each (read the pages, then a 5-question quiz). Then the big class quiz, 30 questions: about 15 min.",
-    "zh": "⏱ 大约 75 分钟。6 个单元，每个大约 10 分钟（读页面，再做 5 道题的小测）。最后是课堂大测，30 道题：大约 15 分钟。"
+    "en": "⏱ About 30 minutes of learning: 3 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module. Then the class quiz: 15 questions.",
+    "zh": "⏱ 学习大约 30 分钟：3 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。然后是课堂小测：15 道题。"
    },
    "modules": [
     {
@@ -47,32 +41,9 @@
      "book": [
       "S7"
      ],
-     "quiz": "mod-20270104-1",
-     "min": 10
-    },
-    {
-     "subject": {
-      "en": "Science: The Moon and Its Phases",
-      "zh": "科学：月球和月相"
-     },
-     "icon": "🌍",
-     "book": [
-      "S8"
-     ],
-     "quiz": "mod-20270104-2",
-     "min": 10
-    },
-    {
-     "subject": {
-      "en": "Science: Tides",
-      "zh": "科学：潮汐"
-     },
-     "icon": "🌍",
-     "book": [
-      "S9"
-     ],
-     "quiz": "mod-20270104-3",
-     "min": 10
+     "quiz": "i11-20270104-1",
+     "min": 10,
+     "words": true
     },
     {
      "subject": {
@@ -83,20 +54,9 @@
      "book": [
       "M10"
      ],
-     "quiz": "mod-20270104-4",
-     "min": 10
-    },
-    {
-     "subject": {
-      "en": "Maths: Volume of Rectangular Prisms",
-      "zh": "数学：长方体的体积"
-     },
-     "icon": "🧮",
-     "book": [
-      "M11"
-     ],
-     "quiz": "mod-20270104-5",
-     "min": 10
+     "quiz": "i11-20270104-2",
+     "min": 10,
+     "words": true
     },
     {
      "subject": {
@@ -107,8 +67,9 @@
      "book": [
       "SS7"
      ],
-     "quiz": "mod-20270104-6",
-     "min": 10
+     "quiz": "i11-20270104-3",
+     "min": 10,
+     "words": true
     }
    ]
   },
@@ -116,31 +77,62 @@
    "date": "2027-01-05",
    "kind": "homework",
    "title": {
-    "en": "English: Prepositions: Place and Time",
-    "zh": "英语：介词：地点和时间"
+    "en": "Science · Maths · Social Studies",
+    "zh": "科学·数学·社会"
    },
    "book": [
-    "E8"
+    "S8",
+    "M11",
+    "SS8"
    ],
    "activities": [
-    "mod-20270105-1"
+    "i11-20270105-1",
+    "i11-20270105-2",
+    "i11-20270105-3"
    ],
    "message": {
-    "en": "⏱ About 10 minutes. 1) Read the module pages: about 5 min. 2) Tap \"Are you ready for the quiz?\": 5 questions, about 5 min.",
-    "zh": "⏱ 大约 10 分钟。1）读这个单元的页面：大约 5 分钟。2）点“准备好做小测了吗？”：5 道题，大约 5 分钟。"
+    "en": "⏱ About 30 minutes of learning: 3 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module.",
+    "zh": "⏱ 学习大约 30 分钟：3 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。"
    },
    "modules": [
     {
      "subject": {
-      "en": "English: Prepositions: Place and Time",
-      "zh": "英语：介词：地点和时间"
+      "en": "Science: The Moon and Its Phases",
+      "zh": "科学：月球和月相"
      },
-     "icon": "✍️",
+     "icon": "🌍",
      "book": [
-      "E8"
+      "S8"
      ],
-     "quiz": "mod-20270105-1",
-     "min": 10
+     "quiz": "i11-20270105-1",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Maths: Volume of Rectangular Prisms",
+      "zh": "数学：长方体的体积"
+     },
+     "icon": "🧮",
+     "book": [
+      "M11"
+     ],
+     "quiz": "i11-20270105-2",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Social Studies: ASEAN Festivals and Food",
+      "zh": "社会：东盟的节日和食物"
+     },
+     "icon": "🌏",
+     "book": [
+      "SS8"
+     ],
+     "quiz": "i11-20270105-3",
+     "min": 10,
+     "words": true
     }
    ]
   },
@@ -148,18 +140,85 @@
    "date": "2027-01-06",
    "kind": "homework",
    "title": {
-    "en": "Science: The Solar System",
-    "zh": "科学：太阳系"
+    "en": "Science · Maths · Social Studies",
+    "zh": "科学·数学·社会"
    },
    "book": [
-    "S10"
+    "S9",
+    "M12",
+    "SS14"
    ],
    "activities": [
-    "mod-20270106-1"
+    "i11-20270106-1",
+    "i11-20270106-2",
+    "i11-20270106-3"
    ],
    "message": {
-    "en": "⏱ About 10 minutes. 1) Read the module pages: about 5 min. 2) Tap \"Are you ready for the quiz?\": 5 questions, about 5 min.",
-    "zh": "⏱ 大约 10 分钟。1）读这个单元的页面：大约 5 分钟。2）点“准备好做小测了吗？”：5 道题，大约 5 分钟。"
+    "en": "⏱ About 30 minutes of learning: 3 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module.",
+    "zh": "⏱ 学习大约 30 分钟：3 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Science: Tides",
+      "zh": "科学：潮汐"
+     },
+     "icon": "🌍",
+     "book": [
+      "S9"
+     ],
+     "quiz": "i11-20270106-1",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Maths: Mean, Median and Mode",
+      "zh": "数学：平均数、中位数和众数"
+     },
+     "icon": "🧮",
+     "book": [
+      "M12"
+     ],
+     "quiz": "i11-20270106-2",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Social Studies: Old Kingdoms of Southeast Asia",
+      "zh": "社会：东南亚的古代王国"
+     },
+     "icon": "🌏",
+     "book": [
+      "SS14"
+     ],
+     "quiz": "i11-20270106-3",
+     "min": 10,
+     "words": true
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "kind": "homework",
+   "title": {
+    "en": "Science · Maths · Social Studies",
+    "zh": "科学·数学·社会"
+   },
+   "book": [
+    "S10",
+    "M13",
+    "SS15"
+   ],
+   "activities": [
+    "i11-20270107-1",
+    "i11-20270107-2",
+    "i11-20270107-3"
+   ],
+   "message": {
+    "en": "⏱ About 30 minutes of learning: 3 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module.",
+    "zh": "⏱ 学习大约 30 分钟：3 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。"
    },
    "modules": [
     {
@@ -171,40 +230,35 @@
      "book": [
       "S10"
      ],
-     "quiz": "mod-20270106-1",
-     "min": 10
-    }
-   ]
-  },
-  {
-   "date": "2027-01-07",
-   "kind": "homework",
-   "title": {
-    "en": "Maths: Mean, Median and Mode",
-    "zh": "数学：平均数、中位数和众数"
-   },
-   "book": [
-    "M12"
-   ],
-   "activities": [
-    "mod-20270107-1"
-   ],
-   "message": {
-    "en": "⏱ About 10 minutes. 1) Read the module pages: about 5 min. 2) Tap \"Are you ready for the quiz?\": 5 questions, about 5 min.",
-    "zh": "⏱ 大约 10 分钟。1）读这个单元的页面：大约 5 分钟。2）点“准备好做小测了吗？”：5 道题，大约 5 分钟。"
-   },
-   "modules": [
+     "quiz": "i11-20270107-1",
+     "min": 10,
+     "words": true
+    },
     {
      "subject": {
-      "en": "Maths: Mean, Median and Mode",
-      "zh": "数学：平均数、中位数和众数"
+      "en": "Maths: Dot Plots and Frequency Tables",
+      "zh": "数学：点图和频数表"
      },
      "icon": "🧮",
      "book": [
-      "M12"
+      "M13"
      ],
-     "quiz": "mod-20270107-1",
-     "min": 10
+     "quiz": "i11-20270107-2",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Social Studies: Climate Change and Southeast Asia",
+      "zh": "社会：气候变化和东南亚"
+     },
+     "icon": "🌏",
+     "book": [
+      "SS15"
+     ],
+     "quiz": "i11-20270107-3",
+     "min": 10,
+     "words": true
     }
    ]
   },
@@ -217,24 +271,18 @@
    },
    "book": [
     "S11",
-    "S12",
-    "S13",
-    "M13",
     "M14",
-    "SS8"
+    "SS16"
    ],
    "activities": [
-    "mod-20270108-1",
-    "mod-20270108-2",
-    "mod-20270108-3",
-    "mod-20270108-4",
-    "mod-20270108-5",
-    "mod-20270108-6",
-    "class-20270108m"
+    "i11-20270108-1",
+    "i11-20270108-2",
+    "i11-20270108-3",
+    "i11-20270108-class"
    ],
    "message": {
-    "en": "⏱ About 75 minutes. 6 modules, about 10 minutes each (read the pages, then a 5-question quiz). Then the big class quiz, 30 questions: about 15 min.",
-    "zh": "⏱ 大约 75 分钟。6 个单元，每个大约 10 分钟（读页面，再做 5 道题的小测）。最后是课堂大测，30 道题：大约 15 分钟。"
+    "en": "⏱ About 30 minutes of learning: 3 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module. Then the class quiz: 15 questions.",
+    "zh": "⏱ 学习大约 30 分钟：3 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。然后是课堂小测：15 道题。"
    },
    "modules": [
     {
@@ -246,44 +294,9 @@
      "book": [
       "S11"
      ],
-     "quiz": "mod-20270108-1",
-     "min": 10
-    },
-    {
-     "subject": {
-      "en": "Science: Volcanoes",
-      "zh": "科学：火山"
-     },
-     "icon": "🌍",
-     "book": [
-      "S12"
-     ],
-     "quiz": "mod-20270108-2",
-     "min": 10
-    },
-    {
-     "subject": {
-      "en": "Science: Earthquakes",
-      "zh": "科学：地震"
-     },
-     "icon": "🌍",
-     "book": [
-      "S13"
-     ],
-     "quiz": "mod-20270108-3",
-     "min": 10
-    },
-    {
-     "subject": {
-      "en": "Maths: Dot Plots and Frequency Tables",
-      "zh": "数学：点图和频数表"
-     },
-     "icon": "🧮",
-     "book": [
-      "M13"
-     ],
-     "quiz": "mod-20270108-4",
-     "min": 10
+     "quiz": "i11-20270108-1",
+     "min": 10,
+     "words": true
     },
     {
      "subject": {
@@ -294,20 +307,22 @@
      "book": [
       "M14"
      ],
-     "quiz": "mod-20270108-5",
-     "min": 10
+     "quiz": "i11-20270108-2",
+     "min": 10,
+     "words": true
     },
     {
      "subject": {
-      "en": "Social Studies: ASEAN Festivals and Food",
-      "zh": "社会：东盟的节日和食物"
+      "en": "Social Studies: Cities and Countryside",
+      "zh": "社会：城市和乡村"
      },
      "icon": "🌏",
      "book": [
-      "SS8"
+      "SS16"
      ],
-     "quiz": "mod-20270108-6",
-     "min": 10
+     "quiz": "i11-20270108-3",
+     "min": 10,
+     "words": true
     }
    ]
   },
@@ -315,31 +330,62 @@
    "date": "2027-01-09",
    "kind": "homework",
    "title": {
-    "en": "English: Writing a Paragraph",
-    "zh": "英语：写一个段落"
+    "en": "Science · Maths · Social Studies",
+    "zh": "科学·数学·社会"
    },
    "book": [
-    "E9"
+    "S12",
+    "M17",
+    "SS17"
    ],
    "activities": [
-    "mod-20270109-1"
+    "i11-20270109-1",
+    "i11-20270109-2",
+    "i11-20270109-3"
    ],
    "message": {
-    "en": "⏱ About 10 minutes. 1) Read the module pages: about 5 min. 2) Tap \"Are you ready for the quiz?\": 5 questions, about 5 min.",
-    "zh": "⏱ 大约 10 分钟。1）读这个单元的页面：大约 5 分钟。2）点“准备好做小测了吗？”：5 道题，大约 5 分钟。"
+    "en": "⏱ About 30 minutes of learning: 3 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module.",
+    "zh": "⏱ 学习大约 30 分钟：3 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。"
    },
    "modules": [
     {
      "subject": {
-      "en": "English: Writing a Paragraph",
-      "zh": "英语：写一个段落"
+      "en": "Science: Volcanoes",
+      "zh": "科学：火山"
      },
-     "icon": "✍️",
+     "icon": "🌍",
      "book": [
-      "E9"
+      "S12"
      ],
-     "quiz": "mod-20270109-1",
-     "min": 10
+     "quiz": "i11-20270109-1",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Maths: Statistical Questions and Outliers",
+      "zh": "数学：统计问题和异常值"
+     },
+     "icon": "🧮",
+     "book": [
+      "M17"
+     ],
+     "quiz": "i11-20270109-2",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Social Studies: Transport and Communication in ASEAN",
+      "zh": "社会：东盟的交通和通讯"
+     },
+     "icon": "🌏",
+     "book": [
+      "SS17"
+     ],
+     "quiz": "i11-20270109-3",
+     "min": 10,
+     "words": true
     }
    ]
   },
@@ -347,31 +393,62 @@
    "date": "2027-01-10",
    "kind": "homework",
    "title": {
-    "en": "Health: Healthy Eating",
-    "zh": "健康：健康饮食"
+    "en": "Science · Maths · Social Studies",
+    "zh": "科学·数学·社会"
    },
    "book": [
-    "H4"
+    "S13",
+    "M18",
+    "SS18"
    ],
    "activities": [
-    "mod-20270110-1"
+    "i11-20270110-1",
+    "i11-20270110-2",
+    "i11-20270110-3"
    ],
    "message": {
-    "en": "⏱ About 10 minutes. 1) Read the module pages: about 5 min. 2) Tap \"Are you ready for the quiz?\": 5 questions, about 5 min.",
-    "zh": "⏱ 大约 10 分钟。1）读这个单元的页面：大约 5 分钟。2）点“准备好做小测了吗？”：5 道题，大约 5 分钟。"
+    "en": "⏱ About 30 minutes of learning: 3 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module.",
+    "zh": "⏱ 学习大约 30 分钟：3 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。"
    },
    "modules": [
     {
      "subject": {
-      "en": "Health: Healthy Eating",
-      "zh": "健康：健康饮食"
+      "en": "Science: Earthquakes",
+      "zh": "科学：地震"
      },
-     "icon": "🍎",
+     "icon": "🌍",
      "book": [
-      "H4"
+      "S13"
      ],
-     "quiz": "mod-20270110-1",
-     "min": 10
+     "quiz": "i11-20270110-1",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Maths: Box Plots",
+      "zh": "数学：箱线图"
+     },
+     "icon": "🧮",
+     "book": [
+      "M18"
+     ],
+     "quiz": "i11-20270110-2",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Social Studies: Tourism in Southeast Asia",
+      "zh": "社会：东南亚的旅游业"
+     },
+     "icon": "🌏",
+     "book": [
+      "SS18"
+     ],
+     "quiz": "i11-20270110-3",
+     "min": 10,
+     "words": true
     }
    ]
   }
@@ -6116,12 +6193,12 @@
    ]
   },
   {
-   "id": "mod-20270104-1",
+   "id": "i11-20270104-1",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Science: Seasons and Earth's Tilt",
-    "zh": "小测：科学：季节和地轴倾斜"
+    "en": "Quiz: Seasons and Earth's Tilt",
+    "zh": "小测：季节和地轴倾斜"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -6132,8 +6209,8 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: Seasons and Earth's Tilt.",
-    "zh": "我现在能回答关于科学：季节和地轴倾斜的问题。"
+    "en": "I can now answer questions on Seasons and Earth's Tilt.",
+    "zh": "我现在能回答关于季节和地轴倾斜的问题。"
    },
    "questions": [
     {
@@ -6141,8 +6218,8 @@
      "qzh": "地球自转一圈要多久？",
      "options": [
       "24 hours",
-      "365 days",
-      "1 month"
+      "1 month",
+      "365 days"
      ],
      "answer": 0,
      "ozh": {
@@ -6170,8 +6247,8 @@
      "qzh": "什么造成季节？",
      "options": [
       "the tilt of Earth's axis",
-      "the distance from the Sun",
-      "the Moon"
+      "the Moon",
+      "the distance from the Sun"
      ],
      "answer": 0,
      "ozh": {
@@ -6198,11 +6275,11 @@
      "q": "In June the Northern Hemisphere tilts toward the Sun. What season is it in Australia?",
      "qzh": "六月北半球倾向太阳。澳大利亚是什么季节？",
      "options": [
-      "winter",
       "summer",
+      "winter",
       "spring"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "winter": "冬天",
       "summer": "夏天",
@@ -6256,11 +6333,11 @@
      "q": "Why does Thailand have wet and dry seasons instead of a cold winter?",
      "qzh": "为什么泰国有雨季和旱季，而没有寒冷的冬天？",
      "options": [
-      "It is near the equator",
+      "It has no sunlight",
       "It is near the North Pole",
-      "It has no sunlight"
+      "It is near the equator"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "It is near the equator": "它靠近赤道",
       "It is near the North Pole": "它靠近北极",
@@ -6284,12 +6361,12 @@
    ]
   },
   {
-   "id": "mod-20270104-2",
+   "id": "i11-20270104-2",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Science: The Moon and Its Phases",
-    "zh": "小测：科学：月球和月相"
+    "en": "Quiz: Nets and Surface Area",
+    "zh": "小测：展开图和表面积"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -6300,344 +6377,8 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: The Moon and Its Phases.",
-    "zh": "我现在能回答关于科学：月球和月相的问题。"
-   },
-   "questions": [
-    {
-     "q": "How long does the Moon take to go through all its phases?",
-     "qzh": "月球经历所有月相要多久？",
-     "options": [
-      "about 29.5 days",
-      "24 hours",
-      "365 days"
-     ],
-     "answer": 0,
-     "ozh": {
-      "about 29.5 days": "大约 29.5 天",
-      "24 hours": "24 小时",
-      "365 days": "365 天"
-     },
-     "why": {
-      "en": "One cycle of phases takes about 29.5 days.",
-      "zh": "一个月相周期大约 29.5 天。"
-     },
-     "wrong": {
-      "24 hours": {
-       "en": "24 hours is one Earth spin.",
-       "zh": "24 小时是地球自转一圈。"
-      },
-      "365 days": {
-       "en": "365 days is Earth around the Sun.",
-       "zh": "365 天是地球绕太阳一圈。"
-      }
-     }
-    },
-    {
-     "q": "The Moon shines because it...",
-     "qzh": "月球发光是因为它……",
-     "options": [
-      "reflects sunlight",
-      "is on fire",
-      "makes electricity"
-     ],
-     "answer": 0,
-     "ozh": {
-      "reflects sunlight": "反射太阳光",
-      "is on fire": "在燃烧",
-      "makes electricity": "会发电"
-     },
-     "why": {
-      "en": "Moonlight is sunlight bouncing off the Moon.",
-      "zh": "月光是从月球反射过来的太阳光。"
-     },
-     "wrong": {
-      "is on fire": {
-       "en": "The Moon is cold rock, not burning.",
-       "zh": "月球是冰冷的岩石，没有燃烧。"
-      },
-      "makes electricity": {
-       "en": "The Moon has no power of its own.",
-       "zh": "月球自己没有能量。"
-      }
-     }
-    },
-    {
-     "q": "\"Waxing\" means the lit part we see is...",
-     "qzh": "\"waxing\" 表示我们看到的亮面……",
-     "options": [
-      "growing",
-      "shrinking",
-      "staying the same"
-     ],
-     "answer": 0,
-     "ozh": {
-      "growing": "在变大",
-      "shrinking": "在变小",
-      "staying the same": "保持不变"
-     },
-     "why": {
-      "en": "Waxing = growing toward full moon.",
-      "zh": "waxing = 变大，走向满月。"
-     },
-     "wrong": {
-      "shrinking": {
-       "en": "Shrinking is waning.",
-       "zh": "变小是 waning。"
-      },
-      "staying the same": {
-       "en": "Phases change every night.",
-       "zh": "月相每晚都在变。"
-      }
-     }
-    },
-    {
-     "q": "At new moon we see...",
-     "qzh": "新月时我们看到……",
-     "options": [
-      "almost nothing",
-      "a full circle",
-      "a half circle"
-     ],
-     "answer": 0,
-     "ozh": {
-      "almost nothing": "几乎什么都看不到",
-      "a full circle": "一个整圆",
-      "a half circle": "半个圆"
-     },
-     "why": {
-      "en": "The lit side faces away from Earth.",
-      "zh": "亮的一面背向地球。"
-     },
-     "wrong": {
-      "a full circle": {
-       "en": "That is full moon.",
-       "zh": "那是满月。"
-      },
-      "a half circle": {
-       "en": "That is a quarter moon.",
-       "zh": "那是上弦或下弦月。"
-      }
-     }
-    },
-    {
-     "q": "Earth's shadow falling on the Moon is...",
-     "qzh": "地球的影子落在月球上是……",
-     "options": [
-      "a lunar eclipse",
-      "a new moon",
-      "a crescent"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a lunar eclipse": "月食",
-      "a new moon": "新月",
-      "a crescent": "月牙"
-     },
-     "why": {
-      "en": "That is a lunar eclipse, and it does not happen every month.",
-      "zh": "那是月食，不是每个月都有。"
-     },
-     "wrong": {
-      "a new moon": {
-       "en": "New moon is the lit side facing away, not a shadow.",
-       "zh": "新月是亮面背向我们，不是影子。"
-      },
-      "a crescent": {
-       "en": "A crescent is a phase, caused by angle.",
-       "zh": "月牙是月相，由角度造成。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20270104-3",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Quiz: Science: Tides",
-    "zh": "小测：科学：潮汐"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Tides.",
-    "zh": "我现在能回答关于科学：潮汐的问题。"
-   },
-   "questions": [
-    {
-     "q": "How many high tides do most coasts have in about a day?",
-     "qzh": "大多数海岸大约一天有几次涨潮？",
-     "options": [
-      "2",
-      "1",
-      "4"
-     ],
-     "answer": 0,
-     "ozh": {
-      "2": "2",
-      "1": "1",
-      "4": "4"
-     },
-     "why": {
-      "en": "Two bulges, so two high tides.",
-      "zh": "两个隆起，所以两次涨潮。"
-     },
-     "wrong": {
-      "1": {
-       "en": "Earth passes through 2 bulges, not 1.",
-       "zh": "地球经过 2 个隆起，不是 1 个。"
-      },
-      "4": {
-       "en": "4 is highs and lows together (2 + 2).",
-       "zh": "4 是涨潮和退潮加起来（2 + 2）。"
-      }
-     }
-    },
-    {
-     "q": "Tides are mainly caused by...",
-     "qzh": "潮汐主要由……造成",
-     "options": [
-      "the Moon's gravity",
-      "wind",
-      "rain"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the Moon's gravity": "月球的引力",
-      "wind": "风",
-      "rain": "雨"
-     },
-     "why": {
-      "en": "The Moon pulls the oceans into bulges.",
-      "zh": "月球把海洋拉成隆起。"
-     },
-     "wrong": {
-      "wind": {
-       "en": "Wind makes waves.",
-       "zh": "风造成波浪。"
-      },
-      "rain": {
-       "en": "Rain does not cause tides.",
-       "zh": "雨不会造成潮汐。"
-      }
-     }
-    },
-    {
-     "q": "Spring tides happen when the Sun, Moon and Earth are...",
-     "qzh": "大潮发生在太阳、月球和地球……时",
-     "options": [
-      "in a line",
-      "at a right angle",
-      "far apart in random places"
-     ],
-     "answer": 0,
-     "ozh": {
-      "in a line": "成一条线",
-      "at a right angle": "成直角",
-      "far apart in random places": "随意分散"
-     },
-     "why": {
-      "en": "Both pulls add together in a line.",
-      "zh": "两种拉力在一条线上叠加。"
-     },
-     "wrong": {
-      "at a right angle": {
-       "en": "Right angle = neap tides.",
-       "zh": "直角 = 小潮。"
-      },
-      "far apart in random places": {
-       "en": "Spring tides need a straight line.",
-       "zh": "大潮需要成一条直线。"
-      }
-     }
-    },
-    {
-     "q": "Why does the Moon affect tides more than the Sun?",
-     "qzh": "为什么月球对潮汐的影响比太阳大？",
-     "options": [
-      "It is much closer to Earth",
-      "It is bigger than the Sun",
-      "It is hotter"
-     ],
-     "answer": 0,
-     "ozh": {
-      "It is much closer to Earth": "它离地球近得多",
-      "It is bigger than the Sun": "它比太阳大",
-      "It is hotter": "它更热"
-     },
-     "why": {
-      "en": "Distance matters a lot for tides, and the Moon is very close.",
-      "zh": "距离对潮汐影响很大，月球离得很近。"
-     },
-     "wrong": {
-      "It is bigger than the Sun": {
-       "en": "The Moon is much smaller than the Sun.",
-       "zh": "月球比太阳小得多。"
-      },
-      "It is hotter": {
-       "en": "Heat does not cause tides.",
-       "zh": "热不会造成潮汐。"
-      }
-     }
-    },
-    {
-     "q": "Neap tides have...",
-     "qzh": "小潮……",
-     "options": [
-      "the smallest difference between high and low",
-      "the highest high tides",
-      "no tides at all"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the smallest difference between high and low": "涨落差最小",
-      "the highest high tides": "涨得最高",
-      "no tides at all": "完全没有潮汐"
-     },
-     "why": {
-      "en": "Sun and Moon pull at right angles and partly cancel.",
-      "zh": "太阳和月球成直角拉，部分抵消。"
-     },
-     "wrong": {
-      "the highest high tides": {
-       "en": "That is spring tides.",
-       "zh": "那是大潮。"
-      },
-      "no tides at all": {
-       "en": "There are still tides, just smaller.",
-       "zh": "仍然有潮汐，只是更小。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20270104-4",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Quiz: Maths: Nets and Surface Area",
-    "zh": "小测：数学：展开图和表面积"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Maths: Nets and Surface Area.",
-    "zh": "我现在能回答关于数学：展开图和表面积的问题。"
+    "en": "I can now answer questions on Nets and Surface Area.",
+    "zh": "我现在能回答关于展开图和表面积的问题。"
    },
    "questions": [
     {
@@ -6674,8 +6415,8 @@
      "qzh": "一个正方体棱长 4 cm。表面积是多少？",
      "options": [
       "96 cm²",
-      "64 cm²",
-      "16 cm²"
+      "16 cm²",
+      "64 cm²"
      ],
      "answer": 0,
      "ozh": {
@@ -6732,8 +6473,8 @@
      "qzh": "表面积用哪个单位？",
      "options": [
       "cm²",
-      "cm³",
-      "cm"
+      "cm",
+      "cm³"
      ],
      "answer": 0,
      "ozh": {
@@ -6760,11 +6501,11 @@
      "q": "How many faces does a rectangular prism have?",
      "qzh": "长方体有几个面？",
      "options": [
-      "6",
       "5",
-      "8"
+      "8",
+      "6"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "6": "6",
       "5": "5",
@@ -6788,12 +6529,12 @@
    ]
   },
   {
-   "id": "mod-20270104-5",
+   "id": "i11-20270104-3",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Maths: Volume of Rectangular Prisms",
-    "zh": "小测：数学：长方体的体积"
+    "en": "Quiz: Thailand's Four Regions",
+    "zh": "小测：泰国的四个地区"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -6804,187 +6545,19 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Maths: Volume of Rectangular Prisms.",
-    "zh": "我现在能回答关于数学：长方体的体积的问题。"
-   },
-   "questions": [
-    {
-     "q": "A box is 5 cm × 4 cm × 3 cm. What is its volume?",
-     "qzh": "一个盒子 5 cm × 4 cm × 3 cm。体积是多少？",
-     "options": [
-      "60 cm³",
-      "12 cm³",
-      "94 cm³"
-     ],
-     "answer": 0,
-     "ozh": {
-      "60 cm³": "60 cm³",
-      "12 cm³": "12 cm³",
-      "94 cm³": "94 cm³"
-     },
-     "why": {
-      "en": "5 × 4 = 20, 20 × 3 = 60 cm³.",
-      "zh": "5 × 4 = 20，20 × 3 = 60 cm³。"
-     },
-     "wrong": {
-      "12 cm³": {
-       "en": "12 is 5 + 4 + 3. Multiply.",
-       "zh": "12 是 5 + 4 + 3。要相乘。"
-      },
-      "94 cm³": {
-       "en": "94 is the surface area (94 cm²), not the volume.",
-       "zh": "94 是表面积（94 cm²），不是体积。"
-      }
-     }
-    },
-    {
-     "q": "A box is 6 ft × 2 ft × 1/2 ft. What is its volume?",
-     "qzh": "一个盒子 6 ft × 2 ft × 1/2 ft。体积是多少？",
-     "options": [
-      "6 ft³",
-      "24 ft³",
-      "12 ft³"
-     ],
-     "answer": 0,
-     "ozh": {
-      "6 ft³": "6 ft³",
-      "24 ft³": "24 ft³",
-      "12 ft³": "12 ft³"
-     },
-     "why": {
-      "en": "6 × 2 = 12, 12 × 1/2 = 6 ft³.",
-      "zh": "6 × 2 = 12，12 × 1/2 = 6 ft³。"
-     },
-     "wrong": {
-      "24 ft³": {
-       "en": "× 1/2 halves, it does not double.",
-       "zh": "× 1/2 是减半，不是加倍。"
-      },
-      "12 ft³": {
-       "en": "12 forgets the height. 12 × 1/2 = 6.",
-       "zh": "12 忘了乘高。12 × 1/2 = 6。"
-      }
-     }
-    },
-    {
-     "q": "V = 48 cm³, l = 4 cm, w = 3 cm. What is the height?",
-     "qzh": "体积 = 48 cm³，长 = 4 cm，宽 = 3 cm。高是多少？",
-     "options": [
-      "4 cm",
-      "12 cm",
-      "16 cm"
-     ],
-     "answer": 0,
-     "ozh": {
-      "4 cm": "4 cm",
-      "12 cm": "12 cm",
-      "16 cm": "16 cm"
-     },
-     "why": {
-      "en": "4 × 3 = 12, 48 ÷ 12 = 4 cm.",
-      "zh": "4 × 3 = 12，48 ÷ 12 = 4 cm。"
-     },
-     "wrong": {
-      "12 cm": {
-       "en": "12 cm² is the base area. Divide: 48 ÷ 12 = 4.",
-       "zh": "12 cm² 是底面积。要除：48 ÷ 12 = 4。"
-      },
-      "16 cm": {
-       "en": "16 is 48 ÷ 3. Divide by 4 × 3 = 12.",
-       "zh": "16 是 48 ÷ 3。要除以 4 × 3 = 12。"
-      }
-     }
-    },
-    {
-     "q": "A cube has 3 cm edges. What is its volume?",
-     "qzh": "一个正方体棱长 3 cm。体积是多少？",
-     "options": [
-      "27 cm³",
-      "9 cm³",
-      "54 cm³"
-     ],
-     "answer": 0,
-     "ozh": {
-      "27 cm³": "27 cm³",
-      "9 cm³": "9 cm³",
-      "54 cm³": "54 cm³"
-     },
-     "why": {
-      "en": "3 × 3 × 3 = 27 cm³ (that is 3³).",
-      "zh": "3 × 3 × 3 = 27 cm³（就是 3³）。"
-     },
-     "wrong": {
-      "9 cm³": {
-       "en": "9 is one face (3 × 3). Multiply by 3 again.",
-       "zh": "9 是一个面（3 × 3）。还要再乘 3。"
-      },
-      "54 cm³": {
-       "en": "54 is the surface area (54 cm²).",
-       "zh": "54 是表面积（54 cm²）。"
-      }
-     }
-    },
-    {
-     "q": "A box has base area 20 cm² and height 7 cm. What is its volume?",
-     "qzh": "一个盒子底面积 20 cm²，高 7 cm。体积是多少？",
-     "options": [
-      "140 cm³",
-      "27 cm³",
-      "280 cm³"
-     ],
-     "answer": 0,
-     "ozh": {
-      "140 cm³": "140 cm³",
-      "27 cm³": "27 cm³",
-      "280 cm³": "280 cm³"
-     },
-     "why": {
-      "en": "V = base area × height = 20 × 7 = 140 cm³.",
-      "zh": "体积 = 底面积 × 高 = 20 × 7 = 140 cm³。"
-     },
-     "wrong": {
-      "27 cm³": {
-       "en": "27 is 20 + 7. Multiply.",
-       "zh": "27 是 20 + 7。要相乘。"
-      },
-      "280 cm³": {
-       "en": "280 is 20 × 14. Height is 7: 20 × 7 = 140.",
-       "zh": "280 是 20 × 14。高是 7：20 × 7 = 140。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20270104-6",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Quiz: Social Studies: Thailand's Four Regions",
-    "zh": "小测：社会：泰国的四个地区"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Social Studies: Thailand's Four Regions.",
-    "zh": "我现在能回答关于社会：泰国的四个地区的问题。"
+    "en": "I can now answer questions on Thailand's Four Regions.",
+    "zh": "我现在能回答关于泰国的四个地区的问题。"
    },
    "questions": [
     {
      "q": "Thailand's highest mountain, Doi Inthanon, is in the...",
      "qzh": "泰国最高的山因他暖山在……",
      "options": [
-      "North",
+      "Central region",
       "South",
-      "Central region"
+      "North"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "North": "北部",
       "South": "南部",
@@ -7038,11 +6611,11 @@
      "q": "Isan is another name for the...",
      "qzh": "Isan 是哪个地区的另一个名字？",
      "options": [
-      "Northeast",
       "South",
+      "Northeast",
       "Central region"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "Northeast": "东北部",
       "South": "南部",
@@ -7067,11 +6640,11 @@
      "q": "A peninsula is...",
      "qzh": "半岛是……",
      "options": [
-      "land with sea on most sides",
       "a very high mountain",
-      "a big flat plateau"
+      "a big flat plateau",
+      "land with sea on most sides"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "land with sea on most sides": "大部分被海包围的陆地",
       "a very high mountain": "很高的山",
@@ -7097,8 +6670,8 @@
      "qzh": "泰国有多少个府？",
      "options": [
       "77",
-      "10",
-      "50"
+      "50",
+      "10"
      ],
      "answer": 0,
      "ozh": {
@@ -7124,22 +6697,22 @@
    ]
   },
   {
-   "id": "class-20270104m",
+   "id": "i11-20270104-class",
    "type": "hwquiz",
    "icon": "🏆",
    "classQuiz": true,
    "timed": false,
    "title": {
-    "en": "Big class quiz: all the modules",
-    "zh": "课堂大测：所有单元"
+    "en": "Class quiz: all of today's modules",
+    "zh": "课堂小测：今天所有单元"
    },
    "subtitle": {
-    "en": "30 questions from today's modules",
-    "zh": "30 道题，来自今天的单元"
+    "en": "15 questions from today's modules",
+    "zh": "15 道题，来自今天的单元"
    },
    "intro": {
-    "en": "All the questions from today's 6 modules. The ones you get wrong come back at the end.",
-    "zh": "今天 6 个单元的所有题目。做错的题最后会再出现。"
+    "en": "All the questions from today's modules. The ones you get wrong come back at the end.",
+    "zh": "今天所有单元的题目。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions from all of today's modules.",
@@ -7151,8 +6724,8 @@
      "qzh": "地球自转一圈要多久？",
      "options": [
       "24 hours",
-      "365 days",
-      "1 month"
+      "1 month",
+      "365 days"
      ],
      "answer": 0,
      "ozh": {
@@ -7180,8 +6753,8 @@
      "qzh": "什么造成季节？",
      "options": [
       "the tilt of Earth's axis",
-      "the distance from the Sun",
-      "the Moon"
+      "the Moon",
+      "the distance from the Sun"
      ],
      "answer": 0,
      "ozh": {
@@ -7208,11 +6781,11 @@
      "q": "In June the Northern Hemisphere tilts toward the Sun. What season is it in Australia?",
      "qzh": "六月北半球倾向太阳。澳大利亚是什么季节？",
      "options": [
-      "winter",
       "summer",
+      "winter",
       "spring"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "winter": "冬天",
       "summer": "夏天",
@@ -7266,11 +6839,11 @@
      "q": "Why does Thailand have wet and dry seasons instead of a cold winter?",
      "qzh": "为什么泰国有雨季和旱季，而没有寒冷的冬天？",
      "options": [
-      "It is near the equator",
+      "It has no sunlight",
       "It is near the North Pole",
-      "It has no sunlight"
+      "It is near the equator"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "It is near the equator": "它靠近赤道",
       "It is near the North Pole": "它靠近北极",
@@ -7288,296 +6861,6 @@
       "It has no sunlight": {
        "en": "Thailand has lots of sunlight.",
        "zh": "泰国阳光很多。"
-      }
-     }
-    },
-    {
-     "q": "How long does the Moon take to go through all its phases?",
-     "qzh": "月球经历所有月相要多久？",
-     "options": [
-      "about 29.5 days",
-      "24 hours",
-      "365 days"
-     ],
-     "answer": 0,
-     "ozh": {
-      "about 29.5 days": "大约 29.5 天",
-      "24 hours": "24 小时",
-      "365 days": "365 天"
-     },
-     "why": {
-      "en": "One cycle of phases takes about 29.5 days.",
-      "zh": "一个月相周期大约 29.5 天。"
-     },
-     "wrong": {
-      "24 hours": {
-       "en": "24 hours is one Earth spin.",
-       "zh": "24 小时是地球自转一圈。"
-      },
-      "365 days": {
-       "en": "365 days is Earth around the Sun.",
-       "zh": "365 天是地球绕太阳一圈。"
-      }
-     }
-    },
-    {
-     "q": "The Moon shines because it...",
-     "qzh": "月球发光是因为它……",
-     "options": [
-      "reflects sunlight",
-      "is on fire",
-      "makes electricity"
-     ],
-     "answer": 0,
-     "ozh": {
-      "reflects sunlight": "反射太阳光",
-      "is on fire": "在燃烧",
-      "makes electricity": "会发电"
-     },
-     "why": {
-      "en": "Moonlight is sunlight bouncing off the Moon.",
-      "zh": "月光是从月球反射过来的太阳光。"
-     },
-     "wrong": {
-      "is on fire": {
-       "en": "The Moon is cold rock, not burning.",
-       "zh": "月球是冰冷的岩石，没有燃烧。"
-      },
-      "makes electricity": {
-       "en": "The Moon has no power of its own.",
-       "zh": "月球自己没有能量。"
-      }
-     }
-    },
-    {
-     "q": "\"Waxing\" means the lit part we see is...",
-     "qzh": "\"waxing\" 表示我们看到的亮面……",
-     "options": [
-      "growing",
-      "shrinking",
-      "staying the same"
-     ],
-     "answer": 0,
-     "ozh": {
-      "growing": "在变大",
-      "shrinking": "在变小",
-      "staying the same": "保持不变"
-     },
-     "why": {
-      "en": "Waxing = growing toward full moon.",
-      "zh": "waxing = 变大，走向满月。"
-     },
-     "wrong": {
-      "shrinking": {
-       "en": "Shrinking is waning.",
-       "zh": "变小是 waning。"
-      },
-      "staying the same": {
-       "en": "Phases change every night.",
-       "zh": "月相每晚都在变。"
-      }
-     }
-    },
-    {
-     "q": "At new moon we see...",
-     "qzh": "新月时我们看到……",
-     "options": [
-      "almost nothing",
-      "a full circle",
-      "a half circle"
-     ],
-     "answer": 0,
-     "ozh": {
-      "almost nothing": "几乎什么都看不到",
-      "a full circle": "一个整圆",
-      "a half circle": "半个圆"
-     },
-     "why": {
-      "en": "The lit side faces away from Earth.",
-      "zh": "亮的一面背向地球。"
-     },
-     "wrong": {
-      "a full circle": {
-       "en": "That is full moon.",
-       "zh": "那是满月。"
-      },
-      "a half circle": {
-       "en": "That is a quarter moon.",
-       "zh": "那是上弦或下弦月。"
-      }
-     }
-    },
-    {
-     "q": "Earth's shadow falling on the Moon is...",
-     "qzh": "地球的影子落在月球上是……",
-     "options": [
-      "a lunar eclipse",
-      "a new moon",
-      "a crescent"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a lunar eclipse": "月食",
-      "a new moon": "新月",
-      "a crescent": "月牙"
-     },
-     "why": {
-      "en": "That is a lunar eclipse, and it does not happen every month.",
-      "zh": "那是月食，不是每个月都有。"
-     },
-     "wrong": {
-      "a new moon": {
-       "en": "New moon is the lit side facing away, not a shadow.",
-       "zh": "新月是亮面背向我们，不是影子。"
-      },
-      "a crescent": {
-       "en": "A crescent is a phase, caused by angle.",
-       "zh": "月牙是月相，由角度造成。"
-      }
-     }
-    },
-    {
-     "q": "How many high tides do most coasts have in about a day?",
-     "qzh": "大多数海岸大约一天有几次涨潮？",
-     "options": [
-      "2",
-      "1",
-      "4"
-     ],
-     "answer": 0,
-     "ozh": {
-      "2": "2",
-      "1": "1",
-      "4": "4"
-     },
-     "why": {
-      "en": "Two bulges, so two high tides.",
-      "zh": "两个隆起，所以两次涨潮。"
-     },
-     "wrong": {
-      "1": {
-       "en": "Earth passes through 2 bulges, not 1.",
-       "zh": "地球经过 2 个隆起，不是 1 个。"
-      },
-      "4": {
-       "en": "4 is highs and lows together (2 + 2).",
-       "zh": "4 是涨潮和退潮加起来（2 + 2）。"
-      }
-     }
-    },
-    {
-     "q": "Tides are mainly caused by...",
-     "qzh": "潮汐主要由……造成",
-     "options": [
-      "the Moon's gravity",
-      "wind",
-      "rain"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the Moon's gravity": "月球的引力",
-      "wind": "风",
-      "rain": "雨"
-     },
-     "why": {
-      "en": "The Moon pulls the oceans into bulges.",
-      "zh": "月球把海洋拉成隆起。"
-     },
-     "wrong": {
-      "wind": {
-       "en": "Wind makes waves.",
-       "zh": "风造成波浪。"
-      },
-      "rain": {
-       "en": "Rain does not cause tides.",
-       "zh": "雨不会造成潮汐。"
-      }
-     }
-    },
-    {
-     "q": "Spring tides happen when the Sun, Moon and Earth are...",
-     "qzh": "大潮发生在太阳、月球和地球……时",
-     "options": [
-      "in a line",
-      "at a right angle",
-      "far apart in random places"
-     ],
-     "answer": 0,
-     "ozh": {
-      "in a line": "成一条线",
-      "at a right angle": "成直角",
-      "far apart in random places": "随意分散"
-     },
-     "why": {
-      "en": "Both pulls add together in a line.",
-      "zh": "两种拉力在一条线上叠加。"
-     },
-     "wrong": {
-      "at a right angle": {
-       "en": "Right angle = neap tides.",
-       "zh": "直角 = 小潮。"
-      },
-      "far apart in random places": {
-       "en": "Spring tides need a straight line.",
-       "zh": "大潮需要成一条直线。"
-      }
-     }
-    },
-    {
-     "q": "Why does the Moon affect tides more than the Sun?",
-     "qzh": "为什么月球对潮汐的影响比太阳大？",
-     "options": [
-      "It is much closer to Earth",
-      "It is bigger than the Sun",
-      "It is hotter"
-     ],
-     "answer": 0,
-     "ozh": {
-      "It is much closer to Earth": "它离地球近得多",
-      "It is bigger than the Sun": "它比太阳大",
-      "It is hotter": "它更热"
-     },
-     "why": {
-      "en": "Distance matters a lot for tides, and the Moon is very close.",
-      "zh": "距离对潮汐影响很大，月球离得很近。"
-     },
-     "wrong": {
-      "It is bigger than the Sun": {
-       "en": "The Moon is much smaller than the Sun.",
-       "zh": "月球比太阳小得多。"
-      },
-      "It is hotter": {
-       "en": "Heat does not cause tides.",
-       "zh": "热不会造成潮汐。"
-      }
-     }
-    },
-    {
-     "q": "Neap tides have...",
-     "qzh": "小潮……",
-     "options": [
-      "the smallest difference between high and low",
-      "the highest high tides",
-      "no tides at all"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the smallest difference between high and low": "涨落差最小",
-      "the highest high tides": "涨得最高",
-      "no tides at all": "完全没有潮汐"
-     },
-     "why": {
-      "en": "Sun and Moon pull at right angles and partly cancel.",
-      "zh": "太阳和月球成直角拉，部分抵消。"
-     },
-     "wrong": {
-      "the highest high tides": {
-       "en": "That is spring tides.",
-       "zh": "那是大潮。"
-      },
-      "no tides at all": {
-       "en": "There are still tides, just smaller.",
-       "zh": "仍然有潮汐，只是更小。"
       }
      }
     },
@@ -7615,8 +6898,8 @@
      "qzh": "一个正方体棱长 4 cm。表面积是多少？",
      "options": [
       "96 cm²",
-      "64 cm²",
-      "16 cm²"
+      "16 cm²",
+      "64 cm²"
      ],
      "answer": 0,
      "ozh": {
@@ -7673,8 +6956,8 @@
      "qzh": "表面积用哪个单位？",
      "options": [
       "cm²",
-      "cm³",
-      "cm"
+      "cm",
+      "cm³"
      ],
      "answer": 0,
      "ozh": {
@@ -7701,11 +6984,11 @@
      "q": "How many faces does a rectangular prism have?",
      "qzh": "长方体有几个面？",
      "options": [
-      "6",
       "5",
-      "8"
+      "8",
+      "6"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "6": "6",
       "5": "5",
@@ -7727,159 +7010,14 @@
      }
     },
     {
-     "q": "A box is 5 cm × 4 cm × 3 cm. What is its volume?",
-     "qzh": "一个盒子 5 cm × 4 cm × 3 cm。体积是多少？",
-     "options": [
-      "60 cm³",
-      "12 cm³",
-      "94 cm³"
-     ],
-     "answer": 0,
-     "ozh": {
-      "60 cm³": "60 cm³",
-      "12 cm³": "12 cm³",
-      "94 cm³": "94 cm³"
-     },
-     "why": {
-      "en": "5 × 4 = 20, 20 × 3 = 60 cm³.",
-      "zh": "5 × 4 = 20，20 × 3 = 60 cm³。"
-     },
-     "wrong": {
-      "12 cm³": {
-       "en": "12 is 5 + 4 + 3. Multiply.",
-       "zh": "12 是 5 + 4 + 3。要相乘。"
-      },
-      "94 cm³": {
-       "en": "94 is the surface area (94 cm²), not the volume.",
-       "zh": "94 是表面积（94 cm²），不是体积。"
-      }
-     }
-    },
-    {
-     "q": "A box is 6 ft × 2 ft × 1/2 ft. What is its volume?",
-     "qzh": "一个盒子 6 ft × 2 ft × 1/2 ft。体积是多少？",
-     "options": [
-      "6 ft³",
-      "24 ft³",
-      "12 ft³"
-     ],
-     "answer": 0,
-     "ozh": {
-      "6 ft³": "6 ft³",
-      "24 ft³": "24 ft³",
-      "12 ft³": "12 ft³"
-     },
-     "why": {
-      "en": "6 × 2 = 12, 12 × 1/2 = 6 ft³.",
-      "zh": "6 × 2 = 12，12 × 1/2 = 6 ft³。"
-     },
-     "wrong": {
-      "24 ft³": {
-       "en": "× 1/2 halves, it does not double.",
-       "zh": "× 1/2 是减半，不是加倍。"
-      },
-      "12 ft³": {
-       "en": "12 forgets the height. 12 × 1/2 = 6.",
-       "zh": "12 忘了乘高。12 × 1/2 = 6。"
-      }
-     }
-    },
-    {
-     "q": "V = 48 cm³, l = 4 cm, w = 3 cm. What is the height?",
-     "qzh": "体积 = 48 cm³，长 = 4 cm，宽 = 3 cm。高是多少？",
-     "options": [
-      "4 cm",
-      "12 cm",
-      "16 cm"
-     ],
-     "answer": 0,
-     "ozh": {
-      "4 cm": "4 cm",
-      "12 cm": "12 cm",
-      "16 cm": "16 cm"
-     },
-     "why": {
-      "en": "4 × 3 = 12, 48 ÷ 12 = 4 cm.",
-      "zh": "4 × 3 = 12，48 ÷ 12 = 4 cm。"
-     },
-     "wrong": {
-      "12 cm": {
-       "en": "12 cm² is the base area. Divide: 48 ÷ 12 = 4.",
-       "zh": "12 cm² 是底面积。要除：48 ÷ 12 = 4。"
-      },
-      "16 cm": {
-       "en": "16 is 48 ÷ 3. Divide by 4 × 3 = 12.",
-       "zh": "16 是 48 ÷ 3。要除以 4 × 3 = 12。"
-      }
-     }
-    },
-    {
-     "q": "A cube has 3 cm edges. What is its volume?",
-     "qzh": "一个正方体棱长 3 cm。体积是多少？",
-     "options": [
-      "27 cm³",
-      "9 cm³",
-      "54 cm³"
-     ],
-     "answer": 0,
-     "ozh": {
-      "27 cm³": "27 cm³",
-      "9 cm³": "9 cm³",
-      "54 cm³": "54 cm³"
-     },
-     "why": {
-      "en": "3 × 3 × 3 = 27 cm³ (that is 3³).",
-      "zh": "3 × 3 × 3 = 27 cm³（就是 3³）。"
-     },
-     "wrong": {
-      "9 cm³": {
-       "en": "9 is one face (3 × 3). Multiply by 3 again.",
-       "zh": "9 是一个面（3 × 3）。还要再乘 3。"
-      },
-      "54 cm³": {
-       "en": "54 is the surface area (54 cm²).",
-       "zh": "54 是表面积（54 cm²）。"
-      }
-     }
-    },
-    {
-     "q": "A box has base area 20 cm² and height 7 cm. What is its volume?",
-     "qzh": "一个盒子底面积 20 cm²，高 7 cm。体积是多少？",
-     "options": [
-      "140 cm³",
-      "27 cm³",
-      "280 cm³"
-     ],
-     "answer": 0,
-     "ozh": {
-      "140 cm³": "140 cm³",
-      "27 cm³": "27 cm³",
-      "280 cm³": "280 cm³"
-     },
-     "why": {
-      "en": "V = base area × height = 20 × 7 = 140 cm³.",
-      "zh": "体积 = 底面积 × 高 = 20 × 7 = 140 cm³。"
-     },
-     "wrong": {
-      "27 cm³": {
-       "en": "27 is 20 + 7. Multiply.",
-       "zh": "27 是 20 + 7。要相乘。"
-      },
-      "280 cm³": {
-       "en": "280 is 20 × 14. Height is 7: 20 × 7 = 140.",
-       "zh": "280 是 20 × 14。高是 7：20 × 7 = 140。"
-      }
-     }
-    },
-    {
      "q": "Thailand's highest mountain, Doi Inthanon, is in the...",
      "qzh": "泰国最高的山因他暖山在……",
      "options": [
-      "North",
+      "Central region",
       "South",
-      "Central region"
+      "North"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "North": "北部",
       "South": "南部",
@@ -7933,11 +7071,11 @@
      "q": "Isan is another name for the...",
      "qzh": "Isan 是哪个地区的另一个名字？",
      "options": [
-      "Northeast",
       "South",
+      "Northeast",
       "Central region"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "Northeast": "东北部",
       "South": "南部",
@@ -7962,11 +7100,11 @@
      "q": "A peninsula is...",
      "qzh": "半岛是……",
      "options": [
-      "land with sea on most sides",
       "a very high mountain",
-      "a big flat plateau"
+      "a big flat plateau",
+      "land with sea on most sides"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "land with sea on most sides": "大部分被海包围的陆地",
       "a very high mountain": "很高的山",
@@ -7992,8 +7130,8 @@
      "qzh": "泰国有多少个府？",
      "options": [
       "77",
-      "10",
-      "50"
+      "50",
+      "10"
      ],
      "answer": 0,
      "ozh": {
@@ -8019,12 +7157,12 @@
    ]
   },
   {
-   "id": "mod-20270105-1",
+   "id": "i11-20270105-1",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: English: Prepositions: Place and Time",
-    "zh": "小测：英语：介词：地点和时间"
+    "en": "Quiz: The Moon and Its Phases",
+    "zh": "小测：月球和月相"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -8035,164 +7173,164 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on English: Prepositions: Place and Time.",
-    "zh": "我现在能回答关于英语：介词：地点和时间的问题。"
+    "en": "I can now answer questions on The Moon and Its Phases.",
+    "zh": "我现在能回答关于月球和月相的问题。"
    },
    "questions": [
     {
-     "q": "The ball rolled ___ the sofa, so we could not see it.",
-     "qzh": "球滚到沙发___，我们看不见了。",
+     "q": "How long does the Moon take to go through all its phases?",
+     "qzh": "月球经历所有月相要多久？",
      "options": [
-      "under",
-      "on",
-      "at"
+      "24 hours",
+      "365 days",
+      "about 29.5 days"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
-      "under": "under",
-      "on": "on",
-      "at": "at"
+      "about 29.5 days": "大约 29.5 天",
+      "24 hours": "24 小时",
+      "365 days": "365 天"
      },
      "why": {
-      "en": "We could not see it, so it was hidden under the sofa.",
-      "zh": "看不见，所以它藏在沙发下面。"
+      "en": "One cycle of phases takes about 29.5 days.",
+      "zh": "一个月相周期大约 29.5 天。"
      },
      "wrong": {
-      "on": {
-       "en": "If it were on the sofa, we could see it.",
-       "zh": "如果在沙发上，我们就能看见。"
+      "24 hours": {
+       "en": "24 hours is one Earth spin.",
+       "zh": "24 小时是地球自转一圈。"
       },
-      "at": {
-       "en": "\"At\" is not used for this hidden position.",
-       "zh": "这种被挡住的位置不用 \"at\"。"
+      "365 days": {
+       "en": "365 days is Earth around the Sun.",
+       "zh": "365 天是地球绕太阳一圈。"
       }
      }
     },
     {
-     "q": "We go back to school ___ 4 January.",
-     "qzh": "我们 ___ 1 月 4 日回学校。",
+     "q": "The Moon shines because it...",
+     "qzh": "月球发光是因为它……",
      "options": [
-      "on",
-      "in",
-      "at"
+      "makes electricity",
+      "reflects sunlight",
+      "is on fire"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "on": "on",
-      "in": "in",
-      "at": "at"
+      "reflects sunlight": "反射太阳光",
+      "is on fire": "在燃烧",
+      "makes electricity": "会发电"
      },
      "why": {
-      "en": "A date uses \"on\".",
-      "zh": "日期用 \"on\"。"
+      "en": "Moonlight is sunlight bouncing off the Moon.",
+      "zh": "月光是从月球反射过来的太阳光。"
      },
      "wrong": {
-      "in": {
-       "en": "\"In\" is for months and years, like \"in January\".",
-       "zh": "\"in\" 用于月份和年份，比如 \"in January\"。"
+      "is on fire": {
+       "en": "The Moon is cold rock, not burning.",
+       "zh": "月球是冰冷的岩石，没有燃烧。"
       },
-      "at": {
-       "en": "\"At\" is for clock times.",
-       "zh": "\"at\" 用于时刻。"
+      "makes electricity": {
+       "en": "The Moon has no power of its own.",
+       "zh": "月球自己没有能量。"
       }
      }
     },
     {
-     "q": "My birthday is ___ March.",
-     "qzh": "我的生日 ___ 三月。",
+     "q": "\"Waxing\" means the lit part we see is...",
+     "qzh": "\"waxing\" 表示我们看到的亮面……",
      "options": [
-      "in",
-      "on",
-      "at"
+      "staying the same",
+      "growing",
+      "shrinking"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "in": "in",
-      "on": "on",
-      "at": "at"
+      "growing": "在变大",
+      "shrinking": "在变小",
+      "staying the same": "保持不变"
      },
      "why": {
-      "en": "A month uses \"in\".",
-      "zh": "月份用 \"in\"。"
+      "en": "Waxing = growing toward full moon.",
+      "zh": "waxing = 变大，走向满月。"
      },
      "wrong": {
-      "on": {
-       "en": "\"On\" needs a day or date, like \"on 3 March\".",
-       "zh": "\"on\" 需要具体日期，比如 \"on 3 March\"。"
+      "shrinking": {
+       "en": "Shrinking is waning.",
+       "zh": "变小是 waning。"
       },
-      "at": {
-       "en": "\"At\" is for clock times.",
-       "zh": "\"at\" 用于时刻。"
+      "staying the same": {
+       "en": "Phases change every night.",
+       "zh": "月相每晚都在变。"
       }
      }
     },
     {
-     "q": "The bank is ___ the café and the park.",
-     "qzh": "银行在咖啡馆和公园 ___。",
+     "q": "At new moon we see...",
+     "qzh": "新月时我们看到……",
      "options": [
-      "between",
-      "under",
-      "in"
+      "a half circle",
+      "almost nothing",
+      "a full circle"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "between": "between",
-      "under": "under",
-      "in": "in"
+      "almost nothing": "几乎什么都看不到",
+      "a full circle": "一个整圆",
+      "a half circle": "半个圆"
      },
      "why": {
-      "en": "Two things on each side means \"between\".",
-      "zh": "两边各有一样东西就用 \"between\"。"
+      "en": "The lit side faces away from Earth.",
+      "zh": "亮的一面背向地球。"
      },
      "wrong": {
-      "under": {
-       "en": "A bank is not under a café.",
-       "zh": "银行不在咖啡馆下面。"
+      "a full circle": {
+       "en": "That is full moon.",
+       "zh": "那是满月。"
       },
-      "in": {
-       "en": "\"In\" needs one container, not two places.",
-       "zh": "\"in\" 需要一个容器，不是两个地方。"
+      "a half circle": {
+       "en": "That is a quarter moon.",
+       "zh": "那是上弦或下弦月。"
       }
      }
     },
     {
-     "q": "Which sentence is correct?",
-     "qzh": "哪句话是对的？",
+     "q": "Earth's shadow falling on the Moon is...",
+     "qzh": "地球的影子落在月球上是……",
      "options": [
-      "Sophie is afraid of spiders.",
-      "Sophie is afraid from spiders.",
-      "Sophie is afraid at spiders."
+      "a lunar eclipse",
+      "a crescent",
+      "a new moon"
      ],
      "answer": 0,
      "ozh": {
-      "Sophie is afraid of spiders.": "Sophie is afraid of spiders.",
-      "Sophie is afraid from spiders.": "Sophie is afraid from spiders.",
-      "Sophie is afraid at spiders.": "Sophie is afraid at spiders."
+      "a lunar eclipse": "月食",
+      "a new moon": "新月",
+      "a crescent": "月牙"
      },
      "why": {
-      "en": "The fixed phrase is \"afraid of\".",
-      "zh": "固定搭配是 \"afraid of\"。"
+      "en": "That is a lunar eclipse, and it does not happen every month.",
+      "zh": "那是月食，不是每个月都有。"
      },
      "wrong": {
-      "Sophie is afraid from spiders.": {
-       "en": "We never say \"afraid from\".",
-       "zh": "我们不说 \"afraid from\"。"
+      "a new moon": {
+       "en": "New moon is the lit side facing away, not a shadow.",
+       "zh": "新月是亮面背向我们，不是影子。"
       },
-      "Sophie is afraid at spiders.": {
-       "en": "We never say \"afraid at\".",
-       "zh": "我们不说 \"afraid at\"。"
+      "a crescent": {
+       "en": "A crescent is a phase, caused by angle.",
+       "zh": "月牙是月相，由角度造成。"
       }
      }
     }
    ]
   },
   {
-   "id": "mod-20270106-1",
+   "id": "i11-20270105-2",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Science: The Solar System",
-    "zh": "小测：科学：太阳系"
+    "en": "Quiz: Volume of Rectangular Prisms",
+    "zh": "小测：长方体的体积"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -8203,164 +7341,500 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: The Solar System.",
-    "zh": "我现在能回答关于科学：太阳系的问题。"
+    "en": "I can now answer questions on Volume of Rectangular Prisms.",
+    "zh": "我现在能回答关于长方体的体积的问题。"
    },
    "questions": [
     {
-     "q": "How many planets are in our solar system?",
-     "qzh": "我们的太阳系有几颗行星？",
+     "q": "A box is 5 cm × 4 cm × 3 cm. What is its volume?",
+     "qzh": "一个盒子 5 cm × 4 cm × 3 cm。体积是多少？",
      "options": [
-      "8",
-      "9",
-      "7"
+      "94 cm³",
+      "60 cm³",
+      "12 cm³"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "8": "8",
-      "9": "9",
-      "7": "7"
+      "60 cm³": "60 cm³",
+      "12 cm³": "12 cm³",
+      "94 cm³": "94 cm³"
      },
      "why": {
-      "en": "Mercury to Neptune: 8 planets.",
-      "zh": "水星到海王星：8 颗行星。"
+      "en": "5 × 4 = 20, 20 × 3 = 60 cm³.",
+      "zh": "5 × 4 = 20，20 × 3 = 60 cm³。"
      },
      "wrong": {
-      "9": {
-       "en": "Pluto used to be counted but is now a dwarf planet.",
-       "zh": "冥王星以前算，现在是矮行星。"
+      "12 cm³": {
+       "en": "12 is 5 + 4 + 3. Multiply.",
+       "zh": "12 是 5 + 4 + 3。要相乘。"
       },
-      "7": {
-       "en": "Count again: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune = 8.",
-       "zh": "再数一遍：水星、金星、地球、火星、木星、土星、天王星、海王星 = 8。"
+      "94 cm³": {
+       "en": "94 is the surface area (94 cm²), not the volume.",
+       "zh": "94 是表面积（94 cm²），不是体积。"
       }
      }
     },
     {
-     "q": "Which planet is fourth from the Sun?",
-     "qzh": "离太阳第四近的是哪颗行星？",
+     "q": "A box is 6 ft × 2 ft × 1/2 ft. What is its volume?",
+     "qzh": "一个盒子 6 ft × 2 ft × 1/2 ft。体积是多少？",
      "options": [
-      "Mars",
-      "Jupiter",
-      "Venus"
+      "6 ft³",
+      "24 ft³",
+      "12 ft³"
      ],
      "answer": 0,
      "ozh": {
-      "Mars": "火星",
-      "Jupiter": "木星",
-      "Venus": "金星"
+      "6 ft³": "6 ft³",
+      "24 ft³": "24 ft³",
+      "12 ft³": "12 ft³"
      },
      "why": {
-      "en": "Mercury, Venus, Earth, MARS.",
-      "zh": "水星、金星、地球、火星。"
+      "en": "6 × 2 = 12, 12 × 1/2 = 6 ft³.",
+      "zh": "6 × 2 = 12，12 × 1/2 = 6 ft³。"
      },
      "wrong": {
-      "Jupiter": {
-       "en": "Jupiter is fifth.",
-       "zh": "木星是第五。"
+      "24 ft³": {
+       "en": "× 1/2 halves, it does not double.",
+       "zh": "× 1/2 是减半，不是加倍。"
       },
-      "Venus": {
-       "en": "Venus is second.",
-       "zh": "金星是第二。"
+      "12 ft³": {
+       "en": "12 forgets the height. 12 × 1/2 = 6.",
+       "zh": "12 忘了乘高。12 × 1/2 = 6。"
       }
      }
     },
     {
-     "q": "The inner planets are...",
-     "qzh": "内行星是……",
+     "q": "V = 48 cm³, l = 4 cm, w = 3 cm. What is the height?",
+     "qzh": "体积 = 48 cm³，长 = 4 cm，宽 = 3 cm。高是多少？",
      "options": [
-      "small and rocky",
-      "huge gas giants",
-      "made of ice only"
+      "16 cm",
+      "4 cm",
+      "12 cm"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "small and rocky": "小而且是岩石的",
-      "huge gas giants": "巨大的气态巨星",
-      "made of ice only": "只由冰构成"
+      "4 cm": "4 cm",
+      "12 cm": "12 cm",
+      "16 cm": "16 cm"
      },
      "why": {
-      "en": "Mercury, Venus, Earth and Mars are rocky.",
-      "zh": "水星、金星、地球和火星是岩石的。"
+      "en": "4 × 3 = 12, 48 ÷ 12 = 4 cm.",
+      "zh": "4 × 3 = 12，48 ÷ 12 = 4 cm。"
      },
      "wrong": {
-      "huge gas giants": {
-       "en": "Those are the outer planets.",
-       "zh": "那些是外行星。"
+      "12 cm": {
+       "en": "12 cm² is the base area. Divide: 48 ÷ 12 = 4.",
+       "zh": "12 cm² 是底面积。要除：48 ÷ 12 = 4。"
       },
-      "made of ice only": {
-       "en": "The inner planets are rock and metal.",
-       "zh": "内行星是岩石和金属。"
+      "16 cm": {
+       "en": "16 is 48 ÷ 3. Divide by 4 × 3 = 12.",
+       "zh": "16 是 48 ÷ 3。要除以 4 × 3 = 12。"
       }
      }
     },
     {
-     "q": "What separates the inner and outer planets?",
-     "qzh": "什么把内行星和外行星分开？",
+     "q": "A cube has 3 cm edges. What is its volume?",
+     "qzh": "一个正方体棱长 3 cm。体积是多少？",
      "options": [
-      "the asteroid belt",
-      "the Moon",
-      "a comet"
+      "9 cm³",
+      "27 cm³",
+      "54 cm³"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "the asteroid belt": "小行星带",
-      "the Moon": "月球",
-      "a comet": "一颗彗星"
+      "27 cm³": "27 cm³",
+      "9 cm³": "9 cm³",
+      "54 cm³": "54 cm³"
      },
      "why": {
-      "en": "The asteroid belt lies between Mars and Jupiter.",
-      "zh": "小行星带位于火星和木星之间。"
+      "en": "3 × 3 × 3 = 27 cm³ (that is 3³).",
+      "zh": "3 × 3 × 3 = 27 cm³（就是 3³）。"
      },
      "wrong": {
-      "the Moon": {
-       "en": "The Moon orbits Earth.",
-       "zh": "月球绕地球转。"
+      "9 cm³": {
+       "en": "9 is one face (3 × 3). Multiply by 3 again.",
+       "zh": "9 是一个面（3 × 3）。还要再乘 3。"
       },
-      "a comet": {
-       "en": "Comets travel all over the solar system.",
-       "zh": "彗星在太阳系各处运行。"
+      "54 cm³": {
+       "en": "54 is the surface area (54 cm²).",
+       "zh": "54 是表面积（54 cm²）。"
       }
      }
     },
     {
-     "q": "Why is Venus hotter than Mercury, even though Mercury is closer to the Sun?",
-     "qzh": "为什么金星比水星热，即使水星离太阳更近？",
+     "q": "A box has base area 20 cm² and height 7 cm. What is its volume?",
+     "qzh": "一个盒子底面积 20 cm²，高 7 cm。体积是多少？",
      "options": [
-      "Its thick atmosphere traps heat",
-      "It is bigger than the Sun",
-      "It has volcanoes on fire"
+      "280 cm³",
+      "140 cm³",
+      "27 cm³"
+     ],
+     "answer": 1,
+     "ozh": {
+      "140 cm³": "140 cm³",
+      "27 cm³": "27 cm³",
+      "280 cm³": "280 cm³"
+     },
+     "why": {
+      "en": "V = base area × height = 20 × 7 = 140 cm³.",
+      "zh": "体积 = 底面积 × 高 = 20 × 7 = 140 cm³。"
+     },
+     "wrong": {
+      "27 cm³": {
+       "en": "27 is 20 + 7. Multiply.",
+       "zh": "27 是 20 + 7。要相乘。"
+      },
+      "280 cm³": {
+       "en": "280 is 20 × 14. Height is 7: 20 × 7 = 140.",
+       "zh": "280 是 20 × 14。高是 7：20 × 7 = 140。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20270105-3",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: ASEAN Festivals and Food",
+    "zh": "小测：东盟的节日和食物"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on ASEAN Festivals and Food.",
+    "zh": "我现在能回答关于东盟的节日和食物的问题。"
+   },
+   "questions": [
+    {
+     "q": "Loy Krathong is in...",
+     "qzh": "水灯节在……",
+     "options": [
+      "January",
+      "November",
+      "April"
+     ],
+     "answer": 1,
+     "ozh": {
+      "November": "十一月",
+      "April": "四月",
+      "January": "一月"
+     },
+     "why": {
+      "en": "It is on the full moon of the 12th Thai lunar month, usually November.",
+      "zh": "它在泰历十二月的满月，通常是十一月。"
+     },
+     "wrong": {
+      "April": {
+       "en": "April is Songkran.",
+       "zh": "四月是宋干节。"
+      },
+      "January": {
+       "en": "January is the normal New Year.",
+       "zh": "一月是普通新年。"
+      }
+     }
+    },
+    {
+     "q": "Hari Raya celebrates the end of...",
+     "qzh": "开斋节庆祝什么结束？",
+     "options": [
+      "Ramadan",
+      "the rainy season",
+      "the school year"
      ],
      "answer": 0,
      "ozh": {
-      "Its thick atmosphere traps heat": "它厚厚的大气困住了热量",
+      "Ramadan": "斋月",
+      "the rainy season": "雨季",
+      "the school year": "学年"
+     },
+     "why": {
+      "en": "Ramadan is the Muslim month of fasting.",
+      "zh": "斋月是穆斯林的斋戒月。"
+     },
+     "wrong": {
+      "the rainy season": {
+       "en": "It is a religious festival, not a weather one.",
+       "zh": "它是宗教节日，不是天气节日。"
+      },
+      "the school year": {
+       "en": "It is a religious festival, not a school one.",
+       "zh": "它是宗教节日，不是学校的。"
+      }
+     }
+    },
+    {
+     "q": "A parol is a...",
+     "qzh": "parol 是……",
+     "options": [
+      "Filipino Christmas star lantern",
+      "Thai floating boat",
+      "Vietnamese rice cake"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Filipino Christmas star lantern": "菲律宾圣诞星形灯笼",
+      "Thai floating boat": "泰国漂浮小船",
+      "Vietnamese rice cake": "越南米糕"
+     },
+     "why": {
+      "en": "Parols light up the Philippines at Christmas.",
+      "zh": "圣诞节时 parol 照亮菲律宾。"
+     },
+     "wrong": {
+      "Thai floating boat": {
+       "en": "That is a krathong.",
+       "zh": "那是 krathong。"
+      },
+      "Vietnamese rice cake": {
+       "en": "Rice cakes are eaten at Tet.",
+       "zh": "米糕是在 Tet 吃的。"
+      }
+     }
+    },
+    {
+     "q": "Nasi lemak (coconut rice) comes from...",
+     "qzh": "椰浆饭来自……",
+     "options": [
+      "Malaysia",
+      "Thailand",
+      "Vietnam"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Malaysia": "马来西亚",
+      "Vietnam": "越南",
+      "Thailand": "泰国"
+     },
+     "why": {
+      "en": "Nasi lemak is Malaysia's favorite breakfast.",
+      "zh": "椰浆饭是马来西亚最受欢迎的早餐。"
+     },
+     "wrong": {
+      "Vietnam": {
+       "en": "Vietnam is famous for pho.",
+       "zh": "越南以河粉出名。"
+      },
+      "Thailand": {
+       "en": "Thailand is famous for pad thai.",
+       "zh": "泰国以泰式炒河粉出名。"
+      }
+     }
+    },
+    {
+     "q": "Why is rice the main food across ASEAN?",
+     "qzh": "为什么米饭是东盟的主食？",
+     "options": [
+      "The land is all desert",
+      "It snows a lot",
+      "Hot, wet monsoon weather suits rice"
+     ],
+     "answer": 2,
+     "ozh": {
+      "Hot, wet monsoon weather suits rice": "炎热湿润的季风天气适合水稻",
+      "It snows a lot": "经常下雪",
+      "The land is all desert": "土地全是沙漠"
+     },
+     "why": {
+      "en": "Rice needs heat and lots of water.",
+      "zh": "水稻需要高温和大量的水。"
+     },
+     "wrong": {
+      "It snows a lot": {
+       "en": "ASEAN is tropical and almost never has snow.",
+       "zh": "东盟是热带，几乎不下雪。"
+      },
+      "The land is all desert": {
+       "en": "ASEAN is green and wet, not desert.",
+       "zh": "东盟又绿又湿润，不是沙漠。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20270106-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Tides",
+    "zh": "小测：潮汐"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Tides.",
+    "zh": "我现在能回答关于潮汐的问题。"
+   },
+   "questions": [
+    {
+     "q": "How many high tides do most coasts have in about a day?",
+     "qzh": "大多数海岸大约一天有几次涨潮？",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 1,
+     "ozh": {
+      "2": "2",
+      "1": "1",
+      "4": "4"
+     },
+     "why": {
+      "en": "Two bulges, so two high tides.",
+      "zh": "两个隆起，所以两次涨潮。"
+     },
+     "wrong": {
+      "1": {
+       "en": "Earth passes through 2 bulges, not 1.",
+       "zh": "地球经过 2 个隆起，不是 1 个。"
+      },
+      "4": {
+       "en": "4 is highs and lows together (2 + 2).",
+       "zh": "4 是涨潮和退潮加起来（2 + 2）。"
+      }
+     }
+    },
+    {
+     "q": "Tides are mainly caused by...",
+     "qzh": "潮汐主要由……造成",
+     "options": [
+      "rain",
+      "the Moon's gravity",
+      "wind"
+     ],
+     "answer": 1,
+     "ozh": {
+      "the Moon's gravity": "月球的引力",
+      "wind": "风",
+      "rain": "雨"
+     },
+     "why": {
+      "en": "The Moon pulls the oceans into bulges.",
+      "zh": "月球把海洋拉成隆起。"
+     },
+     "wrong": {
+      "wind": {
+       "en": "Wind makes waves.",
+       "zh": "风造成波浪。"
+      },
+      "rain": {
+       "en": "Rain does not cause tides.",
+       "zh": "雨不会造成潮汐。"
+      }
+     }
+    },
+    {
+     "q": "Spring tides happen when the Sun, Moon and Earth are...",
+     "qzh": "大潮发生在太阳、月球和地球……时",
+     "options": [
+      "at a right angle",
+      "in a line",
+      "far apart in random places"
+     ],
+     "answer": 1,
+     "ozh": {
+      "in a line": "成一条线",
+      "at a right angle": "成直角",
+      "far apart in random places": "随意分散"
+     },
+     "why": {
+      "en": "Both pulls add together in a line.",
+      "zh": "两种拉力在一条线上叠加。"
+     },
+     "wrong": {
+      "at a right angle": {
+       "en": "Right angle = neap tides.",
+       "zh": "直角 = 小潮。"
+      },
+      "far apart in random places": {
+       "en": "Spring tides need a straight line.",
+       "zh": "大潮需要成一条直线。"
+      }
+     }
+    },
+    {
+     "q": "Why does the Moon affect tides more than the Sun?",
+     "qzh": "为什么月球对潮汐的影响比太阳大？",
+     "options": [
+      "It is hotter",
+      "It is much closer to Earth",
+      "It is bigger than the Sun"
+     ],
+     "answer": 1,
+     "ozh": {
+      "It is much closer to Earth": "它离地球近得多",
       "It is bigger than the Sun": "它比太阳大",
-      "It has volcanoes on fire": "它有着火的火山"
+      "It is hotter": "它更热"
      },
      "why": {
-      "en": "Venus has a thick carbon dioxide atmosphere that traps heat.",
-      "zh": "金星有厚厚的二氧化碳大气，困住热量。"
+      "en": "Distance matters a lot for tides, and the Moon is very close.",
+      "zh": "距离对潮汐影响很大，月球离得很近。"
      },
      "wrong": {
       "It is bigger than the Sun": {
-       "en": "Venus is far smaller than the Sun.",
-       "zh": "金星比太阳小得多。"
+       "en": "The Moon is much smaller than the Sun.",
+       "zh": "月球比太阳小得多。"
       },
-      "It has volcanoes on fire": {
-       "en": "The main reason is the heat-trapping atmosphere.",
-       "zh": "主要原因是困住热量的大气。"
+      "It is hotter": {
+       "en": "Heat does not cause tides.",
+       "zh": "热不会造成潮汐。"
+      }
+     }
+    },
+    {
+     "q": "Neap tides have...",
+     "qzh": "小潮……",
+     "options": [
+      "the highest high tides",
+      "no tides at all",
+      "the smallest difference between high and low"
+     ],
+     "answer": 2,
+     "ozh": {
+      "the smallest difference between high and low": "涨落差最小",
+      "the highest high tides": "涨得最高",
+      "no tides at all": "完全没有潮汐"
+     },
+     "why": {
+      "en": "Sun and Moon pull at right angles and partly cancel.",
+      "zh": "太阳和月球成直角拉，部分抵消。"
+     },
+     "wrong": {
+      "the highest high tides": {
+       "en": "That is spring tides.",
+       "zh": "那是大潮。"
+      },
+      "no tides at all": {
+       "en": "There are still tides, just smaller.",
+       "zh": "仍然有潮汐，只是更小。"
       }
      }
     }
    ]
   },
   {
-   "id": "mod-20270107-1",
+   "id": "i11-20270106-2",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Maths: Mean, Median and Mode",
-    "zh": "小测：数学：平均数、中位数和众数"
+    "en": "Quiz: Mean, Median and Mode",
+    "zh": "小测：平均数、中位数和众数"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -8371,19 +7845,19 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Maths: Mean, Median and Mode.",
-    "zh": "我现在能回答关于数学：平均数、中位数和众数的问题。"
+    "en": "I can now answer questions on Mean, Median and Mode.",
+    "zh": "我现在能回答关于平均数、中位数和众数的问题。"
    },
    "questions": [
     {
      "q": "What is the mean of 4, 7, 6, 3?",
      "qzh": "4、7、6、3 的平均数是多少？",
      "options": [
-      "5",
+      "7",
       "20",
-      "7"
+      "5"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "5": "5",
       "20": "20",
@@ -8408,11 +7882,11 @@
      "q": "What is the median of 3, 9, 4, 7, 5?",
      "qzh": "3、9、4、7、5 的中位数是多少？",
      "options": [
-      "5",
+      "6",
       "4",
-      "6"
+      "5"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "5": "5",
       "4": "4",
@@ -8437,11 +7911,11 @@
      "q": "What is the mode of 2, 5, 5, 8, 5, 1?",
      "qzh": "2、5、5、8、5、1 的众数是多少？",
      "options": [
+      "7",
       "5",
-      "8",
-      "7"
+      "8"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "5": "5",
       "8": "8",
@@ -8467,8 +7941,8 @@
      "qzh": "12、30、18、25 的极差是多少？",
      "options": [
       "18",
-      "30",
-      "21.25"
+      "21.25",
+      "30"
      ],
      "answer": 0,
      "ozh": {
@@ -8495,11 +7969,11 @@
      "q": "What is the median of 2, 4, 6, 8?",
      "qzh": "2、4、6、8 的中位数是多少？",
      "options": [
-      "5",
       "4",
-      "6"
+      "6",
+      "5"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "5": "5",
       "4": "4",
@@ -8523,12 +7997,12 @@
    ]
   },
   {
-   "id": "mod-20270108-1",
+   "id": "i11-20270106-3",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Science: Minerals and Rocks",
-    "zh": "小测：科学：矿物和岩石"
+    "en": "Quiz: Old Kingdoms of Southeast Asia",
+    "zh": "小测：东南亚的古代王国"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -8539,164 +8013,362 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: Minerals and Rocks.",
-    "zh": "我现在能回答关于科学：矿物和岩石的问题。"
+    "en": "I can now describe three old kingdoms of Southeast Asia.",
+    "zh": "我现在能介绍东南亚的三个古代王国。"
    },
    "questions": [
     {
-     "q": "Which is NOT a mineral?",
-     "qzh": "哪个不是矿物？",
+     "q": "Angkor Wat is in...",
      "options": [
-      "coal",
-      "quartz",
-      "halite"
+      "Thailand",
+      "Cambodia",
+      "Laos",
+      "Vietnam"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Angkor Wat is in Cambodia.",
+      "zh": "吴哥窟在柬埔寨。"
+     },
+     "wrong": {
+      "Thailand": {
+       "en": "Thailand has Sukhothai and Ayutthaya. Angkor Wat is in Cambodia.",
+       "zh": "泰国有素可泰和大城。吴哥窟在柬埔寨。"
+      },
+      "Laos": {
+       "en": "Angkor Wat is in Cambodia, not Laos.",
+       "zh": "吴哥窟在柬埔寨，不在老挝。"
+      },
+      "Vietnam": {
+       "en": "Angkor Wat is in Cambodia, not Vietnam.",
+       "zh": "吴哥窟在柬埔寨，不在越南。"
+      }
+     },
+     "qzh": "吴哥窟在……",
+     "ozh": {
+      "Cambodia": "柬埔寨",
+      "Thailand": "泰国",
+      "Laos": "老挝",
+      "Vietnam": "越南"
+     }
+    },
+    {
+     "q": "Sukhothai means...",
+     "options": [
+      "dawn of happiness",
+      "big temple",
+      "land of rice",
+      "city of rivers"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Sukhothai means \"dawn of happiness\".",
+      "zh": "素可泰的意思是“幸福的黎明”。"
+     },
+     "wrong": {
+      "city of rivers": {
+       "en": "No. It means \"dawn of happiness\".",
+       "zh": "不对。它的意思是“幸福的黎明”。"
+      },
+      "big temple": {
+       "en": "No. It means \"dawn of happiness\".",
+       "zh": "不对。它的意思是“幸福的黎明”。"
+      },
+      "land of rice": {
+       "en": "No. It means \"dawn of happiness\".",
+       "zh": "不对。它的意思是“幸福的黎明”。"
+      }
+     },
+     "qzh": "素可泰的意思是……",
+     "ozh": {
+      "dawn of happiness": "幸福的黎明",
+      "city of rivers": "河流之城",
+      "big temple": "大寺庙",
+      "land of rice": "稻米之地"
+     }
+    },
+    {
+     "q": "Ayutthaya was a capital from 1351 to 1767. About how many years is that?",
+     "options": [
+      "316 years",
+      "416 years",
+      "3118 years",
+      "516 years"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1767 − 1351 = 416 years.",
+      "zh": "1767 − 1351 = 416 年。"
+     },
+     "wrong": {
+      "3118 years": {
+       "en": "3118 is 1767 + 1351. Subtract: 1767 − 1351 = 416.",
+       "zh": "3118 是 1767 + 1351。要减：1767 − 1351 = 416。"
+      },
+      "516 years": {
+       "en": "Check the hundreds: 1767 − 1351 = 416.",
+       "zh": "检查百位：1767 − 1351 = 416。"
+      },
+      "316 years": {
+       "en": "Check the hundreds: 1767 − 1351 = 416.",
+       "zh": "检查百位：1767 − 1351 = 416。"
+      }
+     },
+     "qzh": "大城从 1351 年到 1767 年是首都。大约多少年？",
+     "ozh": {
+      "416 years": "416 年",
+      "3118 years": "3118 年",
+      "516 years": "516 年",
+      "316 years": "316 年"
+     }
+    },
+    {
+     "q": "Ruins are...",
+     "options": [
+      "boats",
+      "new shopping malls",
+      "old, broken buildings from long ago",
+      "rice fields"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Ruins are what is left of old buildings.",
+      "zh": "遗迹是古老建筑留下来的部分。"
+     },
+     "wrong": {
+      "new shopping malls": {
+       "en": "Malls are new, not ruins.",
+       "zh": "商场是新的，不是遗迹。"
+      },
+      "rice fields": {
+       "en": "Rice fields are farms, not ruins.",
+       "zh": "稻田是农田，不是遗迹。"
+      },
+      "boats": {
+       "en": "Boats are not ruins.",
+       "zh": "船不是遗迹。"
+      }
+     },
+     "qzh": "遗迹是……",
+     "ozh": {
+      "old, broken buildings from long ago": "很久以前留下的破旧建筑",
+      "new shopping malls": "新的商场",
+      "rice fields": "稻田",
+      "boats": "船"
+     }
+    },
+    {
+     "q": "Ayutthaya grew rich from...",
+     "options": [
+      "oil",
+      "gold mines",
+      "selling cars",
+      "trade with other countries"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Ships came from many countries to trade.",
+      "zh": "很多国家的船来做贸易。"
+     },
+     "wrong": {
+      "gold mines": {
+       "en": "It was river trade, not gold mines.",
+       "zh": "是河上贸易，不是金矿。"
+      },
+      "oil": {
+       "en": "Oil was not used then. It was trade.",
+       "zh": "那时不用石油。是贸易。"
+      },
+      "selling cars": {
+       "en": "There were no cars then. It was trade.",
+       "zh": "那时没有汽车。是贸易。"
+      }
+     },
+     "qzh": "大城因为什么变得富有？",
+     "ozh": {
+      "trade with other countries": "和其他国家做贸易",
+      "gold mines": "金矿",
+      "oil": "石油",
+      "selling cars": "卖汽车"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20270107-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: The Solar System",
+    "zh": "小测：太阳系"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on The Solar System.",
+    "zh": "我现在能回答关于太阳系的问题。"
+   },
+   "questions": [
+    {
+     "q": "How many planets are in our solar system?",
+     "qzh": "我们的太阳系有几颗行星？",
+     "options": [
+      "8",
+      "7",
+      "9"
      ],
      "answer": 0,
      "ozh": {
-      "coal": "煤",
-      "quartz": "石英",
-      "halite": "岩盐"
+      "8": "8",
+      "9": "9",
+      "7": "7"
      },
      "why": {
-      "en": "Coal comes from ancient plants, so it is not a mineral.",
-      "zh": "煤来自古代植物，所以不是矿物。"
+      "en": "Mercury to Neptune: 8 planets.",
+      "zh": "水星到海王星：8 颗行星。"
      },
      "wrong": {
-      "quartz": {
-       "en": "Quartz is a mineral.",
-       "zh": "石英是矿物。"
+      "9": {
+       "en": "Pluto used to be counted but is now a dwarf planet.",
+       "zh": "冥王星以前算，现在是矮行星。"
       },
-      "halite": {
-       "en": "Halite (salt) is a mineral.",
-       "zh": "岩盐（盐）是矿物。"
+      "7": {
+       "en": "Count again: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune = 8.",
+       "zh": "再数一遍：水星、金星、地球、火星、木星、土星、天王星、海王星 = 8。"
       }
      }
     },
     {
-     "q": "Streak is...",
-     "qzh": "条痕是……",
+     "q": "Which planet is fourth from the Sun?",
+     "qzh": "离太阳第四近的是哪颗行星？",
      "options": [
-      "the color of a mineral's powder",
-      "how hard it is",
-      "how it shines"
+      "Venus",
+      "Mars",
+      "Jupiter"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "the color of a mineral's powder": "矿物粉末的颜色",
-      "how hard it is": "它有多硬",
-      "how it shines": "它怎样发亮"
+      "Mars": "火星",
+      "Jupiter": "木星",
+      "Venus": "金星"
      },
      "why": {
-      "en": "Rub the mineral on a white tile and look at the powder color.",
-      "zh": "在白瓷板上摩擦矿物，看粉末的颜色。"
+      "en": "Mercury, Venus, Earth, MARS.",
+      "zh": "水星、金星、地球、火星。"
      },
      "wrong": {
-      "how hard it is": {
-       "en": "That is hardness.",
-       "zh": "那是硬度。"
+      "Jupiter": {
+       "en": "Jupiter is fifth.",
+       "zh": "木星是第五。"
       },
-      "how it shines": {
-       "en": "That is luster.",
-       "zh": "那是光泽。"
+      "Venus": {
+       "en": "Venus is second.",
+       "zh": "金星是第二。"
       }
      }
     },
     {
-     "q": "A fingernail (2.5) can scratch...",
-     "qzh": "指甲（2.5）能划……",
+     "q": "The inner planets are...",
+     "qzh": "内行星是……",
      "options": [
-      "talc (1)",
-      "quartz (7)",
-      "diamond (10)"
+      "made of ice only",
+      "small and rocky",
+      "huge gas giants"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "talc (1)": "滑石（1）",
-      "quartz (7)": "石英（7）",
-      "diamond (10)": "钻石（10）"
+      "small and rocky": "小而且是岩石的",
+      "huge gas giants": "巨大的气态巨星",
+      "made of ice only": "只由冰构成"
      },
      "why": {
-      "en": "Only minerals softer than 2.5 can be scratched by a fingernail.",
-      "zh": "只有比 2.5 软的矿物才能被指甲划。"
+      "en": "Mercury, Venus, Earth and Mars are rocky.",
+      "zh": "水星、金星、地球和火星是岩石的。"
      },
      "wrong": {
-      "quartz (7)": {
-       "en": "Quartz is harder than a fingernail.",
-       "zh": "石英比指甲硬。"
+      "huge gas giants": {
+       "en": "Those are the outer planets.",
+       "zh": "那些是外行星。"
       },
-      "diamond (10)": {
-       "en": "Diamond is the hardest mineral.",
-       "zh": "钻石是最硬的矿物。"
+      "made of ice only": {
+       "en": "The inner planets are rock and metal.",
+       "zh": "内行星是岩石和金属。"
       }
      }
     },
     {
-     "q": "Granite forms from...",
-     "qzh": "花岗岩由什么形成？",
+     "q": "What separates the inner and outer planets?",
+     "qzh": "什么把内行星和外行星分开？",
      "options": [
-      "magma cooling slowly underground",
-      "layers of sand",
-      "limestone under pressure"
+      "the Moon",
+      "the asteroid belt",
+      "a comet"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "magma cooling slowly underground": "在地下慢慢冷却的岩浆",
-      "layers of sand": "一层层沙子",
-      "limestone under pressure": "受压的石灰岩"
+      "the asteroid belt": "小行星带",
+      "the Moon": "月球",
+      "a comet": "一颗彗星"
      },
      "why": {
-      "en": "Granite is igneous with large crystals from slow cooling.",
-      "zh": "花岗岩是火成岩，慢慢冷却形成大晶体。"
+      "en": "The asteroid belt lies between Mars and Jupiter.",
+      "zh": "小行星带位于火星和木星之间。"
      },
      "wrong": {
-      "layers of sand": {
-       "en": "That makes sandstone.",
-       "zh": "那形成砂岩。"
+      "the Moon": {
+       "en": "The Moon orbits Earth.",
+       "zh": "月球绕地球转。"
       },
-      "limestone under pressure": {
-       "en": "That makes marble.",
-       "zh": "那形成大理石。"
+      "a comet": {
+       "en": "Comets travel all over the solar system.",
+       "zh": "彗星在太阳系各处运行。"
       }
      }
     },
     {
-     "q": "Where are fossils usually found?",
-     "qzh": "化石通常在哪里找到？",
+     "q": "Why is Venus hotter than Mercury, even though Mercury is closer to the Sun?",
+     "qzh": "为什么金星比水星热，即使水星离太阳更近？",
      "options": [
-      "sedimentary rock",
-      "igneous rock",
-      "metamorphic rock"
+      "It is bigger than the Sun",
+      "It has volcanoes on fire",
+      "Its thick atmosphere traps heat"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
-      "sedimentary rock": "沉积岩",
-      "igneous rock": "火成岩",
-      "metamorphic rock": "变质岩"
+      "Its thick atmosphere traps heat": "它厚厚的大气困住了热量",
+      "It is bigger than the Sun": "它比太阳大",
+      "It has volcanoes on fire": "它有着火的火山"
      },
      "why": {
-      "en": "Living things are buried in sediment layers.",
-      "zh": "生物被埋在沉积物层里。"
+      "en": "Venus has a thick carbon dioxide atmosphere that traps heat.",
+      "zh": "金星有厚厚的二氧化碳大气，困住热量。"
      },
      "wrong": {
-      "igneous rock": {
-       "en": "Molten rock destroys remains.",
-       "zh": "熔化的岩石会毁掉遗骸。"
+      "It is bigger than the Sun": {
+       "en": "Venus is far smaller than the Sun.",
+       "zh": "金星比太阳小得多。"
       },
-      "metamorphic rock": {
-       "en": "Heat and pressure usually destroy fossils.",
-       "zh": "高温和压力通常会毁掉化石。"
+      "It has volcanoes on fire": {
+       "en": "The main reason is the heat-trapping atmosphere.",
+       "zh": "主要原因是困住热量的大气。"
       }
      }
     }
    ]
   },
   {
-   "id": "mod-20270108-2",
+   "id": "i11-20270107-2",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Science: Volcanoes",
-    "zh": "小测：科学：火山"
+    "en": "Quiz: Dot Plots and Frequency Tables",
+    "zh": "小测：点图和频数表"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -8707,344 +8379,8 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: Volcanoes.",
-    "zh": "我现在能回答关于科学：火山的问题。"
-   },
-   "questions": [
-    {
-     "q": "Melted rock underground is...",
-     "qzh": "地下熔化的岩石是……",
-     "options": [
-      "magma",
-      "lava",
-      "ash"
-     ],
-     "answer": 0,
-     "ozh": {
-      "magma": "岩浆",
-      "lava": "熔岩",
-      "ash": "火山灰"
-     },
-     "why": {
-      "en": "Underground = magma.",
-      "zh": "地下 = 岩浆。"
-     },
-     "wrong": {
-      "lava": {
-       "en": "Lava is above ground.",
-       "zh": "熔岩在地面上。"
-      },
-      "ash": {
-       "en": "Ash is small solid pieces.",
-       "zh": "火山灰是小的固体碎片。"
-      }
-     }
-    },
-    {
-     "q": "The \"Ring of Fire\" is around the...",
-     "qzh": "\"环太平洋火山带\" 围绕着……",
-     "options": [
-      "Pacific Ocean",
-      "Atlantic Ocean",
-      "Indian Ocean"
-     ],
-     "answer": 0,
-     "ozh": {
-      "Pacific Ocean": "太平洋",
-      "Atlantic Ocean": "大西洋",
-      "Indian Ocean": "印度洋"
-     },
-     "why": {
-      "en": "It circles the Pacific Ocean.",
-      "zh": "它环绕太平洋。"
-     },
-     "wrong": {
-      "Atlantic Ocean": {
-       "en": "The Atlantic has a ridge, but the Ring of Fire is the Pacific.",
-       "zh": "大西洋有洋中脊，但环太平洋火山带在太平洋。"
-      },
-      "Indian Ocean": {
-       "en": "The Ring of Fire is around the Pacific.",
-       "zh": "环太平洋火山带围绕太平洋。"
-      }
-     }
-    },
-    {
-     "q": "Shield volcanoes have...",
-     "qzh": "盾状火山……",
-     "options": [
-      "runny lava and gentle eruptions",
-      "sticky lava and big explosions",
-      "no lava"
-     ],
-     "answer": 0,
-     "ozh": {
-      "runny lava and gentle eruptions": "熔岩稀，喷发温和",
-      "sticky lava and big explosions": "熔岩黏，爆发猛烈",
-      "no lava": "没有熔岩"
-     },
-     "why": {
-      "en": "Runny lava spreads out into a wide, gentle shape.",
-      "zh": "稀的熔岩铺开，形成宽而平缓的形状。"
-     },
-     "wrong": {
-      "sticky lava and big explosions": {
-       "en": "That describes composite volcanoes.",
-       "zh": "那是复式火山。"
-      },
-      "no lava": {
-       "en": "Shield volcanoes have lots of lava.",
-       "zh": "盾状火山有很多熔岩。"
-      }
-     }
-    },
-    {
-     "q": "Most volcanoes are found...",
-     "qzh": "大多数火山在……",
-     "options": [
-      "at the edges of tectonic plates",
-      "in the middle of oceans only",
-      "in deserts"
-     ],
-     "answer": 0,
-     "ozh": {
-      "at the edges of tectonic plates": "板块边缘",
-      "in the middle of oceans only": "只在海洋中间",
-      "in deserts": "在沙漠里"
-     },
-     "why": {
-      "en": "Plate boundaries let magma reach the surface.",
-      "zh": "板块边界让岩浆能到达地面。"
-     },
-     "wrong": {
-      "in the middle of oceans only": {
-       "en": "Hot spots exist, but most are at plate edges.",
-       "zh": "有热点，但大多数在板块边缘。"
-      },
-      "in deserts": {
-       "en": "Deserts are about rainfall, not plates.",
-       "zh": "沙漠和降雨有关，和板块无关。"
-      }
-     }
-    },
-    {
-     "q": "A pyroclastic flow is...",
-     "qzh": "火山碎屑流是……",
-     "options": [
-      "a fast, super-hot cloud of gas and rock",
-      "a slow river of water",
-      "a gentle lava stream"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a fast, super-hot cloud of gas and rock": "快速、极热的气体和岩石云",
-      "a slow river of water": "一条慢慢流的水",
-      "a gentle lava stream": "一股温和的熔岩"
-     },
-     "why": {
-      "en": "It is one of the most dangerous parts of an eruption.",
-      "zh": "它是火山喷发最危险的部分之一。"
-     },
-     "wrong": {
-      "a slow river of water": {
-       "en": "It is not water; it is hot gas and rock.",
-       "zh": "它不是水，是热气体和岩石。"
-      },
-      "a gentle lava stream": {
-       "en": "It is fast and deadly, not gentle.",
-       "zh": "它快速而致命，不温和。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20270108-3",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Quiz: Science: Earthquakes",
-    "zh": "小测：科学：地震"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Earthquakes.",
-    "zh": "我现在能回答关于科学：地震的问题。"
-   },
-   "questions": [
-    {
-     "q": "Where does an earthquake start underground?",
-     "qzh": "地震在地下从哪里开始？",
-     "options": [
-      "the focus",
-      "the epicenter",
-      "the crater"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the focus": "震源",
-      "the epicenter": "震中",
-      "the crater": "火山口"
-     },
-     "why": {
-      "en": "The focus is the starting point underground.",
-      "zh": "震源是地下的起点。"
-     },
-     "wrong": {
-      "the epicenter": {
-       "en": "The epicenter is on the surface above.",
-       "zh": "震中在上方的地面上。"
-      },
-      "the crater": {
-       "en": "A crater is at the top of a volcano.",
-       "zh": "火山口在火山顶上。"
-      }
-     }
-    },
-    {
-     "q": "A crack in the crust where rocks slip is a...",
-     "qzh": "岩石滑动的地壳裂缝叫……",
-     "options": [
-      "fault",
-      "vent",
-      "plate"
-     ],
-     "answer": 0,
-     "ozh": {
-      "fault": "断层",
-      "vent": "火山管道",
-      "plate": "板块"
-     },
-     "why": {
-      "en": "Rocks slip along a fault.",
-      "zh": "岩石沿断层滑动。"
-     },
-     "wrong": {
-      "vent": {
-       "en": "A vent is a volcano's pipe.",
-       "zh": "火山管道是火山的管子。"
-      },
-      "plate": {
-       "en": "A plate is a huge piece of crust, not the crack.",
-       "zh": "板块是一大块地壳，不是裂缝。"
-      }
-     }
-    },
-    {
-     "q": "Magnitude measures...",
-     "qzh": "震级测量……",
-     "options": [
-      "the energy released",
-      "how long it lasts",
-      "the temperature"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the energy released": "释放的能量",
-      "how long it lasts": "持续多久",
-      "the temperature": "温度"
-     },
-     "why": {
-      "en": "Bigger magnitude = more energy.",
-      "zh": "震级越大 = 能量越多。"
-     },
-     "wrong": {
-      "how long it lasts": {
-       "en": "Duration is different from magnitude.",
-       "zh": "持续时间和震级不一样。"
-      },
-      "the temperature": {
-       "en": "Earthquakes are measured by energy, not temperature.",
-       "zh": "地震用能量来测量，不是温度。"
-      }
-     }
-    },
-    {
-     "q": "Indoors during an earthquake you should...",
-     "qzh": "地震时在室内你应该……",
-     "options": [
-      "drop, cover and hold on",
-      "stand by a window",
-      "use the elevator"
-     ],
-     "answer": 0,
-     "ozh": {
-      "drop, cover and hold on": "趴下、掩护、抓牢",
-      "stand by a window": "站在窗边",
-      "use the elevator": "坐电梯"
-     },
-     "why": {
-      "en": "Protect yourself under something sturdy.",
-      "zh": "躲到结实的东西下面保护自己。"
-     },
-     "wrong": {
-      "stand by a window": {
-       "en": "Glass can break. Stay away from windows.",
-       "zh": "玻璃会碎。要远离窗户。"
-      },
-      "use the elevator": {
-       "en": "Elevators can get stuck. Never use them in an earthquake.",
-       "zh": "电梯可能会卡住。地震时千万别坐。"
-      }
-     }
-    },
-    {
-     "q": "An undersea earthquake near the coast can cause a...",
-     "qzh": "海边附近的海底地震可能引发……",
-     "options": [
-      "tsunami",
-      "tornado",
-      "drought"
-     ],
-     "answer": 0,
-     "ozh": {
-      "tsunami": "海啸",
-      "tornado": "龙卷风",
-      "drought": "干旱"
-     },
-     "why": {
-      "en": "The sea floor moves and pushes up a huge wave.",
-      "zh": "海底移动，推起巨大的浪。"
-     },
-     "wrong": {
-      "tornado": {
-       "en": "Tornadoes come from storms, not earthquakes.",
-       "zh": "龙卷风来自暴风雨，不是地震。"
-      },
-      "drought": {
-       "en": "Droughts come from lack of rain.",
-       "zh": "干旱来自缺雨。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20270108-4",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Quiz: Maths: Dot Plots and Frequency Tables",
-    "zh": "小测：数学：点图和频数表"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Maths: Dot Plots and Frequency Tables.",
-    "zh": "我现在能回答关于数学：点图和频数表的问题。"
+    "en": "I can now answer questions on Dot Plots and Frequency Tables.",
+    "zh": "我现在能回答关于点图和频数表的问题。"
    },
    "questions": [
     {
@@ -9080,11 +8416,11 @@
      "q": "Same dot plot (1, 2, 2, 3, 3, 3, 5). How many data values are there?",
      "qzh": "同一个点图（1、2、2、3、3、3、5）。有多少个数据？",
      "options": [
+      "19",
       "7",
-      "5",
-      "19"
+      "5"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "7": "7",
       "5": "5",
@@ -9138,11 +8474,11 @@
      "q": "15 out of 50 chose swimming. What percent?",
      "qzh": "50 人中 15 人选游泳。是百分之几？",
      "options": [
-      "30%",
+      "35%",
       "15%",
-      "35%"
+      "30%"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "30%": "30%",
       "15%": "15%",
@@ -9167,11 +8503,11 @@
      "q": "\"Frequency\" means...",
      "qzh": "\"frequency\" 的意思是……",
      "options": [
-      "how many times something happens",
       "the biggest value",
-      "the middle value"
+      "the middle value",
+      "how many times something happens"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "how many times something happens": "某事发生了多少次",
       "the biggest value": "最大的值",
@@ -9195,12 +8531,12 @@
    ]
   },
   {
-   "id": "mod-20270108-5",
+   "id": "i11-20270107-3",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Maths: Histograms",
-    "zh": "小测：数学：直方图"
+    "en": "Quiz: Climate Change and Southeast Asia",
+    "zh": "小测：气候变化和东南亚"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -9211,8 +8547,374 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Maths: Histograms.",
-    "zh": "我现在能回答关于数学：直方图的问题。"
+    "en": "I can now explain climate change, its effects in Southeast Asia and what we can do.",
+    "zh": "我现在能解释气候变化、它对东南亚的影响以及我们能做什么。"
+   },
+   "questions": [
+    {
+     "q": "Greenhouse gases...",
+     "options": [
+      "are only in greenhouses",
+      "make Earth colder",
+      "trap heat around Earth",
+      "make rain stop forever"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "They trap heat like a blanket.",
+      "zh": "它们像毯子一样困住热量。"
+     },
+     "wrong": {
+      "make Earth colder": {
+       "en": "They make Earth warmer.",
+       "zh": "它们让地球变暖。"
+      },
+      "make rain stop forever": {
+       "en": "Rain does not stop forever.",
+       "zh": "雨不会永远停。"
+      },
+      "are only in greenhouses": {
+       "en": "They are in the air all around Earth.",
+       "zh": "它们在地球周围的空气里。"
+      }
+     },
+     "qzh": "温室气体会……",
+     "ozh": {
+      "trap heat around Earth": "把热量困在地球周围",
+      "make Earth colder": "让地球更冷",
+      "make rain stop forever": "让雨永远停止",
+      "are only in greenhouses": "只在温室里"
+     }
+    },
+    {
+     "q": "Which gives off a lot of carbon dioxide?",
+     "options": [
+      "burning coal and oil",
+      "riding a bicycle",
+      "planting trees",
+      "solar panels"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Burning coal and oil gives off carbon dioxide.",
+      "zh": "烧煤和石油会放出二氧化碳。"
+     },
+     "wrong": {
+      "planting trees": {
+       "en": "Trees take in carbon dioxide.",
+       "zh": "树会吸收二氧化碳。"
+      },
+      "riding a bicycle": {
+       "en": "A bicycle burns no fuel.",
+       "zh": "自行车不烧燃料。"
+      },
+      "solar panels": {
+       "en": "Solar panels use sunlight.",
+       "zh": "太阳能板用阳光。"
+      }
+     },
+     "qzh": "哪个会放出很多二氧化碳？",
+     "ozh": {
+      "burning coal and oil": "烧煤和石油",
+      "planting trees": "种树",
+      "riding a bicycle": "骑自行车",
+      "solar panels": "太阳能板"
+     }
+    },
+    {
+     "q": "Why can cities by the sea flood more?",
+     "options": [
+      "there are fewer storms",
+      "the sea level is rising",
+      "the land is getting higher",
+      "the sea is getting smaller"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Melting ice and warmer water make the sea rise.",
+      "zh": "冰融化和海水变暖让海面上升。"
+     },
+     "wrong": {
+      "the sea is getting smaller": {
+       "en": "The sea is rising.",
+       "zh": "大海在上升。"
+      },
+      "there are fewer storms": {
+       "en": "Storms may get stronger, not fewer.",
+       "zh": "风暴可能更强，不是更少。"
+      },
+      "the land is getting higher": {
+       "en": "The sea is rising; low cities stay low.",
+       "zh": "海在上升；低的城市还是低。"
+      }
+     },
+     "qzh": "为什么靠海的城市更容易被淹？",
+     "ozh": {
+      "the sea level is rising": "海平面在上升",
+      "the sea is getting smaller": "大海在变小",
+      "there are fewer storms": "风暴变少了",
+      "the land is getting higher": "陆地在变高"
+     }
+    },
+    {
+     "q": "Which helps to slow climate change?",
+     "options": [
+      "leaving lights on",
+      "driving everywhere",
+      "planting trees",
+      "burning rubbish"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Trees take in carbon dioxide.",
+      "zh": "树会吸收二氧化碳。"
+     },
+     "wrong": {
+      "burning rubbish": {
+       "en": "Burning adds gases and smoke.",
+       "zh": "焚烧会增加气体和烟。"
+      },
+      "leaving lights on": {
+       "en": "That wastes electricity.",
+       "zh": "那浪费电。"
+      },
+      "driving everywhere": {
+       "en": "Cars burn fuel and give off carbon dioxide.",
+       "zh": "汽车烧燃料，放出二氧化碳。"
+      }
+     },
+     "qzh": "哪个有助于减缓气候变化？",
+     "ozh": {
+      "planting trees": "种树",
+      "burning rubbish": "烧垃圾",
+      "leaving lights on": "开着灯不关",
+      "driving everywhere": "去哪儿都开车"
+     }
+    },
+    {
+     "q": "Burning fields also makes...",
+     "options": [
+      "smoky haze that is bad for our lungs",
+      "more ice",
+      "clean air",
+      "cooler weather"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Smoke makes haze, which hurts our lungs.",
+      "zh": "烟形成烟雾，伤害我们的肺。"
+     },
+     "wrong": {
+      "clean air": {
+       "en": "Smoke makes the air dirty, not clean.",
+       "zh": "烟让空气变脏，不是变干净。"
+      },
+      "more ice": {
+       "en": "Burning does not make ice.",
+       "zh": "焚烧不会产生冰。"
+      },
+      "cooler weather": {
+       "en": "Burning adds heat and gases.",
+       "zh": "焚烧会增加热量和气体。"
+      }
+     },
+     "qzh": "焚烧田地还会产生……",
+     "ozh": {
+      "smoky haze that is bad for our lungs": "对肺不好的烟雾",
+      "clean air": "干净的空气",
+      "more ice": "更多冰",
+      "cooler weather": "更凉的天气"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20270108-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Minerals and Rocks",
+    "zh": "小测：矿物和岩石"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Minerals and Rocks.",
+    "zh": "我现在能回答关于矿物和岩石的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which is NOT a mineral?",
+     "qzh": "哪个不是矿物？",
+     "options": [
+      "quartz",
+      "halite",
+      "coal"
+     ],
+     "answer": 2,
+     "ozh": {
+      "coal": "煤",
+      "quartz": "石英",
+      "halite": "岩盐"
+     },
+     "why": {
+      "en": "Coal comes from ancient plants, so it is not a mineral.",
+      "zh": "煤来自古代植物，所以不是矿物。"
+     },
+     "wrong": {
+      "quartz": {
+       "en": "Quartz is a mineral.",
+       "zh": "石英是矿物。"
+      },
+      "halite": {
+       "en": "Halite (salt) is a mineral.",
+       "zh": "岩盐（盐）是矿物。"
+      }
+     }
+    },
+    {
+     "q": "Streak is...",
+     "qzh": "条痕是……",
+     "options": [
+      "how hard it is",
+      "the color of a mineral's powder",
+      "how it shines"
+     ],
+     "answer": 1,
+     "ozh": {
+      "the color of a mineral's powder": "矿物粉末的颜色",
+      "how hard it is": "它有多硬",
+      "how it shines": "它怎样发亮"
+     },
+     "why": {
+      "en": "Rub the mineral on a white tile and look at the powder color.",
+      "zh": "在白瓷板上摩擦矿物，看粉末的颜色。"
+     },
+     "wrong": {
+      "how hard it is": {
+       "en": "That is hardness.",
+       "zh": "那是硬度。"
+      },
+      "how it shines": {
+       "en": "That is luster.",
+       "zh": "那是光泽。"
+      }
+     }
+    },
+    {
+     "q": "A fingernail (2.5) can scratch...",
+     "qzh": "指甲（2.5）能划……",
+     "options": [
+      "talc (1)",
+      "diamond (10)",
+      "quartz (7)"
+     ],
+     "answer": 0,
+     "ozh": {
+      "talc (1)": "滑石（1）",
+      "quartz (7)": "石英（7）",
+      "diamond (10)": "钻石（10）"
+     },
+     "why": {
+      "en": "Only minerals softer than 2.5 can be scratched by a fingernail.",
+      "zh": "只有比 2.5 软的矿物才能被指甲划。"
+     },
+     "wrong": {
+      "quartz (7)": {
+       "en": "Quartz is harder than a fingernail.",
+       "zh": "石英比指甲硬。"
+      },
+      "diamond (10)": {
+       "en": "Diamond is the hardest mineral.",
+       "zh": "钻石是最硬的矿物。"
+      }
+     }
+    },
+    {
+     "q": "Granite forms from...",
+     "qzh": "花岗岩由什么形成？",
+     "options": [
+      "limestone under pressure",
+      "layers of sand",
+      "magma cooling slowly underground"
+     ],
+     "answer": 2,
+     "ozh": {
+      "magma cooling slowly underground": "在地下慢慢冷却的岩浆",
+      "layers of sand": "一层层沙子",
+      "limestone under pressure": "受压的石灰岩"
+     },
+     "why": {
+      "en": "Granite is igneous with large crystals from slow cooling.",
+      "zh": "花岗岩是火成岩，慢慢冷却形成大晶体。"
+     },
+     "wrong": {
+      "layers of sand": {
+       "en": "That makes sandstone.",
+       "zh": "那形成砂岩。"
+      },
+      "limestone under pressure": {
+       "en": "That makes marble.",
+       "zh": "那形成大理石。"
+      }
+     }
+    },
+    {
+     "q": "Where are fossils usually found?",
+     "qzh": "化石通常在哪里找到？",
+     "options": [
+      "sedimentary rock",
+      "metamorphic rock",
+      "igneous rock"
+     ],
+     "answer": 0,
+     "ozh": {
+      "sedimentary rock": "沉积岩",
+      "igneous rock": "火成岩",
+      "metamorphic rock": "变质岩"
+     },
+     "why": {
+      "en": "Living things are buried in sediment layers.",
+      "zh": "生物被埋在沉积物层里。"
+     },
+     "wrong": {
+      "igneous rock": {
+       "en": "Molten rock destroys remains.",
+       "zh": "熔化的岩石会毁掉遗骸。"
+      },
+      "metamorphic rock": {
+       "en": "Heat and pressure usually destroy fossils.",
+       "zh": "高温和压力通常会毁掉化石。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20270108-2",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Histograms",
+    "zh": "小测：直方图"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Histograms.",
+    "zh": "我现在能回答关于直方图的问题。"
    },
    "questions": [
     {
@@ -9248,11 +8950,11 @@
      "q": "Pool ages 0-9: 6, 10-19: 9, 20-29: 4, 30-39: 2. How many people in total?",
      "qzh": "游泳池年龄 0-9 岁：6，10-19 岁：9，20-29 岁：4，30-39 岁：2。总共多少人？",
      "options": [
+      "4",
       "21",
-      "9",
-      "4"
+      "9"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "21": "21",
       "9": "9",
@@ -9277,11 +8979,11 @@
      "q": "Same data. Which interval has the most people?",
      "qzh": "同样的数据。哪个区间人最多？",
      "options": [
-      "10-19",
+      "30-39",
       "0-9",
-      "30-39"
+      "10-19"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "10-19": "10-19",
       "0-9": "0-9",
@@ -9306,11 +9008,11 @@
      "q": "Scores 55, 62, 68, 71, 74, 79, 83. How many in 60-69?",
      "qzh": "分数 55、62、68、71、74、79、83。60-69 里有几个？",
      "options": [
-      "2",
+      "3",
       "1",
-      "3"
+      "2"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "2": "2",
       "1": "1",
@@ -9336,8 +9038,8 @@
      "qzh": "哪组区间适合直方图？",
      "options": [
       "0-9, 10-19, 20-29",
-      "0-9, 10-29, 30-31",
-      "0-5, 10-15, 20-25"
+      "0-5, 10-15, 20-25",
+      "0-9, 10-29, 30-31"
      ],
      "answer": 0,
      "ozh": {
@@ -9363,12 +9065,12 @@
    ]
   },
   {
-   "id": "mod-20270108-6",
+   "id": "i11-20270108-3",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Social Studies: ASEAN Festivals and Food",
-    "zh": "小测：社会：东盟的节日和食物"
+    "en": "Quiz: Cities and Countryside",
+    "zh": "小测：城市和乡村"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -9379,174 +9081,204 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Social Studies: ASEAN Festivals and Food.",
-    "zh": "我现在能回答关于社会：东盟的节日和食物的问题。"
+    "en": "I can now compare urban and rural life and explain why people move.",
+    "zh": "我现在能比较城市和乡村生活，并解释人们为什么搬家。"
    },
    "questions": [
     {
-     "q": "Loy Krathong is in...",
-     "qzh": "水灯节在……",
+     "q": "Urban means...",
      "options": [
-      "November",
-      "April",
-      "January"
+      "in a town or city",
+      "in the countryside",
+      "in the sea",
+      "in the mountains only"
      ],
      "answer": 0,
-     "ozh": {
-      "November": "十一月",
-      "April": "四月",
-      "January": "一月"
-     },
      "why": {
-      "en": "It is on the full moon of the 12th Thai lunar month, usually November.",
-      "zh": "它在泰历十二月的满月，通常是十一月。"
+      "en": "Urban = town or city.",
+      "zh": "urban = 城镇或城市。"
      },
      "wrong": {
-      "April": {
-       "en": "April is Songkran.",
-       "zh": "四月是宋干节。"
+      "in the countryside": {
+       "en": "That is rural.",
+       "zh": "那是 rural（乡村的）。"
       },
-      "January": {
-       "en": "January is the normal New Year.",
-       "zh": "一月是普通新年。"
+      "in the sea": {
+       "en": "Urban is about towns and cities.",
+       "zh": "urban 指城镇和城市。"
+      },
+      "in the mountains only": {
+       "en": "Urban is about towns and cities.",
+       "zh": "urban 指城镇和城市。"
       }
+     },
+     "qzh": "urban 的意思是……",
+     "ozh": {
+      "in a town or city": "在城镇或城市",
+      "in the countryside": "在乡下",
+      "in the sea": "在海里",
+      "in the mountains only": "只在山上"
      }
     },
     {
-     "q": "Hari Raya celebrates the end of...",
-     "qzh": "开斋节庆祝什么结束？",
+     "q": "A village with rice fields is...",
      "options": [
-      "Ramadan",
-      "the rainy season",
-      "the school year"
+      "a factory",
+      "rural",
+      "a capital city",
+      "urban"
      ],
-     "answer": 0,
-     "ozh": {
-      "Ramadan": "斋月",
-      "the rainy season": "雨季",
-      "the school year": "学年"
-     },
+     "answer": 1,
      "why": {
-      "en": "Ramadan is the Muslim month of fasting.",
-      "zh": "斋月是穆斯林的斋戒月。"
+      "en": "Farms and villages are rural.",
+      "zh": "农田和村庄是乡村的。"
      },
      "wrong": {
-      "the rainy season": {
-       "en": "It is a religious festival, not a weather one.",
-       "zh": "它是宗教节日，不是天气节日。"
+      "urban": {
+       "en": "Urban means city.",
+       "zh": "urban 指城市。"
       },
-      "the school year": {
-       "en": "It is a religious festival, not a school one.",
-       "zh": "它是宗教节日，不是学校的。"
+      "a capital city": {
+       "en": "A capital is a big city.",
+       "zh": "首都是大城市。"
+      },
+      "a factory": {
+       "en": "A factory is a building, not a village.",
+       "zh": "工厂是建筑，不是村庄。"
       }
+     },
+     "qzh": "有稻田的村庄是……",
+     "ozh": {
+      "rural": "乡村的",
+      "urban": "城市的",
+      "a capital city": "首都",
+      "a factory": "工厂"
      }
     },
     {
-     "q": "A parol is a...",
-     "qzh": "parol 是……",
+     "q": "Migration means...",
      "options": [
-      "Filipino Christmas star lantern",
-      "Thai floating boat",
-      "Vietnamese rice cake"
+      "going on a short holiday",
+      "moving to live in another place",
+      "planting rice",
+      "building a road"
      ],
-     "answer": 0,
-     "ozh": {
-      "Filipino Christmas star lantern": "菲律宾圣诞星形灯笼",
-      "Thai floating boat": "泰国漂浮小船",
-      "Vietnamese rice cake": "越南米糕"
-     },
+     "answer": 1,
      "why": {
-      "en": "Parols light up the Philippines at Christmas.",
-      "zh": "圣诞节时 parol 照亮菲律宾。"
+      "en": "Migration = moving to live somewhere else.",
+      "zh": "迁移 = 搬到别处住。"
      },
      "wrong": {
-      "Thai floating boat": {
-       "en": "That is a krathong.",
-       "zh": "那是 krathong。"
+      "going on a short holiday": {
+       "en": "A holiday is short. Migration is moving to live.",
+       "zh": "度假是短的。迁移是搬去住。"
       },
-      "Vietnamese rice cake": {
-       "en": "Rice cakes are eaten at Tet.",
-       "zh": "米糕是在 Tet 吃的。"
+      "planting rice": {
+       "en": "That is farming.",
+       "zh": "那是种地。"
+      },
+      "building a road": {
+       "en": "That is building.",
+       "zh": "那是修建。"
       }
+     },
+     "qzh": "migration 的意思是……",
+     "ozh": {
+      "moving to live in another place": "搬到别的地方去住",
+      "going on a short holiday": "短期度假",
+      "planting rice": "种稻",
+      "building a road": "修路"
      }
     },
     {
-     "q": "Nasi lemak (coconut rice) comes from...",
-     "qzh": "椰浆饭来自……",
+     "q": "Why do many people move to cities?",
      "options": [
-      "Malaysia",
-      "Vietnam",
-      "Thailand"
+      "to find more rice fields",
+      "to find jobs",
+      "to get away from shops",
+      "because cities are quiet"
      ],
-     "answer": 0,
-     "ozh": {
-      "Malaysia": "马来西亚",
-      "Vietnam": "越南",
-      "Thailand": "泰国"
-     },
+     "answer": 1,
      "why": {
-      "en": "Nasi lemak is Malaysia's favorite breakfast.",
-      "zh": "椰浆饭是马来西亚最受欢迎的早餐。"
+      "en": "Cities have many jobs.",
+      "zh": "城市有很多工作。"
      },
      "wrong": {
-      "Vietnam": {
-       "en": "Vietnam is famous for pho.",
-       "zh": "越南以河粉出名。"
+      "to find more rice fields": {
+       "en": "Rice fields are in the countryside.",
+       "zh": "稻田在乡下。"
       },
-      "Thailand": {
-       "en": "Thailand is famous for pad thai.",
-       "zh": "泰国以泰式炒河粉出名。"
+      "to get away from shops": {
+       "en": "Cities have more shops, not fewer.",
+       "zh": "城市商店更多，不是更少。"
+      },
+      "because cities are quiet": {
+       "en": "Cities are busy, not quiet.",
+       "zh": "城市很热闹，不安静。"
       }
+     },
+     "qzh": "为什么很多人搬到城市？",
+     "ozh": {
+      "to find jobs": "找工作",
+      "to find more rice fields": "找更多稻田",
+      "to get away from shops": "为了远离商店",
+      "because cities are quiet": "因为城市很安静"
      }
     },
     {
-     "q": "Why is rice the main food across ASEAN?",
-     "qzh": "为什么米饭是东盟的主食？",
+     "q": "Which is a problem in crowded cities?",
      "options": [
-      "Hot, wet monsoon weather suits rice",
-      "It snows a lot",
-      "The land is all desert"
+      "no buildings",
+      "traffic jams",
+      "too few people",
+      "too much space"
      ],
-     "answer": 0,
-     "ozh": {
-      "Hot, wet monsoon weather suits rice": "炎热湿润的季风天气适合水稻",
-      "It snows a lot": "经常下雪",
-      "The land is all desert": "土地全是沙漠"
-     },
+     "answer": 1,
      "why": {
-      "en": "Rice needs heat and lots of water.",
-      "zh": "水稻需要高温和大量的水。"
+      "en": "Many cars cause traffic jams.",
+      "zh": "车多会堵车。"
      },
      "wrong": {
-      "It snows a lot": {
-       "en": "ASEAN is tropical and almost never has snow.",
-       "zh": "东盟是热带，几乎不下雪。"
+      "too much space": {
+       "en": "Crowded cities have little space.",
+       "zh": "拥挤的城市空间少。"
       },
-      "The land is all desert": {
-       "en": "ASEAN is green and wet, not desert.",
-       "zh": "东盟又绿又湿润，不是沙漠。"
+      "too few people": {
+       "en": "Crowded means many people.",
+       "zh": "拥挤就是人多。"
+      },
+      "no buildings": {
+       "en": "Cities have lots of buildings.",
+       "zh": "城市有很多建筑。"
       }
+     },
+     "qzh": "哪个是拥挤城市的问题？",
+     "ozh": {
+      "traffic jams": "堵车",
+      "too much space": "空间太大",
+      "too few people": "人太少",
+      "no buildings": "没有建筑"
      }
     }
    ]
   },
   {
-   "id": "class-20270108m",
+   "id": "i11-20270108-class",
    "type": "hwquiz",
    "icon": "🏆",
    "classQuiz": true,
    "timed": false,
    "title": {
-    "en": "Big class quiz: all the modules",
-    "zh": "课堂大测：所有单元"
+    "en": "Class quiz: all of today's modules",
+    "zh": "课堂小测：今天所有单元"
    },
    "subtitle": {
-    "en": "30 questions from today's modules",
-    "zh": "30 道题，来自今天的单元"
+    "en": "15 questions from today's modules",
+    "zh": "15 道题，来自今天的单元"
    },
    "intro": {
-    "en": "All the questions from today's 6 modules. The ones you get wrong come back at the end.",
-    "zh": "今天 6 个单元的所有题目。做错的题最后会再出现。"
+    "en": "All the questions from today's modules. The ones you get wrong come back at the end.",
+    "zh": "今天所有单元的题目。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions from all of today's modules.",
@@ -9557,11 +9289,11 @@
      "q": "Which is NOT a mineral?",
      "qzh": "哪个不是矿物？",
      "options": [
-      "coal",
       "quartz",
-      "halite"
+      "halite",
+      "coal"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "coal": "煤",
       "quartz": "石英",
@@ -9586,11 +9318,11 @@
      "q": "Streak is...",
      "qzh": "条痕是……",
      "options": [
-      "the color of a mineral's powder",
       "how hard it is",
+      "the color of a mineral's powder",
       "how it shines"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "the color of a mineral's powder": "矿物粉末的颜色",
       "how hard it is": "它有多硬",
@@ -9616,8 +9348,8 @@
      "qzh": "指甲（2.5）能划……",
      "options": [
       "talc (1)",
-      "quartz (7)",
-      "diamond (10)"
+      "diamond (10)",
+      "quartz (7)"
      ],
      "answer": 0,
      "ozh": {
@@ -9644,11 +9376,11 @@
      "q": "Granite forms from...",
      "qzh": "花岗岩由什么形成？",
      "options": [
-      "magma cooling slowly underground",
+      "limestone under pressure",
       "layers of sand",
-      "limestone under pressure"
+      "magma cooling slowly underground"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "magma cooling slowly underground": "在地下慢慢冷却的岩浆",
       "layers of sand": "一层层沙子",
@@ -9674,8 +9406,8 @@
      "qzh": "化石通常在哪里找到？",
      "options": [
       "sedimentary rock",
-      "igneous rock",
-      "metamorphic rock"
+      "metamorphic rock",
+      "igneous rock"
      ],
      "answer": 0,
      "ozh": {
@@ -9695,441 +9427,6 @@
       "metamorphic rock": {
        "en": "Heat and pressure usually destroy fossils.",
        "zh": "高温和压力通常会毁掉化石。"
-      }
-     }
-    },
-    {
-     "q": "Melted rock underground is...",
-     "qzh": "地下熔化的岩石是……",
-     "options": [
-      "magma",
-      "lava",
-      "ash"
-     ],
-     "answer": 0,
-     "ozh": {
-      "magma": "岩浆",
-      "lava": "熔岩",
-      "ash": "火山灰"
-     },
-     "why": {
-      "en": "Underground = magma.",
-      "zh": "地下 = 岩浆。"
-     },
-     "wrong": {
-      "lava": {
-       "en": "Lava is above ground.",
-       "zh": "熔岩在地面上。"
-      },
-      "ash": {
-       "en": "Ash is small solid pieces.",
-       "zh": "火山灰是小的固体碎片。"
-      }
-     }
-    },
-    {
-     "q": "The \"Ring of Fire\" is around the...",
-     "qzh": "\"环太平洋火山带\" 围绕着……",
-     "options": [
-      "Pacific Ocean",
-      "Atlantic Ocean",
-      "Indian Ocean"
-     ],
-     "answer": 0,
-     "ozh": {
-      "Pacific Ocean": "太平洋",
-      "Atlantic Ocean": "大西洋",
-      "Indian Ocean": "印度洋"
-     },
-     "why": {
-      "en": "It circles the Pacific Ocean.",
-      "zh": "它环绕太平洋。"
-     },
-     "wrong": {
-      "Atlantic Ocean": {
-       "en": "The Atlantic has a ridge, but the Ring of Fire is the Pacific.",
-       "zh": "大西洋有洋中脊，但环太平洋火山带在太平洋。"
-      },
-      "Indian Ocean": {
-       "en": "The Ring of Fire is around the Pacific.",
-       "zh": "环太平洋火山带围绕太平洋。"
-      }
-     }
-    },
-    {
-     "q": "Shield volcanoes have...",
-     "qzh": "盾状火山……",
-     "options": [
-      "runny lava and gentle eruptions",
-      "sticky lava and big explosions",
-      "no lava"
-     ],
-     "answer": 0,
-     "ozh": {
-      "runny lava and gentle eruptions": "熔岩稀，喷发温和",
-      "sticky lava and big explosions": "熔岩黏，爆发猛烈",
-      "no lava": "没有熔岩"
-     },
-     "why": {
-      "en": "Runny lava spreads out into a wide, gentle shape.",
-      "zh": "稀的熔岩铺开，形成宽而平缓的形状。"
-     },
-     "wrong": {
-      "sticky lava and big explosions": {
-       "en": "That describes composite volcanoes.",
-       "zh": "那是复式火山。"
-      },
-      "no lava": {
-       "en": "Shield volcanoes have lots of lava.",
-       "zh": "盾状火山有很多熔岩。"
-      }
-     }
-    },
-    {
-     "q": "Most volcanoes are found...",
-     "qzh": "大多数火山在……",
-     "options": [
-      "at the edges of tectonic plates",
-      "in the middle of oceans only",
-      "in deserts"
-     ],
-     "answer": 0,
-     "ozh": {
-      "at the edges of tectonic plates": "板块边缘",
-      "in the middle of oceans only": "只在海洋中间",
-      "in deserts": "在沙漠里"
-     },
-     "why": {
-      "en": "Plate boundaries let magma reach the surface.",
-      "zh": "板块边界让岩浆能到达地面。"
-     },
-     "wrong": {
-      "in the middle of oceans only": {
-       "en": "Hot spots exist, but most are at plate edges.",
-       "zh": "有热点，但大多数在板块边缘。"
-      },
-      "in deserts": {
-       "en": "Deserts are about rainfall, not plates.",
-       "zh": "沙漠和降雨有关，和板块无关。"
-      }
-     }
-    },
-    {
-     "q": "A pyroclastic flow is...",
-     "qzh": "火山碎屑流是……",
-     "options": [
-      "a fast, super-hot cloud of gas and rock",
-      "a slow river of water",
-      "a gentle lava stream"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a fast, super-hot cloud of gas and rock": "快速、极热的气体和岩石云",
-      "a slow river of water": "一条慢慢流的水",
-      "a gentle lava stream": "一股温和的熔岩"
-     },
-     "why": {
-      "en": "It is one of the most dangerous parts of an eruption.",
-      "zh": "它是火山喷发最危险的部分之一。"
-     },
-     "wrong": {
-      "a slow river of water": {
-       "en": "It is not water; it is hot gas and rock.",
-       "zh": "它不是水，是热气体和岩石。"
-      },
-      "a gentle lava stream": {
-       "en": "It is fast and deadly, not gentle.",
-       "zh": "它快速而致命，不温和。"
-      }
-     }
-    },
-    {
-     "q": "Where does an earthquake start underground?",
-     "qzh": "地震在地下从哪里开始？",
-     "options": [
-      "the focus",
-      "the epicenter",
-      "the crater"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the focus": "震源",
-      "the epicenter": "震中",
-      "the crater": "火山口"
-     },
-     "why": {
-      "en": "The focus is the starting point underground.",
-      "zh": "震源是地下的起点。"
-     },
-     "wrong": {
-      "the epicenter": {
-       "en": "The epicenter is on the surface above.",
-       "zh": "震中在上方的地面上。"
-      },
-      "the crater": {
-       "en": "A crater is at the top of a volcano.",
-       "zh": "火山口在火山顶上。"
-      }
-     }
-    },
-    {
-     "q": "A crack in the crust where rocks slip is a...",
-     "qzh": "岩石滑动的地壳裂缝叫……",
-     "options": [
-      "fault",
-      "vent",
-      "plate"
-     ],
-     "answer": 0,
-     "ozh": {
-      "fault": "断层",
-      "vent": "火山管道",
-      "plate": "板块"
-     },
-     "why": {
-      "en": "Rocks slip along a fault.",
-      "zh": "岩石沿断层滑动。"
-     },
-     "wrong": {
-      "vent": {
-       "en": "A vent is a volcano's pipe.",
-       "zh": "火山管道是火山的管子。"
-      },
-      "plate": {
-       "en": "A plate is a huge piece of crust, not the crack.",
-       "zh": "板块是一大块地壳，不是裂缝。"
-      }
-     }
-    },
-    {
-     "q": "Magnitude measures...",
-     "qzh": "震级测量……",
-     "options": [
-      "the energy released",
-      "how long it lasts",
-      "the temperature"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the energy released": "释放的能量",
-      "how long it lasts": "持续多久",
-      "the temperature": "温度"
-     },
-     "why": {
-      "en": "Bigger magnitude = more energy.",
-      "zh": "震级越大 = 能量越多。"
-     },
-     "wrong": {
-      "how long it lasts": {
-       "en": "Duration is different from magnitude.",
-       "zh": "持续时间和震级不一样。"
-      },
-      "the temperature": {
-       "en": "Earthquakes are measured by energy, not temperature.",
-       "zh": "地震用能量来测量，不是温度。"
-      }
-     }
-    },
-    {
-     "q": "Indoors during an earthquake you should...",
-     "qzh": "地震时在室内你应该……",
-     "options": [
-      "drop, cover and hold on",
-      "stand by a window",
-      "use the elevator"
-     ],
-     "answer": 0,
-     "ozh": {
-      "drop, cover and hold on": "趴下、掩护、抓牢",
-      "stand by a window": "站在窗边",
-      "use the elevator": "坐电梯"
-     },
-     "why": {
-      "en": "Protect yourself under something sturdy.",
-      "zh": "躲到结实的东西下面保护自己。"
-     },
-     "wrong": {
-      "stand by a window": {
-       "en": "Glass can break. Stay away from windows.",
-       "zh": "玻璃会碎。要远离窗户。"
-      },
-      "use the elevator": {
-       "en": "Elevators can get stuck. Never use them in an earthquake.",
-       "zh": "电梯可能会卡住。地震时千万别坐。"
-      }
-     }
-    },
-    {
-     "q": "An undersea earthquake near the coast can cause a...",
-     "qzh": "海边附近的海底地震可能引发……",
-     "options": [
-      "tsunami",
-      "tornado",
-      "drought"
-     ],
-     "answer": 0,
-     "ozh": {
-      "tsunami": "海啸",
-      "tornado": "龙卷风",
-      "drought": "干旱"
-     },
-     "why": {
-      "en": "The sea floor moves and pushes up a huge wave.",
-      "zh": "海底移动，推起巨大的浪。"
-     },
-     "wrong": {
-      "tornado": {
-       "en": "Tornadoes come from storms, not earthquakes.",
-       "zh": "龙卷风来自暴风雨，不是地震。"
-      },
-      "drought": {
-       "en": "Droughts come from lack of rain.",
-       "zh": "干旱来自缺雨。"
-      }
-     }
-    },
-    {
-     "q": "A dot plot has dots over 1, 2, 2, 3, 3, 3, 5. What is the mode?",
-     "qzh": "点图上的点在 1、2、2、3、3、3、5 上方。众数是多少？",
-     "options": [
-      "3",
-      "5",
-      "4"
-     ],
-     "answer": 0,
-     "ozh": {
-      "3": "3",
-      "5": "5",
-      "4": "4"
-     },
-     "why": {
-      "en": "3 has the tallest stack (3 dots).",
-      "zh": "3 的那叠最高（3 个点）。"
-     },
-     "wrong": {
-      "5": {
-       "en": "5 is the largest value, with only 1 dot.",
-       "zh": "5 是最大值，只有 1 个点。"
-      },
-      "4": {
-       "en": "4 is the range (5 − 1).",
-       "zh": "4 是极差（5 − 1）。"
-      }
-     }
-    },
-    {
-     "q": "Same dot plot (1, 2, 2, 3, 3, 3, 5). How many data values are there?",
-     "qzh": "同一个点图（1、2、2、3、3、3、5）。有多少个数据？",
-     "options": [
-      "7",
-      "5",
-      "19"
-     ],
-     "answer": 0,
-     "ozh": {
-      "7": "7",
-      "5": "5",
-      "19": "19"
-     },
-     "why": {
-      "en": "Count the dots: 7.",
-      "zh": "数点：7 个。"
-     },
-     "wrong": {
-      "5": {
-       "en": "5 is the biggest value. Count every dot.",
-       "zh": "5 是最大值。要数每个点。"
-      },
-      "19": {
-       "en": "19 is the sum of the values.",
-       "zh": "19 是这些值的总和。"
-      }
-     }
-    },
-    {
-     "q": "Tallies show 2 groups of five and 4 more. Frequency?",
-     "qzh": "画记显示 2 组五个再加 4 个。频数是多少？",
-     "options": [
-      "14",
-      "6",
-      "9"
-     ],
-     "answer": 0,
-     "ozh": {
-      "14": "14",
-      "6": "6",
-      "9": "9"
-     },
-     "why": {
-      "en": "5 + 5 + 4 = 14.",
-      "zh": "5 + 5 + 4 = 14。"
-     },
-     "wrong": {
-      "6": {
-       "en": "That counts each group as 1. Each group is 5.",
-       "zh": "这是把每组算成 1 了。每组是 5。"
-      },
-      "9": {
-       "en": "9 = 5 + 4 forgets one group of five.",
-       "zh": "9 = 5 + 4 漏了一组五个。"
-      }
-     }
-    },
-    {
-     "q": "15 out of 50 chose swimming. What percent?",
-     "qzh": "50 人中 15 人选游泳。是百分之几？",
-     "options": [
-      "30%",
-      "15%",
-      "35%"
-     ],
-     "answer": 0,
-     "ozh": {
-      "30%": "30%",
-      "15%": "15%",
-      "35%": "35%"
-     },
-     "why": {
-      "en": "15/50 = 30/100 = 30%.",
-      "zh": "15/50 = 30/100 = 30%。"
-     },
-     "wrong": {
-      "15%": {
-       "en": "15% would be 15 out of 100.",
-       "zh": "15% 是 100 中的 15。"
-      },
-      "35%": {
-       "en": "35 is 50 − 15, the people who did not choose swimming.",
-       "zh": "35 是 50 − 15，是没选游泳的人。"
-      }
-     }
-    },
-    {
-     "q": "\"Frequency\" means...",
-     "qzh": "\"frequency\" 的意思是……",
-     "options": [
-      "how many times something happens",
-      "the biggest value",
-      "the middle value"
-     ],
-     "answer": 0,
-     "ozh": {
-      "how many times something happens": "某事发生了多少次",
-      "the biggest value": "最大的值",
-      "the middle value": "中间的值"
-     },
-     "why": {
-      "en": "Frequency is a count of how often.",
-      "zh": "频数是出现次数的计数。"
-     },
-     "wrong": {
-      "the biggest value": {
-       "en": "That is the maximum.",
-       "zh": "那是最大值。"
-      },
-      "the middle value": {
-       "en": "That is the median.",
-       "zh": "那是中位数。"
       }
      }
     },
@@ -10166,11 +9463,11 @@
      "q": "Pool ages 0-9: 6, 10-19: 9, 20-29: 4, 30-39: 2. How many people in total?",
      "qzh": "游泳池年龄 0-9 岁：6，10-19 岁：9，20-29 岁：4，30-39 岁：2。总共多少人？",
      "options": [
+      "4",
       "21",
-      "9",
-      "4"
+      "9"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "21": "21",
       "9": "9",
@@ -10195,11 +9492,11 @@
      "q": "Same data. Which interval has the most people?",
      "qzh": "同样的数据。哪个区间人最多？",
      "options": [
-      "10-19",
+      "30-39",
       "0-9",
-      "30-39"
+      "10-19"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "10-19": "10-19",
       "0-9": "0-9",
@@ -10224,11 +9521,11 @@
      "q": "Scores 55, 62, 68, 71, 74, 79, 83. How many in 60-69?",
      "qzh": "分数 55、62、68、71、74、79、83。60-69 里有几个？",
      "options": [
-      "2",
+      "3",
       "1",
-      "3"
+      "2"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "2": "2",
       "1": "1",
@@ -10254,8 +9551,8 @@
      "qzh": "哪组区间适合直方图？",
      "options": [
       "0-9, 10-19, 20-29",
-      "0-9, 10-29, 30-31",
-      "0-5, 10-15, 20-25"
+      "0-5, 10-15, 20-25",
+      "0-9, 10-29, 30-31"
      ],
      "answer": 0,
      "ozh": {
@@ -10279,159 +9576,189 @@
      }
     },
     {
-     "q": "Loy Krathong is in...",
-     "qzh": "水灯节在……",
+     "q": "Urban means...",
      "options": [
-      "November",
-      "April",
-      "January"
+      "in a town or city",
+      "in the countryside",
+      "in the sea",
+      "in the mountains only"
      ],
      "answer": 0,
-     "ozh": {
-      "November": "十一月",
-      "April": "四月",
-      "January": "一月"
-     },
      "why": {
-      "en": "It is on the full moon of the 12th Thai lunar month, usually November.",
-      "zh": "它在泰历十二月的满月，通常是十一月。"
+      "en": "Urban = town or city.",
+      "zh": "urban = 城镇或城市。"
      },
      "wrong": {
-      "April": {
-       "en": "April is Songkran.",
-       "zh": "四月是宋干节。"
+      "in the countryside": {
+       "en": "That is rural.",
+       "zh": "那是 rural（乡村的）。"
       },
-      "January": {
-       "en": "January is the normal New Year.",
-       "zh": "一月是普通新年。"
+      "in the sea": {
+       "en": "Urban is about towns and cities.",
+       "zh": "urban 指城镇和城市。"
+      },
+      "in the mountains only": {
+       "en": "Urban is about towns and cities.",
+       "zh": "urban 指城镇和城市。"
       }
+     },
+     "qzh": "urban 的意思是……",
+     "ozh": {
+      "in a town or city": "在城镇或城市",
+      "in the countryside": "在乡下",
+      "in the sea": "在海里",
+      "in the mountains only": "只在山上"
      }
     },
     {
-     "q": "Hari Raya celebrates the end of...",
-     "qzh": "开斋节庆祝什么结束？",
+     "q": "A village with rice fields is...",
      "options": [
-      "Ramadan",
-      "the rainy season",
-      "the school year"
+      "a factory",
+      "rural",
+      "a capital city",
+      "urban"
      ],
-     "answer": 0,
-     "ozh": {
-      "Ramadan": "斋月",
-      "the rainy season": "雨季",
-      "the school year": "学年"
-     },
+     "answer": 1,
      "why": {
-      "en": "Ramadan is the Muslim month of fasting.",
-      "zh": "斋月是穆斯林的斋戒月。"
+      "en": "Farms and villages are rural.",
+      "zh": "农田和村庄是乡村的。"
      },
      "wrong": {
-      "the rainy season": {
-       "en": "It is a religious festival, not a weather one.",
-       "zh": "它是宗教节日，不是天气节日。"
+      "urban": {
+       "en": "Urban means city.",
+       "zh": "urban 指城市。"
       },
-      "the school year": {
-       "en": "It is a religious festival, not a school one.",
-       "zh": "它是宗教节日，不是学校的。"
+      "a capital city": {
+       "en": "A capital is a big city.",
+       "zh": "首都是大城市。"
+      },
+      "a factory": {
+       "en": "A factory is a building, not a village.",
+       "zh": "工厂是建筑，不是村庄。"
       }
+     },
+     "qzh": "有稻田的村庄是……",
+     "ozh": {
+      "rural": "乡村的",
+      "urban": "城市的",
+      "a capital city": "首都",
+      "a factory": "工厂"
      }
     },
     {
-     "q": "A parol is a...",
-     "qzh": "parol 是……",
+     "q": "Migration means...",
      "options": [
-      "Filipino Christmas star lantern",
-      "Thai floating boat",
-      "Vietnamese rice cake"
+      "going on a short holiday",
+      "moving to live in another place",
+      "planting rice",
+      "building a road"
      ],
-     "answer": 0,
-     "ozh": {
-      "Filipino Christmas star lantern": "菲律宾圣诞星形灯笼",
-      "Thai floating boat": "泰国漂浮小船",
-      "Vietnamese rice cake": "越南米糕"
-     },
+     "answer": 1,
      "why": {
-      "en": "Parols light up the Philippines at Christmas.",
-      "zh": "圣诞节时 parol 照亮菲律宾。"
+      "en": "Migration = moving to live somewhere else.",
+      "zh": "迁移 = 搬到别处住。"
      },
      "wrong": {
-      "Thai floating boat": {
-       "en": "That is a krathong.",
-       "zh": "那是 krathong。"
+      "going on a short holiday": {
+       "en": "A holiday is short. Migration is moving to live.",
+       "zh": "度假是短的。迁移是搬去住。"
       },
-      "Vietnamese rice cake": {
-       "en": "Rice cakes are eaten at Tet.",
-       "zh": "米糕是在 Tet 吃的。"
+      "planting rice": {
+       "en": "That is farming.",
+       "zh": "那是种地。"
+      },
+      "building a road": {
+       "en": "That is building.",
+       "zh": "那是修建。"
       }
+     },
+     "qzh": "migration 的意思是……",
+     "ozh": {
+      "moving to live in another place": "搬到别的地方去住",
+      "going on a short holiday": "短期度假",
+      "planting rice": "种稻",
+      "building a road": "修路"
      }
     },
     {
-     "q": "Nasi lemak (coconut rice) comes from...",
-     "qzh": "椰浆饭来自……",
+     "q": "Why do many people move to cities?",
      "options": [
-      "Malaysia",
-      "Vietnam",
-      "Thailand"
+      "to find more rice fields",
+      "to find jobs",
+      "to get away from shops",
+      "because cities are quiet"
      ],
-     "answer": 0,
-     "ozh": {
-      "Malaysia": "马来西亚",
-      "Vietnam": "越南",
-      "Thailand": "泰国"
-     },
+     "answer": 1,
      "why": {
-      "en": "Nasi lemak is Malaysia's favorite breakfast.",
-      "zh": "椰浆饭是马来西亚最受欢迎的早餐。"
+      "en": "Cities have many jobs.",
+      "zh": "城市有很多工作。"
      },
      "wrong": {
-      "Vietnam": {
-       "en": "Vietnam is famous for pho.",
-       "zh": "越南以河粉出名。"
+      "to find more rice fields": {
+       "en": "Rice fields are in the countryside.",
+       "zh": "稻田在乡下。"
       },
-      "Thailand": {
-       "en": "Thailand is famous for pad thai.",
-       "zh": "泰国以泰式炒河粉出名。"
+      "to get away from shops": {
+       "en": "Cities have more shops, not fewer.",
+       "zh": "城市商店更多，不是更少。"
+      },
+      "because cities are quiet": {
+       "en": "Cities are busy, not quiet.",
+       "zh": "城市很热闹，不安静。"
       }
+     },
+     "qzh": "为什么很多人搬到城市？",
+     "ozh": {
+      "to find jobs": "找工作",
+      "to find more rice fields": "找更多稻田",
+      "to get away from shops": "为了远离商店",
+      "because cities are quiet": "因为城市很安静"
      }
     },
     {
-     "q": "Why is rice the main food across ASEAN?",
-     "qzh": "为什么米饭是东盟的主食？",
+     "q": "Which is a problem in crowded cities?",
      "options": [
-      "Hot, wet monsoon weather suits rice",
-      "It snows a lot",
-      "The land is all desert"
+      "no buildings",
+      "traffic jams",
+      "too few people",
+      "too much space"
      ],
-     "answer": 0,
-     "ozh": {
-      "Hot, wet monsoon weather suits rice": "炎热湿润的季风天气适合水稻",
-      "It snows a lot": "经常下雪",
-      "The land is all desert": "土地全是沙漠"
-     },
+     "answer": 1,
      "why": {
-      "en": "Rice needs heat and lots of water.",
-      "zh": "水稻需要高温和大量的水。"
+      "en": "Many cars cause traffic jams.",
+      "zh": "车多会堵车。"
      },
      "wrong": {
-      "It snows a lot": {
-       "en": "ASEAN is tropical and almost never has snow.",
-       "zh": "东盟是热带，几乎不下雪。"
+      "too much space": {
+       "en": "Crowded cities have little space.",
+       "zh": "拥挤的城市空间少。"
       },
-      "The land is all desert": {
-       "en": "ASEAN is green and wet, not desert.",
-       "zh": "东盟又绿又湿润，不是沙漠。"
+      "too few people": {
+       "en": "Crowded means many people.",
+       "zh": "拥挤就是人多。"
+      },
+      "no buildings": {
+       "en": "Cities have lots of buildings.",
+       "zh": "城市有很多建筑。"
       }
+     },
+     "qzh": "哪个是拥挤城市的问题？",
+     "ozh": {
+      "traffic jams": "堵车",
+      "too much space": "空间太大",
+      "too few people": "人太少",
+      "no buildings": "没有建筑"
      }
     }
    ]
   },
   {
-   "id": "mod-20270109-1",
+   "id": "i11-20270109-1",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: English: Writing a Paragraph",
-    "zh": "小测：英语：写一个段落"
+    "en": "Quiz: Volcanoes",
+    "zh": "小测：火山"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -10442,164 +9769,164 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on English: Writing a Paragraph.",
-    "zh": "我现在能回答关于英语：写一个段落的问题。"
+    "en": "I can now answer questions on Volcanoes.",
+    "zh": "我现在能回答关于火山的问题。"
    },
    "questions": [
     {
-     "q": "Where does the topic sentence usually go?",
-     "qzh": "主题句通常放在哪里？",
+     "q": "Melted rock underground is...",
+     "qzh": "地下熔化的岩石是……",
      "options": [
-      "at the start",
-      "in the middle",
-      "at the end"
+      "ash",
+      "lava",
+      "magma"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
-      "at the start": "开头",
-      "in the middle": "中间",
-      "at the end": "结尾"
+      "magma": "岩浆",
+      "lava": "熔岩",
+      "ash": "火山灰"
      },
      "why": {
-      "en": "It tells the reader the main idea first.",
-      "zh": "它先告诉读者主要意思。"
+      "en": "Underground = magma.",
+      "zh": "地下 = 岩浆。"
      },
      "wrong": {
-      "in the middle": {
-       "en": "The middle has the supporting details.",
-       "zh": "中间是支持的细节。"
+      "lava": {
+       "en": "Lava is above ground.",
+       "zh": "熔岩在地面上。"
       },
-      "at the end": {
-       "en": "The end has the closing sentence.",
-       "zh": "结尾是结尾句。"
+      "ash": {
+       "en": "Ash is small solid pieces.",
+       "zh": "火山灰是小的固体碎片。"
       }
      }
     },
     {
-     "q": "Which is a linking word?",
-     "qzh": "哪个是连接词？",
+     "q": "The \"Ring of Fire\" is around the...",
+     "qzh": "\"环太平洋火山带\" 围绕着……",
      "options": [
-      "In addition",
-      "Elephant",
-      "Quickly"
+      "Indian Ocean",
+      "Atlantic Ocean",
+      "Pacific Ocean"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
-      "In addition": "In addition",
-      "Elephant": "Elephant",
-      "Quickly": "Quickly"
+      "Pacific Ocean": "太平洋",
+      "Atlantic Ocean": "大西洋",
+      "Indian Ocean": "印度洋"
      },
      "why": {
-      "en": "\"In addition\" joins ideas together.",
-      "zh": "\"In addition\" 把意思连在一起。"
+      "en": "It circles the Pacific Ocean.",
+      "zh": "它环绕太平洋。"
      },
      "wrong": {
-      "Elephant": {
-       "en": "That is a noun, not a linking word.",
-       "zh": "那是名词，不是连接词。"
+      "Atlantic Ocean": {
+       "en": "The Atlantic has a ridge, but the Ring of Fire is the Pacific.",
+       "zh": "大西洋有洋中脊，但环太平洋火山带在太平洋。"
       },
-      "Quickly": {
-       "en": "That is an adverb describing how something is done.",
-       "zh": "那是描述怎样做事的副词。"
+      "Indian Ocean": {
+       "en": "The Ring of Fire is around the Pacific.",
+       "zh": "环太平洋火山带围绕太平洋。"
       }
      }
     },
     {
-     "q": "A paragraph about healthy food. Which sentence does NOT belong?",
-     "qzh": "关于健康食物的段落，哪句话不属于这里？",
+     "q": "Shield volcanoes have...",
+     "qzh": "盾状火山……",
      "options": [
-      "My favorite singer is very tall.",
-      "Fruit gives us vitamins.",
-      "Vegetables help us grow."
+      "sticky lava and big explosions",
+      "no lava",
+      "runny lava and gentle eruptions"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
-      "My favorite singer is very tall.": "My favorite singer is very tall.",
-      "Fruit gives us vitamins.": "Fruit gives us vitamins.",
-      "Vegetables help us grow.": "Vegetables help us grow."
+      "runny lava and gentle eruptions": "熔岩稀，喷发温和",
+      "sticky lava and big explosions": "熔岩黏，爆发猛烈",
+      "no lava": "没有熔岩"
      },
      "why": {
-      "en": "A singer's height is off topic.",
-      "zh": "歌手的身高和主题无关。"
+      "en": "Runny lava spreads out into a wide, gentle shape.",
+      "zh": "稀的熔岩铺开，形成宽而平缓的形状。"
      },
      "wrong": {
-      "Fruit gives us vitamins.": {
-       "en": "That is about healthy food, so it belongs.",
-       "zh": "那是关于健康食物的，所以属于这里。"
+      "sticky lava and big explosions": {
+       "en": "That describes composite volcanoes.",
+       "zh": "那是复式火山。"
       },
-      "Vegetables help us grow.": {
-       "en": "That is about healthy food, so it belongs.",
-       "zh": "那是关于健康食物的，所以属于这里。"
+      "no lava": {
+       "en": "Shield volcanoes have lots of lava.",
+       "zh": "盾状火山有很多熔岩。"
       }
      }
     },
     {
-     "q": "Choose the correct sentence.",
-     "qzh": "选出正确的句子。",
+     "q": "Most volcanoes are found...",
+     "qzh": "大多数火山在……",
      "options": [
-      "The dolphins are very clever.",
-      "The dolphins is very clever.",
-      "The dolphins am very clever."
+      "in deserts",
+      "in the middle of oceans only",
+      "at the edges of tectonic plates"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
-      "The dolphins are very clever.": "The dolphins are very clever.",
-      "The dolphins is very clever.": "The dolphins is very clever.",
-      "The dolphins am very clever.": "The dolphins am very clever."
+      "at the edges of tectonic plates": "板块边缘",
+      "in the middle of oceans only": "只在海洋中间",
+      "in deserts": "在沙漠里"
      },
      "why": {
-      "en": "Dolphins is plural, so use \"are\".",
-      "zh": "dolphins 是复数，所以用 \"are\"。"
+      "en": "Plate boundaries let magma reach the surface.",
+      "zh": "板块边界让岩浆能到达地面。"
      },
      "wrong": {
-      "The dolphins is very clever.": {
-       "en": "\"Is\" is for one thing. Dolphins is plural.",
-       "zh": "\"is\" 用于一个东西。dolphins 是复数。"
+      "in the middle of oceans only": {
+       "en": "Hot spots exist, but most are at plate edges.",
+       "zh": "有热点，但大多数在板块边缘。"
       },
-      "The dolphins am very clever.": {
-       "en": "\"Am\" is only used with \"I\".",
-       "zh": "\"am\" 只和 \"I\" 一起用。"
+      "in deserts": {
+       "en": "Deserts are about rainfall, not plates.",
+       "zh": "沙漠和降雨有关，和板块无关。"
       }
      }
     },
     {
-     "q": "A good closing sentence...",
-     "qzh": "好的结尾句……",
+     "q": "A pyroclastic flow is...",
+     "qzh": "火山碎屑流是……",
      "options": [
-      "repeats the main idea in new words",
-      "starts a brand new topic",
-      "is the same as the topic sentence word for word"
+      "a gentle lava stream",
+      "a slow river of water",
+      "a fast, super-hot cloud of gas and rock"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
-      "repeats the main idea in new words": "用新的词重复主要意思",
-      "starts a brand new topic": "开始一个全新的主题",
-      "is the same as the topic sentence word for word": "和主题句一字不差"
+      "a fast, super-hot cloud of gas and rock": "快速、极热的气体和岩石云",
+      "a slow river of water": "一条慢慢流的水",
+      "a gentle lava stream": "一股温和的熔岩"
      },
      "why": {
-      "en": "It wraps up the paragraph without copying.",
-      "zh": "它总结段落，但不照抄。"
+      "en": "It is one of the most dangerous parts of an eruption.",
+      "zh": "它是火山喷发最危险的部分之一。"
      },
      "wrong": {
-      "starts a brand new topic": {
-       "en": "A new topic needs a new paragraph.",
-       "zh": "新主题需要新段落。"
+      "a slow river of water": {
+       "en": "It is not water; it is hot gas and rock.",
+       "zh": "它不是水，是热气体和岩石。"
       },
-      "is the same as the topic sentence word for word": {
-       "en": "Use new words, do not copy.",
-       "zh": "要用新的词，不要照抄。"
+      "a gentle lava stream": {
+       "en": "It is fast and deadly, not gentle.",
+       "zh": "它快速而致命，不温和。"
       }
      }
     }
    ]
   },
   {
-   "id": "mod-20270110-1",
+   "id": "i11-20270109-2",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Health: Healthy Eating",
-    "zh": "小测：健康：健康饮食"
+    "en": "Quiz: Statistical Questions and Outliers",
+    "zh": "小测：统计问题和异常值"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -10610,153 +9937,945 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Health: Healthy Eating.",
-    "zh": "我现在能回答关于健康：健康饮食的问题。"
+    "en": "I can now spot statistical questions and outliers, and choose mean or median.",
+    "zh": "我现在能找出统计问题和异常值，并选择用平均数还是中位数。"
    },
    "questions": [
     {
-     "q": "Which food is mostly protein?",
-     "qzh": "哪种食物主要是蛋白质？",
+     "q": "Which is a statistical question?",
      "options": [
-      "eggs",
-      "rice",
-      "apples"
+      "How old is Tom today?",
+      "How many pets do students in my class have?",
+      "How many pets does Emma have?",
+      "What is 5 + 3?"
      ],
-     "answer": 0,
-     "ozh": {
-      "eggs": "鸡蛋",
-      "rice": "米饭",
-      "apples": "苹果"
-     },
+     "answer": 1,
      "why": {
-      "en": "Eggs build and repair the body.",
-      "zh": "鸡蛋帮助构建和修复身体。"
+      "en": "Many students, many different answers: you collect data.",
+      "zh": "很多同学，很多不同答案：要收集数据。"
      },
      "wrong": {
-      "rice": {
-       "en": "Rice is mostly carbohydrate (energy).",
-       "zh": "米饭主要是碳水化合物（能量）。"
+      "How many pets does Emma have?": {
+       "en": "Only one answer: Emma’s number.",
+       "zh": "只有一个答案：Emma 的数量。"
       },
-      "apples": {
-       "en": "Apples give vitamins and fiber.",
-       "zh": "苹果提供维生素和膳食纤维。"
+      "What is 5 + 3?": {
+       "en": "5 + 3 always equals 8. One answer.",
+       "zh": "5 + 3 永远等于 8。一个答案。"
+      },
+      "How old is Tom today?": {
+       "en": "Tom has one age. One answer.",
+       "zh": "Tom 只有一个年龄。一个答案。"
+      }
+     },
+     "qzh": "哪一个是统计问题？",
+     "ozh": {
+      "How many pets do students in my class have?": "我们班同学有几只宠物？",
+      "How many pets does Emma have?": "Emma 有几只宠物？",
+      "What is 5 + 3?": "5 + 3 等于几？",
+      "How old is Tom today?": "Tom 今天几岁？"
+     }
+    },
+    {
+     "q": "In 7, 8, 8, 9, 30, which number is the outlier?",
+     "options": [
+      "7",
+      "9",
+      "30",
+      "8"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "30 is far from all the others.",
+      "zh": "30 离其他数都很远。"
+     },
+     "wrong": {
+      "7": {
+       "en": "7 is close to the others.",
+       "zh": "7 和其他数很接近。"
+      },
+      "8": {
+       "en": "8 is in the middle of the group.",
+       "zh": "8 在这组数中间。"
+      },
+      "9": {
+       "en": "9 is close to 7 and 8.",
+       "zh": "9 和 7、8 很接近。"
+      }
+     },
+     "qzh": "在 7、8、8、9、30 里，哪个数是异常值？",
+     "ozh": {
+      "30": "30",
+      "7": "7",
+      "8": "8",
+      "9": "9"
+     }
+    },
+    {
+     "q": "What is the median of 2, 3, 3, 4, 50?",
+     "options": [
+      "48",
+      "12.4",
+      "50",
+      "3"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "In order, the middle (3rd) number is 3.",
+      "zh": "排好顺序，中间（第 3 个）数是 3。"
+     },
+     "wrong": {
+      "12.4": {
+       "en": "12.4 is the mean: 62 ÷ 5. The median is the middle number, 3.",
+       "zh": "12.4 是平均数：62 ÷ 5。中位数是中间的数 3。"
+      },
+      "50": {
+       "en": "50 is the biggest number, the outlier.",
+       "zh": "50 是最大的数，是异常值。"
+      },
+      "48": {
+       "en": "48 is the range: 50 − 2.",
+       "zh": "48 是极差：50 − 2。"
+      }
+     },
+     "qzh": "2、3、3、4、50 的中位数是多少？",
+     "ozh": {
+      "3": "3",
+      "12.4": "12.4",
+      "50": "50",
+      "48": "48"
+     }
+    },
+    {
+     "q": "A set of data has an outlier. Which middle value is usually better?",
+     "options": [
+      "the range",
+      "the biggest number",
+      "the median",
+      "the mean"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "An outlier pulls the mean, but the median stays in the middle.",
+      "zh": "异常值会拉偏平均数，但中位数还在中间。"
+     },
+     "wrong": {
+      "the mean": {
+       "en": "The outlier pulls the mean away from most of the data.",
+       "zh": "异常值会把平均数拉离大部分数据。"
+      },
+      "the biggest number": {
+       "en": "The biggest number may be the outlier itself.",
+       "zh": "最大的数可能就是异常值。"
+      },
+      "the range": {
+       "en": "The range shows spread, not the middle.",
+       "zh": "极差表示分散程度，不是中间值。"
+      }
+     },
+     "qzh": "一组数据有异常值。通常哪个中间值更好？",
+     "ozh": {
+      "the median": "中位数",
+      "the mean": "平均数",
+      "the biggest number": "最大的数",
+      "the range": "极差"
+     }
+    },
+    {
+     "q": "What is the mean of 6, 8 and 10?",
+     "options": [
+      "8",
+      "3",
+      "10",
+      "24"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "6 + 8 + 10 = 24, and 24 ÷ 3 = 8.",
+      "zh": "6 + 8 + 10 = 24，24 ÷ 3 = 8。"
+     },
+     "wrong": {
+      "24": {
+       "en": "24 is the sum. Divide by 3: 24 ÷ 3 = 8.",
+       "zh": "24 是总和。再除以 3：24 ÷ 3 = 8。"
+      },
+      "3": {
+       "en": "3 is how many numbers there are. Mean = 24 ÷ 3 = 8.",
+       "zh": "3 是数的个数。平均数 = 24 ÷ 3 = 8。"
+      },
+      "10": {
+       "en": "10 is the biggest number. Mean = 24 ÷ 3 = 8.",
+       "zh": "10 是最大的数。平均数 = 24 ÷ 3 = 8。"
+      }
+     },
+     "qzh": "6、8、10 的平均数是多少？",
+     "ozh": {
+      "8": "8",
+      "24": "24",
+      "3": "3",
+      "10": "10"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20270109-3",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Transport and Communication in ASEAN",
+    "zh": "小测：东盟的交通和通讯"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now explain how transport and communication link ASEAN countries.",
+    "zh": "我现在能解释交通和通讯怎样连接东盟国家。"
+   },
+   "questions": [
+    {
+     "q": "Transport means...",
+     "options": [
+      "sharing information",
+      "making laws",
+      "growing food",
+      "moving people and goods from place to place"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Transport = moving people and goods.",
+      "zh": "交通运输 = 运送人和货物。"
+     },
+     "wrong": {
+      "sharing information": {
+       "en": "That is communication.",
+       "zh": "那是通讯。"
+      },
+      "growing food": {
+       "en": "That is farming.",
+       "zh": "那是农业。"
+      },
+      "making laws": {
+       "en": "That is the government’s job.",
+       "zh": "那是政府的事。"
+      }
+     },
+     "qzh": "交通运输的意思是……",
+     "ozh": {
+      "moving people and goods from place to place": "把人和货物从一个地方运到另一个地方",
+      "sharing information": "分享信息",
+      "growing food": "种粮食",
+      "making laws": "制定法律"
+     }
+    },
+    {
+     "q": "Which is usually cheapest for very heavy goods?",
+     "options": [
+      "taxi",
+      "motorbike",
+      "ship",
+      "plane"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Ships carry huge loads cheaply.",
+      "zh": "轮船能便宜地运大货。"
+     },
+     "wrong": {
+      "plane": {
+       "en": "Planes are fast but expensive.",
+       "zh": "飞机快但很贵。"
+      },
+      "motorbike": {
+       "en": "A motorbike cannot carry heavy loads.",
+       "zh": "摩托车运不了重货。"
+      },
+      "taxi": {
+       "en": "A taxi is for people, not heavy goods.",
+       "zh": "出租车是载人的，不是运重货的。"
+      }
+     },
+     "qzh": "运非常重的货，通常哪种最便宜？",
+     "ozh": {
+      "ship": "轮船",
+      "plane": "飞机",
+      "motorbike": "摩托车",
+      "taxi": "出租车"
+     }
+    },
+    {
+     "q": "Laos is landlocked. This means it has...",
+     "options": [
+      "no sea coast",
+      "no roads",
+      "many islands",
+      "no rivers"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Landlocked = land all around, no sea.",
+      "zh": "内陆国 = 四周是陆地，没有海。"
+     },
+     "wrong": {
+      "many islands": {
+       "en": "That is like Indonesia.",
+       "zh": "那像印度尼西亚。"
+      },
+      "no rivers": {
+       "en": "Laos has the Mekong River.",
+       "zh": "老挝有湄公河。"
+      },
+      "no roads": {
+       "en": "Laos has roads and a railway.",
+       "zh": "老挝有公路和铁路。"
+      }
+     },
+     "qzh": "老挝是内陆国。这表示它……",
+     "ozh": {
+      "no sea coast": "没有海岸",
+      "many islands": "有很多岛",
+      "no rivers": "没有河",
+      "no roads": "没有路"
+     }
+    },
+    {
+     "q": "Communication means...",
+     "options": [
+      "moving heavy goods",
+      "sharing information",
+      "planting trees",
+      "building bridges"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Phones, internet and TV share information.",
+      "zh": "手机、互联网和电视分享信息。"
+     },
+     "wrong": {
+      "moving heavy goods": {
+       "en": "That is transport.",
+       "zh": "那是交通运输。"
+      },
+      "building bridges": {
+       "en": "That is building.",
+       "zh": "那是建设。"
+      },
+      "planting trees": {
+       "en": "That is planting.",
+       "zh": "那是种植。"
+      }
+     },
+     "qzh": "通讯的意思是……",
+     "ozh": {
+      "sharing information": "分享信息",
+      "moving heavy goods": "运重货",
+      "building bridges": "建桥",
+      "planting trees": "种树"
+     }
+    },
+    {
+     "q": "Which should you NOT share online with strangers?",
+     "options": [
+      "your password",
+      "your favourite food",
+      "your favourite colour",
+      "your favourite animal"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Never share your password.",
+      "zh": "千万不要分享密码。"
+     },
+     "wrong": {
+      "your favourite colour": {
+       "en": "That is harmless. Your password must stay secret.",
+       "zh": "那没关系。密码一定要保密。"
+      },
+      "your favourite animal": {
+       "en": "That is harmless. Your password must stay secret.",
+       "zh": "那没关系。密码一定要保密。"
+      },
+      "your favourite food": {
+       "en": "That is harmless. Your password must stay secret.",
+       "zh": "那没关系。密码一定要保密。"
+      }
+     },
+     "qzh": "网上不应该把什么告诉陌生人？",
+     "ozh": {
+      "your password": "你的密码",
+      "your favourite colour": "你最喜欢的颜色",
+      "your favourite animal": "你最喜欢的动物",
+      "your favourite food": "你最喜欢的食物"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20270110-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Earthquakes",
+    "zh": "小测：地震"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Earthquakes.",
+    "zh": "我现在能回答关于地震的问题。"
+   },
+   "questions": [
+    {
+     "q": "Where does an earthquake start underground?",
+     "qzh": "地震在地下从哪里开始？",
+     "options": [
+      "the epicenter",
+      "the focus",
+      "the crater"
+     ],
+     "answer": 1,
+     "ozh": {
+      "the focus": "震源",
+      "the epicenter": "震中",
+      "the crater": "火山口"
+     },
+     "why": {
+      "en": "The focus is the starting point underground.",
+      "zh": "震源是地下的起点。"
+     },
+     "wrong": {
+      "the epicenter": {
+       "en": "The epicenter is on the surface above.",
+       "zh": "震中在上方的地面上。"
+      },
+      "the crater": {
+       "en": "A crater is at the top of a volcano.",
+       "zh": "火山口在火山顶上。"
       }
      }
     },
     {
-     "q": "Carbohydrates mainly give us...",
-     "qzh": "碳水化合物主要给我们……",
+     "q": "A crack in the crust where rocks slip is a...",
+     "qzh": "岩石滑动的地壳裂缝叫……",
      "options": [
-      "energy",
-      "strong bones",
-      "vitamin C"
+      "fault",
+      "plate",
+      "vent"
      ],
      "answer": 0,
      "ozh": {
-      "energy": "能量",
-      "strong bones": "强壮的骨骼",
-      "vitamin C": "维生素 C"
+      "fault": "断层",
+      "vent": "火山管道",
+      "plate": "板块"
      },
      "why": {
-      "en": "Rice, bread and noodles are the body's fuel.",
-      "zh": "米饭、面包和面条是身体的燃料。"
+      "en": "Rocks slip along a fault.",
+      "zh": "岩石沿断层滑动。"
      },
      "wrong": {
-      "strong bones": {
-       "en": "Calcium gives strong bones.",
-       "zh": "钙让骨骼强壮。"
+      "vent": {
+       "en": "A vent is a volcano's pipe.",
+       "zh": "火山管道是火山的管子。"
       },
-      "vitamin C": {
-       "en": "Vitamin C comes from fruit like oranges.",
-       "zh": "维生素 C 来自橙子之类的水果。"
+      "plate": {
+       "en": "A plate is a huge piece of crust, not the crack.",
+       "zh": "板块是一大块地壳，不是裂缝。"
       }
      }
     },
     {
-     "q": "On a healthy plate, a quarter is grains. What fraction is protein?",
-     "qzh": "健康餐盘里四分之一是谷物，蛋白质占几分之几？",
+     "q": "Magnitude measures...",
+     "qzh": "震级测量……",
      "options": [
-      "a quarter",
-      "a half",
-      "three quarters"
+      "the temperature",
+      "the energy released",
+      "how long it lasts"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "a quarter": "四分之一",
-      "a half": "一半",
-      "three quarters": "四分之三"
+      "the energy released": "释放的能量",
+      "how long it lasts": "持续多久",
+      "the temperature": "温度"
      },
      "why": {
-      "en": "½ veg and fruit + ¼ grains + ¼ protein = 1 whole plate.",
-      "zh": "½ 蔬菜水果 + ¼ 谷物 + ¼ 蛋白质 = 1 整个餐盘。"
+      "en": "Bigger magnitude = more energy.",
+      "zh": "震级越大 = 能量越多。"
      },
      "wrong": {
-      "a half": {
-       "en": "Half is for vegetables and fruit.",
-       "zh": "一半是蔬菜和水果。"
+      "how long it lasts": {
+       "en": "Duration is different from magnitude.",
+       "zh": "持续时间和震级不一样。"
       },
-      "three quarters": {
-       "en": "That leaves no room for vegetables.",
-       "zh": "那样就没有蔬菜的位置了。"
+      "the temperature": {
+       "en": "Earthquakes are measured by energy, not temperature.",
+       "zh": "地震用能量来测量，不是温度。"
       }
      }
     },
     {
-     "q": "Which is the smartest after-school snack?",
-     "qzh": "哪种是最聪明的放学后零食？",
+     "q": "Indoors during an earthquake you should...",
+     "qzh": "地震时在室内你应该……",
      "options": [
-      "yogurt and fruit",
-      "a bag of candy",
-      "a large soda"
+      "stand by a window",
+      "drop, cover and hold on",
+      "use the elevator"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "yogurt and fruit": "酸奶和水果",
-      "a bag of candy": "一袋糖果",
-      "a large soda": "一大杯汽水"
+      "drop, cover and hold on": "趴下、掩护、抓牢",
+      "stand by a window": "站在窗边",
+      "use the elevator": "坐电梯"
      },
      "why": {
-      "en": "Yogurt gives calcium and protein; fruit gives vitamins.",
-      "zh": "酸奶提供钙和蛋白质；水果提供维生素。"
+      "en": "Protect yourself under something sturdy.",
+      "zh": "躲到结实的东西下面保护自己。"
      },
      "wrong": {
-      "a bag of candy": {
-       "en": "Candy is mostly sugar.",
-       "zh": "糖果主要是糖。"
+      "stand by a window": {
+       "en": "Glass can break. Stay away from windows.",
+       "zh": "玻璃会碎。要远离窗户。"
       },
-      "a large soda": {
-       "en": "Soda is mostly sugar and water.",
-       "zh": "汽水主要是糖和水。"
+      "use the elevator": {
+       "en": "Elevators can get stuck. Never use them in an earthquake.",
+       "zh": "电梯可能会卡住。地震时千万别坐。"
       }
      }
     },
     {
-     "q": "Too much sugar can cause...",
-     "qzh": "糖太多会导致……",
+     "q": "An undersea earthquake near the coast can cause a...",
+     "qzh": "海边附近的海底地震可能引发……",
      "options": [
-      "tooth decay",
-      "stronger bones",
-      "better eyesight"
+      "drought",
+      "tsunami",
+      "tornado"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
-      "tooth decay": "蛀牙",
-      "stronger bones": "骨骼更强壮",
-      "better eyesight": "视力更好"
+      "tsunami": "海啸",
+      "tornado": "龙卷风",
+      "drought": "干旱"
      },
      "why": {
-      "en": "Sugar feeds the germs that make holes in teeth.",
-      "zh": "糖喂养在牙齿上打洞的细菌。"
+      "en": "The sea floor moves and pushes up a huge wave.",
+      "zh": "海底移动，推起巨大的浪。"
      },
      "wrong": {
-      "stronger bones": {
-       "en": "Calcium, not sugar, makes bones strong.",
-       "zh": "让骨骼强壮的是钙，不是糖。"
+      "tornado": {
+       "en": "Tornadoes come from storms, not earthquakes.",
+       "zh": "龙卷风来自暴风雨，不是地震。"
       },
-      "better eyesight": {
-       "en": "Sugar does not help your eyes.",
-       "zh": "糖对眼睛没有帮助。"
+      "drought": {
+       "en": "Droughts come from lack of rain.",
+       "zh": "干旱来自缺雨。"
       }
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20270110-2",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Box Plots",
+    "zh": "小测：箱线图"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now read and make a box plot and find the range and IQR.",
+    "zh": "我现在能看懂和画箱线图，还能求极差和四分位距。"
+   },
+   "questions": [
+    {
+     "q": "The line inside the box of a box plot shows the...",
+     "options": [
+      "mode",
+      "range",
+      "mean",
+      "median"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "The line in the box is the median.",
+      "zh": "箱子里的线是中位数。"
+     },
+     "wrong": {
+      "mean": {
+       "en": "A box plot does not show the mean.",
+       "zh": "箱线图不表示平均数。"
+      },
+      "mode": {
+       "en": "A box plot does not show the mode.",
+       "zh": "箱线图不表示众数。"
+      },
+      "range": {
+       "en": "The range is the whole length, min to max.",
+       "zh": "极差是从最小值到最大值的整个长度。"
+      }
+     },
+     "qzh": "箱线图箱子里面的线表示……",
+     "ozh": {
+      "median": "中位数",
+      "mean": "平均数",
+      "mode": "众数",
+      "range": "极差"
+     }
+    },
+    {
+     "q": "Data 2, 5, 6, 8, 10, 11, 15. What is the median?",
+     "options": [
+      "13",
+      "8",
+      "6",
+      "10"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "7 numbers, so the middle is the 4th: 8.",
+      "zh": "7 个数，中间是第 4 个：8。"
+     },
+     "wrong": {
+      "6": {
+       "en": "6 is the 3rd number. The middle is the 4th: 8.",
+       "zh": "6 是第 3 个数。中间是第 4 个：8。"
+      },
+      "13": {
+       "en": "13 is the range: 15 − 2.",
+       "zh": "13 是极差：15 − 2。"
+      },
+      "10": {
+       "en": "10 is the 5th number. The middle is the 4th: 8.",
+       "zh": "10 是第 5 个数。中间是第 4 个：8。"
+      }
+     },
+     "qzh": "数据 2、5、6、8、10、11、15。中位数是多少？",
+     "ozh": {
+      "8": "8",
+      "6": "6",
+      "13": "13",
+      "10": "10"
+     }
+    },
+    {
+     "q": "Data 2, 5, 6, 8, 10, 11, 15. What is the lower quartile?",
+     "options": [
+      "6",
+      "8",
+      "2",
+      "5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Lower half: 2, 5, 6. Its middle is 5.",
+      "zh": "下半部分：2、5、6。中间是 5。"
+     },
+     "wrong": {
+      "2": {
+       "en": "2 is the minimum.",
+       "zh": "2 是最小值。"
+      },
+      "6": {
+       "en": "6 is the end of the lower half, not its middle.",
+       "zh": "6 是下半部分的最后一个，不是中间。"
+      },
+      "8": {
+       "en": "8 is the median of all the data.",
+       "zh": "8 是全部数据的中位数。"
+      }
+     },
+     "qzh": "数据 2、5、6、8、10、11、15。下四分位数是多少？",
+     "ozh": {
+      "5": "5",
+      "2": "2",
+      "6": "6",
+      "8": "8"
+     }
+    },
+    {
+     "q": "The lower quartile is 4 and the upper quartile is 10. What is the IQR?",
+     "options": [
+      "7",
+      "6",
+      "40",
+      "14"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "IQR = 10 − 4 = 6.",
+      "zh": "四分位距 = 10 − 4 = 6。"
+     },
+     "wrong": {
+      "14": {
+       "en": "14 is 10 + 4. Subtract: 10 − 4 = 6.",
+       "zh": "14 是 10 + 4。要减：10 − 4 = 6。"
+      },
+      "40": {
+       "en": "40 is 10 × 4. Subtract: 10 − 4 = 6.",
+       "zh": "40 是 10 × 4。要减：10 − 4 = 6。"
+      },
+      "7": {
+       "en": "7 is halfway between 4 and 10. The IQR is the gap: 10 − 4 = 6.",
+       "zh": "7 是 4 和 10 的中间。四分位距是差：10 − 4 = 6。"
+      }
+     },
+     "qzh": "下四分位数是 4，上四分位数是 10。四分位距是多少？",
+     "ozh": {
+      "6": "6",
+      "14": "14",
+      "40": "40",
+      "7": "7"
+     }
+    },
+    {
+     "q": "A box plot goes from 3 to 20. What is the range?",
+     "options": [
+      "3",
+      "20",
+      "23",
+      "17"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Range = 20 − 3 = 17.",
+      "zh": "极差 = 20 − 3 = 17。"
+     },
+     "wrong": {
+      "23": {
+       "en": "23 is 20 + 3. Subtract: 20 − 3 = 17.",
+       "zh": "23 是 20 + 3。要减：20 − 3 = 17。"
+      },
+      "20": {
+       "en": "20 is the maximum. Range = 20 − 3 = 17.",
+       "zh": "20 是最大值。极差 = 20 − 3 = 17。"
+      },
+      "3": {
+       "en": "3 is the minimum. Range = 20 − 3 = 17.",
+       "zh": "3 是最小值。极差 = 20 − 3 = 17。"
+      }
+     },
+     "qzh": "一个箱线图从 3 到 20。极差是多少？",
+     "ozh": {
+      "17": "17",
+      "23": "23",
+      "20": "20",
+      "3": "3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i11-20270110-3",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Tourism in Southeast Asia",
+    "zh": "小测：东南亚的旅游业"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now explain tourism, its good and bad effects, and how to be a responsible tourist.",
+    "zh": "我现在能解释旅游业、它的好坏影响，以及怎样做负责任的游客。"
+   },
+   "questions": [
+    {
+     "q": "A tourist is...",
+     "options": [
+      "a factory worker",
+      "a person who travels to visit a place for fun",
+      "a person who makes laws",
+      "a farmer"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Tourists travel for fun.",
+      "zh": "游客为了游玩而旅行。"
+     },
+     "wrong": {
+      "a person who makes laws": {
+       "en": "That is the government.",
+       "zh": "那是政府。"
+      },
+      "a farmer": {
+       "en": "A farmer grows food.",
+       "zh": "农民种粮食。"
+      },
+      "a factory worker": {
+       "en": "A factory worker makes goods.",
+       "zh": "工厂工人生产商品。"
+      }
+     },
+     "qzh": "游客是……",
+     "ozh": {
+      "a person who travels to visit a place for fun": "去别的地方游玩的人",
+      "a person who makes laws": "制定法律的人",
+      "a farmer": "农民",
+      "a factory worker": "工厂工人"
+     }
+    },
+    {
+     "q": "Which is a tourism job?",
+     "options": [
+      "miner",
+      "rice farmer",
+      "fisherman far out at sea",
+      "tour guide"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Tour guides work with tourists.",
+      "zh": "导游是和游客打交道的。"
+     },
+     "wrong": {
+      "rice farmer": {
+       "en": "A farmer grows food.",
+       "zh": "农民种粮食。"
+      },
+      "miner": {
+       "en": "A miner digs for minerals.",
+       "zh": "矿工挖矿。"
+      },
+      "fisherman far out at sea": {
+       "en": "A fisherman catches fish to sell.",
+       "zh": "渔民捕鱼来卖。"
+      }
+     },
+     "qzh": "哪个是旅游业的工作？",
+     "ozh": {
+      "tour guide": "导游",
+      "rice farmer": "种稻的农民",
+      "miner": "矿工",
+      "fisherman far out at sea": "远海渔民"
+     }
+    },
+    {
+     "q": "Which is a GOOD effect of tourism?",
+     "options": [
+      "more rubbish",
+      "traffic jams",
+      "broken coral",
+      "jobs for local people"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Tourism brings jobs and money.",
+      "zh": "旅游业带来工作和钱。"
+     },
+     "wrong": {
+      "more rubbish": {
+       "en": "Rubbish is a bad effect.",
+       "zh": "垃圾是坏影响。"
+      },
+      "broken coral": {
+       "en": "Broken coral is a bad effect.",
+       "zh": "珊瑚被弄坏是坏影响。"
+      },
+      "traffic jams": {
+       "en": "Traffic jams are a bad effect.",
+       "zh": "堵车是坏影响。"
+      }
+     },
+     "qzh": "旅游业的好影响是哪个？",
+     "ozh": {
+      "jobs for local people": "给当地人工作",
+      "more rubbish": "更多垃圾",
+      "broken coral": "珊瑚被弄坏",
+      "traffic jams": "堵车"
+     }
+    },
+    {
+     "q": "Why was Maya Bay closed for a few years?",
+     "options": [
+      "because it was too cold",
+      "because of a festival",
+      "to build a factory",
+      "so the coral and beach could recover"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Too many visitors had damaged it, so it needed time to recover.",
+      "zh": "游客太多把它弄坏了，所以需要时间恢复。"
+     },
+     "wrong": {
+      "because of a festival": {
+       "en": "It was closed to protect nature.",
+       "zh": "关闭是为了保护自然。"
+      },
+      "to build a factory": {
+       "en": "It was closed to protect nature.",
+       "zh": "关闭是为了保护自然。"
+      },
+      "because it was too cold": {
+       "en": "Thailand is warm. It was closed to protect nature.",
+       "zh": "泰国很暖和。关闭是为了保护自然。"
+      }
+     },
+     "qzh": "为什么玛雅湾关闭了几年？",
+     "ozh": {
+      "so the coral and beach could recover": "让珊瑚和海滩恢复",
+      "because of a festival": "因为一个节日",
+      "to build a factory": "为了建工厂",
+      "because it was too cold": "因为太冷了"
+     }
+    },
+    {
+     "q": "A responsible tourist at a temple...",
+     "options": [
+      "covers shoulders and knees",
+      "shouts and runs",
+      "climbs on the statues",
+      "leaves rubbish"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Covering up shows respect.",
+      "zh": "遮住表示尊重。"
+     },
+     "wrong": {
+      "shouts and runs": {
+       "en": "Be quiet and calm.",
+       "zh": "要安静。"
+      },
+      "climbs on the statues": {
+       "en": "Never climb on statues.",
+       "zh": "千万不要爬佛像。"
+      },
+      "leaves rubbish": {
+       "en": "Take your rubbish with you.",
+       "zh": "把垃圾带走。"
+      }
+     },
+     "qzh": "负责任的游客在寺庙里会……",
+     "ozh": {
+      "covers shoulders and knees": "遮住肩膀和膝盖",
+      "shouts and runs": "大喊大跑",
+      "climbs on the statues": "爬佛像",
+      "leaves rubbish": "留下垃圾"
      }
     }
    ]
