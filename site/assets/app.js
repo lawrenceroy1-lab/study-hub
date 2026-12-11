@@ -3559,10 +3559,19 @@
   }
   ACT.lesson = function (a, ctx, area) {
     var slides = a.slides || [];
-    var st = keep('lesson', function () { return { i: 0 }; });
+    // Remember only the page number, separately for each book chapter or assigned range.
+    var pageKey = ctx.resume ? key('lessonPage_' + ctx.resume) : null;
+    var st = keep('lesson', function () {
+      var last = pageKey ? lsGet(pageKey, 0) : 0;
+      return { i: Number.isInteger(last) && last >= 0 && last < slides.length ? last : 0 };
+    });
     var open = false;
     S.cleanup = stopAnims;
-    function go(k) { st.i = Math.max(0, Math.min(slides.length - 1, k)); open = false; show1(); window.scrollTo(0, 0); }
+    function go(k) {
+      st.i = Math.max(0, Math.min(slides.length - 1, k));
+      if (pageKey) lsSet(pageKey, st.i);
+      open = false; show1(); window.scrollTo(0, 0);
+    }
     function show1() {
       stopAnims();
       clear(area);
@@ -3605,6 +3614,8 @@
           h('button', { class: 'btn ghost big', disabled: i === 0, onclick: function () { go(i - 1); } }, T('prev')),
           i < slides.length - 1 ? h('button', { class: 'btn big', onclick: function () { go(i + 1); } }, T('next'))
             : h('a', { class: 'btn big green', href: ctx.back }, '🎉 ' + (ctx.doneText ? tx(ctx.doneText) : L('Done! Now the activities', '完成！现在做练习')))),
+        pageKey && i > 0 ? h('div', { class: 'row noprint' },
+          h('button', { class: 'btn ghost small lesson-start-over', onclick: function () { go(0); } }, E('Start over', '从头阅读'))) : null,
         i === slides.length - 1 ? canNow(a) : null);
       add(area, h('div', { class: 'lesson-wrap' }, h('div', { class: 'lesson-index-bar noprint' }, toggle), panel, h('div', { class: 'lesson-main' }, card)));
     }
@@ -3682,9 +3693,12 @@
         var area = h('div');
         var ret = S.returnTo, pv0 = prevPage();
         if (pv0 && /\/day\//.test(pv0) && (!ret || ret.hash !== pv0)) ret = { hash: pv0, label: L('that day', '那一天') };
-        show(ret ? h('a', { class: 'back', href: ret.hash }, '← ' + L('Back to', '回到') + ': ' + ret.label) : backLink(bookFor(ch.code) ? '#/book/' + bookFor(ch.code).id : '#/book'), h('h1', null, (bookFor(ch.code) ? (bookFor(ch.code).icon || '📖') + ' ' + tx(bookFor(ch.code).book) + ' · ' : '📖 ') + ch.code + ' ' + tx(ch.title)),
-          h('div', { class: 'row noprint' }, h('button', { class: 'btn ghost', onclick: function () { shareLink(location.href, 'Main Book ' + ch.code); } }, '🔗 ' + L('Share', '分享'))), area);
         var mine = bookFor(ch.code), home = mine ? '#/book/' + mine.id : '#/book';
+        show(h('nav', { class: 'row noprint', 'aria-label': L('Lesson navigation', '课程导航') },
+          h('a', { class: 'btn ghost lesson-back', href: pv0 || (ret && ret.hash) || home }, '← ', E('Back', '返回')),
+          h('a', { class: 'btn ghost lesson-all-units', href: home }, E('All units', '全部单元'))),
+          h('h1', null, (mine ? (mine.icon || '📖') + ' ' + tx(mine.book) + ' · ' : '📖 ') + ch.code + ' ' + tx(ch.title)),
+          h('div', { class: 'row noprint' }, h('button', { class: 'btn ghost', onclick: function () { shareLink(location.href, 'Main Book ' + ch.code); } }, '🔗 ' + L('Share', '分享'))), area);
         if (mine) setNav('book-' + mine.id);
         var ready = b.chapters.filter(function (c) { return c.slides && c.slides.length && (!mine || subjParts(mine).indexOf(c.part) >= 0); }), at = ready.indexOf(ch);
         var pv = ready[at - 1], nx = ready[at + 1];
@@ -3699,7 +3713,7 @@
         var chk = (endOfCh && !mq ? ch.check || [] : []).map(function (q, k, all) { return { icon: '📝', isCheck: true, title: { en: 'Check quiz: question ' + (k + 1) + ' of ' + all.length, zh: '检查小测：第 ' + (k + 1) + ' 题，共 ' + all.length + ' 题' }, quick: q }; });
         var endSlides = endOfCh ? [{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }] : [];
         var bk = function (it) { var m2 = /^(\w+):(\d+-\d+)$/.exec(it); return '#/book/' + (m2 ? m2[1] + '/' + m2[2] : it); };
-        return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh ? ch.canNow : null, code: ch.code, words: ch.words && ch.words.length ? 1 : 0 }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code,
+        return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh ? ch.canNow : null, code: ch.code, words: ch.words && ch.words.length ? 1 : 0 }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code, resume: here,
           doneText: mq ? (nextIn ? { en: 'Done! Next in this module: ' + nextIn.replace(':', ' pages '), zh: '完成！本单元下一部分：' + nextIn.replace(':', ' 第 ') } : { en: 'Are you ready for the quiz? Start the ' + mq.n + '-question quiz', zh: '准备好做小测了吗？开始 ' + mq.n + ' 道题的小测' }) : ret ? { en: 'Done! Back to ' + ret.label, zh: '完成！回到 ' + ret.label } : nx ? { en: 'Done! Next chapter: ' + nx.code, zh: '完成！下一章：' + nx.code } : mine ? { en: 'Done! Back to the ' + mine.book.en, zh: '完成！回到' + mine.book.zh } : { en: 'Done! Back to the Main Book', zh: '完成！回到主课本' },
           panelExtra: function () {
             return h('div', { class: 'pp-chapters' },
