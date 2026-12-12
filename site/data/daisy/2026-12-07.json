@@ -8763,12 +8763,12 @@
    ]
   },
   {
-   "id": "mod-20261213-1",
+   "id": "d11-20261213-1",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 1 quiz: Maths: Add and Subtract Decimals",
-    "zh": "第 1 单元小测：数学：小数加减法"
+    "en": "Quiz: Add and Subtract Decimals",
+    "zh": "小测：小数加减法"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -8779,17 +8779,17 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Maths: Add and Subtract Decimals.",
-    "zh": "我现在能回答关于数学：小数加减法的问题。"
+    "en": "I can now add and subtract decimals.",
+    "zh": "我现在会做小数加减法。"
    },
    "questions": [
     {
      "q": "0.6 + 0.3 = ?",
      "options": [
-      "0.9",
-      "0.09"
+      "0.09",
+      "0.9"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "6 tenths + 3 tenths = 9 tenths = 0.9.",
       "zh": "6 个十分之一 + 3 个十分之一 = 0.9。"
@@ -8809,11 +8809,11 @@
     {
      "q": "2.4 + 1.35 = ?",
      "options": [
-      "1.59",
       "3.75",
-      "3.39"
+      "3.39",
+      "1.59"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "2.40 + 1.35 = 3.75 (points in a line).",
       "zh": "2.40 + 1.35 = 3.75（小数点对齐）。"
@@ -8838,10 +8838,10 @@
     {
      "q": "5.0 - 2.5 = ?",
      "options": [
-      "2.5",
-      "3.5"
+      "3.5",
+      "2.5"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "5.0 - 2.5 = 2.5. Check: 2.5 + 2.5 = 5.0.",
       "zh": "5.0 - 2.5 = 2.5。检查：2.5 + 2.5 = 5.0。"
@@ -8907,12 +8907,12 @@
    ]
   },
   {
-   "id": "mod-20261213-2",
+   "id": "d11-20261213-2",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 2 quiz: Maths: Multiply Decimals by Whole Numbers",
-    "zh": "第 2 单元小测：数学：小数乘整数"
+    "en": "Quiz: Plate Tectonics and the Plates (part 1 of 2)",
+    "zh": "小测：板块构造理论和板块（第 1 部分，共 2 部分）"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -8923,161 +8923,17 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Maths: Multiply Decimals by Whole Numbers.",
-    "zh": "我现在能回答关于数学：小数乘整数的问题。"
-   },
-   "questions": [
-    {
-     "q": "0.4 × 2 = ?",
-     "options": [
-      "8",
-      "0.8"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "4 × 2 = 8. One place → 0.8.",
-      "zh": "4 × 2 = 8。一位小数 → 0.8。"
-     },
-     "wrong": {
-      "8": {
-       "en": "You forgot the point. 0.4 has one place, so 0.8.",
-       "zh": "忘了小数点。0.4 有一位小数，所以是 0.8。"
-      }
-     },
-     "qzh": "0.4 × 2 = ?",
-     "ozh": {
-      "8": "8",
-      "0.8": "0.8"
-     }
-    },
-    {
-     "q": "1.5 × 3 = ?",
-     "options": [
-      "4.5",
-      "3.15",
-      "45"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "15 × 3 = 45. One place → 4.5.",
-      "zh": "15 × 3 = 45。一位小数 → 4.5。"
-     },
-     "wrong": {
-      "3.15": {
-       "en": "That only multiplied the 1 by 3 and kept the 5. 15 × 3 = 45 → 4.5.",
-       "zh": "这只是 1 乘 3，5 没乘。15 × 3 = 45 → 4.5。"
-      },
-      "45": {
-       "en": "You forgot the point. 1.5 has one place, so 4.5.",
-       "zh": "忘了小数点。1.5 有一位小数，所以是 4.5。"
-      }
-     },
-     "qzh": "1.5 × 3 = ?",
-     "ozh": {
-      "4.5": "4.5",
-      "3.15": "3.15",
-      "45": "45"
-     }
-    },
-    {
-     "q": "0.12 × 4 = ?",
-     "options": [
-      "4.8",
-      "0.48"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "12 × 4 = 48. Two places → 0.48.",
-      "zh": "12 × 4 = 48。两位小数 → 0.48。"
-     },
-     "wrong": {
-      "4.8": {
-       "en": "0.12 has TWO places, so the answer needs two places: 0.48.",
-       "zh": "0.12 有两位小数，所以答案要两位：0.48。"
-      }
-     },
-     "qzh": "0.12 × 4 = ?",
-     "ozh": {
-      "4.8": "4.8",
-      "0.48": "0.48"
-     }
-    },
-    {
-     "q": "2.3 × 10 = ?",
-     "options": [
-      "2.30",
-      "23"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "× 10: the point moves 1 place right. 2.3 → 23.",
-      "zh": "× 10：小数点向右移 1 位。2.3 → 23。"
-     },
-     "wrong": {
-      "2.30": {
-       "en": "2.30 is the same as 2.3. × 10 moves the point: 23.",
-       "zh": "2.30 和 2.3 一样大。乘 10 要移动小数点：23。"
-      }
-     },
-     "qzh": "2.3 × 10 = ?",
-     "ozh": {
-      "2.30": "2.30",
-      "23": "23"
-     }
-    },
-    {
-     "q": "A notebook costs 1.25 dollars. Daisy buys 4. How much?",
-     "options": [
-      "5 dollars",
-      "50 dollars"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "125 × 4 = 500. Two places → 5.00 = 5 dollars.",
-      "zh": "125 × 4 = 500。两位小数 → 5.00 = 5 美元。"
-     },
-     "wrong": {
-      "50 dollars": {
-       "en": "1.25 has two places, so 500 → 5.00. Each book is about 1 dollar, so 4 books are about 4 or 5 dollars, not 50.",
-       "zh": "1.25 有两位小数，所以 500 → 5.00。每本大约 1 美元，4 本大约 5 美元，不是 50。"
-      }
-     },
-     "qzh": "笔记本每本 1.25 美元，Daisy 买 4 本。一共多少钱？",
-     "ozh": {
-      "5 dollars": "5 美元",
-      "50 dollars": "50 美元"
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20261213-3",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 3 quiz: Science: Plate Tectonics and the Plates (pages 1-2)",
-    "zh": "第 3 单元小测：科学：板块构造和板块（第 1-2 页）"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Plate Tectonics and the Plates (pages 1-2).",
-    "zh": "我现在能回答关于科学：板块构造和板块（第 1-2 页）的问题。"
+    "en": "I can explain the theory of plate tectonics and describe the tectonic plates.",
+    "zh": "我能解释板块构造理论，并描述构造板块。"
    },
    "questions": [
     {
      "q": "What broke Pangaea apart?",
      "options": [
-      "a divergent boundary: plates moving apart",
-      "a big earthquake in one day"
+      "a big earthquake in one day",
+      "a divergent boundary: plates moving apart"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "A divergent boundary formed and the plates slowly moved apart over millions of years.",
       "zh": "形成了一条离散型边界，板块在几百万年里慢慢分开。"
@@ -9149,11 +9005,11 @@
     {
      "q": "Which ocean formed when North America and Europe moved apart?",
      "options": [
-      "the Atlantic Ocean",
+      "the Arctic Ocean",
       "the Pacific Ocean",
-      "the Arctic Ocean"
+      "the Atlantic Ocean"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "The plates moved apart at a divergent boundary and the Atlantic Ocean formed between them.",
       "zh": "板块在离散型边界分开，中间形成了大西洋。"
@@ -9178,11 +9034,11 @@
     {
      "q": "The Mid-Atlantic Ridge is at what kind of boundary?",
      "options": [
-      "divergent",
       "transform",
+      "divergent",
       "convergent"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "A mid-ocean ridge forms where plates move apart: a divergent boundary.",
       "zh": "洋中脊在板块分开的地方形成：离散型边界。"
@@ -9207,12 +9063,12 @@
    ]
   },
   {
-   "id": "mod-20261213-4",
+   "id": "d11-20261213-3",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 4 quiz: Science: Plate Tectonics and the Plates (pages 3-4)",
-    "zh": "第 4 单元小测：科学：板块构造和板块（第 3-4 页）"
+    "en": "Quiz: End Marks: . ? !",
+    "zh": "小测：句末标点：. ? !"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -9223,174 +9079,18 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Science: Plate Tectonics and the Plates (pages 3-4).",
-    "zh": "我现在能回答关于科学：板块构造和板块（第 3-4 页）的问题。"
-   },
-   "questions": [
-    {
-     "q": "When magma is heated, which way does it move?",
-     "options": [
-      "up",
-      "down"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Heated magma becomes less dense, so it rises (moves up).",
-      "zh": "岩浆加热后密度变小，所以上升（向上移动）。"
-     },
-     "wrong": {
-      "down": {
-       "en": "Cooled, denser fluid sinks. Heated fluid rises.",
-       "zh": "变冷、密度大的流体才下沉。加热的流体上升。"
-      }
-     },
-     "qzh": "岩浆被加热时，往哪个方向移动？",
-     "ozh": {
-      "up": "向上",
-      "down": "向下"
-     }
-    },
-    {
-     "q": "Convection is caused by differences in...",
-     "options": [
-      "density and thermal energy",
-      "colour and shape"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Convection is circulation in fluids caused by differences in density and thermal energy.",
-      "zh": "对流是流体中由密度和热能的不同引起的循环。"
-     },
-     "wrong": {
-      "colour and shape": {
-       "en": "Colour and shape do not make fluids move. Heat and density do.",
-       "zh": "颜色和形状不会让流体流动，热量和密度才会。"
-      }
-     },
-     "qzh": "对流是由……的不同引起的",
-     "ozh": {
-      "density and thermal energy": "密度和热能",
-      "colour and shape": "颜色和形状"
-     }
-    },
-    {
-     "q": "What happens to magma when it cools down?",
-     "options": [
-      "It becomes denser and moves down.",
-      "It becomes less dense and moves up.",
-      "It stops being a fluid at once and floats."
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Cooling makes a fluid denser, so it sinks (moves down).",
-      "zh": "变冷让流体密度变大，所以下沉（向下移动）。"
-     },
-     "wrong": {
-      "It becomes less dense and moves up.": {
-       "en": "That is what happens when it is HEATED.",
-       "zh": "那是被加热时会发生的事。"
-      },
-      "It stops being a fluid at once and floats.": {
-       "en": "Cooler fluid is denser, so it sinks, not floats.",
-       "zh": "更冷的流体密度大，会下沉，不会浮起来。"
-      }
-     },
-     "qzh": "岩浆变冷时会怎样？",
-     "ozh": {
-      "It becomes denser and moves down.": "密度变大，向下移动。",
-      "It becomes less dense and moves up.": "密度变小，向上移动。",
-      "It stops being a fluid at once and floats.": "马上不是流体了，然后浮起来。"
-     }
-    },
-    {
-     "q": "When a fluid is heated, its molecules...",
-     "options": [
-      "spread out, so it becomes less dense",
-      "squeeze together, so it becomes denser",
-      "disappear"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Heating spreads the molecules out: less matter in the same space, so less dense.",
-      "zh": "加热让分子散开：同样空间里物质更少，所以密度变小。"
-     },
-     "wrong": {
-      "squeeze together, so it becomes denser": {
-       "en": "That happens when a fluid COOLS.",
-       "zh": "流体变冷时才会这样。"
-      },
-      "disappear": {
-       "en": "The molecules do not disappear. They spread out.",
-       "zh": "分子不会消失，只是散开。"
-      }
-     },
-     "qzh": "流体被加热时，它的分子……",
-     "ozh": {
-      "spread out, so it becomes less dense": "散开，所以密度变小",
-      "squeeze together, so it becomes denser": "挤在一起，所以密度变大",
-      "disappear": "消失"
-     }
-    },
-    {
-     "q": "On a sunny day at the beach, warm air rises over the land and cool air sinks over the sea, round and round. This is an example of...",
-     "options": [
-      "convection",
-      "subduction",
-      "a transform boundary"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Warm air rises, cool air sinks, round and round: that loop is convection.",
-      "zh": "热空气上升，冷空气下沉，一圈圈循环：这就是对流。"
-     },
-     "wrong": {
-      "subduction": {
-       "en": "Subduction is a plate sinking under another plate.",
-       "zh": "俯冲是一个板块沉到另一个板块下面。"
-      },
-      "a transform boundary": {
-       "en": "A transform boundary is plates sliding past each other.",
-       "zh": "转换型边界是板块互相滑过。"
-      }
-     },
-     "qzh": "晴天在海边，热空气在陆地上方上升，冷空气在海面上方下沉，一圈圈循环。这是……的例子",
-     "ozh": {
-      "convection": "对流",
-      "subduction": "俯冲",
-      "a transform boundary": "转换型边界"
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20261213-5",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 5 quiz: English: End Marks: . ? !",
-    "zh": "第 5 单元小测：英语：句末标点：. ? !"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on English: End Marks: . ? !.",
-    "zh": "我现在能回答关于英语：句末标点：. ? !的问题。"
+    "en": "I can now end a sentence with the right mark.",
+    "zh": "我现在会用正确的句末标点。"
    },
    "questions": [
     {
      "q": "Which mark ends this? \"Where do you live_\"",
      "options": [
-      "?",
+      "!",
       ".",
-      "!"
+      "?"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "It starts with \"Where\" and asks, so it ends with ?",
       "zh": "以 \"Where\" 开头，在提问，所以用 ?"
@@ -9438,10 +9138,10 @@
     {
      "q": "Which mark ends this? \"Wow, you are so fast_\"",
      "options": [
-      "!",
-      "?"
+      "?",
+      "!"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "\"Wow\" shows surprise, a strong feeling, so it ends with !",
       "zh": "\"Wow\" 表示惊讶，是强烈的感情，所以用 !"
@@ -9461,10 +9161,10 @@
     {
      "q": "Which sentence is correct?",
      "options": [
-      "Do you like swimming?",
-      "Do you like swimming."
+      "Do you like swimming.",
+      "Do you like swimming?"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "\"Do you...\" asks a question, so it ends with ?",
       "zh": "\"Do you...\" 在提问，所以用 ?"
@@ -9484,10 +9184,10 @@
     {
      "q": "Which sentence is correct?",
      "options": [
-      "I have two cats?",
-      "I have two cats."
+      "I have two cats.",
+      "I have two cats?"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "It tells us something, so it ends with a full stop.",
       "zh": "它在告诉我们一件事，所以用句号。"
@@ -9507,12 +9207,12 @@
    ]
   },
   {
-   "id": "mod-20261213-6",
+   "id": "d11-20261213-4",
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Module 6 quiz: English: Reading, The Lost Kitten",
-    "zh": "第 6 单元小测：英语：阅读，走丢的小猫"
+    "en": "Quiz: Latitude and Longitude",
+    "zh": "小测：纬度和经度"
    },
    "subtitle": {
     "en": "5 questions, try as often as you like",
@@ -9523,150 +9223,174 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on English: Reading, The Lost Kitten.",
-    "zh": "我现在能回答关于英语：阅读，走丢的小猫的问题。"
+    "en": "I can now use latitude and longitude to say where a place is.",
+    "zh": "我现在会用纬度和经度说出一个地方在哪里。"
    },
    "questions": [
     {
-     "q": "What colour is the kitten?",
+     "q": "Latitude lines run...",
      "options": [
-      "black",
-      "grey",
-      "orange"
+      "up and down, pole to pole",
+      "in circles around the North Pole only",
+      "across the map, east to west"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
-      "en": "Part 1: \"a tiny grey kitten\".",
-      "zh": "第 1 部分：\"a tiny grey kitten\"。"
+      "en": "Latitude lines go across.",
+      "zh": "纬线是横着的。"
      },
      "wrong": {
-      "black": {
-       "en": "Look back at Part 1: the kitten is grey.",
-       "zh": "回看第 1 部分：小猫是灰色的。"
+      "up and down, pole to pole": {
+       "en": "That describes longitude lines.",
+       "zh": "那是经线。"
       },
-      "orange": {
-       "en": "Look back at Part 1: the kitten is grey.",
-       "zh": "回看第 1 部分：小猫是灰色的。"
+      "in circles around the North Pole only": {
+       "en": "Latitude lines go all the way across the map.",
+       "zh": "纬线横穿整张地图。"
       }
      },
-     "qzh": "小猫是什么颜色的？",
+     "qzh": "纬线是……",
      "ozh": {
-      "black": "黑色",
-      "grey": "灰色",
-      "orange": "橙色"
+      "across the map, east to west": "横着画，从东到西",
+      "up and down, pole to pole": "竖着画，从极到极",
+      "in circles around the North Pole only": "只绕着北极的圈"
      }
     },
     {
-     "q": "What does Daisy wrap the kitten in?",
+     "q": "The equator is at...",
      "options": [
-      "her scarf",
-      "a poster"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Part 2: \"She wraps it in her scarf.\"",
-      "zh": "第 2 部分：\"She wraps it in her scarf.\""
-     },
-     "wrong": {
-      "a poster": {
-       "en": "The poster comes later, to find the owner. She wraps the kitten in her scarf.",
-       "zh": "海报是后来做的，用来找主人。她用围巾包小猫。"
-      }
-     },
-     "qzh": "Daisy 用什么把小猫包起来？",
-     "ozh": {
-      "her scarf": "她的围巾",
-      "a poster": "一张海报"
-     }
-    },
-    {
-     "q": "How do the girls learn the kitten's name?",
-     "options": [
-      "It is on the pink collar.",
-      "Dad guesses it."
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Part 2: \"a pink collar with a name on it: Muffin\".",
-      "zh": "第 2 部分：\"a pink collar with a name on it: Muffin\"。"
-     },
-     "wrong": {
-      "Dad guesses it.": {
-       "en": "Dad gives it milk. The name is written on the collar.",
-       "zh": "爸爸给它喂牛奶。名字是写在项圈上的。"
-      }
-     },
-     "qzh": "女孩们是怎么知道小猫的名字的？",
-     "ozh": {
-      "It is on the pink collar.": "写在粉色项圈上。",
-      "Dad guesses it.": "爸爸猜的。"
-     }
-    },
-    {
-     "q": "Why do Daisy and Emma make a poster?",
-     "options": [
-      "to sell the kitten",
-      "to find the kitten's owner"
+      "90° north",
+      "0° latitude",
+      "0° longitude"
      ],
      "answer": 1,
      "why": {
-      "en": "The poster says FOUND, so the owner can see it and come. And Sophie does come!",
-      "zh": "海报上写着\"找到\"，主人看到就会来。Sophie 真的来了！"
+      "en": "The equator is 0° latitude.",
+      "zh": "赤道是 0° 纬线。"
      },
      "wrong": {
-      "to sell the kitten": {
-       "en": "They want to give Muffin back, not sell her.",
-       "zh": "她们想把 Muffin 还回去，不是卖掉。"
+      "0° longitude": {
+       "en": "0° longitude is the prime meridian.",
+       "zh": "0° 经线是本初子午线。"
+      },
+      "90° north": {
+       "en": "90° north is the North Pole.",
+       "zh": "北纬 90° 是北极。"
       }
      },
-     "qzh": "Daisy 和 Emma 为什么做海报？",
+     "qzh": "赤道在……",
      "ozh": {
-      "to sell the kitten": "为了卖小猫",
-      "to find the kitten's owner": "为了找到小猫的主人"
+      "0° latitude": "0° 纬度",
+      "0° longitude": "0° 经度",
+      "90° north": "北纬 90°"
      }
     },
     {
-     "q": "\"Sophie is so grateful.\" Grateful means...",
+     "q": "The prime meridian goes through...",
      "options": [
-      "very thankful",
-      "very angry"
+      "Cairo, in Egypt",
+      "Greenwich, in England",
+      "Bangkok, in Thailand"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The prime meridian, 0° longitude, goes through Greenwich.",
+      "zh": "本初子午线（0° 经线）经过格林尼治。"
+     },
+     "wrong": {
+      "Bangkok, in Thailand": {
+       "en": "Bangkok is at about 100° E.",
+       "zh": "曼谷在东经 100° 左右。"
+      },
+      "Cairo, in Egypt": {
+       "en": "Cairo is at about 31° E.",
+       "zh": "开罗在东经 31° 左右。"
+      }
+     },
+     "qzh": "本初子午线经过……",
+     "ozh": {
+      "Greenwich, in England": "英国的格林尼治",
+      "Bangkok, in Thailand": "泰国的曼谷",
+      "Cairo, in Egypt": "埃及的开罗"
+     }
+    },
+    {
+     "q": "When you write a place, which number comes first?",
+     "options": [
+      "the time zone",
+      "longitude",
+      "latitude"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Latitude first, then longitude.",
+      "zh": "先纬度，后经度。"
+     },
+     "wrong": {
+      "longitude": {
+       "en": "Longitude comes second.",
+       "zh": "经度写在后面。"
+      },
+      "the time zone": {
+       "en": "A time zone is not part of the position numbers.",
+       "zh": "时区不是位置数字的一部分。"
+      }
+     },
+     "qzh": "写一个地方的位置时，哪个数写在前面？",
+     "ozh": {
+      "latitude": "纬度",
+      "longitude": "经度",
+      "the time zone": "时区"
+     }
+    },
+    {
+     "q": "Which two hemispheres is Thailand in?",
+     "options": [
+      "Northern and Eastern",
+      "Northern and Western",
+      "Southern and Western"
      ],
      "answer": 0,
      "why": {
-      "en": "Grateful = very thankful. She says thank you with a hug and cookies.",
-      "zh": "grateful = 非常感激。她用拥抱和饼干说谢谢。"
+      "en": "Thailand is Northern and Eastern.",
+      "zh": "泰国在北半球和东半球。"
      },
      "wrong": {
-      "very angry": {
-       "en": "She gives Daisy a hug and cookies, so she is not angry. She is thankful.",
-       "zh": "她给 Daisy 拥抱和饼干，所以她不生气，是感激。"
+      "Southern and Western": {
+       "en": "Thailand is north of the equator and east of the prime meridian.",
+       "zh": "泰国在赤道以北，本初子午线以东。"
+      },
+      "Northern and Western": {
+       "en": "Thailand is east of the prime meridian, so it is Eastern.",
+       "zh": "泰国在本初子午线以东，所以是东半球。"
       }
      },
-     "qzh": "\"Sophie is so grateful.\" grateful 的意思是……",
+     "qzh": "泰国在哪两个半球？",
      "ozh": {
-      "very thankful": "非常感激",
-      "very angry": "非常生气"
+      "Northern and Eastern": "北半球和东半球",
+      "Southern and Western": "南半球和西半球",
+      "Northern and Western": "北半球和西半球"
      }
     }
    ]
   },
   {
-   "id": "class-20261213m",
+   "id": "d11-20261213-class",
    "type": "hwquiz",
    "icon": "🏆",
    "classQuiz": true,
    "timed": false,
    "title": {
-    "en": "Big class quiz: all the modules",
-    "zh": "课堂大测：所有单元"
+    "en": "Class quiz: all of today's modules",
+    "zh": "课堂小测：今天所有单元"
    },
    "subtitle": {
-    "en": "30 questions from today's modules",
-    "zh": "30 道题，来自今天的单元"
+    "en": "20 questions from today's modules",
+    "zh": "20 道题，来自今天的单元"
    },
    "intro": {
-    "en": "All the questions from today's 6 modules. The ones you get wrong come back at the end.",
-    "zh": "今天 6 个单元的所有题目。做错的题最后会再出现。"
+    "en": "All the questions from today's modules. The ones you get wrong come back at the end.",
+    "zh": "今天所有单元的题目。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions from all of today's modules.",
@@ -9676,10 +9400,10 @@
     {
      "q": "0.6 + 0.3 = ?",
      "options": [
-      "0.9",
-      "0.09"
+      "0.09",
+      "0.9"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "6 tenths + 3 tenths = 9 tenths = 0.9.",
       "zh": "6 个十分之一 + 3 个十分之一 = 0.9。"
@@ -9699,11 +9423,11 @@
     {
      "q": "2.4 + 1.35 = ?",
      "options": [
-      "1.59",
       "3.75",
-      "3.39"
+      "3.39",
+      "1.59"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "2.40 + 1.35 = 3.75 (points in a line).",
       "zh": "2.40 + 1.35 = 3.75（小数点对齐）。"
@@ -9728,10 +9452,10 @@
     {
      "q": "5.0 - 2.5 = ?",
      "options": [
-      "2.5",
-      "3.5"
+      "3.5",
+      "2.5"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "5.0 - 2.5 = 2.5. Check: 2.5 + 2.5 = 5.0.",
       "zh": "5.0 - 2.5 = 2.5。检查：2.5 + 2.5 = 5.0。"
@@ -9795,133 +9519,12 @@
      }
     },
     {
-     "q": "0.4 × 2 = ?",
-     "options": [
-      "8",
-      "0.8"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "4 × 2 = 8. One place → 0.8.",
-      "zh": "4 × 2 = 8。一位小数 → 0.8。"
-     },
-     "wrong": {
-      "8": {
-       "en": "You forgot the point. 0.4 has one place, so 0.8.",
-       "zh": "忘了小数点。0.4 有一位小数，所以是 0.8。"
-      }
-     },
-     "qzh": "0.4 × 2 = ?",
-     "ozh": {
-      "8": "8",
-      "0.8": "0.8"
-     }
-    },
-    {
-     "q": "1.5 × 3 = ?",
-     "options": [
-      "4.5",
-      "3.15",
-      "45"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "15 × 3 = 45. One place → 4.5.",
-      "zh": "15 × 3 = 45。一位小数 → 4.5。"
-     },
-     "wrong": {
-      "3.15": {
-       "en": "That only multiplied the 1 by 3 and kept the 5. 15 × 3 = 45 → 4.5.",
-       "zh": "这只是 1 乘 3，5 没乘。15 × 3 = 45 → 4.5。"
-      },
-      "45": {
-       "en": "You forgot the point. 1.5 has one place, so 4.5.",
-       "zh": "忘了小数点。1.5 有一位小数，所以是 4.5。"
-      }
-     },
-     "qzh": "1.5 × 3 = ?",
-     "ozh": {
-      "4.5": "4.5",
-      "3.15": "3.15",
-      "45": "45"
-     }
-    },
-    {
-     "q": "0.12 × 4 = ?",
-     "options": [
-      "4.8",
-      "0.48"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "12 × 4 = 48. Two places → 0.48.",
-      "zh": "12 × 4 = 48。两位小数 → 0.48。"
-     },
-     "wrong": {
-      "4.8": {
-       "en": "0.12 has TWO places, so the answer needs two places: 0.48.",
-       "zh": "0.12 有两位小数，所以答案要两位：0.48。"
-      }
-     },
-     "qzh": "0.12 × 4 = ?",
-     "ozh": {
-      "4.8": "4.8",
-      "0.48": "0.48"
-     }
-    },
-    {
-     "q": "2.3 × 10 = ?",
-     "options": [
-      "2.30",
-      "23"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "× 10: the point moves 1 place right. 2.3 → 23.",
-      "zh": "× 10：小数点向右移 1 位。2.3 → 23。"
-     },
-     "wrong": {
-      "2.30": {
-       "en": "2.30 is the same as 2.3. × 10 moves the point: 23.",
-       "zh": "2.30 和 2.3 一样大。乘 10 要移动小数点：23。"
-      }
-     },
-     "qzh": "2.3 × 10 = ?",
-     "ozh": {
-      "2.30": "2.30",
-      "23": "23"
-     }
-    },
-    {
-     "q": "A notebook costs 1.25 dollars. Daisy buys 4. How much?",
-     "options": [
-      "5 dollars",
-      "50 dollars"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "125 × 4 = 500. Two places → 5.00 = 5 dollars.",
-      "zh": "125 × 4 = 500。两位小数 → 5.00 = 5 美元。"
-     },
-     "wrong": {
-      "50 dollars": {
-       "en": "1.25 has two places, so 500 → 5.00. Each book is about 1 dollar, so 4 books are about 4 or 5 dollars, not 50.",
-       "zh": "1.25 有两位小数，所以 500 → 5.00。每本大约 1 美元，4 本大约 5 美元，不是 50。"
-      }
-     },
-     "qzh": "笔记本每本 1.25 美元，Daisy 买 4 本。一共多少钱？",
-     "ozh": {
-      "5 dollars": "5 美元",
-      "50 dollars": "50 美元"
-     }
-    },
-    {
      "q": "What broke Pangaea apart?",
      "options": [
-      "a divergent boundary: plates moving apart",
-      "a big earthquake in one day"
+      "a big earthquake in one day",
+      "a divergent boundary: plates moving apart"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "A divergent boundary formed and the plates slowly moved apart over millions of years.",
       "zh": "形成了一条离散型边界，板块在几百万年里慢慢分开。"
@@ -9993,11 +9596,11 @@
     {
      "q": "Which ocean formed when North America and Europe moved apart?",
      "options": [
-      "the Atlantic Ocean",
+      "the Arctic Ocean",
       "the Pacific Ocean",
-      "the Arctic Ocean"
+      "the Atlantic Ocean"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "The plates moved apart at a divergent boundary and the Atlantic Ocean formed between them.",
       "zh": "板块在离散型边界分开，中间形成了大西洋。"
@@ -10022,11 +9625,11 @@
     {
      "q": "The Mid-Atlantic Ridge is at what kind of boundary?",
      "options": [
-      "divergent",
       "transform",
+      "divergent",
       "convergent"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "A mid-ocean ridge forms where plates move apart: a divergent boundary.",
       "zh": "洋中脊在板块分开的地方形成：离散型边界。"
@@ -10049,146 +9652,13 @@
      }
     },
     {
-     "q": "When magma is heated, which way does it move?",
-     "options": [
-      "up",
-      "down"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Heated magma becomes less dense, so it rises (moves up).",
-      "zh": "岩浆加热后密度变小，所以上升（向上移动）。"
-     },
-     "wrong": {
-      "down": {
-       "en": "Cooled, denser fluid sinks. Heated fluid rises.",
-       "zh": "变冷、密度大的流体才下沉。加热的流体上升。"
-      }
-     },
-     "qzh": "岩浆被加热时，往哪个方向移动？",
-     "ozh": {
-      "up": "向上",
-      "down": "向下"
-     }
-    },
-    {
-     "q": "Convection is caused by differences in...",
-     "options": [
-      "density and thermal energy",
-      "colour and shape"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Convection is circulation in fluids caused by differences in density and thermal energy.",
-      "zh": "对流是流体中由密度和热能的不同引起的循环。"
-     },
-     "wrong": {
-      "colour and shape": {
-       "en": "Colour and shape do not make fluids move. Heat and density do.",
-       "zh": "颜色和形状不会让流体流动，热量和密度才会。"
-      }
-     },
-     "qzh": "对流是由……的不同引起的",
-     "ozh": {
-      "density and thermal energy": "密度和热能",
-      "colour and shape": "颜色和形状"
-     }
-    },
-    {
-     "q": "What happens to magma when it cools down?",
-     "options": [
-      "It becomes denser and moves down.",
-      "It becomes less dense and moves up.",
-      "It stops being a fluid at once and floats."
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Cooling makes a fluid denser, so it sinks (moves down).",
-      "zh": "变冷让流体密度变大，所以下沉（向下移动）。"
-     },
-     "wrong": {
-      "It becomes less dense and moves up.": {
-       "en": "That is what happens when it is HEATED.",
-       "zh": "那是被加热时会发生的事。"
-      },
-      "It stops being a fluid at once and floats.": {
-       "en": "Cooler fluid is denser, so it sinks, not floats.",
-       "zh": "更冷的流体密度大，会下沉，不会浮起来。"
-      }
-     },
-     "qzh": "岩浆变冷时会怎样？",
-     "ozh": {
-      "It becomes denser and moves down.": "密度变大，向下移动。",
-      "It becomes less dense and moves up.": "密度变小，向上移动。",
-      "It stops being a fluid at once and floats.": "马上不是流体了，然后浮起来。"
-     }
-    },
-    {
-     "q": "When a fluid is heated, its molecules...",
-     "options": [
-      "spread out, so it becomes less dense",
-      "squeeze together, so it becomes denser",
-      "disappear"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Heating spreads the molecules out: less matter in the same space, so less dense.",
-      "zh": "加热让分子散开：同样空间里物质更少，所以密度变小。"
-     },
-     "wrong": {
-      "squeeze together, so it becomes denser": {
-       "en": "That happens when a fluid COOLS.",
-       "zh": "流体变冷时才会这样。"
-      },
-      "disappear": {
-       "en": "The molecules do not disappear. They spread out.",
-       "zh": "分子不会消失，只是散开。"
-      }
-     },
-     "qzh": "流体被加热时，它的分子……",
-     "ozh": {
-      "spread out, so it becomes less dense": "散开，所以密度变小",
-      "squeeze together, so it becomes denser": "挤在一起，所以密度变大",
-      "disappear": "消失"
-     }
-    },
-    {
-     "q": "On a sunny day at the beach, warm air rises over the land and cool air sinks over the sea, round and round. This is an example of...",
-     "options": [
-      "convection",
-      "subduction",
-      "a transform boundary"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Warm air rises, cool air sinks, round and round: that loop is convection.",
-      "zh": "热空气上升，冷空气下沉，一圈圈循环：这就是对流。"
-     },
-     "wrong": {
-      "subduction": {
-       "en": "Subduction is a plate sinking under another plate.",
-       "zh": "俯冲是一个板块沉到另一个板块下面。"
-      },
-      "a transform boundary": {
-       "en": "A transform boundary is plates sliding past each other.",
-       "zh": "转换型边界是板块互相滑过。"
-      }
-     },
-     "qzh": "晴天在海边，热空气在陆地上方上升，冷空气在海面上方下沉，一圈圈循环。这是……的例子",
-     "ozh": {
-      "convection": "对流",
-      "subduction": "俯冲",
-      "a transform boundary": "转换型边界"
-     }
-    },
-    {
      "q": "Which mark ends this? \"Where do you live_\"",
      "options": [
-      "?",
+      "!",
       ".",
-      "!"
+      "?"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "It starts with \"Where\" and asks, so it ends with ?",
       "zh": "以 \"Where\" 开头，在提问，所以用 ?"
@@ -10236,10 +9706,10 @@
     {
      "q": "Which mark ends this? \"Wow, you are so fast_\"",
      "options": [
-      "!",
-      "?"
+      "?",
+      "!"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "\"Wow\" shows surprise, a strong feeling, so it ends with !",
       "zh": "\"Wow\" 表示惊讶，是强烈的感情，所以用 !"
@@ -10259,10 +9729,10 @@
     {
      "q": "Which sentence is correct?",
      "options": [
-      "Do you like swimming?",
-      "Do you like swimming."
+      "Do you like swimming.",
+      "Do you like swimming?"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "\"Do you...\" asks a question, so it ends with ?",
       "zh": "\"Do you...\" 在提问，所以用 ?"
@@ -10282,10 +9752,10 @@
     {
      "q": "Which sentence is correct?",
      "options": [
-      "I have two cats?",
-      "I have two cats."
+      "I have two cats.",
+      "I have two cats?"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "It tells us something, so it ends with a full stop.",
       "zh": "它在告诉我们一件事，所以用句号。"
@@ -10303,274 +9773,148 @@
      }
     },
     {
-     "q": "What colour is the kitten?",
+     "q": "Latitude lines run...",
      "options": [
-      "black",
-      "grey",
-      "orange"
+      "up and down, pole to pole",
+      "in circles around the North Pole only",
+      "across the map, east to west"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Latitude lines go across.",
+      "zh": "纬线是横着的。"
+     },
+     "wrong": {
+      "up and down, pole to pole": {
+       "en": "That describes longitude lines.",
+       "zh": "那是经线。"
+      },
+      "in circles around the North Pole only": {
+       "en": "Latitude lines go all the way across the map.",
+       "zh": "纬线横穿整张地图。"
+      }
+     },
+     "qzh": "纬线是……",
+     "ozh": {
+      "across the map, east to west": "横着画，从东到西",
+      "up and down, pole to pole": "竖着画，从极到极",
+      "in circles around the North Pole only": "只绕着北极的圈"
+     }
+    },
+    {
+     "q": "The equator is at...",
+     "options": [
+      "90° north",
+      "0° latitude",
+      "0° longitude"
      ],
      "answer": 1,
      "why": {
-      "en": "Part 1: \"a tiny grey kitten\".",
-      "zh": "第 1 部分：\"a tiny grey kitten\"。"
+      "en": "The equator is 0° latitude.",
+      "zh": "赤道是 0° 纬线。"
      },
      "wrong": {
-      "black": {
-       "en": "Look back at Part 1: the kitten is grey.",
-       "zh": "回看第 1 部分：小猫是灰色的。"
+      "0° longitude": {
+       "en": "0° longitude is the prime meridian.",
+       "zh": "0° 经线是本初子午线。"
       },
-      "orange": {
-       "en": "Look back at Part 1: the kitten is grey.",
-       "zh": "回看第 1 部分：小猫是灰色的。"
+      "90° north": {
+       "en": "90° north is the North Pole.",
+       "zh": "北纬 90° 是北极。"
       }
      },
-     "qzh": "小猫是什么颜色的？",
+     "qzh": "赤道在……",
      "ozh": {
-      "black": "黑色",
-      "grey": "灰色",
-      "orange": "橙色"
+      "0° latitude": "0° 纬度",
+      "0° longitude": "0° 经度",
+      "90° north": "北纬 90°"
      }
     },
     {
-     "q": "What does Daisy wrap the kitten in?",
+     "q": "The prime meridian goes through...",
      "options": [
-      "her scarf",
-      "a poster"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Part 2: \"She wraps it in her scarf.\"",
-      "zh": "第 2 部分：\"She wraps it in her scarf.\""
-     },
-     "wrong": {
-      "a poster": {
-       "en": "The poster comes later, to find the owner. She wraps the kitten in her scarf.",
-       "zh": "海报是后来做的，用来找主人。她用围巾包小猫。"
-      }
-     },
-     "qzh": "Daisy 用什么把小猫包起来？",
-     "ozh": {
-      "her scarf": "她的围巾",
-      "a poster": "一张海报"
-     }
-    },
-    {
-     "q": "How do the girls learn the kitten's name?",
-     "options": [
-      "It is on the pink collar.",
-      "Dad guesses it."
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Part 2: \"a pink collar with a name on it: Muffin\".",
-      "zh": "第 2 部分：\"a pink collar with a name on it: Muffin\"。"
-     },
-     "wrong": {
-      "Dad guesses it.": {
-       "en": "Dad gives it milk. The name is written on the collar.",
-       "zh": "爸爸给它喂牛奶。名字是写在项圈上的。"
-      }
-     },
-     "qzh": "女孩们是怎么知道小猫的名字的？",
-     "ozh": {
-      "It is on the pink collar.": "写在粉色项圈上。",
-      "Dad guesses it.": "爸爸猜的。"
-     }
-    },
-    {
-     "q": "Why do Daisy and Emma make a poster?",
-     "options": [
-      "to sell the kitten",
-      "to find the kitten's owner"
+      "Cairo, in Egypt",
+      "Greenwich, in England",
+      "Bangkok, in Thailand"
      ],
      "answer": 1,
      "why": {
-      "en": "The poster says FOUND, so the owner can see it and come. And Sophie does come!",
-      "zh": "海报上写着\"找到\"，主人看到就会来。Sophie 真的来了！"
+      "en": "The prime meridian, 0° longitude, goes through Greenwich.",
+      "zh": "本初子午线（0° 经线）经过格林尼治。"
      },
      "wrong": {
-      "to sell the kitten": {
-       "en": "They want to give Muffin back, not sell her.",
-       "zh": "她们想把 Muffin 还回去，不是卖掉。"
-      }
-     },
-     "qzh": "Daisy 和 Emma 为什么做海报？",
-     "ozh": {
-      "to sell the kitten": "为了卖小猫",
-      "to find the kitten's owner": "为了找到小猫的主人"
-     }
-    },
-    {
-     "q": "\"Sophie is so grateful.\" Grateful means...",
-     "options": [
-      "very thankful",
-      "very angry"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Grateful = very thankful. She says thank you with a hug and cookies.",
-      "zh": "grateful = 非常感激。她用拥抱和饼干说谢谢。"
-     },
-     "wrong": {
-      "very angry": {
-       "en": "She gives Daisy a hug and cookies, so she is not angry. She is thankful.",
-       "zh": "她给 Daisy 拥抱和饼干，所以她不生气，是感激。"
-      }
-     },
-     "qzh": "\"Sophie is so grateful.\" grateful 的意思是……",
-     "ozh": {
-      "very thankful": "非常感激",
-      "very angry": "非常生气"
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20261214-1",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Quiz: Science: Plate Boundaries (pages 1-2)",
-    "zh": "小测：科学：板块边界（第 1-2 页）"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Plate Boundaries (pages 1-2).",
-    "zh": "我现在能回答关于科学：板块边界（第 1-2 页）的问题。"
-   },
-   "questions": [
-    {
-     "q": "In which layer do the convection currents that move plates happen?",
-     "options": [
-      "the mantle (asthenosphere)",
-      "the crust"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Convection happens in the hot, slowly flowing mantle rock of the asthenosphere.",
-      "zh": "对流发生在软流圈里又热、慢慢流动的地幔岩石中。"
-     },
-     "wrong": {
-      "the crust": {
-       "en": "The crust is part of the hard plates on top. The currents are below, in the mantle.",
-       "zh": "地壳是上面坚硬板块的一部分。对流在下面的地幔里。"
-      }
-     },
-     "qzh": "推动板块的对流发生在哪一层？",
-     "ozh": {
-      "the mantle (asthenosphere)": "地幔（软流圈）",
-      "the crust": "地壳"
-     }
-    },
-    {
-     "q": "Why do convection currents occur in Earth's mantle?",
-     "options": [
-      "Hot rock is less dense and rises; cooler rock is denser and sinks.",
-      "The Moon pulls the mantle up and down.",
-      "The plates are made of liquid metal."
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Heat from inside Earth makes some mantle rock warmer and less dense, so it rises, while cooler, denser rock sinks.",
-      "zh": "地球内部的热量让一部分地幔岩石变热、密度变小，所以上升；冷一些、密度大的岩石下沉。"
-     },
-     "wrong": {
-      "The Moon pulls the mantle up and down.": {
-       "en": "The Moon causes ocean tides, not mantle convection.",
-       "zh": "月球引起潮汐，不是地幔对流。"
+      "Bangkok, in Thailand": {
+       "en": "Bangkok is at about 100° E.",
+       "zh": "曼谷在东经 100° 左右。"
       },
-      "The plates are made of liquid metal.": {
-       "en": "Plates are rigid rock (lithosphere). Liquid metal is the outer core.",
-       "zh": "板块是坚硬的岩石（岩石圈）。液态金属是外核。"
+      "Cairo, in Egypt": {
+       "en": "Cairo is at about 31° E.",
+       "zh": "开罗在东经 31° 左右。"
       }
      },
-     "qzh": "为什么地球的地幔里会有对流？",
+     "qzh": "本初子午线经过……",
      "ozh": {
-      "Hot rock is less dense and rises; cooler rock is denser and sinks.": "热的岩石密度小，上升；冷一点的岩石密度大，下沉。",
-      "The Moon pulls the mantle up and down.": "月球把地幔拉上拉下。",
-      "The plates are made of liquid metal.": "板块是液态金属做的。"
+      "Greenwich, in England": "英国的格林尼治",
+      "Bangkok, in Thailand": "泰国的曼谷",
+      "Cairo, in Egypt": "埃及的开罗"
      }
     },
     {
-     "q": "Convection in the mantle is possible because the rock there...",
+     "q": "When you write a place, which number comes first?",
      "options": [
-      "is hot enough to flow slowly",
-      "is frozen solid",
-      "is made of water"
+      "the time zone",
+      "longitude",
+      "latitude"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
-      "en": "Mantle rock is hot enough to bend and flow slowly, like a thick fluid.",
-      "zh": "地幔岩石热到可以弯曲、慢慢流动，像很稠的流体。"
+      "en": "Latitude first, then longitude.",
+      "zh": "先纬度，后经度。"
      },
      "wrong": {
-      "is frozen solid": {
-       "en": "Frozen solid rock could not flow, so there would be no convection.",
-       "zh": "冻硬的岩石不能流动，就不会有对流。"
+      "longitude": {
+       "en": "Longitude comes second.",
+       "zh": "经度写在后面。"
       },
-      "is made of water": {
-       "en": "It is hot rock, not water.",
-       "zh": "是热的岩石，不是水。"
+      "the time zone": {
+       "en": "A time zone is not part of the position numbers.",
+       "zh": "时区不是位置数字的一部分。"
       }
      },
-     "qzh": "地幔里能发生对流，是因为那里的岩石……",
+     "qzh": "写一个地方的位置时，哪个数写在前面？",
      "ozh": {
-      "is hot enough to flow slowly": "热到可以慢慢流动",
-      "is frozen solid": "冻得很硬",
-      "is made of water": "是水做的"
+      "latitude": "纬度",
+      "longitude": "经度",
+      "the time zone": "时区"
      }
     },
     {
-     "q": "When two plates collide, which one sinks into the mantle?",
+     "q": "Which two hemispheres is Thailand in?",
      "options": [
-      "the denser one",
-      "the lighter one"
+      "Northern and Eastern",
+      "Northern and Western",
+      "Southern and Western"
      ],
      "answer": 0,
      "why": {
-      "en": "The denser (heavier for its size) plate sinks. This is called subduction.",
-      "zh": "密度大的板块会下沉，这叫俯冲。"
+      "en": "Thailand is Northern and Eastern.",
+      "zh": "泰国在北半球和东半球。"
      },
      "wrong": {
-      "the lighter one": {
-       "en": "The lighter, less dense plate stays on top. The denser one sinks.",
-       "zh": "比较轻、密度小的板块留在上面，密度大的那个下沉。"
+      "Southern and Western": {
+       "en": "Thailand is north of the equator and east of the prime meridian.",
+       "zh": "泰国在赤道以北，本初子午线以东。"
+      },
+      "Northern and Western": {
+       "en": "Thailand is east of the prime meridian, so it is Eastern.",
+       "zh": "泰国在本初子午线以东，所以是东半球。"
       }
      },
-     "qzh": "两个板块相撞时，哪一个会沉进地幔？",
+     "qzh": "泰国在哪两个半球？",
      "ozh": {
-      "the denser one": "密度大的那个",
-      "the lighter one": "比较轻的那个"
-     }
-    },
-    {
-     "q": "What does the sinking part of a plate do to the rest of the plate?",
-     "options": [
-      "It pulls it along.",
-      "It pushes it up into space."
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The sinking part pulls the rest of the plate along with it. This is slab pull.",
-      "zh": "下沉的部分把整个板块的其余部分一起拉过去，这叫板块拉力。"
-     },
-     "wrong": {
-      "It pushes it up into space.": {
-       "en": "Plates stay on Earth. The sinking slab pulls the plate down and along.",
-       "zh": "板块不会离开地球。下沉的板块把整个板块往下、往前拉。"
-      }
-     },
-     "qzh": "板块下沉的部分会对其余部分做什么？",
-     "ozh": {
-      "It pulls it along.": "把它拉过去。",
-      "It pushes it up into space.": "把它推上太空。"
+      "Northern and Eastern": "北半球和东半球",
+      "Southern and Western": "南半球和西半球",
+      "Northern and Western": "北半球和西半球"
      }
     }
    ]
@@ -10825,78 +10169,54 @@
   },
   {
    "date": "2026-12-13",
+   "kind": "workbook",
    "title": {
-    "en": "Class: Maths · Science · English",
-    "zh": "上课：数学·科学·英语"
+    "en": "Class: Maths · Science · English · Social Studies",
+    "zh": "上课：数学·科学·英语·社会"
    },
-   "message": {
-    "en": "⏱ About 75 minutes. 6 modules, about 10 minutes each (read the pages, then a 5-question quiz). Then the big class quiz, 30 questions: about 15 min.",
-    "zh": "⏱ 大约 75 分钟。6 个单元，每个大约 10 分钟（读页面，再做 5 道题的小测）。最后是课堂大测，30 道题：大约 15 分钟。"
-   },
+   "book": [
+    "M11",
+    "S2:1-2",
+    "E10",
+    "SS1"
+   ],
    "activities": [
-    "mod-20261213-1",
-    "mod-20261213-2",
-    "mod-20261213-3",
-    "mod-20261213-4",
-    "mod-20261213-5",
-    "mod-20261213-6",
-    "class-20261213m"
+    "d11-20261213-1",
+    "d11-20261213-2",
+    "d11-20261213-3",
+    "d11-20261213-4",
+    "d11-20261213-class"
    ],
-   "school": [
-    {
-     "id": "narrative",
-     "en": "Story final draft checklist (due Mon 14 Dec)",
-     "zh": "故事定稿检查表（12 月 14 日交）"
-    }
-   ],
+   "message": {
+    "en": "⏱ About 40 minutes of learning: 4 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module. Then the class quiz: 20 questions.",
+    "zh": "⏱ 学习大约 40 分钟：4 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。然后是课堂小测：20 道题。"
+   },
    "modules": [
     {
      "subject": {
       "en": "Maths: Add and Subtract Decimals",
       "zh": "数学：小数加减法"
      },
-     "icon": "🔢",
+     "icon": "🧮",
      "book": [
       "M11"
      ],
-     "quiz": "mod-20261213-1",
-     "min": 10
+     "quiz": "d11-20261213-1",
+     "min": 10,
+     "words": true
     },
     {
      "subject": {
-      "en": "Maths: Multiply Decimals by Whole Numbers",
-      "zh": "数学：小数乘整数"
+      "en": "Science: Plate Tectonics and the Plates (part 1 of 2)",
+      "zh": "科学：板块构造理论和板块（第 1 部分，共 2 部分）"
      },
-     "icon": "🔢",
-     "book": [
-      "M12"
-     ],
-     "quiz": "mod-20261213-2",
-     "min": 10
-    },
-    {
-     "subject": {
-      "en": "Science: Plate Tectonics and the Plates (pages 1-2)",
-      "zh": "科学：板块构造和板块（第 1-2 页）"
-     },
-     "icon": "🌋",
+     "icon": "🌍",
      "book": [
       "S2:1-2"
      ],
-     "quiz": "mod-20261213-3",
-     "min": 10
-    },
-    {
-     "subject": {
-      "en": "Science: Plate Tectonics and the Plates (pages 3-4)",
-      "zh": "科学：板块构造和板块（第 3-4 页）"
-     },
-     "icon": "🌋",
-     "book": [
-      "S2:3-4"
-     ],
-     "quiz": "mod-20261213-4",
-     "min": 10
+     "quiz": "d11-20261213-2",
+     "min": 10,
+     "words": true
     },
     {
      "subject": {
@@ -10907,73 +10227,23 @@
      "book": [
       "E10"
      ],
-     "quiz": "mod-20261213-5",
-     "min": 10
+     "quiz": "d11-20261213-3",
+     "min": 10,
+     "words": true
     },
     {
      "subject": {
-      "en": "English: Reading, The Lost Kitten",
-      "zh": "英语：阅读，走丢的小猫"
+      "en": "Social Studies: Latitude and Longitude",
+      "zh": "社会：纬度和经度"
      },
-     "icon": "📖",
+     "icon": "🌏",
      "book": [
-      "R8"
+      "SS1"
      ],
-     "quiz": "mod-20261213-6",
-     "min": 10
+     "quiz": "d11-20261213-4",
+     "min": 10,
+     "words": true
     }
-   ],
-   "book": [
-    "M11",
-    "M12",
-    "S2",
-    "E10",
-    "R8"
-   ],
-   "kind": "workbook"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "homework",
-   "title": {
-    "en": "Science: Plate Boundaries (pages 1-2)",
-    "zh": "科学：板块边界（第 1-2 页）"
-   },
-   "message": {
-    "en": "⏱ About 10 minutes. 1) Read the module pages: about 5 min. 2) Tap \"Are you ready for the quiz?\": 5 questions, about 5 min.",
-    "zh": "⏱ 大约 10 分钟。1）读这个单元的页面：大约 5 分钟。2）点“准备好做小测了吗？”：5 道题，大约 5 分钟。"
-   },
-   "activities": [
-    "mod-20261214-1"
-   ],
-   "school": [
-    {
-     "id": "narrative",
-     "en": "Fictional Narrative Final Draft (due today)",
-     "zh": "虚构故事定稿（今天交）"
-    },
-    {
-     "id": "outer-space",
-     "en": "Outer Space Summarizing (last day)",
-     "zh": "外太空总结练习（最后一天）"
-    }
-   ],
-   "modules": [
-    {
-     "subject": {
-      "en": "Science: Plate Boundaries (pages 1-2)",
-      "zh": "科学：板块边界（第 1-2 页）"
-     },
-     "icon": "🌋",
-     "book": [
-      "S3:1-2"
-     ],
-     "quiz": "mod-20261214-1",
-     "min": 10
-    }
-   ],
-   "book": [
-    "S3"
    ]
   }
  ]
