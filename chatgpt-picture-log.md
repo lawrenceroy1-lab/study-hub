@@ -130,3 +130,7 @@
 2026-12-10 | issie | mainbook.json W4 slide 2 | swapped to gpt-w4-2.jpg | complete labels and a clear rising-air sequence
 2026-12-11 | lyra | mainbook.json GE1 slide 1 | kept | basin map clearly shows the joined rivers; quick-check overlap flagged
 2026-12-11 | lyra | mainbook.json GE1 slide 2 | kept | profile and cross-sections clearly show the course changes; quick-check overlap flagged
+2026-12-12 | lyra | mainbook.json C3 slide 1 | kept | route is clear; requested replacement would still cue the quick check
+2026-12-12 | lyra | mainbook.json C3 slide 2 | kept | organ roles are clear; requested replacement would still cue the quick check
+2026-12-12 | lyra | mainbook.json C4 slide 1 | kept | comparison is clear; requested chewing example would still cue the quick check
+2026-12-12 | lyra | mainbook.json C4 slide 2 | kept | enzyme rows are clear; requested protease label would still cue the quick check
