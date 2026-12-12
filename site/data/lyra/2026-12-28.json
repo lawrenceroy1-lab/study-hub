@@ -207,130 +207,48 @@
    "date": "2027-01-03",
    "kind": "workbook",
    "title": {
-    "en": "Class: Science · Maths · Geography · Geography",
-    "zh": "上课：科学·数学·地理·地理"
+    "en": "Class: Maths · Science",
+    "zh": "上课：数学·科学"
    },
    "book": [
-    "C5",
-    "D1",
-    "D2",
-    "D3",
-    "D4",
-    "D5",
     "MA3",
-    "MA4",
-    "MA5",
-    "MA6",
-    "MG1",
-    "MG2",
-    "GE6",
-    "GE7"
+    "C5"
    ],
    "activities": [
-    "mod-20270103-1",
-    "mod-20270103-2",
-    "mod-20270103-3",
-    "mod-20270103-4",
-    "mod-20270103-5",
-    "mod-20270103-6",
-    "mod-20270103-7",
-    "class-20270103m"
+    "l11-20270103-1",
+    "l11-20270103-2",
+    "l11-20270103-class"
    ],
    "message": {
-    "en": "⏱ About 97 minutes. 7 modules, about 10 to 15 minutes each (read the pages, then a 5-question quiz). Then the big class quiz, 35 questions: about 18 min.",
-    "zh": "⏱ 大约 97 分钟。7 个单元，每个大约 10 到 15 分钟（读页面，再做 5 道题的小测）。最后是课堂大测，35 道题：大约 18 分钟。"
+    "en": "⏱ About 30 minutes of learning: 2 modules, 15 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module. Then the class quiz: 10 questions.",
+    "zh": "⏱ 学习大约 30 分钟：2 个单元，每个 15 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。然后是课堂小测：10 道题。"
    },
    "modules": [
     {
      "subject": {
-      "en": "Science: Absorption: Villi and the Blood + Signs of a Chemical Reaction",
-      "zh": "科学：吸收：绒毛和血液、化学反应的迹象"
-     },
-     "icon": "🔬",
-     "book": [
-      "C5",
-      "D1"
-     ],
-     "quiz": "mod-20270103-1",
-     "min": 11
-    },
-    {
-     "subject": {
-      "en": "Science: Reactants, Products and Equations + Conservation of Mass and Balancing",
-      "zh": "科学：反应物、产物和方程式、质量守恒与配平"
-     },
-     "icon": "🔬",
-     "book": [
-      "D2",
-      "D3"
-     ],
-     "quiz": "mod-20270103-2",
-     "min": 13
-    },
-    {
-     "subject": {
-      "en": "Science: Inside the Atom + Metals and Non-metals",
-      "zh": "科学：原子内部、金属与非金属"
-     },
-     "icon": "🔬",
-     "book": [
-      "D4",
-      "D5"
-     ],
-     "quiz": "mod-20270103-3",
-     "min": 13
-    },
-    {
-     "subject": {
-      "en": "Maths: Substitution with Directed Number + Expand Brackets and Simplify + Factorise into a Single Bracket",
-      "zh": "数学：代入正负数、展开括号并化简、提取公因式"
+      "en": "Maths: Substitution with Directed Number",
+      "zh": "数学：代入正负数"
      },
      "icon": "📐",
      "book": [
-      "MA3",
-      "MA4",
-      "MA5"
+      "MA3"
      ],
-     "quiz": "mod-20270103-4",
-     "min": 11
+     "quiz": "l11-20270103-1",
+     "min": 15,
+     "words": true
     },
     {
      "subject": {
-      "en": "Maths: Double Brackets and Quadratics (Extend) + Coordinates and Lines Parallel to the Axes + Tables of Values and the Line y = x",
-      "zh": "数学：双括号与二次式（拓展）、坐标与平行于坐标轴的直线、取值表与直线 y = x"
+      "en": "Science: Absorption: Villi and the Blood",
+      "zh": "科学：吸收：绒毛和血液"
      },
-     "icon": "📐",
+     "icon": "🔬",
      "book": [
-      "MA6",
-      "MG1",
-      "MG2"
+      "C5"
      ],
-     "quiz": "mod-20270103-5",
-     "min": 11
-    },
-    {
-     "subject": {
-      "en": "Geography: Globalisation and TNCs",
-      "zh": "地理：全球化与跨国公司"
-     },
-     "icon": "🌍",
-     "book": [
-      "GE6"
-     ],
-     "quiz": "mod-20270103-6",
-     "min": 10
-    },
-    {
-     "subject": {
-      "en": "Geography: Effects of TNCs",
-      "zh": "地理：跨国公司的影响"
-     },
-     "icon": "🌍",
-     "book": [
-      "GE7"
-     ],
-     "quiz": "mod-20270103-7",
-     "min": 10
+     "quiz": "l11-20270103-2",
+     "min": 15,
+     "words": true
     }
    ]
   }
@@ -3194,2206 +3112,6 @@
    "light": true
   },
   {
-   "id": "mod-20270103-1",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 1 quiz: Science: Absorption: Villi and the Blood + Signs of a Chemical Reaction",
-    "zh": "第 1 单元小测：科学：吸收：绒毛和血液、化学反应的迹象"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Absorption: Villi and the Blood + Signs of a Chemical Reaction.",
-    "zh": "我现在能回答关于科学：吸收：绒毛和血液、化学反应的迹象的问题。"
-   },
-   "questions": [
-    {
-     "q": "Why does the small intestine have villi?",
-     "qzh": "小肠为什么有绒毛？",
-     "options": [
-      "to give a big surface area for absorption",
-      "to chew the food",
-      "to make bile"
-     ],
-     "answer": 0,
-     "ozh": {
-      "to give a big surface area for absorption": "提供大的吸收表面积",
-      "to chew the food": "咀嚼食物",
-      "to make bile": "产生胆汁"
-     },
-     "why": {
-      "en": "More surface area means more digested food can pass into the blood at the same time.",
-      "zh": "表面积越大，同一时间能有越多消化后的食物进入血液。"
-     },
-     "wrong": {
-      "to chew the food": {
-       "en": "Chewing is done by teeth in the mouth.",
-       "zh": "咀嚼是口腔里的牙齿做的。"
-      },
-      "to make bile": {
-       "en": "Bile is made by the liver.",
-       "zh": "胆汁由肝脏产生。"
-      }
-     }
-    },
-    {
-     "q": "Which feature of a villus helps absorption?",
-     "qzh": "绒毛的哪个特点有助于吸收？",
-     "options": [
-      "a wall only one cell thick",
-      "a thick muscle wall",
-      "a covering of hair"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a wall only one cell thick": "只有一个细胞厚的壁",
-      "a thick muscle wall": "很厚的肌肉壁",
-      "a covering of hair": "覆盖着毛发"
-     },
-     "why": {
-      "en": "A very thin wall means molecules have only a short distance to travel into the blood.",
-      "zh": "壁很薄，分子进入血液的距离很短。"
-     },
-     "wrong": {
-      "a thick muscle wall": {
-       "en": "A thick wall would SLOW absorption: a longer distance to cross.",
-       "zh": "厚壁会减慢吸收：要穿过的距离更长。"
-      },
-      "a covering of hair": {
-       "en": "Villi are not hair. They are folds of the lining full of blood vessels.",
-       "zh": "绒毛不是毛发，是充满血管的内壁褶皱。"
-      }
-     }
-    },
-    {
-     "q": "Absorption is...",
-     "qzh": "吸收是……",
-     "options": [
-      "digested food moving from the intestine into the blood",
-      "food being chewed",
-      "waste leaving the body"
-     ],
-     "answer": 0,
-     "ozh": {
-      "digested food moving from the intestine into the blood": "消化后的食物从肠道进入血液",
-      "food being chewed": "食物被咀嚼",
-      "waste leaving the body": "废物离开身体"
-     },
-     "why": {
-      "en": "Absorption is the movement of digested food molecules from the intestine into the blood.",
-      "zh": "吸收是消化后的食物分子从肠道进入血液。"
-     },
-     "wrong": {
-      "food being chewed": {
-       "en": "That is mechanical digestion.",
-       "zh": "那是物理消化。"
-      },
-      "waste leaving the body": {
-       "en": "That is egestion.",
-       "zh": "那是排遗。"
-      }
-     }
-    },
-    {
-     "q": "The large intestine mainly absorbs...",
-     "qzh": "大肠主要吸收……",
-     "options": [
-      "water",
-      "protein",
-      "starch"
-     ],
-     "answer": 0,
-     "ozh": {
-      "water": "水",
-      "protein": "蛋白质",
-      "starch": "淀粉"
-     },
-     "why": {
-      "en": "By the large intestine, nutrients are already absorbed. It takes WATER back, so faeces become solid.",
-      "zh": "到大肠时营养已被吸收。大肠吸回水分，所以粪便变成固体。"
-     },
-     "wrong": {
-      "protein": {
-       "en": "Protein is digested into amino acids and absorbed in the small intestine.",
-       "zh": "蛋白质被消化成氨基酸，在小肠被吸收。"
-      },
-      "starch": {
-       "en": "Starch is digested to sugar and absorbed in the small intestine.",
-       "zh": "淀粉被消化成糖，在小肠被吸收。"
-      }
-     }
-    },
-    {
-     "q": "After absorption, the blood carries the food molecules to...",
-     "qzh": "吸收以后，血液把食物分子运到……",
-     "options": [
-      "every cell in the body",
-      "the large intestine",
-      "the mouth"
-     ],
-     "answer": 0,
-     "ozh": {
-      "every cell in the body": "身体的每个细胞",
-      "the large intestine": "大肠",
-      "the mouth": "口腔"
-     },
-     "why": {
-      "en": "Blood delivers sugars, amino acids and other nutrients to every cell for energy, growth and repair.",
-      "zh": "血液把糖、氨基酸等营养送到每个细胞，用于能量、生长和修复。"
-     },
-     "wrong": {
-      "the large intestine": {
-       "en": "The large intestine is part of the gut, not where nutrients are used.",
-       "zh": "大肠是消化道的一部分，不是使用营养的地方。"
-      },
-      "the mouth": {
-       "en": "The mouth is the start of digestion, not where nutrients are delivered.",
-       "zh": "口腔是消化的开始，不是营养送达的地方。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20270103-2",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 2 quiz: Science: Reactants, Products and Equations + Conservation of Mass and Balancing",
-    "zh": "第 2 单元小测：科学：反应物、产物和方程式、质量守恒与配平"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Reactants, Products and Equations + Conservation of Mass and Balancing.",
-    "zh": "我现在能回答关于科学：反应物、产物和方程式、质量守恒与配平的问题。"
-   },
-   "questions": [
-    {
-     "q": "In: methane + oxygen → carbon dioxide + water, what are the products?",
-     "qzh": "在 甲烷 + 氧气 → 二氧化碳 + 水 中，产物是什么？",
-     "options": [
-      "carbon dioxide and water",
-      "methane and oxygen",
-      "methane and water"
-     ],
-     "answer": 0,
-     "ozh": {
-      "carbon dioxide and water": "二氧化碳和水",
-      "methane and oxygen": "甲烷和氧气",
-      "methane and water": "甲烷和水"
-     },
-     "why": {
-      "en": "Products are on the right of the arrow: carbon dioxide and water.",
-      "zh": "产物在箭头右边：二氧化碳和水。"
-     },
-     "wrong": {
-      "methane and oxygen": {
-       "en": "Those are on the LEFT: they are the reactants.",
-       "zh": "那些在左边：它们是反应物。"
-      },
-      "methane and water": {
-       "en": "This mixes one reactant with one product.",
-       "zh": "这里把一个反应物和一个产物混在一起了。"
-      }
-     }
-    },
-    {
-     "q": "How many oxygen atoms are in 3CO₂?",
-     "qzh": "3CO₂ 中有几个氧原子？",
-     "options": [
-      "6",
-      "3",
-      "5"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "3 molecules × 2 oxygen atoms each = 6 oxygen atoms.",
-      "zh": "3 个分子 × 每个 2 个氧原子 = 6 个氧原子。"
-     },
-     "wrong": {
-      "3": {
-       "en": "3 is the number of molecules. Each one has 2 oxygen atoms.",
-       "zh": "3 是分子个数，每个分子有 2 个氧原子。"
-      },
-      "5": {
-       "en": "You added 3 + 2. Multiply instead: 3 × 2 = 6.",
-       "zh": "你算的是 3 + 2。应该相乘：3 × 2 = 6。"
-      }
-     }
-    },
-    {
-     "q": "Zinc + sulfur → zinc sulfide. The reactants are...",
-     "qzh": "锌 + 硫 → 硫化锌。反应物是……",
-     "options": [
-      "zinc and sulfur",
-      "zinc sulfide",
-      "zinc and zinc sulfide"
-     ],
-     "answer": 0,
-     "ozh": {
-      "zinc and sulfur": "锌和硫",
-      "zinc sulfide": "硫化锌",
-      "zinc and zinc sulfide": "锌和硫化锌"
-     },
-     "why": {
-      "en": "Reactants are on the left: zinc and sulfur.",
-      "zh": "反应物在左边：锌和硫。"
-     },
-     "wrong": {
-      "zinc sulfide": {
-       "en": "Zinc sulfide is made, so it is the product.",
-       "zh": "硫化锌是生成的，所以是产物。"
-      },
-      "zinc and zinc sulfide": {
-       "en": "Zinc sulfide is on the right: it is a product.",
-       "zh": "硫化锌在右边：它是产物。"
-      }
-     }
-    },
-    {
-     "q": "Reactants are found on which side of an equation?",
-     "qzh": "反应物在方程式的哪一边？",
-     "options": [
-      "left",
-      "right",
-      "both sides"
-     ],
-     "answer": 0,
-     "ozh": {
-      "left": "左边",
-      "right": "右边",
-      "both sides": "两边"
-     },
-     "why": {
-      "en": "Reactants are what you start with, written on the left of the arrow.",
-      "zh": "反应物是开始时的物质，写在箭头左边。"
-     },
-     "wrong": {
-      "right": {
-       "en": "The right side shows the products.",
-       "zh": "右边是产物。"
-      },
-      "both sides": {
-       "en": "Reactants only appear before the arrow.",
-       "zh": "反应物只出现在箭头前面。"
-      }
-     }
-    },
-    {
-     "q": "In 5O₂, the 5 is called the...",
-     "qzh": "在 5O₂ 中，5 叫做……",
-     "options": [
-      "coefficient",
-      "subscript",
-      "product"
-     ],
-     "answer": 0,
-     "ozh": {
-      "coefficient": "系数",
-      "subscript": "下标",
-      "product": "产物"
-     },
-     "why": {
-      "en": "The big number in front of a formula is the coefficient: 5 molecules.",
-      "zh": "化学式前面的大数字是系数：5 个分子。"
-     },
-     "wrong": {
-      "subscript": {
-       "en": "The subscript is the SMALL 2 after the O.",
-       "zh": "下标是 O 后面的小 2。"
-      },
-      "product": {
-       "en": "Product is a substance made in a reaction, not a number.",
-       "zh": "产物是反应生成的物质，不是一个数字。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20270103-3",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 3 quiz: Science: Inside the Atom + Metals and Non-metals",
-    "zh": "第 3 单元小测：科学：原子内部、金属与非金属"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Science: Inside the Atom + Metals and Non-metals.",
-    "zh": "我现在能回答关于科学：原子内部、金属与非金属的问题。"
-   },
-   "questions": [
-    {
-     "q": "Which particle has a negative charge?",
-     "qzh": "哪种粒子带负电？",
-     "options": [
-      "electron",
-      "proton",
-      "neutron"
-     ],
-     "answer": 0,
-     "ozh": {
-      "electron": "电子",
-      "proton": "质子",
-      "neutron": "中子"
-     },
-     "why": {
-      "en": "Electrons are negative and move around the nucleus.",
-      "zh": "电子带负电，在原子核外运动。"
-     },
-     "wrong": {
-      "proton": {
-       "en": "Protons are POSITIVE.",
-       "zh": "质子带正电。"
-      },
-      "neutron": {
-       "en": "Neutrons are NEUTRAL: no charge.",
-       "zh": "中子是中性的：不带电。"
-      }
-     }
-    },
-    {
-     "q": "An atom has 8 protons. Which element is it?",
-     "qzh": "一个原子有 8 个质子。它是什么元素？",
-     "options": [
-      "oxygen",
-      "carbon",
-      "it depends on the neutrons"
-     ],
-     "answer": 0,
-     "ozh": {
-      "oxygen": "氧",
-      "carbon": "碳",
-      "it depends on the neutrons": "取决于中子"
-     },
-     "why": {
-      "en": "Atomic number 8 = oxygen. The number of protons decides the element.",
-      "zh": "原子序数 8 = 氧。质子数决定元素。"
-     },
-     "wrong": {
-      "carbon": {
-       "en": "Carbon has 6 protons.",
-       "zh": "碳有 6 个质子。"
-      },
-      "it depends on the neutrons": {
-       "en": "Neutrons change the mass, not which element it is.",
-       "zh": "中子改变质量，不改变是哪种元素。"
-      }
-     }
-    },
-    {
-     "q": "Where are protons and neutrons found?",
-     "qzh": "质子和中子在哪里？",
-     "options": [
-      "in the nucleus",
-      "in the electron shells",
-      "outside the atom"
-     ],
-     "answer": 0,
-     "ozh": {
-      "in the nucleus": "在原子核里",
-      "in the electron shells": "在电子层里",
-      "outside the atom": "在原子外面"
-     },
-     "why": {
-      "en": "Protons and neutrons are packed together in the nucleus at the centre.",
-      "zh": "质子和中子紧密地聚在中心的原子核里。"
-     },
-     "wrong": {
-      "in the electron shells": {
-       "en": "Only electrons are in the shells.",
-       "zh": "只有电子在电子层里。"
-      },
-      "outside the atom": {
-       "en": "They are part of the atom, right in the middle.",
-       "zh": "它们是原子的一部分，就在正中间。"
-      }
-     }
-    },
-    {
-     "q": "A neutron has...",
-     "qzh": "中子……",
-     "options": [
-      "no charge",
-      "a positive charge",
-      "a negative charge"
-     ],
-     "answer": 0,
-     "ozh": {
-      "no charge": "不带电",
-      "a positive charge": "带正电",
-      "a negative charge": "带负电"
-     },
-     "why": {
-      "en": "Neutrons are neutral: no charge.",
-      "zh": "中子是中性的：不带电。"
-     },
-     "wrong": {
-      "a positive charge": {
-       "en": "That is the proton.",
-       "zh": "那是质子。"
-      },
-      "a negative charge": {
-       "en": "That is the electron.",
-       "zh": "那是电子。"
-      }
-     }
-    },
-    {
-     "q": "Mass number 27, atomic number 13. How many neutrons?",
-     "qzh": "质量数 27，原子序数 13。有几个中子？",
-     "options": [
-      "14",
-      "13",
-      "40"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Neutrons = 27 − 13 = 14.",
-      "zh": "中子数 = 27 − 13 = 14。"
-     },
-     "wrong": {
-      "13": {
-       "en": "13 is the protons.",
-       "zh": "13 是质子数。"
-      },
-      "40": {
-       "en": "You added 27 + 13. Subtract instead.",
-       "zh": "你算的是 27 + 13。应该减。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20270103-4",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 4 quiz: Maths: Substitution with Directed Number + Expand Brackets and Simplify + Factorise into a Single Bracket",
-    "zh": "第 4 单元小测：数学：代入正负数、展开括号并化简、提取公因式"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Maths: Substitution with Directed Number + Expand Brackets and Simplify + Factorise into a Single Bracket.",
-    "zh": "我现在能回答关于数学：代入正负数、展开括号并化简、提取公因式的问题。"
-   },
-   "questions": [
-    {
-     "q": "Work out the value of 4x + 3 when x = −2",
-     "qzh": "当 x = −2 时，求 4x + 3 的值",
-     "options": [
-      "11",
-      "−5",
-      "5"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "4 × (−2) = −8, then −8 + 3 = −5.",
-      "zh": "4 × (−2) = −8，然后 −8 + 3 = −5。"
-     },
-     "wrong": {
-      "11": {
-       "en": "Keep the negative sign of x when you multiply.",
-       "zh": "乘的时候要保留 x 的负号。"
-      },
-      "5": {
-       "en": "4x means 4 × x, not 4 + x.",
-       "zh": "4x 表示 4 × x，不是 4 + x。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of 3x − 5 when x = −1",
-     "qzh": "当 x = −1 时，求 3x − 5 的值",
-     "options": [
-      "−2",
-      "8",
-      "−8",
-      "−3"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "3 × (−1) = −3, then −3 − 5 = −8.",
-      "zh": "3 × (−1) = −3，然后 −3 − 5 = −8。"
-     },
-     "wrong": {
-      "−2": {
-       "en": "Keep the negative sign of x when you multiply.",
-       "zh": "乘的时候要保留 x 的负号。"
-      },
-      "8": {
-       "en": "3x means 3 × x, not the digits side by side.",
-       "zh": "3x 表示 3 × x，不是把数字并排写。"
-      },
-      "−3": {
-       "en": "3x means 3 × x, not 3 + x.",
-       "zh": "3x 表示 3 × x，不是 3 + x。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of −2x + 7 when x = 3",
-     "qzh": "当 x = 3 时，求 −2x + 7 的值",
-     "options": [
-      "−16",
-      "1",
-      "8"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "−2 × (3) = −6, then −6 + 7 = 1.",
-      "zh": "−2 × (3) = −6，然后 −6 + 7 = 1。"
-     },
-     "wrong": {
-      "−16": {
-       "en": "−2x means −2 × x, not the digits side by side.",
-       "zh": "−2x 表示 −2 × x，不是把数字并排写。"
-      },
-      "8": {
-       "en": "−2x means −2 × x, not −2 + x.",
-       "zh": "−2x 表示 −2 × x，不是 −2 + x。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of x² + 2 when x = −3",
-     "qzh": "当 x = −3 时，求 x² + 2 的值",
-     "options": [
-      "−7",
-      "11",
-      "−4",
-      "7"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "(−3)² = 9, then 9 + 2 = 11.",
-      "zh": "(−3)² = 9，然后 9 + 2 = 11。"
-     },
-     "wrong": {
-      "−7": {
-       "en": "(−3)² = (−3) × (−3) = 9. A negative times a negative is positive.",
-       "zh": "(−3)² = (−3) × (−3) = 9。负负得正。"
-      },
-      "−4": {
-       "en": "x² means x × x, not 2 × x.",
-       "zh": "x² 表示 x × x，不是 2 × x。"
-      },
-      "7": {
-       "en": "Add 2, do not subtract it.",
-       "zh": "要加 2，不是减。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of x² + 3 when x = 5",
-     "qzh": "当 x = 5 时，求 x² + 3 的值",
-     "options": [
-      "28",
-      "−22",
-      "13",
-      "22"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "(5)² = 25, then 25 + 3 = 28.",
-      "zh": "(5)² = 25，然后 25 + 3 = 28。"
-     },
-     "wrong": {
-      "−22": {
-       "en": "(5)² = (5) × (5) = 25. A negative times a negative is positive.",
-       "zh": "(5)² = (5) × (5) = 25。负负得正。"
-      },
-      "13": {
-       "en": "x² means x × x, not 2 × x.",
-       "zh": "x² 表示 x × x，不是 2 × x。"
-      },
-      "22": {
-       "en": "Add 3, do not subtract it.",
-       "zh": "要加 3，不是减。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20270103-5",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 5 quiz: Maths: Double Brackets and Quadratics (Extend) + Coordinates and Lines Parallel to the Axes + Tables of Values and the Line y = x",
-    "zh": "第 5 单元小测：数学：双括号与二次式（拓展）、坐标与平行于坐标轴的直线、取值表与直线 y = x"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Maths: Double Brackets and Quadratics (Extend) + Coordinates and Lines Parallel to the Axes + Tables of Values and the Line y = x.",
-    "zh": "我现在能回答关于数学：双括号与二次式（拓展）、坐标与平行于坐标轴的直线、取值表与直线 y = x的问题。"
-   },
-   "questions": [
-    {
-     "q": "Expand (x + 2)(x + 5)",
-     "qzh": "展开 (x + 2)(x + 5)",
-     "options": [
-      "x² + 10",
-      "x² + 10x + 7",
-      "2x + 7",
-      "x² + 7x + 10"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "x × x = x², x × 5 = 5x, 2 × x = 2x, 2 × 5 = 10. Collect: x² + 7x + 10.",
-      "zh": "x × x = x²，x × 5 = 5x，2 × x = 2x，2 × 5 = 10。合并：x² + 7x + 10。"
-     },
-     "wrong": {
-      "x² + 10": {
-       "en": "You missed the middle terms. Multiply every term by every term (4 multiplications).",
-       "zh": "你漏了中间项。每一项都要乘每一项（共 4 次乘法）。"
-      },
-      "x² + 10x + 7": {
-       "en": "The x term comes from ADDING, the number from MULTIPLYING.",
-       "zh": "x 项来自相加，常数来自相乘。"
-      },
-      "2x + 7": {
-       "en": "x × x = x², not 2x.",
-       "zh": "x × x = x²，不是 2x。"
-      }
-     }
-    },
-    {
-     "q": "Factorise x² + 5x + 6",
-     "qzh": "因式分解 x² + 5x + 6",
-     "options": [
-      "(x − 2)(x − 3)",
-      "(x + 6)(x + 1)",
-      "(x + 2)(x + 3)",
-      "(x + 5)(x + 1)"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Find two numbers that multiply to 6 and add to 5: 2 and 3. So (x + 2)(x + 3).",
-      "zh": "找两个数，相乘得 6，相加得 5：2 和 3。所以是 (x + 2)(x + 3)。"
-     },
-     "wrong": {
-      "(x − 2)(x − 3)": {
-       "en": "Expand to check: the signs are the wrong way round.",
-       "zh": "展开检查：符号反了。"
-      },
-      "(x + 6)(x + 1)": {
-       "en": "The two numbers must MULTIPLY to 6 AND ADD to 5.",
-       "zh": "两个数必须相乘得 6，并且相加得 5。"
-      },
-      "(x + 5)(x + 1)": {
-       "en": "Check: 5 × 1 = 5, not 6.",
-       "zh": "检查：5 × 1 = 5，不是 6。"
-      }
-     }
-    },
-    {
-     "q": "Which quadrant is the point (−3, 2) in?",
-     "qzh": "点 (−3, 2) 在哪个象限？",
-     "options": [
-      "first quadrant (top right)",
-      "second quadrant (top left)",
-      "third quadrant (bottom left)",
-      "fourth quadrant (bottom right)"
-     ],
-     "answer": 1,
-     "ozh": {
-      "first quadrant (top right)": "第一象限（右上）",
-      "second quadrant (top left)": "第二象限（左上）",
-      "third quadrant (bottom left)": "第三象限（左下）",
-      "fourth quadrant (bottom right)": "第四象限（右下）"
-     },
-     "why": {
-      "en": "x = −3 is negative: left; y = 2 is positive: up. So it is in the second quadrant (top left).",
-      "zh": "x = −3 是负：向左；y = 2 是正：向上。所以在第二象限（左上）。"
-     },
-     "wrong": {
-      "first quadrant (top right)": {
-       "en": "That quadrant is right and up. (−3, 2) goes left 3 and up 2.",
-       "zh": "那个象限是右上。(−3, 2) 是向左 3、向上 2。"
-      },
-      "third quadrant (bottom left)": {
-       "en": "That quadrant is left and down. (−3, 2) goes left 3 and up 2.",
-       "zh": "那个象限是左下。(−3, 2) 是向左 3、向上 2。"
-      },
-      "fourth quadrant (bottom right)": {
-       "en": "That quadrant is right and down. (−3, 2) goes left 3 and up 2.",
-       "zh": "那个象限是右下。(−3, 2) 是向左 3、向上 2。"
-      }
-     }
-    },
-    {
-     "q": "Which quadrant is the point (4, −1) in?",
-     "qzh": "点 (4, −1) 在哪个象限？",
-     "options": [
-      "first quadrant (top right)",
-      "second quadrant (top left)",
-      "third quadrant (bottom left)",
-      "fourth quadrant (bottom right)"
-     ],
-     "answer": 3,
-     "ozh": {
-      "first quadrant (top right)": "第一象限（右上）",
-      "second quadrant (top left)": "第二象限（左上）",
-      "third quadrant (bottom left)": "第三象限（左下）",
-      "fourth quadrant (bottom right)": "第四象限（右下）"
-     },
-     "why": {
-      "en": "x = 4 is positive: right; y = −1 is negative: down. So it is in the fourth quadrant (bottom right).",
-      "zh": "x = 4 是正：向右；y = −1 是负：向下。所以在第四象限（右下）。"
-     },
-     "wrong": {
-      "first quadrant (top right)": {
-       "en": "That quadrant is right and up. (4, −1) goes right 4 and down 1.",
-       "zh": "那个象限是右上。(4, −1) 是向右 4、向下 1。"
-      },
-      "second quadrant (top left)": {
-       "en": "That quadrant is left and up. (4, −1) goes right 4 and down 1.",
-       "zh": "那个象限是左上。(4, −1) 是向右 4、向下 1。"
-      },
-      "third quadrant (bottom left)": {
-       "en": "That quadrant is left and down. (4, −1) goes right 4 and down 1.",
-       "zh": "那个象限是左下。(4, −1) 是向右 4、向下 1。"
-      }
-     }
-    },
-    {
-     "q": "The points (1, −2), (4, −2) and (−2, −2) lie on a straight line. What is its equation?",
-     "qzh": "点 (1, −2)、(4, −2) 和 (−2, −2) 在一条直线上。它的方程是什么？",
-     "options": [
-      "y = −2",
-      "x = −2",
-      "y = x",
-      "y = −1"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Every point has y = −2, so the line is y = −2. It is horizontal.",
-      "zh": "每个点的 y 都是 −2，所以直线是 y = −2，是一条横线。"
-     },
-     "wrong": {
-      "x = −2": {
-       "en": "Look at which coordinate stays the same: it is the y-coordinate.",
-       "zh": "看哪个坐标保持不变：是 y 坐标。"
-      },
-      "y = x": {
-       "en": "On y = x both coordinates are equal, like (1, 1), (4, 4).",
-       "zh": "在 y = x 上两个坐标相等，比如 (1, 1)、(4, 4)。"
-      },
-      "y = −1": {
-       "en": "Every point has y = −2.",
-       "zh": "每个点的 y 都是 −2。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20270103-6",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 6 quiz: Geography: Globalisation and TNCs",
-    "zh": "第 6 单元小测：地理：全球化与跨国公司"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Geography: Globalisation and TNCs.",
-    "zh": "我现在能回答关于地理：全球化与跨国公司的问题。"
-   },
-   "questions": [
-    {
-     "q": "What is a TNC?",
-     "qzh": "什么是跨国公司（TNC）？",
-     "options": [
-      "a company that operates in more than one country",
-      "a company that only sells in one town",
-      "a government department"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a company that operates in more than one country": "在多个国家经营的公司",
-      "a company that only sells in one town": "只在一个镇卖东西的公司",
-      "a government department": "政府部门"
-     },
-     "why": {
-      "en": "Transnational means across nations: a TNC works in many countries.",
-      "zh": "跨国就是跨越国家：跨国公司在很多国家经营。"
-     },
-     "wrong": {
-      "a company that only sells in one town": {
-       "en": "That is a local business.",
-       "zh": "那是本地企业。"
-      },
-      "a government department": {
-       "en": "TNCs are private companies, not governments.",
-       "zh": "跨国公司是私人公司，不是政府。"
-      }
-     }
-    },
-    {
-     "q": "Why do many TNCs build factories in lower-income countries?",
-     "qzh": "为什么很多跨国公司在低收入国家建工厂？",
-     "options": [
-      "wages and costs are lower",
-      "there are no customers there",
-      "it is colder there"
-     ],
-     "answer": 0,
-     "ozh": {
-      "wages and costs are lower": "工资和成本更低",
-      "there are no customers there": "那里没有顾客",
-      "it is colder there": "那里更冷"
-     },
-     "why": {
-      "en": "Lower wages and costs mean the TNC can make products more cheaply and earn more profit.",
-      "zh": "工资和成本低意味着跨国公司生产更便宜，赚更多利润。"
-     },
-     "wrong": {
-      "there are no customers there": {
-       "en": "That is not a reason to build there. TNCs also want new customers.",
-       "zh": "这不是建厂的理由。跨国公司也想要新顾客。"
-      },
-      "it is colder there": {
-       "en": "Weather is not the main reason.",
-       "zh": "天气不是主要原因。"
-      }
-     }
-    },
-    {
-     "q": "What is a company's headquarters?",
-     "qzh": "公司的总部是什么？",
-     "options": [
-      "its main office",
-      "its biggest shop",
-      "its newest factory"
-     ],
-     "answer": 0,
-     "ozh": {
-      "its main office": "它的主要办公室",
-      "its biggest shop": "它最大的商店",
-      "its newest factory": "它最新的工厂"
-     },
-     "why": {
-      "en": "The headquarters is the main office where the top managers make decisions.",
-      "zh": "总部是高层管理人员做决定的主要办公室。"
-     },
-     "wrong": {
-      "its biggest shop": {
-       "en": "Shops sell products. The headquarters runs the company.",
-       "zh": "商店卖产品，总部管理公司。"
-      },
-      "its newest factory": {
-       "en": "Factories make products. The headquarters runs the company.",
-       "zh": "工厂生产产品，总部管理公司。"
-      }
-     }
-    },
-    {
-     "q": "What is globalisation?",
-     "qzh": "什么是全球化？",
-     "options": [
-      "countries becoming more connected through trade, travel and communication",
-      "a country closing its borders",
-      "the study of maps only"
-     ],
-     "answer": 0,
-     "ozh": {
-      "countries becoming more connected through trade, travel and communication": "国家通过贸易、旅行和通信联系更紧密",
-      "a country closing its borders": "一个国家关闭边境",
-      "the study of maps only": "只研究地图"
-     },
-     "why": {
-      "en": "Globalisation means the world is getting more connected: goods, people, money and ideas move between countries.",
-      "zh": "全球化意味着世界联系更紧密：商品、人、钱和思想在国家之间流动。"
-     },
-     "wrong": {
-      "a country closing its borders": {
-       "en": "That is the opposite: less connection.",
-       "zh": "那正相反：联系更少。"
-      },
-      "the study of maps only": {
-       "en": "That is cartography, not globalisation.",
-       "zh": "那是地图学，不是全球化。"
-      }
-     }
-    },
-    {
-     "q": "Which is NOT a reason a TNC might choose a country for a factory?",
-     "qzh": "哪个不是跨国公司选择在某国建厂的理由？",
-     "options": [
-      "the country has the most rain",
-      "lower wages",
-      "close to customers"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the country has the most rain": "那个国家雨最多",
-      "lower wages": "工资较低",
-      "close to customers": "靠近顾客"
-     },
-     "why": {
-      "en": "TNCs choose places for costs, materials, customers, taxes and transport. Rainfall is not a business reason.",
-      "zh": "跨国公司根据成本、原材料、顾客、税收和交通选址。降雨量不是商业理由。"
-     },
-     "wrong": {
-      "lower wages": {
-       "en": "Lower wages IS a common reason.",
-       "zh": "工资低确实是常见理由。"
-      },
-      "close to customers": {
-       "en": "Being close to customers IS a reason: it saves transport.",
-       "zh": "靠近顾客确实是理由：节省运输。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "mod-20270103-7",
-   "type": "hwquiz",
-   "icon": "📘",
-   "title": {
-    "en": "Module 7 quiz: Geography: Effects of TNCs",
-    "zh": "第 7 单元小测：地理：跨国公司的影响"
-   },
-   "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
-   },
-   "intro": {
-    "en": "You just read the module pages. Now show what you know. Read every option.",
-    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
-   },
-   "canNow": {
-    "en": "I can now answer questions on Geography: Effects of TNCs.",
-    "zh": "我现在能回答关于地理：跨国公司的影响的问题。"
-   },
-   "questions": [
-    {
-     "q": "Which is a POSITIVE impact of a TNC on a country?",
-     "qzh": "哪个是跨国公司对一个国家的积极影响？",
-     "options": [
-      "new jobs and training for local people",
-      "pollution of a river",
-      "very long working hours"
-     ],
-     "answer": 0,
-     "ozh": {
-      "new jobs and training for local people": "给当地人新工作和培训",
-      "pollution of a river": "河流污染",
-      "very long working hours": "工作时间很长"
-     },
-     "why": {
-      "en": "Jobs and training help local people earn money and learn skills.",
-      "zh": "就业和培训帮助当地人赚钱和学技能。"
-     },
-     "wrong": {
-      "pollution of a river": {
-       "en": "Pollution is a NEGATIVE impact.",
-       "zh": "污染是消极影响。"
-      },
-      "very long working hours": {
-       "en": "Long hours harm workers: a negative impact.",
-       "zh": "长时间工作伤害工人：消极影响。"
-      }
-     }
-    },
-    {
-     "q": "A TNC moves its factory to a cheaper country. What is the impact on the first town?",
-     "qzh": "一家跨国公司把工厂搬到更便宜的国家。对原来的镇有什么影响？",
-     "options": [
-      "workers lose their jobs",
-      "more jobs are created",
-      "the river gets cleaner because of new pipes"
-     ],
-     "answer": 0,
-     "ozh": {
-      "workers lose their jobs": "工人失业",
-      "more jobs are created": "创造更多工作",
-      "the river gets cleaner because of new pipes": "因为新管道河流变干净"
-     },
-     "why": {
-      "en": "When a factory leaves, the people working there lose their jobs, and local shops lose customers too.",
-      "zh": "工厂搬走后，在那里工作的人失业，当地商店也失去顾客。"
-     },
-     "wrong": {
-      "more jobs are created": {
-       "en": "Jobs are created in the NEW country, not the first town.",
-       "zh": "新工作在新国家，不是原来的镇。"
-      },
-      "the river gets cleaner because of new pipes": {
-       "en": "Moving away does not build new pipes.",
-       "zh": "搬走不会修新管道。"
-      }
-     }
-    },
-    {
-     "q": "Where do most of a TNC's profits usually go?",
-     "qzh": "跨国公司的大部分利润通常去哪里？",
-     "options": [
-      "back to the headquarters country",
-      "to the factory workers only",
-      "to the local school"
-     ],
-     "answer": 0,
-     "ozh": {
-      "back to the headquarters country": "回到总部所在国",
-      "to the factory workers only": "只给工厂工人",
-      "to the local school": "给当地学校"
-     },
-     "why": {
-      "en": "Profits mostly go to the company and its owners, usually based in the headquarters country.",
-      "zh": "利润大部分归公司和股东，他们通常在总部所在国。"
-     },
-     "wrong": {
-      "to the factory workers only": {
-       "en": "Workers get wages, not most of the profit.",
-       "zh": "工人拿工资，不是大部分利润。"
-      },
-      "to the local school": {
-       "en": "Schools may get some tax money, but not most profits.",
-       "zh": "学校可能得到一些税收，但不是大部分利润。"
-      }
-     }
-    },
-    {
-     "q": "What is the multiplier effect?",
-     "qzh": "什么是乘数效应？",
-     "options": [
-      "new jobs lead to more spending, which creates even more jobs",
-      "a factory making twice as many trainers",
-      "a TNC moving to another country"
-     ],
-     "answer": 0,
-     "ozh": {
-      "new jobs lead to more spending, which creates even more jobs": "新工作带来更多消费，从而创造更多工作",
-      "a factory making twice as many trainers": "工厂生产两倍的运动鞋",
-      "a TNC moving to another country": "跨国公司搬到另一个国家"
-     },
-     "why": {
-      "en": "Workers spend their wages in local shops, so those shops need more staff: one change multiplies.",
-      "zh": "工人在本地商店花工资，商店就需要更多员工：一个变化被放大。"
-     },
-     "wrong": {
-      "a factory making twice as many trainers": {
-       "en": "That is just more production.",
-       "zh": "那只是生产更多。"
-      },
-      "a TNC moving to another country": {
-       "en": "That can cause job LOSSES.",
-       "zh": "那可能导致失业。"
-      }
-     }
-    },
-    {
-     "q": "A TNC builds a new road to its factory that villagers can also use. This is an example of...",
-     "qzh": "跨国公司修了一条通往工厂的新路，村民也能用。这是……的例子",
-     "options": [
-      "investment in infrastructure (positive)",
-      "pollution (negative)",
-      "job losses (negative)"
-     ],
-     "answer": 0,
-     "ozh": {
-      "investment in infrastructure (positive)": "基础设施投资（积极）",
-      "pollution (negative)": "污染（消极）",
-      "job losses (negative)": "失业（消极）"
-     },
-     "why": {
-      "en": "Roads, power and water supplies are infrastructure. Local people benefit too, so it is positive.",
-      "zh": "道路、电力和供水是基础设施。当地人也受益，所以是积极的。"
-     },
-     "wrong": {
-      "pollution (negative)": {
-       "en": "A road for villagers is not pollution.",
-       "zh": "村民用的路不是污染。"
-      },
-      "job losses (negative)": {
-       "en": "Building a road does not take jobs away.",
-       "zh": "修路不会让人失业。"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "class-20270103m",
-   "type": "hwquiz",
-   "icon": "🏆",
-   "classQuiz": true,
-   "timed": false,
-   "title": {
-    "en": "Big class quiz: all the modules",
-    "zh": "课堂大测：所有单元"
-   },
-   "subtitle": {
-    "en": "35 questions from today's modules",
-    "zh": "35 道题，来自今天的单元"
-   },
-   "intro": {
-    "en": "All the module questions and a few more important ones. The ones you get wrong come back at the end.",
-    "zh": "所有单元小测的题，再加几道重要的题。做错的题最后会再出现。"
-   },
-   "canNow": {
-    "en": "I can now answer questions from all of today's modules.",
-    "zh": "我现在能回答今天所有单元的问题。"
-   },
-   "questions": [
-    {
-     "q": "Why does the small intestine have villi?",
-     "qzh": "小肠为什么有绒毛？",
-     "options": [
-      "to give a big surface area for absorption",
-      "to chew the food",
-      "to make bile"
-     ],
-     "answer": 0,
-     "ozh": {
-      "to give a big surface area for absorption": "提供大的吸收表面积",
-      "to chew the food": "咀嚼食物",
-      "to make bile": "产生胆汁"
-     },
-     "why": {
-      "en": "More surface area means more digested food can pass into the blood at the same time.",
-      "zh": "表面积越大，同一时间能有越多消化后的食物进入血液。"
-     },
-     "wrong": {
-      "to chew the food": {
-       "en": "Chewing is done by teeth in the mouth.",
-       "zh": "咀嚼是口腔里的牙齿做的。"
-      },
-      "to make bile": {
-       "en": "Bile is made by the liver.",
-       "zh": "胆汁由肝脏产生。"
-      }
-     }
-    },
-    {
-     "q": "Which feature of a villus helps absorption?",
-     "qzh": "绒毛的哪个特点有助于吸收？",
-     "options": [
-      "a wall only one cell thick",
-      "a thick muscle wall",
-      "a covering of hair"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a wall only one cell thick": "只有一个细胞厚的壁",
-      "a thick muscle wall": "很厚的肌肉壁",
-      "a covering of hair": "覆盖着毛发"
-     },
-     "why": {
-      "en": "A very thin wall means molecules have only a short distance to travel into the blood.",
-      "zh": "壁很薄，分子进入血液的距离很短。"
-     },
-     "wrong": {
-      "a thick muscle wall": {
-       "en": "A thick wall would SLOW absorption: a longer distance to cross.",
-       "zh": "厚壁会减慢吸收：要穿过的距离更长。"
-      },
-      "a covering of hair": {
-       "en": "Villi are not hair. They are folds of the lining full of blood vessels.",
-       "zh": "绒毛不是毛发，是充满血管的内壁褶皱。"
-      }
-     }
-    },
-    {
-     "q": "Absorption is...",
-     "qzh": "吸收是……",
-     "options": [
-      "digested food moving from the intestine into the blood",
-      "food being chewed",
-      "waste leaving the body"
-     ],
-     "answer": 0,
-     "ozh": {
-      "digested food moving from the intestine into the blood": "消化后的食物从肠道进入血液",
-      "food being chewed": "食物被咀嚼",
-      "waste leaving the body": "废物离开身体"
-     },
-     "why": {
-      "en": "Absorption is the movement of digested food molecules from the intestine into the blood.",
-      "zh": "吸收是消化后的食物分子从肠道进入血液。"
-     },
-     "wrong": {
-      "food being chewed": {
-       "en": "That is mechanical digestion.",
-       "zh": "那是物理消化。"
-      },
-      "waste leaving the body": {
-       "en": "That is egestion.",
-       "zh": "那是排遗。"
-      }
-     }
-    },
-    {
-     "q": "The large intestine mainly absorbs...",
-     "qzh": "大肠主要吸收……",
-     "options": [
-      "water",
-      "protein",
-      "starch"
-     ],
-     "answer": 0,
-     "ozh": {
-      "water": "水",
-      "protein": "蛋白质",
-      "starch": "淀粉"
-     },
-     "why": {
-      "en": "By the large intestine, nutrients are already absorbed. It takes WATER back, so faeces become solid.",
-      "zh": "到大肠时营养已被吸收。大肠吸回水分，所以粪便变成固体。"
-     },
-     "wrong": {
-      "protein": {
-       "en": "Protein is digested into amino acids and absorbed in the small intestine.",
-       "zh": "蛋白质被消化成氨基酸，在小肠被吸收。"
-      },
-      "starch": {
-       "en": "Starch is digested to sugar and absorbed in the small intestine.",
-       "zh": "淀粉被消化成糖，在小肠被吸收。"
-      }
-     }
-    },
-    {
-     "q": "After absorption, the blood carries the food molecules to...",
-     "qzh": "吸收以后，血液把食物分子运到……",
-     "options": [
-      "every cell in the body",
-      "the large intestine",
-      "the mouth"
-     ],
-     "answer": 0,
-     "ozh": {
-      "every cell in the body": "身体的每个细胞",
-      "the large intestine": "大肠",
-      "the mouth": "口腔"
-     },
-     "why": {
-      "en": "Blood delivers sugars, amino acids and other nutrients to every cell for energy, growth and repair.",
-      "zh": "血液把糖、氨基酸等营养送到每个细胞，用于能量、生长和修复。"
-     },
-     "wrong": {
-      "the large intestine": {
-       "en": "The large intestine is part of the gut, not where nutrients are used.",
-       "zh": "大肠是消化道的一部分，不是使用营养的地方。"
-      },
-      "the mouth": {
-       "en": "The mouth is the start of digestion, not where nutrients are delivered.",
-       "zh": "口腔是消化的开始，不是营养送达的地方。"
-      }
-     }
-    },
-    {
-     "q": "In: methane + oxygen → carbon dioxide + water, what are the products?",
-     "qzh": "在 甲烷 + 氧气 → 二氧化碳 + 水 中，产物是什么？",
-     "options": [
-      "carbon dioxide and water",
-      "methane and oxygen",
-      "methane and water"
-     ],
-     "answer": 0,
-     "ozh": {
-      "carbon dioxide and water": "二氧化碳和水",
-      "methane and oxygen": "甲烷和氧气",
-      "methane and water": "甲烷和水"
-     },
-     "why": {
-      "en": "Products are on the right of the arrow: carbon dioxide and water.",
-      "zh": "产物在箭头右边：二氧化碳和水。"
-     },
-     "wrong": {
-      "methane and oxygen": {
-       "en": "Those are on the LEFT: they are the reactants.",
-       "zh": "那些在左边：它们是反应物。"
-      },
-      "methane and water": {
-       "en": "This mixes one reactant with one product.",
-       "zh": "这里把一个反应物和一个产物混在一起了。"
-      }
-     }
-    },
-    {
-     "q": "How many oxygen atoms are in 3CO₂?",
-     "qzh": "3CO₂ 中有几个氧原子？",
-     "options": [
-      "6",
-      "3",
-      "5"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "3 molecules × 2 oxygen atoms each = 6 oxygen atoms.",
-      "zh": "3 个分子 × 每个 2 个氧原子 = 6 个氧原子。"
-     },
-     "wrong": {
-      "3": {
-       "en": "3 is the number of molecules. Each one has 2 oxygen atoms.",
-       "zh": "3 是分子个数，每个分子有 2 个氧原子。"
-      },
-      "5": {
-       "en": "You added 3 + 2. Multiply instead: 3 × 2 = 6.",
-       "zh": "你算的是 3 + 2。应该相乘：3 × 2 = 6。"
-      }
-     }
-    },
-    {
-     "q": "Zinc + sulfur → zinc sulfide. The reactants are...",
-     "qzh": "锌 + 硫 → 硫化锌。反应物是……",
-     "options": [
-      "zinc and sulfur",
-      "zinc sulfide",
-      "zinc and zinc sulfide"
-     ],
-     "answer": 0,
-     "ozh": {
-      "zinc and sulfur": "锌和硫",
-      "zinc sulfide": "硫化锌",
-      "zinc and zinc sulfide": "锌和硫化锌"
-     },
-     "why": {
-      "en": "Reactants are on the left: zinc and sulfur.",
-      "zh": "反应物在左边：锌和硫。"
-     },
-     "wrong": {
-      "zinc sulfide": {
-       "en": "Zinc sulfide is made, so it is the product.",
-       "zh": "硫化锌是生成的，所以是产物。"
-      },
-      "zinc and zinc sulfide": {
-       "en": "Zinc sulfide is on the right: it is a product.",
-       "zh": "硫化锌在右边：它是产物。"
-      }
-     }
-    },
-    {
-     "q": "Reactants are found on which side of an equation?",
-     "qzh": "反应物在方程式的哪一边？",
-     "options": [
-      "left",
-      "right",
-      "both sides"
-     ],
-     "answer": 0,
-     "ozh": {
-      "left": "左边",
-      "right": "右边",
-      "both sides": "两边"
-     },
-     "why": {
-      "en": "Reactants are what you start with, written on the left of the arrow.",
-      "zh": "反应物是开始时的物质，写在箭头左边。"
-     },
-     "wrong": {
-      "right": {
-       "en": "The right side shows the products.",
-       "zh": "右边是产物。"
-      },
-      "both sides": {
-       "en": "Reactants only appear before the arrow.",
-       "zh": "反应物只出现在箭头前面。"
-      }
-     }
-    },
-    {
-     "q": "In 5O₂, the 5 is called the...",
-     "qzh": "在 5O₂ 中，5 叫做……",
-     "options": [
-      "coefficient",
-      "subscript",
-      "product"
-     ],
-     "answer": 0,
-     "ozh": {
-      "coefficient": "系数",
-      "subscript": "下标",
-      "product": "产物"
-     },
-     "why": {
-      "en": "The big number in front of a formula is the coefficient: 5 molecules.",
-      "zh": "化学式前面的大数字是系数：5 个分子。"
-     },
-     "wrong": {
-      "subscript": {
-       "en": "The subscript is the SMALL 2 after the O.",
-       "zh": "下标是 O 后面的小 2。"
-      },
-      "product": {
-       "en": "Product is a substance made in a reaction, not a number.",
-       "zh": "产物是反应生成的物质，不是一个数字。"
-      }
-     }
-    },
-    {
-     "q": "Which particle has a negative charge?",
-     "qzh": "哪种粒子带负电？",
-     "options": [
-      "electron",
-      "proton",
-      "neutron"
-     ],
-     "answer": 0,
-     "ozh": {
-      "electron": "电子",
-      "proton": "质子",
-      "neutron": "中子"
-     },
-     "why": {
-      "en": "Electrons are negative and move around the nucleus.",
-      "zh": "电子带负电，在原子核外运动。"
-     },
-     "wrong": {
-      "proton": {
-       "en": "Protons are POSITIVE.",
-       "zh": "质子带正电。"
-      },
-      "neutron": {
-       "en": "Neutrons are NEUTRAL: no charge.",
-       "zh": "中子是中性的：不带电。"
-      }
-     }
-    },
-    {
-     "q": "An atom has 8 protons. Which element is it?",
-     "qzh": "一个原子有 8 个质子。它是什么元素？",
-     "options": [
-      "oxygen",
-      "carbon",
-      "it depends on the neutrons"
-     ],
-     "answer": 0,
-     "ozh": {
-      "oxygen": "氧",
-      "carbon": "碳",
-      "it depends on the neutrons": "取决于中子"
-     },
-     "why": {
-      "en": "Atomic number 8 = oxygen. The number of protons decides the element.",
-      "zh": "原子序数 8 = 氧。质子数决定元素。"
-     },
-     "wrong": {
-      "carbon": {
-       "en": "Carbon has 6 protons.",
-       "zh": "碳有 6 个质子。"
-      },
-      "it depends on the neutrons": {
-       "en": "Neutrons change the mass, not which element it is.",
-       "zh": "中子改变质量，不改变是哪种元素。"
-      }
-     }
-    },
-    {
-     "q": "Where are protons and neutrons found?",
-     "qzh": "质子和中子在哪里？",
-     "options": [
-      "in the nucleus",
-      "in the electron shells",
-      "outside the atom"
-     ],
-     "answer": 0,
-     "ozh": {
-      "in the nucleus": "在原子核里",
-      "in the electron shells": "在电子层里",
-      "outside the atom": "在原子外面"
-     },
-     "why": {
-      "en": "Protons and neutrons are packed together in the nucleus at the centre.",
-      "zh": "质子和中子紧密地聚在中心的原子核里。"
-     },
-     "wrong": {
-      "in the electron shells": {
-       "en": "Only electrons are in the shells.",
-       "zh": "只有电子在电子层里。"
-      },
-      "outside the atom": {
-       "en": "They are part of the atom, right in the middle.",
-       "zh": "它们是原子的一部分，就在正中间。"
-      }
-     }
-    },
-    {
-     "q": "A neutron has...",
-     "qzh": "中子……",
-     "options": [
-      "no charge",
-      "a positive charge",
-      "a negative charge"
-     ],
-     "answer": 0,
-     "ozh": {
-      "no charge": "不带电",
-      "a positive charge": "带正电",
-      "a negative charge": "带负电"
-     },
-     "why": {
-      "en": "Neutrons are neutral: no charge.",
-      "zh": "中子是中性的：不带电。"
-     },
-     "wrong": {
-      "a positive charge": {
-       "en": "That is the proton.",
-       "zh": "那是质子。"
-      },
-      "a negative charge": {
-       "en": "That is the electron.",
-       "zh": "那是电子。"
-      }
-     }
-    },
-    {
-     "q": "Mass number 27, atomic number 13. How many neutrons?",
-     "qzh": "质量数 27，原子序数 13。有几个中子？",
-     "options": [
-      "14",
-      "13",
-      "40"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Neutrons = 27 − 13 = 14.",
-      "zh": "中子数 = 27 − 13 = 14。"
-     },
-     "wrong": {
-      "13": {
-       "en": "13 is the protons.",
-       "zh": "13 是质子数。"
-      },
-      "40": {
-       "en": "You added 27 + 13. Subtract instead.",
-       "zh": "你算的是 27 + 13。应该减。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of 4x + 3 when x = −2",
-     "qzh": "当 x = −2 时，求 4x + 3 的值",
-     "options": [
-      "11",
-      "−5",
-      "5"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "4 × (−2) = −8, then −8 + 3 = −5.",
-      "zh": "4 × (−2) = −8，然后 −8 + 3 = −5。"
-     },
-     "wrong": {
-      "11": {
-       "en": "Keep the negative sign of x when you multiply.",
-       "zh": "乘的时候要保留 x 的负号。"
-      },
-      "5": {
-       "en": "4x means 4 × x, not 4 + x.",
-       "zh": "4x 表示 4 × x，不是 4 + x。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of 3x − 5 when x = −1",
-     "qzh": "当 x = −1 时，求 3x − 5 的值",
-     "options": [
-      "−2",
-      "8",
-      "−8",
-      "−3"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "3 × (−1) = −3, then −3 − 5 = −8.",
-      "zh": "3 × (−1) = −3，然后 −3 − 5 = −8。"
-     },
-     "wrong": {
-      "−2": {
-       "en": "Keep the negative sign of x when you multiply.",
-       "zh": "乘的时候要保留 x 的负号。"
-      },
-      "8": {
-       "en": "3x means 3 × x, not the digits side by side.",
-       "zh": "3x 表示 3 × x，不是把数字并排写。"
-      },
-      "−3": {
-       "en": "3x means 3 × x, not 3 + x.",
-       "zh": "3x 表示 3 × x，不是 3 + x。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of −2x + 7 when x = 3",
-     "qzh": "当 x = 3 时，求 −2x + 7 的值",
-     "options": [
-      "−16",
-      "1",
-      "8"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "−2 × (3) = −6, then −6 + 7 = 1.",
-      "zh": "−2 × (3) = −6，然后 −6 + 7 = 1。"
-     },
-     "wrong": {
-      "−16": {
-       "en": "−2x means −2 × x, not the digits side by side.",
-       "zh": "−2x 表示 −2 × x，不是把数字并排写。"
-      },
-      "8": {
-       "en": "−2x means −2 × x, not −2 + x.",
-       "zh": "−2x 表示 −2 × x，不是 −2 + x。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of x² + 2 when x = −3",
-     "qzh": "当 x = −3 时，求 x² + 2 的值",
-     "options": [
-      "−7",
-      "11",
-      "−4",
-      "7"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "(−3)² = 9, then 9 + 2 = 11.",
-      "zh": "(−3)² = 9，然后 9 + 2 = 11。"
-     },
-     "wrong": {
-      "−7": {
-       "en": "(−3)² = (−3) × (−3) = 9. A negative times a negative is positive.",
-       "zh": "(−3)² = (−3) × (−3) = 9。负负得正。"
-      },
-      "−4": {
-       "en": "x² means x × x, not 2 × x.",
-       "zh": "x² 表示 x × x，不是 2 × x。"
-      },
-      "7": {
-       "en": "Add 2, do not subtract it.",
-       "zh": "要加 2，不是减。"
-      }
-     }
-    },
-    {
-     "q": "Work out the value of x² + 3 when x = 5",
-     "qzh": "当 x = 5 时，求 x² + 3 的值",
-     "options": [
-      "28",
-      "−22",
-      "13",
-      "22"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "(5)² = 25, then 25 + 3 = 28.",
-      "zh": "(5)² = 25，然后 25 + 3 = 28。"
-     },
-     "wrong": {
-      "−22": {
-       "en": "(5)² = (5) × (5) = 25. A negative times a negative is positive.",
-       "zh": "(5)² = (5) × (5) = 25。负负得正。"
-      },
-      "13": {
-       "en": "x² means x × x, not 2 × x.",
-       "zh": "x² 表示 x × x，不是 2 × x。"
-      },
-      "22": {
-       "en": "Add 3, do not subtract it.",
-       "zh": "要加 3，不是减。"
-      }
-     }
-    },
-    {
-     "q": "Expand (x + 2)(x + 5)",
-     "qzh": "展开 (x + 2)(x + 5)",
-     "options": [
-      "x² + 10",
-      "x² + 10x + 7",
-      "2x + 7",
-      "x² + 7x + 10"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "x × x = x², x × 5 = 5x, 2 × x = 2x, 2 × 5 = 10. Collect: x² + 7x + 10.",
-      "zh": "x × x = x²，x × 5 = 5x，2 × x = 2x，2 × 5 = 10。合并：x² + 7x + 10。"
-     },
-     "wrong": {
-      "x² + 10": {
-       "en": "You missed the middle terms. Multiply every term by every term (4 multiplications).",
-       "zh": "你漏了中间项。每一项都要乘每一项（共 4 次乘法）。"
-      },
-      "x² + 10x + 7": {
-       "en": "The x term comes from ADDING, the number from MULTIPLYING.",
-       "zh": "x 项来自相加，常数来自相乘。"
-      },
-      "2x + 7": {
-       "en": "x × x = x², not 2x.",
-       "zh": "x × x = x²，不是 2x。"
-      }
-     }
-    },
-    {
-     "q": "Factorise x² + 5x + 6",
-     "qzh": "因式分解 x² + 5x + 6",
-     "options": [
-      "(x − 2)(x − 3)",
-      "(x + 6)(x + 1)",
-      "(x + 2)(x + 3)",
-      "(x + 5)(x + 1)"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Find two numbers that multiply to 6 and add to 5: 2 and 3. So (x + 2)(x + 3).",
-      "zh": "找两个数，相乘得 6，相加得 5：2 和 3。所以是 (x + 2)(x + 3)。"
-     },
-     "wrong": {
-      "(x − 2)(x − 3)": {
-       "en": "Expand to check: the signs are the wrong way round.",
-       "zh": "展开检查：符号反了。"
-      },
-      "(x + 6)(x + 1)": {
-       "en": "The two numbers must MULTIPLY to 6 AND ADD to 5.",
-       "zh": "两个数必须相乘得 6，并且相加得 5。"
-      },
-      "(x + 5)(x + 1)": {
-       "en": "Check: 5 × 1 = 5, not 6.",
-       "zh": "检查：5 × 1 = 5，不是 6。"
-      }
-     }
-    },
-    {
-     "q": "Which quadrant is the point (−3, 2) in?",
-     "qzh": "点 (−3, 2) 在哪个象限？",
-     "options": [
-      "first quadrant (top right)",
-      "second quadrant (top left)",
-      "third quadrant (bottom left)",
-      "fourth quadrant (bottom right)"
-     ],
-     "answer": 1,
-     "ozh": {
-      "first quadrant (top right)": "第一象限（右上）",
-      "second quadrant (top left)": "第二象限（左上）",
-      "third quadrant (bottom left)": "第三象限（左下）",
-      "fourth quadrant (bottom right)": "第四象限（右下）"
-     },
-     "why": {
-      "en": "x = −3 is negative: left; y = 2 is positive: up. So it is in the second quadrant (top left).",
-      "zh": "x = −3 是负：向左；y = 2 是正：向上。所以在第二象限（左上）。"
-     },
-     "wrong": {
-      "first quadrant (top right)": {
-       "en": "That quadrant is right and up. (−3, 2) goes left 3 and up 2.",
-       "zh": "那个象限是右上。(−3, 2) 是向左 3、向上 2。"
-      },
-      "third quadrant (bottom left)": {
-       "en": "That quadrant is left and down. (−3, 2) goes left 3 and up 2.",
-       "zh": "那个象限是左下。(−3, 2) 是向左 3、向上 2。"
-      },
-      "fourth quadrant (bottom right)": {
-       "en": "That quadrant is right and down. (−3, 2) goes left 3 and up 2.",
-       "zh": "那个象限是右下。(−3, 2) 是向左 3、向上 2。"
-      }
-     }
-    },
-    {
-     "q": "Which quadrant is the point (4, −1) in?",
-     "qzh": "点 (4, −1) 在哪个象限？",
-     "options": [
-      "first quadrant (top right)",
-      "second quadrant (top left)",
-      "third quadrant (bottom left)",
-      "fourth quadrant (bottom right)"
-     ],
-     "answer": 3,
-     "ozh": {
-      "first quadrant (top right)": "第一象限（右上）",
-      "second quadrant (top left)": "第二象限（左上）",
-      "third quadrant (bottom left)": "第三象限（左下）",
-      "fourth quadrant (bottom right)": "第四象限（右下）"
-     },
-     "why": {
-      "en": "x = 4 is positive: right; y = −1 is negative: down. So it is in the fourth quadrant (bottom right).",
-      "zh": "x = 4 是正：向右；y = −1 是负：向下。所以在第四象限（右下）。"
-     },
-     "wrong": {
-      "first quadrant (top right)": {
-       "en": "That quadrant is right and up. (4, −1) goes right 4 and down 1.",
-       "zh": "那个象限是右上。(4, −1) 是向右 4、向下 1。"
-      },
-      "second quadrant (top left)": {
-       "en": "That quadrant is left and up. (4, −1) goes right 4 and down 1.",
-       "zh": "那个象限是左上。(4, −1) 是向右 4、向下 1。"
-      },
-      "third quadrant (bottom left)": {
-       "en": "That quadrant is left and down. (4, −1) goes right 4 and down 1.",
-       "zh": "那个象限是左下。(4, −1) 是向右 4、向下 1。"
-      }
-     }
-    },
-    {
-     "q": "The points (1, −2), (4, −2) and (−2, −2) lie on a straight line. What is its equation?",
-     "qzh": "点 (1, −2)、(4, −2) 和 (−2, −2) 在一条直线上。它的方程是什么？",
-     "options": [
-      "y = −2",
-      "x = −2",
-      "y = x",
-      "y = −1"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Every point has y = −2, so the line is y = −2. It is horizontal.",
-      "zh": "每个点的 y 都是 −2，所以直线是 y = −2，是一条横线。"
-     },
-     "wrong": {
-      "x = −2": {
-       "en": "Look at which coordinate stays the same: it is the y-coordinate.",
-       "zh": "看哪个坐标保持不变：是 y 坐标。"
-      },
-      "y = x": {
-       "en": "On y = x both coordinates are equal, like (1, 1), (4, 4).",
-       "zh": "在 y = x 上两个坐标相等，比如 (1, 1)、(4, 4)。"
-      },
-      "y = −1": {
-       "en": "Every point has y = −2.",
-       "zh": "每个点的 y 都是 −2。"
-      }
-     }
-    },
-    {
-     "q": "What is a TNC?",
-     "qzh": "什么是跨国公司（TNC）？",
-     "options": [
-      "a company that operates in more than one country",
-      "a company that only sells in one town",
-      "a government department"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a company that operates in more than one country": "在多个国家经营的公司",
-      "a company that only sells in one town": "只在一个镇卖东西的公司",
-      "a government department": "政府部门"
-     },
-     "why": {
-      "en": "Transnational means across nations: a TNC works in many countries.",
-      "zh": "跨国就是跨越国家：跨国公司在很多国家经营。"
-     },
-     "wrong": {
-      "a company that only sells in one town": {
-       "en": "That is a local business.",
-       "zh": "那是本地企业。"
-      },
-      "a government department": {
-       "en": "TNCs are private companies, not governments.",
-       "zh": "跨国公司是私人公司，不是政府。"
-      }
-     }
-    },
-    {
-     "q": "Why do many TNCs build factories in lower-income countries?",
-     "qzh": "为什么很多跨国公司在低收入国家建工厂？",
-     "options": [
-      "wages and costs are lower",
-      "there are no customers there",
-      "it is colder there"
-     ],
-     "answer": 0,
-     "ozh": {
-      "wages and costs are lower": "工资和成本更低",
-      "there are no customers there": "那里没有顾客",
-      "it is colder there": "那里更冷"
-     },
-     "why": {
-      "en": "Lower wages and costs mean the TNC can make products more cheaply and earn more profit.",
-      "zh": "工资和成本低意味着跨国公司生产更便宜，赚更多利润。"
-     },
-     "wrong": {
-      "there are no customers there": {
-       "en": "That is not a reason to build there. TNCs also want new customers.",
-       "zh": "这不是建厂的理由。跨国公司也想要新顾客。"
-      },
-      "it is colder there": {
-       "en": "Weather is not the main reason.",
-       "zh": "天气不是主要原因。"
-      }
-     }
-    },
-    {
-     "q": "What is a company's headquarters?",
-     "qzh": "公司的总部是什么？",
-     "options": [
-      "its main office",
-      "its biggest shop",
-      "its newest factory"
-     ],
-     "answer": 0,
-     "ozh": {
-      "its main office": "它的主要办公室",
-      "its biggest shop": "它最大的商店",
-      "its newest factory": "它最新的工厂"
-     },
-     "why": {
-      "en": "The headquarters is the main office where the top managers make decisions.",
-      "zh": "总部是高层管理人员做决定的主要办公室。"
-     },
-     "wrong": {
-      "its biggest shop": {
-       "en": "Shops sell products. The headquarters runs the company.",
-       "zh": "商店卖产品，总部管理公司。"
-      },
-      "its newest factory": {
-       "en": "Factories make products. The headquarters runs the company.",
-       "zh": "工厂生产产品，总部管理公司。"
-      }
-     }
-    },
-    {
-     "q": "What is globalisation?",
-     "qzh": "什么是全球化？",
-     "options": [
-      "countries becoming more connected through trade, travel and communication",
-      "a country closing its borders",
-      "the study of maps only"
-     ],
-     "answer": 0,
-     "ozh": {
-      "countries becoming more connected through trade, travel and communication": "国家通过贸易、旅行和通信联系更紧密",
-      "a country closing its borders": "一个国家关闭边境",
-      "the study of maps only": "只研究地图"
-     },
-     "why": {
-      "en": "Globalisation means the world is getting more connected: goods, people, money and ideas move between countries.",
-      "zh": "全球化意味着世界联系更紧密：商品、人、钱和思想在国家之间流动。"
-     },
-     "wrong": {
-      "a country closing its borders": {
-       "en": "That is the opposite: less connection.",
-       "zh": "那正相反：联系更少。"
-      },
-      "the study of maps only": {
-       "en": "That is cartography, not globalisation.",
-       "zh": "那是地图学，不是全球化。"
-      }
-     }
-    },
-    {
-     "q": "Which is NOT a reason a TNC might choose a country for a factory?",
-     "qzh": "哪个不是跨国公司选择在某国建厂的理由？",
-     "options": [
-      "the country has the most rain",
-      "lower wages",
-      "close to customers"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the country has the most rain": "那个国家雨最多",
-      "lower wages": "工资较低",
-      "close to customers": "靠近顾客"
-     },
-     "why": {
-      "en": "TNCs choose places for costs, materials, customers, taxes and transport. Rainfall is not a business reason.",
-      "zh": "跨国公司根据成本、原材料、顾客、税收和交通选址。降雨量不是商业理由。"
-     },
-     "wrong": {
-      "lower wages": {
-       "en": "Lower wages IS a common reason.",
-       "zh": "工资低确实是常见理由。"
-      },
-      "close to customers": {
-       "en": "Being close to customers IS a reason: it saves transport.",
-       "zh": "靠近顾客确实是理由：节省运输。"
-      }
-     }
-    },
-    {
-     "q": "Which is a POSITIVE impact of a TNC on a country?",
-     "qzh": "哪个是跨国公司对一个国家的积极影响？",
-     "options": [
-      "new jobs and training for local people",
-      "pollution of a river",
-      "very long working hours"
-     ],
-     "answer": 0,
-     "ozh": {
-      "new jobs and training for local people": "给当地人新工作和培训",
-      "pollution of a river": "河流污染",
-      "very long working hours": "工作时间很长"
-     },
-     "why": {
-      "en": "Jobs and training help local people earn money and learn skills.",
-      "zh": "就业和培训帮助当地人赚钱和学技能。"
-     },
-     "wrong": {
-      "pollution of a river": {
-       "en": "Pollution is a NEGATIVE impact.",
-       "zh": "污染是消极影响。"
-      },
-      "very long working hours": {
-       "en": "Long hours harm workers: a negative impact.",
-       "zh": "长时间工作伤害工人：消极影响。"
-      }
-     }
-    },
-    {
-     "q": "A TNC moves its factory to a cheaper country. What is the impact on the first town?",
-     "qzh": "一家跨国公司把工厂搬到更便宜的国家。对原来的镇有什么影响？",
-     "options": [
-      "workers lose their jobs",
-      "more jobs are created",
-      "the river gets cleaner because of new pipes"
-     ],
-     "answer": 0,
-     "ozh": {
-      "workers lose their jobs": "工人失业",
-      "more jobs are created": "创造更多工作",
-      "the river gets cleaner because of new pipes": "因为新管道河流变干净"
-     },
-     "why": {
-      "en": "When a factory leaves, the people working there lose their jobs, and local shops lose customers too.",
-      "zh": "工厂搬走后，在那里工作的人失业，当地商店也失去顾客。"
-     },
-     "wrong": {
-      "more jobs are created": {
-       "en": "Jobs are created in the NEW country, not the first town.",
-       "zh": "新工作在新国家，不是原来的镇。"
-      },
-      "the river gets cleaner because of new pipes": {
-       "en": "Moving away does not build new pipes.",
-       "zh": "搬走不会修新管道。"
-      }
-     }
-    },
-    {
-     "q": "Where do most of a TNC's profits usually go?",
-     "qzh": "跨国公司的大部分利润通常去哪里？",
-     "options": [
-      "back to the headquarters country",
-      "to the factory workers only",
-      "to the local school"
-     ],
-     "answer": 0,
-     "ozh": {
-      "back to the headquarters country": "回到总部所在国",
-      "to the factory workers only": "只给工厂工人",
-      "to the local school": "给当地学校"
-     },
-     "why": {
-      "en": "Profits mostly go to the company and its owners, usually based in the headquarters country.",
-      "zh": "利润大部分归公司和股东，他们通常在总部所在国。"
-     },
-     "wrong": {
-      "to the factory workers only": {
-       "en": "Workers get wages, not most of the profit.",
-       "zh": "工人拿工资，不是大部分利润。"
-      },
-      "to the local school": {
-       "en": "Schools may get some tax money, but not most profits.",
-       "zh": "学校可能得到一些税收，但不是大部分利润。"
-      }
-     }
-    },
-    {
-     "q": "What is the multiplier effect?",
-     "qzh": "什么是乘数效应？",
-     "options": [
-      "new jobs lead to more spending, which creates even more jobs",
-      "a factory making twice as many trainers",
-      "a TNC moving to another country"
-     ],
-     "answer": 0,
-     "ozh": {
-      "new jobs lead to more spending, which creates even more jobs": "新工作带来更多消费，从而创造更多工作",
-      "a factory making twice as many trainers": "工厂生产两倍的运动鞋",
-      "a TNC moving to another country": "跨国公司搬到另一个国家"
-     },
-     "why": {
-      "en": "Workers spend their wages in local shops, so those shops need more staff: one change multiplies.",
-      "zh": "工人在本地商店花工资，商店就需要更多员工：一个变化被放大。"
-     },
-     "wrong": {
-      "a factory making twice as many trainers": {
-       "en": "That is just more production.",
-       "zh": "那只是生产更多。"
-      },
-      "a TNC moving to another country": {
-       "en": "That can cause job LOSSES.",
-       "zh": "那可能导致失业。"
-      }
-     }
-    },
-    {
-     "q": "A TNC builds a new road to its factory that villagers can also use. This is an example of...",
-     "qzh": "跨国公司修了一条通往工厂的新路，村民也能用。这是……的例子",
-     "options": [
-      "investment in infrastructure (positive)",
-      "pollution (negative)",
-      "job losses (negative)"
-     ],
-     "answer": 0,
-     "ozh": {
-      "investment in infrastructure (positive)": "基础设施投资（积极）",
-      "pollution (negative)": "污染（消极）",
-      "job losses (negative)": "失业（消极）"
-     },
-     "why": {
-      "en": "Roads, power and water supplies are infrastructure. Local people benefit too, so it is positive.",
-      "zh": "道路、电力和供水是基础设施。当地人也受益，所以是积极的。"
-     },
-     "wrong": {
-      "pollution (negative)": {
-       "en": "A road for villagers is not pollution.",
-       "zh": "村民用的路不是污染。"
-      },
-      "job losses (negative)": {
-       "en": "Building a road does not take jobs away.",
-       "zh": "修路不会让人失业。"
-      }
-     }
-    }
-   ]
-  },
-  {
    "id": "mod-20261229-1",
    "type": "hwquiz",
    "icon": "📘",
@@ -5912,6 +3630,657 @@
     }
    ],
    "light": true
+  },
+  {
+   "id": "l11-20270103-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Substitution with Directed Number",
+    "zh": "小测：代入正负数"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Substitution with Directed Number.",
+    "zh": "我现在能回答关于代入正负数的问题。"
+   },
+   "questions": [
+    {
+     "q": "Work out 3x when x = −2",
+     "options": [
+      "−6",
+      "1",
+      "6"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3 × (−2) = −6.",
+      "zh": "3 × (−2) = −6。"
+     },
+     "wrong": {
+      "6": {
+       "en": "You lost the negative sign.",
+       "zh": "你丢掉了负号。"
+      },
+      "1": {
+       "en": "3x means 3 × x, not 3 + x.",
+       "zh": "3x 是 3 × x，不是 3 + x。"
+      }
+     },
+     "qzh": "当 x = −2 时，求 3x",
+     "ozh": {
+      "−6": "−6",
+      "6": "6",
+      "1": "1"
+     }
+    },
+    {
+     "q": "Work out x² when x = −4",
+     "options": [
+      "16",
+      "−16",
+      "−8"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "(−4) × (−4) = 16.",
+      "zh": "(−4) × (−4) = 16。"
+     },
+     "wrong": {
+      "−16": {
+       "en": "(−4) × (−4) is positive.",
+       "zh": "(−4) × (−4) 是正数。"
+      },
+      "−8": {
+       "en": "Square means multiply by itself, not by 2.",
+       "zh": "平方是乘它自己，不是乘 2。"
+      }
+     },
+     "qzh": "当 x = −4 时，求 x²",
+     "ozh": {
+      "16": "16",
+      "−16": "−16",
+      "−8": "−8"
+     }
+    },
+    {
+     "q": "Work out 2a + b when a = −1 and b = 4",
+     "options": [
+      "−6",
+      "2",
+      "6"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "2 × (−1) + 4 = −2 + 4 = 2.",
+      "zh": "2 × (−1) + 4 = −2 + 4 = 2。"
+     },
+     "wrong": {
+      "6": {
+       "en": "2 × (−1) is −2, not 2.",
+       "zh": "2 × (−1) 是 −2，不是 2。"
+      },
+      "−6": {
+       "en": "−2 + 4 is 2, not −6.",
+       "zh": "−2 + 4 是 2，不是 −6。"
+      }
+     },
+     "qzh": "当 a = −1，b = 4 时，求 2a + b",
+     "ozh": {
+      "2": "2",
+      "6": "6",
+      "−6": "−6"
+     }
+    },
+    {
+     "q": "Work out 5 − x when x = −3",
+     "options": [
+      "2",
+      "8",
+      "−8"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "5 − (−3) = 5 + 3 = 8.",
+      "zh": "5 − (−3) = 5 + 3 = 8。"
+     },
+     "wrong": {
+      "2": {
+       "en": "5 − (−3) means 5 + 3.",
+       "zh": "5 − (−3) 就是 5 + 3。"
+      },
+      "−8": {
+       "en": "Subtracting a negative gives a bigger number.",
+       "zh": "减去一个负数会变大。"
+      }
+     },
+     "qzh": "当 x = −3 时，求 5 − x",
+     "ozh": {
+      "8": "8",
+      "2": "2",
+      "−8": "−8"
+     }
+    },
+    {
+     "q": "Which rule is correct?",
+     "options": [
+      "negative × negative = negative",
+      "negative × negative = positive",
+      "negative + negative = positive"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Two negatives multiplied give a positive.",
+      "zh": "两个负数相乘得正数。"
+     },
+     "wrong": {
+      "negative × negative = negative": {
+       "en": "Two negatives make a positive.",
+       "zh": "两个负数相乘得正数。"
+      },
+      "negative + negative = positive": {
+       "en": "Adding two negatives gives a bigger negative.",
+       "zh": "两个负数相加得更小的负数。"
+      }
+     },
+     "qzh": "哪条规则是对的？",
+     "ozh": {
+      "negative × negative = positive": "负 × 负 = 正",
+      "negative × negative = negative": "负 × 负 = 负",
+      "negative + negative = positive": "负 + 负 = 正"
+     }
+    }
+   ]
+  },
+  {
+   "id": "l11-20270103-2",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Absorption: Villi and the Blood",
+    "zh": "小测：吸收：绒毛和血液"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Absorption: Villi and the Blood.",
+    "zh": "我现在能回答关于吸收：绒毛和血液的问题。"
+   },
+   "questions": [
+    {
+     "q": "What is absorption?",
+     "options": [
+      "food moving down the throat",
+      "breaking food with teeth",
+      "food molecules moving into the blood"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Digested molecules pass into the blood.",
+      "zh": "消化后的分子进入血液。"
+     },
+     "wrong": {
+      "breaking food with teeth": {
+       "en": "That is mechanical digestion.",
+       "zh": "那是机械消化。"
+      },
+      "food moving down the throat": {
+       "en": "That is swallowing.",
+       "zh": "那是吞咽。"
+      }
+     },
+     "qzh": "什么是吸收？",
+     "ozh": {
+      "food molecules moving into the blood": "食物分子进入血液",
+      "breaking food with teeth": "用牙齿咬碎食物",
+      "food moving down the throat": "食物从喉咙下去"
+     }
+    },
+    {
+     "q": "Where does most absorption happen?",
+     "options": [
+      "stomach",
+      "small intestine",
+      "mouth"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The small intestine has villi.",
+      "zh": "小肠里有绒毛。"
+     },
+     "wrong": {
+      "stomach": {
+       "en": "The stomach mainly churns and digests.",
+       "zh": "胃主要是搅拌和消化。"
+      },
+      "mouth": {
+       "en": "Food is only chewed there.",
+       "zh": "食物在那里只是被嚼碎。"
+      }
+     },
+     "qzh": "大部分吸收发生在哪里？",
+     "ozh": {
+      "small intestine": "小肠",
+      "stomach": "胃",
+      "mouth": "口腔"
+     }
+    },
+    {
+     "q": "Why does the small intestine have villi?",
+     "options": [
+      "to make acid",
+      "a big surface area",
+      "to crush food"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A bigger surface area absorbs faster.",
+      "zh": "表面积越大，吸收越快。"
+     },
+     "wrong": {
+      "to crush food": {
+       "en": "Villi absorb; they do not crush.",
+       "zh": "绒毛负责吸收，不负责压碎。"
+      },
+      "to make acid": {
+       "en": "Villi absorb; they do not make acid.",
+       "zh": "绒毛负责吸收，不产生酸。"
+      }
+     },
+     "qzh": "小肠为什么有绒毛？",
+     "ozh": {
+      "a big surface area": "表面积很大",
+      "to crush food": "压碎食物",
+      "to make acid": "产生酸"
+     }
+    },
+    {
+     "q": "Why does each villus have many capillaries?",
+     "options": [
+      "to make it thicker",
+      "to store water",
+      "to carry food molecules away quickly"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Blood takes the molecules around the body.",
+      "zh": "血液把分子带到全身。"
+     },
+     "wrong": {
+      "to store water": {
+       "en": "Blood carries molecules away.",
+       "zh": "血液把分子带走。"
+      },
+      "to make it thicker": {
+       "en": "The wall is one cell thick.",
+       "zh": "壁只有一个细胞厚。"
+      }
+     },
+     "qzh": "每个绒毛为什么有很多毛细血管？",
+     "ozh": {
+      "to carry food molecules away quickly": "把食物分子很快带走",
+      "to store water": "储存水",
+      "to make it thicker": "让它更厚"
+     }
+    },
+    {
+     "q": "How thick is a villus wall?",
+     "options": [
+      "ten cells",
+      "one cell",
+      "one centimetre"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A thin wall lets molecules pass quickly.",
+      "zh": "壁薄，分子通过得快。"
+     },
+     "wrong": {
+      "ten cells": {
+       "en": "It is very thin.",
+       "zh": "它非常薄。"
+      },
+      "one centimetre": {
+       "en": "It is very thin.",
+       "zh": "它非常薄。"
+      }
+     },
+     "qzh": "绒毛壁有多厚？",
+     "ozh": {
+      "one cell": "一个细胞",
+      "ten cells": "十个细胞",
+      "one centimetre": "一厘米"
+     }
+    }
+   ]
+  },
+  {
+   "id": "l11-20270103-class",
+   "type": "hwquiz",
+   "icon": "🏆",
+   "classQuiz": true,
+   "timed": false,
+   "title": {
+    "en": "Class quiz: all of today's modules",
+    "zh": "课堂小测：今天所有单元"
+   },
+   "subtitle": {
+    "en": "10 questions from today's modules",
+    "zh": "10 道题，来自今天的单元"
+   },
+   "intro": {
+    "en": "All the questions from today's modules. The ones you get wrong come back at the end.",
+    "zh": "今天所有单元的题目。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions from all of today's modules.",
+    "zh": "我现在能回答今天所有单元的问题。"
+   },
+   "questions": [
+    {
+     "q": "Work out 3x when x = −2",
+     "options": [
+      "−6",
+      "1",
+      "6"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "3 × (−2) = −6.",
+      "zh": "3 × (−2) = −6。"
+     },
+     "wrong": {
+      "6": {
+       "en": "You lost the negative sign.",
+       "zh": "你丢掉了负号。"
+      },
+      "1": {
+       "en": "3x means 3 × x, not 3 + x.",
+       "zh": "3x 是 3 × x，不是 3 + x。"
+      }
+     },
+     "qzh": "当 x = −2 时，求 3x",
+     "ozh": {
+      "−6": "−6",
+      "6": "6",
+      "1": "1"
+     }
+    },
+    {
+     "q": "Work out x² when x = −4",
+     "options": [
+      "16",
+      "−16",
+      "−8"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "(−4) × (−4) = 16.",
+      "zh": "(−4) × (−4) = 16。"
+     },
+     "wrong": {
+      "−16": {
+       "en": "(−4) × (−4) is positive.",
+       "zh": "(−4) × (−4) 是正数。"
+      },
+      "−8": {
+       "en": "Square means multiply by itself, not by 2.",
+       "zh": "平方是乘它自己，不是乘 2。"
+      }
+     },
+     "qzh": "当 x = −4 时，求 x²",
+     "ozh": {
+      "16": "16",
+      "−16": "−16",
+      "−8": "−8"
+     }
+    },
+    {
+     "q": "Work out 2a + b when a = −1 and b = 4",
+     "options": [
+      "−6",
+      "2",
+      "6"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "2 × (−1) + 4 = −2 + 4 = 2.",
+      "zh": "2 × (−1) + 4 = −2 + 4 = 2。"
+     },
+     "wrong": {
+      "6": {
+       "en": "2 × (−1) is −2, not 2.",
+       "zh": "2 × (−1) 是 −2，不是 2。"
+      },
+      "−6": {
+       "en": "−2 + 4 is 2, not −6.",
+       "zh": "−2 + 4 是 2，不是 −6。"
+      }
+     },
+     "qzh": "当 a = −1，b = 4 时，求 2a + b",
+     "ozh": {
+      "2": "2",
+      "6": "6",
+      "−6": "−6"
+     }
+    },
+    {
+     "q": "Work out 5 − x when x = −3",
+     "options": [
+      "2",
+      "8",
+      "−8"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "5 − (−3) = 5 + 3 = 8.",
+      "zh": "5 − (−3) = 5 + 3 = 8。"
+     },
+     "wrong": {
+      "2": {
+       "en": "5 − (−3) means 5 + 3.",
+       "zh": "5 − (−3) 就是 5 + 3。"
+      },
+      "−8": {
+       "en": "Subtracting a negative gives a bigger number.",
+       "zh": "减去一个负数会变大。"
+      }
+     },
+     "qzh": "当 x = −3 时，求 5 − x",
+     "ozh": {
+      "8": "8",
+      "2": "2",
+      "−8": "−8"
+     }
+    },
+    {
+     "q": "Which rule is correct?",
+     "options": [
+      "negative × negative = negative",
+      "negative × negative = positive",
+      "negative + negative = positive"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Two negatives multiplied give a positive.",
+      "zh": "两个负数相乘得正数。"
+     },
+     "wrong": {
+      "negative × negative = negative": {
+       "en": "Two negatives make a positive.",
+       "zh": "两个负数相乘得正数。"
+      },
+      "negative + negative = positive": {
+       "en": "Adding two negatives gives a bigger negative.",
+       "zh": "两个负数相加得更小的负数。"
+      }
+     },
+     "qzh": "哪条规则是对的？",
+     "ozh": {
+      "negative × negative = positive": "负 × 负 = 正",
+      "negative × negative = negative": "负 × 负 = 负",
+      "negative + negative = positive": "负 + 负 = 正"
+     }
+    },
+    {
+     "q": "What is absorption?",
+     "options": [
+      "food moving down the throat",
+      "breaking food with teeth",
+      "food molecules moving into the blood"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Digested molecules pass into the blood.",
+      "zh": "消化后的分子进入血液。"
+     },
+     "wrong": {
+      "breaking food with teeth": {
+       "en": "That is mechanical digestion.",
+       "zh": "那是机械消化。"
+      },
+      "food moving down the throat": {
+       "en": "That is swallowing.",
+       "zh": "那是吞咽。"
+      }
+     },
+     "qzh": "什么是吸收？",
+     "ozh": {
+      "food molecules moving into the blood": "食物分子进入血液",
+      "breaking food with teeth": "用牙齿咬碎食物",
+      "food moving down the throat": "食物从喉咙下去"
+     }
+    },
+    {
+     "q": "Where does most absorption happen?",
+     "options": [
+      "stomach",
+      "small intestine",
+      "mouth"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The small intestine has villi.",
+      "zh": "小肠里有绒毛。"
+     },
+     "wrong": {
+      "stomach": {
+       "en": "The stomach mainly churns and digests.",
+       "zh": "胃主要是搅拌和消化。"
+      },
+      "mouth": {
+       "en": "Food is only chewed there.",
+       "zh": "食物在那里只是被嚼碎。"
+      }
+     },
+     "qzh": "大部分吸收发生在哪里？",
+     "ozh": {
+      "small intestine": "小肠",
+      "stomach": "胃",
+      "mouth": "口腔"
+     }
+    },
+    {
+     "q": "Why does the small intestine have villi?",
+     "options": [
+      "to make acid",
+      "a big surface area",
+      "to crush food"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A bigger surface area absorbs faster.",
+      "zh": "表面积越大，吸收越快。"
+     },
+     "wrong": {
+      "to crush food": {
+       "en": "Villi absorb; they do not crush.",
+       "zh": "绒毛负责吸收，不负责压碎。"
+      },
+      "to make acid": {
+       "en": "Villi absorb; they do not make acid.",
+       "zh": "绒毛负责吸收，不产生酸。"
+      }
+     },
+     "qzh": "小肠为什么有绒毛？",
+     "ozh": {
+      "a big surface area": "表面积很大",
+      "to crush food": "压碎食物",
+      "to make acid": "产生酸"
+     }
+    },
+    {
+     "q": "Why does each villus have many capillaries?",
+     "options": [
+      "to make it thicker",
+      "to store water",
+      "to carry food molecules away quickly"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Blood takes the molecules around the body.",
+      "zh": "血液把分子带到全身。"
+     },
+     "wrong": {
+      "to store water": {
+       "en": "Blood carries molecules away.",
+       "zh": "血液把分子带走。"
+      },
+      "to make it thicker": {
+       "en": "The wall is one cell thick.",
+       "zh": "壁只有一个细胞厚。"
+      }
+     },
+     "qzh": "每个绒毛为什么有很多毛细血管？",
+     "ozh": {
+      "to carry food molecules away quickly": "把食物分子很快带走",
+      "to store water": "储存水",
+      "to make it thicker": "让它更厚"
+     }
+    },
+    {
+     "q": "How thick is a villus wall?",
+     "options": [
+      "ten cells",
+      "one cell",
+      "one centimetre"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A thin wall lets molecules pass quickly.",
+      "zh": "壁薄，分子通过得快。"
+     },
+     "wrong": {
+      "ten cells": {
+       "en": "It is very thin.",
+       "zh": "它非常薄。"
+      },
+      "one centimetre": {
+       "en": "It is very thin.",
+       "zh": "它非常薄。"
+      }
+     },
+     "qzh": "绒毛壁有多厚？",
+     "ozh": {
+      "one cell": "一个细胞",
+      "ten cells": "十个细胞",
+      "one centimetre": "一厘米"
+     }
+    }
+   ]
   }
  ]
 }
