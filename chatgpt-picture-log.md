@@ -134,3 +134,7 @@
 2026-12-12 | lyra | mainbook.json C3 slide 2 | kept | organ roles are clear; requested replacement would still cue the quick check
 2026-12-12 | lyra | mainbook.json C4 slide 1 | kept | comparison is clear; requested chewing example would still cue the quick check
 2026-12-12 | lyra | mainbook.json C4 slide 2 | kept | enzyme rows are clear; requested protease label would still cue the quick check
+2026-12-13 | issie | mainbook.json W6 slide 1 | kept | leader lines clearly label the station model
+2026-12-13 | lyra | mainbook.json MR1 slide 1 | kept | equal blocks clearly show two to three
+2026-12-13 | lyra | mainbook.json MS6 slide 1 | kept | paired points show equal distance from the mirror line
+2026-12-13 | lyra | mainbook.json MS6 slide 2 | kept | grid supports the full reflection description
