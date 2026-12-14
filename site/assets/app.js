@@ -3520,14 +3520,24 @@
       ex ? h('div', { class: 'row center' }, h('button', { class: 'btn blue', onclick: function () { ex.classList.toggle('hidden'); } }, '👀 ' + L('Compare with the book picture', '和课本图比一比'))) : null, ex);
   }
   /* A picture on a Main Book page: s.img = { src: "file.svg", alt: {en, zh}, caption: {en, zh} } (files live in assets/img/). */
+  /* 15 Dec 2026: im.alts = other versions of the same picture (an older drawing or ChatGPT's).
+     The best one (im.src) shows big; the others sit as small tiles to tap or swipe (assets/gallery.js). */
   function slideImg(im) {
     if (!im || !im.src) return null;
+    if (im.alts && im.alts.length && typeof Gallery !== 'undefined') {
+      var list = [im.src].concat(im.alts).map(function (src) { return oneSlideImg({ src: src, alt: im.alt, caption: im.caption }).outerHTML; });
+      var wrap = h('div'); wrap.innerHTML = Gallery.html(list);
+      return wrap.firstChild;
+    }
+    return oneSlideImg(im);
+  }
+  function oneSlideImg(im) {
     return h('figure', { class: 'slide-img' },
       h('a', { href: '../assets/img/' + im.src + '?v=' + IMGV, target: '_blank', rel: 'noopener', title: L('Tap to open big', '点一下放大') }, h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' })),
       /\/map-/.test(im.src) ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null,
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '19';
+  var IMGV = '20';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex) {
     if (!ex) return null;

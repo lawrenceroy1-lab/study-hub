@@ -1,0 +1,52 @@
+/* ==========================================================
+   Picture gallery: one big hero picture + small tiles (15 Dec 2026)
+   Same file on every site. Used where there are two or
+   more versions of the same picture (an original and ChatGPT's).
+   Tap a tile to show it big. Tiles show the WHOLE picture
+   (never cropped or zoomed).
+   Laptop / board: tiles in a slim column on the right.
+   Phone or narrow card: tiles in a row under the hero.
+   ========================================================== */
+.pg { --pg-acc: var(--acc, #2563eb);
+  container-type: inline-size; margin: 12px 0 14px; }
+.pg-wrap { --pg-h: 340px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.pg-stage { position: relative; background: #fff; border: 1px solid var(--line, #e4e7ee);
+  border-radius: 18px; height: var(--pg-h); padding: 14px; box-sizing: border-box;
+  display: flex; align-items: center; justify-content: center; overflow: hidden;
+  touch-action: pan-y; }
+.pg-slide { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+  animation: pg-in .22s ease; }
+.pg-slide[hidden] { display: none; }
+.pg-slide > *, .pg-slide figure { margin: 0 !important; max-width: 100%; max-height: 100%; }
+.pg-slide figure { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.pg-slide svg, .pg-slide img { display: block; width: auto !important; height: auto !important;
+  max-width: 100% !important; max-height: 100% !important; margin: 0 auto !important; object-fit: contain; border-radius: 10px; }
+.pg-slide svg { width: 100% !important; height: 100% !important; }
+.pg-slide figcaption { flex: none; margin-top: 4px; }
+.pg-slide figure:has(figcaption) > img { max-height: calc(100% - 38px) !important; }
+.pg-count { position: absolute; right: 10px; top: 10px; z-index: 2;
+  background: rgba(17,24,39,.72); color: #fff; font: 700 12px/1 var(--font, system-ui, sans-serif);
+  padding: 5px 9px; border-radius: 999px; letter-spacing: .02em; pointer-events: none; }
+.pg-strip { display: flex; gap: 8px; overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity; padding: 2px; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+.pg-tile { flex: 0 0 104px; height: 78px; padding: 5px; margin: 0; box-sizing: border-box;
+  background: #fff; border: 1px solid var(--line, #e4e7ee); border-radius: 12px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; overflow: hidden; scroll-snap-align: start;
+  opacity: .78; transition: opacity .15s, box-shadow .15s, border-color .15s, transform .15s; }
+.pg-tile:hover { opacity: 1; transform: translateY(-1px); }
+.pg-tile:focus-visible { outline: 3px solid var(--pg-acc); outline-offset: 2px; }
+.pg-tile.on { opacity: 1; border-color: var(--pg-acc); box-shadow: 0 0 0 3px color-mix(in srgb, var(--pg-acc) 22%, transparent); }
+.pg-tile > *, .pg-tile figure { margin: 0 !important; max-width: 100%; max-height: 100%; pointer-events: none; }
+.pg-tile figure { height: 100%; display: flex; align-items: center; justify-content: center; }
+.pg-tile figcaption { display: none; }
+.pg-tile svg, .pg-tile img { display: block; width: 100% !important; height: 100% !important;
+  max-width: 100% !important; max-height: 100% !important; margin: 0 !important; object-fit: contain; border-radius: 6px; }
+@container (min-width: 620px) {
+  .pg-wrap { --pg-h: 400px; grid-template-columns: minmax(0, 1fr) 112px; align-items: stretch; }
+  .pg-strip { flex-direction: column; overflow-x: hidden; overflow-y: auto; max-height: var(--pg-h); scroll-snap-type: y proximity; }
+  .pg-tile { flex: 0 0 84px; width: 100%; }
+}
+@container (max-width: 440px) { .pg-wrap { --pg-h: 260px; } .pg-tile { flex-basis: 88px; height: 66px; } }
+@keyframes pg-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .pg-slide { animation: none; } .pg-tile { transition: none; } }
+@media print { .pg-strip, .pg-count { display: none !important; } .pg-stage { border: 0; height: auto; } }
