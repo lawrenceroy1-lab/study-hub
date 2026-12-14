@@ -32,13 +32,13 @@ SPLIT = {'daisy': {'Maths': 2, 'Science': 2, 'English': 2},
          'issie': {'Science': 3, 'Maths': 2, 'Social Studies': 1},
          'lyra': {'Science': 3, 'Maths': 2, 'Geography': 2}}   # 1 history + 1 geography; history = geography until added
 LIGHT = {'lyra': ('2026-12-11', '2027-01-02'), 'daisy': ('2026-12-19', '2027-01-02')}
-REST = {'issie': ('2026-12-18', '2027-01-03')}
+REST = {'issie': ('2026-12-15', '2027-01-03')}  # Lawrence 14 Dec 2026: Issie stops after 14 Dec (15-17 Dec moved into 14 Dec)
 # Rule 7 is checked up to this date (batches of brand-new chapters, nearest days first).
 NEW_FROM = {'issie': '2026-12-11', 'daisy': '2026-12-13', 'lyra': '2027-01-03'}
 # Last day already rebuilt to the new rules (days after it are still in the 10 Dec format until rebuilt).
 NEW_TO = {'issie': '2027-01-10', 'daisy': '2027-01-10', 'lyra': '2027-01-10'}
 SUBJECTS = {'issie': ['Science', 'Maths', 'Social Studies'], 'daisy': ['Maths', 'Science', 'English', 'Social Studies'], 'lyra': ['Maths', 'Science']}
-EXTRA_DAYS = {('issie', '2026-12-11')}
+EXTRA_DAYS = {('issie', '2026-12-11'), ('issie', '2026-12-14')}  # 14 Dec: last class, the whole week's modules + games
 NOREPEAT_UNTIL = {'daisy': '2027-01-10', 'issie': '2027-01-09', 'lyra': '2027-01-10'}
 def pages_of(day, pages):
     items = [it for m in day['modules'] for it in m['book']] if day.get('modules') else (day.get('book') or [])
