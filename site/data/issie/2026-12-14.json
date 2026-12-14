@@ -13,8 +13,8 @@
    "date": "2026-12-14",
    "kind": "workbook",
    "title": {
-    "en": "Last class before Beijing: today's and Tuesday's work, then games",
-    "zh": "去北京前最后一课：今天和星期二的内容，然后玩游戏"
+    "en": "Last class before Beijing: today's and Tuesday's work, drawings, then games",
+    "zh": "去北京前最后一课：今天和星期二的内容、画画，然后玩游戏"
    },
    "book": [
     "W6",
@@ -32,12 +32,13 @@
     "i11-20261215-1",
     "i11-20261215-2",
     "i11-20261215-3",
+    "i11-20261214-draw",
     "i11-20261214-game-match",
     "i11-20261214-game-speed"
    ],
    "message": {
-    "en": "⏱ About 1 hour: 6 modules, about 10 minutes each (today's 3, then Tuesday's 3). Then the class quiz. No homework after today. Finish with the 2 games at the end! 🎮",
-    "zh": "⏱ 大约 1 小时：6 个单元，每个大约 10 分钟（先做今天的 3 个，再做星期二的 3 个）。然后做课堂小测。今天以后没有作业。最后玩 2 个游戏！🎮"
+    "en": "⏱ About 1 hour: 6 modules, about 10 minutes each (today's 3, then Tuesday's 3). Then the class quiz. Then 🎨 6 drawings (look at each sample, then draw your own) and 2 games! No homework after today.",
+    "zh": "⏱ 大约 1 小时：6 个单元，每个大约 10 分钟（先做今天的 3 个，再做星期二的 3 个）。然后做课堂小测。然后 🎨 画 6 幅画（先看例子，再画你自己的）和玩 2 个游戏！今天以后没有作业。"
    },
    "modules": [
     {
@@ -8991,8 +8992,8 @@
    "type": "match",
    "icon": "🧩",
    "title": {
-    "en": "Game 1: Match game (this week's words)",
-    "zh": "游戏 1：配对游戏（本周单词）"
+    "en": "2. Match game (this week's words)",
+    "zh": "2. 配对游戏（本周单词）"
    },
    "subtitle": {
     "en": "26 words, 8 at a time",
@@ -9147,8 +9148,8 @@
    "seconds": 20,
    "icon": "⚡",
    "title": {
-    "en": "Game 2: Speed quiz (this week's words)",
-    "zh": "游戏 2：快速抢答（本周单词）"
+    "en": "3. Speed quiz (this week's words)",
+    "zh": "3. 快速抢答（本周单词）"
    },
    "subtitle": {
     "en": "10 questions, 20 seconds each",
@@ -9454,6 +9455,581 @@
     "en": "I can now tell what this week's words mean, fast.",
     "zh": "我现在能很快说出本周单词的意思。"
    }
+  },
+  {
+   "id": "i11-20261214-draw",
+   "type": "lesson",
+   "icon": "🎨",
+   "title": {
+    "en": "1. Draw it before the holiday: 6 drawings",
+    "zh": "1. 放假前画一画：6 幅画"
+   },
+   "subtitle": {
+    "en": "soil layers, rain to delta, rock layers, atmosphere, weather station, heat",
+    "zh": "土壤层、从雨到三角洲、岩层、大气层、气象站、热的传递"
+   },
+   "intro": {
+    "en": "Look at each sample, then draw your own and label it.",
+    "zh": "先看每个例子，再画你自己的，并写上标签。"
+   },
+   "canNow": {
+    "en": "I can now draw and label what I learned this term.",
+    "zh": "我现在会画出并标出这学期学过的内容。"
+   },
+   "slides": [
+    {
+     "title": {
+      "en": "Draw it: the soil layers",
+      "zh": "画一画：土壤的层"
+     },
+     "points": [
+      {
+       "en": "Draw a big box. Split it into 4 layers. Add grass on top.",
+       "zh": "画一个大方框，分成 4 层，上面画上草。"
+      },
+      {
+       "en": "Colour them: dark brown, brown, orange-brown, grey. Draw leaves, roots, a worm and some rocks.",
+       "zh": "涂颜色：深棕、棕、橙棕、灰。画上树叶、根、一条蚯蚓和一些石头。"
+      }
+     ],
+     "visual": {
+      "type": "soil",
+      "layers": [
+       {
+        "label": {
+         "en": "O: leaves and twigs",
+         "zh": "O 层：落叶和树枝"
+        },
+        "note": {
+         "en": "decaying, organic",
+         "zh": "正在腐烂，有机"
+        }
+       },
+       {
+        "label": {
+         "en": "A: topsoil",
+         "zh": "A 层：表土"
+        },
+        "note": {
+         "en": "rich in humus, roots",
+         "zh": "富含腐殖质，有根"
+        }
+       },
+       {
+        "label": {
+         "en": "B: subsoil",
+         "zh": "B 层：底土"
+        },
+        "note": {
+         "en": "minerals and clay",
+         "zh": "矿物和黏土"
+        }
+       },
+       {
+        "label": {
+         "en": "C: weathered rock",
+         "zh": "C 层：风化岩石"
+        },
+        "note": {
+         "en": "broken pieces of rock",
+         "zh": "碎岩石块"
+        }
+       }
+      ]
+     },
+     "draw": {
+      "prompt": {
+       "en": "Draw the 4 soil layers and label each one.",
+       "zh": "画出 4 个土层，并给每一层写上标签。"
+      },
+      "labels": [
+       "O",
+       "A: topsoil",
+       "B: subsoil",
+       "C: weathered rock",
+       "humus",
+       "roots"
+      ],
+      "sample": "samples/issie-s1.svg",
+      "steps": [
+       {
+        "en": "Draw a big box with a ruler.",
+        "zh": "用尺子画一个大方框。"
+       },
+       {
+        "en": "Split it into 4 layers with 3 lines across.",
+        "zh": "画 3 条横线，分成 4 层。"
+       },
+       {
+        "en": "Add grass on top.",
+        "zh": "在最上面画草。"
+       },
+       {
+        "en": "Colour the layers: dark brown, brown, orange-brown, grey.",
+        "zh": "给各层涂色：深棕、棕、橙棕、灰。"
+       },
+       {
+        "en": "Draw leaves on top, roots and a worm in the middle, rocks at the bottom.",
+        "zh": "上面画叶子，中间画根和蚯蚓，下面画石头。"
+       },
+       {
+        "en": "Label each layer: O, A topsoil, B subsoil, C weathered rock.",
+        "zh": "标出每层：O、A 表土、B 底土、C 风化岩。"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Show your drawing and walk down it with your finger: O leaves, A topsoil, B subsoil, C broken rock, then bedrock. Tell them the top is darkest because it has the most humus.",
+       "zh": "拿出你的画，用手指从上往下讲：O 落叶、A 表土、B 底土、C 碎岩石，然后是基岩。告诉他们最上面最黑，因为腐殖质最多。"
+      }
+     },
+     "img": {
+      "src": "samples/issie-s1.svg",
+      "alt": {
+       "en": "sample drawing",
+       "zh": "例子图"
+      },
+      "caption": {
+       "en": "👀 Look at this sample first. Then draw your own below.",
+       "zh": "👀 先看这个例子，然后在下面画你自己的。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Draw it: from rain to delta",
+      "zh": "画一画：从雨到三角洲"
+     },
+     "points": [
+      {
+       "en": "Draw rain on a hill, a gully, a river, and a delta where the river meets the sea.",
+       "zh": "画山上的雨、冲沟、河流，以及河流入海处的三角洲。"
+      }
+     ],
+     "visual": {
+      "type": "flow",
+      "steps": [
+       {
+        "en": "rain",
+        "zh": "雨"
+       },
+       {
+        "en": "gully",
+        "zh": "冲沟"
+       },
+       {
+        "en": "stream or river",
+        "zh": "溪流或河"
+       },
+       {
+        "en": "delta at the ocean",
+        "zh": "入海口的三角洲"
+       }
+      ]
+     },
+     "draw": {
+      "prompt": {
+       "en": "Draw how water moves sediment from a hill to the sea. Label each part.",
+       "zh": "画出水如何把沉积物从山上带到海里，给每部分写标签。"
+      },
+      "labels": [
+       "rain",
+       "gully",
+       "river",
+       "delta",
+       "erosion",
+       "deposition"
+      ],
+      "sample": "samples/issie-s2.svg",
+      "steps": [
+       {
+        "en": "Draw a hill on the left.",
+        "zh": "在左边画一座山。"
+       },
+       {
+        "en": "Draw rain falling on the hill.",
+        "zh": "画雨落在山上。"
+       },
+       {
+        "en": "Draw a small gully running down the hill.",
+        "zh": "画一条沿山而下的小沟。"
+       },
+       {
+        "en": "Make the gully join a wider river.",
+        "zh": "让小沟流进一条更宽的河。"
+       },
+       {
+        "en": "Draw the sea on the right, with a fan-shaped delta where the river meets it.",
+        "zh": "右边画海，在河口画一个扇形的三角洲。"
+       },
+       {
+        "en": "Label: erosion on the hill, deposition at the delta.",
+        "zh": "标出：山上是侵蚀，三角洲是沉积。"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Use your drawing to tell the story of one grain of sand: rain washes it off a mountain, a river carries it, and when the river slows at the sea it drops it in a delta.",
+       "zh": "用你的画讲一粒沙子的故事：雨把它从山上冲下来，河流带着它走，河流到海边变慢，把它放在三角洲里。"
+      }
+     },
+     "img": {
+      "src": "samples/issie-s2.svg",
+      "alt": {
+       "en": "sample drawing",
+       "zh": "例子图"
+      },
+      "caption": {
+       "en": "👀 Look at this sample first. Then draw your own below.",
+       "zh": "👀 先看这个例子，然后在下面画你自己的。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Draw it: rock layers",
+      "zh": "画一画：岩层"
+     },
+     "points": [
+      {
+       "en": "Draw 4 rock layers in different colours and patterns: bricks, dots, stripes, speckles.",
+       "zh": "用不同颜色和花纹画 4 层岩石：砖块、点点、条纹、斑点。"
+      }
+     ],
+     "visual": {
+      "type": "layers",
+      "layers": [
+       {
+        "label": {
+         "en": "4: youngest",
+         "zh": "4：最年轻"
+        },
+        "color": "#f1f3f5",
+        "texture": "bricks"
+       },
+       {
+        "label": {
+         "en": "3",
+         "zh": "3"
+        },
+        "color": "#ffe8cc",
+        "texture": "dots"
+       },
+       {
+        "label": {
+         "en": "2",
+         "zh": "2"
+        },
+        "color": "#adb5bd",
+        "texture": "stripes"
+       },
+       {
+        "label": {
+         "en": "1: oldest",
+         "zh": "1：最老"
+        },
+        "color": "#dee2e6",
+        "texture": "speckle"
+       }
+      ],
+      "side": {
+       "top": {
+        "en": "youngest",
+        "zh": "最年轻"
+       },
+       "bottom": {
+        "en": "oldest",
+        "zh": "最老"
+       }
+      }
+     },
+     "draw": {
+      "prompt": {
+       "en": "Draw 4 rock layers. Number them 1 (oldest) to 4 (youngest).",
+       "zh": "画 4 层岩石，从 1（最老）到 4（最年轻）编号。"
+      },
+      "labels": [
+       "1 oldest",
+       "2",
+       "3",
+       "4 youngest",
+       "superposition"
+      ],
+      "sample": "samples/issie-s4.svg",
+      "steps": [
+       {
+        "en": "Draw a tall box.",
+        "zh": "画一个高的方框。"
+       },
+       {
+        "en": "Split it into 4 layers.",
+        "zh": "分成 4 层。"
+       },
+       {
+        "en": "Fill each layer with a pattern: bricks, dots, stripes, speckles.",
+        "zh": "每层画一种图案：砖、点、条纹、斑点。"
+       },
+       {
+        "en": "Write OLDEST next to the bottom layer.",
+        "zh": "在最下层旁写 \"最老\"。"
+       },
+       {
+        "en": "Write YOUNGEST next to the top layer.",
+        "zh": "在最上层旁写 \"最年轻\"。"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Show your drawing of rock layers and number them from the bottom: 1 is the oldest, the top one is the youngest.",
+       "zh": "拿出你的岩层画，从下往上编号：1 是最老的，最上面的最年轻。"
+      }
+     },
+     "img": {
+      "src": "samples/issie-s4.svg",
+      "alt": {
+       "en": "sample drawing",
+       "zh": "例子图"
+      },
+      "caption": {
+       "en": "👀 Look at this sample first. Then draw your own below.",
+       "zh": "👀 先看这个例子，然后在下面画你自己的。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Draw it: the layers of the atmosphere",
+      "zh": "画一画：大气层的分层"
+     },
+     "points": [
+      {
+       "en": "Draw the ground at the bottom of the page. Draw 5 layers above it, one on top of the other.",
+       "zh": "在纸的最下面画地面，上面一层一层画 5 层。"
+      },
+      {
+       "en": "Label each layer and draw one thing in it: a cloud, the ozone layer, a meteor, an aurora, a satellite.",
+       "zh": "给每层写名字，并在每层画一样东西：云、臭氧层、流星、极光、卫星。"
+      }
+     ],
+     "visual": {
+      "type": "flow",
+      "steps": [
+       {
+        "en": "troposphere",
+        "zh": "对流层"
+       },
+       {
+        "en": "stratosphere",
+        "zh": "平流层"
+       },
+       {
+        "en": "mesosphere",
+        "zh": "中间层"
+       },
+       {
+        "en": "thermosphere",
+        "zh": "热层"
+       },
+       {
+        "en": "exosphere",
+        "zh": "外逸层"
+       }
+      ]
+     },
+     "draw": {
+      "prompt": {
+       "en": "Draw and label the 5 layers of the atmosphere.",
+       "zh": "画出大气层的 5 层并写上名字。"
+      },
+      "labels": [
+       "troposphere",
+       "stratosphere",
+       "ozone layer",
+       "mesosphere",
+       "thermosphere",
+       "exosphere",
+       "weather"
+      ],
+      "sample": "issie/w10-layers.svg",
+      "steps": [
+       {
+        "en": "Draw the ground at the bottom of the page.",
+        "zh": "在纸的底部画地面。"
+       },
+       {
+        "en": "Draw 5 layers stacked above it.",
+        "zh": "在上面画 5 层叠起来。"
+       },
+       {
+        "en": "Label them from the bottom: troposphere, stratosphere, mesosphere, thermosphere, exosphere.",
+        "zh": "从下往上写：对流层、平流层、中间层、热层、外逸层。"
+       },
+       {
+        "en": "Draw a cloud in the troposphere and the ozone layer in the stratosphere.",
+        "zh": "对流层画云，平流层画臭氧层。"
+       },
+       {
+        "en": "Draw a meteor in the mesosphere, an aurora in the thermosphere, a satellite in the exosphere.",
+        "zh": "中间层画流星，热层画极光，外逸层画卫星。"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Show your drawing and point to each layer from the bottom: name it and say one thing that happens there.",
+       "zh": "展示你的画，从下往上指着每一层：说出名字和那里发生的一件事。"
+      }
+     },
+     "img": {
+      "src": "issie/w10-layers.svg",
+      "alt": {
+       "en": "sample drawing",
+       "zh": "例子图"
+      },
+      "caption": {
+       "en": "👀 Look at this sample first. Then draw your own below.",
+       "zh": "👀 先看这个例子，然后在下面画你自己的。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Draw it: my weather station",
+      "zh": "画一画：我的气象站"
+     },
+     "points": [
+      {
+       "en": "Draw a small weather station with 4 tools: a thermometer, a barometer, an anemometer (spinning cups) and a wind vane.",
+       "zh": "画一个小气象站，有 4 种仪器：温度计、气压计、风速计（转动的小杯子）和风向标。"
+      },
+      {
+       "en": "Under each tool, write what it measures and its unit.",
+       "zh": "在每个仪器下面写它测量什么和它的单位。"
+      }
+     ],
+     "draw": {
+      "prompt": {
+       "en": "Draw 4 weather tools and label what each measures.",
+       "zh": "画 4 种天气仪器，写出每种测量什么。"
+      },
+      "labels": [
+       "thermometer: temperature (°C)",
+       "barometer: air pressure (mb)",
+       "anemometer: wind speed (km/h)",
+       "wind vane: wind direction",
+       "hygrometer: humidity (%)"
+      ],
+      "sample": "issie/w11-station.svg",
+      "steps": [
+       {
+        "en": "Draw a thermometer. Write: temperature, °C.",
+        "zh": "画温度计，写：温度，°C。"
+       },
+       {
+        "en": "Draw a barometer. Write: air pressure, mb.",
+        "zh": "画气压计，写：气压，毫巴。"
+       },
+       {
+        "en": "Draw an anemometer with spinning cups. Write: wind speed, km/h.",
+        "zh": "画带旋转杯的风速计，写：风速，千米/时。"
+       },
+       {
+        "en": "Draw a wind vane. Write: wind direction.",
+        "zh": "画风向标，写：风向。"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Show your weather station drawing and point to each tool: say its name and what it measures.",
+       "zh": "展示你的气象站画，指着每个工具：说出名字和它测什么。"
+      }
+     },
+     "img": {
+      "src": "issie/w11-station.svg",
+      "alt": {
+       "en": "sample drawing",
+       "zh": "例子图"
+      },
+      "caption": {
+       "en": "👀 Look at this sample first. Then draw your own below.",
+       "zh": "👀 先看这个例子，然后在下面画你自己的。"
+      }
+     }
+    },
+    {
+     "title": {
+      "en": "Draw it: a pot on a stove",
+      "zh": "画一画：炉子上的锅"
+     },
+     "points": [
+      {
+       "en": "Draw a pot of water on a stove, with the Sun shining through a window.",
+       "zh": "画炉子上的一锅水，阳光从窗户照进来。"
+      },
+      {
+       "en": "Draw and label: the hot pot handle (conduction), arrows in a loop in the water (convection), the Sun's rays (radiation).",
+       "zh": "画出并标出：烫手的锅柄（传导）、水里循环的箭头（对流）、太阳的光线（辐射）。"
+      }
+     ],
+     "remember": {
+      "en": "Touch = conduction. Current = convection. Rays = radiation.",
+      "zh": "接触 = 传导；流动 = 对流；光线 = 辐射。"
+     },
+     "draw": {
+      "prompt": {
+       "en": "Draw one picture that shows all 3 kinds of heat transfer. Label each.",
+       "zh": "画一幅图表示 3 种热传递，并写上标签。"
+      },
+      "labels": [
+       "conduction",
+       "convection",
+       "radiation",
+       "warm rises",
+       "cool sinks"
+      ],
+      "sample": "samples/issie-w12.svg",
+      "steps": [
+       {
+        "en": "Draw a stove with a pot of water on it.",
+        "zh": "画炉子和一锅水。"
+       },
+       {
+        "en": "Draw the pot handle in red. Label it conduction.",
+        "zh": "把锅柄画红，标传导。"
+       },
+       {
+        "en": "Draw arrows in a loop inside the water: up in the middle, down at the sides. Label it convection.",
+        "zh": "在水里画循环箭头：中间上，两边下，标对流。"
+       },
+       {
+        "en": "Draw a window with the Sun. Draw rays coming in. Label them radiation.",
+        "zh": "画窗户和太阳，画射进来的光线，标辐射。"
+       }
+      ]
+     },
+     "teach": {
+      "say": {
+       "en": "Show your pot drawing: the pot touching the stove is conduction, the water going round is convection, and the warmth you feel near the stove is radiation.",
+       "zh": "展示你的锅子图：锅碰到炉子是传导，水转圈是对流，靠近炉子感到的热是辐射。"
+      }
+     },
+     "img": {
+      "src": "samples/issie-w12.svg",
+      "alt": {
+       "en": "sample drawing",
+       "zh": "例子图"
+      },
+      "caption": {
+       "en": "👀 Look at this sample first. Then draw your own below.",
+       "zh": "👀 先看这个例子，然后在下面画你自己的。"
+      }
+     }
+    }
+   ]
   }
  ]
 }
