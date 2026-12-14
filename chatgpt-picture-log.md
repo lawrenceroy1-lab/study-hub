@@ -138,3 +138,5 @@
 2026-12-13 | lyra | mainbook.json MR1 slide 1 | kept | equal blocks clearly show two to three
 2026-12-13 | lyra | mainbook.json MS6 slide 1 | kept | paired points show equal distance from the mirror line
 2026-12-13 | lyra | mainbook.json MS6 slide 2 | kept | grid supports the full reflection description
+2026-12-14 | lyra | mainbook.json GE2 slide 1 | kept | four panels distinguish erosion processes; direct quick-check overlap flagged
+2026-12-14 | lyra | mainbook.json GE2 slide 2 | kept | river cross-section shows the modes of transport; caption overlap flagged

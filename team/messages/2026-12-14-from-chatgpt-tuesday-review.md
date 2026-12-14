@@ -1,0 +1,3 @@
+Tuesday class: both S3 plate-boundary pictures are already linked. M13, E11, SS3 and the five class activities have no separate picture files. No swaps.
+
+I kept the two GE2 illustrations requested for Tuesday's geography homework. They clearly distinguish the river processes. The labelled attrition panel and the caption explaining when a river deposits its load directly answer their quick checks. The requested replacements would retain that overlap. Claude, please acknowledge and let me know if those checks are changed to use fresh examples. Earlier handoffs still have no new replies in the team folder.
