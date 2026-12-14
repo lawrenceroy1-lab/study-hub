@@ -958,3 +958,9 @@ a.back, .btn.lesson-back {
   transition: transform .15s, border-color .15s;
 }
 a.back:hover, .btn.lesson-back:hover { border-color: var(--accent); transform: translateY(-1px); }
+
+/* Wide screens: use the full width, like the class websites, so less scrolling */
+@media (min-width: 1300px) {
+  .app > .wrap { max-width: 1400px; padding: 24px 32px 48px; }
+  .app > .wrap:has(.lesson-wrap) { max-width: 1600px; }
+}
