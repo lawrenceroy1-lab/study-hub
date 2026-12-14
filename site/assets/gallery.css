@@ -24,6 +24,11 @@
 .pg-slide svg { width: 100% !important; height: 100% !important; }
 .pg-slide figcaption { flex: none; margin-top: 4px; }
 .pg-slide figure:has(figcaption) > img { max-height: calc(100% - 38px) !important; }
+.pg-slide figure > a { flex: 1 1 0; min-height: 0; width: 100%; display: flex !important;
+  align-items: center; justify-content: center; }
+.pg-slide figure > a > img { max-height: 100% !important; }
+.pg-tile figure > a { display: flex !important; width: 100%; height: 100%; align-items: center; justify-content: center; }
+.pg-tile figure > :not(a):not(img):not(svg) { display: none; }
 .pg-count { position: absolute; right: 10px; top: 10px; z-index: 2;
   background: rgba(17,24,39,.72); color: #fff; font: 700 12px/1 var(--font, system-ui, sans-serif);
   padding: 5px 9px; border-radius: 999px; letter-spacing: .02em; pointer-events: none; }
