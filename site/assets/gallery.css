@@ -22,6 +22,7 @@
 .pg-slide svg, .pg-slide img { display: block; width: auto !important; height: auto !important;
   max-width: 100% !important; max-height: 100% !important; margin: 0 auto !important; object-fit: contain; border-radius: 10px; }
 .pg-slide svg { width: 100% !important; height: 100% !important; }
+.pg-slide img[src*=".svg"] { width: 100% !important; height: 100% !important; }
 .pg-slide figcaption { flex: none; margin-top: 4px; }
 .pg-slide figure:has(figcaption) > img { max-height: calc(100% - 38px) !important; }
 .pg-slide figure > a { flex: 1 1 0; min-height: 0; width: 100%; display: flex !important;
