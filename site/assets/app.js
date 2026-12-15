@@ -1492,9 +1492,9 @@
   }
   function learnBox(q, ref) {
     var sl = ref && ref.i >= 0 ? ref.sl : null;
-    var pic = q.img ? null : sl && sl.img ? slideImg(sl.img)
+    var pic = q.img ? null : sl && sl.img ? slideImg(sl.img, !q.example && sl.example && sl.example.img)
       : sl && sl.visual && sl.visual.type !== 'explorer' && VIS[sl.visual.type] ? h('div', { class: 'vis' }, VIS[sl.visual.type](sl.visual)) : null;
-    var ex = q.example ? null : sl ? slideExample(sl.example) : null;
+    var ex = q.example ? null : sl ? slideExample(sl.example, !!(pic && sl.img)) : null;
     var rem = sl && sl.remember ? h('div', { class: 'box hint' }, h('b', null, '⭐ ' + L('Remember: ', '记住：')), bi(sl.remember, true)) : null;
     var link = ref && ref.ch ? h('a', { class: 'btn ghost rv-read noprint', href: '#/book/' + ref.ch.code },
       '📖 ' + (sl ? L('Read it again: ' + ref.ch.code + ' page ' + (ref.i + 1) + ' (' + tx2(sl.title).replace(/\s+[一-鿿].*$/, '') + ')', '再读一遍：' + ref.ch.code + ' 第 ' + (ref.i + 1) + ' 页') : L('Read it again: ' + ref.ch.code + ' ' + tx2(ref.ch.title), '再读一遍：' + ref.ch.code))) : null;
@@ -3522,10 +3522,14 @@
   /* A picture on a Main Book page: s.img = { src: "file.svg", alt: {en, zh}, caption: {en, zh} } (files live in assets/img/). */
   /* 15 Dec 2026: im.alts = other versions of the same picture (an older drawing or ChatGPT's).
      The best one (im.src) shows big; the others sit as small tiles to tap or swipe (assets/gallery.js). */
-  function slideImg(im) {
+  /* 15 Dec 2026: photo = the example's real-life photo on the same page. It joins this gallery as the big picture
+     (no picture sits on its own), and the page's own drawing and its other versions become tiles. */
+  function slideImg(im, photo) {
     if (!im || !im.src) return null;
-    if (im.alts && im.alts.length && typeof Gallery !== 'undefined') {
-      var list = [im.src].concat(im.alts).map(function (src) { return oneSlideImg({ src: src, alt: im.alt, caption: im.caption }).outerHTML; });
+    var items = [im.src].concat(im.alts || []).map(function (src) { return { src: src, alt: im.alt, caption: im.caption }; });
+    if (photo && photo.src) items.unshift(photo);
+    if (items.length > 1 && typeof Gallery !== 'undefined') {
+      var list = items.map(function (it) { return oneSlideImg(it).outerHTML; });
       var wrap = h('div'); wrap.innerHTML = Gallery.html(list);
       return wrap.firstChild;
     }
@@ -3537,13 +3541,13 @@
       /\/map-/.test(im.src) ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null,
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '21';
+  var IMGV = '22';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
-  function slideExample(ex) {
+  function slideExample(ex, photoInGallery) {
     if (!ex) return null;
     return h('div', { class: 'box example' },
       h('div', { class: 'ex-head' }, '🌟 ' + L('Example', '例子')),
-      ex.img ? slideImg(ex.img) : null,   /* 6 Dec 2026: a real-life photo for the example (optional) */
+      ex.img && !(photoInGallery && typeof Gallery !== 'undefined') ? slideImg(ex.img) : null,   /* 6 Dec 2026: a real-life photo for the example (optional) */
       ex.explain ? h('div', { class: 'ex-explain' }, bi(ex.explain, true)) : null,
       ex.more && ex.more.length ? h('div', { class: 'ex-more' }, h('b', null, L('More examples: ', '更多例子：')),
         h('ul', null, ex.more.map(function (m) { return h('li', null, bi(m, true)); }))) : null);
@@ -3613,10 +3617,10 @@
         h('h2', { class: 'slide-title' }, s.icon ? s.icon + ' ' : '', bi(s.title)),
         checkPage,
         vis,
-        slideImg(s.img),
+        slideImg(s.img, s.example && s.example.img),
         !s.draw && s.points && s.points.length ? h('ul', { class: 'slide-points' + (a.code === 'MF5' ? ' fraction-working' : '') }, s.points.map(function (p) { return h('li', null, bi(p, true), lessonMathLines(p)); })) : null,
         s.remember ? h('div', { class: 'box hint' }, h('b', null, '⭐ ' + L('Remember: ', '记住：')), bi(s.remember, true)) : null,
-        slideExample(s.example),
+        slideExample(s.example, !!(s.img && s.img.src)),
         slideFun(s.fun, s.teach),
         pad,
         s.quick ? quickBox(s.quick, a.code, i + 1) : null,
