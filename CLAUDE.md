@@ -98,3 +98,14 @@ One website with a separate private page for each tutoring student. Each week I 
 - The site is live on GitHub Pages from the PUBLIC repo `lawrenceroy1-lab/study-hub` (my choice, 20 Nov 2026: students go by nicknames only). Live address: https://lawrenceroy1-lab.github.io/study-hub/
 - "Publish my changes" = run `python3 checks/run_checks.py`, then commit and push to `main`. The GitHub Action in `.github/workflows/pages.yml` publishes `site/` automatically. Links stay the same.
 - Because the repo is public: before every push, check that no real names, surnames, school names, parents' or teachers' names are in ANY uploaded file (not just `site/`). Real names live only in `checks/private_words.txt`, `students.md` and `context/`, which are git-ignored. Never commit those.
+
+## Standing rules from Lawrence (Dec 2026, all 7 sites)
+
+These come from Lawrence's own messages and win over older notes here. On this site he is still "Lawrence" or "Roy", never "T. Roy".
+
+- **Pictures:** no picture sits on its own. Every picture for a card (real photo, ChatGPT picture, original diagram) goes into one gallery: the best-looking one is the big hero, every other version is a tile.
+- **New pictures:** no Canva. Write detailed, numbered ChatGPT or Gemini image prompts in a PDF, 5 per page. Lawrence makes the images and sends them back by number.
+- **Fractions:** always stacked, number over a line over number, as on paper. Never ½ or 1/2.
+- **One design:** keep the look uniform with the class sites. Back buttons on every page, a clean top bar.
+- **App install:** each student folder has a manifest.webmanifest (start_url "./") so the page can be added to a phone or iPad home screen. Keep it when editing index.html.
+- **Files for Lawrence** go in his project folder "Claude Projects/Tutoring/{Daisy, Lyra, Issie}". Log work in "Claude work log.txt".
