@@ -121,3 +121,10 @@ html.t-daisy.gold .ask-sec::after { content: ""; position: absolute; right: 8px;
 @media print {
   html.t-daisy.gold .plan-head::after, html.t-daisy.gold .lesson-wrap::before, html.t-daisy.gold .ask-sec::after, html.t-daisy.gold body::after { display: none; }
 }
+
+/* ---- 16 Dec (Lawrence): LV-style gold cat from Canva, background of gold bars, money and phones ---- */
+html.t-daisy.gold {
+  --pattern: url("img/theme/daisy-gold-pattern.svg?v=3");
+  --hero: url("img/theme/daisy-gold-hero.webp?v=2");
+  --mark: url("img/theme/daisy-gold-mark.svg?v=1");
+}
