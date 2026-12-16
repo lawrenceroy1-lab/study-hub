@@ -38,7 +38,7 @@ NEW_FROM = {'issie': '2026-12-11', 'daisy': '2026-12-13', 'lyra': '2027-01-03'}
 # Last day already rebuilt to the new rules (days after it are still in the 10 Dec format until rebuilt).
 NEW_TO = {'issie': '2027-01-10', 'daisy': '2027-01-10', 'lyra': '2027-01-10'}
 SUBJECTS = {'issie': ['Science', 'Maths', 'Social Studies'], 'daisy': ['Maths', 'Science', 'English', 'Social Studies'], 'lyra': ['Maths', 'Science']}
-EXTRA_DAYS = {('issie', '2026-12-11'), ('issie', '2026-12-14')}  # 14 Dec: last class, the whole week's modules + games
+EXTRA_DAYS = {('issie', '2026-12-11'), ('issie', '2026-12-14'), ('daisy', '2026-12-16')}  # 14 Dec: last class, the whole week's modules + games. Daisy 16 Dec: Lawrence asked for 3 extra modules (M30, E21, S14) + a final quiz
 NOREPEAT_UNTIL = {'daisy': '2027-01-10', 'issie': '2027-01-09', 'lyra': '2027-01-10'}
 def pages_of(day, pages):
     items = [it for m in day['modules'] for it in m['book']] if day.get('modules') else (day.get('book') or [])

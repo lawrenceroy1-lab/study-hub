@@ -170,24 +170,31 @@
    "date": "2026-12-16",
    "kind": "homework",
    "title": {
-    "en": "Maths · Science · English: Reading · Social Studies",
-    "zh": "数学·科学·英语：阅读·社会"
+    "en": "Maths · Science · English · Social Studies + 3 new modules",
+    "zh": "数学·科学·英语·社会 + 3 个新单元"
    },
    "book": [
     "M14",
     "S3:3-4",
     "R9",
-    "SS4"
+    "SS4",
+    "M30",
+    "E21",
+    "S14"
    ],
    "activities": [
     "d11-20261216-1",
     "d11-20261216-2",
     "d11-20261216-3",
-    "d11-20261216-4"
+    "d11-20261216-4",
+    "d11-20261216-5",
+    "d11-20261216-6",
+    "d11-20261216-7",
+    "d11-20261216-final"
    ],
    "message": {
-    "en": "⏱ About 40 minutes of learning: 4 modules, 10 minutes each (read the pages, then a 5-question quiz). Then tap 🔤 Words and games for each module.",
-    "zh": "⏱ 学习大约 40 分钟：4 个单元，每个 10 分钟（读页面，再做 5 道题的小测）。然后点每个单元的 🔤 单词和游戏。"
+    "en": "⏱ Modules 1 to 4 first: 10 minutes each (read the pages, then a 5-question quiz). New from Roy: Modules 5, 6 and 7 (Maths, English, Science), 10 minutes each, then the Final quiz with all three (15 questions). Tap 🔤 Words and games for each module.",
+    "zh": "⏱ 先做第 1 到 4 单元：每个 10 分钟（读页面，再做 5 道题的小测）。Roy 老师新加了：第 5、6、7 单元（数学、英语、科学），每个 10 分钟，然后做三个单元一起的总测（15 道题）。然后点每个单元的 🔤 单词和游戏。"
    },
    "modules": [
     {
@@ -239,6 +246,45 @@
       "SS4"
      ],
      "quiz": "d11-20261216-4",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Maths: Reading Bar Graphs",
+      "zh": "数学：看条形图"
+     },
+     "icon": "🧮",
+     "book": [
+      "M30"
+     ],
+     "quiz": "d11-20261216-5",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "English: Synonyms and Antonyms",
+      "zh": "英语：近义词和反义词"
+     },
+     "icon": "✍️",
+     "book": [
+      "E21"
+     ],
+     "quiz": "d11-20261216-6",
+     "min": 10,
+     "words": true
+    },
+    {
+     "subject": {
+      "en": "Science: Natural Resources",
+      "zh": "科学：自然资源"
+     },
+     "icon": "🌱",
+     "book": [
+      "S14"
+     ],
+     "quiz": "d11-20261216-7",
      "min": 10,
      "words": true
     }
@@ -10262,6 +10308,860 @@
      "ozh": {
       "under the tree": "树下",
       "in her bag": "书包里"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d11-20261216-5",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Reading Bar Graphs",
+    "zh": "小测：看条形图"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now read a bar graph, compare the bars and find the total.",
+    "zh": "我现在会看条形图、比较柱子并求总数。"
+   },
+   "questions": [
+    {
+     "q": "Bar graph \"Books Read in December\": Lily 6, James 9, Emma 4, Tom 7. Who read the MOST books?",
+     "options": [
+      "Emma",
+      "James",
+      "Tom"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "James has the tallest bar: 9 books.",
+      "zh": "James 的柱子最高：9 本书。"
+     },
+     "wrong": {
+      "Emma": {
+       "en": "Emma has the SHORTEST bar (4). That is the fewest.",
+       "zh": "Emma 的柱子最矮（4），那是最少。"
+      },
+      "Tom": {
+       "en": "Tom read 7. James read 9, and 9 is more than 7.",
+       "zh": "Tom 读了 7 本。James 读了 9 本，9 比 7 多。"
+      }
+     },
+     "qzh": "条形图《十二月读的书》：Lily 6，James 9，Emma 4，Tom 7。谁读的书最多？",
+     "ozh": {
+      "Emma": "Emma",
+      "James": "James",
+      "Tom": "Tom"
+     }
+    },
+    {
+     "q": "Same graph. How many MORE books did James read than Emma? (James 9, Emma 4)",
+     "options": [
+      "13",
+      "5"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "\"How many more\" means subtract: 9 − 4 = 5 more books.",
+      "zh": "\"多几个\" 用减法：9 − 4 = 多 5 本。"
+     },
+     "wrong": {
+      "13": {
+       "en": "13 is 9 + 4, the total. \"How many more\" means subtract: 9 − 4 = 5.",
+       "zh": "13 是 9 + 4，是总数。\"多几个\" 要减：9 − 4 = 5。"
+      }
+     },
+     "qzh": "同一张图。James 比 Emma 多读了几本书？（James 9，Emma 4）",
+     "ozh": {
+      "13": "13",
+      "5": "5"
+     }
+    },
+    {
+     "q": "Same graph. How many books did all four children read IN TOTAL? (6, 9, 4, 7)",
+     "options": [
+      "24",
+      "26",
+      "9"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "\"In total\" means add: 6 + 9 = 15, 15 + 4 = 19, 19 + 7 = 26 books.",
+      "zh": "\"一共\" 用加法：6 + 9 = 15，15 + 4 = 19，19 + 7 = 26 本。"
+     },
+     "wrong": {
+      "24": {
+       "en": "Add again step by step: 6 + 9 = 15, 15 + 4 = 19, 19 + 7 = 26.",
+       "zh": "再一步一步加：6 + 9 = 15，15 + 4 = 19，19 + 7 = 26。"
+      },
+      "9": {
+       "en": "9 is only the tallest bar. In total means add ALL the bars: 26.",
+       "zh": "9 只是最高的柱子。一共要把所有柱子加起来：26。"
+      }
+     },
+     "qzh": "同一张图。四个孩子一共读了多少本书？（6，9，4，7）",
+     "ozh": {
+      "24": "24",
+      "26": "26",
+      "9": "9"
+     }
+    },
+    {
+     "q": "The scale counts in 2s: 0, 2, 4, 6, 8. A bar stops halfway between 6 and 8. What number does it show?",
+     "options": [
+      "6",
+      "8",
+      "7"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Halfway between 6 and 8 is 7.",
+      "zh": "6 和 8 的正中间是 7。"
+     },
+     "wrong": {
+      "6": {
+       "en": "The bar goes past 6. It stops in the middle, so it is 7.",
+       "zh": "柱子超过了 6。它停在中间，所以是 7。"
+      },
+      "8": {
+       "en": "The bar does not reach 8. It stops in the middle, so it is 7.",
+       "zh": "柱子没有到 8。它停在中间，所以是 7。"
+      }
+     },
+     "qzh": "刻度 2 个 2 个地数：0，2，4，6，8。一根柱子停在 6 和 8 的正中间。它表示几？",
+     "ozh": {
+      "6": "6",
+      "8": "8",
+      "7": "7"
+     }
+    },
+    {
+     "q": "Which words in a question tell you to ADD?",
+     "options": [
+      "how many more",
+      "in total"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "\"In total\" means add all the bars together.",
+      "zh": "\"一共\" 就是把所有柱子加起来。"
+     },
+     "wrong": {
+      "how many more": {
+       "en": "\"How many more\" means subtract (compare two bars).",
+       "zh": "\"多几个\" 用减法（比较两根柱子）。"
+      }
+     },
+     "qzh": "题目里哪个词告诉你要用加法？",
+     "ozh": {
+      "how many more": "多几个",
+      "in total": "一共"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d11-20261216-6",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Synonyms and Antonyms",
+    "zh": "小测：近义词和反义词"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now find synonyms and antonyms.",
+    "zh": "我现在会找近义词和反义词。"
+   },
+   "questions": [
+    {
+     "q": "Which word is a synonym for \"quick\"?",
+     "options": [
+      "slow",
+      "fast",
+      "quiet"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Quick and fast mean the same.",
+      "zh": "quick 和 fast 意思一样。"
+     },
+     "wrong": {
+      "slow": {
+       "en": "Slow is the OPPOSITE of quick (an antonym).",
+       "zh": "slow 是 quick 的反义词。"
+      },
+      "quiet": {
+       "en": "Quiet means not loud. It does not mean quick.",
+       "zh": "quiet 是不吵的意思，不是快。"
+      }
+     },
+     "qzh": "哪个词是 \"quick\" 的近义词？",
+     "ozh": {
+      "slow": "slow（慢）",
+      "fast": "fast（快）",
+      "quiet": "quiet（安静）"
+     }
+    },
+    {
+     "q": "What is the antonym of \"full\"?",
+     "options": [
+      "empty",
+      "heavy"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Full and empty are opposites.",
+      "zh": "full 和 empty 意思相反。"
+     },
+     "wrong": {
+      "heavy": {
+       "en": "A full bag can be heavy, but heavy is not the opposite of full. Empty is.",
+       "zh": "装满的包可能很重，但 heavy 不是 full 的反义词。empty 才是。"
+      }
+     },
+     "qzh": "\"full\" 的反义词是什么？",
+     "ozh": {
+      "empty": "empty（空）",
+      "heavy": "heavy（重）"
+     }
+    },
+    {
+     "q": "\"Tiny\" and \"huge\" are...",
+     "options": [
+      "synonyms",
+      "antonyms"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Tiny means very small. Huge means very big. They are opposites.",
+      "zh": "tiny 是很小，huge 是很大。它们意思相反。"
+     },
+     "wrong": {
+      "synonyms": {
+       "en": "Synonyms mean the SAME. Tiny and huge are opposites.",
+       "zh": "近义词意思一样。tiny 和 huge 是相反的。"
+      }
+     },
+     "qzh": "\"tiny\" 和 \"huge\" 是……",
+     "ozh": {
+      "synonyms": "近义词",
+      "antonyms": "反义词"
+     }
+    },
+    {
+     "q": "Emma was very happy at the party. Which word means the same as \"happy\"?",
+     "options": [
+      "sad",
+      "angry",
+      "glad"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Happy and glad are synonyms.",
+      "zh": "happy 和 glad 是近义词。"
+     },
+     "wrong": {
+      "sad": {
+       "en": "Sad is the opposite of happy.",
+       "zh": "sad 是 happy 的反义词。"
+      },
+      "angry": {
+       "en": "Angry is a different feeling. Glad means happy.",
+       "zh": "angry 是另一种心情。glad 才是开心。"
+      }
+     },
+     "qzh": "Emma 在派对上很开心。哪个词和 \"happy\" 意思一样？",
+     "ozh": {
+      "sad": "sad（难过）",
+      "angry": "angry（生气）",
+      "glad": "glad（高兴）"
+     }
+    },
+    {
+     "q": "What is the antonym of \"begin\"?",
+     "options": [
+      "start",
+      "end"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Begin and end are opposites.",
+      "zh": "begin 和 end 意思相反。"
+     },
+     "wrong": {
+      "start": {
+       "en": "Start means the SAME as begin. It is a synonym.",
+       "zh": "start 和 begin 意思一样，是近义词。"
+      }
+     },
+     "qzh": "\"begin\" 的反义词是什么？",
+     "ozh": {
+      "start": "start（开始）",
+      "end": "end（结束）"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d11-20261216-7",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Natural Resources",
+    "zh": "小测：自然资源"
+   },
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now sort natural resources into renewable and non-renewable.",
+    "zh": "我现在会把自然资源分成可再生和不可再生。"
+   },
+   "questions": [
+    {
+     "q": "Which one is NON-renewable?",
+     "options": [
+      "wind",
+      "sunlight",
+      "coal"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Coal took millions of years to form. When we use it up, it is gone.",
+      "zh": "煤要几百万年才形成。用完就没有了。"
+     },
+     "wrong": {
+      "wind": {
+       "en": "Wind keeps blowing. It does not run out, so it is renewable.",
+       "zh": "风一直在吹，不会用完，所以是可再生的。"
+      },
+      "sunlight": {
+       "en": "The Sun shines every day, so sunlight is renewable.",
+       "zh": "太阳每天都照耀，所以阳光是可再生的。"
+      }
+     },
+     "qzh": "哪一个是不可再生的？",
+     "ozh": {
+      "wind": "风",
+      "sunlight": "阳光",
+      "coal": "煤"
+     }
+    },
+    {
+     "q": "Which one is a natural resource?",
+     "options": [
+      "a plastic bag",
+      "soil"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Soil comes straight from nature.",
+      "zh": "土壤直接来自大自然。"
+     },
+     "wrong": {
+      "a plastic bag": {
+       "en": "A plastic bag is made in a factory. It is made FROM oil, but it is not a natural resource itself.",
+       "zh": "塑料袋是工厂做的。它是用石油做的，但它本身不是自然资源。"
+      }
+     },
+     "qzh": "哪一个是自然资源？",
+     "ozh": {
+      "a plastic bag": "塑料袋",
+      "soil": "土壤"
+     }
+    },
+    {
+     "q": "Coal, oil and natural gas are called...",
+     "options": [
+      "clean energy",
+      "fossil fuels"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "They formed from very old living things, so they are fossil fuels.",
+      "zh": "它们由非常古老的生物形成，所以叫化石燃料。"
+     },
+     "wrong": {
+      "clean energy": {
+       "en": "Burning them makes smoke, so they are not clean energy.",
+       "zh": "燃烧它们会产生烟，所以不是清洁能源。"
+      }
+     },
+     "qzh": "煤、石油和天然气叫作……",
+     "ozh": {
+      "clean energy": "清洁能源",
+      "fossil fuels": "化石燃料"
+     }
+    },
+    {
+     "q": "Tom puts his old cans in the recycling bin. They are made into new cans. This is...",
+     "options": [
+      "reduce",
+      "recycle",
+      "reuse"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Old things made into new things = recycle.",
+      "zh": "把旧东西做成新东西 = 回收。"
+     },
+     "wrong": {
+      "reduce": {
+       "en": "Reduce means use less. Here the cans become new cans: recycle.",
+       "zh": "减少是少用一点。这里罐子变成了新罐子：回收。"
+      },
+      "reuse": {
+       "en": "Reuse means use the SAME thing again. Here the cans are made into new cans: recycle.",
+       "zh": "重复使用是同一个东西再用。这里罐子被做成新罐子：回收。"
+      }
+     },
+     "qzh": "Tom 把旧罐子放进回收箱。它们被做成新罐子。这是……",
+     "ozh": {
+      "reduce": "减少",
+      "recycle": "回收",
+      "reuse": "重复使用"
+     }
+    },
+    {
+     "q": "A wind turbine makes electricity from...",
+     "options": [
+      "burning oil",
+      "wind"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A wind turbine uses moving air, the wind.",
+      "zh": "风力发电机用流动的空气，也就是风。"
+     },
+     "wrong": {
+      "burning oil": {
+       "en": "Burning oil happens in some power stations. A wind turbine uses wind.",
+       "zh": "有些发电厂烧石油。风力发电机用风。"
+      }
+     },
+     "qzh": "风力发电机用什么发电？",
+     "ozh": {
+      "burning oil": "燃烧石油",
+      "wind": "风"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d11-20261216-final",
+   "type": "hwquiz",
+   "icon": "🏆",
+   "title": {
+    "en": "Final quiz: Modules 5, 6 and 7",
+    "zh": "总测：第 5、6、7 单元"
+   },
+   "subtitle": {
+    "en": "15 questions, try as often as you like",
+    "zh": "15 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "All three new modules together: 5 Maths, 5 English and 5 Science questions. The ones you get wrong come back at the end.",
+    "zh": "三个新单元一起考：5 道数学题、5 道英语题、5 道科学题。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on bar graphs, synonyms and antonyms, and natural resources.",
+    "zh": "我现在能回答条形图、近义词和反义词、自然资源的问题。"
+   },
+   "questions": [
+    {
+     "q": "Bar graph \"Fruit We Ate\": apples 7, bananas 3, mangoes 10, oranges 5. Which fruit has the TALLEST bar?",
+     "options": [
+      "apples",
+      "mangoes",
+      "oranges"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Mangoes have the biggest number, 10, so the tallest bar.",
+      "zh": "芒果的数最大，是 10，所以柱子最高。"
+     },
+     "wrong": {
+      "apples": {
+       "en": "Apples are 7. Mangoes are 10, which is more.",
+       "zh": "苹果是 7。芒果是 10，更多。"
+      },
+      "oranges": {
+       "en": "Oranges are 5. Mangoes are 10, which is more.",
+       "zh": "橙子是 5。芒果是 10，更多。"
+      }
+     },
+     "qzh": "条形图《我们吃的水果》：苹果 7，香蕉 3，芒果 10，橙子 5。哪种水果的柱子最高？",
+     "ozh": {
+      "apples": "苹果",
+      "mangoes": "芒果",
+      "oranges": "橙子"
+     }
+    },
+    {
+     "q": "Same graph. How many MORE apples than bananas? (apples 7, bananas 3)",
+     "options": [
+      "10",
+      "4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "How many more means subtract: 7 − 3 = 4.",
+      "zh": "多几个用减法：7 − 3 = 4。"
+     },
+     "wrong": {
+      "10": {
+       "en": "10 is 7 + 3, the total. How many more means subtract: 7 − 3 = 4.",
+       "zh": "10 是 7 + 3，是总数。多几个要减：7 − 3 = 4。"
+      }
+     },
+     "qzh": "同一张图。苹果比香蕉多几个？（苹果 7，香蕉 3）",
+     "ozh": {
+      "10": "10",
+      "4": "4"
+     }
+    },
+    {
+     "q": "Same graph. How many fruits IN TOTAL? (7, 3, 10, 5)",
+     "options": [
+      "20",
+      "15",
+      "25"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Add every bar: 7 + 3 = 10, 10 + 10 = 20, 20 + 5 = 25.",
+      "zh": "把每根柱子加起来：7 + 3 = 10，10 + 10 = 20，20 + 5 = 25。"
+     },
+     "wrong": {
+      "20": {
+       "en": "20 is only the first three bars. Add the oranges too: 20 + 5 = 25.",
+       "zh": "20 只是前三根柱子。还要加上橙子：20 + 5 = 25。"
+      },
+      "15": {
+       "en": "Add step by step: 7 + 3 = 10, 10 + 10 = 20, 20 + 5 = 25.",
+       "zh": "一步一步加：7 + 3 = 10，10 + 10 = 20，20 + 5 = 25。"
+      }
+     },
+     "qzh": "同一张图。一共有多少个水果？（7，3，10，5）",
+     "ozh": {
+      "20": "20",
+      "15": "15",
+      "25": "25"
+     }
+    },
+    {
+     "q": "The scale counts in 10s: 0, 10, 20, 30, 40. A bar stops halfway between 20 and 30. What number does it show?",
+     "options": [
+      "25",
+      "20",
+      "30"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Halfway between 20 and 30 is 25.",
+      "zh": "20 和 30 的正中间是 25。"
+     },
+     "wrong": {
+      "20": {
+       "en": "The bar goes past 20. Halfway to 30 is 25.",
+       "zh": "柱子超过了 20。到 30 的一半是 25。"
+      },
+      "30": {
+       "en": "The bar does not reach 30. Halfway is 25.",
+       "zh": "柱子没有到 30。正中间是 25。"
+      }
+     },
+     "qzh": "刻度 10 个 10 个地数：0，10，20，30，40。一根柱子停在 20 和 30 的正中间。它表示几？",
+     "ozh": {
+      "25": "25",
+      "20": "20",
+      "30": "30"
+     }
+    },
+    {
+     "q": "What should you read FIRST on a bar graph?",
+     "options": [
+      "the tallest bar",
+      "the title"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The title tells you what the graph is about. Then read the labels and the scale.",
+      "zh": "标题告诉你这张图讲什么。然后读标签和刻度。"
+     },
+     "wrong": {
+      "the tallest bar": {
+       "en": "Read the title, labels and scale first, then the bars.",
+       "zh": "先读标题、标签和刻度，再读柱子。"
+      }
+     },
+     "qzh": "看条形图时应该先读什么？",
+     "ozh": {
+      "the tallest bar": "最高的柱子",
+      "the title": "标题"
+     }
+    },
+    {
+     "q": "Which word is a synonym for \"start\"?",
+     "options": [
+      "begin",
+      "stop"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Start and begin mean the same.",
+      "zh": "start 和 begin 意思一样。"
+     },
+     "wrong": {
+      "stop": {
+       "en": "Stop is close to the OPPOSITE of start.",
+       "zh": "stop 和 start 意思差不多相反。"
+      }
+     },
+     "qzh": "哪个词是 \"start\" 的近义词？",
+     "ozh": {
+      "begin": "begin（开始）",
+      "stop": "stop（停止）"
+     }
+    },
+    {
+     "q": "What is the antonym of \"cold\"?",
+     "options": [
+      "cool",
+      "hot"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Cold and hot are opposites.",
+      "zh": "cold 和 hot 意思相反。"
+     },
+     "wrong": {
+      "cool": {
+       "en": "Cool is close to cold, not the opposite. Hot is the opposite.",
+       "zh": "cool 和 cold 意思相近，不是相反。hot 才是反义词。"
+      }
+     },
+     "qzh": "\"cold\" 的反义词是什么？",
+     "ozh": {
+      "cool": "cool（凉）",
+      "hot": "hot（热）"
+     }
+    },
+    {
+     "q": "\"Smart\" and \"clever\" are...",
+     "options": [
+      "antonyms",
+      "synonyms"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Smart and clever mean the same.",
+      "zh": "smart 和 clever 意思一样。"
+     },
+     "wrong": {
+      "antonyms": {
+       "en": "Antonyms are opposites. Smart and clever mean the same.",
+       "zh": "反义词是相反的。smart 和 clever 意思一样。"
+      }
+     },
+     "qzh": "\"smart\" 和 \"clever\" 是……",
+     "ozh": {
+      "antonyms": "反义词",
+      "synonyms": "近义词"
+     }
+    },
+    {
+     "q": "Lily's room is very messy. What is the ANTONYM of \"messy\"?",
+     "options": [
+      "tidy",
+      "dirty"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Messy and tidy are opposites.",
+      "zh": "messy 和 tidy 意思相反。"
+     },
+     "wrong": {
+      "dirty": {
+       "en": "A messy room can be dirty too, so they are close in meaning. Tidy is the opposite.",
+       "zh": "乱的房间也可能脏，所以意思相近。tidy 才是相反的。"
+      }
+     },
+     "qzh": "Lily 的房间很乱。\"messy\" 的反义词是什么？",
+     "ozh": {
+      "tidy": "tidy（整齐）",
+      "dirty": "dirty（脏）"
+     }
+    },
+    {
+     "q": "Which pair are ANTONYMS?",
+     "options": [
+      "small and little",
+      "up and down",
+      "fast and quick"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Up and down are opposites.",
+      "zh": "up 和 down 意思相反。"
+     },
+     "wrong": {
+      "small and little": {
+       "en": "Small and little mean the same. They are synonyms.",
+       "zh": "small 和 little 意思一样，是近义词。"
+      },
+      "fast and quick": {
+       "en": "Fast and quick mean the same. They are synonyms.",
+       "zh": "fast 和 quick 意思一样，是近义词。"
+      }
+     },
+     "qzh": "哪一对是反义词？",
+     "ozh": {
+      "small and little": "small 和 little",
+      "up and down": "up 和 down",
+      "fast and quick": "fast 和 quick"
+     }
+    },
+    {
+     "q": "Which one is RENEWABLE?",
+     "options": [
+      "oil",
+      "natural gas",
+      "sunlight"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The Sun shines every day. Sunlight does not run out.",
+      "zh": "太阳每天都照耀。阳光不会用完。"
+     },
+     "wrong": {
+      "oil": {
+       "en": "Oil runs out. It is a fossil fuel.",
+       "zh": "石油会用完。它是化石燃料。"
+      },
+      "natural gas": {
+       "en": "Natural gas runs out. It is a fossil fuel.",
+       "zh": "天然气会用完。它是化石燃料。"
+      }
+     },
+     "qzh": "哪一个是可再生的？",
+     "ozh": {
+      "oil": "石油",
+      "natural gas": "天然气",
+      "sunlight": "阳光"
+     }
+    },
+    {
+     "q": "Why is oil NON-renewable?",
+     "options": [
+      "It grows back every year",
+      "It took millions of years to form, so it runs out"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Oil forms very slowly. When we use it up, it is gone.",
+      "zh": "石油形成得非常慢。用完就没有了。"
+     },
+     "wrong": {
+      "It grows back every year": {
+       "en": "Trees can grow back. Oil cannot.",
+       "zh": "树能长回来，石油不能。"
+      }
+     },
+     "qzh": "为什么石油是不可再生的？",
+     "ozh": {
+      "It grows back every year": "它每年都会长回来",
+      "It took millions of years to form, so it runs out": "它要几百万年才形成，所以会用完"
+     }
+    },
+    {
+     "q": "Sophie writes on both sides of her paper so she uses less. This is...",
+     "options": [
+      "reduce",
+      "recycle"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Using less = reduce.",
+      "zh": "少用一点 = 减少。"
+     },
+     "wrong": {
+      "recycle": {
+       "en": "Recycle means old paper is made into new paper. Using less is reduce.",
+       "zh": "回收是把旧纸做成新纸。少用一点是减少。"
+      }
+     },
+     "qzh": "Sophie 纸的两面都写，这样用得更少。这是……",
+     "ozh": {
+      "reduce": "减少",
+      "recycle": "回收"
+     }
+    },
+    {
+     "q": "Hydro power uses ___ to make electricity.",
+     "options": [
+      "burning coal",
+      "moving water"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Hydro means water. Moving water at a dam makes electricity.",
+      "zh": "hydro 的意思是水。水坝处流动的水用来发电。"
+     },
+     "wrong": {
+      "burning coal": {
+       "en": "Burning coal is not clean energy. Hydro power uses moving water.",
+       "zh": "烧煤不是清洁能源。水力发电用流动的水。"
+      }
+     },
+     "qzh": "水力发电用 ___ 来发电。",
+     "ozh": {
+      "burning coal": "燃烧煤",
+      "moving water": "流动的水"
+     }
+    },
+    {
+     "q": "Why is clean energy good?",
+     "options": [
+      "It makes less smoke and will not run out",
+      "It is made from coal"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Clean energy uses renewable resources like sun, wind and water, so the air stays cleaner.",
+      "zh": "清洁能源用太阳、风和水这样的可再生资源，所以空气更干净。"
+     },
+     "wrong": {
+      "It is made from coal": {
+       "en": "Coal is a fossil fuel. Clean energy comes from sun, wind and water.",
+       "zh": "煤是化石燃料。清洁能源来自太阳、风和水。"
+      }
+     },
+     "qzh": "清洁能源为什么好？",
+     "ozh": {
+      "It makes less smoke and will not run out": "它产生的烟更少，而且不会用完",
+      "It is made from coal": "它是用煤做的"
      }
     }
    ]
