@@ -246,6 +246,13 @@ for student_dir in sorted(p for p in DATA.iterdir() if p.is_dir()):
         if f.name == "mainbook.json":
             if st.get("bilingual"): check_zh(str(f.relative_to(ROOT)), d)
             continue
+        if f.name == "ask.json":   # Ask your teacher (16 Dec 2026): sections of items, each EN + ZH
+            for sc in d.get("sections", []):
+                if not (sc.get("en") and sc.get("zh")): bad(str(f.relative_to(ROOT)), f"section {sc.get('id')} needs en and zh")
+                for it in sc.get("items", []):
+                    for k in ("title", "say"):
+                        if not (it.get(k, {}).get("en") and it.get(k, {}).get("zh")): bad(str(f.relative_to(ROOT)), f"item {it.get('id')} {k} needs en and zh")
+            continue
         if f.name == "library.json":
             continue   # checked further down (files exist, dated, bilingual titles)
         if f.name == "drawdays.json":   # drawing of the day (9 Dec 2026): dated prompts, EN + ZH, sample pictures exist

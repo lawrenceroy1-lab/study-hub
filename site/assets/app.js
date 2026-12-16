@@ -380,7 +380,7 @@
     /* Three small groups so the menu is easy to scan: My work, Learn, Extra. */
     var st = S.student, items = [['g', 'My work', '我的功课'], ['today', '#/', '🏠', 'Today', '今天'], ['results', '#/results', '📊', 'My results', '我的成绩'],
       ['homework', '#/homework', '📝', 'Homework', '作业'], ['class', '#/class', '👩‍🏫', 'Class with Roy', '和 Roy 上课'],
-      ['calendar', '#/calendar', '📅', 'Calendar', '日历']];
+      ['calendar', '#/calendar', '📅', 'Calendar', '日历'], ['ask', '#/ask', '🙋', 'Ask your teacher', '问老师']];
     /* School Review papers: the school's own review questions as daily quizzes. */
     if (st.reviewPapers && st.reviewPapers.length) { items.push(['g', 'School Review', '学校复习卷']); st.reviewPapers.forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '📋', x.en, x.zh]); }); }
     items.push(['g', 'Learn', '学习'], ['words', '#/words', '🔤', 'Words of the Week', '本周单词'], ['subjects', '#/subject', '🗂️', 'Subjects', '科目']);
@@ -483,6 +483,7 @@
     if (parts[0] === 'book') return renderBook(parts[1], parts[2]);
     if (parts[0] === 'subject') return parts[1] ? renderSubject(parts[1], parts[2] || 'overview') : renderSubjects();
     if (parts[0] === 'school') return renderSchool(parts[1]);
+    if (parts[0] === 'ask') return renderAsk();
     if (parts[0] === 'library') return renderLibrary();
     if (parts[0] === 'drawings') return S.who === 'roy' && window.TutDraw ? window.TutDraw.renderTeacher() : renderDrawings();
     if (parts[0] === 'songs' && window.TutSong) return window.TutSong.render(parts);   /* daily songs live in song.js */
@@ -644,6 +645,59 @@
     if (g.older.length) add(wrap, h('details', { class: 'card sch-sec older' }, h('summary', null, '📚 ' + L('Earlier school practice', '以前的学校练习') + ' (' + g.older.length + ')'), g.older.map(function (x) { return sheetRow(x); })));
     return wrap;
   }
+
+  /* =========== ASK YOUR TEACHER (16 Dec 2026, Lawrence) ===========
+     data/<student>/ask.json: { updated, sections: [ { id, icon, en, zh, items: [ { id, title:{en,zh}, say:{en,zh} } ] } ] }
+     Each item = something the student asks her school teacher (paper homework handed in? next unit slides? word list?).
+     Roy edits the file to give the next ask. No items left (or all asked) = "All caught up". */
+  var ASK = null;
+  function loadAsk() { return ASK ? Promise.resolve(ASK) : getJSON(DATA + 'ask.json').catch(function () { return { sections: [] }; }).then(function (b) { ASK = b; return b; }); }
+  function askKey(x) { return key('ask_' + x.id + (x.again ? '_' + x.again : '')); }
+  function askPending(b) {
+    var n = 0;
+    (b.sections || []).forEach(function (sc) { (sc.items || []).forEach(function (x) { if (!lsGet(askKey(x), null)) n++; }); });
+    return n;
+  }
+  function caughtUpBox() {
+    return h('div', { class: 'card ask-caught' }, h('h2', null, '🎉 ' + L('All caught up!', '全部完成！')),
+      h('p', { class: 'small muted' }, L('Nothing to ask your teacher right now. Roy will add the next one here.', '现在没有要问老师的事。Roy 老师会把下一个放在这里。')));
+  }
+  function askToday() {
+    var box = h('div');
+    loadAsk().then(function (b) {
+      var n = askPending(b);
+      add(box, h('a', { class: 'card ask-today' + (n ? ' ask-todo' : ''), href: '#/ask' }, h('span', { class: 'ask-ico' }, '🙋'),
+        h('span', { class: 'ask-txt' }, h('b', null, L('Ask your teacher', '问老师')),
+          h('span', { class: 'small muted' }, n ? L(n + ' thing' + (n > 1 ? 's' : '') + ' to ask', '有 ' + n + ' 件事要问') : L('All caught up ✅', '全部完成 ✅'))),
+        h('span', { class: 'fr-go' }, '›')));
+    }).catch(function () {});
+    return box;
+  }
+  function renderAsk() {
+    S.nav = 'ask'; setNav('ask');
+    show(backLink(), h('p', { class: 'muted' }, '…'));
+    loadAsk().then(function (b) {
+      var n = askPending(b), secs = (b.sections || []).filter(function (sc) { return (sc.items || []).length; });
+      function paint() { renderAsk(); }
+      var out = [backLink(), h('h1', null, '🙋 ' + L('Ask your teacher', '问老师')),
+        h('div', { class: 'box teach' }, bi({ en: 'Some homework is done on paper and handed in at school. Your teacher can tell you what is finished and what comes next. Read what to say, ask your teacher, then press "I asked". Tell Roy what your teacher said.',
+          zh: '有些作业是写在纸上、在学校交的。老师可以告诉你哪些已经完成、接下来做什么。读一读要说的话，去问老师，然后按“我问了”。把老师的回答告诉 Roy 老师。' }))];
+      if (!n) out.push(caughtUpBox());
+      secs.forEach(function (sc) {
+        out.push(h('div', { class: 'card sch-sec ask-sec' }, h('h2', null, (sc.icon || '📚') + ' ' + L(sc.en, sc.zh)),
+          (sc.items || []).map(function (x) {
+            var d = lsGet(askKey(x), null);
+            return h('div', { class: 'ask-item' + (d ? ' ask-done' : '') },
+              h('div', { class: 'ask-title' }, tx(x.title)),
+              h('div', { class: 'box q' }, h('small', { class: 'muted' }, L('Say to your teacher:', '对老师说：')), h('div', null, h('b', null, bi(x.say)))),
+              d ? h('button', { class: 'btn ghost small', onclick: function () { lsSet(askKey(x), null); paint(); } }, '✅ ' + L('Asked on ', '已问：') + d.when + ' (' + L('tap to undo', '点击撤销') + ')')
+                : h('button', { class: 'btn small green', onclick: function () { lsSet(askKey(x), { when: localTime() }); paint(); } }, '🙋 ' + L('I asked', '我问了')));
+          })));
+      });
+      show.apply(null, out);
+    }).catch(renderError);
+  }
+
   /* Today: ONE small line about school homework, so Today stays calm. The details live in Homework and School homework. */
   function schoolToday() {
     if (!S.student.schoolHomework) return null;
@@ -1223,7 +1277,7 @@
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
       var out = [window.TutComic && window.TutComic.hasComic ? window.TutComic.todayCard() : null, h('h2', { class: 'sec' }, E('Today', '今天'))];
-      out.push(schoolToday());
+      out.push(schoolToday(), askToday());
       if (now) out.push(dayPlan(now, false, all));
       if (now && now.d.kind === 'homework') out.push(carryOver(all, today));
       else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
