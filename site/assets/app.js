@@ -606,9 +606,11 @@
   /* School homework, sorted into neat groups: can hand in / due date passed (ask the teacher) / done / earlier practice */
   function teacherOk(id) { return lsGet(key('sch_ok_' + id), null); }
   function schoolGroups(b) {
-    var g = { can: [], ask: [], done: [], older: [] };
+    var g = { can: [], ask: [], done: [], older: [], teacher: [] };
     (b.sheets || []).forEach(function (x) {
+      if (x.status === 'hidden') return;
       if (x.status === 'done' || sheetDone(x.id)) return g.done.push(x);
+      if (x.status === 'ask') return g.teacher.push(x);
       if (x.status === 'overdue' && !teacherOk(x.id)) return g.ask.push(x);
       if (x.due) return g.can.push(x);
       g.older.push(x);
@@ -636,6 +638,8 @@
       g.ask.map(function (x) {
         return sheetRow(x, h('button', { class: 'btn small green', onclick: function () { lsSet(key('sch_ok_' + x.id), { when: localTime() }); record('Teacher said yes to late work: ' + enText(x.title), 'school', 1, 1, 0, []); again(); } }, '👍 ' + L('My teacher said YES', '老师同意了')));
       })));
+    if (g.teacher.length) add(wrap, h('details', { class: 'card sch-sec older' }, h('summary', null, '🙋 ' + L('Ask teacher', '问老师') + ' (' + g.teacher.length + ')'),
+      h('p', { class: 'small muted' }, L('The due date has passed and these are not on Classroom. Roy will ask the teacher. Nothing to do now.', '截止日期已过，这些不在 Classroom 上。Roy 老师会去问老师，你现在不用做。')), g.teacher.map(function (x) { return sheetRow(x); })));
     if (g.done.length) add(wrap, h('details', { class: 'card sch-sec done' }, h('summary', null, '🎉 ' + L('Done', '已完成') + ' (' + g.done.length + ')'), g.done.map(function (x) { return sheetRow(x); })));
     if (g.older.length) add(wrap, h('details', { class: 'card sch-sec older' }, h('summary', null, '📚 ' + L('Earlier school practice', '以前的学校练习') + ' (' + g.older.length + ')'), g.older.map(function (x) { return sheetRow(x); })));
     return wrap;
@@ -649,7 +653,7 @@
       var g = schoolGroups(b), today = todayISO();
       var before = g.can.filter(function (x) { return !x.dueISO || x.dueISO >= today || teacherOk(x.id); });
       var passed = g.ask.concat(g.can.filter(function (x) { return before.indexOf(x) < 0; }));
-      if (!before.length && !passed.length && !g.done.length) return;
+      if (!before.length && !passed.length && !g.done.length && !g.teacher.length) return;
       function row(x, showDate) {
         var sd = showDate && x.dueISO ? shortDay(x.dueISO) : null;
         return h('a', { class: 'fold-row', href: '#/school/' + x.id }, h('span', null, (x.icon || '📄') + ' ' + tx(x.title)),
@@ -664,6 +668,7 @@
         todo ? h('p', { class: 'small muted', style: 'margin:6px 0 0' }, L('These stay here every day until you finish them and press Done.', '这些作业每天都会在这里，直到你完成并按“完成”。')) : null,
         before.length ? folder(L('Before the due date', '还没到截止日期'), before, true, true) : null,
         passed.length ? folder(L('Due date passed', '已过截止日期'), passed, true) : null,
+        g.teacher.length ? folder('🙋 ' + L('Ask teacher (Roy will ask)', '问老师（Roy 老师会去问）'), g.teacher, false) : null,
         g.done.length ? folder(L('Done', '已完成'), g.done, false) : null);
       top.open = true;
       add(box, top);
