@@ -150,3 +150,14 @@ html.t-daisy.gold body, html.season-xmas.t-daisy.gold body {
 /* 16 Dec: Canva money cat (gold glasses, chain, phone, cash) on the Ask your teacher card on Today */
 html.t-daisy.gold .ask-today::after { content: ""; flex: 0 0 auto; width: 58px; height: 58px; margin: -8px -6px -8px 4px; background: url("img/theme/daisy-gold-cat-money.webp?v=1") center / contain no-repeat; pointer-events: none; }
 @media print { html.t-daisy.gold .ask-today::after { display: none; } }
+
+/* 16 Dec (Lawrence: "use them all"): keep the Canva designer cat beside his Gemini selfie cat in the banner on laptop,
+   bubble tea cat (picture 4) on the homework card under the status chip, peeking money-bag cat (picture 8) under the side menu */
+html.t-daisy.gold { --gcat-4: url("img/theme/gold/cat-04.webp?v=1"); --gcat-8: none; }
+@media (min-width: 900px) {
+  html.t-daisy.gold .page-head { padding-right: 400px; }
+  html.t-daisy.gold .page-head::after { width: 380px; height: 178px; bottom: 2px;
+    background: url("img/theme/daisy-gold-cat-cut.webp?v=1") right bottom / auto 100% no-repeat, var(--hero) left 20px bottom / auto 100% no-repeat; }
+  html.t-daisy.gold .side::after { display: block; content: ""; height: 110px; margin: 14px 10px 0; background: url("img/theme/gold/cat-08.webp?v=1") center / contain no-repeat; }
+}
+html.t-daisy.gold .plan-head::after { top: auto; bottom: 0; right: 0; width: 60px; height: 60px; }
