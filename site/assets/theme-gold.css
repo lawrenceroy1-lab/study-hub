@@ -95,7 +95,7 @@ html.t-daisy.gold {
   /* --mark: url("img/theme/gold/cat-03.webp?v=1"); */
   --gcat-4: none; /* url("img/theme/gold/cat-04.webp?v=1") */
   --gcat-5: none; /* url("img/theme/gold/cat-05.webp?v=1") */
-  --gcat-6: none; /* url("img/theme/gold/cat-06.webp?v=1") */
+  --gcat-6: url("img/theme/daisy-gold-cat-cut.webp?v=1");
   --gcat-7: none; /* url("img/theme/gold/cat-07.webp?v=1") */
   --gcat-8: none; /* url("img/theme/gold/cat-08.webp?v=1") */
   /* 9: add url("img/theme/gold/cat-09.webp?v=1") 0 0 / 140px 140px as the first layer of the body background above */
@@ -110,7 +110,7 @@ html.t-daisy.gold .plan-head::after { content: ""; position: absolute; right: -6
 html.t-daisy.gold .lesson-wrap { position: relative; }
 html.t-daisy.gold .lesson-wrap::before { content: ""; position: absolute; right: 0; top: -72px; width: 90px; height: 80px; background: var(--gcat-5) right bottom / contain no-repeat; pointer-events: none; }
 /* 6 Quiz score screen */
-html.t-daisy.gold .bigscore::before { content: ""; display: block; margin: 0 auto; width: 120px; height: 0; /* set height: 110px when picture 6 is on */ background: var(--gcat-6) center / contain no-repeat; }
+html.t-daisy.gold .bigscore::before { content: ""; display: block; margin: 0 auto; width: 120px; height: 110px; background: var(--gcat-6) center / contain no-repeat; }
 /* 7 Ask your teacher */
 html.t-daisy.gold .ask-sec { position: relative; }
 html.t-daisy.gold .ask-sec::after { content: ""; position: absolute; right: 8px; top: 8px; width: 70px; height: 70px; background: var(--gcat-7) center / contain no-repeat; pointer-events: none; }
@@ -147,3 +147,6 @@ html.t-daisy.gold body, html.season-xmas.t-daisy.gold body {
   background: url("img/theme/gold/cat-09.webp?v=1") 0 0 / 190px 190px, url("img/theme/daisy-gold-pattern.svg?v=3") 0 0 / 220px 220px, var(--page-bg);
   background-attachment: fixed;
 }
+/* 16 Dec: Canva money cat (gold glasses, chain, phone, cash) on the Ask your teacher card on Today */
+html.t-daisy.gold .ask-today::after { content: ""; flex: 0 0 auto; width: 58px; height: 58px; margin: -8px -6px -8px 4px; background: url("img/theme/daisy-gold-cat-money.webp?v=1") center / contain no-repeat; pointer-events: none; }
+@media print { html.t-daisy.gold .ask-today::after { display: none; } }
