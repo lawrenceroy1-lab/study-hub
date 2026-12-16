@@ -12,10 +12,10 @@ html.t-daisy {
   --glow: rgba(176, 120, 0, .28);
   --head-font: "Fredoka", "Plus Jakarta Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
   --page-bg: linear-gradient(160deg, #fff8e1 0%, #ffefc2 50%, #fff6df 100%);
-  --pattern: url("img/theme/daisy-gold-pattern.svg?v=1");
+  --pattern: url("img/theme/daisy-gold-pattern.svg?v=3");
   --side-bg: rgba(255, 251, 238, .9);
   --hero-bg: linear-gradient(120deg, #fffdf5 0%, #ffedb5 55%, #ffd868 100%);
-  --hero: url("img/theme/daisy-gold-hero.webp?v=1");
+  --hero: url("img/theme/daisy-gold-hero.webp?v=2");
   --mark: url("img/theme/daisy-gold-mark.svg?v=1");
 }
 html.t-issie {
@@ -42,7 +42,7 @@ html.t-lyra {
   --hero: url("img/theme/lyra-hero.webp?v=1");
   --mark: url("img/theme/lyra-mark.svg");
 }
-html.season-xmas.t-daisy { --hero: url("img/theme/daisy-gold-hero.webp?v=1"); }
+html.season-xmas.t-daisy { --hero: url("img/theme/daisy-gold-hero.webp?v=2"); }
 html.season-xmas.t-issie { --hero: url("img/theme/issie-hero-xmas.webp?v=1"); }
 html.season-xmas.t-lyra  { --hero: url("img/theme/lyra-hero-xmas.webp?v=1"); }
 
@@ -196,8 +196,8 @@ html.t-daisy .step-link.go, html.t-daisy .nav a.on { background: linear-gradient
 html.t-daisy .sec::before { background: linear-gradient(135deg, #ffe27a, #c88a00); border-radius: 50%; transform: none; width: 12px; height: 12px; }
 html.t-daisy .brand b { background: linear-gradient(120deg, #7a4b00, #d89a00 60%, #7a4b00); -webkit-background-clip: text; background-clip: text; color: transparent; }
 html.season-xmas.t-daisy .page-head::before { background: url("img/theme/daisy-gold-garland.svg") 0 0 / 160px 44px repeat-x; }
-html.season-xmas.t-daisy body { background: url("img/theme/daisy-gold-pattern.svg?v=1") 0 0 / 200px 200px, var(--page-bg); background-attachment: fixed; }
-html.t-daisy body { background-size: 200px 200px, cover; }
+html.season-xmas.t-daisy body { background: url("img/theme/daisy-gold-pattern.svg?v=3") 0 0 / 220px 220px, var(--page-bg); background-attachment: fixed; }
+html.t-daisy body { background-size: 220px 220px, cover; }
 html.t-daisy .nav-group::after { content: " \1F431"; }
 /* little gold cat peeking at the bottom of every card list */
 html.t-daisy .side::after { content: ""; display: block; height: 84px; margin: 14px 10px 0; background: var(--hero) center / contain no-repeat; opacity: .95; }
