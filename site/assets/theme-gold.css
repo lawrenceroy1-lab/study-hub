@@ -128,3 +128,22 @@ html.t-daisy.gold {
   --hero: url("img/theme/daisy-gold-hero.webp?v=2");
   --mark: url("img/theme/daisy-gold-mark.svg?v=1");
 }
+
+/* ---- 16 Dec (Lawrence's Gemini gold cats) ---- */
+html.t-daisy.gold {
+  --hero: url("img/theme/gold/cat-01.webp?v=1");
+  --gcat-2: url("img/theme/gold/cat-02.webp?v=1");
+  --mark: url("img/theme/gold/cat-03.webp?v=1");
+  --gcat-4: none;
+  --gcat-5: url("img/theme/gold/cat-05.webp?v=1");
+  --gcat-6: url("img/theme/gold/cat-06.webp?v=1");
+  --gcat-7: url("img/theme/gold/cat-07.webp?v=1");
+}
+html.t-daisy.gold .brand-dot { background-color: #fff6d6; }
+html.t-daisy.gold .side::after { display: none; }
+html.t-daisy.gold .bigscore::before { height: 120px; }
+html.t-daisy.gold .page-head::after { background-position: right bottom; }
+html.t-daisy.gold body, html.season-xmas.t-daisy.gold body {
+  background: url("img/theme/gold/cat-09.webp?v=1") 0 0 / 190px 190px, url("img/theme/daisy-gold-pattern.svg?v=3") 0 0 / 220px 220px, var(--page-bg);
+  background-attachment: fixed;
+}
