@@ -612,7 +612,8 @@
       if (x.status === 'hidden') return;
       if (x.status === 'done' || sheetDone(x.id)) return g.done.push(x);
       if (x.status === 'ask') return g.teacher.push(x);
-      if (x.status === 'overdue' && !teacherOk(x.id)) return g.ask.push(x);
+      /* 16 Dec 2026: anything past its due date (not only status "overdue") waits for the teacher's YES */
+      if ((x.status === 'overdue' || (x.dueISO && x.dueISO < todayISO())) && !teacherOk(x.id)) return g.ask.push(x);
       if (x.due) return g.can.push(x);
       g.older.push(x);
     });
@@ -658,14 +659,20 @@
     (b.sections || []).forEach(function (sc) { (sc.items || []).forEach(function (x) { if (!lsGet(askKey(x), null)) n++; }); });
     return n;
   }
+  /* 16 Dec 2026: school sheets past their due date (not yet okayed by the teacher) also belong in Ask your teacher */
+  function lateSchool(b) {
+    if (!b || !b.sheets) return [];
+    var g = schoolGroups(b), today = todayISO();
+    return g.ask.concat(g.can.filter(function (x) { return x.dueISO && x.dueISO < today && !teacherOk(x.id); }));
+  }
   function caughtUpBox() {
     return h('div', { class: 'card ask-caught' }, h('h2', null, '🎉 ' + L('All caught up!', '全部完成！')),
       h('p', { class: 'small muted' }, L('Nothing to ask your teacher right now. Roy will add the next one here.', '现在没有要问老师的事。Roy 老师会把下一个放在这里。')));
   }
   function askToday() {
     var box = h('div');
-    loadAsk().then(function (b) {
-      var n = askPending(b);
+    Promise.all([loadAsk(), S.student.schoolHomework ? loadSchool().catch(function () { return {}; }) : Promise.resolve({})]).then(function (r) {
+      var b = r[0], late = lateSchool(r[1]), n = askPending(b) + late.length;
       add(box, h('a', { class: 'card ask-today' + (n ? ' ask-todo' : ''), href: '#/ask' }, h('span', { class: 'ask-ico' }, '🙋'),
         h('span', { class: 'ask-txt' }, h('b', null, L('Ask your teacher', '问老师')),
           h('span', { class: 'small muted' }, n ? L(n + ' thing' + (n > 1 ? 's' : '') + ' to ask', '有 ' + n + ' 件事要问') : L('All caught up ✅', '全部完成 ✅'))),
@@ -676,8 +683,8 @@
   function renderAsk() {
     S.nav = 'ask'; setNav('ask');
     show(backLink(), h('p', { class: 'muted' }, '…'));
-    loadAsk().then(function (b) {
-      var n = askPending(b), secs = (b.sections || []).filter(function (sc) { return (sc.items || []).length; });
+    Promise.all([loadAsk(), S.student.schoolHomework ? loadSchool().catch(function () { return {}; }) : Promise.resolve({})]).then(function (r) {
+      var b = r[0], late = lateSchool(r[1]), n = askPending(b) + late.length, secs = (b.sections || []).filter(function (sc) { return (sc.items || []).length; });
       function paint() { renderAsk(); }
       var out = [backLink(), h('h1', null, '🙋 ' + L('Ask your teacher', '问老师')),
         h('div', { class: 'box teach' }, bi({ en: 'Some homework is done on paper and handed in at school. Your teacher can tell you what is finished and what comes next. Read what to say, ask your teacher, then press "I asked". Tell Roy what your teacher said.',
@@ -694,6 +701,12 @@
                 : h('button', { class: 'btn small green', onclick: function () { lsSet(askKey(x), { when: localTime() }); paint(); } }, '🙋 ' + L('I asked', '我问了')));
           })));
       });
+      /* 16 Dec 2026: school sheets past their due date: ask first, then tap YES and they move back to School homework */
+      if (late.length) out.push(h('div', { class: 'card sch-sec ask ask-sec' }, h('h2', null, '⏰ ' + L('Late homework: may I still hand it in?', '迟交的作业：还可以交吗？')),
+        h('div', { class: 'box q' }, h('small', { class: 'muted' }, L('Say to your teacher:', '对老师说：')), h('div', null, h('b', null, '"Excuse me, teacher. I missed this homework. May I still hand it in?"'), h('div', { class: 'zh-sub', lang: 'zh' }, '"老师，不好意思，这份作业我没交。我现在还可以交吗？"'))),
+        late.map(function (x) {
+          return sheetRow(x, h('button', { class: 'btn small green', onclick: function () { lsSet(key('sch_ok_' + x.id), { when: localTime() }); record('Teacher said yes to late work: ' + enText(x.title), 'school', 1, 1, 0, []); paint(); } }, '👍 ' + L('My teacher said YES', '老师同意了')));
+        })));
       show.apply(null, out);
     }).catch(renderError);
   }
@@ -704,26 +717,18 @@
     var box = h('div');
     /* 6 Dec 2026: Finder-style folders (› opens, ⌄ closes): before the due date / due date passed (both open), done (closed). */
     loadSchool().then(function (b) {
+      /* 16 Dec 2026 (Lawrence): Today stays clean. Only work she can still hand in shows here. Everything past its
+         due date, and everything Roy will ask about, lives behind the ONE "Ask your teacher" button (askToday). */
       var g = schoolGroups(b), today = todayISO();
       var before = g.can.filter(function (x) { return !x.dueISO || x.dueISO >= today || teacherOk(x.id); });
-      var passed = g.ask.concat(g.can.filter(function (x) { return before.indexOf(x) < 0; }));
-      if (!before.length && !passed.length && !g.done.length && !g.teacher.length) return;
-      function row(x, showDate) {
-        var sd = showDate && x.dueISO ? shortDay(x.dueISO) : null;
+      if (!before.length) return;
+      function row(x) {
+        var sd = x.dueISO ? shortDay(x.dueISO) : null;
         return h('a', { class: 'fold-row', href: '#/school/' + x.id }, h('span', null, (x.icon || '📄') + ' ' + tx(x.title)),
           h('span', { class: 'fr-meta' }, sd ? L(sd.en.replace(/^(\w{3})\w*/, '$1').replace(/(\w{3})\w*$/, '$1'), sd.zh) : '', h('span', { class: 'fr-go' }, '›')));
       }
-      function folder(title, list, open, dates) {
-        var f = h('details', { class: 'fold' }, h('summary', null, h('span', null, title), h('span', { class: 'fold-n' }, String(list.length))), h('div', { class: 'fold-body' }, list.map(function (x) { return row(x, dates); })));
-        f.open = !!open; return f;
-      }
-      var todo = before.length + passed.length;
-      var top = h('details', { class: 'card fold-card' + (todo ? ' sch-todo' : '') }, h('summary', null, h('span', null, '🏫 ' + L('School homework', '学校作业') + (todo ? ': ' + L(todo + ' to finish', '还有 ' + todo + ' 份要完成') : ''))),
-        todo ? h('p', { class: 'small muted', style: 'margin:6px 0 0' }, L('These stay here every day until you finish them and press Done.', '这些作业每天都会在这里，直到你完成并按“完成”。')) : null,
-        before.length ? folder(L('Before the due date', '还没到截止日期'), before, true, true) : null,
-        passed.length ? folder(L('Due date passed', '已过截止日期'), passed, true) : null,
-        g.teacher.length ? folder('🙋 ' + L('Ask teacher (Roy will ask)', '问老师（Roy 老师会去问）'), g.teacher, false) : null,
-        g.done.length ? folder(L('Done', '已完成'), g.done, false) : null);
+      var top = h('details', { class: 'card fold-card sch-todo' }, h('summary', null, h('span', null, '🏫 ' + L('School homework', '学校作业') + ': ' + L(before.length + ' to hand in', '还有 ' + before.length + ' 份可以交'))),
+        h('div', { class: 'fold-body' }, before.map(row)));
       top.open = true;
       add(box, top);
     }).catch(function () {});
