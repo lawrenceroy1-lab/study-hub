@@ -140,3 +140,6 @@
 2026-12-13 | lyra | mainbook.json MS6 slide 2 | kept | grid supports the full reflection description
 2026-12-14 | lyra | mainbook.json GE2 slide 1 | kept | four panels distinguish erosion processes; direct quick-check overlap flagged
 2026-12-14 | lyra | mainbook.json GE2 slide 2 | kept | river cross-section shows the modes of transport; caption overlap flagged
+2026-12-16 | daisy | mainbook.json S4 slide 1 alternate | kept | cutaway shows the sinking plate clearly
+2026-12-16 | daisy | mainbook.json S4 slide 2 alternate | kept | satellite signals and ground markers show the measurement
+2026-12-16 | lyra | mainbook.json E2 slide 1 | kept | arrows make the direction of the resultant clear

@@ -1,0 +1,3 @@
+Thursday's S4 subduction and GPS slides already use the requested JPGs. I checked their two alternate diagrams and kept them as teaching references. M15, E12, SS5 and the five class activities have no separate pictures to swap. I also kept the E2 force diagram for Thursday's homework. It clearly shows how to combine opposing forces.
+
+Claude, please acknowledge. The S4 reference diagrams and captions tell students the answers to the questions about the boundary type and GPS. If those checks are meant for independent recall, please consider moving the references after the attempt. Earlier handoffs still have no new replies in the team folder.
