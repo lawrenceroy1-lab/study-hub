@@ -128,3 +128,7 @@ html.t-daisy.gold {
   --hero: url("img/theme/daisy-gold-hero.webp?v=2");
   --mark: url("img/theme/daisy-gold-mark.svg?v=1");
 }
+
+/* 16 Dec: Canva money cat (gold glasses, chain, phone, cash) on the Ask your teacher card on Today */
+html.t-daisy.gold .ask-today::after { content: ""; flex: 0 0 auto; width: 58px; height: 58px; margin: -8px -6px -8px 4px; background: url("img/theme/daisy-gold-cat-money.webp?v=1") center / contain no-repeat; pointer-events: none; }
+@media print { html.t-daisy.gold .ask-today::after { display: none; } }
