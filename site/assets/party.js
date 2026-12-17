@@ -387,7 +387,7 @@
         h('button', { class: 'pt-tool', onclick: function () { if (st.locked || !st.ops.length) return; if (confirm(L('Clear your whole picture?', '清除整张画？'))) { st.ops = []; redraw(); downloadState(); } } }, '🗑️ ' + L('Clear', '清除'))), download);
     return { el: box, cv: cv, lock: function () { st.locked = true; box.classList.add('locked'); }, empty: function () { return !st.ops.length; } };
   }
-  function renderDraw() {
+  function renderDraw(readyPics, readyPrompt, beforeScore) {
     var n = names(), d = DATA, st = { prompt: null, twist: d.twists[0], mins: 3, paper: false };
     var key = T().key('party_draw'), saved = (function () { try { return JSON.parse(localStorage.getItem(key)) || { sc: [0, 0], round: 0 }; } catch (e) { return { sc: [0, 0], round: 0 }; } })();
     function save() { try { localStorage.setItem(key, JSON.stringify(saved)); } catch (e) {} }
@@ -423,6 +423,11 @@
               h('button', { class: 'pt-chipb' + (!st.paper ? ' on' : ''), onclick: function () { st.paper = false; paint(); } }, '📱 ' + L('Here: two drawing pads', '这里：两个画板')),
               h('button', { class: 'pt-chipb' + (st.paper ? ' on' : ''), onclick: function () { st.paper = true; paint(); } }, '📝 ' + L('On paper (just the timer)', '在纸上（只用计时器）')))),
           h('p', { class: 'center' }, h('button', { class: 'btn big', disabled: st.prompt ? null : true, onclick: function () { drawRound(); } }, st.prompt ? '🎨 ' + L('Ready, set, draw!', '预备，开始画！') : L('Pick what to draw first', '先选画什么'))),
+          T().S.who === 'roy' ? h('p', { class: 'center pt-chips' },
+            h('button', { class: 'btn big', disabled: st.prompt ? null : true, onclick: function () {
+              window.PartyPair.start(d.prompts.indexOf(st.prompt), d.twists.indexOf(st.twist), st.mins, DATA);
+            } }, E('Start iPad + Mac round', '开始 iPad + Mac 比赛')),
+            window.PartyPair.active() ? h('a', { class: 'step-link', href: '#/party/judge' }, E('Open judging on this Mac', '在此电脑上打开评审')) : null) : null,
           saved.round ? h('p', { class: 'center' }, h('button', { class: 'btn ghost', onclick: function () { if (confirm(L('Start the contest score again from 0 : 0?', '画画比赛从 0 : 0 重新开始？'))) { saved = { sc: [0, 0], round: 0 }; save(); paint(); } } }, '🔄 ' + L('New contest', '新比赛'))) : null);
       }
       T().show(backBtn(), head('🎨', 'Drawing Contest', '画画比赛', n[0] + ' vs ' + n[1] + '. Same idea, same time. Then we vote!', n[0] + ' 对 ' + n[1] + '。同一个题目，同样的时间。然后投票！'), area);
@@ -458,9 +463,9 @@
       T().S.cleanup = function () { clearInterval(iv); };
       tick(); iv = setInterval(tick, 1000);
     }
-    function vote(pads, imports) {
+    function vote(pads, imports, paired, beforeScore) {
       var cats = d.categories, pick = cats.map(function () { return null; }), area = h('div');
-      var pics = pads ? pads.map(function (x) { return x.empty() ? null : x.cv.toDataURL('image/png'); }) : imports ? [null, null] : null;
+      var pics = paired || (pads ? pads.map(function (x) { return x.empty() ? null : x.cv.toDataURL('image/png'); }) : imports ? [null, null] : null);
       var busy = [false, false], errors = ['', ''];
       function canVote() { return (!imports || (pics.every(Boolean) && !busy.some(Boolean))) && pick.indexOf(null) === -1; }
       function loadPicture(p, file) {
@@ -518,7 +523,7 @@
           h('p', { class: 'center' }, h('button', { class: 'btn big', disabled: canVote() ? null : true, onclick: result }, pick.indexOf(null) >= 0 ? L('Vote on all ' + cats.length + ' first', '先投完 ' + cats.length + ' 项') : '🏆 ' + L('Who won this round?', '这一轮谁赢了？'))));
       }
       function result() {
-        if (!canVote()) return;
+        if (!canVote() || (beforeScore && !beforeScore())) return;
         var sc = [0, 0];
         pick.forEach(function (v) { if (v === 2) { sc[0]++; sc[1]++; } else sc[v]++; });
         saved.sc[0] += sc[0]; saved.sc[1] += sc[1]; saved.round++; save();
@@ -553,7 +558,7 @@
         }; im.src = src;
       });
     }
-    setup();
+    if (readyPics) { st.prompt = readyPrompt; vote(null, false, readyPics, beforeScore); } else setup();
   }
 
   /* ================= Holiday fun ================= */
@@ -628,6 +633,7 @@
     ready(function () {
       if (!DATA) return T().show(T().backLink(), h('div', { class: 'card empty' }, E('The party could not load. Check the internet and try again.', '派对页面没有加载。请检查网络再试。')));
       var p = parts[1];
+      if (p === 'pair' || p === 'judge') return window.PartyPair.open(parts, DATA, pad, renderDraw);
       if (p === 'buzz') renderBuzz(); else if (p === 'memory') renderMemory(); else if (p === 'wheel') renderWheel();
       else if (p === 'draw') renderDraw(); else if (p === 'holiday') renderHoliday(); else renderHub();
     });
