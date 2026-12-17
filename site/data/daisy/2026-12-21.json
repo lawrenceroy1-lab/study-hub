@@ -24,8 +24,8 @@
     "d-20261221-day"
    ],
    "message": {
-    "en": "⏱ About 10 minutes. 1) Science: Earthquakes: read the pages (about 4 min), then the 5-question quiz. 2) Day quiz: 6 questions, all of today's modules plus 1 new ones. Tap 🔤 Words and games for more practice.",
-    "zh": "⏱ 大约 10 分钟。1）科学：地震：读页面（大约 4 分钟），然后做 5 道题的小测。2）今日小测：6 道题，今天所有单元再加 1 道新题。想多练就点 🔤 单词和游戏。"
+    "en": "⏱ About 24 minutes. 1) Science: Earthquakes: read the pages (about 10 min), then the 10-question quiz. 2) Day quiz: 15 questions, all of today's modules plus 5 new ones. Tap 🔤 Words and games for more practice.",
+    "zh": "⏱ 大约 24 分钟。1）科学：地震：读页面（大约 10 分钟），然后做 10 道题的小测。2）今日小测：15 道题，今天所有单元再加 5 道新题。想多练就点 🔤 单词和游戏。"
    },
    "modules": [
     {
@@ -38,9 +38,9 @@
       "S6"
      ],
      "quiz": "d11-20261221-1",
-     "min": 7,
+     "min": 16,
      "words": true,
-     "read": 4
+     "read": 10
     }
    ]
   },
@@ -4825,8 +4825,8 @@
     "zh": "小测：地震"
    },
    "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
@@ -4907,50 +4907,212 @@
      }
     },
     {
-     "q": "What causes an earthquake?",
+     "q": "What does a seismometer do?",
      "options": [
-      "Plates slip suddenly.",
-      "Too much rain."
+      "measures rain",
+      "measures the ground shaking",
+      "stops earthquakes"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A seismometer feels the shaking and draws a seismogram.",
+      "zh": "地震仪感受震动并画出地震图。"
+     },
+     "wrong": {
+      "measures rain": {
+       "en": "Rain is measured with a rain gauge.",
+       "zh": "雨量用雨量计测量。"
+      },
+      "stops earthquakes": {
+       "en": "Nothing can stop an earthquake.",
+       "zh": "没有东西能阻止地震。"
+      }
+     },
+     "qzh": "地震仪是做什么的？",
+     "ozh": {
+      "measures rain": "测量雨量",
+      "measures the ground shaking": "测量地面震动",
+      "stops earthquakes": "阻止地震"
+     },
+     "auto": true
+    },
+    {
+     "q": "A magnitude 6 earthquake is how much stronger than a 5?",
+     "options": [
+      "about 10 times",
+      "about 1 more",
+      "about 2 times"
      ],
      "answer": 0,
      "why": {
-      "en": "Stuck plates build up pressure, then slip suddenly. That shakes the ground.",
-      "zh": "卡住的板块积累压力，然后突然滑动，地面就摇晃。"
+      "en": "Each magnitude step is about 10 times more shaking.",
+      "zh": "每高一级，震动约强 10 倍。"
      },
      "wrong": {
-      "Too much rain.": {
-       "en": "Rain can cause floods, but earthquakes come from plates slipping.",
-       "zh": "雨会造成洪水，但地震是板块滑动造成的。"
+      "about 1 more": {
+       "en": "Each step is about ten times more shaking.",
+       "zh": "每高一级，震动大约强十倍。"
+      },
+      "about 2 times": {
+       "en": "It is much more than double: about 10 times.",
+       "zh": "远不止两倍，是约 10 倍。"
       }
      },
-     "qzh": "地震是什么引起的？",
+     "qzh": "6 级地震比 5 级强多少？",
      "ozh": {
-      "Plates slip suddenly.": "板块突然滑动。",
-      "Too much rain.": "雨下得太多。"
+      "about 10 times": "约 10 倍",
+      "about 1 more": "多一点点",
+      "about 2 times": "约 2 倍"
+     },
+     "auto": true
+    },
+    {
+     "q": "What is a tsunami?",
+     "options": [
+      "a huge wave caused by an earthquake under the sea",
+      "a big storm with rain",
+      "a volcano on land"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "An earthquake under the sea pushes up water into a huge wave.",
+      "zh": "海底地震把海水推起，形成巨浪。"
+     },
+     "wrong": {
+      "a big storm with rain": {
+       "en": "Storms come from weather, not earthquakes.",
+       "zh": "暴风来自天气，不是地震。"
+      },
+      "a volcano on land": {
+       "en": "A tsunami is a wave in the sea.",
+       "zh": "海啸是海里的浪。"
+      }
+     },
+     "qzh": "什么是海啸？",
+     "ozh": {
+      "a huge wave caused by an earthquake under the sea": "海底地震引起的巨浪",
+      "a big storm with rain": "大雨暴风",
+      "a volcano on land": "陆地上的火山"
+     },
+     "auto": true
+    },
+    {
+     "q": "If the sea suddenly goes far out at the beach, you should...",
+     "options": [
+      "walk out to look at the fish",
+      "stay on the sand",
+      "go to high ground"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A sea that pulls back fast can be a tsunami warning. Go to high ground.",
+      "zh": "海水快速后退可能是海啸预警，要往高处跑。"
+     },
+     "wrong": {
+      "walk out to look at the fish": {
+       "en": "That is dangerous. A tsunami wave may be coming.",
+       "zh": "那很危险，海啸可能要来了。"
+      },
+      "stay on the sand": {
+       "en": "The sand is low and can be flooded.",
+       "zh": "沙滩很低，会被淹没。"
+      }
+     },
+     "qzh": "如果海滩上海水突然退得很远，你应该……",
+     "ozh": {
+      "walk out to look at the fish": "走过去看鱼",
+      "stay on the sand": "待在沙滩上",
+      "go to high ground": "往高处跑"
+     },
+     "auto": true
+    },
+    {
+     "q": "Why do some buildings sit on rubber pads?",
+     "options": [
+      "to soak up the shaking",
+      "to make them taller",
+      "to keep them dry"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Rubber pads soak up the shaking, like trainer soles.",
+      "zh": "橡胶垫吸收震动，像运动鞋鞋底一样。"
+     },
+     "wrong": {
+      "to make them taller": {
+       "en": "The pads are for safety, not height.",
+       "zh": "橡胶垫是为了安全，不是为了高度。"
+      },
+      "to keep them dry": {
+       "en": "Rubber pads in buildings are for shaking, not water.",
+       "zh": "房子下的橡胶垫是防震的，不是防水的。"
+      }
+     },
+     "qzh": "为什么有些房子建在橡胶垫上？",
+     "ozh": {
+      "to soak up the shaking": "吸收震动",
+      "to make them taller": "让房子更高",
+      "to keep them dry": "保持干燥"
+     },
+     "auto": true
+    },
+    {
+     "q": "Where do most earthquakes happen?",
+     "options": [
+      "in the middle of plates",
+      "only in deserts",
+      "along plate boundaries"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Plates push, pull and slide at boundaries, so most earthquakes happen there.",
+      "zh": "板块在边界挤压、拉开和滑动，所以地震大多发生在那里。"
+     },
+     "wrong": {
+      "in the middle of plates": {
+       "en": "Most happen at the edges, where plates meet.",
+       "zh": "大多数发生在板块相接的边缘。"
+      },
+      "only in deserts": {
+       "en": "Deserts are not the reason. Boundaries are.",
+       "zh": "沙漠不是原因，边界才是。"
+      }
+     },
+     "qzh": "大多数地震发生在哪里？",
+     "ozh": {
+      "in the middle of plates": "板块中间",
+      "only in deserts": "只在沙漠",
+      "along plate boundaries": "沿着板块边界"
      },
      "auto": true
     },
     {
      "q": "Where is the epicentre?",
      "options": [
-      "on the surface, right above the focus",
-      "deep in the core"
+      "on the surface above the focus",
+      "deep underground",
+      "in the sea only"
      ],
      "answer": 0,
      "why": {
-      "en": "The epicentre is on the surface, straight above the focus.",
-      "zh": "震中在地面上，在震源正上方。"
+      "en": "The epicentre is on the surface, right above the focus.",
+      "zh": "震中在地面，就在震源正上方。"
      },
      "wrong": {
-      "deep in the core": {
-       "en": "Earthquakes start in the crust, not the core. The epicentre is on the surface.",
-       "zh": "地震在地壳里开始，不是地核。震中在地面上。"
+      "deep underground": {
+       "en": "Deep underground is the focus.",
+       "zh": "地下深处是震源。"
+      },
+      "in the sea only": {
+       "en": "The epicentre can be on land or sea.",
+       "zh": "震中可以在陆地或海上。"
       }
      },
      "qzh": "震中在哪里？",
      "ozh": {
-      "on the surface, right above the focus": "在地面上，震源正上方",
-      "deep in the core": "在很深的地核里"
+      "on the surface above the focus": "震源正上方的地面",
+      "deep underground": "地下深处",
+      "in the sea only": "只在海里"
      },
      "auto": true
     }
@@ -5984,18 +6146,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 1,
+   "newQs": 5,
    "title": {
-    "en": "Day quiz: all of today's modules + 1 new question",
-    "zh": "今日小测：今天所有单元 + 1 道新题"
+    "en": "Day quiz: all of today's modules + 5 new questions",
+    "zh": "今日小测：今天所有单元 + 5 道新题"
    },
    "subtitle": {
-    "en": "6 questions. The ones you get wrong come back at the end.",
-    "zh": "6 道题。做错的题最后会再出现。"
+    "en": "15 questions. The ones you get wrong come back at the end.",
+    "zh": "15 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "Every module you studied today, plus 1 new question you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元，再加 1 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "Every module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元，再加 5 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -6072,6 +6234,296 @@
      }
     },
     {
+     "q": "What does a seismometer do?",
+     "options": [
+      "measures rain",
+      "measures the ground shaking",
+      "stops earthquakes"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A seismometer feels the shaking and draws a seismogram.",
+      "zh": "地震仪感受震动并画出地震图。"
+     },
+     "wrong": {
+      "measures rain": {
+       "en": "Rain is measured with a rain gauge.",
+       "zh": "雨量用雨量计测量。"
+      },
+      "stops earthquakes": {
+       "en": "Nothing can stop an earthquake.",
+       "zh": "没有东西能阻止地震。"
+      }
+     },
+     "qzh": "地震仪是做什么的？",
+     "ozh": {
+      "measures rain": "测量雨量",
+      "measures the ground shaking": "测量地面震动",
+      "stops earthquakes": "阻止地震"
+     }
+    },
+    {
+     "q": "A magnitude 6 earthquake is how much stronger than a 5?",
+     "options": [
+      "about 10 times",
+      "about 1 more",
+      "about 2 times"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Each magnitude step is about 10 times more shaking.",
+      "zh": "每高一级，震动约强 10 倍。"
+     },
+     "wrong": {
+      "about 1 more": {
+       "en": "Each step is about ten times more shaking.",
+       "zh": "每高一级，震动大约强十倍。"
+      },
+      "about 2 times": {
+       "en": "It is much more than double: about 10 times.",
+       "zh": "远不止两倍，是约 10 倍。"
+      }
+     },
+     "qzh": "6 级地震比 5 级强多少？",
+     "ozh": {
+      "about 10 times": "约 10 倍",
+      "about 1 more": "多一点点",
+      "about 2 times": "约 2 倍"
+     }
+    },
+    {
+     "q": "What is a tsunami?",
+     "options": [
+      "a huge wave caused by an earthquake under the sea",
+      "a big storm with rain",
+      "a volcano on land"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "An earthquake under the sea pushes up water into a huge wave.",
+      "zh": "海底地震把海水推起，形成巨浪。"
+     },
+     "wrong": {
+      "a big storm with rain": {
+       "en": "Storms come from weather, not earthquakes.",
+       "zh": "暴风来自天气，不是地震。"
+      },
+      "a volcano on land": {
+       "en": "A tsunami is a wave in the sea.",
+       "zh": "海啸是海里的浪。"
+      }
+     },
+     "qzh": "什么是海啸？",
+     "ozh": {
+      "a huge wave caused by an earthquake under the sea": "海底地震引起的巨浪",
+      "a big storm with rain": "大雨暴风",
+      "a volcano on land": "陆地上的火山"
+     }
+    },
+    {
+     "q": "If the sea suddenly goes far out at the beach, you should...",
+     "options": [
+      "walk out to look at the fish",
+      "stay on the sand",
+      "go to high ground"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A sea that pulls back fast can be a tsunami warning. Go to high ground.",
+      "zh": "海水快速后退可能是海啸预警，要往高处跑。"
+     },
+     "wrong": {
+      "walk out to look at the fish": {
+       "en": "That is dangerous. A tsunami wave may be coming.",
+       "zh": "那很危险，海啸可能要来了。"
+      },
+      "stay on the sand": {
+       "en": "The sand is low and can be flooded.",
+       "zh": "沙滩很低，会被淹没。"
+      }
+     },
+     "qzh": "如果海滩上海水突然退得很远，你应该……",
+     "ozh": {
+      "walk out to look at the fish": "走过去看鱼",
+      "stay on the sand": "待在沙滩上",
+      "go to high ground": "往高处跑"
+     }
+    },
+    {
+     "q": "Why do some buildings sit on rubber pads?",
+     "options": [
+      "to soak up the shaking",
+      "to make them taller",
+      "to keep them dry"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Rubber pads soak up the shaking, like trainer soles.",
+      "zh": "橡胶垫吸收震动，像运动鞋鞋底一样。"
+     },
+     "wrong": {
+      "to make them taller": {
+       "en": "The pads are for safety, not height.",
+       "zh": "橡胶垫是为了安全，不是为了高度。"
+      },
+      "to keep them dry": {
+       "en": "Rubber pads in buildings are for shaking, not water.",
+       "zh": "房子下的橡胶垫是防震的，不是防水的。"
+      }
+     },
+     "qzh": "为什么有些房子建在橡胶垫上？",
+     "ozh": {
+      "to soak up the shaking": "吸收震动",
+      "to make them taller": "让房子更高",
+      "to keep them dry": "保持干燥"
+     }
+    },
+    {
+     "q": "Where do most earthquakes happen?",
+     "options": [
+      "in the middle of plates",
+      "only in deserts",
+      "along plate boundaries"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Plates push, pull and slide at boundaries, so most earthquakes happen there.",
+      "zh": "板块在边界挤压、拉开和滑动，所以地震大多发生在那里。"
+     },
+     "wrong": {
+      "in the middle of plates": {
+       "en": "Most happen at the edges, where plates meet.",
+       "zh": "大多数发生在板块相接的边缘。"
+      },
+      "only in deserts": {
+       "en": "Deserts are not the reason. Boundaries are.",
+       "zh": "沙漠不是原因，边界才是。"
+      }
+     },
+     "qzh": "大多数地震发生在哪里？",
+     "ozh": {
+      "in the middle of plates": "板块中间",
+      "only in deserts": "只在沙漠",
+      "along plate boundaries": "沿着板块边界"
+     }
+    },
+    {
+     "q": "Where is the epicentre?",
+     "options": [
+      "on the surface above the focus",
+      "deep underground",
+      "in the sea only"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The epicentre is on the surface, right above the focus.",
+      "zh": "震中在地面，就在震源正上方。"
+     },
+     "wrong": {
+      "deep underground": {
+       "en": "Deep underground is the focus.",
+       "zh": "地下深处是震源。"
+      },
+      "in the sea only": {
+       "en": "The epicentre can be on land or sea.",
+       "zh": "震中可以在陆地或海上。"
+      }
+     },
+     "qzh": "震中在哪里？",
+     "ozh": {
+      "on the surface above the focus": "震源正上方的地面",
+      "deep underground": "地下深处",
+      "in the sea only": "只在海里"
+     }
+    },
+    {
+     "q": "Which can an earthquake cause?",
+     "options": [
+      "snow",
+      "rainbows",
+      "landslides"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Shaking can make soil and rocks slide down hills.",
+      "zh": "震动会让泥土和石头从山上滑下来。"
+     },
+     "wrong": {
+      "snow": {
+       "en": "Snow comes from cold weather.",
+       "zh": "雪来自寒冷的天气。"
+      },
+      "rainbows": {
+       "en": "Rainbows come from sunlight and rain.",
+       "zh": "彩虹来自阳光和雨。"
+      }
+     },
+     "qzh": "地震会引起哪种情况？",
+     "ozh": {
+      "snow": "下雪",
+      "rainbows": "彩虹",
+      "landslides": "山体滑坡"
+     }
+    },
+    {
+     "q": "Why do tall buildings in Tokyo bend a little?",
+     "options": [
+      "because they are badly built",
+      "so they sway instead of snapping",
+      "because of the wind only"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Bending a little stops them from breaking.",
+      "zh": "微微弯曲能防止断裂。"
+     },
+     "wrong": {
+      "because they are badly built": {
+       "en": "They are built to bend on purpose.",
+       "zh": "它们是故意设计成能弯曲的。"
+      },
+      "because of the wind only": {
+       "en": "They are designed for earthquakes too.",
+       "zh": "它们也是为地震设计的。"
+      }
+     },
+     "qzh": "为什么东京的高楼会微微弯曲？",
+     "ozh": {
+      "because they are badly built": "因为建得不好",
+      "so they sway instead of snapping": "为了摇晃而不折断",
+      "because of the wind only": "只是因为风"
+     }
+    },
+    {
+     "q": "What should you do first when the ground shakes at school?",
+     "options": [
+      "drop to the floor",
+      "run outside at once",
+      "stand by the window"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Drop, cover under a desk, and hold on.",
+      "zh": "趴下，躲在桌子下，抓牢。"
+     },
+     "wrong": {
+      "run outside at once": {
+       "en": "Running while it shakes can make you fall or get hit. Drop first.",
+       "zh": "震动时跑容易摔倒或被砸，要先趴下。"
+      },
+      "stand by the window": {
+       "en": "Windows can break. Stay away from them.",
+       "zh": "窗户会破，要远离。"
+      }
+     },
+     "qzh": "在学校地面震动时，你首先应该做什么？",
+     "ozh": {
+      "drop to the floor": "趴到地上",
+      "run outside at once": "马上跑出去",
+      "stand by the window": "站在窗边"
+     }
+    },
+    {
      "q": "What causes an earthquake?",
      "options": [
       "Plates slip suddenly.",
@@ -6092,29 +6544,6 @@
      "ozh": {
       "Plates slip suddenly.": "板块突然滑动。",
       "Too much rain.": "雨下得太多。"
-     }
-    },
-    {
-     "q": "Where is the epicentre?",
-     "options": [
-      "on the surface, right above the focus",
-      "deep in the core"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The epicentre is on the surface, straight above the focus.",
-      "zh": "震中在地面上，在震源正上方。"
-     },
-     "wrong": {
-      "deep in the core": {
-       "en": "Earthquakes start in the crust, not the core. The epicentre is on the surface.",
-       "zh": "地震在地壳里开始，不是地核。震中在地面上。"
-      }
-     },
-     "qzh": "震中在哪里？",
-     "ozh": {
-      "on the surface, right above the focus": "在地面上，震源正上方",
-      "deep in the core": "在很深的地核里"
      }
     },
     {

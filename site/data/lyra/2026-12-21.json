@@ -25,8 +25,8 @@
     "l-20261221-day"
    ],
    "message": {
-    "en": "⏱ About 17 minutes. 1) Maths: Compare Ratios and Fractions; Solve Problems + Direct Proportion: read the pages (about 9 min), then the 5-question quiz. 2) Day quiz: 10 questions, all of today's modules plus 5 new ones. Then have fun with your drawing.",
-    "zh": "⏱ 大约 17 分钟。1）数学：比较比和分数；解决问题、正比例：读页面（大约 9 分钟），然后做 5 道题的小测。2）今日小测：10 道题，今天所有单元再加 5 道新题。然后开心地画画吧。"
+    "en": "⏱ About 28 minutes. 1) Maths: Compare Ratios and Fractions; Solve Problems + Direct Proportion: read the pages (about 14 min), then the 10-question quiz. 2) Day quiz: 15 questions, all of today's modules plus 5 new ones. Then have fun with your drawing.",
+    "zh": "⏱ 大约 28 分钟。1）数学：比较比和分数；解决问题、正比例：读页面（大约 14 分钟），然后做 10 道题的小测。2）今日小测：15 道题，今天所有单元再加 5 道新题。然后开心地画画吧。"
    },
    "modules": [
     {
@@ -40,8 +40,8 @@
       "MP1"
      ],
      "quiz": "mod-20261221-1",
-     "min": 12,
-     "read": 9
+     "min": 20,
+     "read": 14
     }
    ]
   },
@@ -1878,8 +1878,8 @@
     "zh": "小测：数学：比较比和分数；解决问题、正比例"
    },
    "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
@@ -1978,6 +1978,186 @@
      }
     },
     {
+     "q": "A recipe for 4 uses 6 eggs. How many eggs for 10 people?",
+     "options": [
+      "12",
+      "24",
+      "15"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "10 ÷ 4 = 2.5, and 6 × 2.5 = 15 eggs.",
+      "zh": "10 ÷ 4 = 2.5，6 × 2.5 = 15 个鸡蛋。"
+     },
+     "wrong": {
+      "12": {
+       "en": "Adding 6 more people does not mean adding 6 eggs. Multiply by 10 ÷ 4 = 2.5.",
+       "zh": "多 6 个人不等于多 6 个鸡蛋。要乘 10 ÷ 4 = 2.5。"
+      },
+      "24": {
+       "en": "That multiplies by 4, but you need 2.5 times as much.",
+       "zh": "那是乘了 4，但只需要 2.5 倍。"
+      }
+     },
+     "qzh": "4 人份的食谱用 6 个鸡蛋。10 人需要多少个？",
+     "ozh": {
+      "12": "12",
+      "24": "24",
+      "15": "15"
+     },
+     "auto": true
+    },
+    {
+     "q": "Squash : water = 1 : 5. How much squash is in 600 ml of drink?",
+     "options": [
+      "100 ml",
+      "120 ml",
+      "500 ml"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "6 parts, one part = 600 ÷ 6 = 100 ml of squash.",
+      "zh": "共 6 份，一份 = 600 ÷ 6 = 100 ml 浓缩汁。"
+     },
+     "wrong": {
+      "120 ml": {
+       "en": "That divides by 5, but there are 1 + 5 = 6 parts.",
+       "zh": "那是除以 5，但共有 1 + 5 = 6 份。"
+      },
+      "500 ml": {
+       "en": "500 ml is the water, not the squash.",
+       "zh": "500 ml 是水，不是浓缩汁。"
+      }
+     },
+     "qzh": "浓缩汁 : 水 = 1 : 5。600 ml 饮料里有多少浓缩汁？",
+     "ozh": {
+      "100 ml": "100 ml",
+      "120 ml": "120 ml",
+      "500 ml": "500 ml"
+     },
+     "auto": true
+    },
+    {
+     "q": "Which drink is stronger? A: squash : water 1 : 4. B: 2 : 9.",
+     "options": [
+      "B",
+      "A",
+      "they are the same"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A is 1 : 4, B is 1 : 4.5. A has less water per part of squash, so A is stronger.",
+      "zh": "A 是 1 : 4，B 是 1 : 4.5。A 每份浓缩汁的水更少，所以更浓。"
+     },
+     "wrong": {
+      "B": {
+       "en": "B is 1 : 4.5, so it has more water for each part of squash.",
+       "zh": "B 是 1 : 4.5，每份浓缩汁配的水更多。"
+      },
+      "they are the same": {
+       "en": "1 : 4 and 1 : 4.5 are not the same.",
+       "zh": "1 : 4 和 1 : 4.5 不一样。"
+      }
+     },
+     "qzh": "哪种饮料更浓？A：浓缩汁 : 水 1 : 4。B：2 : 9。",
+     "ozh": {
+      "B": "B",
+      "A": "A",
+      "they are the same": "一样浓"
+     },
+     "auto": true
+    },
+    {
+     "q": "£1 = 9 yuan. How many yuan is £15?",
+     "options": [
+      "24 yuan",
+      "135 yuan",
+      "1.67 yuan"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "15 × 9 = 135 yuan.",
+      "zh": "15 × 9 = 135 元。"
+     },
+     "wrong": {
+      "24 yuan": {
+       "en": "You added 9 and 15. Multiply by the rate.",
+       "zh": "你把 9 和 15 加起来了，应该乘以汇率。"
+      },
+      "1.67 yuan": {
+       "en": "You divided. Pounds to yuan means multiply by 9.",
+       "zh": "你用了除法。英镑换人民币要乘 9。"
+      }
+     },
+     "qzh": "£1 = 9 元。£15 是多少元？",
+     "ozh": {
+      "24 yuan": "24 元",
+      "135 yuan": "135 元",
+      "1.67 yuan": "1.67 元"
+     },
+     "auto": true
+    },
+    {
+     "q": "x: 3, 6, 9 and y: 12, 24, ?. Find the gap.",
+     "options": [
+      "36",
+      "27",
+      "48"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "k = 12 ÷ 3 = 4, so 9 × 4 = 36.",
+      "zh": "k = 12 ÷ 3 = 4，所以 9 × 4 = 36。"
+     },
+     "wrong": {
+      "27": {
+       "en": "That adds 3, but y goes up by 4 for each 1 of x.",
+       "zh": "那是加 3，但 x 每增加 1，y 增加 4。"
+      },
+      "48": {
+       "en": "48 would match x = 12, not x = 9.",
+       "zh": "48 对应的是 x = 12，不是 9。"
+      }
+     },
+     "qzh": "x：3、6、9，y：12、24、？。求空格。",
+     "ozh": {
+      "36": "36",
+      "27": "27",
+      "48": "48"
+     },
+     "auto": true
+    },
+    {
+     "q": "Which of these is NOT direct proportion?",
+     "options": [
+      "the cost of apples at £0.50 each",
+      "pounds changed into yuan",
+      "a taxi with a £3 starting fee"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "With a starting fee, 0 miles still costs £3, so it does not go through (0, 0).",
+      "zh": "有起步价时，0 英里也要 £3，不经过 (0, 0)。"
+     },
+     "wrong": {
+      "the cost of apples at £0.50 each": {
+       "en": "Price per apple is fixed, so cost is in direct proportion.",
+       "zh": "每个苹果价格固定，所以总价成正比例。"
+      },
+      "pounds changed into yuan": {
+       "en": "A fixed rate means direct proportion.",
+       "zh": "固定汇率就是正比例。"
+      }
+     },
+     "qzh": "下面哪个不是正比例？",
+     "ozh": {
+      "the cost of apples at £0.50 each": "每个 £0.50 的苹果的总价",
+      "pounds changed into yuan": "英镑换人民币",
+      "a taxi with a £3 starting fee": "起步价 £3 的出租车"
+     },
+     "auto": true
+    },
+    {
      "q": "Sweets are shared in the ratio 1 : 4. The first person gets 100. How many does the second person get?",
      "qzh": "糖果按 1 : 4 分。第一个人得到 100 颗。第二个人得到多少颗？",
      "options": [
@@ -1998,36 +2178,6 @@
       "500": {
        "en": "That is the TOTAL. The question asks for the second person only.",
        "zh": "那是总数。题目只问第二个人。"
-      }
-     },
-     "auto": true
-    },
-    {
-     "q": "Simplify 25 : 100",
-     "qzh": "化简 25 : 100",
-     "options": [
-      "1 : 4",
-      "5 : 20",
-      "4 : 1",
-      "75 : 1"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "The highest common factor of 25 and 100 is 25. 25 ÷ 25 = 1, 100 ÷ 25 = 4. So 1 : 4.",
-      "zh": "25 和 100 的最大公因数是 25。25 ÷ 25 = 1，100 ÷ 25 = 4。所以是 1 : 4。"
-     },
-     "wrong": {
-      "5 : 20": {
-       "en": "Good start, but it can be simplified more: both still divide by 5.",
-       "zh": "开头对了，但还能再化简：两个数还能被 5 整除。"
-      },
-      "4 : 1": {
-       "en": "The order matters: keep the numbers in the same order as the question.",
-       "zh": "顺序很重要：数字顺序要和题目一样。"
-      },
-      "75 : 1": {
-       "en": "Simplify by DIVIDING both numbers by the same number, not subtracting.",
-       "zh": "化简是两个数除以同一个数，不是相减。"
       }
      },
      "auto": true
@@ -3123,8 +3273,8 @@
     "zh": "今日小测：今天所有单元 + 5 道新题"
    },
    "subtitle": {
-    "en": "10 questions. The ones you get wrong come back at the end.",
-    "zh": "10 道题。做错的题最后会再出现。"
+    "en": "15 questions. The ones you get wrong come back at the end.",
+    "zh": "15 道题。做错的题最后会再出现。"
    },
    "intro": {
     "en": "Every module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
@@ -3220,6 +3370,180 @@
        "en": "You divided the wrong way round. Find ONE first: 2 ÷ 8 = 0.25.",
        "zh": "你除反了。先求 1 个：2 ÷ 8 = 0.25。"
       }
+     }
+    },
+    {
+     "q": "A recipe for 4 uses 6 eggs. How many eggs for 10 people?",
+     "options": [
+      "12",
+      "24",
+      "15"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "10 ÷ 4 = 2.5, and 6 × 2.5 = 15 eggs.",
+      "zh": "10 ÷ 4 = 2.5，6 × 2.5 = 15 个鸡蛋。"
+     },
+     "wrong": {
+      "12": {
+       "en": "Adding 6 more people does not mean adding 6 eggs. Multiply by 10 ÷ 4 = 2.5.",
+       "zh": "多 6 个人不等于多 6 个鸡蛋。要乘 10 ÷ 4 = 2.5。"
+      },
+      "24": {
+       "en": "That multiplies by 4, but you need 2.5 times as much.",
+       "zh": "那是乘了 4，但只需要 2.5 倍。"
+      }
+     },
+     "qzh": "4 人份的食谱用 6 个鸡蛋。10 人需要多少个？",
+     "ozh": {
+      "12": "12",
+      "24": "24",
+      "15": "15"
+     }
+    },
+    {
+     "q": "Squash : water = 1 : 5. How much squash is in 600 ml of drink?",
+     "options": [
+      "100 ml",
+      "120 ml",
+      "500 ml"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "6 parts, one part = 600 ÷ 6 = 100 ml of squash.",
+      "zh": "共 6 份，一份 = 600 ÷ 6 = 100 ml 浓缩汁。"
+     },
+     "wrong": {
+      "120 ml": {
+       "en": "That divides by 5, but there are 1 + 5 = 6 parts.",
+       "zh": "那是除以 5，但共有 1 + 5 = 6 份。"
+      },
+      "500 ml": {
+       "en": "500 ml is the water, not the squash.",
+       "zh": "500 ml 是水，不是浓缩汁。"
+      }
+     },
+     "qzh": "浓缩汁 : 水 = 1 : 5。600 ml 饮料里有多少浓缩汁？",
+     "ozh": {
+      "100 ml": "100 ml",
+      "120 ml": "120 ml",
+      "500 ml": "500 ml"
+     }
+    },
+    {
+     "q": "Which drink is stronger? A: squash : water 1 : 4. B: 2 : 9.",
+     "options": [
+      "B",
+      "A",
+      "they are the same"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A is 1 : 4, B is 1 : 4.5. A has less water per part of squash, so A is stronger.",
+      "zh": "A 是 1 : 4，B 是 1 : 4.5。A 每份浓缩汁的水更少，所以更浓。"
+     },
+     "wrong": {
+      "B": {
+       "en": "B is 1 : 4.5, so it has more water for each part of squash.",
+       "zh": "B 是 1 : 4.5，每份浓缩汁配的水更多。"
+      },
+      "they are the same": {
+       "en": "1 : 4 and 1 : 4.5 are not the same.",
+       "zh": "1 : 4 和 1 : 4.5 不一样。"
+      }
+     },
+     "qzh": "哪种饮料更浓？A：浓缩汁 : 水 1 : 4。B：2 : 9。",
+     "ozh": {
+      "B": "B",
+      "A": "A",
+      "they are the same": "一样浓"
+     }
+    },
+    {
+     "q": "£1 = 9 yuan. How many yuan is £15?",
+     "options": [
+      "24 yuan",
+      "135 yuan",
+      "1.67 yuan"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "15 × 9 = 135 yuan.",
+      "zh": "15 × 9 = 135 元。"
+     },
+     "wrong": {
+      "24 yuan": {
+       "en": "You added 9 and 15. Multiply by the rate.",
+       "zh": "你把 9 和 15 加起来了，应该乘以汇率。"
+      },
+      "1.67 yuan": {
+       "en": "You divided. Pounds to yuan means multiply by 9.",
+       "zh": "你用了除法。英镑换人民币要乘 9。"
+      }
+     },
+     "qzh": "£1 = 9 元。£15 是多少元？",
+     "ozh": {
+      "24 yuan": "24 元",
+      "135 yuan": "135 元",
+      "1.67 yuan": "1.67 元"
+     }
+    },
+    {
+     "q": "x: 3, 6, 9 and y: 12, 24, ?. Find the gap.",
+     "options": [
+      "36",
+      "27",
+      "48"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "k = 12 ÷ 3 = 4, so 9 × 4 = 36.",
+      "zh": "k = 12 ÷ 3 = 4，所以 9 × 4 = 36。"
+     },
+     "wrong": {
+      "27": {
+       "en": "That adds 3, but y goes up by 4 for each 1 of x.",
+       "zh": "那是加 3，但 x 每增加 1，y 增加 4。"
+      },
+      "48": {
+       "en": "48 would match x = 12, not x = 9.",
+       "zh": "48 对应的是 x = 12，不是 9。"
+      }
+     },
+     "qzh": "x：3、6、9，y：12、24、？。求空格。",
+     "ozh": {
+      "36": "36",
+      "27": "27",
+      "48": "48"
+     }
+    },
+    {
+     "q": "Which of these is NOT direct proportion?",
+     "options": [
+      "the cost of apples at £0.50 each",
+      "pounds changed into yuan",
+      "a taxi with a £3 starting fee"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "With a starting fee, 0 miles still costs £3, so it does not go through (0, 0).",
+      "zh": "有起步价时，0 英里也要 £3，不经过 (0, 0)。"
+     },
+     "wrong": {
+      "the cost of apples at £0.50 each": {
+       "en": "Price per apple is fixed, so cost is in direct proportion.",
+       "zh": "每个苹果价格固定，所以总价成正比例。"
+      },
+      "pounds changed into yuan": {
+       "en": "A fixed rate means direct proportion.",
+       "zh": "固定汇率就是正比例。"
+      }
+     },
+     "qzh": "下面哪个不是正比例？",
+     "ozh": {
+      "the cost of apples at £0.50 each": "每个 £0.50 的苹果的总价",
+      "pounds changed into yuan": "英镑换人民币",
+      "a taxi with a £3 starting fee": "起步价 £3 的出租车"
      }
     },
     {
@@ -3383,35 +3707,6 @@
       "27 minutes": {
        "en": "You worked out 45 ÷ 5 × 3. Divide by 3, the km she walked: 45 ÷ 3 = 15.",
        "zh": "你算的是 45 ÷ 5 × 3。应该除以她走过的 3 公里：45 ÷ 3 = 15。"
-      }
-     }
-    },
-    {
-     "q": "Two quantities are in direct proportion. What does their graph look like?",
-     "qzh": "两个量成正比例。它们的图像是什么样的？",
-     "options": [
-      "A curve",
-      "A straight line that starts at 5 on the y-axis",
-      "A flat horizontal line",
-      "A straight line through (0, 0)"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "Double x and y doubles, and 0 gives 0, so the graph is a straight line through (0, 0).",
-      "zh": "x 翻倍 y 也翻倍，而且 0 对应 0，所以图像是经过 (0, 0) 的直线。"
-     },
-     "wrong": {
-      "A curve": {
-       "en": "Direct proportion always gives a STRAIGHT line.",
-       "zh": "正比例的图像一定是直线。"
-      },
-      "A straight line that starts at 5 on the y-axis": {
-       "en": "If x is 0, y must be 0 too, so the line goes through (0, 0).",
-       "zh": "x 是 0 时，y 也一定是 0，所以直线经过 (0, 0)。"
-      },
-      "A flat horizontal line": {
-       "en": "A flat line means y never changes. In direct proportion y grows with x.",
-       "zh": "水平线表示 y 不变。正比例中 y 随 x 一起变大。"
       }
      }
     }

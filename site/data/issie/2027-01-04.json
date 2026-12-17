@@ -28,8 +28,8 @@
     "i11-20270104-class"
    ],
    "message": {
-    "en": "⏱ About 37 minutes. 1) Science: The Moon and Its Phases: read the pages (about 6 min), then the 5-question quiz. 2) Maths: Volume of Rectangular Prisms: read the pages (about 6 min), then the 5-question quiz. 3) Social Studies: ASEAN Festivals and Food: read the pages (about 6 min), then the 5-question quiz. 4) Class quiz: 20 questions, all of today's modules plus 5 new ones. Tap 🔤 Words and games for more practice.",
-    "zh": "⏱ 大约 37 分钟。1）科学：月球和月相：读页面（大约 6 分钟），然后做 5 道题的小测。2）数学：长方体的体积：读页面（大约 6 分钟），然后做 5 道题的小测。3）社会：东盟的节日和食物：读页面（大约 6 分钟），然后做 5 道题的小测。4）课堂小测：20 道题，今天所有单元再加 5 道新题。想多练就点 🔤 单词和游戏。"
+    "en": "⏱ About 68 minutes. 1) Science: The Moon and Its Phases: read the pages (about 10 min), then the 10-question quiz. 2) Maths: Volume of Rectangular Prisms: read the pages (about 11 min), then the 10-question quiz. 3) Social Studies: ASEAN Festivals and Food: read the pages (about 11 min), then the 10-question quiz. 4) Class quiz: 35 questions, all of today's modules plus 5 new ones. Tap 🔤 Words and games for more practice.",
+    "zh": "⏱ 大约 68 分钟。1）科学：月球和月相：读页面（大约 10 分钟），然后做 10 道题的小测。2）数学：长方体的体积：读页面（大约 11 分钟），然后做 10 道题的小测。3）社会：东盟的节日和食物：读页面（大约 11 分钟），然后做 10 道题的小测。4）课堂小测：35 道题，今天所有单元再加 5 道新题。想多练就点 🔤 单词和游戏。"
    },
    "modules": [
     {
@@ -42,9 +42,9 @@
       "S8"
      ],
      "quiz": "i11-20270104-1",
-     "min": 9,
+     "min": 16,
      "words": true,
-     "read": 6
+     "read": 10
     },
     {
      "subject": {
@@ -56,9 +56,9 @@
       "M11"
      ],
      "quiz": "i11-20270104-2",
-     "min": 9,
+     "min": 17,
      "words": true,
-     "read": 6
+     "read": 11
     },
     {
      "subject": {
@@ -70,9 +70,9 @@
       "SS8"
      ],
      "quiz": "i11-20270104-3",
-     "min": 9,
+     "min": 17,
      "words": true,
-     "read": 6
+     "read": 11
     }
    ]
   },
@@ -6160,8 +6160,8 @@
     "zh": "小测：月球和月相"
    },
    "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
@@ -6316,6 +6316,156 @@
        "zh": "月牙是月相，由角度造成。"
       }
      }
+    },
+    {
+     "q": "What does 'waxing' mean?",
+     "options": [
+      "the lit part is growing",
+      "the lit part is shrinking",
+      "the Moon is hidden"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Waxing: the lit part grows each night until full moon.",
+      "zh": "盈：亮的部分每晚变大，直到满月。"
+     },
+     "wrong": {
+      "the lit part is shrinking": {
+       "en": "Shrinking is waning.",
+       "zh": "变小是亏。"
+      },
+      "the Moon is hidden": {
+       "en": "A hidden Moon is the new moon.",
+       "zh": "看不见月亮是新月。"
+      }
+     },
+     "qzh": "“盈”是什么意思？",
+     "ozh": {
+      "the lit part is growing": "亮的部分在变大",
+      "the lit part is shrinking": "亮的部分在变小",
+      "the Moon is hidden": "月亮被藏起来"
+     },
+     "auto": true
+    },
+    {
+     "q": "Which phase comes right after full moon?",
+     "options": [
+      "waxing gibbous",
+      "new moon",
+      "waning gibbous"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "After full moon the lit part starts to shrink: waning gibbous.",
+      "zh": "满月后亮的部分开始变小：亏凸月。"
+     },
+     "wrong": {
+      "waxing gibbous": {
+       "en": "Waxing gibbous comes BEFORE full moon.",
+       "zh": "盈凸月在满月之前。"
+      },
+      "new moon": {
+       "en": "New moon is half a month later.",
+       "zh": "新月要半个月以后。"
+      }
+     },
+     "qzh": "满月之后紧接着是哪个月相？",
+     "ozh": {
+      "waxing gibbous": "盈凸月",
+      "new moon": "新月",
+      "waning gibbous": "亏凸月"
+     },
+     "auto": true
+    },
+    {
+     "q": "What causes tides?",
+     "options": [
+      "the wind",
+      "the Moon's gravity",
+      "boats"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The Moon's gravity pulls the oceans, making high and low tides.",
+      "zh": "月球引力拉动海洋，形成涨潮和退潮。"
+     },
+     "wrong": {
+      "the wind": {
+       "en": "Wind makes waves, not tides.",
+       "zh": "风形成波浪，不是潮汐。"
+      },
+      "boats": {
+       "en": "Boats are far too small to move the sea.",
+       "zh": "船太小了，推不动海洋。"
+      }
+     },
+     "qzh": "什么引起潮汐？",
+     "ozh": {
+      "the wind": "风",
+      "the Moon's gravity": "月球的引力",
+      "boats": "船"
+     },
+     "auto": true
+    },
+    {
+     "q": "How many high tides are there in about a day?",
+     "options": [
+      "1",
+      "12",
+      "2"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The sea rises and falls twice a day.",
+      "zh": "海水每天涨落两次。"
+     },
+     "wrong": {
+      "1": {
+       "en": "There are two high tides and two low tides.",
+       "zh": "有两次涨潮和两次退潮。"
+      },
+      "12": {
+       "en": "That is far too many.",
+       "zh": "太多了。"
+      }
+     },
+     "qzh": "大约一天有几次涨潮？",
+     "ozh": {
+      "1": "1",
+      "12": "12",
+      "2": "2"
+     },
+     "auto": true
+    },
+    {
+     "q": "In a lunar eclipse, what is in the middle?",
+     "options": [
+      "Earth",
+      "the Moon",
+      "the Sun"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Earth is between the Sun and the Moon, so its shadow falls on the Moon.",
+      "zh": "地球在太阳和月球之间，影子落在月球上。"
+     },
+     "wrong": {
+      "the Moon": {
+       "en": "Moon in the middle is a solar eclipse.",
+       "zh": "月球在中间是日食。"
+      },
+      "the Sun": {
+       "en": "The Sun is never in the middle.",
+       "zh": "太阳从来不在中间。"
+      }
+     },
+     "qzh": "月食时，中间是什么？",
+     "ozh": {
+      "Earth": "地球",
+      "the Moon": "月球",
+      "the Sun": "太阳"
+     },
+     "auto": true
     }
    ]
   },
@@ -6328,8 +6478,8 @@
     "zh": "小测：长方体的体积"
    },
    "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
@@ -6484,6 +6634,156 @@
        "zh": "280 是 20 × 14。高是 7：20 × 7 = 140。"
       }
      }
+    },
+    {
+     "q": "A box is 3 cm × 4 cm × 5 cm. What is its volume?",
+     "options": [
+      "12 cm³",
+      "60 cm³",
+      "60 cm²"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "3 × 4 = 12, 12 × 5 = 60 cm³.",
+      "zh": "3 × 4 = 12，12 × 5 = 60 cm³。"
+     },
+     "wrong": {
+      "12 cm³": {
+       "en": "You added the edges. Multiply them.",
+       "zh": "你把棱长加起来了，要相乘。"
+      },
+      "60 cm²": {
+       "en": "Volume is in cubic units, cm³.",
+       "zh": "体积用立方单位 cm³。"
+      }
+     },
+     "qzh": "一个长方体 3 cm × 4 cm × 5 cm，体积是多少？",
+     "ozh": {
+      "12 cm³": "12 cm³",
+      "60 cm³": "60 cm³",
+      "60 cm²": "60 cm²"
+     },
+     "auto": true
+    },
+    {
+     "q": "How many cm³ make 1 litre?",
+     "options": [
+      "100",
+      "10",
+      "1000"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "1000 cm³ = 1 litre.",
+      "zh": "1000 cm³ = 1 升。"
+     },
+     "wrong": {
+      "100": {
+       "en": "100 cm³ is only a small cup.",
+       "zh": "100 cm³ 只是一小杯。"
+      },
+      "10": {
+       "en": "10 cm³ is about two teaspoons.",
+       "zh": "10 cm³ 大约两茶匙。"
+      }
+     },
+     "qzh": "多少 cm³ 是 1 升？",
+     "ozh": {
+      "100": "100",
+      "10": "10",
+      "1000": "1000"
+     },
+     "auto": true
+    },
+    {
+     "q": "One layer of a box holds 15 cubes. There are 4 layers. What is the volume?",
+     "options": [
+      "19 cubic units",
+      "15 cubic units",
+      "60 cubic units"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "15 × 4 = 60.",
+      "zh": "15 × 4 = 60。"
+     },
+     "wrong": {
+      "19 cubic units": {
+       "en": "You added. Multiply the layer by the number of layers.",
+       "zh": "你用了加法，要用一层的数量乘层数。"
+      },
+      "15 cubic units": {
+       "en": "That is only one layer.",
+       "zh": "那只是一层。"
+      }
+     },
+     "qzh": "一个长方体一层放 15 个小方块，共 4 层。体积是多少？",
+     "ozh": {
+      "19 cubic units": "19 立方单位",
+      "15 cubic units": "15 立方单位",
+      "60 cubic units": "60 立方单位"
+     },
+     "auto": true
+    },
+    {
+     "q": "A tank holds 20 000 cm³. How many litres is that?",
+     "options": [
+      "200 litres",
+      "20 litres",
+      "2 litres"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "20 000 ÷ 1000 = 20 litres.",
+      "zh": "20 000 ÷ 1000 = 20 升。"
+     },
+     "wrong": {
+      "200 litres": {
+       "en": "Divide by 1000, not by 100.",
+       "zh": "要除以 1000，不是 100。"
+      },
+      "2 litres": {
+       "en": "Divide by 1000: 20 000 ÷ 1000 = 20.",
+       "zh": "除以 1000：20 000 ÷ 1000 = 20。"
+      }
+     },
+     "qzh": "一个水箱能装 20 000 cm³，是多少升？",
+     "ozh": {
+      "200 litres": "200 升",
+      "20 litres": "20 升",
+      "2 litres": "2 升"
+     },
+     "auto": true
+    },
+    {
+     "q": "An L shape is made of a 5 × 2 × 2 box and a 2 × 2 × 2 box. What is the total volume?",
+     "options": [
+      "28 cubic units",
+      "20 cubic units",
+      "160 cubic units"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "20 + 8 = 28.",
+      "zh": "20 + 8 = 28。"
+     },
+     "wrong": {
+      "20 cubic units": {
+       "en": "That is only the big box. Add the small box too.",
+       "zh": "那只是大长方体，还要加小的。"
+      },
+      "160 cubic units": {
+       "en": "Add the two volumes. Do not multiply them.",
+       "zh": "两个体积要相加，不是相乘。"
+      }
+     },
+     "qzh": "一个 L 形由 5 × 2 × 2 和 2 × 2 × 2 两个长方体组成，总体积是多少？",
+     "ozh": {
+      "28 cubic units": "28 立方单位",
+      "20 cubic units": "20 立方单位",
+      "160 cubic units": "160 立方单位"
+     },
+     "auto": true
     }
    ]
   },
@@ -6496,8 +6796,8 @@
     "zh": "小测：东盟的节日和食物"
    },
    "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
@@ -6652,6 +6952,156 @@
        "zh": "东盟又绿又湿润，不是沙漠。"
       }
      }
+    },
+    {
+     "q": "At Songkran, why do young people pour water on older people's hands?",
+     "options": [
+      "to clean their hands for dinner",
+      "to show respect",
+      "as a joke"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Pouring water gently on elders' hands shows respect and brings good wishes.",
+      "zh": "把水轻轻倒在长辈手上表示尊敬和祝福。"
+     },
+     "wrong": {
+      "to clean their hands for dinner": {
+       "en": "It is a sign of respect, not for washing before dinner.",
+       "zh": "这是尊敬的表示，不是饭前洗手。"
+      },
+      "as a joke": {
+       "en": "This part is gentle and serious.",
+       "zh": "这部分是温和而郑重的。"
+      }
+     },
+     "qzh": "宋干节时，年轻人为什么把水倒在长辈手上？",
+     "ozh": {
+      "to clean their hands for dinner": "为吃饭洗手",
+      "to show respect": "表示尊敬",
+      "as a joke": "开玩笑"
+     },
+     "auto": true
+    },
+    {
+     "q": "When is the Vegetarian Festival in Phuket?",
+     "options": [
+      "April",
+      "November",
+      "October"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The Vegetarian Festival is in October.",
+      "zh": "九皇斋节在十月。"
+     },
+     "wrong": {
+      "April": {
+       "en": "April is Songkran.",
+       "zh": "四月是宋干节。"
+      },
+      "November": {
+       "en": "November is Loy Krathong.",
+       "zh": "十一月是水灯节。"
+      }
+     },
+     "qzh": "普吉的九皇斋节在什么时候？",
+     "ozh": {
+      "April": "四月",
+      "November": "十一月",
+      "October": "十月"
+     },
+     "auto": true
+    },
+    {
+     "q": "What happens at Yi Peng in Chiang Mai?",
+     "options": [
+      "people let lanterns float into the sky",
+      "people splash water",
+      "people eat no meat for nine days"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Thousands of lanterns rise into the sky.",
+      "zh": "成千上万盏天灯升上天空。"
+     },
+     "wrong": {
+      "people splash water": {
+       "en": "Splashing water is Songkran.",
+       "zh": "泼水是宋干节。"
+      },
+      "people eat no meat for nine days": {
+       "en": "That is the Vegetarian Festival.",
+       "zh": "那是九皇斋节。"
+      }
+     },
+     "qzh": "清迈的天灯节有什么活动？",
+     "ozh": {
+      "people let lanterns float into the sky": "人们放天灯",
+      "people splash water": "人们泼水",
+      "people eat no meat for nine days": "人们九天不吃肉"
+     },
+     "auto": true
+    },
+    {
+     "q": "Why do countries near the sea eat lots of fish?",
+     "options": [
+      "fish are easy to catch there",
+      "fish are the cheapest food everywhere",
+      "it is a law"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Geography: the sea is close, so fish is a natural food.",
+      "zh": "地理：靠海，所以鱼是自然的食物。"
+     },
+     "wrong": {
+      "fish are the cheapest food everywhere": {
+       "en": "It depends on the place, not everywhere.",
+       "zh": "要看地方，不是哪里都一样。"
+      },
+      "it is a law": {
+       "en": "No law says this. Geography explains it.",
+       "zh": "没有这样的法律，是地理原因。"
+      }
+     },
+     "qzh": "为什么靠海的国家吃很多鱼？",
+     "ozh": {
+      "fish are easy to catch there": "那里容易捕到鱼",
+      "fish are the cheapest food everywhere": "鱼在哪里都最便宜",
+      "it is a law": "这是法律规定"
+     },
+     "auto": true
+    },
+    {
+     "q": "How did bread become popular in Vietnam?",
+     "options": [
+      "it grows on trees there",
+      "the French brought it",
+      "Chinese traders brought it"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "History: the French brought bread, and banh mi was born.",
+      "zh": "历史：法国人带来面包，于是有了越南法棍三明治。"
+     },
+     "wrong": {
+      "it grows on trees there": {
+       "en": "Bread is baked from flour.",
+       "zh": "面包是用面粉烤的。"
+      },
+      "Chinese traders brought it": {
+       "en": "Chinese traders brought noodles. The French brought bread.",
+       "zh": "中国商人带来面条，法国人带来面包。"
+      }
+     },
+     "qzh": "面包是怎么在越南流行起来的？",
+     "ozh": {
+      "it grows on trees there": "那里树上长面包",
+      "the French brought it": "法国人带来的",
+      "Chinese traders brought it": "中国商人带来的"
+     },
+     "auto": true
     }
    ]
   },
@@ -6666,8 +7116,8 @@
     "zh": "课堂小测：今天所有单元 + 5 道新题"
    },
    "subtitle": {
-    "en": "20 questions. The ones you get wrong come back at the end.",
-    "zh": "20 道题。做错的题最后会再出现。"
+    "en": "35 questions. The ones you get wrong come back at the end.",
+    "zh": "35 道题。做错的题最后会再出现。"
    },
    "intro": {
     "en": "Every module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
@@ -6824,6 +7274,151 @@
      }
     },
     {
+     "q": "What does 'waxing' mean?",
+     "options": [
+      "the lit part is growing",
+      "the lit part is shrinking",
+      "the Moon is hidden"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Waxing: the lit part grows each night until full moon.",
+      "zh": "盈：亮的部分每晚变大，直到满月。"
+     },
+     "wrong": {
+      "the lit part is shrinking": {
+       "en": "Shrinking is waning.",
+       "zh": "变小是亏。"
+      },
+      "the Moon is hidden": {
+       "en": "A hidden Moon is the new moon.",
+       "zh": "看不见月亮是新月。"
+      }
+     },
+     "qzh": "“盈”是什么意思？",
+     "ozh": {
+      "the lit part is growing": "亮的部分在变大",
+      "the lit part is shrinking": "亮的部分在变小",
+      "the Moon is hidden": "月亮被藏起来"
+     }
+    },
+    {
+     "q": "Which phase comes right after full moon?",
+     "options": [
+      "waxing gibbous",
+      "new moon",
+      "waning gibbous"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "After full moon the lit part starts to shrink: waning gibbous.",
+      "zh": "满月后亮的部分开始变小：亏凸月。"
+     },
+     "wrong": {
+      "waxing gibbous": {
+       "en": "Waxing gibbous comes BEFORE full moon.",
+       "zh": "盈凸月在满月之前。"
+      },
+      "new moon": {
+       "en": "New moon is half a month later.",
+       "zh": "新月要半个月以后。"
+      }
+     },
+     "qzh": "满月之后紧接着是哪个月相？",
+     "ozh": {
+      "waxing gibbous": "盈凸月",
+      "new moon": "新月",
+      "waning gibbous": "亏凸月"
+     }
+    },
+    {
+     "q": "What causes tides?",
+     "options": [
+      "the wind",
+      "the Moon's gravity",
+      "boats"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The Moon's gravity pulls the oceans, making high and low tides.",
+      "zh": "月球引力拉动海洋，形成涨潮和退潮。"
+     },
+     "wrong": {
+      "the wind": {
+       "en": "Wind makes waves, not tides.",
+       "zh": "风形成波浪，不是潮汐。"
+      },
+      "boats": {
+       "en": "Boats are far too small to move the sea.",
+       "zh": "船太小了，推不动海洋。"
+      }
+     },
+     "qzh": "什么引起潮汐？",
+     "ozh": {
+      "the wind": "风",
+      "the Moon's gravity": "月球的引力",
+      "boats": "船"
+     }
+    },
+    {
+     "q": "How many high tides are there in about a day?",
+     "options": [
+      "1",
+      "12",
+      "2"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The sea rises and falls twice a day.",
+      "zh": "海水每天涨落两次。"
+     },
+     "wrong": {
+      "1": {
+       "en": "There are two high tides and two low tides.",
+       "zh": "有两次涨潮和两次退潮。"
+      },
+      "12": {
+       "en": "That is far too many.",
+       "zh": "太多了。"
+      }
+     },
+     "qzh": "大约一天有几次涨潮？",
+     "ozh": {
+      "1": "1",
+      "12": "12",
+      "2": "2"
+     }
+    },
+    {
+     "q": "In a lunar eclipse, what is in the middle?",
+     "options": [
+      "Earth",
+      "the Moon",
+      "the Sun"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Earth is between the Sun and the Moon, so its shadow falls on the Moon.",
+      "zh": "地球在太阳和月球之间，影子落在月球上。"
+     },
+     "wrong": {
+      "the Moon": {
+       "en": "Moon in the middle is a solar eclipse.",
+       "zh": "月球在中间是日食。"
+      },
+      "the Sun": {
+       "en": "The Sun is never in the middle.",
+       "zh": "太阳从来不在中间。"
+      }
+     },
+     "qzh": "月食时，中间是什么？",
+     "ozh": {
+      "Earth": "地球",
+      "the Moon": "月球",
+      "the Sun": "太阳"
+     }
+    },
+    {
      "q": "A box is 5 cm × 4 cm × 3 cm. What is its volume?",
      "qzh": "一个盒子 5 cm × 4 cm × 3 cm。体积是多少？",
      "options": [
@@ -6966,6 +7561,151 @@
        "en": "280 is 20 × 14. Height is 7: 20 × 7 = 140.",
        "zh": "280 是 20 × 14。高是 7：20 × 7 = 140。"
       }
+     }
+    },
+    {
+     "q": "A box is 3 cm × 4 cm × 5 cm. What is its volume?",
+     "options": [
+      "12 cm³",
+      "60 cm³",
+      "60 cm²"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "3 × 4 = 12, 12 × 5 = 60 cm³.",
+      "zh": "3 × 4 = 12，12 × 5 = 60 cm³。"
+     },
+     "wrong": {
+      "12 cm³": {
+       "en": "You added the edges. Multiply them.",
+       "zh": "你把棱长加起来了，要相乘。"
+      },
+      "60 cm²": {
+       "en": "Volume is in cubic units, cm³.",
+       "zh": "体积用立方单位 cm³。"
+      }
+     },
+     "qzh": "一个长方体 3 cm × 4 cm × 5 cm，体积是多少？",
+     "ozh": {
+      "12 cm³": "12 cm³",
+      "60 cm³": "60 cm³",
+      "60 cm²": "60 cm²"
+     }
+    },
+    {
+     "q": "How many cm³ make 1 litre?",
+     "options": [
+      "100",
+      "10",
+      "1000"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "1000 cm³ = 1 litre.",
+      "zh": "1000 cm³ = 1 升。"
+     },
+     "wrong": {
+      "100": {
+       "en": "100 cm³ is only a small cup.",
+       "zh": "100 cm³ 只是一小杯。"
+      },
+      "10": {
+       "en": "10 cm³ is about two teaspoons.",
+       "zh": "10 cm³ 大约两茶匙。"
+      }
+     },
+     "qzh": "多少 cm³ 是 1 升？",
+     "ozh": {
+      "100": "100",
+      "10": "10",
+      "1000": "1000"
+     }
+    },
+    {
+     "q": "One layer of a box holds 15 cubes. There are 4 layers. What is the volume?",
+     "options": [
+      "19 cubic units",
+      "15 cubic units",
+      "60 cubic units"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "15 × 4 = 60.",
+      "zh": "15 × 4 = 60。"
+     },
+     "wrong": {
+      "19 cubic units": {
+       "en": "You added. Multiply the layer by the number of layers.",
+       "zh": "你用了加法，要用一层的数量乘层数。"
+      },
+      "15 cubic units": {
+       "en": "That is only one layer.",
+       "zh": "那只是一层。"
+      }
+     },
+     "qzh": "一个长方体一层放 15 个小方块，共 4 层。体积是多少？",
+     "ozh": {
+      "19 cubic units": "19 立方单位",
+      "15 cubic units": "15 立方单位",
+      "60 cubic units": "60 立方单位"
+     }
+    },
+    {
+     "q": "A tank holds 20 000 cm³. How many litres is that?",
+     "options": [
+      "200 litres",
+      "20 litres",
+      "2 litres"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "20 000 ÷ 1000 = 20 litres.",
+      "zh": "20 000 ÷ 1000 = 20 升。"
+     },
+     "wrong": {
+      "200 litres": {
+       "en": "Divide by 1000, not by 100.",
+       "zh": "要除以 1000，不是 100。"
+      },
+      "2 litres": {
+       "en": "Divide by 1000: 20 000 ÷ 1000 = 20.",
+       "zh": "除以 1000：20 000 ÷ 1000 = 20。"
+      }
+     },
+     "qzh": "一个水箱能装 20 000 cm³，是多少升？",
+     "ozh": {
+      "200 litres": "200 升",
+      "20 litres": "20 升",
+      "2 litres": "2 升"
+     }
+    },
+    {
+     "q": "An L shape is made of a 5 × 2 × 2 box and a 2 × 2 × 2 box. What is the total volume?",
+     "options": [
+      "28 cubic units",
+      "20 cubic units",
+      "160 cubic units"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "20 + 8 = 28.",
+      "zh": "20 + 8 = 28。"
+     },
+     "wrong": {
+      "20 cubic units": {
+       "en": "That is only the big box. Add the small box too.",
+       "zh": "那只是大长方体，还要加小的。"
+      },
+      "160 cubic units": {
+       "en": "Add the two volumes. Do not multiply them.",
+       "zh": "两个体积要相加，不是相乘。"
+      }
+     },
+     "qzh": "一个 L 形由 5 × 2 × 2 和 2 × 2 × 2 两个长方体组成，总体积是多少？",
+     "ozh": {
+      "28 cubic units": "28 立方单位",
+      "20 cubic units": "20 立方单位",
+      "160 cubic units": "160 立方单位"
      }
     },
     {
@@ -7114,130 +7854,293 @@
      }
     },
     {
-     "q": "Where does moonlight come from?",
-     "qzh": "月光从哪里来？",
+     "q": "At Songkran, why do young people pour water on older people's hands?",
      "options": [
-      "sunlight reflected off the Moon",
-      "the Moon makes its own light"
+      "to clean their hands for dinner",
+      "to show respect",
+      "as a joke"
      ],
-     "answer": 0,
-     "ozh": {
-      "sunlight reflected off the Moon": "月球反射的太阳光",
-      "the Moon makes its own light": "月球自己发光"
-     },
+     "answer": 1,
      "why": {
-      "en": "The Moon is like a mirror for sunlight. It does not glow by itself.",
-      "zh": "月球像太阳光的一面镜子，它自己不发光。"
+      "en": "Pouring water gently on elders' hands shows respect and brings good wishes.",
+      "zh": "把水轻轻倒在长辈手上表示尊敬和祝福。"
      },
      "wrong": {
-      "the Moon makes its own light": {
-       "en": "Only stars like the Sun make light. The Moon reflects it.",
-       "zh": "只有像太阳这样的恒星发光。月球只是反射。"
-      }
-     }
-    },
-    {
-     "q": "In which phase do we see the whole lit face?",
-     "qzh": "在哪个月相我们能看到整个亮面？",
-     "options": [
-      "full moon",
-      "new moon"
-     ],
-     "answer": 0,
-     "ozh": {
-      "full moon": "满月",
-      "new moon": "新月"
-     },
-     "why": {
-      "en": "At full moon the whole side facing Earth is lit.",
-      "zh": "满月时朝向地球的一整面都是亮的。"
-     },
-     "wrong": {
-      "new moon": {
-       "en": "At new moon the lit side faces away, so we see almost nothing.",
-       "zh": "新月时亮的一面背向我们，所以几乎看不到。"
-      }
-     }
-    },
-    {
-     "q": "What causes the Moon's phases?",
-     "qzh": "什么造成月相？",
-     "options": [
-      "We see the lit half from different angles as the Moon orbits",
-      "Earth's shadow covers the Moon"
-     ],
-     "answer": 0,
-     "ozh": {
-      "We see the lit half from different angles as the Moon orbits": "月球公转时我们从不同角度看它亮的一半",
-      "Earth's shadow covers the Moon": "地球的影子挡住月球"
-     },
-     "why": {
-      "en": "The Moon's position changes, so we see more or less of its lit side.",
-      "zh": "月球位置变了，所以我们看到亮面的多少不同。"
-     },
-     "wrong": {
-      "Earth's shadow covers the Moon": {
-       "en": "That is a lunar eclipse, which only happens sometimes at full moon.",
-       "zh": "那是月食，只在满月时偶尔发生。"
-      }
-     }
-    },
-    {
-     "q": "A box is 6 cm × 2 cm × 5 cm. What is its volume?",
-     "qzh": "一个盒子 6 cm × 2 cm × 5 cm。体积是多少？",
-     "options": [
-      "60 cm³",
-      "13 cm³",
-      "60 cm²"
-     ],
-     "answer": 0,
-     "ozh": {
-      "60 cm³": "60 cm³",
-      "13 cm³": "13 cm³",
-      "60 cm²": "60 cm²"
-     },
-     "why": {
-      "en": "6 × 2 = 12, 12 × 5 = 60 cm³.",
-      "zh": "6 × 2 = 12，12 × 5 = 60 cm³。"
-     },
-     "wrong": {
-      "13 cm³": {
-       "en": "13 is 6 + 2 + 5. Volume multiplies.",
-       "zh": "13 是 6 + 2 + 5。体积要相乘。"
+      "to clean their hands for dinner": {
+       "en": "It is a sign of respect, not for washing before dinner.",
+       "zh": "这是尊敬的表示，不是饭前洗手。"
       },
-      "60 cm²": {
-       "en": "The number is right but volume uses cm³.",
-       "zh": "数字对了，但体积用 cm³。"
+      "as a joke": {
+       "en": "This part is gentle and serious.",
+       "zh": "这部分是温和而郑重的。"
       }
+     },
+     "qzh": "宋干节时，年轻人为什么把水倒在长辈手上？",
+     "ozh": {
+      "to clean their hands for dinner": "为吃饭洗手",
+      "to show respect": "表示尊敬",
+      "as a joke": "开玩笑"
      }
     },
     {
-     "q": "A box is 4 in × 2 in × 1/2 in. What is its volume?",
-     "qzh": "一个盒子 4 in × 2 in × 1/2 in。体积是多少？",
+     "q": "When is the Vegetarian Festival in Phuket?",
      "options": [
-      "4 in³",
-      "16 in³",
-      "6 1/2 in³"
+      "April",
+      "November",
+      "October"
      ],
-     "answer": 0,
-     "ozh": {
-      "4 in³": "4 in³",
-      "16 in³": "16 in³",
-      "6 1/2 in³": "6 1/2 in³"
-     },
+     "answer": 2,
      "why": {
-      "en": "4 × 2 = 8, then 8 × 1/2 = 4 in³.",
-      "zh": "4 × 2 = 8，然后 8 × 1/2 = 4 in³。"
+      "en": "The Vegetarian Festival is in October.",
+      "zh": "九皇斋节在十月。"
      },
      "wrong": {
-      "16 in³": {
-       "en": "16 is 8 × 2. Multiplying by 1/2 halves: 8 × 1/2 = 4.",
-       "zh": "16 是 8 × 2。乘 1/2 是减半：8 × 1/2 = 4。"
+      "April": {
+       "en": "April is Songkran.",
+       "zh": "四月是宋干节。"
       },
-      "6 1/2 in³": {
-       "en": "That adds the edges. Volume multiplies.",
-       "zh": "这是把棱长加起来了。体积要相乘。"
+      "November": {
+       "en": "November is Loy Krathong.",
+       "zh": "十一月是水灯节。"
       }
+     },
+     "qzh": "普吉的九皇斋节在什么时候？",
+     "ozh": {
+      "April": "四月",
+      "November": "十一月",
+      "October": "十月"
+     }
+    },
+    {
+     "q": "What happens at Yi Peng in Chiang Mai?",
+     "options": [
+      "people let lanterns float into the sky",
+      "people splash water",
+      "people eat no meat for nine days"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Thousands of lanterns rise into the sky.",
+      "zh": "成千上万盏天灯升上天空。"
+     },
+     "wrong": {
+      "people splash water": {
+       "en": "Splashing water is Songkran.",
+       "zh": "泼水是宋干节。"
+      },
+      "people eat no meat for nine days": {
+       "en": "That is the Vegetarian Festival.",
+       "zh": "那是九皇斋节。"
+      }
+     },
+     "qzh": "清迈的天灯节有什么活动？",
+     "ozh": {
+      "people let lanterns float into the sky": "人们放天灯",
+      "people splash water": "人们泼水",
+      "people eat no meat for nine days": "人们九天不吃肉"
+     }
+    },
+    {
+     "q": "Why do countries near the sea eat lots of fish?",
+     "options": [
+      "fish are easy to catch there",
+      "fish are the cheapest food everywhere",
+      "it is a law"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Geography: the sea is close, so fish is a natural food.",
+      "zh": "地理：靠海，所以鱼是自然的食物。"
+     },
+     "wrong": {
+      "fish are the cheapest food everywhere": {
+       "en": "It depends on the place, not everywhere.",
+       "zh": "要看地方，不是哪里都一样。"
+      },
+      "it is a law": {
+       "en": "No law says this. Geography explains it.",
+       "zh": "没有这样的法律，是地理原因。"
+      }
+     },
+     "qzh": "为什么靠海的国家吃很多鱼？",
+     "ozh": {
+      "fish are easy to catch there": "那里容易捕到鱼",
+      "fish are the cheapest food everywhere": "鱼在哪里都最便宜",
+      "it is a law": "这是法律规定"
+     }
+    },
+    {
+     "q": "How did bread become popular in Vietnam?",
+     "options": [
+      "it grows on trees there",
+      "the French brought it",
+      "Chinese traders brought it"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "History: the French brought bread, and banh mi was born.",
+      "zh": "历史：法国人带来面包，于是有了越南法棍三明治。"
+     },
+     "wrong": {
+      "it grows on trees there": {
+       "en": "Bread is baked from flour.",
+       "zh": "面包是用面粉烤的。"
+      },
+      "Chinese traders brought it": {
+       "en": "Chinese traders brought noodles. The French brought bread.",
+       "zh": "中国商人带来面条，法国人带来面包。"
+      }
+     },
+     "qzh": "面包是怎么在越南流行起来的？",
+     "ozh": {
+      "it grows on trees there": "那里树上长面包",
+      "the French brought it": "法国人带来的",
+      "Chinese traders brought it": "中国商人带来的"
+     }
+    },
+    {
+     "q": "Why should you never look straight at the Sun in a solar eclipse?",
+     "options": [
+      "it makes the eclipse end",
+      "it can hurt your eyes",
+      "it is too dark to see"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The Sun's light can damage your eyes. Use eclipse glasses.",
+      "zh": "太阳光会伤害眼睛，要用日食眼镜。"
+     },
+     "wrong": {
+      "it makes the eclipse end": {
+       "en": "Looking does not change the eclipse.",
+       "zh": "看不会改变日食。"
+      },
+      "it is too dark to see": {
+       "en": "The Sun is still very bright and can damage your eyes.",
+       "zh": "太阳仍然很亮，会伤害眼睛。"
+      }
+     },
+     "qzh": "日食时为什么不能直视太阳？",
+     "ozh": {
+      "it makes the eclipse end": "会让日食结束",
+      "it can hurt your eyes": "会伤眼睛",
+      "it is too dark to see": "太暗看不见"
+     }
+    },
+    {
+     "q": "Which phase is less than half lit?",
+     "options": [
+      "gibbous",
+      "crescent",
+      "full moon"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A crescent is a thin curve, less than half.",
+      "zh": "娥眉月是细细的弯，不到一半。"
+     },
+     "wrong": {
+      "gibbous": {
+       "en": "Gibbous is MORE than half lit.",
+       "zh": "凸月亮的部分超过一半。"
+      },
+      "full moon": {
+       "en": "Full moon is all of the face lit.",
+       "zh": "满月是整个面都亮。"
+      }
+     },
+     "qzh": "哪个月相亮的部分不到一半？",
+     "ozh": {
+      "gibbous": "凸月",
+      "crescent": "娥眉月",
+      "full moon": "满月"
+     }
+    },
+    {
+     "q": "When are tides biggest?",
+     "options": [
+      "at first quarter only",
+      "they are always the same",
+      "at new moon and full moon"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "At new and full moon the Sun and Moon pull in a line.",
+      "zh": "新月和满月时太阳和月球在一条线上一起拉。"
+     },
+     "wrong": {
+      "at first quarter only": {
+       "en": "At quarters the Sun and Moon pull at an angle, so tides are smaller.",
+       "zh": "上下弦时太阳和月球成角度，潮汐更小。"
+      },
+      "they are always the same": {
+       "en": "Tides change size through the month.",
+       "zh": "潮汐大小一个月里会变化。"
+      }
+     },
+     "qzh": "什么时候潮汐最大？",
+     "ozh": {
+      "at first quarter only": "只在上弦月时",
+      "they are always the same": "一直一样",
+      "at new moon and full moon": "新月和满月时"
+     }
+    },
+    {
+     "q": "Why are eclipses rare?",
+     "options": [
+      "the Moon's path is tilted",
+      "the Moon stops moving",
+      "the Sun hides"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The tilt means the Sun, Earth and Moon only line up exactly a few times a year.",
+      "zh": "因为倾斜，三者一年只有几次正好排成一线。"
+     },
+     "wrong": {
+      "the Moon stops moving": {
+       "en": "The Moon is always moving.",
+       "zh": "月球一直在动。"
+      },
+      "the Sun hides": {
+       "en": "The Sun does not hide.",
+       "zh": "太阳不会躲起来。"
+      }
+     },
+     "qzh": "为什么日食和月食很少见？",
+     "ozh": {
+      "the Moon's path is tilted": "月球的轨道是倾斜的",
+      "the Moon stops moving": "月球停止移动",
+      "the Sun hides": "太阳躲起来"
+     }
+    },
+    {
+     "q": "Which unit is used for volume?",
+     "options": [
+      "m²",
+      "m³",
+      "m"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Volume uses cubic units like cm³ and m³.",
+      "zh": "体积用立方单位，如 cm³ 和 m³。"
+     },
+     "wrong": {
+      "m²": {
+       "en": "m² is for area.",
+       "zh": "m² 是面积单位。"
+      },
+      "m": {
+       "en": "m is for length.",
+       "zh": "m 是长度单位。"
+      }
+     },
+     "qzh": "体积用哪个单位？",
+     "ozh": {
+      "m²": "m²",
+      "m³": "m³",
+      "m": "m"
      }
     }
    ],
