@@ -59,8 +59,8 @@
     "d-20261222-day"
    ],
    "message": {
-    "en": "⏱ About 10 minutes. 1) Social Studies: Ancient Egypt and the Nile: read the pages (about 4 min), then the 5-question quiz. 2) Day quiz: 6 questions, all of today's modules plus 1 new ones. Tap 🔤 Words and games for more practice.",
-    "zh": "⏱ 大约 10 分钟。1）社会：古埃及和尼罗河：读页面（大约 4 分钟），然后做 5 道题的小测。2）今日小测：6 道题，今天所有单元再加 1 道新题。想多练就点 🔤 单词和游戏。"
+    "en": "⏱ About 17 minutes. 1) Social Studies: Ancient Egypt and the Nile: read the pages (about 9 min), then the 5-question quiz. 2) Day quiz: 10 questions, all of today's modules plus 5 new ones. Tap 🔤 Words and games for more practice.",
+    "zh": "⏱ 大约 17 分钟。1）社会：古埃及和尼罗河：读页面（大约 9 分钟），然后做 5 道题的小测。2）今日小测：10 道题，今天所有单元再加 5 道新题。想多练就点 🔤 单词和游戏。"
    },
    "modules": [
     {
@@ -73,9 +73,9 @@
       "SS7"
      ],
      "quiz": "d11-20261222-1",
-     "min": 7,
+     "min": 12,
      "words": true,
-     "read": 4
+     "read": 9
     }
    ]
   },
@@ -94,8 +94,8 @@
     "d-20261223-day"
    ],
    "message": {
-    "en": "⏱ About 10 minutes. 1) Maths: Area of Rectangles and Triangles: read the pages (about 4 min), then the 5-question quiz. 2) Day quiz: 6 questions, all of today's modules plus 1 new ones. Tap 🔤 Words and games for more practice.",
-    "zh": "⏱ 大约 10 分钟。1）数学：长方形和三角形的面积：读页面（大约 4 分钟），然后做 5 道题的小测。2）今日小测：6 道题，今天所有单元再加 1 道新题。想多练就点 🔤 单词和游戏。"
+    "en": "⏱ About 24 minutes. 1) Maths: Area of Rectangles and Triangles: read the pages (about 10 min), then the 10-question quiz. 2) Day quiz: 15 questions, all of today's modules plus 5 new ones. Tap 🔤 Words and games for more practice.",
+    "zh": "⏱ 大约 24 分钟。1）数学：长方形和三角形的面积：读页面（大约 10 分钟），然后做 10 道题的小测。2）今日小测：15 道题，今天所有单元再加 5 道新题。想多练就点 🔤 单词和游戏。"
    },
    "modules": [
     {
@@ -108,9 +108,9 @@
       "M19"
      ],
      "quiz": "d11-20261223-1",
-     "min": 7,
+     "min": 16,
      "words": true,
-     "read": 4
+     "read": 10
     }
    ]
   },
@@ -5227,50 +5227,62 @@
      }
     },
     {
-     "q": "Which way does the Nile flow?",
+     "q": "What are hieroglyphs?",
      "options": [
-      "north",
-      "south"
+      "Egyptian picture writing",
+      "a kind of boat",
+      "a farming tool"
      ],
      "answer": 0,
      "why": {
-      "en": "The Nile flows north to the Mediterranean Sea.",
-      "zh": "尼罗河向北流入地中海。"
+      "en": "Hieroglyphs are picture-signs used for writing.",
+      "zh": "象形文字是用来书写的图画符号。"
      },
      "wrong": {
-      "south": {
-       "en": "The Nile flows north, to the sea.",
-       "zh": "尼罗河向北流，流向大海。"
+      "a kind of boat": {
+       "en": "Boats are not writing.",
+       "zh": "船不是文字。"
+      },
+      "a farming tool": {
+       "en": "Hieroglyphs are signs for writing.",
+       "zh": "象形文字是书写符号。"
       }
      },
-     "qzh": "尼罗河往哪个方向流？",
+     "qzh": "什么是象形文字？",
      "ozh": {
-      "north": "北",
-      "south": "南"
+      "Egyptian picture writing": "埃及的图画文字",
+      "a kind of boat": "一种船",
+      "a farming tool": "一种农具"
      },
      "auto": true
     },
     {
-     "q": "What is papyrus?",
+     "q": "Who were scribes?",
      "options": [
-      "a reed plant used to make paper",
-      "a kind of fish"
+      "pyramid builders",
+      "pharaohs",
+      "people who could read and write"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
-      "en": "The Egyptians made paper from papyrus.",
-      "zh": "埃及人用纸莎草做纸。"
+      "en": "Scribes kept records of crops, taxes and floods.",
+      "zh": "书吏记录庄稼、税收和洪水。"
      },
      "wrong": {
-      "a kind of fish": {
-       "en": "Papyrus is a plant.",
-       "zh": "纸莎草是一种植物。"
+      "pyramid builders": {
+       "en": "Builders moved stone. Scribes kept records.",
+       "zh": "建筑工人搬石头，书吏做记录。"
+      },
+      "pharaohs": {
+       "en": "The pharaoh was the king.",
+       "zh": "法老是国王。"
       }
      },
-     "qzh": "纸莎草是什么？",
+     "qzh": "书吏是什么人？",
      "ozh": {
-      "a reed plant used to make paper": "用来做纸的芦苇",
-      "a kind of fish": "一种鱼"
+      "pyramid builders": "建金字塔的人",
+      "pharaohs": "法老",
+      "people who could read and write": "会读写的人"
      },
      "auto": true
     }
@@ -5285,8 +5297,8 @@
     "zh": "小测：长方形和三角形的面积"
    },
    "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
@@ -5367,50 +5379,212 @@
      }
     },
     {
-     "q": "Area is measured in...",
+     "q": "A rectangle is 7 cm by 4 cm. What is its area?",
      "options": [
-      "cm²",
-      "cm"
+      "28 cm²",
+      "22 cm",
+      "11 cm²"
      ],
      "answer": 0,
      "why": {
-      "en": "Area counts squares, so the unit is square units: cm².",
-      "zh": "面积是数正方形，所以单位是平方单位：cm²。"
+      "en": "7 × 4 = 28 cm².",
+      "zh": "7 × 4 = 28 cm²。"
      },
      "wrong": {
-      "cm": {
-       "en": "cm is for length (a line). Area is squares: cm².",
-       "zh": "cm 是长度（一条线）。面积是正方形：cm²。"
+      "22 cm": {
+       "en": "22 cm is the perimeter.",
+       "zh": "22 cm 是周长。"
+      },
+      "11 cm²": {
+       "en": "You added. Area = length × width.",
+       "zh": "你用了加法，面积 = 长 × 宽。"
       }
      },
-     "qzh": "面积的单位是……",
+     "qzh": "一个长方形 7 cm × 4 cm，面积是多少？",
      "ozh": {
-      "cm²": "cm²",
-      "cm": "cm"
+      "28 cm²": "28 cm²",
+      "22 cm": "22 cm",
+      "11 cm²": "11 cm²"
      },
      "auto": true
     },
     {
-     "q": "A rectangle is 5 cm long and 3 cm wide. Area = ?",
+     "q": "A rectangle is 7 cm by 4 cm. What is its perimeter?",
      "options": [
-      "15 cm²",
-      "16 cm"
+      "28 cm",
+      "11 cm",
+      "22 cm"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "7 + 4 + 7 + 4 = 22 cm.",
+      "zh": "7 + 4 + 7 + 4 = 22 cm。"
+     },
+     "wrong": {
+      "28 cm": {
+       "en": "28 is the area. Perimeter adds all four sides.",
+       "zh": "28 是面积，周长要把四条边加起来。"
+      },
+      "11 cm": {
+       "en": "That adds only two sides.",
+       "zh": "那只加了两条边。"
+      }
+     },
+     "qzh": "一个长方形 7 cm × 4 cm，周长是多少？",
+     "ozh": {
+      "28 cm": "28 cm",
+      "11 cm": "11 cm",
+      "22 cm": "22 cm"
+     },
+     "auto": true
+    },
+    {
+     "q": "You want to put a fence around a garden. Do you need area or perimeter?",
+     "options": [
+      "area",
+      "perimeter",
+      "neither"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A fence goes around the edge: perimeter.",
+      "zh": "篱笆围在边上：周长。"
+     },
+     "wrong": {
+      "area": {
+       "en": "Area is for covering the inside, like grass.",
+       "zh": "面积用于铺满里面，比如草。"
+      },
+      "neither": {
+       "en": "A fence goes around, so you need the perimeter.",
+       "zh": "篱笆围一圈，所以需要周长。"
+      }
+     },
+     "qzh": "你要在花园四周围篱笆，需要面积还是周长？",
+     "ozh": {
+      "area": "面积",
+      "perimeter": "周长",
+      "neither": "都不需要"
+     },
+     "auto": true
+    },
+    {
+     "q": "Area 30 cm², length 6 cm. What is the width?",
+     "options": [
+      "24 cm",
+      "180 cm",
+      "5 cm"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "30 ÷ 6 = 5 cm.",
+      "zh": "30 ÷ 6 = 5 cm。"
+     },
+     "wrong": {
+      "24 cm": {
+       "en": "You subtracted. Divide: 30 ÷ 6.",
+       "zh": "你用了减法，要用除法：30 ÷ 6。"
+      },
+      "180 cm": {
+       "en": "You multiplied. Divide to find the missing side.",
+       "zh": "你用了乘法，求缺的边要用除法。"
+      }
+     },
+     "qzh": "面积 30 cm²，长 6 cm。宽是多少？",
+     "ozh": {
+      "24 cm": "24 cm",
+      "180 cm": "180 cm",
+      "5 cm": "5 cm"
+     },
+     "auto": true
+    },
+    {
+     "q": "Base 10 cm, height 4 cm. What is the triangle's area?",
+     "options": [
+      "40 cm²",
+      "14 cm²",
+      "20 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "10 × 4 = 40, 40 ÷ 2 = 20 cm².",
+      "zh": "10 × 4 = 40，40 ÷ 2 = 20 cm²。"
+     },
+     "wrong": {
+      "40 cm²": {
+       "en": "That is the rectangle. Divide by 2 for the triangle.",
+       "zh": "那是长方形的面积，三角形要除以 2。"
+      },
+      "14 cm²": {
+       "en": "You added. Multiply, then halve.",
+       "zh": "你用了加法，要先乘再除以 2。"
+      }
+     },
+     "qzh": "底 10 cm，高 4 cm。三角形面积是多少？",
+     "ozh": {
+      "40 cm²": "40 cm²",
+      "14 cm²": "14 cm²",
+      "20 cm²": "20 cm²"
+     },
+     "auto": true
+    },
+    {
+     "q": "Why do we divide by 2 for a triangle?",
+     "options": [
+      "a triangle is half of a rectangle",
+      "triangles have 2 sides",
+      "to make the number smaller for fun"
      ],
      "answer": 0,
      "why": {
-      "en": "Area = 5 × 3 = 15 cm².",
-      "zh": "面积 = 5 × 3 = 15 cm²。"
+      "en": "Two equal triangles make one rectangle.",
+      "zh": "两个相同的三角形组成一个长方形。"
      },
      "wrong": {
-      "16 cm": {
-       "en": "16 cm is the distance around (5 + 3 + 5 + 3). Area is 5 × 3 = 15 cm².",
-       "zh": "16 cm 是周长（5 + 3 + 5 + 3）。面积是 5 × 3 = 15 cm²。"
+      "triangles have 2 sides": {
+       "en": "Triangles have 3 sides.",
+       "zh": "三角形有 3 条边。"
+      },
+      "to make the number smaller for fun": {
+       "en": "It is because two triangles make one rectangle.",
+       "zh": "是因为两个三角形组成一个长方形。"
       }
      },
-     "qzh": "长方形长 5 cm，宽 3 cm。面积 = ?",
+     "qzh": "为什么三角形要除以 2？",
      "ozh": {
-      "15 cm²": "15 cm²",
-      "16 cm": "16 cm"
+      "a triangle is half of a rectangle": "三角形是长方形的一半",
+      "triangles have 2 sides": "三角形有 2 条边",
+      "to make the number smaller for fun": "为了让数字变小好玩"
+     },
+     "auto": true
+    },
+    {
+     "q": "An L shape is split into 4 × 2 and 3 × 3. What is the area?",
+     "options": [
+      "72 cm²",
+      "17 cm²",
+      "12 cm²"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "8 + 9 = 17 cm².",
+      "zh": "8 + 9 = 17 cm²。"
+     },
+     "wrong": {
+      "72 cm²": {
+       "en": "Add the two areas. Do not multiply them.",
+       "zh": "两块面积要相加，不是相乘。"
+      },
+      "12 cm²": {
+       "en": "8 + 9 = 17, not 12.",
+       "zh": "8 + 9 = 17，不是 12。"
+      }
+     },
+     "qzh": "一个 L 形分成 4 × 2 和 3 × 3 两块，面积是多少？",
+     "ozh": {
+      "72 cm²": "72 cm²",
+      "17 cm²": "17 cm²",
+      "12 cm²": "12 cm²"
      },
      "auto": true
     }
@@ -6577,18 +6751,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 1,
+   "newQs": 5,
    "title": {
-    "en": "Day quiz: all of today's modules + 1 new question",
-    "zh": "今日小测：今天所有单元 + 1 道新题"
+    "en": "Day quiz: all of today's modules + 5 new questions",
+    "zh": "今日小测：今天所有单元 + 5 道新题"
    },
    "subtitle": {
-    "en": "6 questions. The ones you get wrong come back at the end.",
-    "zh": "6 道题。做错的题最后会再出现。"
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "Every module you studied today, plus 1 new question you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元，再加 1 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "Every module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元，再加 5 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -6683,72 +6857,206 @@
      }
     },
     {
-     "q": "Which way does the Nile flow?",
+     "q": "What are hieroglyphs?",
      "options": [
-      "north",
-      "south"
+      "Egyptian picture writing",
+      "a kind of boat",
+      "a farming tool"
      ],
      "answer": 0,
      "why": {
-      "en": "The Nile flows north to the Mediterranean Sea.",
-      "zh": "尼罗河向北流入地中海。"
+      "en": "Hieroglyphs are picture-signs used for writing.",
+      "zh": "象形文字是用来书写的图画符号。"
      },
      "wrong": {
-      "south": {
-       "en": "The Nile flows north, to the sea.",
-       "zh": "尼罗河向北流，流向大海。"
+      "a kind of boat": {
+       "en": "Boats are not writing.",
+       "zh": "船不是文字。"
+      },
+      "a farming tool": {
+       "en": "Hieroglyphs are signs for writing.",
+       "zh": "象形文字是书写符号。"
       }
      },
-     "qzh": "尼罗河往哪个方向流？",
+     "qzh": "什么是象形文字？",
      "ozh": {
-      "north": "北",
-      "south": "南"
+      "Egyptian picture writing": "埃及的图画文字",
+      "a kind of boat": "一种船",
+      "a farming tool": "一种农具"
      }
     },
     {
-     "q": "What is papyrus?",
+     "q": "Who were scribes?",
      "options": [
-      "a reed plant used to make paper",
-      "a kind of fish"
+      "pyramid builders",
+      "pharaohs",
+      "people who could read and write"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
-      "en": "The Egyptians made paper from papyrus.",
-      "zh": "埃及人用纸莎草做纸。"
+      "en": "Scribes kept records of crops, taxes and floods.",
+      "zh": "书吏记录庄稼、税收和洪水。"
      },
      "wrong": {
-      "a kind of fish": {
-       "en": "Papyrus is a plant.",
-       "zh": "纸莎草是一种植物。"
+      "pyramid builders": {
+       "en": "Builders moved stone. Scribes kept records.",
+       "zh": "建筑工人搬石头，书吏做记录。"
+      },
+      "pharaohs": {
+       "en": "The pharaoh was the king.",
+       "zh": "法老是国王。"
       }
      },
-     "qzh": "纸莎草是什么？",
+     "qzh": "书吏是什么人？",
      "ozh": {
-      "a reed plant used to make paper": "用来做纸的芦苇",
-      "a kind of fish": "一种鱼"
+      "pyramid builders": "建金字塔的人",
+      "pharaohs": "法老",
+      "people who could read and write": "会读写的人"
      }
     },
     {
-     "q": "A pyramid was a...",
+     "q": "What helped people read hieroglyphs again?",
      "options": [
-      "tomb for a pharaoh",
-      "market"
+      "the Great Pyramid",
+      "the Rosetta Stone",
+      "a papyrus boat"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
-      "en": "Pyramids were tombs for pharaohs.",
-      "zh": "金字塔是法老的陵墓。"
+      "en": "It had the same text in three scripts.",
+      "zh": "它用三种文字刻着同样的内容。"
      },
      "wrong": {
-      "market": {
-       "en": "Pyramids were tombs, not markets.",
-       "zh": "金字塔是陵墓，不是市场。"
+      "the Great Pyramid": {
+       "en": "The pyramid is a tomb, not a key to writing.",
+       "zh": "金字塔是陵墓，不是破解文字的钥匙。"
+      },
+      "a papyrus boat": {
+       "en": "A boat did not help with reading.",
+       "zh": "船对读懂文字没有帮助。"
       }
      },
-     "qzh": "金字塔是……",
+     "qzh": "什么帮助人们重新读懂象形文字？",
      "ozh": {
-      "tomb for a pharaoh": "法老的陵墓",
-      "market": "市场"
+      "the Great Pyramid": "大金字塔",
+      "the Rosetta Stone": "罗塞塔石碑",
+      "a papyrus boat": "纸莎草船"
+     }
+    },
+    {
+     "q": "What were most Egyptian houses made of?",
+     "options": [
+      "glass",
+      "mud bricks",
+      "steel"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Mud bricks dried in the sun.",
+      "zh": "晒干的泥砖。"
+     },
+     "wrong": {
+      "glass": {
+       "en": "Glass was rare and costly.",
+       "zh": "玻璃很稀少很贵。"
+      },
+      "steel": {
+       "en": "Steel was not made in ancient Egypt.",
+       "zh": "古埃及不生产钢铁。"
+      }
+     },
+     "qzh": "大多数埃及房子是用什么建的？",
+     "ozh": {
+      "glass": "玻璃",
+      "mud bricks": "泥砖",
+      "steel": "钢铁"
+     }
+    },
+    {
+     "q": "What is senet?",
+     "options": [
+      "a kind of bread",
+      "a very old board game",
+      "a river"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Senet is a board game more than 5000 years old.",
+      "zh": "塞尼特是 5000 多年前的棋盘游戏。"
+     },
+     "wrong": {
+      "a kind of bread": {
+       "en": "Senet is a game, not food.",
+       "zh": "塞尼特是游戏，不是食物。"
+      },
+      "a river": {
+       "en": "The river is the Nile.",
+       "zh": "那条河是尼罗河。"
+      }
+     },
+     "qzh": "塞尼特是什么？",
+     "ozh": {
+      "a kind of bread": "一种面包",
+      "a very old board game": "一种很古老的棋盘游戏",
+      "a river": "一条河"
+     }
+    },
+    {
+     "q": "Why was sailing south on the Nile easy?",
+     "options": [
+      "the river flows south",
+      "the wind usually blew from the north",
+      "people pulled the boats"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The north wind pushed the sails south, while the current carried boats north.",
+      "zh": "北风把帆船推向南，水流把船带向北。"
+     },
+     "wrong": {
+      "the river flows south": {
+       "en": "The Nile flows north.",
+       "zh": "尼罗河向北流。"
+      },
+      "people pulled the boats": {
+       "en": "The wind filled the sails.",
+       "zh": "是风鼓满了船帆。"
+      }
+     },
+     "qzh": "为什么在尼罗河上向南航行很容易？",
+     "ozh": {
+      "the river flows south": "河流向南流",
+      "the wind usually blew from the north": "风通常从北边吹来",
+      "people pulled the boats": "人们拉着船"
+     }
+    },
+    {
+     "q": "How was the Nile flood different from Mesopotamia's floods?",
+     "options": [
+      "it never happened",
+      "it was much more dangerous",
+      "it came at the same time every year"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The Nile flood was regular, so farmers could plan.",
+      "zh": "尼罗河洪水很有规律，农民能做计划。"
+     },
+     "wrong": {
+      "it never happened": {
+       "en": "The Nile flooded every year.",
+       "zh": "尼罗河每年都泛滥。"
+      },
+      "it was much more dangerous": {
+       "en": "Mesopotamia's floods were the wilder ones.",
+       "zh": "美索不达米亚的洪水更猛烈。"
+      }
+     },
+     "qzh": "尼罗河洪水和美索不达米亚的洪水有什么不同？",
+     "ozh": {
+      "it never happened": "从不发生",
+      "it was much more dangerous": "危险得多",
+      "it came at the same time every year": "每年同一时间来"
      }
     }
    ]
@@ -6759,18 +7067,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 1,
+   "newQs": 5,
    "title": {
-    "en": "Day quiz: all of today's modules + 1 new question",
-    "zh": "今日小测：今天所有单元 + 1 道新题"
+    "en": "Day quiz: all of today's modules + 5 new questions",
+    "zh": "今日小测：今天所有单元 + 5 道新题"
    },
    "subtitle": {
-    "en": "6 questions. The ones you get wrong come back at the end.",
-    "zh": "6 道题。做错的题最后会再出现。"
+    "en": "15 questions. The ones you get wrong come back at the end.",
+    "zh": "15 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "Every module you studied today, plus 1 new question you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元，再加 1 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "Every module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元，再加 5 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -6847,6 +7155,296 @@
      }
     },
     {
+     "q": "A rectangle is 7 cm by 4 cm. What is its area?",
+     "options": [
+      "28 cm²",
+      "22 cm",
+      "11 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "7 × 4 = 28 cm².",
+      "zh": "7 × 4 = 28 cm²。"
+     },
+     "wrong": {
+      "22 cm": {
+       "en": "22 cm is the perimeter.",
+       "zh": "22 cm 是周长。"
+      },
+      "11 cm²": {
+       "en": "You added. Area = length × width.",
+       "zh": "你用了加法，面积 = 长 × 宽。"
+      }
+     },
+     "qzh": "一个长方形 7 cm × 4 cm，面积是多少？",
+     "ozh": {
+      "28 cm²": "28 cm²",
+      "22 cm": "22 cm",
+      "11 cm²": "11 cm²"
+     }
+    },
+    {
+     "q": "A rectangle is 7 cm by 4 cm. What is its perimeter?",
+     "options": [
+      "28 cm",
+      "11 cm",
+      "22 cm"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "7 + 4 + 7 + 4 = 22 cm.",
+      "zh": "7 + 4 + 7 + 4 = 22 cm。"
+     },
+     "wrong": {
+      "28 cm": {
+       "en": "28 is the area. Perimeter adds all four sides.",
+       "zh": "28 是面积，周长要把四条边加起来。"
+      },
+      "11 cm": {
+       "en": "That adds only two sides.",
+       "zh": "那只加了两条边。"
+      }
+     },
+     "qzh": "一个长方形 7 cm × 4 cm，周长是多少？",
+     "ozh": {
+      "28 cm": "28 cm",
+      "11 cm": "11 cm",
+      "22 cm": "22 cm"
+     }
+    },
+    {
+     "q": "You want to put a fence around a garden. Do you need area or perimeter?",
+     "options": [
+      "area",
+      "perimeter",
+      "neither"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A fence goes around the edge: perimeter.",
+      "zh": "篱笆围在边上：周长。"
+     },
+     "wrong": {
+      "area": {
+       "en": "Area is for covering the inside, like grass.",
+       "zh": "面积用于铺满里面，比如草。"
+      },
+      "neither": {
+       "en": "A fence goes around, so you need the perimeter.",
+       "zh": "篱笆围一圈，所以需要周长。"
+      }
+     },
+     "qzh": "你要在花园四周围篱笆，需要面积还是周长？",
+     "ozh": {
+      "area": "面积",
+      "perimeter": "周长",
+      "neither": "都不需要"
+     }
+    },
+    {
+     "q": "Area 30 cm², length 6 cm. What is the width?",
+     "options": [
+      "24 cm",
+      "180 cm",
+      "5 cm"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "30 ÷ 6 = 5 cm.",
+      "zh": "30 ÷ 6 = 5 cm。"
+     },
+     "wrong": {
+      "24 cm": {
+       "en": "You subtracted. Divide: 30 ÷ 6.",
+       "zh": "你用了减法，要用除法：30 ÷ 6。"
+      },
+      "180 cm": {
+       "en": "You multiplied. Divide to find the missing side.",
+       "zh": "你用了乘法，求缺的边要用除法。"
+      }
+     },
+     "qzh": "面积 30 cm²，长 6 cm。宽是多少？",
+     "ozh": {
+      "24 cm": "24 cm",
+      "180 cm": "180 cm",
+      "5 cm": "5 cm"
+     }
+    },
+    {
+     "q": "Base 10 cm, height 4 cm. What is the triangle's area?",
+     "options": [
+      "40 cm²",
+      "14 cm²",
+      "20 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "10 × 4 = 40, 40 ÷ 2 = 20 cm².",
+      "zh": "10 × 4 = 40，40 ÷ 2 = 20 cm²。"
+     },
+     "wrong": {
+      "40 cm²": {
+       "en": "That is the rectangle. Divide by 2 for the triangle.",
+       "zh": "那是长方形的面积，三角形要除以 2。"
+      },
+      "14 cm²": {
+       "en": "You added. Multiply, then halve.",
+       "zh": "你用了加法，要先乘再除以 2。"
+      }
+     },
+     "qzh": "底 10 cm，高 4 cm。三角形面积是多少？",
+     "ozh": {
+      "40 cm²": "40 cm²",
+      "14 cm²": "14 cm²",
+      "20 cm²": "20 cm²"
+     }
+    },
+    {
+     "q": "Why do we divide by 2 for a triangle?",
+     "options": [
+      "a triangle is half of a rectangle",
+      "triangles have 2 sides",
+      "to make the number smaller for fun"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Two equal triangles make one rectangle.",
+      "zh": "两个相同的三角形组成一个长方形。"
+     },
+     "wrong": {
+      "triangles have 2 sides": {
+       "en": "Triangles have 3 sides.",
+       "zh": "三角形有 3 条边。"
+      },
+      "to make the number smaller for fun": {
+       "en": "It is because two triangles make one rectangle.",
+       "zh": "是因为两个三角形组成一个长方形。"
+      }
+     },
+     "qzh": "为什么三角形要除以 2？",
+     "ozh": {
+      "a triangle is half of a rectangle": "三角形是长方形的一半",
+      "triangles have 2 sides": "三角形有 2 条边",
+      "to make the number smaller for fun": "为了让数字变小好玩"
+     }
+    },
+    {
+     "q": "An L shape is split into 4 × 2 and 3 × 3. What is the area?",
+     "options": [
+      "72 cm²",
+      "17 cm²",
+      "12 cm²"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "8 + 9 = 17 cm².",
+      "zh": "8 + 9 = 17 cm²。"
+     },
+     "wrong": {
+      "72 cm²": {
+       "en": "Add the two areas. Do not multiply them.",
+       "zh": "两块面积要相加，不是相乘。"
+      },
+      "12 cm²": {
+       "en": "8 + 9 = 17, not 12.",
+       "zh": "8 + 9 = 17，不是 12。"
+      }
+     },
+     "qzh": "一个 L 形分成 4 × 2 和 3 × 3 两块，面积是多少？",
+     "ozh": {
+      "72 cm²": "72 cm²",
+      "17 cm²": "17 cm²",
+      "12 cm²": "12 cm²"
+     }
+    },
+    {
+     "q": "Which unit is used for area?",
+     "options": [
+      "cm²",
+      "cm",
+      "kg"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Area is counted in squares: cm².",
+      "zh": "面积按小方格计：cm²。"
+     },
+     "wrong": {
+      "cm": {
+       "en": "cm is for length and perimeter.",
+       "zh": "cm 是长度和周长的单位。"
+      },
+      "kg": {
+       "en": "kg is for mass.",
+       "zh": "kg 是质量单位。"
+      }
+     },
+     "qzh": "面积用什么单位？",
+     "ozh": {
+      "cm²": "cm²",
+      "cm": "cm",
+      "kg": "kg"
+     }
+    },
+    {
+     "q": "For the height of a triangle, which line do you use?",
+     "options": [
+      "the longest side",
+      "any slanting side",
+      "the line straight up from the base"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The height is at a right angle to the base.",
+      "zh": "高和底边成直角。"
+     },
+     "wrong": {
+      "the longest side": {
+       "en": "The longest side may slant.",
+       "zh": "最长的边可能是斜的。"
+      },
+      "any slanting side": {
+       "en": "The height must make a right angle with the base.",
+       "zh": "高必须和底边成直角。"
+      }
+     },
+     "qzh": "三角形的高用哪条线？",
+     "ozh": {
+      "the longest side": "最长的边",
+      "any slanting side": "任意一条斜边",
+      "the line straight up from the base": "从底边垂直向上的线"
+     }
+    },
+    {
+     "q": "A square has sides of 6 cm. What is its area?",
+     "options": [
+      "24 cm²",
+      "36 cm²",
+      "12 cm²"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "6 × 6 = 36 cm².",
+      "zh": "6 × 6 = 36 cm²。"
+     },
+     "wrong": {
+      "24 cm²": {
+       "en": "24 is the perimeter number. Area = 6 × 6.",
+       "zh": "24 是周长的数，面积 = 6 × 6。"
+      },
+      "12 cm²": {
+       "en": "6 + 6 = 12. Multiply instead.",
+       "zh": "6 + 6 = 12，要用乘法。"
+      }
+     },
+     "qzh": "一个正方形边长 6 cm，面积是多少？",
+     "ozh": {
+      "24 cm²": "24 cm²",
+      "36 cm²": "36 cm²",
+      "12 cm²": "12 cm²"
+     }
+    },
+    {
      "q": "Area is measured in...",
      "options": [
       "cm²",
@@ -6890,29 +7488,6 @@
      "ozh": {
       "15 cm²": "15 cm²",
       "16 cm": "16 cm"
-     }
-    },
-    {
-     "q": "Base 8 cm, height 5 cm. Triangle area = ?",
-     "options": [
-      "40 cm²",
-      "20 cm²"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "8 × 5 = 40. Half of 40 = 20 cm².",
-      "zh": "8 × 5 = 40。40 的一半 = 20 cm²。"
-     },
-     "wrong": {
-      "40 cm²": {
-       "en": "40 cm² is the whole rectangle. A triangle is half: 20 cm².",
-       "zh": "40 cm² 是整个长方形。三角形是一半：20 cm²。"
-      }
-     },
-     "qzh": "底 8 cm，高 5 cm。三角形面积 = ?",
-     "ozh": {
-      "40 cm²": "40 cm²",
-      "20 cm²": "20 cm²"
      }
     }
    ]

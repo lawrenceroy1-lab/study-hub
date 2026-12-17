@@ -60,8 +60,8 @@
     "l-20261222-day"
    ],
    "message": {
-    "en": "⏱ About 13 minutes. 1) Geography: Meanders, Floodplains and Levees: read the pages (about 6 min), then the 5-question quiz. 2) Day quiz: 7 questions, all of today's modules plus 2 new ones. Then have fun with your drawing.",
-    "zh": "⏱ 大约 13 分钟。1）地理：曲流、河漫滩和天然堤：读页面（大约 6 分钟），然后做 5 道题的小测。2）今日小测：7 道题，今天所有单元再加 2 道新题。然后开心地画画吧。"
+    "en": "⏱ About 25 minutes. 1) Geography: Meanders, Floodplains and Levees: read the pages (about 11 min), then the 10-question quiz. 2) Day quiz: 15 questions, all of today's modules plus 5 new ones. Then have fun with your drawing.",
+    "zh": "⏱ 大约 25 分钟。1）地理：曲流、河漫滩和天然堤：读页面（大约 11 分钟），然后做 10 道题的小测。2）今日小测：15 道题，今天所有单元再加 5 道新题。然后开心地画画吧。"
    },
    "modules": [
     {
@@ -74,8 +74,8 @@
       "GE4"
      ],
      "quiz": "mod-20261222-1",
-     "min": 9,
-     "read": 6
+     "min": 17,
+     "read": 11
     }
    ]
   },
@@ -87,8 +87,8 @@
     "zh": "假期（轻松版）：科学：能量的储存与转移"
    },
    "message": {
-    "en": "⏱ About 12 minutes. 1) Science: Energy Stores and Transfers: read the pages (about 6 min), then the 5-question quiz. 2) Day quiz: 6 questions, all of today's modules plus 1 new ones. Then have fun with your drawing.",
-    "zh": "⏱ 大约 12 分钟。1）科学：能量的储存与转移：读页面（大约 6 分钟），然后做 5 道题的小测。2）今日小测：6 道题，今天所有单元再加 1 道新题。然后开心地画画吧。"
+    "en": "⏱ About 24 minutes. 1) Science: Energy Stores and Transfers: read the pages (about 10 min), then the 10-question quiz. 2) Day quiz: 15 questions, all of today's modules plus 5 new ones. Then have fun with your drawing.",
+    "zh": "⏱ 大约 24 分钟。1）科学：能量的储存与转移：读页面（大约 10 分钟），然后做 10 道题的小测。2）今日小测：15 道题，今天所有单元再加 5 道新题。然后开心地画画吧。"
    },
    "book": [
     "E4"
@@ -104,8 +104,8 @@
       "E4"
      ],
      "quiz": "mod-20261223-1",
-     "min": 9,
-     "read": 6
+     "min": 16,
+     "read": 10
     }
    ],
    "activities": [
@@ -2193,8 +2193,8 @@
     "zh": "小测：地理：曲流、河漫滩和天然堤"
    },
    "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
@@ -2293,62 +2293,212 @@
      }
     },
     {
-     "q": "Where would you find a river cliff?",
-     "qzh": "在哪里能找到河岸崖？",
+     "q": "Why is water faster on the outside of a meander?",
      "options": [
-      "on the outside of a meander",
-      "on the inside of a meander",
-      "at the source"
+      "it has further to travel and the channel is deeper",
+      "the wind pushes it",
+      "it is going downhill more steeply only there"
      ],
      "answer": 0,
-     "ozh": {
-      "on the outside of a meander": "曲流外侧",
-      "on the inside of a meander": "曲流内侧",
-      "at the source": "源头"
-     },
      "why": {
-      "en": "The fast water on the outside of the bend erodes the bank into a steep cliff.",
-      "zh": "弯道外侧的快速水流把河岸侵蚀成陡崖。"
+      "en": "The outside of a bend is deeper and longer, so the water moves faster.",
+      "zh": "弯道外侧更深、路程更长，所以水流更快。"
      },
      "wrong": {
-      "on the inside of a meander": {
-       "en": "The inside has a gentle slip-off slope.",
-       "zh": "内侧是平缓的滑走坡。"
+      "the wind pushes it": {
+       "en": "Wind is not the reason. The shape of the bend is.",
+       "zh": "原因不是风，而是弯道的形状。"
       },
-      "at the source": {
-       "en": "Meanders are not found at the source.",
-       "zh": "源头没有曲流。"
+      "it is going downhill more steeply only there": {
+       "en": "The slope is the same. The bend makes the difference.",
+       "zh": "坡度一样，是弯道造成了差别。"
       }
+     },
+     "qzh": "为什么曲流外侧水流更快？",
+     "ozh": {
+      "it has further to travel and the channel is deeper": "路程更长，河道更深",
+      "the wind pushes it": "风推着它",
+      "it is going downhill more steeply only there": "只有那里坡更陡"
      },
      "auto": true
     },
     {
-     "q": "Which of these is a lower course landform?",
-     "qzh": "哪个是下游地貌？",
+     "q": "What is lateral erosion?",
      "options": [
-      "levee",
-      "waterfall",
-      "interlocking spur"
+      "erosion downwards into the bed",
+      "dropping material",
+      "erosion sideways into the banks"
      ],
-     "answer": 0,
-     "ozh": {
-      "levee": "天然堤",
-      "waterfall": "瀑布",
-      "interlocking spur": "交错山嘴"
-     },
+     "answer": 2,
      "why": {
-      "en": "Levees form on the wide, flat floodplain of the lower course.",
-      "zh": "天然堤形成在下游宽阔平坦的河漫滩上。"
+      "en": "Lateral means sideways: the river wears away its banks.",
+      "zh": "侧向就是横向：河流侵蚀河岸。"
      },
      "wrong": {
-      "waterfall": {
+      "erosion downwards into the bed": {
+       "en": "That is vertical erosion.",
+       "zh": "那是垂直侵蚀。"
+      },
+      "dropping material": {
+       "en": "That is deposition.",
+       "zh": "那是沉积。"
+      }
+     },
+     "qzh": "什么是侧向侵蚀？",
+     "ozh": {
+      "erosion downwards into the bed": "向河床的向下侵蚀",
+      "dropping material": "放下物质",
+      "erosion sideways into the banks": "向两岸的横向侵蚀"
+     },
+     "auto": true
+    },
+    {
+     "q": "What is the first step in forming an oxbow lake?",
+     "options": [
+      "the neck of a meander gets narrow",
+      "the lake dries up",
+      "a waterfall forms"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Erosion on two outside bends makes the neck narrow first.",
+      "zh": "两个外弯的侵蚀先让颈部变窄。"
+     },
+     "wrong": {
+      "the lake dries up": {
+       "en": "Drying up happens at the very end.",
+       "zh": "干涸是最后才发生的。"
+      },
+      "a waterfall forms": {
        "en": "Waterfalls are upper course landforms.",
        "zh": "瀑布是上游地貌。"
-      },
-      "interlocking spur": {
-       "en": "Interlocking spurs are in the upper course.",
-       "zh": "交错山嘴在上游。"
       }
+     },
+     "qzh": "形成牛轭湖的第一步是什么？",
+     "ozh": {
+      "the neck of a meander gets narrow": "曲流颈部变窄",
+      "the lake dries up": "湖泊干涸",
+      "a waterfall forms": "形成瀑布"
+     },
+     "auto": true
+    },
+    {
+     "q": "What seals off the old loop to make an oxbow lake?",
+     "options": [
+      "deposition",
+      "erosion",
+      "people build a wall"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Deposition blocks the ends of the old loop.",
+      "zh": "沉积堵住了旧河湾的两端。"
+     },
+     "wrong": {
+      "erosion": {
+       "en": "Erosion cuts the neck. Deposition seals the loop.",
+       "zh": "侵蚀切穿颈部，沉积封住河湾。"
+      },
+      "people build a wall": {
+       "en": "It is natural, not built.",
+       "zh": "这是自然形成的，不是人修的。"
+      }
+     },
+     "qzh": "什么把旧河湾封住形成牛轭湖？",
+     "ozh": {
+      "deposition": "沉积",
+      "erosion": "侵蚀",
+      "people build a wall": "人们修墙"
+     },
+     "auto": true
+    },
+    {
+     "q": "Give one advantage of living on a floodplain.",
+     "options": [
+      "fertile soil for farming",
+      "it never floods",
+      "it is very steep"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Floods leave silt, so the soil is fertile.",
+      "zh": "洪水留下淤泥，所以土壤肥沃。"
+     },
+     "wrong": {
+      "it never floods": {
+       "en": "Floodplains DO flood. That is how they formed.",
+       "zh": "泛滥平原会发洪水，它就是这样形成的。"
+      },
+      "it is very steep": {
+       "en": "Floodplains are flat.",
+       "zh": "泛滥平原是平的。"
+      }
+     },
+     "qzh": "住在泛滥平原上的一个好处是什么？",
+     "ozh": {
+      "fertile soil for farming": "土壤肥沃适合耕种",
+      "it never floods": "从不发洪水",
+      "it is very steep": "地势很陡"
+     },
+     "auto": true
+    },
+    {
+     "q": "Which city is built on the floodplain of the Chao Phraya?",
+     "options": [
+      "Chiang Mai",
+      "Phuket",
+      "Bangkok"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Bangkok sits on the low, flat floodplain near the river mouth.",
+      "zh": "曼谷位于河口附近低平的泛滥平原上。"
+     },
+     "wrong": {
+      "Chiang Mai": {
+       "en": "Chiang Mai is on the Ping River in the north.",
+       "zh": "清迈在北部的宾河边。"
+      },
+      "Phuket": {
+       "en": "Phuket is an island.",
+       "zh": "普吉是个岛。"
+      }
+     },
+     "qzh": "哪座城市建在湄南河的泛滥平原上？",
+     "ozh": {
+      "Chiang Mai": "清迈",
+      "Phuket": "普吉",
+      "Bangkok": "曼谷"
+     },
+     "auto": true
+    },
+    {
+     "q": "How can planting trees reduce flooding?",
+     "options": [
+      "trees soak up water and slow it down",
+      "trees make it stop raining",
+      "trees block the river completely"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Roots and leaves hold water back, so less reaches the river at once.",
+      "zh": "根和叶留住水，让水不会一下子流进河里。"
+     },
+     "wrong": {
+      "trees make it stop raining": {
+       "en": "Trees cannot stop rain.",
+       "zh": "树不能让雨停下。"
+      },
+      "trees block the river completely": {
+       "en": "They slow water on the land, not block the river.",
+       "zh": "树减缓地面的水，不是挡住河流。"
+      }
+     },
+     "qzh": "植树怎样减少洪水？",
+     "ozh": {
+      "trees soak up water and slow it down": "树吸收水并减缓水流",
+      "trees make it stop raining": "树让雨停下",
+      "trees block the river completely": "树完全挡住河流"
      },
      "auto": true
     }
@@ -2703,8 +2853,8 @@
     "zh": "小测：科学：能量的储存与转移"
    },
    "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
@@ -2822,62 +2972,212 @@
      }
     },
     {
-     "q": "A stretched rubber band stores energy in which store?",
-     "qzh": "一根拉长的橡皮筋把能量存在哪种储存方式里？",
+     "q": "Food is a store of which kind of energy?",
      "options": [
-      "elastic",
+      "chemical",
       "kinetic",
-      "chemical"
+      "elastic"
      ],
      "answer": 0,
-     "ozh": {
-      "elastic": "弹性势能",
-      "kinetic": "动能",
-      "chemical": "化学能"
-     },
      "why": {
-      "en": "Anything stretched or squashed has energy in its elastic store.",
-      "zh": "任何被拉长或压缩的东西都有弹性势能。"
+      "en": "Food, fuel and batteries are chemical stores.",
+      "zh": "食物、燃料和电池都是化学能储存。"
      },
      "wrong": {
       "kinetic": {
-       "en": "Kinetic is for moving things. The band is still while you hold it stretched.",
-       "zh": "动能是运动物体的。你拉着它时橡皮筋是静止的。"
+       "en": "Kinetic is energy of moving things.",
+       "zh": "动能是运动物体的能量。"
       },
-      "chemical": {
-       "en": "Chemical stores are in food, fuels and batteries, not in a stretched band.",
-       "zh": "化学能在食物、燃料和电池里，不在拉长的橡皮筋里。"
+      "elastic": {
+       "en": "Elastic is in stretched or squashed things.",
+       "zh": "弹性势能在被拉伸或压缩的物体里。"
       }
+     },
+     "qzh": "食物储存的是哪种能量？",
+     "ozh": {
+      "chemical": "化学能",
+      "kinetic": "动能",
+      "elastic": "弹性势能"
      },
      "auto": true
     },
     {
-     "q": "When you lift a bag onto a high shelf, energy goes into which store of the bag?",
-     "qzh": "你把一个包举到高架子上，能量进入包的哪种储存方式？",
+     "q": "Why do bike brakes get warm?",
      "options": [
-      "gravitational potential",
-      "elastic",
-      "nuclear"
+      "kinetic energy is transferred to the thermal store",
+      "the sun heats them",
+      "electricity flows through them"
      ],
      "answer": 0,
-     "ozh": {
-      "gravitational potential": "重力势能",
-      "elastic": "弹性势能",
-      "nuclear": "核能"
-     },
      "why": {
-      "en": "The bag is now higher up, so it has more energy in its gravitational potential store.",
-      "zh": "包被举得更高了，所以它的重力势能更多了。"
+      "en": "Friction transfers kinetic energy to the thermal store of the brakes.",
+      "zh": "摩擦把动能转移到刹车片的热能。"
      },
      "wrong": {
-      "elastic": {
-       "en": "Nothing is stretched or squashed. The bag is raised up.",
-       "zh": "没有东西被拉长或压缩。包是被举高了。"
+      "the sun heats them": {
+       "en": "They get warm even at night.",
+       "zh": "晚上刹车也会发热。"
       },
-      "nuclear": {
-       "en": "Nuclear stores are inside atoms and do not change when you lift something.",
-       "zh": "核能在原子内部，举起东西不会改变它。"
+      "electricity flows through them": {
+       "en": "Bike brakes use friction, not electricity.",
+       "zh": "自行车刹车靠摩擦，不是电。"
       }
+     },
+     "qzh": "为什么自行车刹车会变热？",
+     "ozh": {
+      "kinetic energy is transferred to the thermal store": "动能转移到了热能储存",
+      "the sun heats them": "太阳晒热了",
+      "electricity flows through them": "有电流过"
+     },
+     "auto": true
+    },
+    {
+     "q": "At the top of a roller coaster, the cars have a big store of...",
+     "options": [
+      "nuclear energy",
+      "sound energy",
+      "gravitational potential energy"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Raised up high means a big gravitational potential store.",
+      "zh": "被升高就有大量重力势能。"
+     },
+     "wrong": {
+      "nuclear energy": {
+       "en": "Nuclear energy is inside atoms.",
+       "zh": "核能在原子内部。"
+      },
+      "sound energy": {
+       "en": "Sound is a way energy is transferred, not the main store here.",
+       "zh": "声音是能量转移的方式，不是这里的主要储存。"
+      }
+     },
+     "qzh": "过山车在最高点时有大量的……",
+     "ozh": {
+      "nuclear energy": "核能",
+      "sound energy": "声能",
+      "gravitational potential energy": "重力势能"
+     },
+     "auto": true
+    },
+    {
+     "q": "In a Sankey diagram, what does the width of an arrow show?",
+     "options": [
+      "how fast the energy moves",
+      "the colour of the light",
+      "how much energy"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A wider arrow means more energy.",
+      "zh": "箭头越宽表示能量越多。"
+     },
+     "wrong": {
+      "how fast the energy moves": {
+       "en": "Width shows amount, not speed.",
+       "zh": "宽度表示多少，不表示速度。"
+      },
+      "the colour of the light": {
+       "en": "Width has nothing to do with colour.",
+       "zh": "宽度和颜色无关。"
+      }
+     },
+     "qzh": "桑基图中箭头的宽度表示什么？",
+     "ozh": {
+      "how fast the energy moves": "能量移动的速度",
+      "the colour of the light": "光的颜色",
+      "how much energy": "能量的多少"
+     },
+     "auto": true
+    },
+    {
+     "q": "A lamp takes in 50 J and gives 10 J of light. How much is wasted?",
+     "options": [
+      "40 J",
+      "60 J",
+      "10 J"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "50 − 10 = 40 J wasted, mostly as heat.",
+      "zh": "50 − 10 = 40 J 被浪费，主要变成热。"
+     },
+     "wrong": {
+      "60 J": {
+       "en": "You added. Wasted = in − useful.",
+       "zh": "你用了加法。浪费 = 输入 − 有用。"
+      },
+      "10 J": {
+       "en": "10 J is the useful light, not the waste.",
+       "zh": "10 J 是有用的光，不是浪费的。"
+      }
+     },
+     "qzh": "一盏灯输入 50 J，发出 10 J 的光。浪费了多少？",
+     "ozh": {
+      "40 J": "40 J",
+      "60 J": "60 J",
+      "10 J": "10 J"
+     },
+     "auto": true
+    },
+    {
+     "q": "What is the efficiency of a lamp that turns 50 J into 10 J of light?",
+     "options": [
+      "20%",
+      "40%",
+      "5%"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "10 ÷ 50 × 100% = 20%.",
+      "zh": "10 ÷ 50 × 100% = 20%。"
+     },
+     "wrong": {
+      "40%": {
+       "en": "40 J is the waste. Efficiency uses the useful 10 J.",
+       "zh": "40 J 是浪费的，效率要用有用的 10 J。"
+      },
+      "5%": {
+       "en": "10 ÷ 50 = 0.2, which is 20%.",
+       "zh": "10 ÷ 50 = 0.2，就是 20%。"
+      }
+     },
+     "qzh": "一盏灯把 50 J 变成 10 J 的光，效率是多少？",
+     "ozh": {
+      "20%": "20%",
+      "40%": "40%",
+      "5%": "5%"
+     },
+     "auto": true
+    },
+    {
+     "q": "What does insulation do?",
+     "options": [
+      "slows heat moving in or out",
+      "makes electricity",
+      "makes rooms brighter"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Insulation slows the transfer of heat through walls and roofs.",
+      "zh": "隔热层减缓热量通过墙和屋顶的传递。"
+     },
+     "wrong": {
+      "makes electricity": {
+       "en": "Insulation does not make electricity.",
+       "zh": "隔热层不发电。"
+      },
+      "makes rooms brighter": {
+       "en": "It is about heat, not light.",
+       "zh": "它关乎热量，不是光。"
+      }
+     },
+     "qzh": "隔热层有什么作用？",
+     "ozh": {
+      "slows heat moving in or out": "减缓热量进出",
+      "makes electricity": "发电",
+      "makes rooms brighter": "让房间更亮"
      },
      "auto": true
     }
@@ -3718,18 +4018,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 2,
+   "newQs": 5,
    "title": {
-    "en": "Day quiz: all of today's modules + 2 new questions",
-    "zh": "今日小测：今天所有单元 + 2 道新题"
+    "en": "Day quiz: all of today's modules + 5 new questions",
+    "zh": "今日小测：今天所有单元 + 5 道新题"
    },
    "subtitle": {
-    "en": "7 questions. The ones you get wrong come back at the end.",
-    "zh": "7 道题。做错的题最后会再出现。"
+    "en": "15 questions. The ones you get wrong come back at the end.",
+    "zh": "15 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "Every module you studied today, plus 2 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元，再加 2 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "Every module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元，再加 5 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -3824,6 +4124,296 @@
      }
     },
     {
+     "q": "Why is water faster on the outside of a meander?",
+     "options": [
+      "it has further to travel and the channel is deeper",
+      "the wind pushes it",
+      "it is going downhill more steeply only there"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "The outside of a bend is deeper and longer, so the water moves faster.",
+      "zh": "弯道外侧更深、路程更长，所以水流更快。"
+     },
+     "wrong": {
+      "the wind pushes it": {
+       "en": "Wind is not the reason. The shape of the bend is.",
+       "zh": "原因不是风，而是弯道的形状。"
+      },
+      "it is going downhill more steeply only there": {
+       "en": "The slope is the same. The bend makes the difference.",
+       "zh": "坡度一样，是弯道造成了差别。"
+      }
+     },
+     "qzh": "为什么曲流外侧水流更快？",
+     "ozh": {
+      "it has further to travel and the channel is deeper": "路程更长，河道更深",
+      "the wind pushes it": "风推着它",
+      "it is going downhill more steeply only there": "只有那里坡更陡"
+     }
+    },
+    {
+     "q": "What is lateral erosion?",
+     "options": [
+      "erosion downwards into the bed",
+      "dropping material",
+      "erosion sideways into the banks"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Lateral means sideways: the river wears away its banks.",
+      "zh": "侧向就是横向：河流侵蚀河岸。"
+     },
+     "wrong": {
+      "erosion downwards into the bed": {
+       "en": "That is vertical erosion.",
+       "zh": "那是垂直侵蚀。"
+      },
+      "dropping material": {
+       "en": "That is deposition.",
+       "zh": "那是沉积。"
+      }
+     },
+     "qzh": "什么是侧向侵蚀？",
+     "ozh": {
+      "erosion downwards into the bed": "向河床的向下侵蚀",
+      "dropping material": "放下物质",
+      "erosion sideways into the banks": "向两岸的横向侵蚀"
+     }
+    },
+    {
+     "q": "What is the first step in forming an oxbow lake?",
+     "options": [
+      "the neck of a meander gets narrow",
+      "the lake dries up",
+      "a waterfall forms"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Erosion on two outside bends makes the neck narrow first.",
+      "zh": "两个外弯的侵蚀先让颈部变窄。"
+     },
+     "wrong": {
+      "the lake dries up": {
+       "en": "Drying up happens at the very end.",
+       "zh": "干涸是最后才发生的。"
+      },
+      "a waterfall forms": {
+       "en": "Waterfalls are upper course landforms.",
+       "zh": "瀑布是上游地貌。"
+      }
+     },
+     "qzh": "形成牛轭湖的第一步是什么？",
+     "ozh": {
+      "the neck of a meander gets narrow": "曲流颈部变窄",
+      "the lake dries up": "湖泊干涸",
+      "a waterfall forms": "形成瀑布"
+     }
+    },
+    {
+     "q": "What seals off the old loop to make an oxbow lake?",
+     "options": [
+      "deposition",
+      "erosion",
+      "people build a wall"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Deposition blocks the ends of the old loop.",
+      "zh": "沉积堵住了旧河湾的两端。"
+     },
+     "wrong": {
+      "erosion": {
+       "en": "Erosion cuts the neck. Deposition seals the loop.",
+       "zh": "侵蚀切穿颈部，沉积封住河湾。"
+      },
+      "people build a wall": {
+       "en": "It is natural, not built.",
+       "zh": "这是自然形成的，不是人修的。"
+      }
+     },
+     "qzh": "什么把旧河湾封住形成牛轭湖？",
+     "ozh": {
+      "deposition": "沉积",
+      "erosion": "侵蚀",
+      "people build a wall": "人们修墙"
+     }
+    },
+    {
+     "q": "Give one advantage of living on a floodplain.",
+     "options": [
+      "fertile soil for farming",
+      "it never floods",
+      "it is very steep"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Floods leave silt, so the soil is fertile.",
+      "zh": "洪水留下淤泥，所以土壤肥沃。"
+     },
+     "wrong": {
+      "it never floods": {
+       "en": "Floodplains DO flood. That is how they formed.",
+       "zh": "泛滥平原会发洪水，它就是这样形成的。"
+      },
+      "it is very steep": {
+       "en": "Floodplains are flat.",
+       "zh": "泛滥平原是平的。"
+      }
+     },
+     "qzh": "住在泛滥平原上的一个好处是什么？",
+     "ozh": {
+      "fertile soil for farming": "土壤肥沃适合耕种",
+      "it never floods": "从不发洪水",
+      "it is very steep": "地势很陡"
+     }
+    },
+    {
+     "q": "Which city is built on the floodplain of the Chao Phraya?",
+     "options": [
+      "Chiang Mai",
+      "Phuket",
+      "Bangkok"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Bangkok sits on the low, flat floodplain near the river mouth.",
+      "zh": "曼谷位于河口附近低平的泛滥平原上。"
+     },
+     "wrong": {
+      "Chiang Mai": {
+       "en": "Chiang Mai is on the Ping River in the north.",
+       "zh": "清迈在北部的宾河边。"
+      },
+      "Phuket": {
+       "en": "Phuket is an island.",
+       "zh": "普吉是个岛。"
+      }
+     },
+     "qzh": "哪座城市建在湄南河的泛滥平原上？",
+     "ozh": {
+      "Chiang Mai": "清迈",
+      "Phuket": "普吉",
+      "Bangkok": "曼谷"
+     }
+    },
+    {
+     "q": "How can planting trees reduce flooding?",
+     "options": [
+      "trees soak up water and slow it down",
+      "trees make it stop raining",
+      "trees block the river completely"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Roots and leaves hold water back, so less reaches the river at once.",
+      "zh": "根和叶留住水，让水不会一下子流进河里。"
+     },
+     "wrong": {
+      "trees make it stop raining": {
+       "en": "Trees cannot stop rain.",
+       "zh": "树不能让雨停下。"
+      },
+      "trees block the river completely": {
+       "en": "They slow water on the land, not block the river.",
+       "zh": "树减缓地面的水，不是挡住河流。"
+      }
+     },
+     "qzh": "植树怎样减少洪水？",
+     "ozh": {
+      "trees soak up water and slow it down": "树吸收水并减缓水流",
+      "trees make it stop raining": "树让雨停下",
+      "trees block the river completely": "树完全挡住河流"
+     }
+    },
+    {
+     "q": "Where is a slip-off slope?",
+     "options": [
+      "on the outside of a meander",
+      "on the inside of a meander",
+      "at a waterfall"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Slow water on the inside deposits a gentle slope.",
+      "zh": "内侧慢水沉积出平缓的坡。"
+     },
+     "wrong": {
+      "on the outside of a meander": {
+       "en": "The outside has a steep river cliff.",
+       "zh": "外侧是陡峭的河崖。"
+      },
+      "at a waterfall": {
+       "en": "Slip-off slopes are on meanders.",
+       "zh": "滑走坡在曲流处。"
+      }
+     },
+     "qzh": "滑走坡在哪里？",
+     "ozh": {
+      "on the outside of a meander": "曲流外侧",
+      "on the inside of a meander": "曲流内侧",
+      "at a waterfall": "瀑布处"
+     }
+    },
+    {
+     "q": "Why might a town leave its floodplain as parks?",
+     "options": [
+      "so floods do less damage",
+      "because parks are cheaper than houses to sell",
+      "because grass stops rain"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "If a park floods, no homes are damaged.",
+      "zh": "公园被淹了，也没有房子受损。"
+     },
+     "wrong": {
+      "because parks are cheaper than houses to sell": {
+       "en": "It is about flood safety, not selling.",
+       "zh": "这关乎防洪安全，不是买卖。"
+      },
+      "because grass stops rain": {
+       "en": "Grass does not stop rain.",
+       "zh": "草不能挡雨。"
+      }
+     },
+     "qzh": "为什么城镇会把泛滥平原留作公园？",
+     "ozh": {
+      "so floods do less damage": "让洪水造成的损失更少",
+      "because parks are cheaper than houses to sell": "因为公园比房子好卖",
+      "because grass stops rain": "因为草能挡雨"
+     }
+    },
+    {
+     "q": "How does a meander move over many years?",
+     "options": [
+      "it does not move",
+      "sideways across the valley",
+      "straight up into the hills"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Erosion on the outside and deposition on the inside shift it sideways.",
+      "zh": "外侧侵蚀、内侧沉积，让它横向移动。"
+     },
+     "wrong": {
+      "it does not move": {
+       "en": "Erosion and deposition keep changing its shape.",
+       "zh": "侵蚀和沉积不断改变它的形状。"
+      },
+      "straight up into the hills": {
+       "en": "Rivers do not flow uphill.",
+       "zh": "河流不会往上流。"
+      }
+     },
+     "qzh": "多年以后曲流怎样移动？",
+     "ozh": {
+      "it does not move": "不移动",
+      "sideways across the valley": "在河谷中横向移动",
+      "straight up into the hills": "直接往山上移"
+     }
+    },
+    {
      "q": "Where would you find a river cliff?",
      "qzh": "在哪里能找到河岸崖？",
      "options": [
@@ -3880,64 +4470,6 @@
        "zh": "交错山嘴在上游。"
       }
      }
-    },
-    {
-     "q": "What is an estuary?",
-     "qzh": "什么是河口湾？",
-     "options": [
-      "the mouth of a river where fresh water mixes with tidal sea water",
-      "a lake left by a meander",
-      "the edge of a drainage basin"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the mouth of a river where fresh water mixes with tidal sea water": "淡水与潮汐海水混合的河口",
-      "a lake left by a meander": "曲流留下的湖",
-      "the edge of a drainage basin": "流域的边缘"
-     },
-     "why": {
-      "en": "At an estuary the river meets the sea, and the tide goes in and out, mixing fresh and salt water.",
-      "zh": "在河口湾，河流与大海相接，潮水涨落，淡水和咸水混合。"
-     },
-     "wrong": {
-      "a lake left by a meander": {
-       "en": "That is an oxbow lake.",
-       "zh": "那是牛轭湖。"
-      },
-      "the edge of a drainage basin": {
-       "en": "That is the watershed.",
-       "zh": "那是分水岭。"
-      }
-     }
-    },
-    {
-     "q": "Why is the heaviest material dropped right next to the river in a flood?",
-     "qzh": "为什么洪水时最重的物质放在紧挨河边的地方？",
-     "options": [
-      "the water slows down as soon as it leaves the channel",
-      "the water speeds up on the floodplain",
-      "heavy material floats"
-     ],
-     "answer": 0,
-     "ozh": {
-      "the water slows down as soon as it leaves the channel": "水一离开河道就变慢",
-      "the water speeds up on the floodplain": "水在河漫滩上变快",
-      "heavy material floats": "重的物质会浮起来"
-     },
-     "why": {
-      "en": "Leaving the deep channel, the water spreads out, becomes shallow and slows, so it drops the heaviest load first.",
-      "zh": "离开深河道后，水散开变浅变慢，所以先放下最重的负载。"
-     },
-     "wrong": {
-      "the water speeds up on the floodplain": {
-       "en": "It slows down, which is why it deposits.",
-       "zh": "水是变慢，所以才沉积。"
-      },
-      "heavy material floats": {
-       "en": "Heavy material sinks first.",
-       "zh": "重的物质先沉下去。"
-      }
-     }
     }
    ]
   },
@@ -3947,18 +4479,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 1,
+   "newQs": 5,
    "title": {
-    "en": "Day quiz: all of today's modules + 1 new question",
-    "zh": "今日小测：今天所有单元 + 1 道新题"
+    "en": "Day quiz: all of today's modules + 5 new questions",
+    "zh": "今日小测：今天所有单元 + 5 道新题"
    },
    "subtitle": {
-    "en": "6 questions. The ones you get wrong come back at the end.",
-    "zh": "6 道题。做错的题最后会再出现。"
+    "en": "15 questions. The ones you get wrong come back at the end.",
+    "zh": "15 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "Every module you studied today, plus 1 new question you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元，再加 1 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "Every module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元，再加 5 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -4072,6 +4604,296 @@
      }
     },
     {
+     "q": "Food is a store of which kind of energy?",
+     "options": [
+      "chemical",
+      "kinetic",
+      "elastic"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Food, fuel and batteries are chemical stores.",
+      "zh": "食物、燃料和电池都是化学能储存。"
+     },
+     "wrong": {
+      "kinetic": {
+       "en": "Kinetic is energy of moving things.",
+       "zh": "动能是运动物体的能量。"
+      },
+      "elastic": {
+       "en": "Elastic is in stretched or squashed things.",
+       "zh": "弹性势能在被拉伸或压缩的物体里。"
+      }
+     },
+     "qzh": "食物储存的是哪种能量？",
+     "ozh": {
+      "chemical": "化学能",
+      "kinetic": "动能",
+      "elastic": "弹性势能"
+     }
+    },
+    {
+     "q": "Why do bike brakes get warm?",
+     "options": [
+      "kinetic energy is transferred to the thermal store",
+      "the sun heats them",
+      "electricity flows through them"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Friction transfers kinetic energy to the thermal store of the brakes.",
+      "zh": "摩擦把动能转移到刹车片的热能。"
+     },
+     "wrong": {
+      "the sun heats them": {
+       "en": "They get warm even at night.",
+       "zh": "晚上刹车也会发热。"
+      },
+      "electricity flows through them": {
+       "en": "Bike brakes use friction, not electricity.",
+       "zh": "自行车刹车靠摩擦，不是电。"
+      }
+     },
+     "qzh": "为什么自行车刹车会变热？",
+     "ozh": {
+      "kinetic energy is transferred to the thermal store": "动能转移到了热能储存",
+      "the sun heats them": "太阳晒热了",
+      "electricity flows through them": "有电流过"
+     }
+    },
+    {
+     "q": "At the top of a roller coaster, the cars have a big store of...",
+     "options": [
+      "nuclear energy",
+      "sound energy",
+      "gravitational potential energy"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Raised up high means a big gravitational potential store.",
+      "zh": "被升高就有大量重力势能。"
+     },
+     "wrong": {
+      "nuclear energy": {
+       "en": "Nuclear energy is inside atoms.",
+       "zh": "核能在原子内部。"
+      },
+      "sound energy": {
+       "en": "Sound is a way energy is transferred, not the main store here.",
+       "zh": "声音是能量转移的方式，不是这里的主要储存。"
+      }
+     },
+     "qzh": "过山车在最高点时有大量的……",
+     "ozh": {
+      "nuclear energy": "核能",
+      "sound energy": "声能",
+      "gravitational potential energy": "重力势能"
+     }
+    },
+    {
+     "q": "In a Sankey diagram, what does the width of an arrow show?",
+     "options": [
+      "how fast the energy moves",
+      "the colour of the light",
+      "how much energy"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "A wider arrow means more energy.",
+      "zh": "箭头越宽表示能量越多。"
+     },
+     "wrong": {
+      "how fast the energy moves": {
+       "en": "Width shows amount, not speed.",
+       "zh": "宽度表示多少，不表示速度。"
+      },
+      "the colour of the light": {
+       "en": "Width has nothing to do with colour.",
+       "zh": "宽度和颜色无关。"
+      }
+     },
+     "qzh": "桑基图中箭头的宽度表示什么？",
+     "ozh": {
+      "how fast the energy moves": "能量移动的速度",
+      "the colour of the light": "光的颜色",
+      "how much energy": "能量的多少"
+     }
+    },
+    {
+     "q": "A lamp takes in 50 J and gives 10 J of light. How much is wasted?",
+     "options": [
+      "40 J",
+      "60 J",
+      "10 J"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "50 − 10 = 40 J wasted, mostly as heat.",
+      "zh": "50 − 10 = 40 J 被浪费，主要变成热。"
+     },
+     "wrong": {
+      "60 J": {
+       "en": "You added. Wasted = in − useful.",
+       "zh": "你用了加法。浪费 = 输入 − 有用。"
+      },
+      "10 J": {
+       "en": "10 J is the useful light, not the waste.",
+       "zh": "10 J 是有用的光，不是浪费的。"
+      }
+     },
+     "qzh": "一盏灯输入 50 J，发出 10 J 的光。浪费了多少？",
+     "ozh": {
+      "40 J": "40 J",
+      "60 J": "60 J",
+      "10 J": "10 J"
+     }
+    },
+    {
+     "q": "What is the efficiency of a lamp that turns 50 J into 10 J of light?",
+     "options": [
+      "20%",
+      "40%",
+      "5%"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "10 ÷ 50 × 100% = 20%.",
+      "zh": "10 ÷ 50 × 100% = 20%。"
+     },
+     "wrong": {
+      "40%": {
+       "en": "40 J is the waste. Efficiency uses the useful 10 J.",
+       "zh": "40 J 是浪费的，效率要用有用的 10 J。"
+      },
+      "5%": {
+       "en": "10 ÷ 50 = 0.2, which is 20%.",
+       "zh": "10 ÷ 50 = 0.2，就是 20%。"
+      }
+     },
+     "qzh": "一盏灯把 50 J 变成 10 J 的光，效率是多少？",
+     "ozh": {
+      "20%": "20%",
+      "40%": "40%",
+      "5%": "5%"
+     }
+    },
+    {
+     "q": "What does insulation do?",
+     "options": [
+      "slows heat moving in or out",
+      "makes electricity",
+      "makes rooms brighter"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Insulation slows the transfer of heat through walls and roofs.",
+      "zh": "隔热层减缓热量通过墙和屋顶的传递。"
+     },
+     "wrong": {
+      "makes electricity": {
+       "en": "Insulation does not make electricity.",
+       "zh": "隔热层不发电。"
+      },
+      "makes rooms brighter": {
+       "en": "It is about heat, not light.",
+       "zh": "它关乎热量，不是光。"
+      }
+     },
+     "qzh": "隔热层有什么作用？",
+     "ozh": {
+      "slows heat moving in or out": "减缓热量进出",
+      "makes electricity": "发电",
+      "makes rooms brighter": "让房间更亮"
+     }
+    },
+    {
+     "q": "Charging a phone moves energy into which store?",
+     "options": [
+      "the kinetic store of the phone",
+      "the chemical store of the battery",
+      "the elastic store of the cable"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Electricity transfers energy to the battery's chemical store.",
+      "zh": "电能转移到电池的化学能。"
+     },
+     "wrong": {
+      "the kinetic store of the phone": {
+       "en": "The phone is not moving while it charges.",
+       "zh": "充电时手机没有动。"
+      },
+      "the elastic store of the cable": {
+       "en": "The cable is not stretched.",
+       "zh": "数据线没有被拉伸。"
+      }
+     },
+     "qzh": "给手机充电，能量进入哪种储存？",
+     "ozh": {
+      "the kinetic store of the phone": "手机的动能",
+      "the chemical store of the battery": "电池的化学能",
+      "the elastic store of the cable": "数据线的弹性势能"
+     }
+    },
+    {
+     "q": "Which is a way energy is transferred?",
+     "options": [
+      "by thermal store",
+      "by kinetic store",
+      "by heating"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The four transfers: heating, forces, electricity and waves.",
+      "zh": "四种转移方式：加热、力、电和波。"
+     },
+     "wrong": {
+      "by thermal store": {
+       "en": "A store is where energy is kept, not how it moves.",
+       "zh": "储存是能量存放的地方，不是移动方式。"
+      },
+      "by kinetic store": {
+       "en": "Kinetic is a store, not a transfer.",
+       "zh": "动能是储存，不是转移。"
+      }
+     },
+     "qzh": "下面哪个是能量转移的方式？",
+     "ozh": {
+      "by thermal store": "通过热能储存",
+      "by kinetic store": "通过动能储存",
+      "by heating": "通过加热"
+     }
+    },
+    {
+     "q": "Why is setting air conditioning to 26 °C better than 20 °C?",
+     "options": [
+      "it makes the room hotter than outside",
+      "it uses much less energy",
+      "it uses more energy"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The less it has to cool, the less energy it uses.",
+      "zh": "需要降温越少，用电越少。"
+     },
+     "wrong": {
+      "it makes the room hotter than outside": {
+       "en": "26 °C is still cooler than a hot day outside.",
+       "zh": "26 °C 仍然比炎热的室外凉快。"
+      },
+      "it uses more energy": {
+       "en": "Cooling less uses less energy.",
+       "zh": "降温少，用电就少。"
+      }
+     },
+     "qzh": "为什么空调设 26 °C 比 20 °C 好？",
+     "ozh": {
+      "it makes the room hotter than outside": "让房间比外面更热",
+      "it uses much less energy": "用电少得多",
+      "it uses more energy": "用电更多"
+     }
+    },
+    {
      "q": "A stretched rubber band stores energy in which store?",
      "qzh": "一根拉长的橡皮筋把能量存在哪种储存方式里？",
      "options": [
@@ -4126,35 +4948,6 @@
       "nuclear": {
        "en": "Nuclear stores are inside atoms and do not change when you lift something.",
        "zh": "核能在原子内部，举起东西不会改变它。"
-      }
-     }
-    },
-    {
-     "q": "A motor takes in 200 J and gives out 150 J of useful energy. How much is wasted?",
-     "qzh": "一个电动机输入 200 焦，输出 150 焦有用能量。浪费了多少？",
-     "options": [
-      "50 J",
-      "350 J",
-      "150 J"
-     ],
-     "answer": 0,
-     "ozh": {
-      "50 J": "50 焦",
-      "350 J": "350 焦",
-      "150 J": "150 焦"
-     },
-     "why": {
-      "en": "Total in = useful + wasted, so wasted = 200 J − 150 J = 50 J.",
-      "zh": "总输入 = 有用 + 浪费，所以浪费 = 200 焦 − 150 焦 = 50 焦。"
-     },
-     "wrong": {
-      "350 J": {
-       "en": "That adds them. The useful and wasted parts together make the 200 J that went in.",
-       "zh": "这是相加了。有用和浪费加起来才是输入的 200 焦。"
-      },
-      "150 J": {
-       "en": "150 J is the useful energy, not the wasted energy.",
-       "zh": "150 焦是有用能量，不是浪费的能量。"
       }
      }
     }
