@@ -45,11 +45,11 @@
    "date": "2026-12-29",
    "kind": "homework",
    "title": {
-    "en": "Holiday (light): Geography: Weather and Climate",
-    "zh": "假期（轻松版）：地理：天气与气候"
+    "en": "Holiday (light): Geography: Globalisation and TNCs",
+    "zh": "假期（轻松版）：地理：全球化与跨国公司"
    },
    "book": [
-    "GE9"
+    "GE6"
    ],
    "activities": [
     "mod-20261229-1"
@@ -61,15 +61,15 @@
    "modules": [
     {
      "subject": {
-      "en": "Geography: Weather and Climate",
-      "zh": "地理：天气与气候"
+      "en": "Geography: Globalisation and TNCs",
+      "zh": "地理：全球化与跨国公司"
      },
      "icon": "🌍",
      "book": [
-      "GE9"
+      "GE6"
      ],
      "quiz": "mod-20261229-1",
-     "min": 9
+     "min": 7
     }
    ]
   },
@@ -175,11 +175,11 @@
    "date": "2027-01-02",
    "kind": "homework",
    "title": {
-    "en": "Holiday (light): Geography: Volcanoes and Earthquakes",
-    "zh": "假期（轻松版）：地理：火山与地震"
+    "en": "Holiday (light): Geography: Effects of TNCs",
+    "zh": "假期（轻松版）：地理：跨国公司的影响"
    },
    "book": [
-    "GE10"
+    "GE7"
    ],
    "activities": [
     "mod-20270102-1"
@@ -191,15 +191,15 @@
    "modules": [
     {
      "subject": {
-      "en": "Geography: Volcanoes and Earthquakes",
-      "zh": "地理：火山与地震"
+      "en": "Geography: Effects of TNCs",
+      "zh": "地理：跨国公司的影响"
      },
      "icon": "🌍",
      "book": [
-      "GE10"
+      "GE7"
      ],
      "quiz": "mod-20270102-1",
-     "min": 9
+     "min": 7
     }
    ]
   },
@@ -3116,8 +3116,8 @@
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Geography: Weather and Climate",
-    "zh": "小测：地理：天气与气候"
+    "en": "Quiz: Geography: Globalisation and TNCs",
+    "zh": "小测：地理：全球化与跨国公司"
    },
    "subtitle": {
     "en": "3 questions, try as often as you like",
@@ -3128,114 +3128,95 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Geography: Weather and Climate.",
-    "zh": "我现在能回答关于地理：天气与气候的问题。"
+    "en": "I can now answer questions on Geography: Globalisation and TNCs.",
+    "zh": "我现在能回答关于地理：全球化与跨国公司的问题。"
    },
    "questions": [
     {
-     "q": "What does \"climate\" mean?",
+     "q": "What is a company's headquarters?",
+     "qzh": "公司的总部是什么？",
      "options": [
-      "The average weather over about 30 years",
-      "The weather today",
-      "The temperature only",
-      "The direction of the wind"
+      "its biggest shop",
+      "its main office",
+      "its newest factory"
      ],
-     "answer": 0,
+     "answer": 1,
+     "ozh": {
+      "its main office": "它的主要办公室",
+      "its biggest shop": "它最大的商店",
+      "its newest factory": "它最新的工厂"
+     },
      "why": {
-      "en": "Climate is the long-term average, measured over about 30 years.",
-      "zh": "气候是长期的平均值，大约要测 30 年。"
+      "en": "The headquarters is the main office where the top managers make decisions.",
+      "zh": "总部是高层管理人员做决定的主要办公室。"
      },
      "wrong": {
-      "The weather today": {
-       "en": "Today is WEATHER, not climate.",
-       "zh": "今天的是天气，不是气候。"
+      "its biggest shop": {
+       "en": "Shops sell products. The headquarters runs the company.",
+       "zh": "商店卖产品，总部管理公司。"
       },
-      "The temperature only": {
-       "en": "Climate includes rainfall and more, not just temperature.",
-       "zh": "气候还包括降雨量等，不只是气温。"
-      },
-      "The direction of the wind": {
-       "en": "Wind direction is one part of the weather, measured by a wind vane.",
-       "zh": "风向只是天气的一部分，用风向标测量。"
+      "its newest factory": {
+       "en": "Factories make products. The headquarters runs the company.",
+       "zh": "工厂生产产品，总部管理公司。"
       }
-     },
-     "qzh": "“气候”是什么意思？",
-     "ozh": {
-      "The average weather over about 30 years": "大约 30 年的平均天气",
-      "The weather today": "今天的天气",
-      "The temperature only": "只是气温",
-      "The direction of the wind": "风的方向"
-     },
-     "img": "lyra/ge9-relief.svg"
-    },
-    {
-     "q": "Which instrument measures rainfall?",
-     "options": [
-      "rain gauge",
-      "anemometer",
-      "barometer",
-      "thermometer"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "A rain gauge collects rain so you can measure it in millimetres.",
-      "zh": "雨量计收集雨水，可以用毫米来测量。"
-     },
-     "wrong": {
-      "anemometer": {
-       "en": "An anemometer measures wind speed.",
-       "zh": "风速计测量风速。"
-      },
-      "barometer": {
-       "en": "A barometer measures air pressure.",
-       "zh": "气压计测量气压。"
-      },
-      "thermometer": {
-       "en": "A thermometer measures temperature.",
-       "zh": "温度计测量气温。"
-      }
-     },
-     "qzh": "哪种仪器测量降雨量？",
-     "ozh": {
-      "rain gauge": "雨量计",
-      "anemometer": "风速计",
-      "barometer": "气压计",
-      "thermometer": "温度计"
      }
     },
     {
-     "q": "Rain caused when air is forced up over mountains is...",
+     "q": "What is globalisation?",
+     "qzh": "什么是全球化？",
      "options": [
-      "relief rainfall",
-      "convectional rainfall",
-      "frontal rainfall",
-      "acid rain"
+      "a country closing its borders",
+      "the study of maps only",
+      "countries becoming more connected through trade, travel and communication"
      ],
-     "answer": 0,
+     "answer": 2,
+     "ozh": {
+      "countries becoming more connected through trade, travel and communication": "国家通过贸易、旅行和通信联系更紧密",
+      "a country closing its borders": "一个国家关闭边境",
+      "the study of maps only": "只研究地图"
+     },
      "why": {
-      "en": "Relief means the shape of the land. Air rises over the mountain, cools and condenses.",
-      "zh": "relief 指地形。空气爬上山，冷却凝结。"
+      "en": "Globalisation means the world is getting more connected: goods, people, money and ideas move between countries.",
+      "zh": "全球化意味着世界联系更紧密：商品、人、钱和思想在国家之间流动。"
      },
      "wrong": {
-      "convectional rainfall": {
-       "en": "Convectional rain comes from the sun heating the ground.",
-       "zh": "对流雨来自太阳晒热地面。"
+      "a country closing its borders": {
+       "en": "That is the opposite: less connection.",
+       "zh": "那正相反：联系更少。"
       },
-      "frontal rainfall": {
-       "en": "Frontal rain comes from warm air meeting cold air.",
-       "zh": "锋面雨来自暖空气遇到冷空气。"
-      },
-      "acid rain": {
-       "en": "Acid rain is rain made acidic by pollution, not a type of rain formation.",
-       "zh": "酸雨是被污染变成酸性的雨，不是降雨的形成类型。"
+      "the study of maps only": {
+       "en": "That is cartography, not globalisation.",
+       "zh": "那是地图学，不是全球化。"
       }
-     },
-     "qzh": "空气被迫爬上山而形成的雨是……",
+     }
+    },
+    {
+     "q": "Which is NOT a reason a TNC might choose a country for a factory?",
+     "qzh": "哪个不是跨国公司选择在某国建厂的理由？",
+     "options": [
+      "the country has the most rain",
+      "lower wages",
+      "close to customers"
+     ],
+     "answer": 0,
      "ozh": {
-      "relief rainfall": "地形雨",
-      "convectional rainfall": "对流雨",
-      "frontal rainfall": "锋面雨",
-      "acid rain": "酸雨"
+      "the country has the most rain": "那个国家雨最多",
+      "lower wages": "工资较低",
+      "close to customers": "靠近顾客"
+     },
+     "why": {
+      "en": "TNCs choose places for costs, materials, customers, taxes and transport. Rainfall is not a business reason.",
+      "zh": "跨国公司根据成本、原材料、顾客、税收和交通选址。降雨量不是商业理由。"
+     },
+     "wrong": {
+      "lower wages": {
+       "en": "Lower wages IS a common reason.",
+       "zh": "工资低确实是常见理由。"
+      },
+      "close to customers": {
+       "en": "Being close to customers IS a reason: it saves transport.",
+       "zh": "靠近顾客确实是理由：节省运输。"
+      }
      }
     }
    ],
@@ -3506,8 +3487,8 @@
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Geography: Volcanoes and Earthquakes",
-    "zh": "小测：地理：火山与地震"
+    "en": "Quiz: Geography: Effects of TNCs",
+    "zh": "小测：地理：跨国公司的影响"
    },
    "subtitle": {
     "en": "3 questions, try as often as you like",
@@ -3518,114 +3499,95 @@
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Geography: Volcanoes and Earthquakes.",
-    "zh": "我现在能回答关于地理：火山与地震的问题。"
+    "en": "I can now answer questions on Geography: Effects of TNCs.",
+    "zh": "我现在能回答关于地理：跨国公司的影响的问题。"
    },
    "questions": [
     {
-     "q": "What happens at a destructive plate boundary?",
+     "q": "Where do most of a TNC's profits usually go?",
+     "qzh": "跨国公司的大部分利润通常去哪里？",
      "options": [
-      "An oceanic plate sinks under a continental plate",
-      "Two plates move apart",
-      "Two plates slide past with no volcanoes",
-      "The plates stop moving"
+      "to the factory workers only",
+      "to the local school",
+      "back to the headquarters country"
      ],
-     "answer": 0,
+     "answer": 2,
+     "ozh": {
+      "back to the headquarters country": "回到总部所在国",
+      "to the factory workers only": "只给工厂工人",
+      "to the local school": "给当地学校"
+     },
      "why": {
-      "en": "The heavier oceanic plate is subducted (sinks) and melts, causing explosive volcanoes and earthquakes.",
-      "zh": "较重的大洋板块俯冲下沉并熔化，造成猛烈的火山和地震。"
+      "en": "Profits mostly go to the company and its owners, usually based in the headquarters country.",
+      "zh": "利润大部分归公司和股东，他们通常在总部所在国。"
      },
      "wrong": {
-      "Two plates move apart": {
-       "en": "Moving apart is a CONSTRUCTIVE boundary.",
-       "zh": "分开是建设性边界。"
+      "to the factory workers only": {
+       "en": "Workers get wages, not most of the profit.",
+       "zh": "工人拿工资，不是大部分利润。"
       },
-      "Two plates slide past with no volcanoes": {
-       "en": "Sliding past is a CONSERVATIVE boundary.",
-       "zh": "擦过是保守性边界。"
-      },
-      "The plates stop moving": {
-       "en": "Plates never stop; they keep moving a few centimetres a year.",
-       "zh": "板块不会停，每年一直移动几厘米。"
+      "to the local school": {
+       "en": "Schools may get some tax money, but not most profits.",
+       "zh": "学校可能得到一些税收，但不是大部分利润。"
       }
-     },
-     "qzh": "在破坏性板块边界会发生什么？",
-     "ozh": {
-      "An oceanic plate sinks under a continental plate": "大洋板块俯冲到大陆板块下面",
-      "Two plates move apart": "两个板块分开",
-      "Two plates slide past with no volcanoes": "两个板块擦过，没有火山",
-      "The plates stop moving": "板块停止移动"
-     },
-     "img": "lyra/ge10-boundary.svg"
-    },
-    {
-     "q": "Why do many people live near volcanoes?",
-     "options": [
-      "Fertile soil for farming",
-      "There is no risk at all",
-      "The climate is always cold",
-      "There are never earthquakes there"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Volcanic ash makes very rich soil, so farmers grow good crops there. Tourism and geothermal energy help too.",
-      "zh": "火山灰让土壤非常肥沃，农民能种出好庄稼。旅游业和地热能也有帮助。"
-     },
-     "wrong": {
-      "There is no risk at all": {
-       "en": "There IS risk. People stay because the benefits are big, and they monitor the volcano.",
-       "zh": "是有危险的。人们留下是因为好处大，并且会监测火山。"
-      },
-      "The climate is always cold": {
-       "en": "Volcanoes are found in hot and cold places. Climate is not the reason.",
-       "zh": "冷热地方都有火山。气候不是原因。"
-      },
-      "There are never earthquakes there": {
-       "en": "Volcanoes are often in earthquake zones, at plate boundaries.",
-       "zh": "火山常在板块边界的地震带上。"
-      }
-     },
-     "qzh": "为什么很多人住在火山附近？",
-     "ozh": {
-      "Fertile soil for farming": "土壤肥沃，适合种地",
-      "There is no risk at all": "完全没有危险",
-      "The climate is always cold": "气候总是很冷",
-      "There are never earthquakes there": "那里从来没有地震"
      }
     },
     {
-     "q": "What makes tectonic plates move?",
+     "q": "What is the multiplier effect?",
+     "qzh": "什么是乘数效应？",
      "options": [
-      "Convection currents in the mantle",
-      "The wind",
-      "Ocean tides",
-      "Earthquakes"
+      "new jobs lead to more spending, which creates even more jobs",
+      "a factory making twice as many trainers",
+      "a TNC moving to another country"
      ],
      "answer": 0,
+     "ozh": {
+      "new jobs lead to more spending, which creates even more jobs": "新工作带来更多消费，从而创造更多工作",
+      "a factory making twice as many trainers": "工厂生产两倍的运动鞋",
+      "a TNC moving to another country": "跨国公司搬到另一个国家"
+     },
      "why": {
-      "en": "Hot rock in the mantle rises, cools and sinks in slow loops called convection currents, dragging the plates.",
-      "zh": "地幔中的热岩石上升、冷却、下沉，形成缓慢的循环叫对流，拖着板块移动。"
+      "en": "Workers spend their wages in local shops, so those shops need more staff: one change multiplies.",
+      "zh": "工人在本地商店花工资，商店就需要更多员工：一个变化被放大。"
      },
      "wrong": {
-      "The wind": {
-       "en": "Wind is in the air. It cannot move a whole plate of rock.",
-       "zh": "风在空气里，推不动整块岩石板块。"
+      "a factory making twice as many trainers": {
+       "en": "That is just more production.",
+       "zh": "那只是生产更多。"
       },
-      "Ocean tides": {
-       "en": "Tides move water, caused by the Moon. They do not move plates.",
-       "zh": "潮汐是月球引起的水的运动，不会移动板块。"
-      },
-      "Earthquakes": {
-       "en": "Earthquakes are CAUSED BY plate movement, not the other way round.",
-       "zh": "地震是板块运动造成的，不是反过来。"
+      "a TNC moving to another country": {
+       "en": "That can cause job LOSSES.",
+       "zh": "那可能导致失业。"
       }
-     },
-     "qzh": "是什么让板块移动？",
+     }
+    },
+    {
+     "q": "A TNC builds a new road to its factory that villagers can also use. This is an example of...",
+     "qzh": "跨国公司修了一条通往工厂的新路，村民也能用。这是……的例子",
+     "options": [
+      "pollution (negative)",
+      "investment in infrastructure (positive)",
+      "job losses (negative)"
+     ],
+     "answer": 1,
      "ozh": {
-      "Convection currents in the mantle": "地幔中的对流",
-      "The wind": "风",
-      "Ocean tides": "海洋潮汐",
-      "Earthquakes": "地震"
+      "investment in infrastructure (positive)": "基础设施投资（积极）",
+      "pollution (negative)": "污染（消极）",
+      "job losses (negative)": "失业（消极）"
+     },
+     "why": {
+      "en": "Roads, power and water supplies are infrastructure. Local people benefit too, so it is positive.",
+      "zh": "道路、电力和供水是基础设施。当地人也受益，所以是积极的。"
+     },
+     "wrong": {
+      "pollution (negative)": {
+       "en": "A road for villagers is not pollution.",
+       "zh": "村民用的路不是污染。"
+      },
+      "job losses (negative)": {
+       "en": "Building a road does not take jobs away.",
+       "zh": "修路不会让人失业。"
+      }
      }
     }
    ],
