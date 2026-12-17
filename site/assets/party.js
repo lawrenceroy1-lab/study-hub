@@ -148,7 +148,7 @@
       var msg = fresh ? (st.out.length ? E(n[1 - st.out[0]] + ', you can steal it! Tap your buzzer.', n[1 - st.out[0]] + '，你可以抢答！按你的抢答键。') : E('Ready? First to tap their buzzer answers!', '准备好了吗？先按抢答键的人回答！'))
         : E(n[st.who] + ', pick your answer!', n[st.who] + '，选你的答案！');
       T().add(area,
-        h('div', { class: 'pt-buzzbar' }, h('span', null, E('Question', '第') + ' ' + (st.i + 1) + ' / ' + qs.length), h('span', { class: 'pt-mini' }, n[0] + ' ' + st.sc[0] + ' : ' + st.sc[1] + ' ' + n[1])),
+        h('div', { class: 'pt-buzzbar' }, h('span', null, '❓ ' + (st.i + 1) + ' / ' + qs.length), h('span', { class: 'pt-mini' }, n[0] + ' ' + st.sc[0] + ' : ' + st.sc[1] + ' ' + n[1])),
         h('div', { class: 'box q pt-q' }, E(q.q, q.qzh)),
         h('p', { class: 'pt-msg' + (fresh ? '' : ' p' + st.who) }, msg),
         opts,
@@ -374,17 +374,18 @@
         beep(440, 300); setTimeout(function () { beep(330, 500); }, 300);
         timerEl.textContent = '⏰ ' + L('Pens down!', '停笔！');
         if (pads) pads.forEach(function (x) { x.lock(); });
-        doneBtn.textContent = '🗳️ ' + L('Time to vote', '开始投票');
-        doneBtn.onclick = function () { vote(pads); };
+        T().clear(doneWrap);
+        T().add(doneWrap, h('button', { class: 'btn big', onclick: function () { vote(pads); } }, '🗳️ ' + L('Time to vote', '开始投票')));
       }
       var doneBtn = h('button', { class: 'btn', onclick: function () { if (confirm(L('Finished early? Stop the timer now?', '提前画完了？现在停止计时？'))) finish(); } }, '🏁 ' + L('We finished', '我们画完了'));
+      var doneWrap = h('p', { class: 'center' }, doneBtn);
       T().show(
         h('div', { class: 'pt-drawtop' },
           h('div', { class: 'pt-drawprompt' }, h('span', { class: 'pt-tile-i' }, st.prompt.icon), h('div', null, h('b', null, E(st.prompt.en, st.prompt.zh)),
             st.twist !== d.twists[0] ? h('div', { class: 'small' }, '✨ ', E(st.twist.en, st.twist.zh)) : null)),
           timerEl),
         pads ? h('div', { class: 'pt-pads' }, pads[0].el, pads[1].el) : h('div', { class: 'card center pt-paper' }, h('div', { class: 'pt-big' }, '📝'), h('p', null, E('Draw on your paper. When the time is up, hold your pictures up and vote!', '在纸上画。时间到了，举起你们的画，然后投票！'))),
-        h('p', { class: 'center' }, doneBtn));
+        doneWrap);
       T().S.cleanup = function () { clearInterval(iv); };
       tick(); iv = setInterval(tick, 1000);
     }
@@ -414,7 +415,7 @@
         T().add(area,
           pics ? h('div', { class: 'pt-pads view' }, [0, 1].map(function (p) { return h('figure', { class: 'pt-pad p' + p }, h('div', { class: 'pt-pad-name' }, (p ? '🦁 ' : '🐱 ') + n[p]), h('img', { src: pics[p], alt: '' })); })) : null,
           winnerBox(sc),
-          h('p', { class: 'center muted' }, E('Contest so far: ', '目前总分：') + n[0] + ' ' + saved.sc[0] + ' : ' + saved.sc[1] + ' ' + n[1]),
+          h('p', { class: 'center muted' }, E('Contest so far', '目前总分'), ': ' + n[0] + ' ' + saved.sc[0] + ' : ' + saved.sc[1] + ' ' + n[1]),
           h('p', { class: 'center' },
             pics ? h('button', { class: 'btn ghost', onclick: function () { savePics(pics); } }, '💾 ' + L('Save both pictures', '保存两张画')) : null, ' ',
             h('button', { class: 'btn big', onclick: function () { st.prompt = null; setup(); } }, '🎨 ' + L('Next round', '下一轮'))));
