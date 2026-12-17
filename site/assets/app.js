@@ -1268,6 +1268,61 @@
       left.length > show.length ? h('p', { class: 'muted small' }, E((left.length - show.length) + ' more will come on your next homework days.', '还有 ' + (left.length - show.length) + ' 个会放到之后的作业日。')) : null);
   }
 
+  /* Unfinished work (Lawrence, 17 Dec 2026): anything not finished on an earlier day carries over to the next day,
+     labelled "Unfinished from Thu 10 Dec", oldest first, for every student. A homework day with modules carries each
+     module on its own; an older homework day carries as one row. student.json "breakDays": [from, to] = no homework
+     at all (nothing shows then, and nothing from those days is owed). */
+  function inBreak(iso) { var b = S.student.breakDays; return !!(b && iso >= b[0] && iso <= b[1]); }
+  function fromDay(iso) {
+    var dt = isoDate(iso), zhw = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'][dt.getDay()];
+    return { en: 'Unfinished from ' + DAYS_EN[dt.getDay()].slice(0, 3) + ' ' + dt.getDate() + ' ' + MONTHS[dt.getMonth()].slice(0, 3),
+      zh: (dt.getMonth() + 1) + '月' + dt.getDate() + '日（' + zhw + '）没做完' };
+  }
+  function unfinishedItems(all, today) {
+    var from = S.student.carryFrom || S.student.lateFrom || '2026-12-10', out = [];
+    all.forEach(function (x) {
+      if (x.d.date >= today || x.d.date < from || inBreak(x.d.date)) return;
+      if (x.d.modules && x.d.modules.length) {
+        x.d.modules.forEach(function (m) {
+          var a = actById(x.w, m.quiz);
+          if (a && !hwTries(x.w.week, a).length) out.push({ x: x, m: m, a: a });
+        });
+      } else if (x.d.kind === 'homework' && x.s && !x.s.done) out.push({ x: x });
+    });
+    return out;
+  }
+  function unfinishedRow(o) {
+    var x = o.x, lab = fromDay(x.d.date), links;
+    if (o.m) {
+      links = (o.m.book || []).map(function (c) {
+        var m2 = /^(\w+):(\d+-\d+)$/.exec(c), a = h('a', { class: 'step-link', href: '#/book/' + (m2 ? m2[1] + '/' + m2[2] : c) }, '📖 ' + c.replace(':', ' · p. '));
+        a.onclick = function () { S.returnTo = { hash: location.hash, label: L('Today', '今天') }; S.modQuiz = { items: o.m.book, quiz: '#/w/' + x.w.week + '/' + o.a.id, n: (o.a.questions || []).length }; };
+        return a;
+      }).concat([h('a', { class: 'step-link go', href: '#/w/' + x.w.week + '/' + o.a.id }, '▶️ ' + L('Start the quiz', '开始小测'))]);
+    } else links = [h('a', { class: 'step-link go', href: '#/w/' + x.w.week + '/day/' + x.d.date }, '▶️ ' + L('Open this homework', '打开这份作业'))];
+    return h('div', { class: 'uf-row' },
+      h('div', { class: 'uf-from' }, '⏭️ ', E(lab.en, lab.zh)),
+      h('div', { class: 'uf-what' }, o.m ? [(o.m.icon || '📘') + ' ', bi(o.m.subject)] : bi(x.d.title || { en: 'Homework', zh: '作业' }),
+        o.m && o.m.min ? h('span', { class: 'chip' }, minsText(o.m.min)) : null),
+      h('div', { class: 'step-links' }, links));
+  }
+  function unfinishedCard(all, today) {
+    if (inBreak(today)) {
+      var back = all.filter(function (x) { return x.d.date > today && !inBreak(x.d.date); })[0];
+      return h('div', { class: 'card uf-card uf-break' }, h('h2', null, '🏖️ ' + L('Holiday: no homework', '假期：没有作业')),
+        h('p', { class: 'muted' }, E('Enjoy your break!' + (back ? ' Work starts again on ' + shortDay(back.d.date).en + '.' : ''),
+          '好好享受假期！' + (back ? '作业从 ' + shortDay(back.d.date).zh + ' 重新开始。' : ''))));
+    }
+    var items = unfinishedItems(all, today);
+    if (!items.length) return null;
+    var first = items.slice(0, 2), rest = items.slice(2);
+    return h('div', { class: 'card uf-card' },
+      h('h2', null, '⏭️ ' + L('Unfinished work', '没做完的作业') + ' (' + items.length + ')'),
+      h('p', { class: 'muted small' }, E('These carried over from earlier days. Do the oldest first, one at a time.', '这些是之前没做完的。先做最早的，一次做一个。')),
+      first.map(unfinishedRow),
+      rest.length ? h('details', { class: 'uf-more' }, h('summary', null, L(rest.length + ' more, after these', '之后还有 ' + rest.length + ' 个')), rest.map(unfinishedRow)) : null);
+  }
+
   function renderToday() {
     var holder = h('div', null, h('p', { class: 'muted' }, '…'));
     show(h('div', { class: 'page-head' },
@@ -1280,17 +1335,15 @@
       holder);
     allDays().then(function (all) {
       var today = todayISO();
-      var late = all.filter(function (x) { return x.d.date < today && x.d.date >= (S.student.lateFrom || '') && x.s && !x.s.done; });
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
       var out = [window.TutComic && window.TutComic.hasComic ? window.TutComic.todayCard() : null, window.TutParty ? window.TutParty.todayCard() : null, h('h2', { class: 'sec' }, E('Today', '今天'))];
       out.push(schoolToday(), askToday());
-      if (now) out.push(dayPlan(now, false, all));
-      if (now && now.d.kind === 'homework') out.push(carryOver(all, today));
-      else out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
+      if (now && !inBreak(today)) out.push(dayPlan(now, false, all));
+      else if (!inBreak(today)) out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
+      out.push(unfinishedCard(all, today));   /* "Unfinished from Thu 10 Dec": earlier work carries over to the next day */
       if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next, false, all));
-      if (late.length) out.push(h('h2', { class: 'sec' }, '📌 ' + L('Not finished yet (do the oldest first)', '还没完成（先做最早的）')), h('div', { class: 'card list' }, late.map(dayRow)));
       out.push(reviewScoreCard(all, today), testsCard(today), wordsToday(all, today), midtermPrep(all, today));
       var thisMonday = mondayOf(today);
       var wk = all.filter(function (x) { return mondayOf(x.d.date) === thisMonday; });
@@ -4692,6 +4745,40 @@
       })));
     }).catch(renderError);
   }
+  /* Modules grouped by subject and unit (Lawrence, 17 Dec 2026): on a subject page, every module of that subject,
+     under its unit (Main Book part), in date order, with where it stands: done, unfinished, today or coming. */
+  function moduleUnits(ps, all, book) {
+    var today = todayISO(), groups = {}, order = (book && book.parts ? book.parts.map(function (p) { return p.id; }) : []);
+    all.forEach(function (x) {
+      (x.d.modules || []).forEach(function (m) {
+        var code = String((m.book || [])[0] || '').split(':')[0], part = code ? codePart(code) : '';
+        if (!part || ps.indexOf(part) < 0) return;
+        if (order.indexOf(part) < 0) order.push(part);
+        (groups[part] = groups[part] || []).push({ x: x, m: m });
+      });
+    });
+    var parts = order.filter(function (p) { return groups[p]; });
+    if (!parts.length) return null;
+    return parts.map(function (p) {
+      var pt = book && book.parts ? book.parts.filter(function (q) { return q.id === p; })[0] : null, list = groups[p];
+      var done = list.filter(function (o) { var a = actById(o.x.w, o.m.quiz); return a && hwTries(o.x.w.week, a).length; }).length;
+      return h('div', { class: 'card mod-unit' },
+        h('div', { class: 'mu-head' }, h('b', null, pt ? bi(pt.title) : p), h('span', { class: 'chip' + (done === list.length ? ' done' : '') }, done + ' / ' + list.length + ' ' + L('done', '完成'))),
+        h('div', { class: 'list' }, list.map(function (o) {
+          var a = actById(o.x.w, o.m.quiz), t = a ? hwTries(o.x.w.week, a) : [], last = t[t.length - 1], d = o.x.d.date;
+          var name = { en: String((o.m.subject || {}).en || '').replace(/^[^:]+:\s*/, ''), zh: String((o.m.subject || {}).zh || '').replace(/^[^：]+：\s*/, '') };
+          var st = last ? chip('✅ ' + last.right + ' / ' + last.total, 'done')
+            : d < today ? (inBreak(d) ? chip(L('Holiday', '假期'), 'todo') : chip(L('Unfinished', '没做完'), 'late'))
+            : d === today ? chip(L('Today', '今天'), 'started') : chip(L('Coming', '将要做'), 'todo');
+          return h('a', { class: 'day-row', href: '#/w/' + o.x.w.week + '/day/' + d },
+            dateBadge(d),
+            h('span', { class: 'dr-title' },
+              h('span', { class: 'dr-kind ' + (o.x.d.kind === 'homework' ? 'hw' : 'cl') }, (o.m.icon || '📘') + ' ' + (o.m.book || []).join(', ')),
+              h('span', { class: 'dr-name' }, bi(name)),
+              h('span', { class: 'dr-meta' }, st, o.m.min ? h('small', { class: 'muted' }, minsText(o.m.min)) : null)));
+        })));
+    });
+  }
   var SUBJ_TABS = [['overview', '🏠', 'Overview', '概览'], ['homework', '📝', 'Homework', '作业'], ['review', '📋', 'Homework Review', '作业讲评'],
     ['class', '👩‍🏫', 'Classes', '课程'], ['book', '📖', 'Main Book', '主课本'], ['school', '🏫', 'School homework', '学校作业'],
     ['practice', '🎯', 'Practice', '练习'], ['files', '📚', 'Files', '资料']];
@@ -4735,7 +4822,9 @@
           todo.length ? h('div', { class: 'card list' }, todo.slice(0, 5).map(dayRow)) : h('div', { class: 'card empty-today' }, E('All homework for this subject is done. 🎉', '这个科目的作业都做完了。🎉')));
         if (nextClass) out.push(h('h2', { class: 'sec' }, E('Next class', '下一节课')), h('div', { class: 'card list' }, dayRow(nextClass)));
         if (tries.length) out.push(h('h2', { class: 'sec' }, E('Latest homework review', '最新的作业讲评')), h('div', { class: 'card list' }, tryGroups(tries).slice(0, 3)));
-        out.push(h('h2', { class: 'sec' }, E('Modules', '模块')), h('div', { class: 'tiles' }, SUBJ_TABS.slice(1).filter(function (t) { return counts[t[0]]; }).map(function (t) {
+        var mu = moduleUnits(ps, res[1], book);
+        if (mu) out.push(h('h2', { class: 'sec' }, E('Modules by unit', '按单元排列的模块')), mu);
+        out.push(h('h2', { class: 'sec' }, E('Everything for this subject', '这个科目的全部内容')), h('div', { class: 'tiles' }, SUBJ_TABS.slice(1).filter(function (t) { return counts[t[0]]; }).map(function (t) {
           return h('a', { class: 'tile', href: '#/subject/' + id + '/' + t[0] }, h('span', { class: 'ico' }, t[1]), h('span', null, L(t[2], t[3])), h('span', { class: 'sub' }, String(counts[t[0]])));
         })));
       } else if (tab === 'homework') out.push(dayListByWeek(hwDays));
