@@ -42,6 +42,50 @@
       h('div', { class: 'pt-side p1' }, h('b', null, String(c.p[1])), h('span', { class: 'pt-name' }, n[1] + ' 🦁')));
   }
 
+  function teacherCup() {
+    if (T().S.who !== 'roy') return null;
+    var n = names(), last = null;
+    var board = h('div', null, cupBar());
+    function refresh() { T().clear(board); T().add(board, cupBar()); }
+    var fields = n.map(function (name) {
+      return h('input', { type: 'number', min: '0', max: '99', step: '1', inputmode: 'numeric', placeholder: '0' });
+    });
+    var msg = h('p', { role: 'status', class: 'muted small' });
+    function storeCup(c) {
+      try { localStorage.setItem(cupKey(), JSON.stringify(c)); return true; }
+      catch (_) { msg.textContent = L('Could not save points on this device.', '无法在此设备保存分数。'); return false; }
+    }
+    var undo = h('button', { class: 'btn ghost', type: 'button', disabled: true, onclick: function () {
+      if (T().S.who !== 'roy' || !last) return;
+      var c = cup();
+      c.p = c.p.map(function (v, i) { return Math.max(0, v - last[i]); });
+      if (!storeCup(c)) return;
+      last = null; undo.disabled = true; refresh();
+      msg.textContent = L('Last manual entry undone.', '已撤销上一次手动加分。');
+    } }, E('Undo last entry', '撤销上次加分'));
+    var form = h('form', { onsubmit: function (e) {
+      e.preventDefault();
+      if (T().S.who !== 'roy') return;
+      var pts = fields.map(function (f) { return f.value === '' ? 0 : Number(f.value); });
+      if (!pts.some(Boolean) || pts.some(function (v) { return !Number.isInteger(v) || v < 0 || v > 99; })) {
+        msg.textContent = L('Enter whole points from 1 to 99 for at least one player.', '请至少为一人输入 1 到 99 的整数分。'); return;
+      }
+      var c = cup(); c.p = c.p.map(function (v, i) { return v + pts[i]; });
+      if (!storeCup(c)) return;
+      last = pts; undo.disabled = false;
+      fields.forEach(function (f) { f.value = ''; }); refresh();
+      msg.textContent = L('Points added to this device’s Party Cup.', '分数已加入此设备的派对奖杯。');
+    } },
+      h('p', { class: 'muted small' }, E('For a round played on separate devices, enter both results here. This is the Party Cup on this device, not school scores.', '如果在不同设备上比赛，在这里输入双方得分。只修改此设备的派对奖杯，不影响学校成绩。')),
+      h('div', { class: 'pt-chips pt-manual-fields' }, n.map(function (name, i) {
+        return h('label', null, name + ' ', fields[i]);
+      })),
+      h('p', { class: 'pt-chips' }, h('button', { class: 'btn', type: 'submit' }, E('Add points', '加分')), undo),
+      msg);
+    return h('div', null, board, h('details', { class: 'card pt-manual' },
+      h('summary', null, E('Teacher: add Party Cup points', '老师：为派对奖杯加分')), form));
+  }
+
   /* ---------------- little helpers ---------------- */
   var AC = null;
   function beep(f, ms, type) {
@@ -93,7 +137,7 @@
           h('div', null, h('h1', null, party ? bi(d.title) : E('Party games', '派对游戏')),
             h('p', null, party ? E('Our last class before your holiday. Learn a little, then games and a drawing contest with Roy!', '放假前的最后一节课。先学一点，然后和 Roy 玩游戏、比赛画画！')
               : E('Play again any time, and try the holiday fun!', '随时可以再玩，也来试试假期活动！'))))),
-      cupBar(),
+      teacherCup() || cupBar(),
       party ? h('div', { class: 'card pt-plan' },
         h('h2', null, E('Tonight', '今晚')),
         h('ol', { class: 'pt-steps' },
@@ -275,6 +319,10 @@
 
   /* ================= Drawing Contest ================= */
   var COLS = ['#212529', '#e03131', '#f06595', '#fd7e14', '#fcc419', '#d4a017', '#2f9e44', '#12b886', '#1c7ed6', '#7048e8', '#8d5524', '#ffffff'];
+  function downloadDrawing(src, filename) {
+    var a = document.createElement('a'); a.href = src; a.download = filename;
+    document.body.appendChild(a); a.click(); a.remove();
+  }
   function pad(name, p) {
     var W = 900, H = 675, cv = h('canvas', { width: W, height: H, class: 'pt-canvas' }), ctx = cv.getContext('2d');
     var st = { col: COLS[0], size: 8, erase: false, ops: [], cur: null, pid: null, locked: false };
@@ -313,13 +361,30 @@
       sizes.forEach(function (b) { b.classList.toggle('on', b._s === st.size); });
       er.classList.toggle('on', st.erase);
     }
+    var download = h('a', { class: 'pt-tool', 'aria-disabled': 'true', onclick: function (e) {
+      if ((!st.ops.length && !st.cur) || st.pid !== null) { e.preventDefault(); return; }
+      download.href = cv.toDataURL('image/png');
+    }, download: 'drawing-' + (p ? 'roy' : 'daisy') + '-' + todayISO() + '.png' },
+      '💾 ' + L('Save drawing (PNG)', '保存画作（PNG）'));
+    // Keep the anchor available after the timer locks drawing controls.
+    function downloadState() {
+      if (st.ops.length) {
+        download.setAttribute('href', '#/party/draw');
+        download.removeAttribute('aria-disabled');
+      } else {
+        download.removeAttribute('href');
+        download.setAttribute('aria-disabled', 'true');
+      }
+    }
+    cv.addEventListener('pointerup', downloadState);
+    cv.addEventListener('pointercancel', downloadState);
     var box = h('div', { class: 'pt-pad p' + p },
       h('div', { class: 'pt-pad-name' }, (p ? '🦁 ' : '🐱 ') + name),
       cv,
       h('div', { class: 'pt-tools' }, h('div', { class: 'pt-sws' }, sw), h('div', { class: 'pt-sizes' }, sizes),
         er,
-        h('button', { class: 'pt-tool', onclick: function () { if (st.locked) return; st.ops.pop(); redraw(); } }, '↩️ ' + L('Undo', '撤销')),
-        h('button', { class: 'pt-tool', onclick: function () { if (st.locked || !st.ops.length) return; if (confirm(L('Clear your whole picture?', '清除整张画？'))) { st.ops = []; redraw(); } } }, '🗑️ ' + L('Clear', '清除'))));
+        h('button', { class: 'pt-tool', onclick: function () { if (st.locked) return; st.ops.pop(); redraw(); downloadState(); } }, '↩️ ' + L('Undo', '撤销')),
+        h('button', { class: 'pt-tool', onclick: function () { if (st.locked || !st.ops.length) return; if (confirm(L('Clear your whole picture?', '清除整张画？'))) { st.ops = []; redraw(); downloadState(); } } }, '🗑️ ' + L('Clear', '清除'))), download);
     return { el: box, cv: cv, lock: function () { st.locked = true; box.classList.add('locked'); }, empty: function () { return !st.ops.length; } };
   }
   function renderDraw() {
@@ -333,6 +398,10 @@
         T().add(area,
           h('div', { class: 'pt-turns' }, [0, 1].map(function (p) { return h('div', { class: 'pt-turn p' + p }, h('b', null, n[p]), h('span', null, String(saved.sc[p]))); })),
           h('p', { class: 'muted center' }, E('Rounds played: ' + saved.round, '已玩轮数：' + saved.round)),
+          h('div', { class: 'card' },
+            h('h2', null, E('Drawing on two devices?', '用两台设备画画？')),
+            h('p', null, E('Pick the same prompt on both devices. Each of you draws in your own pad and taps Save drawing (PNG). Share one PNG, then choose both pictures on one device to compare and vote.', '两台设备选同一个题目。各自在自己的画板画，点「保存画作（PNG）」。分享其中一张图片，再在同一台设备选择两张图片，一起比较和投票。')),
+            h('button', { class: 'btn', onclick: function () { vote(null, true); } }, '🖼️ ' + L('Compare saved drawings', '比较已保存的画作'))),
           h('div', { class: 'card' },
             h('h2', null, '1. ', E('What do we draw?', '我们画什么？')),
             h('p', null, h('button', { class: 'btn', onclick: function () { st.prompt = d.prompts[Math.floor(Math.random() * d.prompts.length)]; paint(); } }, '🎲 ' + L('Surprise me!', '给我一个惊喜！'))),
@@ -375,7 +444,7 @@
         timerEl.textContent = '⏰ ' + L('Pens down!', '停笔！');
         if (pads) pads.forEach(function (x) { x.lock(); });
         T().clear(doneWrap);
-        T().add(doneWrap, h('button', { class: 'btn big', onclick: function () { vote(pads); } }, '🗳️ ' + L('Time to vote', '开始投票')));
+        T().add(doneWrap, h('button', { class: 'btn big', onclick: function () { vote(pads); } }, '🗳️ ' + L('Time to vote', '开始投票')), pads ? h('button', { class: 'btn ghost', onclick: function () { vote(pads, true); } }, '🖼️ ' + L('Compare across devices', '比较不同设备的画作')) : null);
       }
       var doneBtn = h('button', { class: 'btn', onclick: function () { if (confirm(L('Finished early? Stop the timer now?', '提前画完了？现在停止计时？'))) finish(); } }, '🏁 ' + L('We finished', '我们画完了'));
       var doneWrap = h('p', { class: 'center' }, doneBtn);
@@ -389,13 +458,55 @@
       T().S.cleanup = function () { clearInterval(iv); };
       tick(); iv = setInterval(tick, 1000);
     }
-    function vote(pads) {
+    function vote(pads, imports) {
       var cats = d.categories, pick = cats.map(function () { return null; }), area = h('div');
-      var pics = pads ? pads.map(function (x) { return x.cv.toDataURL('image/jpeg', 0.85); }) : null;
+      var pics = pads ? pads.map(function (x) { return x.empty() ? null : x.cv.toDataURL('image/png'); }) : imports ? [null, null] : null;
+      var busy = [false, false], errors = ['', ''];
+      function canVote() { return (!imports || (pics.every(Boolean) && !busy.some(Boolean))) && pick.indexOf(null) === -1; }
+      function loadPicture(p, file) {
+        if (!file) return;
+        if (!/[.](png|jpe?g|webp)$/i.test(file.name) || file.size > 12 * 1024 * 1024) {
+          errors[p] = L('Choose a PNG, JPEG or WebP below 12 MB.', '请选择小于 12 MB 的 PNG、JPEG 或 WebP 图片。');
+          paint(); return;
+        }
+        busy[p] = true; errors[p] = ''; paint();
+        var url = URL.createObjectURL(file), im = new Image();
+        function failed() {
+          URL.revokeObjectURL(url); busy[p] = false;
+          errors[p] = L('That picture could not open. Try a PNG or a screenshot.', '打不开这张图片。请尝试 PNG 或屏幕截图。');
+          paint();
+        }
+        im.onerror = failed;
+        im.onload = function () {
+          try {
+            var c = document.createElement('canvas'); c.width = 900; c.height = 675;
+            var x = c.getContext('2d'), r = Math.min(c.width / im.naturalWidth, c.height / im.naturalHeight);
+            var w = im.naturalWidth * r, hh = im.naturalHeight * r;
+            x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height);
+            x.drawImage(im, (c.width - w) / 2, (c.height - hh) / 2, w, hh);
+            pics[p] = c.toDataURL('image/jpeg', 0.92);
+          } catch (_) { failed(); return; }
+          URL.revokeObjectURL(url); busy[p] = false; paint();
+        };
+        im.src = url;
+      }
+      function pictureCards(withPickers) {
+        return pics ? h('div', { class: 'pt-pads view' }, [0, 1].map(function (p) {
+          return h('figure', { class: 'pt-pad p' + p },
+            h('div', { class: 'pt-pad-name' }, (p ? '🦁 ' : '🐱 ') + n[p]),
+            pics[p] ? h('img', { src: pics[p], alt: L(n[p] + "'s drawing", n[p] + ' 的画') }) :
+              h('p', { class: 'muted' }, E('No drawing on this device yet.', '这台设备还没有这张画。')),
+            withPickers && imports ? h('label', { class: 'step-link' }, E('Choose picture', '选择图片'), ': ' + n[p], ' ',
+              h('input', { type: 'file', accept: '.png,.jpg,.jpeg,.webp,image/png,image/jpeg,image/webp', disabled: busy[p] ? true : null,
+                onchange: function (e) { loadPicture(p, e.target.files[0]); } })) : null,
+            withPickers && errors[p] ? h('p', { role: 'alert', class: 'muted' }, errors[p]) : null);
+        })) : null;
+      }
       function paint() {
         T().clear(area);
         T().add(area,
-          pics ? h('div', { class: 'pt-pads view' }, [0, 1].map(function (p) { return h('figure', { class: 'pt-pad p' + p }, h('div', { class: 'pt-pad-name' }, (p ? '🦁 ' : '🐱 ') + n[p]), h('img', { src: pics[p], alt: L(n[p] + '\'s drawing', n[p] + ' 的画') })); })) : null,
+          pictureCards(true),
+          imports ? h('p', { class: 'muted' }, E('Pictures stay on this device. You can also choose screenshots of a round you already drew.', '图片只留在这台设备上。也可以选已画完那一轮的截图。')) : null,
           h('div', { class: 'card' }, h('h2', null, E('Vote! Who wins each one?', '投票！每一项谁赢？')),
             cats.map(function (c, i) {
               return h('div', { class: 'pt-vote' }, h('div', { class: 'pt-vote-t' }, c.icon + ' ', E(c.en, c.zh)),
@@ -404,23 +515,26 @@
                   return h('button', { class: 'pt-chipb' + (v < 2 ? ' p' + v : '') + (pick[i] === v ? ' on' : ''), onclick: function () { pick[i] = v; paint(); } }, lab);
                 })));
             })),
-          h('p', { class: 'center' }, h('button', { class: 'btn big', disabled: pick.indexOf(null) >= 0 ? true : null, onclick: result }, pick.indexOf(null) >= 0 ? L('Vote on all ' + cats.length + ' first', '先投完 ' + cats.length + ' 项') : '🏆 ' + L('Who won this round?', '这一轮谁赢了？'))));
+          h('p', { class: 'center' }, h('button', { class: 'btn big', disabled: canVote() ? null : true, onclick: result }, pick.indexOf(null) >= 0 ? L('Vote on all ' + cats.length + ' first', '先投完 ' + cats.length + ' 项') : '🏆 ' + L('Who won this round?', '这一轮谁赢了？'))));
       }
       function result() {
+        if (!canVote()) return;
         var sc = [0, 0];
         pick.forEach(function (v) { if (v === 2) { sc[0]++; sc[1]++; } else sc[v]++; });
         saved.sc[0] += sc[0]; saved.sc[1] += sc[1]; saved.round++; save();
         addCup(0, sc[0]); addCup(1, sc[1]);
         T().clear(area);
         T().add(area,
-          pics ? h('div', { class: 'pt-pads view' }, [0, 1].map(function (p) { return h('figure', { class: 'pt-pad p' + p }, h('div', { class: 'pt-pad-name' }, (p ? '🦁 ' : '🐱 ') + n[p]), h('img', { src: pics[p], alt: '' })); })) : null,
+          pictureCards(false),
           winnerBox(sc),
           h('p', { class: 'center muted' }, E('Contest so far', '目前总分'), ': ' + n[0] + ' ' + saved.sc[0] + ' : ' + saved.sc[1] + ' ' + n[1]),
           h('p', { class: 'center' },
-            pics ? h('button', { class: 'btn ghost', onclick: function () { savePics(pics); } }, '💾 ' + L('Save both pictures', '保存两张画')) : null, ' ',
+            pics && pics.every(Boolean) ? h('button', { class: 'btn ghost', onclick: function () { savePics(pics); } }, '💾 ' + L('Save both pictures', '保存两张画')) : null, ' ',
             h('button', { class: 'btn big', onclick: function () { st.prompt = null; setup(); } }, '🎨 ' + L('Next round', '下一轮'))));
       }
-      T().show(head('🗳️', 'Vote time!', '投票时间！', 'Be fair and be kind. Every picture is great!', '要公平，也要友善。每张画都很棒！'), area);
+      T().show(imports ? h('button', { class: 'back', onclick: setup }, E('← Back to Drawing Contest', '← 回到画画比赛')) : null,
+        imports ? head('🖼️', 'Compare drawings', '比较画作', 'Open one drawing for each person. Compare them, then vote together.', '每人选择一张画。一起比较，再一起投票。') :
+          head('🗳️', 'Vote time!', '投票时间！', 'Be fair and be kind. Every picture is great!', '要公平，也要友善。每张画都很棒！'), area);
       paint();
     }
     function savePics(pics) {
@@ -434,8 +548,7 @@
           x.drawImage(im, 20 + p * (W + 20), 90, W, H);
           x.font = 'bold 32px sans-serif'; x.fillText(names()[p], 20 + p * (W + 20) + W / 2, H + 112);
           if (--left === 0) {
-            var a = document.createElement('a'); a.href = c.toDataURL('image/jpeg', 0.9); a.download = 'drawing-contest-' + todayISO() + '.jpg';
-            document.body.appendChild(a); a.click(); a.parentNode.removeChild(a);
+            downloadDrawing(c.toDataURL('image/jpeg', 0.9), 'drawing-contest-' + todayISO() + '.jpg');
           }
         }; im.src = src;
       });
