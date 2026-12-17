@@ -981,7 +981,8 @@ input[type=text]:focus, input[type=number]:focus, textarea:focus, .who-input:foc
 .uf-row { background: #fff; border: 1px solid #f1dcc0; border-radius: 14px; padding: 12px 14px; margin-top: 10px; }
 .uf-from { display: inline-block; font-size: .82em; font-weight: 800; color: #9a4f00; background: #ffe9cc; border-radius: 999px; padding: 3px 10px; margin-bottom: 6px; }
 .uf-from small { font-weight: 600; margin-left: 6px; }
-.uf-what { font-weight: 700; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+.uf-what { font-weight: 700; display: grid; grid-template-columns: auto 1fr; align-items: start; gap: 4px 8px; margin-bottom: 8px; }
+.uf-what > .chip { grid-column: 2; justify-self: start; }
 .uf-more { margin-top: 10px; }
 .uf-more > summary { cursor: pointer; font-weight: 700; color: #9a4f00; padding: 8px 0; list-style: none; }
 .uf-more > summary::before { content: '▸ '; }
