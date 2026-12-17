@@ -461,7 +461,7 @@
   /* 17 Dec 2026: every Back button says where it goes. */
   function backName(hash) {
     var x = (hash || '#/').replace(/^#\/?/, '');
-    var m = [[/^$/, 'Home', '首页'], [/^day\//, 'that day', '那一天'], [/^week\//, 'the week', '这一周'], [/^homework/, 'Homework', '作业'], [/^class/, 'Class with Roy', '和 Roy 上课'],
+    var m = [[/^$/, 'Home', '首页'], [/^(?:day\/|w\/[^/]+\/day\/)/, 'this day', '这一天'], [/^(?:week\/|w\/[^/]+$)/, 'the week', '这一周'], [/^w\/[^/]+\/(?:reviews|review\/)/, 'the review', '讲评'], [/^w\/[^/]+\//, 'the activity', '活动'], [/^homework/, 'Homework', '作业'], [/^class/, 'Class with Roy', '和 Roy 上课'],
       [/^calendar/, 'the Calendar', '日历'], [/^subject\//, 'the subject', '科目'], [/^book\/[A-Za-z]+\d/, 'the previous lesson', '上一课'], [/^book/, 'the book', '课本'],
       [/^try|^quiz|^act/, 'the quiz', '小测'], [/^party/, 'the party', '派对']].filter(function (r) { return r[0].test(x); })[0];
     return m ? L('← Back to ' + m[1], '← 回到' + m[2]) : T('back');
