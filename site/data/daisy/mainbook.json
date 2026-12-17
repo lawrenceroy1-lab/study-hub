@@ -2625,7 +2625,38 @@
        "en": "Read each key word out loud, then say what it means in your own words.",
        "zh": "大声读每个关键词，再用自己的话说出意思。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "What is a budget?",
+       "options": [
+        "a kind of pen",
+        "the money you get back",
+        "the money you can spend"
+       ],
+       "answer": 2,
+       "why": {
+        "en": "Daisy's budget is 10 dollars.",
+        "zh": "Daisy 的预算是 10 美元。"
+       },
+       "wrong": {
+        "a kind of pen": {
+         "en": "Pens are stationery.",
+         "zh": "笔是文具。"
+        },
+        "the money you get back": {
+         "en": "That is change.",
+         "zh": "那是找零。"
+        }
+       },
+       "qzh": "budget 是什么意思？",
+       "ozh": {
+        "a kind of pen": "一种笔",
+        "the money you get back": "找回的钱",
+        "the money you can spend": "你可以花的钱"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -2719,7 +2750,67 @@
        "7 dollars": "7 美元",
        "4 dollars": "4 美元"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "How much is the blue pencil case?",
+       "options": [
+        "4 dollars",
+        "7 dollars",
+        "3 dollars"
+       ],
+       "answer": 0,
+       "why": {
+        "en": "The blue one is 4 dollars.",
+        "zh": "蓝色的是 4 美元。"
+       },
+       "wrong": {
+        "7 dollars": {
+         "en": "7 dollars is the purple one.",
+         "zh": "7 美元的是紫色的。"
+        },
+        "3 dollars": {
+         "en": "3 dollars is the stickers.",
+         "zh": "3 美元的是贴纸。"
+        }
+       },
+       "qzh": "蓝色笔袋多少钱？",
+       "ozh": {
+        "4 dollars": "4 美元",
+        "7 dollars": "7 美元",
+        "3 dollars": "3 美元"
+       }
+      },
+      {
+       "q": "What two things does Daisy buy?",
+       "options": [
+        "two pencil cases",
+        "the purple pencil case and cat stickers",
+        "the blue pencil case and a pen"
+       ],
+       "answer": 1,
+       "why": {
+        "en": "7 + 3 = 10.",
+        "zh": "7 + 3 = 10。"
+       },
+       "wrong": {
+        "two pencil cases": {
+         "en": "She only needs one case.",
+         "zh": "她只需要一个笔袋。"
+        },
+        "the blue pencil case and a pen": {
+         "en": "She chooses the purple one with stickers.",
+         "zh": "她选了紫色的和贴纸。"
+        }
+       },
+       "qzh": "Daisy 买了哪两样东西？",
+       "ozh": {
+        "two pencil cases": "两个笔袋",
+        "the purple pencil case and cat stickers": "紫色笔袋和猫咪贴纸",
+        "the blue pencil case and a pen": "蓝色笔袋和一支笔"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -2811,7 +2902,38 @@
        "zh": "大声读故事。看到数字时停下来，说出它的意思。"
       }
      },
-     "added": "2026-12-17"
+     "added": "2026-12-17",
+     "qs": [
+      {
+       "q": "Lily pays 5 dollars for the 4-dollar case. How much change?",
+       "options": [
+        "9 dollars",
+        "1 dollar",
+        "no change"
+       ],
+       "answer": 1,
+       "why": {
+        "en": "5 − 4 = 1.",
+        "zh": "5 − 4 = 1。"
+       },
+       "wrong": {
+        "9 dollars": {
+         "en": "Change is pay − price, not pay + price.",
+         "zh": "找零是付的钱 − 价格，不是相加。"
+        },
+        "no change": {
+         "en": "5 is more than 4.",
+         "zh": "5 比 4 多。"
+        }
+       },
+       "qzh": "Lily 用 5 美元买 4 美元的笔袋，找回多少？",
+       "ozh": {
+        "9 dollars": "9 美元",
+        "1 dollar": "1 美元",
+        "no change": "不找零"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -3296,7 +3418,38 @@
        "en": "Read each key word out loud, then say what it means in your own words.",
        "zh": "大声读每个关键词，再用自己的话说出意思。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "What is a stall?",
+       "options": [
+        "a small table or hut that sells things",
+        "a Christmas tree",
+        "a present"
+       ],
+       "answer": 0,
+       "why": {
+        "en": "Markets have many stalls.",
+        "zh": "市场里有很多摊位。"
+       },
+       "wrong": {
+        "a Christmas tree": {
+         "en": "A stall sells things.",
+         "zh": "stall 是卖东西的。"
+        },
+        "a present": {
+         "en": "A present is a gift.",
+         "zh": "present 是礼物。"
+        }
+       },
+       "qzh": "stall 是什么？",
+       "ozh": {
+        "a small table or hut that sells things": "卖东西的小桌子或小屋",
+        "a Christmas tree": "圣诞树",
+        "a present": "礼物"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -3347,7 +3500,38 @@
        "en": "Part 1: Lights everywhere",
        "zh": "第 1 部分：到处都是灯"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "Who goes to the market with Daisy first?",
+       "options": [
+        "her mum",
+        "Lily",
+        "her dad"
+       ],
+       "answer": 2,
+       "why": {
+        "en": "Daisy and her dad go.",
+        "zh": "Daisy 和爸爸一起去。"
+       },
+       "wrong": {
+        "her mum": {
+         "en": "The present is for her mum.",
+         "zh": "礼物是给妈妈的。"
+        },
+        "Lily": {
+         "en": "Emma comes the next evening.",
+         "zh": "第二天晚上 Emma 来了。"
+        }
+       },
+       "qzh": "第一次谁和 Daisy 一起去市场？",
+       "ozh": {
+        "her mum": "她的妈妈",
+        "Lily": "Lily",
+        "her dad": "她的爸爸"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -3390,7 +3574,38 @@
        "Her mum loves cats.": "妈妈喜欢猫。",
        "It is free.": "它是免费的。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "Where does Daisy hide the present?",
+       "options": [
+        "in her bag",
+        "at the market",
+        "under the tree"
+       ],
+       "answer": 2,
+       "why": {
+        "en": "Under the tree at home.",
+        "zh": "家里的树下。"
+       },
+       "wrong": {
+        "in her bag": {
+         "en": "Read part 2 again.",
+         "zh": "再读第 2 部分。"
+        },
+        "at the market": {
+         "en": "She takes it home.",
+         "zh": "她把它带回家了。"
+        }
+       },
+       "qzh": "Daisy 把礼物藏在哪里？",
+       "ozh": {
+        "in her bag": "书包里",
+        "at the market": "在市场里",
+        "under the tree": "树下"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -3431,7 +3646,38 @@
        "zh": "问一问：Daisy 怎么知道不是真雪？答案在她说的话里。"
       }
      },
-     "added": "2026-12-17"
+     "added": "2026-12-17",
+     "qs": [
+      {
+       "q": "How does Daisy know the snow is not real?",
+       "options": [
+        "it never snows where she lives",
+        "the snow is purple",
+        "Emma tells her"
+       ],
+       "answer": 0,
+       "why": {
+        "en": "She uses what she already knows.",
+        "zh": "她用了已经知道的事。"
+       },
+       "wrong": {
+        "the snow is purple": {
+         "en": "The flakes are white.",
+         "zh": "雪花是白色的。"
+        },
+        "Emma tells her": {
+         "en": "Emma thinks it is snowing.",
+         "zh": "Emma 以为在下雪。"
+        }
+       },
+       "qzh": "Daisy 怎么知道雪不是真的？",
+       "ozh": {
+        "it never snows where she lives": "她住的地方从来不下雪",
+        "the snow is purple": "雪是紫色的",
+        "Emma tells her": "Emma 告诉她"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -10832,7 +11078,67 @@
        "en": "Brackets are like a box that says \"do me first\".",
        "zh": "括号就像一个写着“先算我”的盒子。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "(3 + 5) × 2 = ?",
+       "options": [
+        "16",
+        "13",
+        "10"
+       ],
+       "answer": 0,
+       "why": {
+        "en": "Brackets first: 8 × 2 = 16.",
+        "zh": "先算括号：8 × 2 = 16。"
+       },
+       "wrong": {
+        "13": {
+         "en": "Do the brackets first: 3 + 5 = 8, then 8 × 2.",
+         "zh": "先算括号：3 + 5 = 8，再 8 × 2。"
+        },
+        "10": {
+         "en": "8 × 2 is 16, not 8 + 2.",
+         "zh": "8 × 2 是 16，不是 8 + 2。"
+        }
+       },
+       "qzh": "(3 + 5) × 2 = ?",
+       "ozh": {
+        "16": "16",
+        "13": "13",
+        "10": "10"
+       }
+      },
+      {
+       "q": "What do you do FIRST in 4 × (6 − 1)?",
+       "options": [
+        "4 × 6",
+        "4 − 1",
+        "6 − 1"
+       ],
+       "answer": 2,
+       "why": {
+        "en": "Brackets first.",
+        "zh": "先算括号。"
+       },
+       "wrong": {
+        "4 × 6": {
+         "en": "Brackets come before ×.",
+         "zh": "括号要在 × 之前算。"
+        },
+        "4 − 1": {
+         "en": "The 4 is outside the brackets.",
+         "zh": "4 在括号外面。"
+        }
+       },
+       "qzh": "4 × (6 − 1) 第一步做什么？",
+       "ozh": {
+        "4 × 6": "4 × 6",
+        "4 − 1": "4 − 1",
+        "6 − 1": "6 − 1"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -10908,7 +11214,38 @@
        "en": "Times and divide are stronger than plus and minus, so they go first.",
        "zh": "乘和除比加和减“厉害”，所以先算。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "6 + 4 × 2 = ?",
+       "options": [
+        "14",
+        "20",
+        "12"
+       ],
+       "answer": 0,
+       "why": {
+        "en": "4 × 2 = 8, 6 + 8 = 14.",
+        "zh": "4 × 2 = 8，6 + 8 = 14。"
+       },
+       "wrong": {
+        "20": {
+         "en": "× comes before +: 4 × 2 = 8, then 6 + 8.",
+         "zh": "× 在 + 之前：4 × 2 = 8，再 6 + 8。"
+        },
+        "12": {
+         "en": "6 + 8 = 14.",
+         "zh": "6 + 8 = 14。"
+        }
+       },
+       "qzh": "6 + 4 × 2 = ?",
+       "ozh": {
+        "14": "14",
+        "20": "20",
+        "12": "12"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -10984,7 +11321,38 @@
        "en": "Same kind of step? Read it like a book: left to right.",
        "zh": "同一类运算？像读书一样从左往右。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "18 − 6 + 2 = ?",
+       "options": [
+        "10",
+        "14",
+        "26"
+       ],
+       "answer": 1,
+       "why": {
+        "en": "12 + 2 = 14.",
+        "zh": "12 + 2 = 14。"
+       },
+       "wrong": {
+        "10": {
+         "en": "Go left to right: 18 − 6 = 12 first, then + 2.",
+         "zh": "从左到右：先 18 − 6 = 12，再 + 2。"
+        },
+        "26": {
+         "en": "It is − 6, not + 6.",
+         "zh": "是 − 6，不是 + 6。"
+        }
+       },
+       "qzh": "18 − 6 + 2 = ?",
+       "ozh": {
+        "10": "10",
+        "14": "14",
+        "26": "26"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -11844,7 +12212,38 @@
        "en": "5 or more, up we go. 4 or less, stay low.",
        "zh": "5 或以上就进一，4 或以下就舍去。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "Round 6.2 to the nearest whole number.",
+       "options": [
+        "6",
+        "7",
+        "6.2"
+       ],
+       "answer": 0,
+       "why": {
+        "en": "Tenths 2: round down.",
+        "zh": "十分位是 2：舍去。"
+       },
+       "wrong": {
+        "7": {
+         "en": "2 is 4 or less, so round down.",
+         "zh": "2 小于等于 4，要舍去。"
+        },
+        "6.2": {
+         "en": "A whole number has no decimal part.",
+         "zh": "整数没有小数部分。"
+        }
+       },
+       "qzh": "把 6.2 四舍五入到整数。",
+       "ozh": {
+        "6": "6",
+        "7": "7",
+        "6.2": "6.2"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -11920,7 +12319,38 @@
        "en": "Find the digit you keep, then look one place to the right.",
        "zh": "找到要保留的那一位，再看它右边一位。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "Round 5.68 to one decimal place.",
+       "options": [
+        "5.6",
+        "6",
+        "5.7"
+       ],
+       "answer": 2,
+       "why": {
+        "en": "Look at the 8: round up.",
+        "zh": "看 8：进一。"
+       },
+       "wrong": {
+        "5.6": {
+         "en": "Hundredths 8 is 5 or more, so round up.",
+         "zh": "百分位 8 大于等于 5，要进一。"
+        },
+        "6": {
+         "en": "One decimal place keeps the tenths.",
+         "zh": "一位小数要保留十分位。"
+        }
+       },
+       "qzh": "把 5.68 保留一位小数。",
+       "ozh": {
+        "5.6": "5.6",
+        "6": "6",
+        "5.7": "5.7"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -11988,7 +12418,38 @@
        "en": "Round first, then the sum is easy.",
        "zh": "先四舍五入，再算就很容易。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "Estimate 2.9 + 4.1.",
+       "options": [
+        "about 6",
+        "about 7",
+        "about 8"
+       ],
+       "answer": 1,
+       "why": {
+        "en": "3 + 4 = 7.",
+        "zh": "3 + 4 = 7。"
+       },
+       "wrong": {
+        "about 6": {
+         "en": "2.9 is about 3 and 4.1 is about 4.",
+         "zh": "2.9 约是 3，4.1 约是 4。"
+        },
+        "about 8": {
+         "en": "3 + 4 = 7.",
+         "zh": "3 + 4 = 7。"
+        }
+       },
+       "qzh": "估算 2.9 + 4.1。",
+       "ozh": {
+        "about 6": "大约 6",
+        "about 7": "大约 7",
+        "about 8": "大约 8"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -12029,7 +12490,38 @@
        "zh": "画一条 6 到 7 的数轴，标出 6.2 和 6.8。"
       }
      },
-     "added": "2026-12-17"
+     "added": "2026-12-17",
+     "qs": [
+      {
+       "q": "Which number is exactly halfway between 3 and 4?",
+       "options": [
+        "3.4",
+        "3.5",
+        "3.9"
+       ],
+       "answer": 1,
+       "why": {
+        "en": "3.5 is in the middle.",
+        "zh": "3.5 在正中间。"
+       },
+       "wrong": {
+        "3.4": {
+         "en": "3.4 is closer to 3.",
+         "zh": "3.4 更接近 3。"
+        },
+        "3.9": {
+         "en": "3.9 is very close to 4.",
+         "zh": "3.9 很接近 4。"
+        }
+       },
+       "qzh": "哪个数正好在 3 和 4 中间？",
+       "ozh": {
+        "3.4": "3.4",
+        "3.5": "3.5",
+        "3.9": "3.9"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -26820,7 +27312,67 @@
        "a divergent boundary: plates moving apart": "离散型边界：板块分开",
        "a big earthquake in one day": "一天里的一场大地震"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "What was Pangaea?",
+       "options": [
+        "an ocean",
+        "one huge supercontinent long ago",
+        "a volcano"
+       ],
+       "answer": 1,
+       "why": {
+        "en": "All the continents were joined.",
+        "zh": "所有大陆连在一起。"
+       },
+       "wrong": {
+        "an ocean": {
+         "en": "It was land, all joined together.",
+         "zh": "它是连在一起的陆地。"
+        },
+        "a volcano": {
+         "en": "It was a supercontinent.",
+         "zh": "它是一个超级大陆。"
+        }
+       },
+       "qzh": "盘古大陆是什么？",
+       "ozh": {
+        "an ocean": "一个海洋",
+        "one huge supercontinent long ago": "很久以前的一个巨大超级大陆",
+        "a volcano": "一座火山"
+       }
+      },
+      {
+       "q": "Which coasts fit together like puzzle pieces?",
+       "options": [
+        "Asia and Australia",
+        "Europe and Antarctica",
+        "South America and Africa"
+       ],
+       "answer": 2,
+       "why": {
+        "en": "They were once joined.",
+        "zh": "它们曾经连在一起。"
+       },
+       "wrong": {
+        "Asia and Australia": {
+         "en": "Look at the Atlantic coasts.",
+         "zh": "看大西洋两边的海岸。"
+        },
+        "Europe and Antarctica": {
+         "en": "The famous fit is across the South Atlantic.",
+         "zh": "著名的拼合在南大西洋两边。"
+        }
+       },
+       "qzh": "哪两条海岸线像拼图一样能拼在一起？",
+       "ozh": {
+        "Asia and Australia": "亚洲和澳大利亚",
+        "Europe and Antarctica": "欧洲和南极洲",
+        "South America and Africa": "南美洲和非洲"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -26886,7 +27438,38 @@
       "alts": [
        "daisy/sci-mantle.svg"
       ]
-     }
+     },
+     "qs": [
+      {
+       "q": "How much wider does the Atlantic get each year?",
+       "options": [
+        "about 2.5 cm",
+        "about 2.5 km",
+        "it does not change"
+       ],
+       "answer": 0,
+       "why": {
+        "en": "About 2.5 cm a year.",
+        "zh": "每年大约 2.5 厘米。"
+       },
+       "wrong": {
+        "about 2.5 km": {
+         "en": "Plates move slowly, about as fast as nails grow.",
+         "zh": "板块移动很慢，大约和指甲长得一样快。"
+        },
+        "it does not change": {
+         "en": "The plates are still moving apart.",
+         "zh": "板块还在分开。"
+        }
+       },
+       "qzh": "大西洋每年变宽多少？",
+       "ozh": {
+        "about 2.5 cm": "大约 2.5 厘米",
+        "about 2.5 km": "大约 2.5 千米",
+        "it does not change": "不变"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -26927,7 +27510,67 @@
        "zh": "用手演示三种边界，并说出名字。"
       }
      },
-     "added": "2026-12-17"
+     "added": "2026-12-17",
+     "qs": [
+      {
+       "q": "Plates SLIDE PAST each other. This is a...",
+       "options": [
+        "divergent boundary",
+        "convergent boundary",
+        "transform boundary"
+       ],
+       "answer": 2,
+       "why": {
+        "en": "Like the San Andreas Fault.",
+        "zh": "比如圣安德烈亚斯断层。"
+       },
+       "wrong": {
+        "divergent boundary": {
+         "en": "Divergent means moving apart.",
+         "zh": "离散是分开。"
+        },
+        "convergent boundary": {
+         "en": "Convergent means moving together.",
+         "zh": "汇聚是靠拢。"
+        }
+       },
+       "qzh": "板块互相滑过，这是……",
+       "ozh": {
+        "divergent boundary": "离散边界",
+        "convergent boundary": "汇聚边界",
+        "transform boundary": "转换边界"
+       }
+      },
+      {
+       "q": "Where does NEW crust form?",
+       "options": [
+        "at a divergent boundary",
+        "at a transform boundary",
+        "in the middle of a plate"
+       ],
+       "answer": 0,
+       "why": {
+        "en": "Plates move apart and magma fills the gap.",
+        "zh": "板块分开，岩浆填补空隙。"
+       },
+       "wrong": {
+        "at a transform boundary": {
+         "en": "There plates only slide past.",
+         "zh": "那里板块只是互相滑过。"
+        },
+        "in the middle of a plate": {
+         "en": "New crust forms where plates move apart.",
+         "zh": "新地壳在板块分开的地方形成。"
+        }
+       },
+       "qzh": "新的地壳在哪里形成？",
+       "ozh": {
+        "at a divergent boundary": "在离散边界",
+        "at a transform boundary": "在转换边界",
+        "in the middle of a plate": "在板块中间"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -28098,7 +28741,38 @@
        "en": "Stuck, push, push, SLIP!",
        "zh": "卡住，推，推，滑！"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "Why do rocks slip suddenly in an earthquake?",
+       "options": [
+        "it rains a lot",
+        "pressure builds up when plates get stuck",
+        "the Sun heats the ground"
+       ],
+       "answer": 1,
+       "why": {
+        "en": "Stuck plates, then a sudden slip.",
+        "zh": "板块卡住，然后突然滑动。"
+       },
+       "wrong": {
+        "it rains a lot": {
+         "en": "Earthquakes come from moving plates.",
+         "zh": "地震来自板块运动。"
+        },
+        "the Sun heats the ground": {
+         "en": "The cause is deep under the ground.",
+         "zh": "原因在地下深处。"
+        }
+       },
+       "qzh": "地震时岩石为什么会突然滑动？",
+       "ozh": {
+        "it rains a lot": "下了很多雨",
+        "pressure builds up when plates get stuck": "板块卡住时压力不断增加",
+        "the Sun heats the ground": "太阳晒热地面"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -28166,7 +28840,38 @@
        "en": "Epicentre is \"epi\" = on top.",
        "zh": "epicentre 的 epi = 在上面。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "Where does an earthquake start underground?",
+       "options": [
+        "the epicentre",
+        "the focus",
+        "the seismometer"
+       ],
+       "answer": 1,
+       "why": {
+        "en": "The focus is underground.",
+        "zh": "震源在地下。"
+       },
+       "wrong": {
+        "the epicentre": {
+         "en": "The epicentre is on the surface above it.",
+         "zh": "震中在它上方的地面上。"
+        },
+        "the seismometer": {
+         "en": "A seismometer is a machine that measures.",
+         "zh": "地震仪是测量的机器。"
+        }
+       },
+       "qzh": "地震在地下从哪里开始？",
+       "ozh": {
+        "the epicentre": "震中",
+        "the focus": "震源",
+        "the seismometer": "地震仪"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -28234,7 +28939,38 @@
        "en": "Drop, cover, hold on.",
        "zh": "趴下，掩护，抓牢。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "What should you do FIRST when the ground shakes?",
+       "options": [
+        "run outside",
+        "drop to the floor",
+        "stand by a window"
+       ],
+       "answer": 1,
+       "why": {
+        "en": "Drop, cover, hold on.",
+        "zh": "趴下、掩护、抓牢。"
+       },
+       "wrong": {
+        "run outside": {
+         "en": "Running can make you fall. Drop, cover, hold on.",
+         "zh": "跑可能会摔倒。趴下、掩护、抓牢。"
+        },
+        "stand by a window": {
+         "en": "Glass can break. Get under a strong table.",
+         "zh": "玻璃会碎。躲到结实的桌子下面。"
+        }
+       },
+       "qzh": "地面摇晃时首先应该做什么？",
+       "ozh": {
+        "run outside": "跑到外面",
+        "drop to the floor": "趴到地上",
+        "stand by a window": "站在窗边"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -28271,7 +29007,38 @@
        "zh": "每高一级大十倍。所以 6 级不是比 5 级大一点，而是大十倍。"
       }
      },
-     "added": "2026-12-17"
+     "added": "2026-12-17",
+     "qs": [
+      {
+       "q": "A seismometer draws a wiggly line called a...",
+       "options": [
+        "seismogram",
+        "magnitude",
+        "focus"
+       ],
+       "answer": 0,
+       "why": {
+        "en": "Seismogram.",
+        "zh": "地震图。"
+       },
+       "wrong": {
+        "magnitude": {
+         "en": "Magnitude is the size number.",
+         "zh": "震级是表示大小的数字。"
+        },
+        "focus": {
+         "en": "The focus is where it starts.",
+         "zh": "震源是开始的地方。"
+        }
+       },
+       "qzh": "地震仪画出的波浪线叫……",
+       "ozh": {
+        "seismogram": "地震图",
+        "magnitude": "震级",
+        "focus": "震源"
+       }
+      }
+     ]
     },
     {
      "title": {

@@ -19365,7 +19365,38 @@
        "en": "Draw two lamps in series and two lamps in parallel side by side, and label what happens if one breaks.",
        "zh": "并排画两个串联的灯和两个并联的灯，标出一个灯坏了会怎样。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "One lamp breaks in a SERIES circuit. What happens?",
+       "options": [
+        "only that lamp goes out",
+        "the others get brighter",
+        "all the lamps go out"
+       ],
+       "answer": 2,
+       "why": {
+        "en": "One loop, one gap, no current.",
+        "zh": "一个回路，一个断口，没有电流。"
+       },
+       "wrong": {
+        "only that lamp goes out": {
+         "en": "That happens in parallel.",
+         "zh": "那是并联时的情况。"
+        },
+        "the others get brighter": {
+         "en": "The loop is broken, so no current flows.",
+         "zh": "回路断了，没有电流。"
+        }
+       },
+       "qzh": "串联电路中一个灯泡坏了，会怎样？",
+       "ozh": {
+        "only that lamp goes out": "只有那个灯泡灭",
+        "the others get brighter": "其他灯泡变亮",
+        "all the lamps go out": "所有灯泡都灭"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -19444,7 +19475,38 @@
        "en": "Draw a lamp with a voltmeter across it and an ammeter in series. Label the units.",
        "zh": "画一个灯泡，两端并一个电压表，串一个电流表，标出单位。"
       }
-     }
+     },
+     "qs": [
+      {
+       "q": "How is a voltmeter connected?",
+       "options": [
+        "in series, in the main loop",
+        "it is not connected to the circuit",
+        "in parallel, across the component"
+       ],
+       "answer": 2,
+       "why": {
+        "en": "Across the component.",
+        "zh": "跨接在元件两端。"
+       },
+       "wrong": {
+        "in series, in the main loop": {
+         "en": "That is how an ammeter goes.",
+         "zh": "那是电流表的接法。"
+        },
+        "it is not connected to the circuit": {
+         "en": "It must be across the part it measures.",
+         "zh": "它必须跨接在被测元件两端。"
+        }
+       },
+       "qzh": "电压表怎么连接？",
+       "ozh": {
+        "in series, in the main loop": "串联，在主回路里",
+        "it is not connected to the circuit": "不连接到电路上",
+        "in parallel, across the component": "并联，跨接在元件两端"
+       }
+      }
+     ]
     },
     {
      "title": {
@@ -19489,7 +19551,38 @@
        "zh": "画一个电路：一个电池、一个开关、两盏串联的灯和一个电流表。"
       }
      },
-     "added": "2026-12-17"
+     "added": "2026-12-17",
+     "qs": [
+      {
+       "q": "Emma's lamp will not light. What should she check first?",
+       "options": [
+        "that the loop has no gaps",
+        "the colour of the wires",
+        "the size of the lamp"
+       ],
+       "answer": 0,
+       "why": {
+        "en": "Trace the loop with a finger.",
+        "zh": "用手指沿着回路检查。"
+       },
+       "wrong": {
+        "the colour of the wires": {
+         "en": "Colour does not stop current.",
+         "zh": "颜色不影响电流。"
+        },
+        "the size of the lamp": {
+         "en": "A gap in the loop is the usual cause.",
+         "zh": "通常原因是回路有断口。"
+        }
+       },
+       "qzh": "Emma 的灯不亮，她首先应该检查什么？",
+       "ozh": {
+        "that the loop has no gaps": "回路没有断口",
+        "the colour of the wires": "导线的颜色",
+        "the size of the lamp": "灯泡的大小"
+       }
+      }
+     ]
     },
     {
      "title": {
