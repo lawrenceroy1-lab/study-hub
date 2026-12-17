@@ -26,8 +26,8 @@
     "l-20270104-day"
    ],
    "message": {
-    "en": "⏱ About 21 minutes. 1) Maths: Expand Brackets and Simplify: read the pages (about 2 min), then the 5-question quiz. 2) Science: Signs of a Chemical Reaction: read the pages (about 5 min), then the 5-question quiz. 3) Day quiz: 15 questions, all of today's modules plus 5 new ones. Tap 🔤 Words and games for more practice.",
-    "zh": "⏱ 大约 21 分钟。1）数学：展开括号并化简：读页面（大约 2 分钟），然后做 5 道题的小测。2）科学：化学反应的迹象：读页面（大约 5 分钟），然后做 5 道题的小测。3）今日小测：15 道题，今天所有单元再加 5 道新题。想多练就点 🔤 单词和游戏。"
+    "en": "⏱ About 38 minutes. 1) Maths: Expand Brackets and Simplify: read the pages (about 10 min), then the 10-question quiz. 2) Science: Signs of a Chemical Reaction: read the pages (about 9 min), then the 5-question quiz. 3) Day quiz: 20 questions, all of today's modules plus 5 new ones. Tap 🔤 Words and games for more practice.",
+    "zh": "⏱ 大约 38 分钟。1）数学：展开括号并化简：读页面（大约 10 分钟），然后做 10 道题的小测。2）科学：化学反应的迹象：读页面（大约 9 分钟），然后做 5 道题的小测。3）今日小测：20 道题，今天所有单元再加 5 道新题。想多练就点 🔤 单词和游戏。"
    },
    "modules": [
     {
@@ -40,9 +40,9 @@
       "MA4"
      ],
      "quiz": "l11-20270104-1",
-     "min": 5,
+     "min": 16,
      "words": true,
-     "read": 2
+     "read": 10
     },
     {
      "subject": {
@@ -54,9 +54,9 @@
       "D1"
      ],
      "quiz": "l11-20270104-2",
-     "min": 8,
+     "min": 12,
      "words": true,
-     "read": 5
+     "read": 9
     }
    ]
   },
@@ -4026,8 +4026,8 @@
     "zh": "小测：展开括号并化简"
    },
    "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
@@ -4182,6 +4182,156 @@
       "3x + 4": "3x + 4",
       "x + 7": "x + 7"
      }
+    },
+    {
+     "q": "Expand 4(2x − 3).",
+     "options": [
+      "8x − 3",
+      "6x − 7",
+      "8x − 12"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "4 × 2x and 4 × −3.",
+      "zh": "4 × 2x 和 4 × −3。"
+     },
+     "wrong": {
+      "8x − 3": {
+       "en": "Multiply the 3 by 4 as well.",
+       "zh": "3 也要乘 4。"
+      },
+      "6x − 7": {
+       "en": "Multiply, do not add.",
+       "zh": "是乘，不是加。"
+      }
+     },
+     "qzh": "展开 4(2x − 3)。",
+     "ozh": {
+      "8x − 3": "8x − 3",
+      "6x − 7": "6x − 7",
+      "8x − 12": "8x − 12"
+     },
+     "auto": true
+    },
+    {
+     "q": "Simplify 7 − 3(y − 2).",
+     "options": [
+      "1 − 3y",
+      "13 − 3y",
+      "4y − 2"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "7 − 3y + 6.",
+      "zh": "7 − 3y + 6。"
+     },
+     "wrong": {
+      "1 − 3y": {
+       "en": "−3 × −2 = +6, not −6.",
+       "zh": "−3 × −2 = +6，不是 −6。"
+      },
+      "4y − 2": {
+       "en": "Expand the bracket first; do not do 7 − 3.",
+       "zh": "先展开括号，不要先算 7 − 3。"
+      }
+     },
+     "qzh": "化简 7 − 3(y − 2)。",
+     "ozh": {
+      "1 − 3y": "1 − 3y",
+      "13 − 3y": "13 − 3y",
+      "4y − 2": "4y − 2"
+     },
+     "auto": true
+    },
+    {
+     "q": "Simplify 4(x + 3) + 2(3x − 5).",
+     "options": [
+      "10x + 2",
+      "10x + 22",
+      "7x − 2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "4x + 12 + 6x − 10.",
+      "zh": "4x + 12 + 6x − 10。"
+     },
+     "wrong": {
+      "10x + 22": {
+       "en": "2 × −5 = −10.",
+       "zh": "2 × −5 = −10。"
+      },
+      "7x − 2": {
+       "en": "Multiply the x terms by the numbers outside.",
+       "zh": "x 项要乘外面的数。"
+      }
+     },
+     "qzh": "化简 4(x + 3) + 2(3x − 5)。",
+     "ozh": {
+      "10x + 2": "10x + 2",
+      "10x + 22": "10x + 22",
+      "7x − 2": "7x − 2"
+     },
+     "auto": true
+    },
+    {
+     "q": "What is 2(x + 3) + 2(x − 1) fully factorised?",
+     "options": [
+      "4(x + 1)",
+      "4(x + 4)",
+      "2(2x + 2)"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "4x + 4 = 4(x + 1).",
+      "zh": "4x + 4 = 4(x + 1)。"
+     },
+     "wrong": {
+      "4(x + 4)": {
+       "en": "6 − 2 = 4, so 4x + 4.",
+       "zh": "6 − 2 = 4，所以是 4x + 4。"
+      },
+      "2(2x + 2)": {
+       "en": "Take out the highest factor, 4.",
+       "zh": "要提出最大公因数 4。"
+      }
+     },
+     "qzh": "2(x + 3) + 2(x − 1) 完全因式分解是什么？",
+     "ozh": {
+      "4(x + 1)": "4(x + 1)",
+      "4(x + 4)": "4(x + 4)",
+      "2(2x + 2)": "2(2x + 2)"
+     },
+     "auto": true
+    },
+    {
+     "q": "Expand 4(3x + 2)",
+     "qzh": "展开 4(3x + 2)",
+     "options": [
+      "12x + 2",
+      "7x + 6",
+      "12x − 8",
+      "12x + 8"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "4 × 3x = 12x and 4 × 2 = 8. Answer: 12x + 8.",
+      "zh": "4 × 3x = 12x，4 × 2 = 8。答案：12x + 8。"
+     },
+     "wrong": {
+      "12x + 2": {
+       "en": "Multiply EVERY term in the bracket by 4, including 2.",
+       "zh": "括号里的每一项都要乘 4，包括 2。"
+      },
+      "7x + 6": {
+       "en": "Expanding means multiplying, not adding.",
+       "zh": "展开是乘，不是加。"
+      },
+      "12x − 8": {
+       "en": "Check the sign: 4 × 2 = 8.",
+       "zh": "检查符号：4 × 2 = 8。"
+      }
+     },
+     "auto": true
     }
    ]
   },
@@ -7293,8 +7443,8 @@
     "zh": "今日小测：今天所有单元 + 5 道新题"
    },
    "subtitle": {
-    "en": "15 questions. The ones you get wrong come back at the end.",
-    "zh": "15 道题。做错的题最后会再出现。"
+    "en": "20 questions. The ones you get wrong come back at the end.",
+    "zh": "20 道题。做错的题最后会再出现。"
    },
    "intro": {
     "en": "Every module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
@@ -7451,6 +7601,151 @@
      }
     },
     {
+     "q": "Expand 4(2x − 3).",
+     "options": [
+      "8x − 3",
+      "6x − 7",
+      "8x − 12"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "4 × 2x and 4 × −3.",
+      "zh": "4 × 2x 和 4 × −3。"
+     },
+     "wrong": {
+      "8x − 3": {
+       "en": "Multiply the 3 by 4 as well.",
+       "zh": "3 也要乘 4。"
+      },
+      "6x − 7": {
+       "en": "Multiply, do not add.",
+       "zh": "是乘，不是加。"
+      }
+     },
+     "qzh": "展开 4(2x − 3)。",
+     "ozh": {
+      "8x − 3": "8x − 3",
+      "6x − 7": "6x − 7",
+      "8x − 12": "8x − 12"
+     }
+    },
+    {
+     "q": "Simplify 7 − 3(y − 2).",
+     "options": [
+      "1 − 3y",
+      "13 − 3y",
+      "4y − 2"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "7 − 3y + 6.",
+      "zh": "7 − 3y + 6。"
+     },
+     "wrong": {
+      "1 − 3y": {
+       "en": "−3 × −2 = +6, not −6.",
+       "zh": "−3 × −2 = +6，不是 −6。"
+      },
+      "4y − 2": {
+       "en": "Expand the bracket first; do not do 7 − 3.",
+       "zh": "先展开括号，不要先算 7 − 3。"
+      }
+     },
+     "qzh": "化简 7 − 3(y − 2)。",
+     "ozh": {
+      "1 − 3y": "1 − 3y",
+      "13 − 3y": "13 − 3y",
+      "4y − 2": "4y − 2"
+     }
+    },
+    {
+     "q": "Simplify 4(x + 3) + 2(3x − 5).",
+     "options": [
+      "10x + 2",
+      "10x + 22",
+      "7x − 2"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "4x + 12 + 6x − 10.",
+      "zh": "4x + 12 + 6x − 10。"
+     },
+     "wrong": {
+      "10x + 22": {
+       "en": "2 × −5 = −10.",
+       "zh": "2 × −5 = −10。"
+      },
+      "7x − 2": {
+       "en": "Multiply the x terms by the numbers outside.",
+       "zh": "x 项要乘外面的数。"
+      }
+     },
+     "qzh": "化简 4(x + 3) + 2(3x − 5)。",
+     "ozh": {
+      "10x + 2": "10x + 2",
+      "10x + 22": "10x + 22",
+      "7x − 2": "7x − 2"
+     }
+    },
+    {
+     "q": "What is 2(x + 3) + 2(x − 1) fully factorised?",
+     "options": [
+      "4(x + 1)",
+      "4(x + 4)",
+      "2(2x + 2)"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "4x + 4 = 4(x + 1).",
+      "zh": "4x + 4 = 4(x + 1)。"
+     },
+     "wrong": {
+      "4(x + 4)": {
+       "en": "6 − 2 = 4, so 4x + 4.",
+       "zh": "6 − 2 = 4，所以是 4x + 4。"
+      },
+      "2(2x + 2)": {
+       "en": "Take out the highest factor, 4.",
+       "zh": "要提出最大公因数 4。"
+      }
+     },
+     "qzh": "2(x + 3) + 2(x − 1) 完全因式分解是什么？",
+     "ozh": {
+      "4(x + 1)": "4(x + 1)",
+      "4(x + 4)": "4(x + 4)",
+      "2(2x + 2)": "2(2x + 2)"
+     }
+    },
+    {
+     "q": "Expand 4(3x + 2)",
+     "qzh": "展开 4(3x + 2)",
+     "options": [
+      "12x + 2",
+      "7x + 6",
+      "12x − 8",
+      "12x + 8"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "4 × 3x = 12x and 4 × 2 = 8. Answer: 12x + 8.",
+      "zh": "4 × 3x = 12x，4 × 2 = 8。答案：12x + 8。"
+     },
+     "wrong": {
+      "12x + 2": {
+       "en": "Multiply EVERY term in the bracket by 4, including 2.",
+       "zh": "括号里的每一项都要乘 4，包括 2。"
+      },
+      "7x + 6": {
+       "en": "Expanding means multiplying, not adding.",
+       "zh": "展开是乘，不是加。"
+      },
+      "12x − 8": {
+       "en": "Check the sign: 4 × 2 = 8.",
+       "zh": "检查符号：4 × 2 = 8。"
+      }
+     }
+    },
+    {
      "q": "Which is a chemical reaction?",
      "options": [
       "boiling water",
@@ -7596,142 +7891,148 @@
      }
     },
     {
-     "q": "Expand 4(3x + 2)",
-     "qzh": "展开 4(3x + 2)",
+     "q": "Which is a physical change?",
      "options": [
-      "12x + 2",
-      "7x + 6",
-      "12x − 8",
-      "12x + 8"
+      "an egg frying",
+      "salt dissolving in water",
+      "iron rusting"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": {
-      "en": "4 × 3x = 12x and 4 × 2 = 8. Answer: 12x + 8.",
-      "zh": "4 × 3x = 12x，4 × 2 = 8。答案：12x + 8。"
+      "en": "Boil off the water and the salt is back.",
+      "zh": "把水煮干，盐就回来了。"
      },
      "wrong": {
-      "12x + 2": {
-       "en": "Multiply EVERY term in the bracket by 4, including 2.",
-       "zh": "括号里的每一项都要乘 4，包括 2。"
+      "an egg frying": {
+       "en": "The egg white changes for good: chemical.",
+       "zh": "蛋白永久改变：化学变化。"
       },
-      "7x + 6": {
-       "en": "Expanding means multiplying, not adding.",
-       "zh": "展开是乘，不是加。"
-      },
-      "12x − 8": {
-       "en": "Check the sign: 4 × 2 = 8.",
-       "zh": "检查符号：4 × 2 = 8。"
+      "iron rusting": {
+       "en": "Rust is a new substance: chemical.",
+       "zh": "铁锈是新物质：化学变化。"
       }
+     },
+     "qzh": "哪个是物理变化？",
+     "ozh": {
+      "an egg frying": "煎鸡蛋",
+      "salt dissolving in water": "盐溶于水",
+      "iron rusting": "铁生锈"
      }
     },
     {
-     "q": "Expand −3(2x + 1)",
-     "qzh": "展开 −3(2x + 1)",
+     "q": "A reaction makes the test tube feel colder. It is...",
      "options": [
-      "−6x + 1",
-      "−x − 2",
-      "−6x + 3",
-      "−6x − 3"
-     ],
-     "answer": 3,
-     "why": {
-      "en": "−3 × 2x = −6x and −3 × 1 = −3. Answer: −6x − 3.",
-      "zh": "−3 × 2x = −6x，−3 × 1 = −3。答案：−6x − 3。"
-     },
-     "wrong": {
-      "−6x + 1": {
-       "en": "Multiply EVERY term in the bracket by −3, including 1.",
-       "zh": "括号里的每一项都要乘 −3，包括 1。"
-      },
-      "−x − 2": {
-       "en": "Expanding means multiplying, not adding.",
-       "zh": "展开是乘，不是加。"
-      },
-      "−6x + 3": {
-       "en": "Check the sign: −3 × 1 = −3.",
-       "zh": "检查符号：−3 × 1 = −3。"
-      }
-     }
-    },
-    {
-     "q": "A solid that forms when two solutions are mixed is called...",
-     "qzh": "两种溶液混合时形成的固体叫……",
-     "options": [
-      "a precipitate",
-      "a product of melting",
-      "a solvent"
+      "endothermic",
+      "exothermic",
+      "not a reaction"
      ],
      "answer": 0,
-     "ozh": {
-      "a precipitate": "沉淀",
-      "a product of melting": "熔化的产物",
-      "a solvent": "溶剂"
-     },
      "why": {
-      "en": "A precipitate is a solid made in a reaction between solutions. It is a sign of a chemical reaction.",
-      "zh": "沉淀是溶液之间反应生成的固体，是化学反应的迹象。"
+      "en": "It takes in heat.",
+      "zh": "它吸收热量。"
      },
      "wrong": {
-      "a product of melting": {
-       "en": "Melting turns a solid INTO a liquid. It does not make a new solid.",
-       "zh": "熔化是把固体变成液体，不会产生新固体。"
+      "exothermic": {
+       "en": "Exothermic gives out heat and gets hotter.",
+       "zh": "放热反应放出热量，会变热。"
       },
-      "a solvent": {
-       "en": "A solvent is the liquid that does the dissolving, like water.",
-       "zh": "溶剂是起溶解作用的液体，比如水。"
+      "not a reaction": {
+       "en": "A temperature change is a sign of a reaction.",
+       "zh": "温度变化是反应的迹象。"
       }
+     },
+     "qzh": "反应让试管摸起来变冷，它是……",
+     "ozh": {
+      "endothermic": "吸热反应",
+      "exothermic": "放热反应",
+      "not a reaction": "不是反应"
      }
     },
     {
-     "q": "True or false: all chemical reactions can easily be reversed.",
-     "qzh": "判断：所有化学反应都容易逆转。",
+     "q": "Which gas makes limewater turn milky?",
      "options": [
-      "false",
-      "true"
+      "hydrogen",
+      "carbon dioxide",
+      "oxygen"
      ],
-     "answer": 0,
-     "ozh": {
-      "false": "错",
-      "true": "对"
-     },
+     "answer": 1,
      "why": {
-      "en": "False. Most chemical reactions are irreversible: the atoms have rearranged into new products.",
-      "zh": "错。大多数化学反应是不可逆的：原子已重新排列成新产物。"
+      "en": "Limewater test for CO₂.",
+      "zh": "石灰水检验二氧化碳。"
      },
      "wrong": {
-      "true": {
-       "en": "Try un-burning a match or un-cooking an egg: you cannot.",
-       "zh": "试试把烧过的火柴或煮熟的鸡蛋变回去：做不到。"
+      "hydrogen": {
+       "en": "Hydrogen gives a squeaky pop.",
+       "zh": "氢气发出尖响。"
+      },
+      "oxygen": {
+       "en": "Oxygen relights a glowing splint.",
+       "zh": "氧气使带火星的木条复燃。"
       }
+     },
+     "qzh": "哪种气体使石灰水变浑浊？",
+     "ozh": {
+      "hydrogen": "氢气",
+      "carbon dioxide": "二氧化碳",
+      "oxygen": "氧气"
      }
     },
     {
-     "q": "Milk going sour is...",
-     "qzh": "牛奶变酸是……",
+     "q": "A glowing splint relights. The gas is...",
      "options": [
-      "a chemical change",
-      "a physical change",
-      "a change of state"
+      "hydrogen",
+      "carbon dioxide",
+      "oxygen"
      ],
-     "answer": 0,
-     "ozh": {
-      "a chemical change": "化学变化",
-      "a physical change": "物理变化",
-      "a change of state": "状态变化"
-     },
+     "answer": 2,
      "why": {
-      "en": "Sour milk smells different and becomes lumpy: new substances are made and it cannot go back.",
-      "zh": "变酸的牛奶气味不同并结块：产生了新物质，不能变回去。"
+      "en": "Oxygen helps things burn.",
+      "zh": "氧气助燃。"
      },
      "wrong": {
-      "a physical change": {
-       "en": "You cannot turn sour milk back into fresh milk, and it smells different: chemical.",
-       "zh": "酸奶变不回鲜奶，而且气味不同：化学变化。"
+      "hydrogen": {
+       "en": "Hydrogen pops with a LIT splint.",
+       "zh": "氢气遇点燃的木条会爆鸣。"
       },
-      "a change of state": {
-       "en": "Changes of state are melting, boiling, freezing, condensing. Milk is still a liquid.",
-       "zh": "状态变化是熔化、沸腾、凝固、凝结。牛奶还是液体。"
+      "carbon dioxide": {
+       "en": "CO₂ puts flames out.",
+       "zh": "二氧化碳会灭火。"
       }
+     },
+     "qzh": "带火星的木条复燃。气体是……",
+     "ozh": {
+      "hydrogen": "氢气",
+      "carbon dioxide": "二氧化碳",
+      "oxygen": "氧气"
+     }
+    },
+    {
+     "q": "Hand warmers use which kind of reaction?",
+     "options": [
+      "endothermic",
+      "exothermic",
+      "physical"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "They give out heat.",
+      "zh": "它们放出热量。"
+     },
+     "wrong": {
+      "endothermic": {
+       "en": "Endothermic would make your hands colder.",
+       "zh": "吸热反应会让手变冷。"
+      },
+      "physical": {
+       "en": "A new substance (rust) forms.",
+       "zh": "生成了新物质（铁锈）。"
+      }
+     },
+     "qzh": "暖手宝利用哪种反应？",
+     "ozh": {
+      "endothermic": "吸热反应",
+      "exothermic": "放热反应",
+      "physical": "物理变化"
      }
     }
    ]

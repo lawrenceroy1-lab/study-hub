@@ -232,8 +232,8 @@
     "l11-20270103-class"
    ],
    "message": {
-    "en": "⏱ About 18 minutes. 1) Maths: Substitution with Directed Number: read the pages (about 2 min), then the 5-question quiz. 2) Science: Absorption: Villi and the Blood: read the pages (about 2 min), then the 5-question quiz. 3) Class quiz: 15 questions, all of today's modules plus 5 new ones. Tap 🔤 Words and games for more practice.",
-    "zh": "⏱ 大约 18 分钟。1）数学：代入正负数：读页面（大约 2 分钟），然后做 5 道题的小测。2）科学：吸收：绒毛和血液：读页面（大约 2 分钟），然后做 5 道题的小测。3）课堂小测：15 道题，今天所有单元再加 5 道新题。想多练就点 🔤 单词和游戏。"
+    "en": "⏱ About 45 minutes. 1) Maths: Substitution with Directed Number: read the pages (about 10 min), then the 10-question quiz. 2) Science: Absorption: Villi and the Blood: read the pages (about 10 min), then the 10-question quiz. 3) Class quiz: 25 questions, all of today's modules plus 5 new ones. Tap 🔤 Words and games for more practice.",
+    "zh": "⏱ 大约 45 分钟。1）数学：代入正负数：读页面（大约 10 分钟），然后做 10 道题的小测。2）科学：吸收：绒毛和血液：读页面（大约 10 分钟），然后做 10 道题的小测。3）课堂小测：25 道题，今天所有单元再加 5 道新题。想多练就点 🔤 单词和游戏。"
    },
    "modules": [
     {
@@ -246,9 +246,9 @@
       "MA3"
      ],
      "quiz": "l11-20270103-1",
-     "min": 5,
+     "min": 16,
      "words": true,
-     "read": 2
+     "read": 10
     },
     {
      "subject": {
@@ -260,9 +260,9 @@
       "C5"
      ],
      "quiz": "l11-20270103-2",
-     "min": 5,
+     "min": 16,
      "words": true,
-     "read": 2
+     "read": 10
     }
    ]
   }
@@ -3482,36 +3482,6 @@
      "auto": true
     },
     {
-     "q": "Expand 3(x + 4).",
-     "options": [
-      "3x + 4",
-      "x + 12",
-      "3x + 12"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "3 × x + 3 × 4.",
-      "zh": "3 × x + 3 × 4。"
-     },
-     "wrong": {
-      "3x + 4": {
-       "en": "Multiply the 4 by 3 as well.",
-       "zh": "4 也要乘 3。"
-      },
-      "x + 12": {
-       "en": "Multiply the x by 3 too.",
-       "zh": "x 也要乘 3。"
-      }
-     },
-     "qzh": "展开 3(x + 4)。",
-     "ozh": {
-      "3x + 4": "3x + 4",
-      "x + 12": "x + 12",
-      "3x + 12": "3x + 12"
-     },
-     "auto": true
-    },
-    {
      "q": "What is −3 × −4?",
      "options": [
       "−12",
@@ -3538,6 +3508,36 @@
       "−12": "−12",
       "12": "12",
       "−7": "−7"
+     },
+     "auto": true
+    },
+    {
+     "q": "What is 6 − (−2)?",
+     "options": [
+      "4",
+      "−8",
+      "8"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "6 + 2 = 8.",
+      "zh": "6 + 2 = 8。"
+     },
+     "wrong": {
+      "4": {
+       "en": "Subtracting a negative means adding.",
+       "zh": "减负数就是加。"
+      },
+      "−8": {
+       "en": "6 + 2 = 8.",
+       "zh": "6 + 2 = 8。"
+      }
+     },
+     "qzh": "6 − (−2) 等于多少？",
+     "ozh": {
+      "4": "4",
+      "−8": "−8",
+      "8": "8"
      },
      "auto": true
     }
@@ -4870,8 +4870,8 @@
     "zh": "小测：代入正负数"
    },
    "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
@@ -5026,6 +5026,156 @@
       "negative × negative = negative": "负 × 负 = 负",
       "negative + negative = positive": "负 + 负 = 正"
      }
+    },
+    {
+     "q": "If y = −4, what is 5y?",
+     "options": [
+      "1",
+      "20",
+      "−20"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "5 × (−4) = −20.",
+      "zh": "5 × (−4) = −20。"
+     },
+     "wrong": {
+      "1": {
+       "en": "5y means 5 × (−4), not 5 − 4.",
+       "zh": "5y 是 5 × (−4)，不是 5 − 4。"
+      },
+      "20": {
+       "en": "Different signs give a negative.",
+       "zh": "异号得负。"
+      }
+     },
+     "qzh": "如果 y = −4，5y 等于多少？",
+     "ozh": {
+      "1": "1",
+      "20": "20",
+      "−20": "−20"
+     },
+     "auto": true
+    },
+    {
+     "q": "If x = −2, what is 3x²?",
+     "options": [
+      "36",
+      "12",
+      "−12"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(−2)² = 4, 3 × 4 = 12.",
+      "zh": "(−2)² = 4，3 × 4 = 12。"
+     },
+     "wrong": {
+      "36": {
+       "en": "Square only the x, then multiply by 3.",
+       "zh": "只把 x 平方，再乘 3。"
+      },
+      "−12": {
+       "en": "(−2)² is +4.",
+       "zh": "(−2)² 是 +4。"
+      }
+     },
+     "qzh": "如果 x = −2，3x² 等于多少？",
+     "ozh": {
+      "36": "36",
+      "12": "12",
+      "−12": "−12"
+     },
+     "auto": true
+    },
+    {
+     "q": "What is (−2)³?",
+     "options": [
+      "−8",
+      "8",
+      "−6"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "4 × (−2) = −8.",
+      "zh": "4 × (−2) = −8。"
+     },
+     "wrong": {
+      "8": {
+       "en": "Three negatives multiplied give a negative.",
+       "zh": "三个负数相乘得负。"
+      },
+      "−6": {
+       "en": "Cubing means multiply, not times 3.",
+       "zh": "立方是连乘三次，不是乘以 3。"
+      }
+     },
+     "qzh": "(−2)³ 等于多少？",
+     "ozh": {
+      "−8": "−8",
+      "8": "8",
+      "−6": "−6"
+     },
+     "auto": true
+    },
+    {
+     "q": "If a = 3 and b = −2, what is a − b?",
+     "options": [
+      "1",
+      "5",
+      "−5"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "3 + 2 = 5.",
+      "zh": "3 + 2 = 5。"
+     },
+     "wrong": {
+      "1": {
+       "en": "3 − (−2) means 3 + 2.",
+       "zh": "3 − (−2) 就是 3 + 2。"
+      },
+      "−5": {
+       "en": "Subtracting a negative makes it bigger.",
+       "zh": "减去负数结果变大。"
+      }
+     },
+     "qzh": "如果 a = 3，b = −2，a − b 等于多少？",
+     "ozh": {
+      "1": "1",
+      "5": "5",
+      "−5": "−5"
+     },
+     "auto": true
+    },
+    {
+     "q": "F = 1.8C + 32. Find F when C = −10.",
+     "options": [
+      "14",
+      "50",
+      "−14"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "−18 + 32 = 14.",
+      "zh": "−18 + 32 = 14。"
+     },
+     "wrong": {
+      "50": {
+       "en": "1.8 × (−10) is −18, not +18.",
+       "zh": "1.8 × (−10) 是 −18，不是 +18。"
+      },
+      "−14": {
+       "en": "−18 + 32 = 14.",
+       "zh": "−18 + 32 = 14。"
+      }
+     },
+     "qzh": "F = 1.8C + 32。当 C = −10 时 F 是多少？",
+     "ozh": {
+      "14": "14",
+      "50": "50",
+      "−14": "−14"
+     },
+     "auto": true
     }
    ]
   },
@@ -5038,8 +5188,8 @@
     "zh": "小测：吸收：绒毛和血液"
    },
    "subtitle": {
-    "en": "5 questions, try as often as you like",
-    "zh": "5 道题，可以做很多次"
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
@@ -5194,6 +5344,156 @@
       "ten cells": "十个细胞",
       "one centimetre": "一厘米"
      }
+    },
+    {
+     "q": "What is the lacteal inside a villus for?",
+     "options": [
+      "making enzymes",
+      "absorbing products of fat digestion",
+      "absorbing water"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Fatty acids and glycerol go into the lacteal.",
+      "zh": "脂肪酸和甘油进入乳糜管。"
+     },
+     "wrong": {
+      "making enzymes": {
+       "en": "Enzymes are made by glands like the pancreas.",
+       "zh": "酶由胰腺等腺体制造。"
+      },
+      "absorbing water": {
+       "en": "Water is mostly absorbed in the large intestine.",
+       "zh": "水主要在大肠吸收。"
+      }
+     },
+     "qzh": "绒毛里的乳糜管有什么作用？",
+     "ozh": {
+      "making enzymes": "制造酶",
+      "absorbing products of fat digestion": "吸收脂肪消化的产物",
+      "absorbing water": "吸收水"
+     },
+     "auto": true
+    },
+    {
+     "q": "Glucose moves from the gut into the blood mainly by...",
+     "options": [
+      "egestion",
+      "chewing",
+      "diffusion"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "High to low concentration.",
+      "zh": "从高浓度到低浓度。"
+     },
+     "wrong": {
+      "egestion": {
+       "en": "Egestion is getting rid of faeces.",
+       "zh": "排遗是排出粪便。"
+      },
+      "chewing": {
+       "en": "Chewing happens in the mouth.",
+       "zh": "咀嚼在口腔里进行。"
+      }
+     },
+     "qzh": "葡萄糖从肠道进入血液主要靠……",
+     "ozh": {
+      "egestion": "排遗",
+      "chewing": "咀嚼",
+      "diffusion": "扩散"
+     },
+     "auto": true
+    },
+    {
+     "q": "Where does blood from the small intestine go first?",
+     "options": [
+      "the liver",
+      "the brain",
+      "the lungs"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Gut, liver, heart, cells.",
+      "zh": "肠、肝、心、细胞。"
+     },
+     "wrong": {
+      "the brain": {
+       "en": "It passes the liver and heart first.",
+       "zh": "它先经过肝脏和心脏。"
+      },
+      "the lungs": {
+       "en": "The liver checks and stores food first.",
+       "zh": "肝脏先检查和储存食物。"
+      }
+     },
+     "qzh": "小肠的血液首先去哪里？",
+     "ozh": {
+      "the liver": "肝脏",
+      "the brain": "大脑",
+      "the lungs": "肺"
+     },
+     "auto": true
+    },
+    {
+     "q": "Why does fibre help the gut?",
+     "options": [
+      "it is absorbed as glucose",
+      "it makes bile",
+      "it helps food keep moving along"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Fibre keeps the gut moving.",
+      "zh": "纤维让肠道保持运动。"
+     },
+     "wrong": {
+      "it is absorbed as glucose": {
+       "en": "Fibre cannot be digested or absorbed.",
+       "zh": "纤维不能被消化或吸收。"
+      },
+      "it makes bile": {
+       "en": "Bile comes from the liver.",
+       "zh": "胆汁来自肝脏。"
+      }
+     },
+     "qzh": "为什么纤维对肠道有帮助？",
+     "ozh": {
+      "it is absorbed as glucose": "它被吸收成葡萄糖",
+      "it makes bile": "它制造胆汁",
+      "it helps food keep moving along": "它帮助食物向前移动"
+     },
+     "auto": true
+    },
+    {
+     "q": "In coeliac disease the villi become flat. What happens?",
+     "options": [
+      "more food is absorbed",
+      "less food is absorbed",
+      "food is not digested in the mouth"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Smaller surface area.",
+      "zh": "表面积变小。"
+     },
+     "wrong": {
+      "more food is absorbed": {
+       "en": "Flat means less surface area.",
+       "zh": "变平意味着表面积变小。"
+      },
+      "food is not digested in the mouth": {
+       "en": "The mouth is not affected.",
+       "zh": "口腔不受影响。"
+      }
+     },
+     "qzh": "乳糜泻时绒毛变平，会怎样？",
+     "ozh": {
+      "more food is absorbed": "吸收的食物变多",
+      "less food is absorbed": "吸收的食物变少",
+      "food is not digested in the mouth": "食物在口腔里不被消化"
+     },
+     "auto": true
     }
    ]
   },
@@ -5208,8 +5508,8 @@
     "zh": "课堂小测：今天所有单元 + 5 道新题"
    },
    "subtitle": {
-    "en": "15 questions. The ones you get wrong come back at the end.",
-    "zh": "15 道题。做错的题最后会再出现。"
+    "en": "25 questions. The ones you get wrong come back at the end.",
+    "zh": "25 道题。做错的题最后会再出现。"
    },
    "intro": {
     "en": "Every module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
@@ -5366,6 +5666,151 @@
      }
     },
     {
+     "q": "If y = −4, what is 5y?",
+     "options": [
+      "1",
+      "20",
+      "−20"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "5 × (−4) = −20.",
+      "zh": "5 × (−4) = −20。"
+     },
+     "wrong": {
+      "1": {
+       "en": "5y means 5 × (−4), not 5 − 4.",
+       "zh": "5y 是 5 × (−4)，不是 5 − 4。"
+      },
+      "20": {
+       "en": "Different signs give a negative.",
+       "zh": "异号得负。"
+      }
+     },
+     "qzh": "如果 y = −4，5y 等于多少？",
+     "ozh": {
+      "1": "1",
+      "20": "20",
+      "−20": "−20"
+     }
+    },
+    {
+     "q": "If x = −2, what is 3x²?",
+     "options": [
+      "36",
+      "12",
+      "−12"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "(−2)² = 4, 3 × 4 = 12.",
+      "zh": "(−2)² = 4，3 × 4 = 12。"
+     },
+     "wrong": {
+      "36": {
+       "en": "Square only the x, then multiply by 3.",
+       "zh": "只把 x 平方，再乘 3。"
+      },
+      "−12": {
+       "en": "(−2)² is +4.",
+       "zh": "(−2)² 是 +4。"
+      }
+     },
+     "qzh": "如果 x = −2，3x² 等于多少？",
+     "ozh": {
+      "36": "36",
+      "12": "12",
+      "−12": "−12"
+     }
+    },
+    {
+     "q": "What is (−2)³?",
+     "options": [
+      "−8",
+      "8",
+      "−6"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "4 × (−2) = −8.",
+      "zh": "4 × (−2) = −8。"
+     },
+     "wrong": {
+      "8": {
+       "en": "Three negatives multiplied give a negative.",
+       "zh": "三个负数相乘得负。"
+      },
+      "−6": {
+       "en": "Cubing means multiply, not times 3.",
+       "zh": "立方是连乘三次，不是乘以 3。"
+      }
+     },
+     "qzh": "(−2)³ 等于多少？",
+     "ozh": {
+      "−8": "−8",
+      "8": "8",
+      "−6": "−6"
+     }
+    },
+    {
+     "q": "If a = 3 and b = −2, what is a − b?",
+     "options": [
+      "1",
+      "5",
+      "−5"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "3 + 2 = 5.",
+      "zh": "3 + 2 = 5。"
+     },
+     "wrong": {
+      "1": {
+       "en": "3 − (−2) means 3 + 2.",
+       "zh": "3 − (−2) 就是 3 + 2。"
+      },
+      "−5": {
+       "en": "Subtracting a negative makes it bigger.",
+       "zh": "减去负数结果变大。"
+      }
+     },
+     "qzh": "如果 a = 3，b = −2，a − b 等于多少？",
+     "ozh": {
+      "1": "1",
+      "5": "5",
+      "−5": "−5"
+     }
+    },
+    {
+     "q": "F = 1.8C + 32. Find F when C = −10.",
+     "options": [
+      "14",
+      "50",
+      "−14"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "−18 + 32 = 14.",
+      "zh": "−18 + 32 = 14。"
+     },
+     "wrong": {
+      "50": {
+       "en": "1.8 × (−10) is −18, not +18.",
+       "zh": "1.8 × (−10) 是 −18，不是 +18。"
+      },
+      "−14": {
+       "en": "−18 + 32 = 14.",
+       "zh": "−18 + 32 = 14。"
+      }
+     },
+     "qzh": "F = 1.8C + 32。当 C = −10 时 F 是多少？",
+     "ozh": {
+      "14": "14",
+      "50": "50",
+      "−14": "−14"
+     }
+    },
+    {
      "q": "What is absorption?",
      "options": [
       "food moving down the throat",
@@ -5508,6 +5953,151 @@
       "one cell": "一个细胞",
       "ten cells": "十个细胞",
       "one centimetre": "一厘米"
+     }
+    },
+    {
+     "q": "What is the lacteal inside a villus for?",
+     "options": [
+      "making enzymes",
+      "absorbing products of fat digestion",
+      "absorbing water"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Fatty acids and glycerol go into the lacteal.",
+      "zh": "脂肪酸和甘油进入乳糜管。"
+     },
+     "wrong": {
+      "making enzymes": {
+       "en": "Enzymes are made by glands like the pancreas.",
+       "zh": "酶由胰腺等腺体制造。"
+      },
+      "absorbing water": {
+       "en": "Water is mostly absorbed in the large intestine.",
+       "zh": "水主要在大肠吸收。"
+      }
+     },
+     "qzh": "绒毛里的乳糜管有什么作用？",
+     "ozh": {
+      "making enzymes": "制造酶",
+      "absorbing products of fat digestion": "吸收脂肪消化的产物",
+      "absorbing water": "吸收水"
+     }
+    },
+    {
+     "q": "Glucose moves from the gut into the blood mainly by...",
+     "options": [
+      "egestion",
+      "chewing",
+      "diffusion"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "High to low concentration.",
+      "zh": "从高浓度到低浓度。"
+     },
+     "wrong": {
+      "egestion": {
+       "en": "Egestion is getting rid of faeces.",
+       "zh": "排遗是排出粪便。"
+      },
+      "chewing": {
+       "en": "Chewing happens in the mouth.",
+       "zh": "咀嚼在口腔里进行。"
+      }
+     },
+     "qzh": "葡萄糖从肠道进入血液主要靠……",
+     "ozh": {
+      "egestion": "排遗",
+      "chewing": "咀嚼",
+      "diffusion": "扩散"
+     }
+    },
+    {
+     "q": "Where does blood from the small intestine go first?",
+     "options": [
+      "the liver",
+      "the brain",
+      "the lungs"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Gut, liver, heart, cells.",
+      "zh": "肠、肝、心、细胞。"
+     },
+     "wrong": {
+      "the brain": {
+       "en": "It passes the liver and heart first.",
+       "zh": "它先经过肝脏和心脏。"
+      },
+      "the lungs": {
+       "en": "The liver checks and stores food first.",
+       "zh": "肝脏先检查和储存食物。"
+      }
+     },
+     "qzh": "小肠的血液首先去哪里？",
+     "ozh": {
+      "the liver": "肝脏",
+      "the brain": "大脑",
+      "the lungs": "肺"
+     }
+    },
+    {
+     "q": "Why does fibre help the gut?",
+     "options": [
+      "it is absorbed as glucose",
+      "it makes bile",
+      "it helps food keep moving along"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Fibre keeps the gut moving.",
+      "zh": "纤维让肠道保持运动。"
+     },
+     "wrong": {
+      "it is absorbed as glucose": {
+       "en": "Fibre cannot be digested or absorbed.",
+       "zh": "纤维不能被消化或吸收。"
+      },
+      "it makes bile": {
+       "en": "Bile comes from the liver.",
+       "zh": "胆汁来自肝脏。"
+      }
+     },
+     "qzh": "为什么纤维对肠道有帮助？",
+     "ozh": {
+      "it is absorbed as glucose": "它被吸收成葡萄糖",
+      "it makes bile": "它制造胆汁",
+      "it helps food keep moving along": "它帮助食物向前移动"
+     }
+    },
+    {
+     "q": "In coeliac disease the villi become flat. What happens?",
+     "options": [
+      "more food is absorbed",
+      "less food is absorbed",
+      "food is not digested in the mouth"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Smaller surface area.",
+      "zh": "表面积变小。"
+     },
+     "wrong": {
+      "more food is absorbed": {
+       "en": "Flat means less surface area.",
+       "zh": "变平意味着表面积变小。"
+      },
+      "food is not digested in the mouth": {
+       "en": "The mouth is not affected.",
+       "zh": "口腔不受影响。"
+      }
+     },
+     "qzh": "乳糜泻时绒毛变平，会怎样？",
+     "ozh": {
+      "more food is absorbed": "吸收的食物变多",
+      "less food is absorbed": "吸收的食物变少",
+      "food is not digested in the mouth": "食物在口腔里不被消化"
      }
     },
     {
@@ -7814,35 +8404,6 @@
      }
     },
     {
-     "q": "Expand 3(x + 4).",
-     "options": [
-      "3x + 4",
-      "x + 12",
-      "3x + 12"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "3 × x + 3 × 4.",
-      "zh": "3 × x + 3 × 4。"
-     },
-     "wrong": {
-      "3x + 4": {
-       "en": "Multiply the 4 by 3 as well.",
-       "zh": "4 也要乘 3。"
-      },
-      "x + 12": {
-       "en": "Multiply the x by 3 too.",
-       "zh": "x 也要乘 3。"
-      }
-     },
-     "qzh": "展开 3(x + 4)。",
-     "ozh": {
-      "3x + 4": "3x + 4",
-      "x + 12": "x + 12",
-      "3x + 12": "3x + 12"
-     }
-    },
-    {
      "q": "What is −3 × −4?",
      "options": [
       "−12",
@@ -7872,13 +8433,13 @@
      }
     },
     {
-     "q": "What is 6 − −2?",
+     "q": "What is 6 − (−2)?",
      "options": [
       "4",
-      "8",
-      "−8"
+      "−8",
+      "8"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "6 + 2 = 8.",
       "zh": "6 + 2 = 8。"
@@ -7893,69 +8454,98 @@
        "zh": "6 + 2 = 8。"
       }
      },
-     "qzh": "6 − −2 等于多少？",
+     "qzh": "6 − (−2) 等于多少？",
      "ozh": {
       "4": "4",
-      "8": "8",
-      "−8": "−8"
+      "−8": "−8",
+      "8": "8"
      }
     },
     {
-     "q": "Expand −3(a + 2).",
+     "q": "It is −6 °C and then 9 degrees warmer. What is the temperature?",
      "options": [
-      "−3a + 6",
-      "−3a − 6",
-      "3a − 6"
+      "−15 °C",
+      "3 °C",
+      "15 °C"
      ],
      "answer": 1,
      "why": {
-      "en": "Multiply both terms by −3.",
-      "zh": "两项都乘以 −3。"
+      "en": "−6 + 9 = 3.",
+      "zh": "−6 + 9 = 3。"
      },
      "wrong": {
-      "−3a + 6": {
-       "en": "−3 × 2 = −6.",
-       "zh": "−3 × 2 = −6。"
+      "−15 °C": {
+       "en": "Warmer means add, so move up 9.",
+       "zh": "暖和是加，向上移 9。"
       },
-      "3a − 6": {
-       "en": "−3 × a = −3a.",
-       "zh": "−3 × a = −3a。"
+      "15 °C": {
+       "en": "Start from −6, not 6.",
+       "zh": "从 −6 开始，不是 6。"
       }
      },
-     "qzh": "展开 −3(a + 2)。",
+     "qzh": "现在是 −6 °C，然后暖和了 9 度。温度是多少？",
      "ozh": {
-      "−3a + 6": "−3a + 6",
-      "−3a − 6": "−3a − 6",
-      "3a − 6": "3a − 6"
+      "−15 °C": "−15 °C",
+      "3 °C": "3 °C",
+      "15 °C": "15 °C"
      }
     },
     {
-     "q": "Simplify 3(2x − 1) − 2(x − 4).",
+     "q": "Simplify 5a − 3b − 2a + b.",
      "options": [
-      "4x + 5",
-      "4x − 11",
-      "8x + 5"
+      "3a − 4b",
+      "3a − 2b",
+      "7a − 2b"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
-      "en": "6x − 3 − 2x + 8 = 4x + 5.",
-      "zh": "6x − 3 − 2x + 8 = 4x + 5。"
+      "en": "5a − 2a = 3a, −3b + b = −2b.",
+      "zh": "5a − 2a = 3a，−3b + b = −2b。"
      },
      "wrong": {
-      "4x − 11": {
-       "en": "−2 × −4 = +8, not −8.",
-       "zh": "−2 × −4 = +8，不是 −8。"
+      "3a − 4b": {
+       "en": "−3b + b = −2b.",
+       "zh": "−3b + b = −2b。"
       },
-      "8x + 5": {
-       "en": "6x − 2x = 4x.",
-       "zh": "6x − 2x = 4x。"
+      "7a − 2b": {
+       "en": "The 2a has a minus sign.",
+       "zh": "2a 前面是减号。"
       }
      },
-     "qzh": "化简 3(2x − 1) − 2(x − 4)。",
+     "qzh": "化简 5a − 3b − 2a + b。",
      "ozh": {
-      "4x + 5": "4x + 5",
-      "4x − 11": "4x − 11",
-      "8x + 5": "8x + 5"
+      "3a − 4b": "3a − 4b",
+      "3a − 2b": "3a − 2b",
+      "7a − 2b": "7a − 2b"
+     }
+    },
+    {
+     "q": "What is −20 ÷ 5?",
+     "options": [
+      "4",
+      "−15",
+      "−4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Different signs: negative.",
+      "zh": "异号得负。"
+     },
+     "wrong": {
+      "4": {
+       "en": "Different signs give a negative.",
+       "zh": "异号得负。"
+      },
+      "−15": {
+       "en": "That is adding, not dividing.",
+       "zh": "那是加法，不是除法。"
+      }
+     },
+     "qzh": "−20 ÷ 5 等于多少？",
+     "ozh": {
+      "4": "4",
+      "−15": "−15",
+      "−4": "−4"
      }
     },
     {
