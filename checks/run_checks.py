@@ -350,6 +350,7 @@ for student_dir in sorted(p for p in DATA.iterdir() if p.is_dir()):
                 shown = min(shown, a["count"])
             cap = 30 if t == "sentences" else 25 if (t == "hwquiz" or (t == "quiz" and a.get("timed") is False)) else 10
             if t == "hwquiz" and a.get("classQuiz"): cap = 35   # big class quiz after the modules (Lawrence, 9 Dec 2026): 25, 30 or 35
+            if t == "hwquiz" and a.get("dayQuiz"): cap = 70   # 17 Dec 2026: every module question of the day (10 each) + 5 new ones
             if shown > cap:
                 bad(where, f"{shown} questions shown. Keep it to {cap} or fewer (split it, or set count). Untimed quizzes may have 25.")
             if t == "spelling": check_spelling(where, sid, f.stem, a)

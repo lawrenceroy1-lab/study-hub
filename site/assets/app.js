@@ -125,7 +125,9 @@
     }
   };
   function bilingual() { return !!(S.student && S.student.bilingual); }
-  /* Every page shows English AND Chinese together (no language switch). S.lang is 'both' on pages, 'en' while printing. */
+  /* Pages show English AND Chinese together. 17 Dec 2026 (Lawrence): a 中文 on/off switch in the menu; off = English only.
+     S.lang is 'both' (Chinese on) or 'en' (Chinese off, and always while printing). Saved per device. */
+  var ZH_KEY = 'tut_' + STUDENT_ID + '_zh';
   function dual() { return bilingual() && S.lang === 'both'; }
   /* Join English and Chinese into one line: "Next / 下一个 →", "← Back / 返回". */
   function both(en, zh) {
@@ -378,6 +380,13 @@
     if (!NAV) return;
     clear(NAV);
     /* Three small groups so the menu is easy to scan: My work, Learn, Extra. */
+    /* 中文 on/off switch, first in the menu so it shows on phones without scrolling. */
+    if (bilingual() && !window.TEACHER_MODE) {
+      var zhOn = S.lang === 'both';
+      NAV.appendChild(h('button', { class: 'zh-switch' + (zhOn ? ' on' : ''), 'aria-pressed': zhOn ? 'true' : 'false', title: zhOn ? 'Turn Chinese off' : 'Turn Chinese on',
+        onclick: function () { var l = S.lang === 'both' ? 'en' : 'both'; try { localStorage.setItem(ZH_KEY, l); } catch (e) {} setLang(l); } },
+        h('span', { class: 'zh-dot' }), h('span', null, '中文 ' + (zhOn ? 'ON' : 'OFF'))));
+    }
     var st = S.student, items = [['g', 'My work', '我的功课'], ['today', '#/', '🏠', 'Today', '今天'], ['results', '#/results', '📊', 'My results', '我的成绩'],
       ['homework', '#/homework', '📝', 'Homework', '作业'], ['class', '#/class', '👩‍🏫', 'Class with Roy', '和 Roy 上课'],
       ['calendar', '#/calendar', '📅', 'Calendar', '日历'], ['ask', '#/ask', '🙋', 'Ask your teacher', '问老师']];
@@ -1118,12 +1127,16 @@
         });
         steps.push(h('li', null,
           h('div', { class: 'step-t' }, (m.icon || '📘') + ' ', E((m.bonus ? 'Bonus, if there is time: ' : '') + (d.modules.length > 1 ? 'Module ' + (k + 1) + ': ' : '') + (m.subject ? m.subject.en : ''), (m.bonus ? '加分题（有时间再做）：' : '') + (d.modules.length > 1 ? '第 ' + (k + 1) + ' 单元：' : '') + (m.subject ? m.subject.zh : '')),
-            m.min ? h('span', { class: 'chip' }, minsText(m.min)) : null),
+            m.min ? h('span', { class: 'chip' }, minsText(m.min)) : null, m.read ? h('span', { class: 'chip' }, '📖 ' + L(m.read + ' min reading', '阅读 ' + m.read + ' 分钟')) : null),
           h('div', { class: 'small muted' }, E('Read the pages. At the end, tap "Are you ready for the quiz?"' + (n ? ' (' + n + ' questions).' : '.'), '读完这些页面，最后点“准备好做小测了吗？”' + (n ? '（' + n + ' 道题）。' : '。'))),
           h('div', { class: 'step-links' }, reads.concat(qa ? quizBtns(qa) : [], wordsOn ? items.map(function (it) { var c = it.split(':')[0]; return link('#/mw/' + c, '🔤 ' + L('Words and games', '单词和游戏') + (items.length > 1 ? ' ' + c : '')); }) : []))));
       });
       quizzes.filter(function (a) { return !used[a.id]; }).forEach(function (a) {
         var n = (a.questions || []).length;
+        /* 17 Dec 2026 (Lawrence): every day ends with this quiz: every module of the day + 5 new questions. */
+        if (a.dayQuiz) { steps.push(h('li', null, h('div', { class: 'step-t' }, '🏁 ', E((hw ? 'Day quiz: ' : 'Class quiz: ') + n + ' questions: every module from today' + (a.newQs ? ', plus ' + a.newQs + (a.newQs === 1 ? ' new question' : ' new questions') : '') + '. The ones you get wrong come back at the end.',
+            (hw ? '今日小测：' : '课堂小测：') + n + ' 道题：今天的每个单元' + (a.newQs ? '，再加 ' + a.newQs + ' 道新题' : '') + '。做错的题最后会再出现。')),
+          h('div', { class: 'step-links' }, quizBtns(a)))); return; }
         steps.push(h('li', null, h('div', { class: 'step-t' }, E((d.bonusQuiz ? 'Bonus, if there is time: ' : '') + (hw ? 'Quiz: ' : 'Big class quiz: ') + n + ' questions from all the modules. The ones you get wrong come back at the end.', (d.bonusQuiz ? '加分题（有时间再做）：' : '') + (hw ? '小测：' : '课堂大测：') + n + ' 道题，来自所有单元。做错的题最后会再出现。')),
           h('div', { class: 'step-links' }, quizBtns(a))));
       });
@@ -2318,7 +2331,7 @@
           var blank = cur.sentence.replace(new RegExp('\\b' + cur.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i'), '______');
           add(sentence, h('div', { class: 'q-text' }, blank));
         }
-        if (!test && cur.zh && bilingual()) add(sentence, h('div', { class: 'small muted' }, '中文：' + cur.zh));
+        if (!test && cur.zh && dual()) add(sentence, h('div', { class: 'small muted' }, '中文：' + cur.zh));
         paintStats();
         speak(false);
         input.focus();
@@ -2390,7 +2403,7 @@
           h('div', { class: 'tap' }, T('tapFlip'))]);
       } else {
         add(card, [c.img ? picFig(c.img) : null, h('div', { class: 'meaning' }, c.back),
-          bilingual() && (c.zh || c.zhBack) ? h('div', { class: 'zh', lang: 'zh' }, [c.zh, c.zhBack].filter(Boolean).join('：')) : null,
+          dual() && (c.zh || c.zhBack) ? h('div', { class: 'zh', lang: 'zh' }, [c.zh, c.zhBack].filter(Boolean).join('：')) : null,
           h('div', { class: 'tap' }, T('tapFlip'))]);
       }
       add(area, h('div', { class: 'card' },
@@ -2604,7 +2617,7 @@
         a.keywords.map(function (k) {
           return h('div', { class: 'box teach' },
             h('div', { class: 'kw' }, h('b', null, k.word), h('button', { class: 'btn ghost', style: 'min-height:40px;padding:4px 12px', onclick: function () { say(k.word); } }, '🔊')),
-            h('div', null, k.meaning), bilingual() && k.zh ? h('div', { class: 'small', lang: 'zh' }, k.zh) : null);
+            h('div', null, k.meaning), dual() && k.zh ? h('div', { class: 'small', lang: 'zh' }, k.zh) : null);
         }),
         h('div', { class: 'row center' }, h('button', { class: 'btn big', onclick: passage }, T('ready')))));
     }
@@ -3038,7 +3051,7 @@
       clear(area);
       var last = tries[tries.length - 1];
       add(area, h('div', { class: 'card center' },
-        a.classQuiz ? h('div', { class: 'box teach', style: 'text-align:left' }, bi({ en: 'Class quiz. Answer every question on your own first, then press Submit. The ones you get wrong come back at the end, and then we look at every answer together.', zh: '课堂小测。先自己答完每一题，再按“提交”。做错的题最后会再出现，然后我们一起看每道题。' })) :
+        a.classQuiz ? h('div', { class: 'box teach', style: 'text-align:left' }, bi(a.dayQuiz && a.intro ? a.intro : { en: 'Class quiz. Answer every question on your own first, then press Submit. The ones you get wrong come back at the end, and then we look at every answer together.', zh: '课堂小测。先自己答完每一题，再按“提交”。做错的题最后会再出现，然后我们一起看每道题。' })) :
         h('div', { class: 'box teach', style: 'text-align:left' }, bi({ en: 'You can do this homework as many times as you like. Every try is timed. When you press Submit, the try is saved in 📋 Homework Review with every question, your answer and the right answer.',
           zh: '这份作业可以做很多次。每次都会计时。按“提交”后，这一次会保存在“📋 作业讲评”里，有每道题、你的答案和正确答案。' })),
         last ? h('p', { class: 'muted' }, L('Tries so far: ', '已做次数：') + tries.length + '  ·  ' + L('Last try: ', '上一次：') + last.when + '  ·  ' + last.right + ' / ' + last.total + '  ·  ⏱️ ' + fmtTime(last.secs)) : null,
@@ -3081,7 +3094,7 @@
       detail.unshift('try ' + tries.length);
       if (t.backs) detail.push('went back ' + t.backs + 'x');
       detail.push('aid:' + a.id);
-      t.id = record((a.classQuiz ? 'Class quiz: ' : 'Homework: ') + ctx.en, ctx.week, t.right, t.total, t.secs, detail, hwWrong(a, t));
+      t.id = record((a.dayQuiz && /^Day quiz/.test((a.title && a.title.en) || '') ? 'Day quiz: ' : a.classQuiz ? 'Class quiz: ' : 'Homework: ') + ctx.en, ctx.week, t.right, t.total, t.secs, detail, hwWrong(a, t));
       var mine = lsGet(K.tries, []); mine.push(t); lsSet(K.tries, mine);
       tries = hwTries(ctx.week, a);
       done(t);
@@ -4873,6 +4886,7 @@
   getJSON(DATA + 'student.json').then(function (st) {
     S.student = st;
     S.lang = 'both';
+    try { if (localStorage.getItem(ZH_KEY) === 'en') S.lang = 'en'; } catch (e) {}
     document.title = 'Hi ' + st.name + '!';
     if (st.accent) document.documentElement.style.setProperty('--accent', st.accent);
     if (st.accentSoft) document.documentElement.style.setProperty('--accent-soft', st.accentSoft);
