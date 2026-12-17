@@ -16667,29 +16667,39 @@
       {
        "en": "Look at the scale on the side. It may count in 1s, 2s, 5s or 10s.",
        "zh": "看旁边的刻度。它可能 1 个 1 个、2 个 2 个、5 个 5 个或 10 个 10 个地数。"
+      },
+      {
+       "en": "On this graph each small tick counts 1 child, but only every second tick has a number: 0, 2, 4, 6, 8, 10.",
+       "zh": "这张图上每一小格是 1 个孩子，但只有每隔一格才写数字：0、2、4、6、8、10。"
       }
      ],
      "quick": {
-      "q": "On a bar graph, the tallest bar shows...",
+      "q": "On this graph, what does each small tick on the scale stand for?",
+      "qzh": "这张图上，刻度的每一小格代表什么？",
       "options": [
-       "the most",
-       "the least"
+       "1 child",
+       "2 children",
+       "10 children"
       ],
       "answer": 0,
       "why": {
-       "en": "Taller bar = bigger number, so the tallest bar is the most.",
-       "zh": "柱子越高数越大，所以最高的柱子是最多。"
+       "en": "The numbers go 0, 2, 4 and there is one tick between each number, so each tick is 1 child.",
+       "zh": "数字是 0、2、4，每两个数字之间有一小格，所以每一小格是 1 个孩子。"
       },
       "wrong": {
-       "the least": {
-        "en": "The least is the SHORTEST bar.",
-        "zh": "最少是最矮的柱子。"
+       "2 children": {
+        "en": "2 is the gap between the NUMBERS. There is a tick in between, so each tick is 1.",
+        "zh": "2 是两个数字之间的差。中间还有一格，所以每格是 1。"
+       },
+       "10 children": {
+        "en": "10 is the top of the scale, not one tick.",
+        "zh": "10 是刻度的最高处，不是一格。"
        }
       },
-      "qzh": "在条形图上，最高的柱子表示……",
       "ozh": {
-       "the most": "最多",
-       "the least": "最少"
+       "1 child": "1 个孩子",
+       "2 children": "2 个孩子",
+       "10 children": "10 个孩子"
       }
      },
      "example": {
@@ -16724,6 +16734,17 @@
        "en": "read these first",
        "zh": "先读这些"
       }
+     },
+     "img": {
+      "src": "daisy/m30-drinks.svg",
+      "alt": {
+       "en": "Bar graph Our Favourite Drinks: bubble tea 8, juice 5, milk 3, water 4. Scale from 0 to 10, a tick for every child, numbers on every second tick.",
+       "zh": "条形图“我们最喜欢的饮料”：奶茶 8，果汁 5，牛奶 3，水 4。刻度 0 到 10，每个孩子一小格，每隔一格写数字。"
+      },
+      "caption": {
+       "en": "Our Favourite Drinks",
+       "zh": "我们最喜欢的饮料"
+      }
      }
     },
     {
@@ -16733,8 +16754,8 @@
      },
      "points": [
       {
-       "en": "\"Our Favourite Drinks\": bubble tea 8, juice 5, milk 3, water 4.",
-       "zh": "\"我们最喜欢的饮料\"：珍珠奶茶 8，果汁 5，牛奶 3，水 4。"
+       "en": "Use the graph \"Our Favourite Drinks\" on this page.",
+       "zh": "用这一页上的“我们最喜欢的饮料”图。"
       },
       {
        "en": "Go to the top of the bar, then look across to the scale.",
@@ -16746,25 +16767,31 @@
       }
      ],
      "quick": {
-      "q": "How many children chose bubble tea?",
+      "q": "Read the graph. How many children chose water?",
+      "qzh": "看图。有几个孩子选了水？",
       "options": [
-       "8",
+       "4",
+       "3",
        "5"
       ],
       "answer": 0,
       "why": {
-       "en": "The bubble tea bar reaches 8.",
-       "zh": "珍珠奶茶的柱子到 8。"
+       "en": "The water bar stops at the tick just above 3, which is the line marked 4.",
+       "zh": "水的条形停在标着 4 的那条线上。"
       },
       "wrong": {
+       "3": {
+        "en": "3 is milk. Look at the water bar.",
+        "zh": "3 是牛奶。看水的条形。"
+       },
        "5": {
-        "en": "5 is juice. Bubble tea is 8.",
-        "zh": "5 是果汁。珍珠奶茶是 8。"
+        "en": "5 is juice. Look at the water bar.",
+        "zh": "5 是果汁。看水的条形。"
        }
       },
-      "qzh": "多少孩子选了珍珠奶茶？",
       "ozh": {
-       "8": "8",
+       "4": "4",
+       "3": "3",
        "5": "5"
       }
      },
@@ -16796,6 +16823,17 @@
       "caption": {
        "en": "Go to the top of the juice bar, then across (red line) to the scale: 5.",
        "zh": "走到果汁柱子的顶端，再横着（红线）看到刻度：5。"
+      }
+     },
+     "img": {
+      "src": "daisy/m30-drinks.svg",
+      "alt": {
+       "en": "Bar graph Our Favourite Drinks: bubble tea 8, juice 5, milk 3, water 4. Scale from 0 to 10, a tick for every child, numbers on every second tick.",
+       "zh": "条形图“我们最喜欢的饮料”：奶茶 8，果汁 5，牛奶 3，水 4。刻度 0 到 10，每个孩子一小格，每隔一格写数字。"
+      },
+      "caption": {
+       "en": "Go to the top of the bar, then look across to the scale",
+       "zh": "走到条形顶端，再横着看刻度"
       }
      }
     },
@@ -26048,11 +26086,21 @@
        "zh": "三个模型：板块分开、相向挤压、或彼此滑过。"
       },
       "caption": {
-       "en": "Look at the arrows: apart, together, and past each other.",
-       "zh": "看箭头：分开、相向挤压、彼此滑过。"
+       "en": "Overview: plates move apart, together, or past each other",
+       "zh": "总览：板块分开、相向挤压或彼此滑过"
       },
       "alts": [
-       "daisy/sci-boundaries.svg"
+       {
+        "src": "daisy/sci-boundaries.svg",
+        "alt": {
+         "en": "Simple diagram of the three kinds of plate boundary",
+         "zh": "三种板块边界的简图"
+        },
+        "caption": {
+         "en": "Overview diagram: three kinds of boundary",
+         "zh": "总览图：三种边界"
+        }
+       }
       ]
      },
      "example": {
@@ -26151,14 +26199,14 @@
      },
      "img": {
       "src": "daisy/gpt-s3-2.jpg",
-      "alt": "Divergent boundary: plates move apart",
-      "caption": {
-       "en": "Divergent boundary: plates move apart",
-       "zh": "离散型边界：板块分开"
+      "alt": {
+       "en": "Cutaway of a divergent boundary: two plates move apart and magma rises between them",
+       "zh": "离散型边界剖面图：两个板块分开，岩浆从中间上升"
       },
-      "alts": [
-       "daisy/sci-boundaries.svg"
-      ]
+      "caption": {
+       "en": "Divergent boundary cutaway: plates move apart",
+       "zh": "离散型边界剖面图：板块分开"
+      }
      }
     },
     {
@@ -26223,7 +26271,17 @@
        "zh": "汇聚型边界：板块相撞"
       },
       "alts": [
-       "daisy/sci-subduction.svg"
+       {
+        "src": "daisy/sci-subduction.svg",
+        "alt": {
+         "en": "Simple diagram of a convergent boundary",
+         "zh": "汇聚型边界简图"
+        },
+        "caption": {
+         "en": "Simple diagram: a convergent boundary",
+         "zh": "简图：汇聚型边界"
+        }
+       }
       ]
      }
     },
@@ -26556,7 +26614,17 @@
        "zh": "俯冲：海洋板块沉到大陆板块下面"
       },
       "alts": [
-       "daisy/sci-subduction.svg"
+       {
+        "src": "daisy/sci-subduction.svg",
+        "alt": {
+         "en": "Simple labelled diagram of subduction",
+         "zh": "俯冲的简单标注图"
+        },
+        "caption": {
+         "en": "Labelled diagram: subduction step by step",
+         "zh": "标注图：俯冲的过程"
+        }
+       }
       ]
      },
      "example": {
@@ -26629,7 +26697,17 @@
        "zh": "测站示意图：天线固定在岩石上，会跟着地面移动。"
       },
       "alts": [
-       "daisy/sci-gps.svg"
+       {
+        "src": "daisy/sci-gps.svg",
+        "alt": {
+         "en": "Diagram of a GPS station measuring how far a plate moves",
+         "zh": "GPS 测站测量板块移动距离的示意图"
+        },
+        "caption": {
+         "en": "Diagram: GPS measures plate movement",
+         "zh": "示意图：GPS 测量板块移动"
+        }
+       }
       ]
      },
      "example": {
@@ -26695,7 +26773,17 @@
        "zh": "盘古大陆分裂，形成了大西洋"
       },
       "alts": [
-       "daisy/sci-pangaea.svg"
+       {
+        "src": "daisy/sci-pangaea.svg",
+        "alt": {
+         "en": "Map of Pangaea splitting into today’s continents",
+         "zh": "盘古大陆分裂成今天各大洲的地图"
+        },
+        "caption": {
+         "en": "Map: Pangaea then and the continents now",
+         "zh": "地图：过去的盘古大陆和今天的大陆"
+        }
+       }
       ]
      },
      "example": {

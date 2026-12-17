@@ -10597,11 +10597,22 @@
        "en": "One pair of parallel sides.",
        "zh": "一组平行边。"
       }
+     },
+     "img": {
+      "src": "issie/m9-two-copies.svg",
+      "alt": {
+       "en": "Step 1: a trapezoid with bases 6 cm and 10 cm and height 4 cm. Step 2: a copy turned upside down. Step 3: the two join into a parallelogram with base 16 cm.",
+       "zh": "第 1 步：上底 6 cm、下底 10 cm、高 4 cm 的梯形。第 2 步：复制一个倒过来。第 3 步：两个拼成底 16 cm 的平行四边形。"
+      },
+      "caption": {
+       "en": "Two equal trapezoids join to make one parallelogram",
+       "zh": "两个一样的梯形拼成一个平行四边形"
+      }
      }
     },
     {
      "title": {
-      "en": "A = ½ × (b₁ + b₂) × h",
+      "en": "A = (b₁ + b₂) × h ÷ 2",
       "zh": "A = ½ ×（上底 + 下底）× 高"
      },
      "points": [
@@ -10612,6 +10623,10 @@
       {
        "en": "b₁ = 6 cm, b₂ = 10 cm, h = 4 cm: 6 + 10 = 16, 16 × 4 = 64, 64 ÷ 2 = 32 cm².",
        "zh": "b₁ = 6 cm，b₂ = 10 cm，h = 4 cm：6 + 10 = 16，16 × 4 = 64，64 ÷ 2 = 32 cm²。"
+      },
+      {
+       "en": "Why divide by 2? The parallelogram is made of TWO equal trapezoids, so one trapezoid is half of it.",
+       "zh": "为什么除以 2？平行四边形由两个一样的梯形组成，所以一个梯形是它的一半。"
       }
      ],
      "visual": {
@@ -10665,6 +10680,17 @@
        "en": "Add the bases first (brackets!).",
        "zh": "先把两底相加（括号！）。"
       }
+     },
+     "img": {
+      "src": "issie/m9-two-copies.svg",
+      "alt": {
+       "en": "Step 1: a trapezoid with bases 6 cm and 10 cm and height 4 cm. Step 2: a copy turned upside down. Step 3: the two join into a parallelogram with base 16 cm.",
+       "zh": "第 1 步：上底 6 cm、下底 10 cm、高 4 cm 的梯形。第 2 步：复制一个倒过来。第 3 步：两个拼成底 16 cm 的平行四边形。"
+      },
+      "caption": {
+       "en": "6 + 10 = 16, 16 × 4 = 64, 64 ÷ 2 = 32 cm²",
+       "zh": "6 + 10 = 16，16 × 4 = 64，64 ÷ 2 = 32 cm²"
+      }
      }
     },
     {
@@ -10678,7 +10704,7 @@
        "zh": "错误 1：只用一条底。一定要把两条底都加上。"
       },
       {
-       "en": "Mistake 2: forgetting the ½.",
+       "en": "Mistake 2: forgetting to divide by 2.",
        "zh": "错误 2：忘了乘 ½。"
       },
       {
@@ -15533,43 +15559,22 @@
      },
      "points": [
       {
-       "en": "Circle in the middle: how much of the sky is covered by cloud (cloud cover 云量). More shaded = more cloud.",
-       "zh": "中间的圆：天空被云遮住多少（云量）。涂得越多 = 云越多。"
+       "en": "Look at the numbered picture. The circle in the middle shows cloud cover (云量). More shaded = more cloud.",
+       "zh": "看带编号的图。中间的圆表示云量。涂得越多 = 云越多。"
       },
       {
-       "en": "Number on the left: temperature (°F/°C).",
-       "zh": "左边的数字：温度。"
+       "en": "Top left: temperature. Bottom left: dew point (the temperature where dew forms). Both in °F on most US maps.",
+       "zh": "左上：温度。左下：露点（形成露水的温度）。美国的地图大多用 °F。"
       },
       {
-       "en": "Number on the right: air pressure (mb).",
-       "zh": "右边的数字：气压（毫巴）。"
+       "en": "Top right: air pressure in millibars (mb). Real maps write only the last 3 digits, so 1012.0 mb is written 120.",
+       "zh": "右上：气压，单位是毫巴（mb）。真实的地图只写最后 3 位数字，所以 1012.0 mb 写成 120。"
       },
       {
-       "en": "The line (stick) shows wind direction. The feathers show wind speed.",
-       "zh": "线（杆）表示风向，上面的“羽毛”表示风速。"
+       "en": "The stick points to where the wind comes FROM. Each long feather is about 10 knots.",
+       "zh": "杆指向风吹来的方向。每根长羽毛大约 10 节。"
       }
      ],
-     "visual": {
-      "type": "emoji",
-      "items": [
-       {
-        "en": "circle = cloud cover",
-        "zh": "圆圈 = 云量"
-       },
-       {
-        "en": "left = temperature",
-        "zh": "左边 = 温度"
-       },
-       {
-        "en": "right = air pressure",
-        "zh": "右边 = 气压"
-       },
-       {
-        "en": "stick = wind",
-        "zh": "杆 = 风"
-       }
-      ]
-     },
      "quick": {
       "q": "On a station model, the circle shows...",
       "options": [
@@ -15595,8 +15600,8 @@
      },
      "example": {
       "explain": {
-       "en": "A circle half shaded, 75 on the left, 60 on the right, a line pointing to the south with 2 feathers: half cloudy, 75 °F, dew point 60 °F, wind from the south at about 20 knots.",
-       "zh": "圆圈半黑、左 75、右 60、指向南的线有 2 根羽毛：半阴，75 °F，露点 60 °F，南风约 20 节。"
+       "en": "In the picture: 75 top left, 60 bottom left, 120 top right, the circle half shaded, the stick pointing north with 2 feathers. So: temperature 75 °F, dew point 60 °F, pressure 1012.0 mb, half cloudy, wind from the north at about 20 knots.",
+       "zh": "图中：左上 75，左下 60，右上 120，圆圈涂了一半，杆指向北方，有 2 根羽毛。所以：温度 75 °F，露点 60 °F，气压 1012.0 mb，半阴，北风约 20 节。"
       },
       "more": [
        {
@@ -15615,8 +15620,19 @@
      },
      "teach": {
       "say": {
-       "en": "Read it in order: the number at the top left is temperature, the circle shows how cloudy it is, the line shows where the wind comes from, and the flags show how strong it is.",
-       "zh": "按顺序读：左上角的数字是温度，圆圈表示云量，线表示风从哪里来，小旗表示风有多大。"
+       "en": "Read it in order with the numbers: 1 temperature top left, 2 dew point bottom left, 3 pressure top right, 4 the circle for cloud, 5 the stick and feathers for wind.",
+       "zh": "按编号顺序读：1 左上温度，2 左下露点，3 右上气压，4 圆圈看云量，5 杆和羽毛看风。"
+      }
+     },
+     "img": {
+      "src": "issie/w6-read.svg",
+      "alt": {
+       "en": "A station model with five numbered parts: temperature 75, dew point 60, pressure 120, half-shaded circle, wind stick from the north",
+       "zh": "带五个编号部分的气象站模型：温度 75、露点 60、气压 120、半涂黑的圆、北风的杆"
+      },
+      "caption": {
+       "en": "One station model, five numbered parts",
+       "zh": "一个气象站模型，五个编号部分"
       }
      }
     },

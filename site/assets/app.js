@@ -458,7 +458,15 @@
     try { sessionStorage.setItem(TRAIL_KEY, JSON.stringify(t)); } catch (e) {}
   }
   function prevPage() { var t = trail(); return t.length > 1 ? t[t.length - 2] : null; }
-  function backLink(href) { return h('a', { class: 'back', href: prevPage() || href || '#/' }, T('back')); }
+  /* 17 Dec 2026: every Back button says where it goes. */
+  function backName(hash) {
+    var x = (hash || '#/').replace(/^#\/?/, '');
+    var m = [[/^$/, 'Home', '首页'], [/^day\//, 'that day', '那一天'], [/^week\//, 'the week', '这一周'], [/^homework/, 'Homework', '作业'], [/^class/, 'Class with Roy', '和 Roy 上课'],
+      [/^calendar/, 'the Calendar', '日历'], [/^subject\//, 'the subject', '科目'], [/^book\/[A-Za-z]+\d/, 'the previous lesson', '上一课'], [/^book/, 'the book', '课本'],
+      [/^try|^quiz|^act/, 'the quiz', '小测'], [/^party/, 'the party', '派对']].filter(function (r) { return r[0].test(x); })[0];
+    return m ? L('← Back to ' + m[1], '← 回到' + m[2]) : T('back');
+  }
+  function backLink(href) { var to = prevPage() || href || '#/'; return h('a', { class: 'back', href: to }, backName(to)); }
 
   function route() {
     if (S.cleanup) { try { S.cleanup(); } catch (e) {} S.cleanup = null; }
@@ -541,7 +549,7 @@
       add(sugg, h('p', { class: 'who-ask' }, '👨‍🏫 ' + L('Teacher login', '老师登录')), pin, msg,
         h('div', { class: 'row', style: 'justify-content:center' },
           h('button', { class: 'btn', onclick: go }, L('Log in', '登录')),
-          h('button', { class: 'btn ghost', onclick: function () { inp.value = ''; paint(); } }, L('Back', '返回'))));
+          h('button', { class: 'btn ghost', onclick: function () { inp.value = ''; paint(); } }, L('← Back to names', '← 回到名字'))));
       setTimeout(function () { try { pin.focus(); } catch (e) {} }, 50);
     };
     var sugg = h('div', { class: 'who-sugg' });
@@ -3125,7 +3133,7 @@
             h('p', { class: 'muted' }, L('Right the first time this round: ', '这一轮一次就对：') + firstGo + ' / ' + total),
             h('div', { class: 'row center' },
               h('a', { class: 'btn big', href: tryHref(ctx.week, a.id, tries.length) }, '📋 ' + L('See every answer', '看每道题的答案')),
-              h('a', { class: 'btn ghost', href: (ctx && ctx.back) || '#/' }, L('Back', '返回')))));
+              h('a', { class: 'btn ghost', href: (ctx && ctx.back) || '#/' }, backName((ctx && ctx.back) || '#/')))));
           return;
         }
         var n = queue[0], q = qs[n], fb = h('div', null), done1 = false;
@@ -3659,7 +3667,12 @@
      (no picture sits on its own), and the page's own drawing and its other versions become tiles. */
   function slideImg(im, photo) {
     if (!im || !im.src) return null;
-    var items = [im.src].concat(im.alts || []).map(function (src) { return { src: src, alt: im.alt, caption: im.caption }; });
+    /* 17 Dec 2026: an alt can be {src, alt, caption}, so each version has its own caption; a plain alt is marked as another version. */
+    var items = [{ src: im.src, alt: im.alt, caption: im.caption }].concat((im.alts || []).map(function (a) {
+      if (a && a.src) return { src: a.src, alt: a.alt || a.caption, caption: a.caption };
+      var c = im.caption && typeof im.caption === 'object' ? { en: im.caption.en + ' (another version)', zh: (im.caption.zh || '') + '（另一个版本）' } : im.caption;
+      return { src: a, alt: c, caption: c };
+    }));
     if (photo && photo.src) items.unshift(photo);
     if (items.length > 1 && typeof Gallery !== 'undefined') {
       var list = items.map(function (it) { return oneSlideImg(it).outerHTML; });
@@ -3674,7 +3687,7 @@
       /\/map-/.test(im.src) ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null,
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '22';
+  var IMGV = '23';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex, photoInGallery) {
     if (!ex) return null;
@@ -3738,7 +3751,12 @@
         })),
         ctx.panelExtra ? ctx.panelExtra() : null);
       var toggle = h('button', { class: 'pp-toggle', 'aria-controls': 'lesson-pages', 'aria-expanded': open ? 'true' : 'false',
-        onclick: function () { setPages(!open); } }, '📑 ' + L('Lesson pages', '课程页面') + ' · ' + (i + 1) + ' / ' + slides.length);
+        onclick: function () { setPages(!open); } }, '📑 ' + (function () {
+          var isC = function (p) { return !!(p.isCheck || p.check); }, nT = slides.filter(function (p) { return !isC(p); }).length, nC = slides.length - nT;
+          if (isC(s)) { var c1 = slides.slice(0, i + 1).filter(isC).length; return L('Check ' + c1 + ' of ' + nC, '检查 ' + c1 + ' / ' + nC); }
+          var t1 = slides.slice(0, i + 1).filter(function (p) { return !isC(p); }).length;
+          return L('Teaching page ' + t1 + ' of ' + nT + (nC ? ', then ' + nC + (nC === 1 ? ' check' : ' checks') : ''), '教学页 ' + t1 + ' / ' + nT + (nC ? '，然后 ' + nC + ' 页检查' : ''));
+        })());
       function setPages(visible) {
         open = visible; panel.classList.toggle('open', open); toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       }
@@ -3808,6 +3826,9 @@
   function bookFor(code) { var bs = splitBooks(), p = codePart(code); return bs ? bs.filter(function (sb) { return subjParts(sb).indexOf(p) >= 0; })[0] || null : null; }
   /* Reading time (9 Dec 2026, Lawrence): about 2 minutes a page (teaching, picture, example, "You be the teacher"). */
   function readMins(n) { return Math.max(1, Math.round(n * 2)); }
+  /* 17 Dec 2026: count teaching pages and check pages separately, because the player goes through both. */
+  function pagesLabel(n, k) { return L(n + (n === 1 ? ' teaching page' : ' teaching pages') + (k ? ' + ' + k + (k === 1 ? ' check' : ' checks') : ''), n + ' 页教学' + (k ? ' + ' + k + ' 页检查' : '')); }
+  function chPages(c) { return pagesLabel(c.slides.length, (c.check || []).length + 1); }
   function minsText(n) { return '⏱ ' + L('about ' + n + ' min', '约 ' + n + ' 分钟'); }
   function renderBook(code, range) {
     show(backLink(), h('p', { class: 'muted' }, '…'));
@@ -3824,7 +3845,7 @@
               b.chapters.filter(function (c) { return c.part === pt.id; }).map(function (c) {
                 var soon = !c.slides || !c.slides.length;
                 return h(soon ? 'div' : 'a', { class: 'list-link' + (soon ? ' muted' : ''), href: soon ? null : '#/book/' + c.code },
-                  h('span', null, c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : c.slides.length + ' ' + L('pages', '页') + ' · ' + minsText(readMins(c.slides.length)) + (c.check && c.check.length ? ' + ' + L('check quiz', '检查小测') : '') + ' →'));
+                  h('span', null, c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : chPages(c) + ' · ' + minsText(readMins(c.slides.length)) + ' →'));
               }));
           }));
       }
@@ -3842,7 +3863,7 @@
         if (pv0 && /\/day\//.test(pv0) && (!ret || ret.hash !== pv0)) ret = { hash: pv0, label: L('that day', '那一天') };
         var mine = bookFor(ch.code), home = mine ? '#/book/' + mine.id : '#/book';
         show(h('nav', { class: 'row noprint', 'aria-label': L('Lesson navigation', '课程导航') },
-          h('a', { class: 'btn ghost lesson-back', href: pv0 || (ret && ret.hash) || home }, '← ', E('Back', '返回')),
+          h('a', { class: 'btn ghost lesson-back', href: pv0 || (ret && ret.hash) || home }, backName(pv0 || (ret && ret.hash) || home)),
           h('a', { class: 'btn ghost lesson-all-units', href: home }, E('All units', '全部单元'))),
           h('h1', null, (mine ? (mine.icon || '📖') + ' ' + tx(mine.book) + ' · ' : '📖 ') + ch.code + ' ' + tx(ch.title)),
           h('div', { class: 'row noprint' }, h('button', { class: 'btn ghost', onclick: function () { shareLink(location.href, 'Main Book ' + ch.code); } }, '🔗 ' + L('Share', '分享'))), area);
@@ -3855,7 +3876,7 @@
         var mq = S.modQuiz, here = ch.code + (rg ? ':' + from + '-' + to : ''), mi = mq ? mq.items.indexOf(here) : -1;
         if (mi < 0) mq = null;
         var nextIn = mq && mi < mq.items.length - 1 ? mq.items[mi + 1] : null;
-        add(area, h('div', { class: 'box teach' }, minsText(readMins(part.length)) + ' · ' + part.length + ' ' + L('pages', '页') + (rg ? ' (p. ' + from + '-' + to + ')' : '')));
+        add(area, h('div', { class: 'box teach' }, minsText(readMins(part.length)) + ' · ' + pagesLabel(part.length, endOfCh ? (mq ? 1 : (ch.check || []).length + 1) : 0) + (rg ? ' (p. ' + from + '-' + to + ')' : '')));
         var lessonArea = h('div'); add(area, lessonArea); area = lessonArea;
         var chk = (endOfCh && !mq ? ch.check || [] : []).map(function (q, k, all) { return { icon: '📝', isCheck: true, title: { en: 'Check quiz: question ' + (k + 1) + ' of ' + all.length, zh: '检查小测：第 ' + (k + 1) + ' 题，共 ' + all.length + ' 题' }, quick: q }; });
         var endSlides = endOfCh ? [{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }] : [];
@@ -3876,7 +3897,7 @@
             b.chapters.filter(function (c) { return c.part === pt.id; }).map(function (c) {
               var soon = !c.slides || !c.slides.length;
               return h(soon ? 'div' : 'a', { class: 'list-link' + (soon ? ' muted' : ''), href: soon ? null : '#/book/' + c.code },
-                h('span', null, c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : c.slides.length + ' ' + L('pages', '页') + ' · ' + minsText(readMins(c.slides.length)) + ' →'));
+                h('span', null, c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : chPages(c) + ' · ' + minsText(readMins(c.slides.length)) + ' →'));
             }));
         }));
     }).catch(renderError);
@@ -4824,7 +4845,7 @@
         return listOrEmpty(chs, function (c) {
           var soon = !c.slides || !c.slides.length;
           return h(soon ? 'div' : 'a', { class: 'list-link' + (soon ? ' muted' : ''), href: soon ? null : '#/book/' + c.code },
-            h('span', null, '📖 ' + c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : c.slides.length + ' ' + L('pages', '页') + ' · ' + minsText(readMins(c.slides.length)) + ' →'));
+            h('span', null, '📖 ' + c.code + '  ' + tx(c.title)), h('span', { class: 'small' }, soon ? L('Coming soon', '即将推出') : chPages(c) + ' · ' + minsText(readMins(c.slides.length)) + ' →'));
         });
       }
       var out = [];

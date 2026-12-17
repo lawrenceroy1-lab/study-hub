@@ -16219,8 +16219,8 @@
      },
      "example": {
       "explain": {
-       "en": "Tug of war: Team A pulls with 500 N, Team B with 450 N. Resultant = 500 − 450 = 50 N towards Team A, so Team A wins.",
-       "zh": "拔河：A 队用 500 牛拉，B 队用 450 牛拉。合力 = 500 − 450 = 50 牛，朝 A 队，所以 A 队赢。"
+       "en": "Tug of war: Team A pulls the rope with 500 N, Team B with 450 N. Resultant = 500 − 450 = 50 N towards Team A. If these are the only sideways forces on the rope, it speeds up towards Team A.",
+       "zh": "拔河：A 队用 500 N 拉绳子，B 队用 450 N。合力 = 500 − 450 = 50 N，指向 A 队。如果绳子上只有这两个水平方向的力，绳子会向 A 队加速。"
       },
       "more": [
        {
@@ -16241,6 +16241,17 @@
       "show": {
        "en": "Draw a tug of war with two arrows and work out the resultant force.",
        "zh": "画一场拔河，画两个箭头，算出合力。"
+      }
+     },
+     "img": {
+      "src": "lyra/e2-tug.svg",
+      "alt": {
+       "en": "Two arrows on one rope: 500 N towards Team A and 450 N towards Team B, with a 50 N resultant towards Team A",
+       "zh": "同一根绳子上的两个箭头：500 N 指向 A 队，450 N 指向 B 队，合力 50 N 指向 A 队"
+      },
+      "caption": {
+       "en": "Opposite forces on one rope: subtract",
+       "zh": "同一根绳子上方向相反的力：相减"
       }
      }
     },
@@ -22931,7 +22942,7 @@
      },
      "canva": "Four small panels: water smashing into a bank with arrows (hydraulic action), a pebble scraping the river bed (abrasion), two rocks colliding and chipping (attrition), rock dissolving into water (solution)",
      "img": {
-      "src": "lyra/ge2-erosion.svg",
+      "src": "lyra/ge2-erosion-2x2.svg",
       "alt": {
        "en": "Four ways a river erodes",
        "zh": "河流侵蚀的四种方式"
