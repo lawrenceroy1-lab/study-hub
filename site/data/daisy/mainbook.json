@@ -12466,10 +12466,21 @@
        "zh": "3.5 正好在中间。它前面的数更接近 3，从 3.5 开始都约成 4。"
       },
       {
-       "en": "Mark the number, then ask: which whole number is it closer to?",
-       "zh": "把数标出来，再问：它更接近哪个整数？"
+       "en": "Mark the number, then ask: which whole number is it closer to? If it is exactly halfway, round up.",
+       "zh": "把数标出来，再问：它更接近哪个整数？如果正好在中间，就向上取整。"
       }
      ],
+     "img": {
+      "src": "daisy/m18-rounding-line.svg",
+      "alt": {
+       "en": "A number line from 3 to 4 split into ten equal steps. 3.5 is in the middle. The dot at 3.7 is seven steps from 3 and three steps from 4.",
+       "zh": "从 3 到 4 的数轴分成十等份。3.5 在中间。3.7 离 3 有七格，离 4 有三格。"
+      },
+      "caption": {
+       "en": "3.7 is 7 steps from 3 and 3 steps from 4. It is closer to 4.",
+       "zh": "3.7 离 3 有 7 格，离 4 有 3 格，所以更接近 4。"
+      }
+     },
      "example": {
       "explain": {
        "en": "Mark 3.7 on the line. It is 3 steps from 4 and 7 steps from 3. It is closer to 4, so 3.7 rounds to 4.",
@@ -28975,18 +28986,18 @@
        "zh": "地震仪是感受地面震动的仪器，它画出一条弯弯曲曲的线，叫地震图。"
       },
       {
-       "en": "Small shakes make small wiggles. Big earthquakes make tall wiggles.",
-       "zh": "小震动画出小波纹，大地震画出高高的波纹。"
+       "en": "A bigger wiggle on a recording shows stronger ground motion at that recording station.",
+       "zh": "地震图上的波纹越高，表示那个测量站的地面震动越强。"
       },
       {
-       "en": "Scientists give each earthquake a magnitude number. Each step up is about 10 times more shaking.",
-       "zh": "科学家给每次地震一个震级数字。每高一级，震动大约强 10 倍。"
+       "en": "Magnitude tells us the size of the earthquake as a whole. How strongly the ground shakes where you are also depends on the distance and the type of ground.",
+       "zh": "震级表示整场地震的大小。你所在的地方震得多厉害，还取决于离地震有多远，以及脚下是什么土壤或岩石。"
       }
      ],
      "example": {
       "explain": {
-       "en": "A magnitude 3 earthquake feels like a big truck going past. A magnitude 7 can knock down buildings.",
-       "zh": "3 级地震感觉像大卡车开过。7 级地震能震倒房子。"
+       "en": "A magnitude 7 earthquake is much larger than a magnitude 3 earthquake. But people in different places can feel different shaking from the same earthquake.",
+       "zh": "7 级地震比 3 级地震大得多。不过，同一场地震在不同地方的震感也会不同。"
       }
      },
      "remember": {
@@ -28995,8 +29006,8 @@
      },
      "teach": {
       "say": {
-       "en": "Each magnitude step is ten times bigger. So a 6 is not a little bigger than a 5, it is ten times bigger.",
-       "zh": "每高一级大十倍。所以 6 级不是比 5 级大一点，而是大十倍。"
+       "en": "Magnitude describes the whole earthquake. Shaking describes what happens at one place.",
+       "zh": "震级描述整场地震的大小。震动强弱描述某一个地方发生的情况。"
       }
      },
      "added": "2026-12-17",
