@@ -2823,6 +2823,10 @@
       "zh": "指数表示底数自己乘自己几次。2⁵ = 2 × 2 × 2 × 2 × 2 = 32（2、4、8、16、32）。"
      },
      "wrong": {
+      "7": {
+       "en": "7 is 2 + 5. Exponents mean repeated multiplying, not adding.",
+       "zh": "7 是 2 + 5。指数是连乘，不是相加。"
+      },
       "10": {
        "en": "10 is 2 × 5. The exponent is not multiplied by the base; it says how many 2s to multiply.",
        "zh": "10 是 2 × 5。指数不是和底数相乘，而是表示乘几个 2。"
@@ -2830,10 +2834,6 @@
       "25": {
        "en": "25 is 5², with the numbers swapped (5 × 5). Here the base is 2.",
        "zh": "25 是 5²，把两个数换了（5 × 5）。这里底数是 2。"
-      },
-      "7": {
-       "en": "7 is 2 + 5. Exponents mean repeated multiplying, not adding.",
-       "zh": "7 是 2 + 5。指数是连乘，不是相加。"
       }
      },
      "qzh": "2⁵ 等于多少？"
@@ -2852,13 +2852,13 @@
       "zh": "4²（4 的平方）就是 4 × 4 = 16。"
      },
      "wrong": {
-      "8": {
-       "en": "8 is 4 × 2. The small 2 means \"two 4s multiplied\", not \"times 2\".",
-       "zh": "8 是 4 × 2。小的 2 表示“两个 4 相乘”，不是“乘以 2”。"
-      },
       "6": {
        "en": "6 is 4 + 2. Exponents mean multiplying.",
        "zh": "6 是 4 + 2。指数是相乘。"
+      },
+      "8": {
+       "en": "8 is 4 × 2. The small 2 means \"two 4s multiplied\", not \"times 2\".",
+       "zh": "8 是 4 × 2。小的 2 表示“两个 4 相乘”，不是“乘以 2”。"
       },
       "42": {
        "en": "42 writes the digits side by side. The small 2 is an exponent: 4 × 4.",
@@ -2881,6 +2881,10 @@
       "zh": "运算顺序（PEMDAS）：先乘后加，就算 + 号在前面也一样。4 × 3 = 12，然后 2 + 12 = 14。"
      },
      "wrong": {
+      "9": {
+       "en": "9 is 2 + 4 + 3, adding everything. The second sign is ×.",
+       "zh": "9 是 2 + 4 + 3，全部加了。第二个符号是 ×。"
+      },
       "18": {
        "en": "18 works left to right: (2 + 4) × 3. Without brackets, multiplication must go first.",
        "zh": "18 是从左往右算：(2 + 4) × 3。没有括号时要先算乘法。"
@@ -2888,10 +2892,6 @@
       "24": {
        "en": "24 is 2 × 4 × 3, multiplying everything. The first sign is +, not ×.",
        "zh": "24 是 2 × 4 × 3，全部乘了。第一个符号是 +，不是 ×。"
-      },
-      "9": {
-       "en": "9 is 2 + 4 + 3, adding everything. The second sign is ×.",
-       "zh": "9 是 2 + 4 + 3，全部加了。第二个符号是 ×。"
       }
      },
      "qzh": "2 + 4 × 3 等于多少？"
@@ -2910,13 +2910,13 @@
       "zh": "运算顺序：先算括号。2 + 4 = 6，然后 6 × 3 = 18。"
      },
      "wrong": {
-      "14": {
-       "en": "14 does the × first (4 × 3 + 2). But the brackets say do 2 + 4 first.",
-       "zh": "14 是先乘（4 × 3 + 2）。但括号说要先算 2 + 4。"
-      },
       "9": {
        "en": "9 adds everything. The × 3 multiplies the whole bracket.",
        "zh": "9 是全部加起来。× 3 要乘整个括号。"
+      },
+      "14": {
+       "en": "14 does the × first (4 × 3 + 2). But the brackets say do 2 + 4 first.",
+       "zh": "14 是先乘（4 × 3 + 2）。但括号说要先算 2 + 4。"
       },
       "24": {
        "en": "24 multiplies everything (2 × 4 × 3). Inside the bracket it is +.",
@@ -2968,10 +2968,6 @@
       "zh": "把 x 换成 5，先乘后加：3x = 3 × 5 = 15，再 15 + 1 = 16。"
      },
      "wrong": {
-      "36": {
-       "en": "36 reads 3x as \"35\" and adds 1. A number next to a letter means MULTIPLY: 3 × 5.",
-       "zh": "36 是把 3x 读成 35 再加 1。数字挨着字母表示相乘：3 × 5。"
-      },
       "9": {
        "en": "9 is 3 + 5 + 1, adding instead of multiplying.",
        "zh": "9 是 3 + 5 + 1，把乘当成加了。"
@@ -2979,6 +2975,10 @@
       "15": {
        "en": "15 is only 3 × 5. You forgot the + 1.",
        "zh": "15 只是 3 × 5，忘了加 1。"
+      },
+      "36": {
+       "en": "36 reads 3x as \"35\" and adds 1. A number next to a letter means MULTIPLY: 3 × 5.",
+       "zh": "36 是把 3x 读成 35 再加 1。数字挨着字母表示相乘：3 × 5。"
       }
      },
      "qzh": "如果 x = 5，3x + 1 等于多少？"
@@ -2997,13 +2997,13 @@
       "zh": "5y 和 2y 是同类项（字母一样都是 y），把前面的数相加，字母不变：5 + 2 = 7，所以是 7y。（5 根香蕉 + 2 根香蕉 = 7 根香蕉。）"
      },
      "wrong": {
-      "10y": {
-       "en": "10y multiplies 5 × 2. Combining like terms means ADDING them.",
-       "zh": "10y 是 5 × 2。合并同类项是相加。"
-      },
       "7": {
        "en": "7 drops the y. You are counting y's, so keep the letter: 7y.",
        "zh": "7 把 y 丢了。你在数 y 的个数，要保留字母：7y。"
+      },
+      "10y": {
+       "en": "10y multiplies 5 × 2. Combining like terms means ADDING them.",
+       "zh": "10y 是 5 × 2。合并同类项是相加。"
       },
       "5y + 2": {
        "en": "This drops the y from 2y. Both terms have y, so they combine into 7y.",
@@ -3835,17 +3835,17 @@
       "zh": "运算顺序：先算指数，再算减法。2³ = 2 × 2 × 2 = 8，然后 10 − 8 = 2。"
      },
      "wrong": {
-      "512": {
-       "en": "512 is (10 − 2)³ = 8³: it subtracted first. Exponents must be done before subtracting.",
-       "zh": "512 是 (10 − 2)³ = 8³，先减了。要先算指数再减。"
+      "4": {
+       "en": "4 is 10 − 6, using 2 × 3 = 6. But 2³ means 2 × 2 × 2 = 8, not 2 × 3.",
+       "zh": "4 是 10 − 6，用了 2 × 3 = 6。但 2³ 是 2 × 2 × 2 = 8，不是 2 × 3。"
       },
       "16": {
        "en": "2³ is 8, so 10 − 8 must be less than 10. 16 is too big.",
        "zh": "2³ 是 8，10 − 8 一定比 10 小。16 太大了。"
       },
-      "4": {
-       "en": "4 is 10 − 6, using 2 × 3 = 6. But 2³ means 2 × 2 × 2 = 8, not 2 × 3.",
-       "zh": "4 是 10 − 6，用了 2 × 3 = 6。但 2³ 是 2 × 2 × 2 = 8，不是 2 × 3。"
+      "512": {
+       "en": "512 is (10 − 2)³ = 8³: it subtracted first. Exponents must be done before subtracting.",
+       "zh": "512 是 (10 − 2)³ = 8³，先减了。要先算指数再减。"
       }
      },
      "qzh": "10 − 2³ 等于多少？",
@@ -3923,13 +3923,13 @@
       "zh": "用“+ 15”抵消“− 15”，两边都加：n = 30 + 15 = 45。检查：45 − 15 = 30 ✓。"
      },
      "wrong": {
-      "15": {
-       "en": "15 is 30 − 15, subtracting again. Check: 15 − 15 = 0.",
-       "zh": "15 是 30 − 15，又减了一次。检查：15 − 15 = 0。"
-      },
       "2": {
        "en": "2 is 30 ÷ 15. The equation has subtraction, so undo it with addition. Check: 2 − 15 is below zero.",
        "zh": "2 是 30 ÷ 15。等式里是减法，要用加法抵消。检查：2 − 15 小于 0。"
+      },
+      "15": {
+       "en": "15 is 30 − 15, subtracting again. Check: 15 − 15 = 0.",
+       "zh": "15 是 30 − 15，又减了一次。检查：15 − 15 = 0。"
       },
       "450": {
        "en": "450 is 30 × 15. Undo subtraction with addition. Check: 450 − 15 = 435.",
@@ -3953,10 +3953,6 @@
       "zh": "3m 是 3 × m，两边都除以 3 来抵消：m = 12 ÷ 3 = 4。检查：3 × 4 = 12 ✓。（等式左右写反了也没关系。）"
      },
      "wrong": {
-      "36": {
-       "en": "36 is 12 × 3, multiplying again. Check: 3 × 36 = 108.",
-       "zh": "36 是 12 × 3，又乘了一次。检查：3 × 36 = 108。"
-      },
       "9": {
        "en": "9 is 12 − 3. 3m is multiplication, so divide. Check: 3 × 9 = 27.",
        "zh": "9 是 12 − 3。3m 是乘法，要除。检查：3 × 9 = 27。"
@@ -3964,6 +3960,10 @@
       "15": {
        "en": "15 is 12 + 3. Divide instead. Check: 3 × 15 = 45.",
        "zh": "15 是 12 + 3，应该除。检查：3 × 15 = 45。"
+      },
+      "36": {
+       "en": "36 is 12 × 3, multiplying again. Check: 3 × 36 = 108.",
+       "zh": "36 是 12 × 3，又乘了一次。检查：3 × 36 = 108。"
       }
      },
      "qzh": "12 = 3m。m 等于多少？",
@@ -4007,13 +4007,13 @@
       "zh": "把 x 换成 7，按规律算：y = 7 + 3 = 10。"
      },
      "wrong": {
-      "21": {
-       "en": "21 is 7 × 3. The rule says ADD 3.",
-       "zh": "21 是 7 × 3。规律是加 3。"
-      },
       "4": {
        "en": "4 is 7 − 3. The rule says add 3.",
        "zh": "4 是 7 − 3。规律是加 3。"
+      },
+      "21": {
+       "en": "21 is 7 × 3. The rule says ADD 3.",
+       "zh": "21 是 7 × 3。规律是加 3。"
       },
       "73": {
        "en": "73 writes the digits side by side. The + means add: 7 + 3.",
@@ -4056,9 +4056,9 @@
       "33"
      ],
      "ozh": {
-      "27": "27",
-      "9": "9",
       "6": "6",
+      "9": "9",
+      "27": "27",
       "33": "33"
      },
      "answer": 0,
@@ -4067,13 +4067,13 @@
       "zh": "3³ = 3 × 3 × 3 = 9 × 3 = 27。"
      },
      "wrong": {
-      "9": {
-       "en": "9 is 3², only two 3s.",
-       "zh": "9 是 3²，只乘了两个 3。"
-      },
       "6": {
        "en": "6 is 3 × 2. The exponent is NOT a multiplier.",
        "zh": "6 是 3 × 2，指数不是乘数。"
+      },
+      "9": {
+       "en": "9 is 3², only two 3s.",
+       "zh": "9 是 3²，只乘了两个 3。"
       },
       "33": {
        "en": "The 3 is not written next to the 3. It means multiply 3 times.",
@@ -4092,10 +4092,10 @@
       "9"
      ],
      "ozh": {
+      "9": "9",
       "14": "14",
       "20": "20",
-      "24": "24",
-      "9": "9"
+      "24": "24"
      },
      "answer": 0,
      "why": {
@@ -4103,6 +4103,10 @@
       "zh": "先乘：3 × 4 = 12，再 2 + 12 = 14。"
      },
      "wrong": {
+      "9": {
+       "en": "9 is just 2 + 3 + 4. The × must be done.",
+       "zh": "9 只是 2 + 3 + 4，乘法一定要先算。"
+      },
       "20": {
        "en": "20 comes from adding first. Multiply before adding.",
        "zh": "20 是先加了。要先乘。"
@@ -4110,10 +4114,6 @@
       "24": {
        "en": "2 × 3 × 4 is not the question.",
        "zh": "不是 2 × 3 × 4。"
-      },
-      "9": {
-       "en": "9 is just 2 + 3 + 4. The × must be done.",
-       "zh": "9 只是 2 + 3 + 4，乘法一定要先算。"
       }
      },
      "img": "issie/m3-order.svg"
@@ -4128,10 +4128,10 @@
       "41"
      ],
      "ozh": {
-      "21": "21",
-      "45": "45",
       "10": "10",
-      "41": "41"
+      "21": "21",
+      "41": "41",
+      "45": "45"
      },
      "answer": 0,
      "why": {
@@ -4139,10 +4139,6 @@
       "zh": "4 × 5 + 1 = 20 + 1 = 21。"
      },
      "wrong": {
-      "45": {
-       "en": "4x means 4 × x, not 4 then 5.",
-       "zh": "4x 是 4 × x，不是把 4 和 5 写在一起。"
-      },
       "10": {
        "en": "10 is 4 + 5 + 1. 4x means multiply.",
        "zh": "10 是 4 + 5 + 1。4x 是乘法。"
@@ -4150,6 +4146,10 @@
       "41": {
        "en": "41 puts 4 and 1 together. Multiply 4 × 5 first.",
        "zh": "41 是把 4 和 1 拼在一起。要先算 4 × 5。"
+      },
+      "45": {
+       "en": "4x means 4 × x, not 4 then 5.",
+       "zh": "4x 是 4 × x，不是把 4 和 5 写在一起。"
       }
      },
      "img": "issie/m3-evaluate.svg"
@@ -4164,10 +4164,10 @@
       "9"
      ],
      "ozh": {
-      "7": "7",
       "2": "2",
-      "y": "y",
-      "9": "9"
+      "7": "7",
+      "9": "9",
+      "y": "y"
      },
      "answer": 0,
      "why": {
@@ -4179,13 +4179,13 @@
        "en": "2 is the constant, a number on its own.",
        "zh": "2 是常数。"
       },
-      "y": {
-       "en": "y is the variable.",
-       "zh": "y 是变量。"
-      },
       "9": {
        "en": "Do not add 7 and 2. They are different terms.",
        "zh": "7 和 2 不能相加。"
+      },
+      "y": {
+       "en": "y is the variable.",
+       "zh": "y 是变量。"
       }
      },
      "img": "issie/m3-words.svg"
@@ -4306,10 +4306,10 @@
       "126"
      ],
      "ozh": {
-      "25": "25",
       "11": "11",
-      "−11": "−11",
-      "126": "126"
+      "25": "25",
+      "126": "126",
+      "−11": "−11"
      },
      "answer": 0,
      "why": {
@@ -4321,13 +4321,13 @@
        "en": "11 is 18 − 7. Undo − 18 by ADDING 18.",
        "zh": "11 是 18 − 7。要抵消 − 18，就加 18。"
       },
-      "−11": {
-       "en": "Check: −11 − 18 is not 7.",
-       "zh": "检查：−11 − 18 不等于 7。"
-      },
       "126": {
        "en": "Do not multiply. Add 18.",
        "zh": "不要乘，要加 18。"
+      },
+      "−11": {
+       "en": "Check: −11 − 18 is not 7.",
+       "zh": "检查：−11 − 18 不等于 7。"
       }
      },
      "img": "issie/m4-undo-minus.svg"
@@ -5998,10 +5998,10 @@
       "41"
      ],
      "ozh": {
-      "21": "21",
-      "45": "45",
       "10": "10",
-      "41": "41"
+      "21": "21",
+      "41": "41",
+      "45": "45"
      },
      "answer": 0,
      "why": {
@@ -6009,10 +6009,6 @@
       "zh": "4 × 5 + 1 = 20 + 1 = 21。"
      },
      "wrong": {
-      "45": {
-       "en": "4x means 4 × x, not 4 then 5.",
-       "zh": "4x 是 4 × x，不是把 4 和 5 写在一起。"
-      },
       "10": {
        "en": "10 is 4 + 5 + 1. 4x means multiply.",
        "zh": "10 是 4 + 5 + 1。4x 是乘法。"
@@ -6020,6 +6016,10 @@
       "41": {
        "en": "41 puts 4 and 1 together. Multiply 4 × 5 first.",
        "zh": "41 是把 4 和 1 拼在一起。要先算 4 × 5。"
+      },
+      "45": {
+       "en": "4x means 4 × x, not 4 then 5.",
+       "zh": "4x 是 4 × x，不是把 4 和 5 写在一起。"
       }
      },
      "img": "issie/m3-evaluate.svg"
@@ -6146,10 +6146,6 @@
       "zh": "3m 是 3 × m，两边都除以 3 来抵消：m = 12 ÷ 3 = 4。检查：3 × 4 = 12 ✓。（等式左右写反了也没关系。）"
      },
      "wrong": {
-      "36": {
-       "en": "36 is 12 × 3, multiplying again. Check: 3 × 36 = 108.",
-       "zh": "36 是 12 × 3，又乘了一次。检查：3 × 36 = 108。"
-      },
       "9": {
        "en": "9 is 12 − 3. 3m is multiplication, so divide. Check: 3 × 9 = 27.",
        "zh": "9 是 12 − 3。3m 是乘法，要除。检查：3 × 9 = 27。"
@@ -6157,6 +6153,10 @@
       "15": {
        "en": "15 is 12 + 3. Divide instead. Check: 3 × 15 = 45.",
        "zh": "15 是 12 + 3，应该除。检查：3 × 15 = 45。"
+      },
+      "36": {
+       "en": "36 is 12 × 3, multiplying again. Check: 3 × 36 = 108.",
+       "zh": "36 是 12 × 3，又乘了一次。检查：3 × 36 = 108。"
       }
      },
      "qzh": "12 = 3m。m 等于多少？",
@@ -6242,10 +6242,10 @@
       "9"
      ],
      "ozh": {
+      "9": "9",
       "14": "14",
       "20": "20",
-      "24": "24",
-      "9": "9"
+      "24": "24"
      },
      "answer": 0,
      "why": {
@@ -6253,6 +6253,10 @@
       "zh": "先乘：3 × 4 = 12，再 2 + 12 = 14。"
      },
      "wrong": {
+      "9": {
+       "en": "9 is just 2 + 3 + 4. The × must be done.",
+       "zh": "9 只是 2 + 3 + 4，乘法一定要先算。"
+      },
       "20": {
        "en": "20 comes from adding first. Multiply before adding.",
        "zh": "20 是先加了。要先乘。"
@@ -6260,10 +6264,6 @@
       "24": {
        "en": "2 × 3 × 4 is not the question.",
        "zh": "不是 2 × 3 × 4。"
-      },
-      "9": {
-       "en": "9 is just 2 + 3 + 4. The × must be done.",
-       "zh": "9 只是 2 + 3 + 4，乘法一定要先算。"
       }
      },
      "img": "issie/m3-order.svg"
@@ -6523,10 +6523,10 @@
       "9"
      ],
      "ozh": {
-      "7": "7",
       "2": "2",
-      "y": "y",
-      "9": "9"
+      "7": "7",
+      "9": "9",
+      "y": "y"
      },
      "answer": 0,
      "why": {
@@ -6538,13 +6538,13 @@
        "en": "2 is the constant, a number on its own.",
        "zh": "2 是常数。"
       },
-      "y": {
-       "en": "y is the variable.",
-       "zh": "y 是变量。"
-      },
       "9": {
        "en": "Do not add 7 and 2. They are different terms.",
        "zh": "7 和 2 不能相加。"
+      },
+      "y": {
+       "en": "y is the variable.",
+       "zh": "y 是变量。"
       }
      },
      "img": "issie/m3-words.svg"
@@ -6559,9 +6559,9 @@
       "33"
      ],
      "ozh": {
-      "27": "27",
-      "9": "9",
       "6": "6",
+      "9": "9",
+      "27": "27",
       "33": "33"
      },
      "answer": 0,
@@ -6570,13 +6570,13 @@
       "zh": "3³ = 3 × 3 × 3 = 9 × 3 = 27。"
      },
      "wrong": {
-      "9": {
-       "en": "9 is 3², only two 3s.",
-       "zh": "9 是 3²，只乘了两个 3。"
-      },
       "6": {
        "en": "6 is 3 × 2. The exponent is NOT a multiplier.",
        "zh": "6 是 3 × 2，指数不是乘数。"
+      },
+      "9": {
+       "en": "9 is 3², only two 3s.",
+       "zh": "9 是 3²，只乘了两个 3。"
       },
       "33": {
        "en": "The 3 is not written next to the 3. It means multiply 3 times.",
@@ -7115,10 +7115,10 @@
       "126"
      ],
      "ozh": {
-      "25": "25",
       "11": "11",
-      "−11": "−11",
-      "126": "126"
+      "25": "25",
+      "126": "126",
+      "−11": "−11"
      },
      "answer": 0,
      "why": {
@@ -7130,13 +7130,13 @@
        "en": "11 is 18 − 7. Undo − 18 by ADDING 18.",
        "zh": "11 是 18 − 7。要抵消 − 18，就加 18。"
       },
-      "−11": {
-       "en": "Check: −11 − 18 is not 7.",
-       "zh": "检查：−11 − 18 不等于 7。"
-      },
       "126": {
        "en": "Do not multiply. Add 18.",
        "zh": "不要乘，要加 18。"
+      },
+      "−11": {
+       "en": "Check: −11 − 18 is not 7.",
+       "zh": "检查：−11 − 18 不等于 7。"
       }
      },
      "img": "issie/m4-undo-minus.svg"
@@ -7284,13 +7284,13 @@
       "zh": "把 x 换成 7，按规律算：y = 7 + 3 = 10。"
      },
      "wrong": {
-      "21": {
-       "en": "21 is 7 × 3. The rule says ADD 3.",
-       "zh": "21 是 7 × 3。规律是加 3。"
-      },
       "4": {
        "en": "4 is 7 − 3. The rule says add 3.",
        "zh": "4 是 7 − 3。规律是加 3。"
+      },
+      "21": {
+       "en": "21 is 7 × 3. The rule says ADD 3.",
+       "zh": "21 是 7 × 3。规律是加 3。"
       },
       "73": {
        "en": "73 writes the digits side by side. The + means add: 7 + 3.",
@@ -7551,13 +7551,13 @@
       "zh": "用“+ 15”抵消“− 15”，两边都加：n = 30 + 15 = 45。检查：45 − 15 = 30 ✓。"
      },
      "wrong": {
-      "15": {
-       "en": "15 is 30 − 15, subtracting again. Check: 15 − 15 = 0.",
-       "zh": "15 是 30 − 15，又减了一次。检查：15 − 15 = 0。"
-      },
       "2": {
        "en": "2 is 30 ÷ 15. The equation has subtraction, so undo it with addition. Check: 2 − 15 is below zero.",
        "zh": "2 是 30 ÷ 15。等式里是减法，要用加法抵消。检查：2 − 15 小于 0。"
+      },
+      "15": {
+       "en": "15 is 30 − 15, subtracting again. Check: 15 − 15 = 0.",
+       "zh": "15 是 30 − 15，又减了一次。检查：15 − 15 = 0。"
       },
       "450": {
        "en": "450 is 30 × 15. Undo subtraction with addition. Check: 450 − 15 = 435.",
@@ -7823,17 +7823,17 @@
       "zh": "运算顺序：先算指数，再算减法。2³ = 2 × 2 × 2 = 8，然后 10 − 8 = 2。"
      },
      "wrong": {
-      "512": {
-       "en": "512 is (10 − 2)³ = 8³: it subtracted first. Exponents must be done before subtracting.",
-       "zh": "512 是 (10 − 2)³ = 8³，先减了。要先算指数再减。"
+      "4": {
+       "en": "4 is 10 − 6, using 2 × 3 = 6. But 2³ means 2 × 2 × 2 = 8, not 2 × 3.",
+       "zh": "4 是 10 − 6，用了 2 × 3 = 6。但 2³ 是 2 × 2 × 2 = 8，不是 2 × 3。"
       },
       "16": {
        "en": "2³ is 8, so 10 − 8 must be less than 10. 16 is too big.",
        "zh": "2³ 是 8，10 − 8 一定比 10 小。16 太大了。"
       },
-      "4": {
-       "en": "4 is 10 − 6, using 2 × 3 = 6. But 2³ means 2 × 2 × 2 = 8, not 2 × 3.",
-       "zh": "4 是 10 − 6，用了 2 × 3 = 6。但 2³ 是 2 × 2 × 2 = 8，不是 2 × 3。"
+      "512": {
+       "en": "512 is (10 − 2)³ = 8³: it subtracted first. Exponents must be done before subtracting.",
+       "zh": "512 是 (10 − 2)³ = 8³，先减了。要先算指数再减。"
       }
      },
      "qzh": "10 − 2³ 等于多少？",
@@ -8075,10 +8075,10 @@
       "41"
      ],
      "ozh": {
-      "21": "21",
-      "45": "45",
       "10": "10",
-      "41": "41"
+      "21": "21",
+      "41": "41",
+      "45": "45"
      },
      "answer": 0,
      "why": {
@@ -8086,10 +8086,6 @@
       "zh": "4 × 5 + 1 = 20 + 1 = 21。"
      },
      "wrong": {
-      "45": {
-       "en": "4x means 4 × x, not 4 then 5.",
-       "zh": "4x 是 4 × x，不是把 4 和 5 写在一起。"
-      },
       "10": {
        "en": "10 is 4 + 5 + 1. 4x means multiply.",
        "zh": "10 是 4 + 5 + 1。4x 是乘法。"
@@ -8097,6 +8093,10 @@
       "41": {
        "en": "41 puts 4 and 1 together. Multiply 4 × 5 first.",
        "zh": "41 是把 4 和 1 拼在一起。要先算 4 × 5。"
+      },
+      "45": {
+       "en": "4x means 4 × x, not 4 then 5.",
+       "zh": "4x 是 4 × x，不是把 4 和 5 写在一起。"
       }
      },
      "img": "issie/m3-evaluate.svg"
@@ -8223,10 +8223,6 @@
       "zh": "3m 是 3 × m，两边都除以 3 来抵消：m = 12 ÷ 3 = 4。检查：3 × 4 = 12 ✓。（等式左右写反了也没关系。）"
      },
      "wrong": {
-      "36": {
-       "en": "36 is 12 × 3, multiplying again. Check: 3 × 36 = 108.",
-       "zh": "36 是 12 × 3，又乘了一次。检查：3 × 36 = 108。"
-      },
       "9": {
        "en": "9 is 12 − 3. 3m is multiplication, so divide. Check: 3 × 9 = 27.",
        "zh": "9 是 12 − 3。3m 是乘法，要除。检查：3 × 9 = 27。"
@@ -8234,6 +8230,10 @@
       "15": {
        "en": "15 is 12 + 3. Divide instead. Check: 3 × 15 = 45.",
        "zh": "15 是 12 + 3，应该除。检查：3 × 15 = 45。"
+      },
+      "36": {
+       "en": "36 is 12 × 3, multiplying again. Check: 3 × 36 = 108.",
+       "zh": "36 是 12 × 3，又乘了一次。检查：3 × 36 = 108。"
       }
      },
      "qzh": "12 = 3m。m 等于多少？",
@@ -8319,10 +8319,10 @@
       "9"
      ],
      "ozh": {
+      "9": "9",
       "14": "14",
       "20": "20",
-      "24": "24",
-      "9": "9"
+      "24": "24"
      },
      "answer": 0,
      "why": {
@@ -8330,6 +8330,10 @@
       "zh": "先乘：3 × 4 = 12，再 2 + 12 = 14。"
      },
      "wrong": {
+      "9": {
+       "en": "9 is just 2 + 3 + 4. The × must be done.",
+       "zh": "9 只是 2 + 3 + 4，乘法一定要先算。"
+      },
       "20": {
        "en": "20 comes from adding first. Multiply before adding.",
        "zh": "20 是先加了。要先乘。"
@@ -8337,10 +8341,6 @@
       "24": {
        "en": "2 × 3 × 4 is not the question.",
        "zh": "不是 2 × 3 × 4。"
-      },
-      "9": {
-       "en": "9 is just 2 + 3 + 4. The × must be done.",
-       "zh": "9 只是 2 + 3 + 4，乘法一定要先算。"
       }
      },
      "img": "issie/m3-order.svg"
@@ -8577,10 +8577,10 @@
       "9"
      ],
      "ozh": {
-      "7": "7",
       "2": "2",
-      "y": "y",
-      "9": "9"
+      "7": "7",
+      "9": "9",
+      "y": "y"
      },
      "answer": 0,
      "why": {
@@ -8592,13 +8592,13 @@
        "en": "2 is the constant, a number on its own.",
        "zh": "2 是常数。"
       },
-      "y": {
-       "en": "y is the variable.",
-       "zh": "y 是变量。"
-      },
       "9": {
        "en": "Do not add 7 and 2. They are different terms.",
        "zh": "7 和 2 不能相加。"
+      },
+      "y": {
+       "en": "y is the variable.",
+       "zh": "y 是变量。"
       }
      },
      "img": "issie/m3-words.svg"
@@ -8613,9 +8613,9 @@
       "33"
      ],
      "ozh": {
-      "27": "27",
-      "9": "9",
       "6": "6",
+      "9": "9",
+      "27": "27",
       "33": "33"
      },
      "answer": 0,
@@ -8624,13 +8624,13 @@
       "zh": "3³ = 3 × 3 × 3 = 9 × 3 = 27。"
      },
      "wrong": {
-      "9": {
-       "en": "9 is 3², only two 3s.",
-       "zh": "9 是 3²，只乘了两个 3。"
-      },
       "6": {
        "en": "6 is 3 × 2. The exponent is NOT a multiplier.",
        "zh": "6 是 3 × 2，指数不是乘数。"
+      },
+      "9": {
+       "en": "9 is 3², only two 3s.",
+       "zh": "9 是 3²，只乘了两个 3。"
       },
       "33": {
        "en": "The 3 is not written next to the 3. It means multiply 3 times.",
@@ -9169,10 +9169,10 @@
       "126"
      ],
      "ozh": {
-      "25": "25",
       "11": "11",
-      "−11": "−11",
-      "126": "126"
+      "25": "25",
+      "126": "126",
+      "−11": "−11"
      },
      "answer": 0,
      "why": {
@@ -9184,13 +9184,13 @@
        "en": "11 is 18 − 7. Undo − 18 by ADDING 18.",
        "zh": "11 是 18 − 7。要抵消 − 18，就加 18。"
       },
-      "−11": {
-       "en": "Check: −11 − 18 is not 7.",
-       "zh": "检查：−11 − 18 不等于 7。"
-      },
       "126": {
        "en": "Do not multiply. Add 18.",
        "zh": "不要乘，要加 18。"
+      },
+      "−11": {
+       "en": "Check: −11 − 18 is not 7.",
+       "zh": "检查：−11 − 18 不等于 7。"
       }
      },
      "img": "issie/m4-undo-minus.svg"
@@ -9315,13 +9315,13 @@
       "zh": "把 x 换成 7，按规律算：y = 7 + 3 = 10。"
      },
      "wrong": {
-      "21": {
-       "en": "21 is 7 × 3. The rule says ADD 3.",
-       "zh": "21 是 7 × 3。规律是加 3。"
-      },
       "4": {
        "en": "4 is 7 − 3. The rule says add 3.",
        "zh": "4 是 7 − 3。规律是加 3。"
+      },
+      "21": {
+       "en": "21 is 7 × 3. The rule says ADD 3.",
+       "zh": "21 是 7 × 3。规律是加 3。"
       },
       "73": {
        "en": "73 writes the digits side by side. The + means add: 7 + 3.",
@@ -9582,13 +9582,13 @@
       "zh": "用“+ 15”抵消“− 15”，两边都加：n = 30 + 15 = 45。检查：45 − 15 = 30 ✓。"
      },
      "wrong": {
-      "15": {
-       "en": "15 is 30 − 15, subtracting again. Check: 15 − 15 = 0.",
-       "zh": "15 是 30 − 15，又减了一次。检查：15 − 15 = 0。"
-      },
       "2": {
        "en": "2 is 30 ÷ 15. The equation has subtraction, so undo it with addition. Check: 2 − 15 is below zero.",
        "zh": "2 是 30 ÷ 15。等式里是减法，要用加法抵消。检查：2 − 15 小于 0。"
+      },
+      "15": {
+       "en": "15 is 30 − 15, subtracting again. Check: 15 − 15 = 0.",
+       "zh": "15 是 30 − 15，又减了一次。检查：15 − 15 = 0。"
       },
       "450": {
        "en": "450 is 30 × 15. Undo subtraction with addition. Check: 450 − 15 = 435.",
@@ -9854,17 +9854,17 @@
       "zh": "运算顺序：先算指数，再算减法。2³ = 2 × 2 × 2 = 8，然后 10 − 8 = 2。"
      },
      "wrong": {
-      "512": {
-       "en": "512 is (10 − 2)³ = 8³: it subtracted first. Exponents must be done before subtracting.",
-       "zh": "512 是 (10 − 2)³ = 8³，先减了。要先算指数再减。"
+      "4": {
+       "en": "4 is 10 − 6, using 2 × 3 = 6. But 2³ means 2 × 2 × 2 = 8, not 2 × 3.",
+       "zh": "4 是 10 − 6，用了 2 × 3 = 6。但 2³ 是 2 × 2 × 2 = 8，不是 2 × 3。"
       },
       "16": {
        "en": "2³ is 8, so 10 − 8 must be less than 10. 16 is too big.",
        "zh": "2³ 是 8，10 − 8 一定比 10 小。16 太大了。"
       },
-      "4": {
-       "en": "4 is 10 − 6, using 2 × 3 = 6. But 2³ means 2 × 2 × 2 = 8, not 2 × 3.",
-       "zh": "4 是 10 − 6，用了 2 × 3 = 6。但 2³ 是 2 × 2 × 2 = 8，不是 2 × 3。"
+      "512": {
+       "en": "512 is (10 − 2)³ = 8³: it subtracted first. Exponents must be done before subtracting.",
+       "zh": "512 是 (10 − 2)³ = 8³，先减了。要先算指数再减。"
       }
      },
      "qzh": "10 − 2³ 等于多少？",
@@ -15063,6 +15063,10 @@
       "zh": "从左往右算：11 − 4 = 7，然后 7 + 2 = 9。答案：9x。"
      },
      "wrong": {
+      "9": {
+       "en": "Keep the letter! 9x means 9 lots of x. The x does not disappear.",
+       "zh": "要保留字母！9x 表示 9 个 x，x 不会消失。"
+      },
       "5x": {
        "en": "The 2x has a PLUS sign. You took it away. 11 − 4 + 2 = 9, not 11 − 4 − 2.",
        "zh": "2x 前面是加号，你把它减掉了。11 − 4 + 2 = 9，不是 11 − 4 − 2。"
@@ -15070,10 +15074,6 @@
       "17x": {
        "en": "The 4x has a MINUS sign. Take it away, do not add it.",
        "zh": "4x 前面是减号，要减，不是加。"
-      },
-      "9": {
-       "en": "Keep the letter! 9x means 9 lots of x. The x does not disappear.",
-       "zh": "要保留字母！9x 表示 9 个 x，x 不会消失。"
       }
      }
     },
@@ -15160,13 +15160,13 @@
        "en": "12 has no letter. It is the constant term.",
        "zh": "12 没有字母，它是常数项。"
       },
-      "x": {
-       "en": "x is the variable (the letter). The coefficient is the number in front of it.",
-       "zh": "x 是变量（字母）。系数是它前面的数字。"
-      },
       "20": {
        "en": "Do not add anything. Just read the number in front of x.",
        "zh": "不用加。只要读出 x 前面的数字。"
+      },
+      "x": {
+       "en": "x is the variable (the letter). The coefficient is the number in front of it.",
+       "zh": "x 是变量（字母）。系数是它前面的数字。"
       }
      }
     },
@@ -15185,13 +15185,13 @@
       "zh": "常数项是没有字母的数字。要带上符号：−10。"
      },
      "wrong": {
-      "5": {
-       "en": "5 is stuck to a, so it is a coefficient.",
-       "zh": "5 挨着 a，是系数。"
-      },
       "3": {
        "en": "3 is stuck to b, so it is a coefficient.",
        "zh": "3 挨着 b，是系数。"
+      },
+      "5": {
+       "en": "5 is stuck to a, so it is a coefficient.",
+       "zh": "5 挨着 a，是系数。"
       },
       "5a": {
        "en": "5a has a letter, so it is not a constant.",
@@ -15400,13 +15400,13 @@
       "zh": "2 × 4 + 1 = 9。先乘，再加 1。"
      },
      "wrong": {
-      "8": {
-       "en": "You forgot the + 1. 2 × 4 = 8, then 8 + 1 = 9.",
-       "zh": "你忘了 + 1。2 × 4 = 8，然后 8 + 1 = 9。"
-      },
       "7": {
        "en": "2x means 2 × x, not 2 + x.",
        "zh": "2x 的意思是 2 × x，不是 2 + x。"
+      },
+      "8": {
+       "en": "You forgot the + 1. 2 × 4 = 8, then 8 + 1 = 9.",
+       "zh": "你忘了 + 1。2 × 4 = 8，然后 8 + 1 = 9。"
       },
       "25": {
        "en": "2x with x = 4 is 2 × 4, not the number 24.",
@@ -15458,13 +15458,13 @@
       "zh": "6 + 2 = 8，所以 2y = 8。然后 8 ÷ 2 = 4。所以 y = 4。"
      },
      "wrong": {
-      "8": {
-       "en": "8 is 2y, which is TWO lots of y. Divide by 2 to find one y.",
-       "zh": "8 是 2y，是两个 y。要除以 2 才得到一个 y。"
-      },
       "2": {
        "en": "Put 6 in for x first: 6 + 2 = 8. Then divide by 2.",
        "zh": "先把 6 代入 x：6 + 2 = 8。再除以 2。"
+      },
+      "8": {
+       "en": "8 is 2y, which is TWO lots of y. Divide by 2 to find one y.",
+       "zh": "8 是 2y，是两个 y。要除以 2 才得到一个 y。"
       },
       "16": {
        "en": "2y = 8 means you DIVIDE by 2, not multiply.",
@@ -15487,6 +15487,10 @@
       "zh": "答对：8 × 10 = 80。答错：3 × 2 = 6。减去：80 − 6 = 74。"
      },
      "wrong": {
+      "50": {
+       "en": "She got only 2 wrong, not 10. Take away 3 × 2 = 6, not 3 × 10 = 30.",
+       "zh": "她只错了 2 题，不是 10 题。扣 3 × 2 = 6，不是 3 × 10 = 30。"
+      },
       "77": {
        "en": "You took away 3 only once. She got 2 wrong, so take away 3 × 2 = 6.",
        "zh": "你只扣了一次 3。她错了 2 题，要扣 3 × 2 = 6。"
@@ -15494,10 +15498,6 @@
       "86": {
        "en": "Wrong answers LOSE points. Subtract the 6, do not add it.",
        "zh": "答错是扣分。要减 6，不是加 6。"
-      },
-      "50": {
-       "en": "She got only 2 wrong, not 10. Take away 3 × 2 = 6, not 3 × 10 = 30.",
-       "zh": "她只错了 2 题，不是 10 题。扣 3 × 2 = 6，不是 3 × 10 = 30。"
       }
      }
     }
@@ -16819,17 +16819,17 @@
       "zh": "东盟于 1967 年凭《曼谷宣言》成立。"
      },
      "wrong": {
-      "1999": {
-       "en": "1999 is when Cambodia joined, the last of the 10.",
-       "zh": "1999 年是柬埔寨加入的年份，是 10 国中最后一个。"
+      "1945": {
+       "en": "1945 is the end of World War II, not ASEAN.",
+       "zh": "1945 年是第二次世界大战结束，不是东盟。"
       },
       "1984": {
        "en": "1984 is when Brunei joined.",
        "zh": "1984 年是文莱加入的年份。"
       },
-      "1945": {
-       "en": "1945 is the end of World War II, not ASEAN.",
-       "zh": "1945 年是第二次世界大战结束，不是东盟。"
+      "1999": {
+       "en": "1999 is when Cambodia joined, the last of the 10.",
+       "zh": "1999 年是柬埔寨加入的年份，是 10 国中最后一个。"
       }
      }
     },
@@ -18041,7 +18041,7 @@
     {
      "front": "Do not create a second victim",
      "zh": "不要成为第二个受害者",
-     "back": "If someone is struggling in the water and you cannot swim, stay OUT. Alert an adult, call for help, throw something that floats (a float, life jacket, piece of wood or empty plastic bottle).",
+     "back": "If someone is struggling in the water, stay OUT, even if you can swim. Get an adult or lifeguard, call for help, and throw something that floats from a safe spot.",
      "zhBack": "有人在水里挣扎而你不会游泳时，不要下水。告诉大人、打电话求助、扔会漂浮的东西（浮板、救生衣、木头或空塑料瓶）。"
     },
     {
@@ -18574,8 +18574,8 @@
    },
    "questions": [
     {
-     "q": "Someone is struggling in the water. You cannot swim. What should you do?",
-     "qzh": "有人在水里挣扎，你不会游泳。你应该怎么做？",
+     "q": "You see someone struggling in the water. What should you do?",
+     "qzh": "你看到有人在水里挣扎。你应该怎么做？",
      "options": [
       "Stay out, alert an adult, call for help and throw something that floats",
       "Jump in quickly to pull them out",
@@ -18589,8 +18589,8 @@
      },
      "wrong": {
       "Jump in quickly to pull them out": {
-       "en": "If you cannot swim, you could become a SECOND victim.",
-       "zh": "你不会游泳，可能会成为第二个受害者。"
+       "en": "Even if you can swim, going into the water can put you in danger too.",
+       "zh": "即使会游泳，下水也可能让自己陷入危险。"
       },
       "Walk away and say nothing": {
        "en": "Always get help.",
@@ -22693,8 +22693,8 @@
      }
     },
     {
-     "q": "Someone is struggling in the water. You cannot swim. What should you do?",
-     "qzh": "有人在水里挣扎，你不会游泳。你应该怎么做？",
+     "q": "You see someone struggling in the water. What should you do?",
+     "qzh": "你看到有人在水里挣扎。你应该怎么做？",
      "options": [
       "Stay out, alert an adult, call for help and throw something that floats",
       "Jump in quickly to pull them out",
@@ -22708,8 +22708,8 @@
      },
      "wrong": {
       "Jump in quickly to pull them out": {
-       "en": "If you cannot swim, you could become a SECOND victim.",
-       "zh": "你不会游泳，可能会成为第二个受害者。"
+       "en": "Even if you can swim, going into the water can put you in danger too.",
+       "zh": "即使会游泳，下水也可能让自己陷入危险。"
       },
       "Walk away and say nothing": {
        "en": "Always get help.",
@@ -23457,13 +23457,13 @@
       "zh": "常数项没有字母。带上符号：−10。"
      },
      "wrong": {
-      "5": {
-       "en": "5 is the coefficient of a.",
-       "zh": "5 是 a 的系数。"
-      },
       "3": {
        "en": "3 is the coefficient of b.",
        "zh": "3 是 b 的系数。"
+      },
+      "5": {
+       "en": "5 is the coefficient of a.",
+       "zh": "5 是 a 的系数。"
       },
       "10": {
        "en": "Keep the minus sign: −10.",
@@ -24068,13 +24068,13 @@
       "zh": "12 − 7 = 5。答案：5a。"
      },
      "wrong": {
-      "19a": {
-       "en": "It is minus: 12 − 7 = 5.",
-       "zh": "是减号：12 − 7 = 5。"
-      },
       "5": {
        "en": "Keep the a.",
        "zh": "要保留 a。"
+      },
+      "19a": {
+       "en": "It is minus: 12 − 7 = 5.",
+       "zh": "是减号：12 − 7 = 5。"
       }
      }
     },
@@ -24668,13 +24668,13 @@
       "zh": "3 + 2 = 5。"
      },
      "wrong": {
-      "6": {
-       "en": "It is x + 2, not 2x.",
-       "zh": "是 x + 2，不是 2x。"
-      },
       "3": {
        "en": "Add 2.",
        "zh": "要加 2。"
+      },
+      "6": {
+       "en": "It is x + 2, not 2x.",
+       "zh": "是 x + 2，不是 2x。"
       }
      }
     },
@@ -24716,13 +24716,13 @@
       "zh": "2 × 4 + 1 = 9。"
      },
      "wrong": {
-      "8": {
-       "en": "Do not forget + 1.",
-       "zh": "别忘了 + 1。"
-      },
       "7": {
        "en": "2x is 2 × 4, not 2 + 4.",
        "zh": "2x 是 2 × 4，不是 2 + 4。"
+      },
+      "8": {
+       "en": "Do not forget + 1.",
+       "zh": "别忘了 + 1。"
       }
      }
     },
@@ -24788,13 +24788,13 @@
       "zh": "4 + 3 = 7。"
      },
      "wrong": {
-      "12": {
-       "en": "It is x + 3, not 3x.",
-       "zh": "是 x + 3，不是 3x。"
-      },
       "1": {
        "en": "Add 3, do not subtract.",
        "zh": "要加 3，不是减。"
+      },
+      "12": {
+       "en": "It is x + 3, not 3x.",
+       "zh": "是 x + 3，不是 3x。"
       }
      }
     },
@@ -25443,10 +25443,10 @@
       "4"
      ],
      "ozh": {
-      "1.5": "",
-      "6.5": "",
+      "4": "",
       "10": "",
-      "4": ""
+      "1.5": "",
+      "6.5": ""
      },
      "answer": 1,
      "why": {
@@ -25454,17 +25454,17 @@
       "zh": "n = 4 + 2.5 = 6.5。"
      },
      "wrong": {
-      "1.5": {
-       "en": "Undo − 2.5 by adding 2.5.",
-       "zh": "加 2.5 抵消。"
+      "4": {
+       "en": "4 is the answer after subtracting.",
+       "zh": "4 是减后的结果。"
       },
       "10": {
        "en": "Add, do not multiply.",
        "zh": "加，不是乘。"
       },
-      "4": {
-       "en": "4 is the answer after subtracting.",
-       "zh": "4 是减后的结果。"
+      "1.5": {
+       "en": "Undo − 2.5 by adding 2.5.",
+       "zh": "加 2.5 抵消。"
       }
      }
     },

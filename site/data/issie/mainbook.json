@@ -3066,8 +3066,8 @@
      },
      "points": [
       {
-       "en": "The Moon orbits Earth about once every 29.5 days.",
-       "zh": "月球大约每 29.5 天绕地球一圈。"
+       "en": "The Moon takes about 27.3 days to orbit Earth once. The cycle from one new moon to the next takes about 29.5 days.",
+       "zh": "月球绕地球公转一周约需 27.3 天。从一次新月到下一次新月约需 29.5 天。"
       },
       {
        "en": "The Moon does not make its own light. It reflects sunlight.",
@@ -3112,8 +3112,8 @@
       },
       "more": [
        {
-        "en": "Orbit ≈ 29.5 days",
-        "zh": "公转 ≈ 29.5 天"
+        "en": "One orbit: about 27.3 days. One phase cycle: about 29.5 days.",
+        "zh": "公转一周约 27.3 天；一个月相周期约 29.5 天。"
        },
        {
         "en": "The same side of the Moon always faces Earth",
@@ -3549,8 +3549,8 @@
      "qzh": "大约一天有几次涨潮？",
      "ozh": {
       "1": "1",
-      "12": "12",
-      "2": "2"
+      "2": "2",
+      "12": "12"
      }
     },
     {
@@ -10350,8 +10350,8 @@
        "zh": "底 10 cm，高 6 cm：b × h = 60，60 的一半 = 30 cm²。"
       },
       {
-       "en": "The height can be outside the triangle for a wide triangle. It is still straight up from the base line.",
-       "zh": "很宽的三角形，高可能在三角形外面，但还是从底边那条线垂直向上。"
+       "en": "In an obtuse triangle, the perpendicular height can meet an extension of the base outside the triangle.",
+       "zh": "在钝角三角形中，高可以垂直落在底边的延长线上，因此可能在三角形外。"
       }
      ],
      "visual": {
@@ -10854,8 +10854,8 @@
       ],
       "answer": 0,
       "ozh": {
-       "6": "6",
        "4": "4",
+       "6": "6",
        "8": "8"
       },
       "why": {
@@ -11552,19 +11552,19 @@
       "zh": "1000 cm³ = 1 升。"
      },
      "wrong": {
-      "100": {
-       "en": "100 cm³ is only a small cup.",
-       "zh": "100 cm³ 只是一小杯。"
-      },
       "10": {
        "en": "10 cm³ is about two teaspoons.",
        "zh": "10 cm³ 大约两茶匙。"
+      },
+      "100": {
+       "en": "100 cm³ is only a small cup.",
+       "zh": "100 cm³ 只是一小杯。"
       }
      },
      "qzh": "多少 cm³ 是 1 升？",
      "ozh": {
-      "100": "100",
       "10": "10",
+      "100": "100",
       "1000": "1000"
      }
     },
@@ -11843,22 +11843,22 @@
       ],
       "answer": 0,
       "ozh": {
+       "4": "4",
        "5": "5",
-       "15": "15",
-       "4": "4"
+       "15": "15"
       },
       "why": {
        "en": "2 + 4 + 9 = 15. 15 ÷ 3 = 5.",
        "zh": "2 + 4 + 9 = 15。15 ÷ 3 = 5。"
       },
       "wrong": {
-       "15": {
-        "en": "15 is the sum. Divide by 3 numbers: 5.",
-        "zh": "15 是总和。要除以 3 个数：5。"
-       },
        "4": {
         "en": "4 is the middle number (median), not the mean.",
         "zh": "4 是中间的数（中位数），不是平均数。"
+       },
+       "15": {
+        "en": "15 is the sum. Divide by 3 numbers: 5.",
+        "zh": "15 是总和。要除以 3 个数：5。"
        }
       }
      },
@@ -11922,8 +11922,8 @@
       ],
       "answer": 0,
       "ozh": {
-       "6": "6",
        "2": "2",
+       "6": "6",
        "16": "16"
       },
       "why": {
@@ -12002,21 +12002,21 @@
       "answer": 0,
       "ozh": {
        "7": "7",
-       "9": "9",
-       "8": "8"
+       "8": "8",
+       "9": "9"
       },
       "why": {
        "en": "7 appears twice; every other number once.",
        "zh": "7 出现两次；其他数各出现一次。"
       },
       "wrong": {
-       "9": {
-        "en": "9 is the largest, not the most common.",
-        "zh": "9 是最大的，不是出现最多的。"
-       },
        "8": {
         "en": "8 is the range (9 − 1), not the mode.",
         "zh": "8 是极差（9 − 1），不是众数。"
+       },
+       "9": {
+        "en": "9 is the largest, not the most common.",
+        "zh": "9 是最大的，不是出现最多的。"
        }
       }
      },
@@ -12211,9 +12211,9 @@
       ],
       "answer": 0,
       "ozh": {
-       "13": "13",
        "3": "3",
-       "10": "10"
+       "10": "10",
+       "13": "13"
       },
       "why": {
        "en": "5 + 5 + 3 = 13.",
@@ -12500,22 +12500,22 @@
       ],
       "answer": 0,
       "ozh": {
-       "6": "6",
+       "2": "2",
        "4": "4",
-       "2": "2"
+       "6": "6"
       },
       "why": {
        "en": "20-29 and 30-39 together: 4 + 2 = 6.",
        "zh": "20-29 和 30-39 加起来：4 + 2 = 6。"
       },
       "wrong": {
-       "4": {
-        "en": "4 is only 20-29. Add 30-39 as well.",
-        "zh": "4 只是 20-29。还要加上 30-39。"
-       },
        "2": {
         "en": "2 is only 30-39. Add 20-29 too.",
         "zh": "2 只是 30-39。还要加上 20-29。"
+       },
+       "4": {
+        "en": "4 is only 20-29. Add 30-39 as well.",
+        "zh": "4 只是 20-29。还要加上 30-39。"
        }
       }
      },
@@ -12579,8 +12579,8 @@
       ],
       "answer": 0,
       "ozh": {
-       "3": "3",
        "2": "2",
+       "3": "3",
        "4": "4"
       },
       "why": {
@@ -13355,8 +13355,8 @@
       },
       "qzh": "在 7、8、8、9、30 里，哪个数是异常值？",
       "ozh": {
-       "30": "30",
-       "7": "7"
+       "7": "7",
+       "30": "30"
       }
      },
      "example": {
@@ -15277,13 +15277,13 @@
     },
     {
      "title": {
-      "en": "Wind 风: from high to low",
-      "zh": "风：从高压吹向低压"
+      "en": "What makes air move?",
+      "zh": "什么让空气流动？"
      },
      "points": [
       {
-       "en": "Wind blows from HIGH pressure to LOW pressure, like air rushing out of a squeezed balloon.",
-       "zh": "风从高压吹向低压，就像空气从被挤的气球里冲出来。"
+       "en": "A pressure difference pushes air from higher toward lower pressure. On real weather maps, winds can curve.",
+       "zh": "气压差推动空气从气压较高处流向气压较低处。实际天气图上的风向可能会偏转。"
       }
      ],
      "visual": {
@@ -15328,8 +15328,8 @@
      },
      "example": {
       "explain": {
-       "en": "Blow up a balloon and let go of the neck. Air rushes OUT from high pressure (inside) to low pressure (outside). Wind is the same: air moving from H to L.",
-       "zh": "吹气球后松开口，空气从高压（里面）冲到低压（外面）。风也是从高压吹向低压。"
+       "en": "Air rushes out of a balloon because the pressure inside is higher than outside. In the atmosphere, winds do not always blow in a straight line.",
+       "zh": "气球内的气压比外面高，所以空气冲出气球。大气中的风并不总是沿直线吹。"
       },
       "more": [
        {
@@ -15349,8 +15349,8 @@
        "zh": "风从高压吹向低压"
       },
       "caption": {
-       "en": "Wind always goes from H to L.",
-       "zh": "风总是从 H 吹到 L。"
+       "en": "Pressure differences help drive wind.",
+       "zh": "气压差是推动空气流动的原因之一。"
       }
      },
      "teach": {
@@ -15375,12 +15375,12 @@
        "zh": "等压线是天气图上把气压相同的地方连起来的线。"
       },
       {
-       "en": "Lines close together = strong wind. Like lines on a hill map: close lines = steep = fast.",
-       "zh": "线挨得近 = 风大。像山的地图：线近 = 陡 = 快。"
+       "en": "On maps at the same scale, closer lines usually mean stronger winds. The same change in pressure takes place over a shorter distance.",
+       "zh": "在比例相同的天气图上，等压线越密，风通常越强。因为同样的气压差发生在更短的距离内。"
       },
       {
-       "en": "Lines far apart = gentle wind.",
-       "zh": "线离得远 = 风小。"
+       "en": "Wider spacing usually means weaker winds.",
+       "zh": "等压线间距较大，风通常较弱。"
       }
      ],
      "visual": {
@@ -15447,6 +15447,17 @@
       "say": {
        "en": "Isobars are lines on a weather map joining places with the same air pressure. When the lines are close together, the wind is strong.",
        "zh": "等压线是天气图上把气压相同的地方连起来的线。线挨得越近，风越大。"
+      }
+     },
+     "img": {
+      "src": "issie/w5-isobar-spacing-mate.svg",
+      "alt": {
+       "en": "Two maps at the same scale. The lines marked 1004, 1008 and 1012 hPa are close together on the first map and wider apart on the second.",
+       "zh": "两张比例相同的图。第一张图的 1004、1008 和 1012 百帕等压线较密，第二张图的等压线较疏。"
+      },
+      "caption": {
+       "en": "Top: same pressure change over a shorter distance, so wind is usually stronger. Bottom: wider spacing, so wind is usually weaker.",
+       "zh": "上图：同样的气压差发生在更短的距离内，风通常较强。下图：等压线间距较大，风通常较弱。"
       }
      }
     }
@@ -20733,8 +20744,8 @@
        "1"
       ],
       "ozh": {
-       "4": "4 种",
-       "1": "1 种"
+       "1": "1 种",
+       "4": "4 种"
       },
       "answer": 0,
       "why": {
@@ -26019,8 +26030,8 @@
        "zh": "游泳不太好：远离深水、用浮板、待在救生员附近、和别人一起游。"
       },
       {
-       "en": "Life jackets: right size, properly inflated, securely buckled. Carrying one nearby is NOT the same as wearing it.",
-       "zh": "救生衣：合身、充好气、扣紧。放在旁边不等于穿着。"
+       "en": "Wear an approved life jacket that fits and is securely fastened. Inflatable toys are not life jackets.",
+       "zh": "穿上合身、符合安全标准的救生衣，并扣紧。充气玩具不是救生衣。"
       },
       {
        "en": "Safe sea swimming: swim inside marked areas, obey warning signs, stay close to the shore, keep other people nearby.",
@@ -26067,8 +26078,8 @@
       },
       "answer": 0,
       "why": {
-       "en": "You must wear it, inflated and buckled.",
-       "zh": "必须穿上、充好气、扣好。"
+       "en": "A life jacket needs to be worn, properly fitted and fastened. Carrying it is not enough.",
+       "zh": "要穿上合身的救生衣，并扣紧。只带着救生衣是不够的。"
       },
       "wrong": {
        "Yes": {
@@ -26167,12 +26178,12 @@
      },
      "points": [
       {
-       "en": "Most important rule: do NOT create a second victim. If you cannot swim, stay OUT of the water.",
-       "zh": "最重要的规则：不要成为第二个受害者。不会游泳就不要下水。"
+       "en": "Never enter the water to rescue someone, even if you can swim. Call for an adult or lifeguard immediately.",
+       "zh": "即使会游泳，也不要下水救人。马上叫大人或救生员。"
       },
       {
-       "en": "Then: alert an adult, call for emergency help, throw something that floats.",
-       "zh": "然后：告诉大人，打电话求助，扔会漂浮的东西。"
+       "en": "Call for emergency help. From a safe place, reach with a pole or throw something that floats.",
+       "zh": "打电话求助。待在安全的位置，用长杆伸向对方，或抛出漂浮物。"
       },
       {
        "en": "Floating objects: a float, a life jacket, a piece of wood, an empty plastic bottle.",
@@ -26185,8 +26196,8 @@
      ],
      "example": {
       "explain": {
-       "en": "Emma sees a boy struggling in the river. She cannot swim. She shouts for an adult, calls for help, and throws him an empty plastic bottle to hold. Smart and safe!",
-       "zh": "Emma 看到一个男孩在河里挣扎。她不会游泳。她大喊叫大人、打电话求助，再扔给他一个空塑料瓶抓住。又聪明又安全！"
+       "en": "Emma sees someone struggling. She calls for an adult and throws a flotation ring from a safe place. She does not enter the water.",
+       "zh": "Emma 看到有人在水中挣扎。她叫大人帮忙，并从安全的位置扔出救生圈。她没有下水。"
       },
       "more": [
        {

@@ -548,8 +548,8 @@
      }
     },
     {
-     "q": "You cannot swim and see someone struggling. What should you do?",
-     "qzh": "你不会游泳，看到有人在挣扎。你该怎么做？",
+     "q": "You see someone struggling in the water. What should you do?",
+     "qzh": "你看到有人在水里挣扎。你该怎么做？",
      "options": [
       "Stay out, get help, throw a float",
       "Jump in to save them"
@@ -594,8 +594,8 @@
      }
     },
     {
-     "q": "Someone is struggling in the water. You cannot swim. What should you do?",
-     "qzh": "有人在水里挣扎，你不会游泳。你应该怎么做？",
+     "q": "You see someone struggling in the water. What should you do?",
+     "qzh": "你看到有人在水里挣扎。你应该怎么做？",
      "options": [
       "Stay out, alert an adult, call for help and throw something that floats",
       "Jump in quickly to pull them out",
@@ -609,8 +609,8 @@
      },
      "wrong": {
       "Jump in quickly to pull them out": {
-       "en": "If you cannot swim, you could become a SECOND victim.",
-       "zh": "你不会游泳，可能会成为第二个受害者。"
+       "en": "Even if you can swim, going into the water can put you in danger too.",
+       "zh": "即使会游泳，下水也可能让自己陷入危险。"
       },
       "Walk away and say nothing": {
        "en": "Always get help.",
@@ -1570,8 +1570,8 @@
      },
      "answer": 0,
      "why": {
-      "en": "You must wear it, inflated and buckled.",
-      "zh": "必须穿上、充好气、扣好。"
+      "en": "Wear a life jacket that fits and fasten it securely.",
+      "zh": "要穿上合身的救生衣，并扣紧。"
      },
      "wrong": {
       "Yes": {
@@ -2420,10 +2420,10 @@
       "9"
      ],
      "ozh": {
-      "7": "7",
       "2": "2",
-      "y": "y",
-      "9": "9"
+      "7": "7",
+      "9": "9",
+      "y": "y"
      },
      "answer": 0,
      "why": {
@@ -2435,13 +2435,13 @@
        "en": "2 is the constant, a number on its own.",
        "zh": "2 是常数。"
       },
-      "y": {
-       "en": "y is the variable.",
-       "zh": "y 是变量。"
-      },
       "9": {
        "en": "Do not add 7 and 2. They are different terms.",
        "zh": "7 和 2 不能相加。"
+      },
+      "y": {
+       "en": "y is the variable.",
+       "zh": "y 是变量。"
       }
      },
      "img": "issie/m3-words.svg"
@@ -2482,9 +2482,9 @@
      ],
      "ozh": {
       "0": "",
-      "90": "",
       "1": "",
-      "9": ""
+      "9": "",
+      "90": ""
      },
      "answer": 2,
      "why": {
@@ -2557,13 +2557,13 @@
       "zh": "用“+ 27”抵消“− 27”，两边都加：y = 13 + 27 = 40。检查：40 − 27 = 13 ✓。"
      },
      "wrong": {
-      "14": {
-       "en": "14 is 27 − 13: it subtracts instead of undoing. Check: 14 − 27 is below zero, not 13.",
-       "zh": "14 是 27 − 13，减了而没有抵消。检查：14 − 27 小于 0，不是 13。"
-      },
       "13": {
        "en": "13 is the answer side, not y. Check: 13 − 27 is below zero, not 13.",
        "zh": "13 是等号右边的数，不是 y。检查：13 − 27 小于 0，不是 13。"
+      },
+      "14": {
+       "en": "14 is 27 − 13: it subtracts instead of undoing. Check: 14 − 27 is below zero, not 13.",
+       "zh": "14 是 27 − 13，减了而没有抵消。检查：14 − 27 小于 0，不是 13。"
       },
       "27": {
        "en": "27 is the number taken away, not y. Check: 27 − 27 = 0, not 13.",
@@ -2799,13 +2799,13 @@
       "zh": "把 x 换成 9，按规律算：y = 9 + 5 = 14。"
      },
      "wrong": {
-      "45": {
-       "en": "45 is 9 × 5. The rule says ADD 5, not multiply.",
-       "zh": "45 是 9 × 5。规律是加 5，不是乘。"
-      },
       "4": {
        "en": "4 is 9 − 5. The rule says add 5.",
        "zh": "4 是 9 − 5。规律是加 5。"
+      },
+      "45": {
+       "en": "45 is 9 × 5. The rule says ADD 5, not multiply.",
+       "zh": "45 是 9 × 5。规律是加 5，不是乘。"
       },
       "59": {
        "en": "59 just writes 5 and 9 side by side. The + sign means add: 9 + 5 = 14.",
@@ -3012,9 +3012,9 @@
       "25"
      ],
      "ozh": {
-      "13": "",
-      "11": "",
       "10": "",
+      "11": "",
+      "13": "",
       "25": ""
      },
      "answer": 3,
@@ -3023,13 +3023,13 @@
       "zh": "顺序：括号、乘方、乘除从左到右、加减从左到右。(2 + 3)² = 25。"
      },
      "wrong": {
-      "11": {
-       "en": "11 squares only the 3. Brackets come first: 2 + 3 = 5, then 5² = 25.",
-       "zh": "11 只算了 3 的平方。括号先算：2 + 3 = 5，再 5² = 25。"
-      },
       "10": {
        "en": "10 is 5 × 2. Squaring means 5 × 5 = 25.",
        "zh": "10 是 5 × 2。平方是 5 × 5 = 25。"
+      },
+      "11": {
+       "en": "11 squares only the 3. Brackets come first: 2 + 3 = 5, then 5² = 25.",
+       "zh": "11 只算了 3 的平方。括号先算：2 + 3 = 5，再 5² = 25。"
       },
       "13": {
        "en": "Brackets first: 2 + 3 = 5, then 5² = 25, not 13.",
@@ -3532,9 +3532,9 @@
      ],
      "ozh": {
       "6": "",
-      "54": "",
+      "15": "",
       "21": "",
-      "15": ""
+      "54": ""
      },
      "answer": 0,
      "why": {
@@ -3914,13 +3914,13 @@
        "en": "4 is 12 ÷ 3, which divides again instead of undoing. Check: 4 ÷ 3 is not 12.",
        "zh": "4 是 12 ÷ 3，又除了一次而没有抵消。检查：4 ÷ 3 不是 12。"
       },
-      "15": {
-       "en": "15 is 12 + 3. The equation has division, so undo it with multiplication. Check: 15 ÷ 3 = 5.",
-       "zh": "15 是 12 + 3。等式里是除法，要用乘法抵消。检查：15 ÷ 3 = 5。"
-      },
       "9": {
        "en": "9 is 12 − 3. Undo division with multiplication. Check: 9 ÷ 3 = 3.",
        "zh": "9 是 12 − 3。除法要用乘法抵消。检查：9 ÷ 3 = 3。"
+      },
+      "15": {
+       "en": "15 is 12 + 3. The equation has division, so undo it with multiplication. Check: 15 ÷ 3 = 5.",
+       "zh": "15 是 12 + 3。等式里是除法，要用乘法抵消。检查：15 ÷ 3 = 5。"
       }
      },
      "qzh": "y ÷ 3 = 12。y 等于多少？"
@@ -4300,10 +4300,10 @@
       "9"
      ],
      "ozh": {
-      "7": "7",
       "2": "2",
-      "y": "y",
-      "9": "9"
+      "7": "7",
+      "9": "9",
+      "y": "y"
      },
      "answer": 0,
      "why": {
@@ -4315,13 +4315,13 @@
        "en": "2 is the constant, a number on its own.",
        "zh": "2 是常数。"
       },
-      "y": {
-       "en": "y is the variable.",
-       "zh": "y 是变量。"
-      },
       "9": {
        "en": "Do not add 7 and 2. They are different terms.",
        "zh": "7 和 2 不能相加。"
+      },
+      "y": {
+       "en": "y is the variable.",
+       "zh": "y 是变量。"
       }
      },
      "img": "issie/m3-words.svg"
@@ -4438,13 +4438,13 @@
        "en": "12 has no letter. It is the constant term.",
        "zh": "12 没有字母，它是常数项。"
       },
-      "x": {
-       "en": "x is the variable (the letter). The coefficient is the number in front of it.",
-       "zh": "x 是变量（字母）。系数是它前面的数字。"
-      },
       "20": {
        "en": "Do not add anything. Just read the number in front of x.",
        "zh": "不用加。只要读出 x 前面的数字。"
+      },
+      "x": {
+       "en": "x is the variable (the letter). The coefficient is the number in front of it.",
+       "zh": "x 是变量（字母）。系数是它前面的数字。"
       }
      }
     },
@@ -6482,19 +6482,19 @@
       "zh": "1000 cm³ = 1 升。"
      },
      "wrong": {
-      "100": {
-       "en": "100 cm³ is only a small cup.",
-       "zh": "100 cm³ 只是一小杯。"
-      },
       "10": {
        "en": "10 cm³ is about two teaspoons.",
        "zh": "10 cm³ 大约两茶匙。"
+      },
+      "100": {
+       "en": "100 cm³ is only a small cup.",
+       "zh": "100 cm³ 只是一小杯。"
       }
      },
      "qzh": "多少 cm³ 是 1 升？",
      "ozh": {
-      "100": "100",
       "10": "10",
+      "100": "100",
       "1000": "1000"
      },
      "auto": true
@@ -7313,8 +7313,8 @@
      "qzh": "大约一天有几次涨潮？",
      "ozh": {
       "1": "1",
-      "12": "12",
-      "2": "2"
+      "2": "2",
+      "12": "12"
      }
     },
     {
@@ -7661,10 +7661,10 @@
      },
      "qzh": "在 7、8、8、9、30 里，哪个数是异常值？",
      "ozh": {
-      "30": "30",
       "7": "7",
       "8": "8",
-      "9": "9"
+      "9": "9",
+      "30": "30"
      }
     },
     {
@@ -7681,25 +7681,25 @@
       "zh": "排好顺序，中间（第 3 个）数是 3。"
      },
      "wrong": {
-      "12.4": {
-       "en": "12.4 is the mean: 62 ÷ 5. The median is the middle number, 3.",
-       "zh": "12.4 是平均数：62 ÷ 5。中位数是中间的数 3。"
+      "48": {
+       "en": "48 is the range: 50 − 2.",
+       "zh": "48 是极差：50 − 2。"
       },
       "50": {
        "en": "50 is the biggest number, the outlier.",
        "zh": "50 是最大的数，是异常值。"
       },
-      "48": {
-       "en": "48 is the range: 50 − 2.",
-       "zh": "48 是极差：50 − 2。"
+      "12.4": {
+       "en": "12.4 is the mean: 62 ÷ 5. The median is the middle number, 3.",
+       "zh": "12.4 是平均数：62 ÷ 5。中位数是中间的数 3。"
       }
      },
      "qzh": "2、3、3、4、50 的中位数是多少？",
      "ozh": {
       "3": "3",
-      "12.4": "12.4",
+      "48": "48",
       "50": "50",
-      "48": "48"
+      "12.4": "12.4"
      }
     },
     {
@@ -7751,10 +7751,6 @@
       "zh": "6 + 8 + 10 = 24，24 ÷ 3 = 8。"
      },
      "wrong": {
-      "24": {
-       "en": "24 is the sum. Divide by 3: 24 ÷ 3 = 8.",
-       "zh": "24 是总和。再除以 3：24 ÷ 3 = 8。"
-      },
       "3": {
        "en": "3 is how many numbers there are. Mean = 24 ÷ 3 = 8.",
        "zh": "3 是数的个数。平均数 = 24 ÷ 3 = 8。"
@@ -7762,14 +7758,18 @@
       "10": {
        "en": "10 is the biggest number. Mean = 24 ÷ 3 = 8.",
        "zh": "10 是最大的数。平均数 = 24 ÷ 3 = 8。"
+      },
+      "24": {
+       "en": "24 is the sum. Divide by 3: 24 ÷ 3 = 8.",
+       "zh": "24 是总和。再除以 3：24 ÷ 3 = 8。"
       }
      },
      "qzh": "6、8、10 的平均数是多少？",
      "ozh": {
-      "8": "8",
-      "24": "24",
       "3": "3",
-      "10": "10"
+      "8": "8",
+      "10": "10",
+      "24": "24"
      }
     }
    ]
@@ -8204,10 +8204,10 @@
      },
      "qzh": "在 7、8、8、9、30 里，哪个数是异常值？",
      "ozh": {
-      "30": "30",
       "7": "7",
       "8": "8",
-      "9": "9"
+      "9": "9",
+      "30": "30"
      }
     },
     {
@@ -8224,25 +8224,25 @@
       "zh": "排好顺序，中间（第 3 个）数是 3。"
      },
      "wrong": {
-      "12.4": {
-       "en": "12.4 is the mean: 62 ÷ 5. The median is the middle number, 3.",
-       "zh": "12.4 是平均数：62 ÷ 5。中位数是中间的数 3。"
+      "48": {
+       "en": "48 is the range: 50 − 2.",
+       "zh": "48 是极差：50 − 2。"
       },
       "50": {
        "en": "50 is the biggest number, the outlier.",
        "zh": "50 是最大的数，是异常值。"
       },
-      "48": {
-       "en": "48 is the range: 50 − 2.",
-       "zh": "48 是极差：50 − 2。"
+      "12.4": {
+       "en": "12.4 is the mean: 62 ÷ 5. The median is the middle number, 3.",
+       "zh": "12.4 是平均数：62 ÷ 5。中位数是中间的数 3。"
       }
      },
      "qzh": "2、3、3、4、50 的中位数是多少？",
      "ozh": {
       "3": "3",
-      "12.4": "12.4",
+      "48": "48",
       "50": "50",
-      "48": "48"
+      "12.4": "12.4"
      }
     },
     {
@@ -8294,10 +8294,6 @@
       "zh": "6 + 8 + 10 = 24，24 ÷ 3 = 8。"
      },
      "wrong": {
-      "24": {
-       "en": "24 is the sum. Divide by 3: 24 ÷ 3 = 8.",
-       "zh": "24 是总和。再除以 3：24 ÷ 3 = 8。"
-      },
       "3": {
        "en": "3 is how many numbers there are. Mean = 24 ÷ 3 = 8.",
        "zh": "3 是数的个数。平均数 = 24 ÷ 3 = 8。"
@@ -8305,14 +8301,18 @@
       "10": {
        "en": "10 is the biggest number. Mean = 24 ÷ 3 = 8.",
        "zh": "10 是最大的数。平均数 = 24 ÷ 3 = 8。"
+      },
+      "24": {
+       "en": "24 is the sum. Divide by 3: 24 ÷ 3 = 8.",
+       "zh": "24 是总和。再除以 3：24 ÷ 3 = 8。"
       }
      },
      "qzh": "6、8、10 的平均数是多少？",
      "ozh": {
-      "8": "8",
-      "24": "24",
       "3": "3",
-      "10": "10"
+      "8": "8",
+      "10": "10",
+      "24": "24"
      }
     },
     {
@@ -8912,8 +8912,8 @@
      ],
      "answer": 1,
      "ozh": {
-      "2": "2",
       "1": "1",
+      "2": "2",
       "4": "4"
      },
      "why": {
@@ -9081,21 +9081,21 @@
      "answer": 2,
      "ozh": {
       "5": "5",
-      "20": "20",
-      "7": "7"
+      "7": "7",
+      "20": "20"
      },
      "why": {
       "en": "Sum 20 ÷ 4 numbers = 5.",
       "zh": "总和 20 ÷ 4 个数 = 5。"
      },
      "wrong": {
-      "20": {
-       "en": "20 is the sum. Divide by 4.",
-       "zh": "20 是总和。要除以 4。"
-      },
       "7": {
        "en": "7 is the largest score, not the mean. 20 ÷ 4 = 5.",
        "zh": "7 是最大的分数，不是平均数。20 ÷ 4 = 5。"
+      },
+      "20": {
+       "en": "20 is the sum. Divide by 4.",
+       "zh": "20 是总和。要除以 4。"
       }
      }
     },
@@ -9109,8 +9109,8 @@
      ],
      "answer": 2,
      "ozh": {
-      "5": "5",
       "4": "4",
+      "5": "5",
       "6": "6"
      },
      "why": {
@@ -9139,21 +9139,21 @@
      "answer": 1,
      "ozh": {
       "5": "5",
-      "8": "8",
-      "7": "7"
+      "7": "7",
+      "8": "8"
      },
      "why": {
       "en": "5 appears 3 times, more than any other.",
       "zh": "5 出现 3 次，比其他都多。"
      },
      "wrong": {
-      "8": {
-       "en": "8 is the largest, not the most common.",
-       "zh": "8 是最大的，不是最常见的。"
-      },
       "7": {
        "en": "7 is the range (8 − 1).",
        "zh": "7 是极差（8 − 1）。"
+      },
+      "8": {
+       "en": "8 is the largest, not the most common.",
+       "zh": "8 是最大的，不是最常见的。"
       }
      }
     },
@@ -9196,8 +9196,8 @@
      ],
      "answer": 2,
      "ozh": {
-      "5": "5",
       "4": "4",
+      "5": "5",
       "6": "6"
      },
      "why": {
@@ -9446,22 +9446,22 @@
      ],
      "answer": 0,
      "ozh": {
+      "7": "7",
       "8": "8",
-      "9": "9",
-      "7": "7"
+      "9": "9"
      },
      "why": {
       "en": "Mercury to Neptune: 8 planets.",
       "zh": "水星到海王星：8 颗行星。"
      },
      "wrong": {
-      "9": {
-       "en": "Pluto used to be counted but is now a dwarf planet.",
-       "zh": "冥王星以前算，现在是矮行星。"
-      },
       "7": {
        "en": "Count again: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune = 8.",
        "zh": "再数一遍：水星、金星、地球、火星、木星、土星、天王星、海王星 = 8。"
+      },
+      "9": {
+       "en": "Pluto used to be counted but is now a dwarf planet.",
+       "zh": "冥王星以前算，现在是矮行星。"
       }
      }
     },
@@ -9615,21 +9615,21 @@
      "answer": 0,
      "ozh": {
       "3": "3",
-      "5": "5",
-      "4": "4"
+      "4": "4",
+      "5": "5"
      },
      "why": {
       "en": "3 has the tallest stack (3 dots).",
       "zh": "3 的那叠最高（3 个点）。"
      },
      "wrong": {
-      "5": {
-       "en": "5 is the largest value, with only 1 dot.",
-       "zh": "5 是最大值，只有 1 个点。"
-      },
       "4": {
        "en": "4 is the range (5 − 1).",
        "zh": "4 是极差（5 − 1）。"
+      },
+      "5": {
+       "en": "5 is the largest value, with only 1 dot.",
+       "zh": "5 是最大值，只有 1 个点。"
       }
      }
     },
@@ -9643,8 +9643,8 @@
      ],
      "answer": 1,
      "ozh": {
-      "7": "7",
       "5": "5",
+      "7": "7",
       "19": "19"
      },
      "why": {
@@ -9672,9 +9672,9 @@
      ],
      "answer": 0,
      "ozh": {
-      "14": "14",
       "6": "6",
-      "9": "9"
+      "9": "9",
+      "14": "14"
      },
      "why": {
       "en": "5 + 5 + 4 = 14.",
@@ -10177,22 +10177,22 @@
      ],
      "answer": 1,
      "ozh": {
-      "21": "21",
+      "4": "4",
       "9": "9",
-      "4": "4"
+      "21": "21"
      },
      "why": {
       "en": "6 + 9 + 4 + 2 = 21.",
       "zh": "6 + 9 + 4 + 2 = 21。"
      },
      "wrong": {
-      "9": {
-       "en": "9 is only the tallest bar.",
-       "zh": "9 只是最高的柱子。"
-      },
       "4": {
        "en": "4 is the number of bars, not people.",
        "zh": "4 是柱子的数量，不是人数。"
+      },
+      "9": {
+       "en": "9 is only the tallest bar.",
+       "zh": "9 只是最高的柱子。"
       }
      }
     },
@@ -10235,8 +10235,8 @@
      ],
      "answer": 2,
      "ozh": {
-      "2": "2",
       "1": "1",
+      "2": "2",
       "3": "3"
      },
      "why": {
@@ -10725,21 +10725,21 @@
        "en": "6 is the 3rd number. The middle is the 4th: 8.",
        "zh": "6 是第 3 个数。中间是第 4 个：8。"
       },
-      "13": {
-       "en": "13 is the range: 15 − 2.",
-       "zh": "13 是极差：15 − 2。"
-      },
       "10": {
        "en": "10 is the 5th number. The middle is the 4th: 8.",
        "zh": "10 是第 5 个数。中间是第 4 个：8。"
+      },
+      "13": {
+       "en": "13 is the range: 15 − 2.",
+       "zh": "13 是极差：15 − 2。"
       }
      },
      "qzh": "数据 2、5、6、8、10、11、15。中位数是多少？",
      "ozh": {
-      "8": "8",
       "6": "6",
-      "13": "13",
-      "10": "10"
+      "8": "8",
+      "10": "10",
+      "13": "13"
      }
     },
     {
@@ -10771,8 +10771,8 @@
      },
      "qzh": "数据 2、5、6、8、10、11、15。下四分位数是多少？",
      "ozh": {
-      "5": "5",
       "2": "2",
+      "5": "5",
       "6": "6",
       "8": "8"
      }
@@ -10791,6 +10791,10 @@
       "zh": "四分位距 = 10 − 4 = 6。"
      },
      "wrong": {
+      "7": {
+       "en": "7 is halfway between 4 and 10. The IQR is the gap: 10 − 4 = 6.",
+       "zh": "7 是 4 和 10 的中间。四分位距是差：10 − 4 = 6。"
+      },
       "14": {
        "en": "14 is 10 + 4. Subtract: 10 − 4 = 6.",
        "zh": "14 是 10 + 4。要减：10 − 4 = 6。"
@@ -10798,18 +10802,14 @@
       "40": {
        "en": "40 is 10 × 4. Subtract: 10 − 4 = 6.",
        "zh": "40 是 10 × 4。要减：10 − 4 = 6。"
-      },
-      "7": {
-       "en": "7 is halfway between 4 and 10. The IQR is the gap: 10 − 4 = 6.",
-       "zh": "7 是 4 和 10 的中间。四分位距是差：10 − 4 = 6。"
       }
      },
      "qzh": "下四分位数是 4，上四分位数是 10。四分位距是多少？",
      "ozh": {
       "6": "6",
+      "7": "7",
       "14": "14",
-      "40": "40",
-      "7": "7"
+      "40": "40"
      }
     },
     {
@@ -10826,25 +10826,25 @@
       "zh": "极差 = 20 − 3 = 17。"
      },
      "wrong": {
-      "23": {
-       "en": "23 is 20 + 3. Subtract: 20 − 3 = 17.",
-       "zh": "23 是 20 + 3。要减：20 − 3 = 17。"
+      "3": {
+       "en": "3 is the minimum. Range = 20 − 3 = 17.",
+       "zh": "3 是最小值。极差 = 20 − 3 = 17。"
       },
       "20": {
        "en": "20 is the maximum. Range = 20 − 3 = 17.",
        "zh": "20 是最大值。极差 = 20 − 3 = 17。"
       },
-      "3": {
-       "en": "3 is the minimum. Range = 20 − 3 = 17.",
-       "zh": "3 是最小值。极差 = 20 − 3 = 17。"
+      "23": {
+       "en": "23 is 20 + 3. Subtract: 20 − 3 = 17.",
+       "zh": "23 是 20 + 3。要减：20 − 3 = 17。"
       }
      },
      "qzh": "一个箱线图从 3 到 20。极差是多少？",
      "ozh": {
+      "3": "3",
       "17": "17",
-      "23": "23",
       "20": "20",
-      "3": "3"
+      "23": "23"
      }
     }
    ]
@@ -11081,8 +11081,8 @@
      ],
      "answer": 1,
      "ozh": {
-      "2": "2",
       "1": "1",
+      "2": "2",
       "4": "4"
      },
      "why": {
@@ -11227,21 +11227,21 @@
      "answer": 2,
      "ozh": {
       "5": "5",
-      "20": "20",
-      "7": "7"
+      "7": "7",
+      "20": "20"
      },
      "why": {
       "en": "Sum 20 ÷ 4 numbers = 5.",
       "zh": "总和 20 ÷ 4 个数 = 5。"
      },
      "wrong": {
-      "20": {
-       "en": "20 is the sum. Divide by 4.",
-       "zh": "20 是总和。要除以 4。"
-      },
       "7": {
        "en": "7 is the largest score, not the mean. 20 ÷ 4 = 5.",
        "zh": "7 是最大的分数，不是平均数。20 ÷ 4 = 5。"
+      },
+      "20": {
+       "en": "20 is the sum. Divide by 4.",
+       "zh": "20 是总和。要除以 4。"
       }
      }
     },
@@ -11255,8 +11255,8 @@
      ],
      "answer": 2,
      "ozh": {
-      "5": "5",
       "4": "4",
+      "5": "5",
       "6": "6"
      },
      "why": {
@@ -11285,21 +11285,21 @@
      "answer": 1,
      "ozh": {
       "5": "5",
-      "8": "8",
-      "7": "7"
+      "7": "7",
+      "8": "8"
      },
      "why": {
       "en": "5 appears 3 times, more than any other.",
       "zh": "5 出现 3 次，比其他都多。"
      },
      "wrong": {
-      "8": {
-       "en": "8 is the largest, not the most common.",
-       "zh": "8 是最大的，不是最常见的。"
-      },
       "7": {
        "en": "7 is the range (8 − 1).",
        "zh": "7 是极差（8 − 1）。"
+      },
+      "8": {
+       "en": "8 is the largest, not the most common.",
+       "zh": "8 是最大的，不是最常见的。"
       }
      }
     },
@@ -11342,8 +11342,8 @@
      ],
      "answer": 2,
      "ozh": {
-      "5": "5",
       "4": "4",
+      "5": "5",
       "6": "6"
      },
      "why": {
@@ -11615,22 +11615,22 @@
      ],
      "answer": 0,
      "ozh": {
+      "4": "4",
       "5": "5",
-      "15": "15",
-      "4": "4"
+      "15": "15"
      },
      "why": {
       "en": "2 + 4 + 9 = 15. 15 ÷ 3 = 5.",
       "zh": "2 + 4 + 9 = 15。15 ÷ 3 = 5。"
      },
      "wrong": {
-      "15": {
-       "en": "15 is the sum. Divide by 3 numbers: 5.",
-       "zh": "15 是总和。要除以 3 个数：5。"
-      },
       "4": {
        "en": "4 is the middle number (median), not the mean.",
        "zh": "4 是中间的数（中位数），不是平均数。"
+      },
+      "15": {
+       "en": "15 is the sum. Divide by 3 numbers: 5.",
+       "zh": "15 是总和。要除以 3 个数：5。"
       }
      }
     },
@@ -11644,8 +11644,8 @@
      ],
      "answer": 0,
      "ozh": {
-      "6": "6",
       "2": "2",
+      "6": "6",
       "16": "16"
      },
      "why": {
@@ -11699,22 +11699,22 @@
      ],
      "answer": 0,
      "ozh": {
+      "7": "7",
       "8": "8",
-      "9": "9",
-      "7": "7"
+      "9": "9"
      },
      "why": {
       "en": "Mercury to Neptune: 8 planets.",
       "zh": "水星到海王星：8 颗行星。"
      },
      "wrong": {
-      "9": {
-       "en": "Pluto used to be counted but is now a dwarf planet.",
-       "zh": "冥王星以前算，现在是矮行星。"
-      },
       "7": {
        "en": "Count again: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune = 8.",
        "zh": "再数一遍：水星、金星、地球、火星、木星、土星、天王星、海王星 = 8。"
+      },
+      "9": {
+       "en": "Pluto used to be counted but is now a dwarf planet.",
+       "zh": "冥王星以前算，现在是矮行星。"
       }
      }
     },
@@ -11845,21 +11845,21 @@
      "answer": 0,
      "ozh": {
       "3": "3",
-      "5": "5",
-      "4": "4"
+      "4": "4",
+      "5": "5"
      },
      "why": {
       "en": "3 has the tallest stack (3 dots).",
       "zh": "3 的那叠最高（3 个点）。"
      },
      "wrong": {
-      "5": {
-       "en": "5 is the largest value, with only 1 dot.",
-       "zh": "5 是最大值，只有 1 个点。"
-      },
       "4": {
        "en": "4 is the range (5 − 1).",
        "zh": "4 是极差（5 − 1）。"
+      },
+      "5": {
+       "en": "5 is the largest value, with only 1 dot.",
+       "zh": "5 是最大值，只有 1 个点。"
       }
      }
     },
@@ -11873,8 +11873,8 @@
      ],
      "answer": 1,
      "ozh": {
-      "7": "7",
       "5": "5",
+      "7": "7",
       "19": "19"
      },
      "why": {
@@ -11902,9 +11902,9 @@
      ],
      "answer": 0,
      "ozh": {
-      "14": "14",
       "6": "6",
-      "9": "9"
+      "9": "9",
+      "14": "14"
      },
      "why": {
       "en": "5 + 5 + 4 = 14.",
@@ -12262,9 +12262,9 @@
      ],
      "answer": 0,
      "ozh": {
-      "13": "13",
       "3": "3",
-      "10": "10"
+      "10": "10",
+      "13": "13"
      },
      "why": {
       "en": "5 + 5 + 3 = 13.",
@@ -12491,22 +12491,22 @@
      ],
      "answer": 1,
      "ozh": {
-      "21": "21",
+      "4": "4",
       "9": "9",
-      "4": "4"
+      "21": "21"
      },
      "why": {
       "en": "6 + 9 + 4 + 2 = 21.",
       "zh": "6 + 9 + 4 + 2 = 21。"
      },
      "wrong": {
-      "9": {
-       "en": "9 is only the tallest bar.",
-       "zh": "9 只是最高的柱子。"
-      },
       "4": {
        "en": "4 is the number of bars, not people.",
        "zh": "4 是柱子的数量，不是人数。"
+      },
+      "9": {
+       "en": "9 is only the tallest bar.",
+       "zh": "9 只是最高的柱子。"
       }
      }
     },
@@ -12549,8 +12549,8 @@
      ],
      "answer": 2,
      "ozh": {
-      "2": "2",
       "1": "1",
+      "2": "2",
       "3": "3"
      },
      "why": {
@@ -12880,22 +12880,22 @@
      ],
      "answer": 0,
      "ozh": {
-      "6": "6",
+      "2": "2",
       "4": "4",
-      "2": "2"
+      "6": "6"
      },
      "why": {
       "en": "20-29 and 30-39 together: 4 + 2 = 6.",
       "zh": "20-29 和 30-39 加起来：4 + 2 = 6。"
      },
      "wrong": {
-      "4": {
-       "en": "4 is only 20-29. Add 30-39 as well.",
-       "zh": "4 只是 20-29。还要加上 30-39。"
-      },
       "2": {
        "en": "2 is only 30-39. Add 20-29 too.",
        "zh": "2 只是 30-39。还要加上 20-29。"
+      },
+      "4": {
+       "en": "4 is only 20-29. Add 30-39 as well.",
+       "zh": "4 只是 20-29。还要加上 30-39。"
       }
      }
     }
@@ -13123,21 +13123,21 @@
        "en": "6 is the 3rd number. The middle is the 4th: 8.",
        "zh": "6 是第 3 个数。中间是第 4 个：8。"
       },
-      "13": {
-       "en": "13 is the range: 15 − 2.",
-       "zh": "13 是极差：15 − 2。"
-      },
       "10": {
        "en": "10 is the 5th number. The middle is the 4th: 8.",
        "zh": "10 是第 5 个数。中间是第 4 个：8。"
+      },
+      "13": {
+       "en": "13 is the range: 15 − 2.",
+       "zh": "13 是极差：15 − 2。"
       }
      },
      "qzh": "数据 2、5、6、8、10、11、15。中位数是多少？",
      "ozh": {
-      "8": "8",
       "6": "6",
-      "13": "13",
-      "10": "10"
+      "8": "8",
+      "10": "10",
+      "13": "13"
      }
     },
     {
@@ -13169,8 +13169,8 @@
      },
      "qzh": "数据 2、5、6、8、10、11、15。下四分位数是多少？",
      "ozh": {
-      "5": "5",
       "2": "2",
+      "5": "5",
       "6": "6",
       "8": "8"
      }
@@ -13189,6 +13189,10 @@
       "zh": "四分位距 = 10 − 4 = 6。"
      },
      "wrong": {
+      "7": {
+       "en": "7 is halfway between 4 and 10. The IQR is the gap: 10 − 4 = 6.",
+       "zh": "7 是 4 和 10 的中间。四分位距是差：10 − 4 = 6。"
+      },
       "14": {
        "en": "14 is 10 + 4. Subtract: 10 − 4 = 6.",
        "zh": "14 是 10 + 4。要减：10 − 4 = 6。"
@@ -13196,18 +13200,14 @@
       "40": {
        "en": "40 is 10 × 4. Subtract: 10 − 4 = 6.",
        "zh": "40 是 10 × 4。要减：10 − 4 = 6。"
-      },
-      "7": {
-       "en": "7 is halfway between 4 and 10. The IQR is the gap: 10 − 4 = 6.",
-       "zh": "7 是 4 和 10 的中间。四分位距是差：10 − 4 = 6。"
       }
      },
      "qzh": "下四分位数是 4，上四分位数是 10。四分位距是多少？",
      "ozh": {
       "6": "6",
+      "7": "7",
       "14": "14",
-      "40": "40",
-      "7": "7"
+      "40": "40"
      }
     },
     {
@@ -13224,25 +13224,25 @@
       "zh": "极差 = 20 − 3 = 17。"
      },
      "wrong": {
-      "23": {
-       "en": "23 is 20 + 3. Subtract: 20 − 3 = 17.",
-       "zh": "23 是 20 + 3。要减：20 − 3 = 17。"
+      "3": {
+       "en": "3 is the minimum. Range = 20 − 3 = 17.",
+       "zh": "3 是最小值。极差 = 20 − 3 = 17。"
       },
       "20": {
        "en": "20 is the maximum. Range = 20 − 3 = 17.",
        "zh": "20 是最大值。极差 = 20 − 3 = 17。"
       },
-      "3": {
-       "en": "3 is the minimum. Range = 20 − 3 = 17.",
-       "zh": "3 是最小值。极差 = 20 − 3 = 17。"
+      "23": {
+       "en": "23 is 20 + 3. Subtract: 20 − 3 = 17.",
+       "zh": "23 是 20 + 3。要减：20 − 3 = 17。"
       }
      },
      "qzh": "一个箱线图从 3 到 20。极差是多少？",
      "ozh": {
+      "3": "3",
       "17": "17",
-      "23": "23",
       "20": "20",
-      "3": "3"
+      "23": "23"
      }
     },
     {
