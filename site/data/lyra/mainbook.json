@@ -18464,6 +18464,466 @@
        "zh": "画一个灯泡，两端并一个电压表，串一个电流表，标出单位。"
       }
      }
+    },
+    {
+     "title": {
+      "en": "Building a circuit step by step",
+      "zh": "一步步搭建电路"
+     },
+     "points": [
+      {
+       "en": "Start at the positive terminal of the cell, the long thin line in the symbol. Follow the wire all the way round and back to the negative terminal.",
+       "zh": "从电池的正极出发，也就是符号里长而细的那条线。沿着导线走一圈，回到负极。"
+      },
+      {
+       "en": "Every component must be in the loop. If you can lift your finger off the drawing at any point without reaching the cell, there is a gap.",
+       "zh": "每个元件都必须在回路里。如果你的手指沿着电路走，中途断了还没回到电池，就说明有缺口。"
+      },
+      {
+       "en": "Draw circuits with a ruler and straight lines, with square corners. Neat diagrams are easier to check.",
+       "zh": "用尺子画直线和直角来画电路图。整齐的图更容易检查。"
+      },
+      {
+       "en": "An ammeter goes IN the loop, in series. A voltmeter goes ACROSS a component, on its own little side loop.",
+       "zh": "电流表接在回路里，串联。电压表跨接在元件两端，在自己的小支路上。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "Emma's lamp will not light. She traces the loop with her finger and finds the switch is open. She closes it and the lamp comes on.",
+       "zh": "Emma 的灯不亮。她用手指沿着回路检查，发现开关是断开的。她把开关合上，灯就亮了。"
+      }
+     },
+     "remember": {
+      "en": "complete loop, no gaps",
+      "zh": "完整回路，没有缺口"
+     },
+     "teach": {
+      "say": {
+       "en": "When a circuit does not work, follow the current with your finger. Most faults are a gap or a meter in the wrong place.",
+       "zh": "电路不工作时，用手指跟着电流走一遍。大多数故障是有缺口或电表接错了位置。"
+      },
+      "show": {
+       "en": "Draw a circuit with a cell, a switch, two lamps in series and an ammeter.",
+       "zh": "画一个电路：一个电池、一个开关、两盏串联的灯和一个电流表。"
+      }
+     },
+     "added": "2026-12-17"
+    },
+    {
+     "title": {
+      "en": "Voltage in series and parallel",
+      "zh": "串联和并联中的电压"
+     },
+     "points": [
+      {
+       "en": "In SERIES, the voltage of the cell is SHARED between the components. Two identical lamps on a 6 V battery get 3 V each.",
+       "zh": "在串联电路里，电池的电压由各个元件分享。两盏相同的灯接在 6 V 电池上，每盏得到 3 V。"
+      },
+      {
+       "en": "In PARALLEL, every branch gets the FULL voltage of the cell. Two lamps in parallel on 6 V get 6 V each, so they are brighter.",
+       "zh": "在并联电路里，每条支路都得到电池的全部电压。两盏并联的灯接在 6 V 上，各得 6 V，所以更亮。"
+      },
+      {
+       "en": "Adding more cells in series adds their voltages: three 1.5 V cells make 4.5 V.",
+       "zh": "串联更多电池，电压相加：三节 1.5 V 电池共 4.5 V。"
+      },
+      {
+       "en": "More voltage gives a bigger push, so more current flows through the same lamp.",
+       "zh": "电压越大推力越大，通过同一盏灯的电流就越多。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "Tom puts three lamps in series on a 9 V battery. Each lamp gets 9 ÷ 3 = 3 V, so they are dim. In parallel, each gets 9 V and they shine brightly.",
+       "zh": "Tom 把三盏灯串联接在 9 V 电池上，每盏得到 9 ÷ 3 = 3 V，所以很暗。并联时每盏得到 9 V，非常亮。"
+      }
+     },
+     "remember": {
+      "en": "series: voltage shared. parallel: full voltage each",
+      "zh": "串联：电压分享。并联：每条支路全电压"
+     },
+     "teach": {
+      "say": {
+       "en": "Series shares, parallel gives everyone the full amount. Say it twice and it sticks.",
+       "zh": "串联分享，并联人人都拿全部。说两遍就记住了。"
+      }
+     },
+     "added": "2026-12-17"
+    },
+    {
+     "title": {
+      "en": "Resistance and how to change it",
+      "zh": "电阻和怎样改变电阻"
+     },
+     "points": [
+      {
+       "en": "A long thin wire has MORE resistance than a short thick one. It is harder for the charge to get through.",
+       "zh": "细长的导线比短粗的导线电阻更大，电荷更难通过。"
+      },
+      {
+       "en": "A VARIABLE RESISTOR lets you change the resistance with a slider or a knob. It is used in dimmer switches and volume controls.",
+       "zh": "变阻器让你用滑片或旋钮改变电阻。调光开关和音量旋钮里都用到它。"
+      },
+      {
+       "en": "Resistance turns some electrical energy into heat. That is useful in a kettle or toaster, but wasted in a phone charger.",
+       "zh": "电阻把一部分电能变成热。在水壶或烤面包机里这很有用，在手机充电器里就是浪费。"
+      },
+      {
+       "en": "Use the triangle: V = I × R. Cover the one you want. Current I = V ÷ R, resistance R = V ÷ I.",
+       "zh": "用三角形：V = I × R。遮住你要求的那个。电流 I = V ÷ R，电阻 R = V ÷ I。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "A 12 V supply and a 4 Ω resistor: I = 12 ÷ 4 = 3 A. Swap to an 8 Ω resistor: I = 12 ÷ 8 = 1.5 A. Double the resistance, half the current.",
+       "zh": "12 V 电源和 4 Ω 电阻：I = 12 ÷ 4 = 3 A。换成 8 Ω：I = 12 ÷ 8 = 1.5 A。电阻加倍，电流减半。"
+      }
+     },
+     "remember": {
+      "en": "V = I × R",
+      "zh": "V = I × R"
+     },
+     "teach": {
+      "say": {
+       "en": "Turn a dimmer down and you add resistance, so less current flows and the lamp is dimmer.",
+       "zh": "把调光器调暗，就是增加电阻，电流变小，灯就暗了。"
+      }
+     },
+     "added": "2026-12-17"
+    },
+    {
+     "title": {
+      "en": "Staying safe with electricity",
+      "zh": "安全用电"
+     },
+     "points": [
+      {
+       "en": "Mains electricity in a house is about 220 V in Thailand and China. That is enough to kill, so never open a plug or touch bare wires.",
+       "zh": "泰国和中国的家用电约 220 V，足以致命，所以永远不要拆插头或碰裸露的电线。"
+      },
+      {
+       "en": "Water conducts electricity. Keep drinks and wet hands away from sockets and switches.",
+       "zh": "水能导电。饮料和湿手要远离插座和开关。"
+      },
+      {
+       "en": "A FUSE or circuit breaker cuts the current if it gets too big, so wires do not overheat and start a fire.",
+       "zh": "保险丝或断路器在电流过大时会切断电路，让导线不会过热起火。"
+      },
+      {
+       "en": "Do not plug too many things into one socket. Too much current through one wire makes it hot.",
+       "zh": "不要在一个插座上插太多电器。一根导线上电流太大，就会发热。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "James's extension lead feels warm with a heater, a kettle and a TV plugged in. He unplugs the heater so less current flows.",
+       "zh": "James 的插线板上插了取暖器、水壶和电视，摸起来发热。他拔掉取暖器，电流就小了。"
+      }
+     },
+     "remember": {
+      "en": "fuse cuts current that is too big",
+      "zh": "保险丝切断过大的电流"
+     },
+     "teach": {
+      "say": {
+       "en": "Electricity is useful and dangerous. Respect it.",
+       "zh": "电很有用也很危险，要尊重它。"
+      }
+     },
+     "added": "2026-12-17"
+    }
+   ],
+   "more": [
+    {
+     "q": "In a series circuit with two identical lamps on 6 V, what voltage does each lamp get?",
+     "options": [
+      "6 V",
+      "3 V",
+      "12 V"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "6 ÷ 2 = 3 V each.",
+      "zh": "6 ÷ 2 = 3 V，每盏 3 V。"
+     },
+     "wrong": {
+      "6 V": {
+       "en": "That is parallel. In series the voltage is shared.",
+       "zh": "那是并联。串联时电压要分享。"
+      },
+      "12 V": {
+       "en": "Voltage is never more than the cell gives.",
+       "zh": "电压不会超过电池提供的。"
+      }
+     },
+     "qzh": "两盏相同的灯串联在 6 V 上，每盏得到多少电压？",
+     "ozh": {
+      "6 V": "6 V",
+      "3 V": "3 V",
+      "12 V": "12 V"
+     }
+    },
+    {
+     "q": "Why are lamps brighter in parallel than in series?",
+     "options": [
+      "parallel uses thicker lamps",
+      "each branch gets the full voltage",
+      "parallel has no resistance"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Full voltage pushes more current through each lamp.",
+      "zh": "全部电压推动更多电流通过每盏灯。"
+     },
+     "wrong": {
+      "parallel uses thicker lamps": {
+       "en": "The lamps are the same. The voltage is different.",
+       "zh": "灯一样，电压不同。"
+      },
+      "parallel has no resistance": {
+       "en": "Lamps still have resistance.",
+       "zh": "灯仍然有电阻。"
+      }
+     },
+     "qzh": "为什么并联的灯比串联的更亮？",
+     "ozh": {
+      "parallel uses thicker lamps": "并联用更粗的灯",
+      "each branch gets the full voltage": "每条支路得到全部电压",
+      "parallel has no resistance": "并联没有电阻"
+     }
+    },
+    {
+     "q": "Three 1.5 V cells are joined in series. What is the total voltage?",
+     "options": [
+      "1.5 V",
+      "4.5 V",
+      "3 V"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1.5 + 1.5 + 1.5 = 4.5 V.",
+      "zh": "1.5 + 1.5 + 1.5 = 4.5 V。"
+     },
+     "wrong": {
+      "1.5 V": {
+       "en": "Cells in series add up.",
+       "zh": "串联的电池电压相加。"
+      },
+      "3 V": {
+       "en": "That is only two cells.",
+       "zh": "那只是两节电池。"
+      }
+     },
+     "qzh": "三节 1.5 V 电池串联，总电压是多少？",
+     "ozh": {
+      "1.5 V": "1.5 V",
+      "4.5 V": "4.5 V",
+      "3 V": "3 V"
+     }
+    },
+    {
+     "q": "Which wire has the most resistance?",
+     "options": [
+      "short and thick",
+      "short and thin",
+      "long and thin"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Long and thin makes it hardest for charge to pass.",
+      "zh": "细长最难让电荷通过。"
+     },
+     "wrong": {
+      "short and thick": {
+       "en": "Short thick wires let charge through easily.",
+       "zh": "短粗的导线让电荷容易通过。"
+      },
+      "short and thin": {
+       "en": "Longer would be even more.",
+       "zh": "更长的电阻更大。"
+      }
+     },
+     "qzh": "哪根导线电阻最大？",
+     "ozh": {
+      "short and thick": "短而粗",
+      "short and thin": "细而短",
+      "long and thin": "细而长"
+     }
+    },
+    {
+     "q": "What does a variable resistor do?",
+     "options": [
+      "lets you change the resistance",
+      "stores energy",
+      "measures current"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "A slider or knob changes the resistance, as in a dimmer.",
+      "zh": "滑片或旋钮改变电阻，比如调光器。"
+     },
+     "wrong": {
+      "stores energy": {
+       "en": "That is a battery.",
+       "zh": "那是电池。"
+      },
+      "measures current": {
+       "en": "That is an ammeter.",
+       "zh": "那是电流表。"
+      }
+     },
+     "qzh": "变阻器有什么作用？",
+     "ozh": {
+      "lets you change the resistance": "让你改变电阻",
+      "stores energy": "储存能量",
+      "measures current": "测量电流"
+     }
+    },
+    {
+     "q": "12 V across a 4 Ω resistor. What is the current?",
+     "options": [
+      "48 A",
+      "16 A",
+      "3 A"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "12 ÷ 4 = 3 A.",
+      "zh": "12 ÷ 4 = 3 A。"
+     },
+     "wrong": {
+      "48 A": {
+       "en": "You multiplied. I = V ÷ R.",
+       "zh": "你用了乘法，I = V ÷ R。"
+      },
+      "16 A": {
+       "en": "You added. Divide instead.",
+       "zh": "你用了加法，要用除法。"
+      }
+     },
+     "qzh": "4 Ω 电阻两端是 12 V，电流是多少？",
+     "ozh": {
+      "48 A": "48 A",
+      "16 A": "16 A",
+      "3 A": "3 A"
+     }
+    },
+    {
+     "q": "Where do you connect a voltmeter?",
+     "options": [
+      "in the main loop, in series",
+      "across the component, in parallel",
+      "anywhere with no wires"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "A voltmeter measures the push across one component.",
+      "zh": "电压表测量一个元件两端的电压。"
+     },
+     "wrong": {
+      "in the main loop, in series": {
+       "en": "That is how an ammeter goes.",
+       "zh": "那是电流表的接法。"
+      },
+      "anywhere with no wires": {
+       "en": "It must be connected to work.",
+       "zh": "必须连接才能工作。"
+      }
+     },
+     "qzh": "电压表接在哪里？",
+     "ozh": {
+      "in the main loop, in series": "串联在主回路里",
+      "across the component, in parallel": "跨接在元件两端，并联",
+      "anywhere with no wires": "没有导线的任何地方"
+     }
+    },
+    {
+     "q": "What does a fuse do?",
+     "options": [
+      "makes the current bigger",
+      "stores charge",
+      "cuts the current if it gets too big"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "It stops wires overheating and starting a fire.",
+      "zh": "防止导线过热起火。"
+     },
+     "wrong": {
+      "makes the current bigger": {
+       "en": "It does the opposite.",
+       "zh": "它的作用正好相反。"
+      },
+      "stores charge": {
+       "en": "That is not its job.",
+       "zh": "那不是它的作用。"
+      }
+     },
+     "qzh": "保险丝有什么作用？",
+     "ozh": {
+      "makes the current bigger": "让电流变大",
+      "stores charge": "储存电荷",
+      "cuts the current if it gets too big": "电流过大时切断电路"
+     }
+    },
+    {
+     "q": "Why keep water away from sockets?",
+     "options": [
+      "water makes plugs rust only",
+      "water conducts electricity",
+      "water stops the current"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Water can carry current to you and give a shock.",
+      "zh": "水会把电流传到你身上，造成触电。"
+     },
+     "wrong": {
+      "water makes plugs rust only": {
+       "en": "The real danger is a shock.",
+       "zh": "真正的危险是触电。"
+      },
+      "water stops the current": {
+       "en": "Water lets current through.",
+       "zh": "水能让电流通过。"
+      }
+     },
+     "qzh": "为什么要让水远离插座？",
+     "ozh": {
+      "water makes plugs rust only": "水只会让插头生锈",
+      "water conducts electricity": "水能导电",
+      "water stops the current": "水能阻止电流"
+     }
+    },
+    {
+     "q": "Double the resistance, same voltage. What happens to the current?",
+     "options": [
+      "it halves",
+      "it doubles",
+      "it stays the same"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "12 ÷ 4 = 3 A, 12 ÷ 8 = 1.5 A: half.",
+      "zh": "12 ÷ 4 = 3 A，12 ÷ 8 = 1.5 A：减半。"
+     },
+     "wrong": {
+      "it doubles": {
+       "en": "More resistance means less current.",
+       "zh": "电阻越大电流越小。"
+      },
+      "it stays the same": {
+       "en": "I = V ÷ R, so it changes.",
+       "zh": "I = V ÷ R，所以会变。"
+      }
+     },
+     "qzh": "电压不变，电阻加倍，电流怎样？",
+     "ozh": {
+      "it halves": "减半",
+      "it doubles": "加倍",
+      "it stays the same": "不变"
+     }
     }
    ]
   },
@@ -18721,6 +19181,425 @@
        "en": "Draw an electromagnet: a cell, a switch, and a coil of wire around an iron nail picking up paper clips.",
        "zh": "画一个电磁铁：电池、开关、绕在铁钉上的线圈，吸起回形针。"
       }
+     }
+    },
+    {
+     "title": {
+      "en": "How a compass works",
+      "zh": "指南针怎样工作"
+     },
+     "points": [
+      {
+       "en": "The Earth acts like a giant bar magnet. Its magnetic field reaches all around the planet.",
+       "zh": "地球就像一块巨大的条形磁铁，它的磁场遍布整个星球。"
+      },
+      {
+       "en": "A compass needle is a small magnet that can spin. Its north pole points towards the Earth's magnetic north.",
+       "zh": "指南针的针是一块能转动的小磁铁，它的北极指向地球的磁北。"
+      },
+      {
+       "en": "Sailors and hikers used compasses to find their way long before GPS. China used the first compasses over 2,000 years ago.",
+       "zh": "早在 GPS 之前，水手和徒步者就用指南针辨方向。中国在 2,000 多年前就使用了最早的指南针。"
+      },
+      {
+       "en": "Keep a compass away from magnets and steel, or it will point the wrong way.",
+       "zh": "让指南针远离磁铁和钢铁，否则它会指错方向。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "Hold a bar magnet near a compass and the needle swings round to point at it. Move it away and the needle turns back to north.",
+       "zh": "把条形磁铁靠近指南针，针会转过来指向它。拿开后，针又转回北方。"
+      }
+     },
+     "remember": {
+      "en": "compass = small magnet that lines up with Earth's field",
+      "zh": "指南针 = 顺着地球磁场排列的小磁铁"
+     },
+     "teach": {
+      "say": {
+       "en": "The compass was one of China's four great inventions, with paper, printing and gunpowder.",
+       "zh": "指南针是中国四大发明之一，另外三个是造纸术、印刷术和火药。"
+      },
+      "show": {
+       "en": "Draw the Earth with field lines and a compass needle on it.",
+       "zh": "画出地球、磁感线和上面的一个指南针。"
+      }
+     },
+     "added": "2026-12-17"
+    },
+    {
+     "title": {
+      "en": "Testing the strength of an electromagnet",
+      "zh": "测试电磁铁的强度"
+     },
+     "points": [
+      {
+       "en": "Plan a fair test: change ONE thing, measure one thing, keep everything else the same.",
+       "zh": "设计公平测试：只改变一个因素，测量一个结果，其他都保持不变。"
+      },
+      {
+       "en": "Change the number of turns: 10, 20, 30, 40. Measure how many paper clips it picks up.",
+       "zh": "改变线圈匝数：10、20、30、40，测量它能吸起多少个回形针。"
+      },
+      {
+       "en": "Keep the same: the current, the iron nail, the type of paper clips.",
+       "zh": "保持不变：电流、铁钉、回形针的种类。"
+      },
+      {
+       "en": "Repeat each test three times and find the average, so one odd result does not fool you.",
+       "zh": "每次测试重复三次，求平均值，这样一个奇怪的结果不会误导你。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "Tom's results: 10 turns 3 clips, 20 turns 6 clips, 30 turns 9 clips. Double the turns, double the clips. More turns make a stronger electromagnet.",
+       "zh": "Tom 的结果：10 匝吸 3 个，20 匝吸 6 个，30 匝吸 9 个。匝数加倍，回形针加倍。匝数越多电磁铁越强。"
+      }
+     },
+     "remember": {
+      "en": "change one, measure one, keep the rest",
+      "zh": "改一个、测一个、其余不变"
+     },
+     "teach": {
+      "say": {
+       "en": "The thing you change is the independent variable. The thing you measure is the dependent variable.",
+       "zh": "你改变的叫自变量，你测量的叫因变量。"
+      }
+     },
+     "added": "2026-12-17"
+    },
+    {
+     "title": {
+      "en": "Electromagnets in everyday life",
+      "zh": "日常生活中的电磁铁"
+     },
+     "points": [
+      {
+       "en": "Electric bells: an electromagnet pulls a hammer onto the bell, breaks the circuit, lets go, and repeats very fast.",
+       "zh": "电铃：电磁铁把小锤吸到铃上，电路断开，松开，再快速重复。"
+      },
+      {
+       "en": "Loudspeakers and earphones: a changing current in a coil makes a magnet move a cone back and forth to make sound.",
+       "zh": "扬声器和耳机：线圈里变化的电流让磁铁推动纸盆来回运动，发出声音。"
+      },
+      {
+       "en": "Maglev trains, like the one at Shanghai airport, float above the track on magnetic fields and reach over 400 km/h.",
+       "zh": "磁悬浮列车，比如上海机场的那条，靠磁场浮在轨道上，时速超过 400 千米。"
+      },
+      {
+       "en": "MRI scanners in hospitals use very strong electromagnets to take pictures inside the body.",
+       "zh": "医院的核磁共振扫描仪用非常强的电磁铁拍摄身体内部的图像。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "Every time Lily uses earphones, tiny electromagnets turn electrical signals into sound waves.",
+       "zh": "每次 Lily 用耳机，微小的电磁铁就把电信号变成声波。"
+      }
+     },
+     "remember": {
+      "en": "bells, speakers, maglev, MRI",
+      "zh": "电铃、扬声器、磁悬浮、核磁共振"
+     },
+     "teach": {
+      "say": {
+       "en": "Look around your home: anything that buzzes, rings or plays sound probably has an electromagnet.",
+       "zh": "看看你家里：任何会嗡嗡响、会响铃或会放声音的东西，可能都有电磁铁。"
+      }
+     },
+     "added": "2026-12-17"
+    }
+   ],
+   "more": [
+    {
+     "q": "Why does a compass point north?",
+     "options": [
+      "it is pulled by the North Star",
+      "its needle lines up with Earth's magnetic field",
+      "north is downhill"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The Earth acts like a giant magnet.",
+      "zh": "地球就像一块巨大的磁铁。"
+     },
+     "wrong": {
+      "it is pulled by the North Star": {
+       "en": "Stars do not pull compasses.",
+       "zh": "星星不会吸引指南针。"
+      },
+      "north is downhill": {
+       "en": "Slope has nothing to do with it.",
+       "zh": "这和坡度无关。"
+      }
+     },
+     "qzh": "为什么指南针指向北方？",
+     "ozh": {
+      "it is pulled by the North Star": "被北极星吸引",
+      "its needle lines up with Earth's magnetic field": "它的针顺着地球磁场排列",
+      "north is downhill": "北边是下坡"
+     }
+    },
+    {
+     "q": "Which country used the first compasses?",
+     "options": [
+      "England",
+      "Brazil",
+      "China"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Over 2,000 years ago in China.",
+      "zh": "2,000 多年前在中国。"
+     },
+     "wrong": {
+      "England": {
+       "en": "Compasses came to Europe much later.",
+       "zh": "指南针很晚才传到欧洲。"
+      },
+      "Brazil": {
+       "en": "It was invented in China.",
+       "zh": "它是在中国发明的。"
+      }
+     },
+     "qzh": "哪个国家最早使用指南针？",
+     "ozh": {
+      "England": "英国",
+      "Brazil": "巴西",
+      "China": "中国"
+     }
+    },
+    {
+     "q": "In a fair test of electromagnets, what do you change?",
+     "options": [
+      "only one thing",
+      "everything at once",
+      "nothing"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Change one, keep the rest the same.",
+      "zh": "改一个，其余不变。"
+     },
+     "wrong": {
+      "everything at once": {
+       "en": "Then you cannot tell what made the difference.",
+       "zh": "那样就不知道是什么造成了差别。"
+      },
+      "nothing": {
+       "en": "You must change one thing to test it.",
+       "zh": "必须改变一个因素才能测试。"
+      }
+     },
+     "qzh": "在电磁铁的公平测试中，你改变什么？",
+     "ozh": {
+      "only one thing": "只改变一个因素",
+      "everything at once": "一次改变所有",
+      "nothing": "什么都不改变"
+     }
+    },
+    {
+     "q": "10 turns pick up 3 clips, 20 turns pick up 6. Predict 40 turns.",
+     "options": [
+      "9 clips",
+      "40 clips",
+      "12 clips"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Double 20 turns, double 6 clips: 12.",
+      "zh": "20 匝加倍，6 个也加倍：12 个。"
+     },
+     "wrong": {
+      "9 clips": {
+       "en": "That would be 30 turns.",
+       "zh": "那是 30 匝的结果。"
+      },
+      "40 clips": {
+       "en": "Each 10 turns adds about 3 clips.",
+       "zh": "每增加 10 匝大约多吸 3 个。"
+      }
+     },
+     "qzh": "10 匝吸 3 个，20 匝吸 6 个。预测 40 匝。",
+     "ozh": {
+      "9 clips": "9 个",
+      "40 clips": "40 个",
+      "12 clips": "12 个"
+     }
+    },
+    {
+     "q": "Why repeat each test three times?",
+     "options": [
+      "because three is lucky",
+      "to find an average and spot odd results",
+      "to use more paper clips"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Averages make results more reliable.",
+      "zh": "平均值让结果更可靠。"
+     },
+     "wrong": {
+      "because three is lucky": {
+       "en": "It is about reliable results.",
+       "zh": "这是为了结果可靠。"
+      },
+      "to use more paper clips": {
+       "en": "Repeating checks the results.",
+       "zh": "重复是为了检验结果。"
+      }
+     },
+     "qzh": "为什么每次测试要重复三次？",
+     "ozh": {
+      "because three is lucky": "因为三是幸运数字",
+      "to find an average and spot odd results": "求平均值并发现奇怪的结果",
+      "to use more paper clips": "为了用更多回形针"
+     }
+    },
+    {
+     "q": "What is the variable you measure called?",
+     "options": [
+      "the independent variable",
+      "the dependent variable",
+      "the control"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "You measure the dependent variable.",
+      "zh": "你测量的是因变量。"
+     },
+     "wrong": {
+      "the independent variable": {
+       "en": "That is the one you change.",
+       "zh": "那是你改变的那个。"
+      },
+      "the control": {
+       "en": "Controls are kept the same.",
+       "zh": "对照是保持不变的。"
+      }
+     },
+     "qzh": "你测量的变量叫什么？",
+     "ozh": {
+      "the independent variable": "自变量",
+      "the dependent variable": "因变量",
+      "the control": "对照"
+     }
+    },
+    {
+     "q": "What makes a loudspeaker cone move?",
+     "options": [
+      "wind",
+      "a changing current in a coil",
+      "a battery leaking"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The coil and magnet push the cone back and forth.",
+      "zh": "线圈和磁铁推动纸盆来回运动。"
+     },
+     "wrong": {
+      "wind": {
+       "en": "Speakers work with electricity, not wind.",
+       "zh": "扬声器靠电，不靠风。"
+      },
+      "a battery leaking": {
+       "en": "That would damage it.",
+       "zh": "那会损坏它。"
+      }
+     },
+     "qzh": "什么让扬声器的纸盆运动？",
+     "ozh": {
+      "wind": "风",
+      "a changing current in a coil": "线圈里变化的电流",
+      "a battery leaking": "电池漏液"
+     }
+    },
+    {
+     "q": "How do maglev trains move without touching the track?",
+     "options": [
+      "magnetic fields lift and push them",
+      "they have very big wheels",
+      "they fly with wings"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Electromagnets lift and drive the train.",
+      "zh": "电磁铁托起并驱动列车。"
+     },
+     "wrong": {
+      "they have very big wheels": {
+       "en": "Maglev trains float.",
+       "zh": "磁悬浮列车是浮起来的。"
+      },
+      "they fly with wings": {
+       "en": "They are trains, not planes.",
+       "zh": "它们是火车，不是飞机。"
+      }
+     },
+     "qzh": "磁悬浮列车怎样不碰轨道就能行驶？",
+     "ozh": {
+      "magnetic fields lift and push them": "磁场把它们托起并推动",
+      "they have very big wheels": "它们有很大的轮子",
+      "they fly with wings": "用翅膀飞"
+     }
+    },
+    {
+     "q": "Why should a compass be kept away from steel?",
+     "options": [
+      "steel can pull the needle the wrong way",
+      "steel makes it rust",
+      "steel is too heavy"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Magnetic materials disturb the needle.",
+      "zh": "磁性材料会干扰指针。"
+     },
+     "wrong": {
+      "steel makes it rust": {
+       "en": "The problem is pointing wrong.",
+       "zh": "问题是会指错方向。"
+      },
+      "steel is too heavy": {
+       "en": "Weight is not the issue.",
+       "zh": "重量不是问题。"
+      }
+     },
+     "qzh": "为什么指南针要远离钢铁？",
+     "ozh": {
+      "steel can pull the needle the wrong way": "钢铁会把针吸到错误方向",
+      "steel makes it rust": "钢铁会让它生锈",
+      "steel is too heavy": "钢铁太重"
+     }
+    },
+    {
+     "q": "Which hospital machine uses strong electromagnets?",
+     "options": [
+      "MRI scanner",
+      "thermometer",
+      "bandage"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "MRI takes pictures inside the body with magnets.",
+      "zh": "核磁共振用磁铁拍摄身体内部图像。"
+     },
+     "wrong": {
+      "thermometer": {
+       "en": "A thermometer measures temperature.",
+       "zh": "体温计测体温。"
+      },
+      "bandage": {
+       "en": "Bandages have no magnets.",
+       "zh": "绷带没有磁铁。"
+      }
+     },
+     "qzh": "哪种医院仪器使用强电磁铁？",
+     "ozh": {
+      "MRI scanner": "核磁共振扫描仪",
+      "thermometer": "体温计",
+      "bandage": "绷带"
      }
     }
    ]
@@ -22989,6 +23868,133 @@
        "zh": "建造，或顺应自然。"
       }
      }
+    },
+    {
+     "title": {
+      "en": "The Three Gorges Dam: a case study",
+      "zh": "三峡大坝：案例研究"
+     },
+     "points": [
+      {
+       "en": "WHERE: on the Yangtze River in Hubei province, China. It was finished in 2006 and fully working by 2012.",
+       "zh": "地点：中国湖北省长江上。2006 年建成，2012 年全面运行。"
+      },
+      {
+       "en": "GOOD: it makes a huge amount of hydro-electric power, reduces floods downstream and lets big ships travel further up the river.",
+       "zh": "好处：发出大量水电，减少下游洪水，让大船能开到更上游。"
+      },
+      {
+       "en": "BAD: over a million people had to move as the reservoir flooded towns and farmland. Old sites and habitats were lost under the water.",
+       "zh": "坏处：水库淹没城镇和农田，一百多万人不得不搬迁。古迹和栖息地被淹在水下。"
+      },
+      {
+       "en": "Sediment that used to reach the river mouth now settles in the reservoir, so less fertile silt reaches farms downstream.",
+       "zh": "原本流到河口的泥沙现在沉在水库里，所以下游农田得到的肥沃淤泥变少了。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "Lyra may have seen the Yangtze: it is the longest river in Asia, about 6,300 km long, and flows through cities like Chongqing, Wuhan and Shanghai.",
+       "zh": "长江是亚洲最长的河，约 6,300 千米，流经重庆、武汉和上海等城市。"
+      }
+     },
+     "remember": {
+      "en": "Three Gorges: power and flood control, but people moved",
+      "zh": "三峡：发电和防洪，但人们被迫搬迁"
+     },
+     "teach": {
+      "say": {
+       "en": "A good case study answer names the place, gives facts, and has both good and bad points.",
+       "zh": "好的案例研究答案要说出地点、给出事实，并写出好处和坏处。"
+      },
+      "show": {
+       "en": "Make a two-column table: good points and bad points of the Three Gorges Dam.",
+       "zh": "画一个两栏表格：三峡大坝的好处和坏处。"
+      }
+     },
+     "added": "2026-12-17"
+    },
+    {
+     "title": {
+      "en": "River pollution",
+      "zh": "河流污染"
+     },
+     "points": [
+      {
+       "en": "Factories may let chemicals into rivers. Farms wash fertiliser and animal waste in when it rains.",
+       "zh": "工厂可能把化学物质排进河里。下雨时，农田的化肥和动物粪便被冲进河里。"
+      },
+      {
+       "en": "Too much fertiliser makes algae grow fast. When the algae die, bacteria use up the oxygen and fish die.",
+       "zh": "化肥太多会让藻类疯长。藻类死后，细菌耗尽氧气，鱼就死了。"
+      },
+      {
+       "en": "Plastic and rubbish travel down rivers into the sea. Most ocean plastic starts on land.",
+       "zh": "塑料和垃圾顺着河流进入大海。海洋里大多数塑料来自陆地。"
+      },
+      {
+       "en": "Fixes: clean waste water at treatment works, use less fertiliser, fine polluters, and pick up litter.",
+       "zh": "解决办法：在污水处理厂处理污水，少用化肥，罚款污染者，捡拾垃圾。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "The River Thames in London was so polluted in the 1950s that it was called biologically dead. After clean-up work, seals and over 100 kinds of fish live there now.",
+       "zh": "伦敦泰晤士河在 1950 年代污染严重，被称为生物学上的死河。经过治理，现在有海豹和 100 多种鱼生活在那里。"
+      }
+     },
+     "remember": {
+      "en": "fertiliser → algae → no oxygen → fish die",
+      "zh": "化肥 → 藻类 → 缺氧 → 鱼死"
+     },
+     "teach": {
+      "say": {
+       "en": "The Thames story shows pollution can be fixed when people act.",
+       "zh": "泰晤士河的故事说明，只要人们行动，污染是可以治理的。"
+      }
+     },
+     "added": "2026-12-17"
+    },
+    {
+     "title": {
+      "en": "Managing a river: who decides?",
+      "zh": "管理河流：谁来决定？"
+     },
+     "points": [
+      {
+       "en": "Different people want different things. Farmers want water for crops. Towns want flood protection. Fishermen want clean water.",
+       "zh": "不同的人想要不同的东西。农民要灌溉的水，城镇要防洪，渔民要干净的水。"
+      },
+      {
+       "en": "A dam may help a city but flood a village upstream. Every plan has winners and losers.",
+       "zh": "一座水坝可能帮助城市，却淹没上游的村庄。每个方案都有得益者和受损者。"
+      },
+      {
+       "en": "Rivers can cross borders. The Mekong flows through China, Myanmar, Laos, Thailand, Cambodia and Vietnam, so countries must work together.",
+       "zh": "河流可以跨越国界。湄公河流经中国、缅甸、老挝、泰国、柬埔寨和越南，所以各国必须合作。"
+      },
+      {
+       "en": "SUSTAINABLE management means meeting people's needs today without harming the river for the future.",
+       "zh": "可持续管理是指满足今天人们的需要，同时不损害未来的河流。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "Dams on the upper Mekong change how much water reaches Thailand in the dry season. Fishermen downstream have noticed fewer fish.",
+       "zh": "湄公河上游的水坝改变了旱季流到泰国的水量。下游的渔民发现鱼变少了。"
+      }
+     },
+     "remember": {
+      "en": "winners and losers; work together",
+      "zh": "有得益者也有受损者；要合作"
+     },
+     "teach": {
+      "say": {
+       "en": "In an exam, name at least two groups of people and say what each wants.",
+       "zh": "考试时，至少说出两类人以及他们各自想要什么。"
+      }
+     },
+     "added": "2026-12-17"
     }
    ],
    "check": [
@@ -23135,6 +24141,298 @@
        "en": "Water runs off steep slopes faster, not gentle ones.",
        "zh": "水从陡坡流得更快，不是缓坡。"
       }
+     }
+    }
+   ],
+   "more": [
+    {
+     "q": "Which river is the Three Gorges Dam on?",
+     "options": [
+      "the Yangtze",
+      "the Mekong",
+      "the Thames"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "It is on the Yangtze in Hubei, China.",
+      "zh": "它在中国湖北的长江上。"
+     },
+     "wrong": {
+      "the Mekong": {
+       "en": "The Mekong flows through Southeast Asia.",
+       "zh": "湄公河流经东南亚。"
+      },
+      "the Thames": {
+       "en": "The Thames is in England.",
+       "zh": "泰晤士河在英国。"
+      }
+     },
+     "qzh": "三峡大坝在哪条河上？",
+     "ozh": {
+      "the Yangtze": "长江",
+      "the Mekong": "湄公河",
+      "the Thames": "泰晤士河"
+     }
+    },
+    {
+     "q": "Give one benefit of the Three Gorges Dam.",
+     "options": [
+      "it moved over a million people",
+      "it makes hydro-electric power",
+      "it traps silt"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "HEP is a big benefit.",
+      "zh": "水电是很大的好处。"
+     },
+     "wrong": {
+      "it moved over a million people": {
+       "en": "That is a problem, not a benefit.",
+       "zh": "那是问题，不是好处。"
+      },
+      "it traps silt": {
+       "en": "That harms farms downstream.",
+       "zh": "这对下游农田不利。"
+      }
+     },
+     "qzh": "说出三峡大坝的一个好处。",
+     "ozh": {
+      "it moved over a million people": "让一百多万人搬迁",
+      "it makes hydro-electric power": "发出水电",
+      "it traps silt": "拦住泥沙"
+     }
+    },
+    {
+     "q": "Why do farms downstream of a big dam get less silt?",
+     "options": [
+      "the river flows faster",
+      "the silt settles in the reservoir",
+      "farmers remove it"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Slow water in the reservoir drops its sediment.",
+      "zh": "水库里慢下来的水把泥沙沉积了。"
+     },
+     "wrong": {
+      "the river flows faster": {
+       "en": "Silt is trapped behind the dam.",
+       "zh": "泥沙被拦在坝后。"
+      },
+      "farmers remove it": {
+       "en": "It never reaches them.",
+       "zh": "泥沙根本到不了他们那里。"
+      }
+     },
+     "qzh": "为什么大坝下游的农田得到的淤泥更少？",
+     "ozh": {
+      "the river flows faster": "河水流得更快",
+      "the silt settles in the reservoir": "泥沙沉在水库里",
+      "farmers remove it": "农民把它清走"
+     }
+    },
+    {
+     "q": "How does too much fertiliser kill fish?",
+     "options": [
+      "fertiliser is food that fish cannot eat",
+      "it makes the water too cold",
+      "algae grow, die, and bacteria use up the oxygen"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "The chain ends with no oxygen for fish.",
+      "zh": "这条链最后让鱼没有氧气。"
+     },
+     "wrong": {
+      "fertiliser is food that fish cannot eat": {
+       "en": "The problem is lost oxygen.",
+       "zh": "问题是缺氧。"
+      },
+      "it makes the water too cold": {
+       "en": "Temperature is not the cause.",
+       "zh": "原因不是温度。"
+      }
+     },
+     "qzh": "化肥太多怎样导致鱼死亡？",
+     "ozh": {
+      "fertiliser is food that fish cannot eat": "化肥是鱼不能吃的食物",
+      "it makes the water too cold": "让水太冷",
+      "algae grow, die, and bacteria use up the oxygen": "藻类生长、死亡，细菌耗尽氧气"
+     }
+    },
+    {
+     "q": "What happened to the River Thames after clean-up?",
+     "options": [
+      "seals and many fish came back",
+      "it dried up",
+      "it became more polluted"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Over 100 kinds of fish live there now.",
+      "zh": "现在有 100 多种鱼生活在那里。"
+     },
+     "wrong": {
+      "it dried up": {
+       "en": "It still flows through London.",
+       "zh": "它仍然流过伦敦。"
+      },
+      "it became more polluted": {
+       "en": "Clean-up made it better.",
+       "zh": "治理让它变好了。"
+      }
+     },
+     "qzh": "泰晤士河治理后怎样了？",
+     "ozh": {
+      "seals and many fish came back": "海豹和许多鱼回来了",
+      "it dried up": "干涸了",
+      "it became more polluted": "污染更严重"
+     }
+    },
+    {
+     "q": "Where does most ocean plastic start?",
+     "options": [
+      "on land",
+      "on ships only",
+      "under the sea"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Rivers carry it from land to the sea.",
+      "zh": "河流把它从陆地带到海里。"
+     },
+     "wrong": {
+      "on ships only": {
+       "en": "Ships add some, but most comes from land.",
+       "zh": "船上来的有一些，但大多数来自陆地。"
+      },
+      "under the sea": {
+       "en": "Plastic is made and dropped on land.",
+       "zh": "塑料在陆地上生产和丢弃。"
+      }
+     },
+     "qzh": "海洋里大多数塑料从哪里来？",
+     "ozh": {
+      "on land": "陆地上",
+      "on ships only": "只来自船",
+      "under the sea": "海底"
+     }
+    },
+    {
+     "q": "Why must countries along the Mekong work together?",
+     "options": [
+      "they share one capital city",
+      "the river is very short",
+      "one river flows through many countries"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "What one country does upstream affects the others.",
+      "zh": "上游国家的做法会影响其他国家。"
+     },
+     "wrong": {
+      "they share one capital city": {
+       "en": "Each country has its own capital.",
+       "zh": "每个国家都有自己的首都。"
+      },
+      "the river is very short": {
+       "en": "The Mekong is very long.",
+       "zh": "湄公河很长。"
+      }
+     },
+     "qzh": "为什么湄公河沿岸国家必须合作？",
+     "ozh": {
+      "they share one capital city": "它们共用一个首都",
+      "the river is very short": "河很短",
+      "one river flows through many countries": "一条河流经多个国家"
+     }
+    },
+    {
+     "q": "What does sustainable management mean?",
+     "options": [
+      "using as much water as possible",
+      "never using the river",
+      "meeting needs now without harming the future"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Balance today's needs with tomorrow's.",
+      "zh": "平衡今天和明天的需要。"
+     },
+     "wrong": {
+      "using as much water as possible": {
+       "en": "That harms the future.",
+       "zh": "那会损害未来。"
+      },
+      "never using the river": {
+       "en": "People still need rivers.",
+       "zh": "人们仍然需要河流。"
+      }
+     },
+     "qzh": "可持续管理是什么意思？",
+     "ozh": {
+      "using as much water as possible": "尽量多用水",
+      "never using the river": "从不使用河流",
+      "meeting needs now without harming the future": "满足现在的需要而不损害未来"
+     }
+    },
+    {
+     "q": "Which group most wants clean river water?",
+     "options": [
+      "dam builders",
+      "nobody",
+      "fishermen"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Fish need clean water, so fishermen do too.",
+      "zh": "鱼需要干净的水，渔民也一样。"
+     },
+     "wrong": {
+      "dam builders": {
+       "en": "They care most about power and water storage.",
+       "zh": "他们最关心发电和蓄水。"
+      },
+      "nobody": {
+       "en": "Many people need clean water.",
+       "zh": "许多人需要干净的水。"
+      }
+     },
+     "qzh": "哪类人最想要干净的河水？",
+     "ozh": {
+      "dam builders": "建坝的人",
+      "nobody": "没有人",
+      "fishermen": "渔民"
+     }
+    },
+    {
+     "q": "How long is the Yangtze, roughly?",
+     "options": [
+      "63 km",
+      "6,300 km",
+      "630,000 km"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "About 6,300 km, the longest river in Asia.",
+      "zh": "约 6,300 千米，亚洲最长的河。"
+     },
+     "wrong": {
+      "63 km": {
+       "en": "That is far too short.",
+       "zh": "那太短了。"
+      },
+      "630,000 km": {
+       "en": "That is longer than going round the Earth many times.",
+       "zh": "那比绕地球好多圈还长。"
+      }
+     },
+     "qzh": "长江大约多长？",
+     "ozh": {
+      "63 km": "63 千米",
+      "6,300 km": "6,300 千米",
+      "630,000 km": "630,000 千米"
      }
     }
    ]
@@ -27890,6 +29188,88 @@
        "lyra/mp2-money.svg"
       ]
      }
+    },
+    {
+     "title": {
+      "en": "Drawing your own conversion graph",
+      "zh": "自己画换算图"
+     },
+     "points": [
+      {
+       "en": "You need two facts: (0, 0), because 0 of one unit is 0 of the other, and one known pair, like 5 miles = 8 km.",
+       "zh": "你需要两个事实：(0, 0)，因为一种单位的 0 等于另一种的 0；还有一对已知的数，比如 5 英里 = 8 千米。"
+      },
+      {
+       "en": "Pick a scale that fits the paper. Plot (0, 0) and (50, 80), then join them with a ruler.",
+       "zh": "选一个适合纸张的刻度。描出 (0, 0) 和 (50, 80)，再用尺子连起来。"
+      },
+      {
+       "en": "Label both axes with the unit, and give the graph a title.",
+       "zh": "两条坐标轴都标上单位，并给图加标题。"
+      },
+      {
+       "en": "Check with a third point: 25 miles should give 40 km. If it does not sit on the line, look for a mistake.",
+       "zh": "用第三个点检查：25 英里应该是 40 千米。如果不在线上，就要找错。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "Sophie draws kg against pounds using 1 kg = 2.2 lb. She plots (0, 0) and (10, 22). Reading the line, 5 kg is 11 lb.",
+       "zh": "Sophie 用 1 kg = 2.2 磅画千克和磅的换算图。她描出 (0, 0) 和 (10, 22)。从线上读出 5 kg 是 11 磅。"
+      }
+     },
+     "remember": {
+      "en": "(0, 0) + one pair + ruler",
+      "zh": "(0, 0) + 一对数 + 尺子"
+     },
+     "teach": {
+      "say": {
+       "en": "A straight line through zero means the two units are in direct proportion.",
+       "zh": "过原点的直线说明两种单位成正比。"
+      },
+      "show": {
+       "en": "Draw a graph for 1 kg = 2.2 lb up to 10 kg, and read off 7 kg.",
+       "zh": "画出 1 kg = 2.2 磅的图，到 10 kg 为止，读出 7 kg 是多少。"
+      }
+     },
+     "added": "2026-12-17"
+    },
+    {
+     "title": {
+      "en": "Best buys abroad",
+      "zh": "在国外比价"
+     },
+     "points": [
+      {
+       "en": "To compare prices in two currencies, change both into the SAME currency first.",
+       "zh": "比较两种货币的价格，先把两者换成同一种货币。"
+      },
+      {
+       "en": "Round the rate to estimate fast: if 1 yuan is about 5 baht, 100 yuan is about 500 baht.",
+       "zh": "把汇率取整快速估算：如果 1 元约等于 5 泰铢，100 元就约 500 泰铢。"
+      },
+      {
+       "en": "Banks sell you money at a worse rate than they buy it, and may charge a fee. Always check the final amount.",
+       "zh": "银行卖给你外币的汇率比买入时差，还可能收手续费。一定要看最后得到多少。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "Headphones cost 300 yuan in Beijing and 1,600 baht in Chiang Mai. With 1 yuan = 5 baht, 300 yuan = 1,500 baht, so Beijing is 100 baht cheaper.",
+       "zh": "耳机在北京卖 300 元，在清迈卖 1,600 泰铢。1 元 = 5 泰铢，300 元 = 1,500 泰铢，所以北京便宜 100 泰铢。"
+      }
+     },
+     "remember": {
+      "en": "same currency, then compare",
+      "zh": "先换成同一种货币，再比较"
+     },
+     "teach": {
+      "say": {
+       "en": "Next time you are in a shop in Beijing, change one price into baht in your head.",
+       "zh": "下次在北京的商店里，试着心算把一个价格换成泰铢。"
+      }
+     },
+     "added": "2026-12-17"
     }
    ],
    "check": [
@@ -28038,6 +29418,153 @@
       }
      },
      "img": "lyra/mp2-graph-readable.svg"
+    }
+   ],
+   "more": [
+    {
+     "q": "Which two points do you need to draw a conversion graph?",
+     "options": [
+      "(0, 0) and one known pair",
+      "two random points",
+      "only (0, 0)"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Zero plus one known fact fixes the line.",
+      "zh": "零点加一个已知事实就能确定直线。"
+     },
+     "wrong": {
+      "two random points": {
+       "en": "They must come from a known conversion.",
+       "zh": "必须来自已知的换算关系。"
+      },
+      "only (0, 0)": {
+       "en": "One point cannot make a line.",
+       "zh": "一个点画不出直线。"
+      }
+     },
+     "qzh": "画换算图需要哪两个点？",
+     "ozh": {
+      "(0, 0) and one known pair": "(0, 0) 和一对已知的数",
+      "two random points": "随便两个点",
+      "only (0, 0)": "只要 (0, 0)"
+     }
+    },
+    {
+     "q": "1 kg = 2.2 lb. How many lb is 5 kg?",
+     "options": [
+      "7.2 lb",
+      "2.27 lb",
+      "11 lb"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "5 × 2.2 = 11 lb.",
+      "zh": "5 × 2.2 = 11 磅。"
+     },
+     "wrong": {
+      "7.2 lb": {
+       "en": "You added. Multiply 5 × 2.2.",
+       "zh": "你用了加法，要算 5 × 2.2。"
+      },
+      "2.27 lb": {
+       "en": "You divided. Kilograms to pounds: multiply.",
+       "zh": "你用了除法。千克换磅要乘。"
+      }
+     },
+     "qzh": "1 kg = 2.2 磅。5 kg 是多少磅？",
+     "ozh": {
+      "7.2 lb": "7.2 磅",
+      "2.27 lb": "2.27 磅",
+      "11 lb": "11 磅"
+     }
+    },
+    {
+     "q": "1 yuan = 5 baht. A bag costs 80 yuan. How much in baht?",
+     "options": [
+      "400 baht",
+      "16 baht",
+      "85 baht"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "80 × 5 = 400 baht.",
+      "zh": "80 × 5 = 400 泰铢。"
+     },
+     "wrong": {
+      "16 baht": {
+       "en": "You divided. Yuan to baht: multiply.",
+       "zh": "你用了除法。元换泰铢要乘。"
+      },
+      "85 baht": {
+       "en": "You added. Multiply instead.",
+       "zh": "你用了加法，要用乘法。"
+      }
+     },
+     "qzh": "1 元 = 5 泰铢。一个包 80 元，是多少泰铢？",
+     "ozh": {
+      "400 baht": "400 泰铢",
+      "16 baht": "16 泰铢",
+      "85 baht": "85 泰铢"
+     }
+    },
+    {
+     "q": "To compare prices in yuan and baht, what do you do first?",
+     "options": [
+      "compare the numbers as they are",
+      "pick the smaller number",
+      "change both into the same currency"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Only the same currency can be compared fairly.",
+      "zh": "只有同一种货币才能公平比较。"
+     },
+     "wrong": {
+      "compare the numbers as they are": {
+       "en": "300 yuan and 300 baht are very different amounts.",
+       "zh": "300 元和 300 泰铢差很多。"
+      },
+      "pick the smaller number": {
+       "en": "The smaller number is not always cheaper.",
+       "zh": "数字小不一定便宜。"
+      }
+     },
+     "qzh": "比较人民币和泰铢的价格，先做什么？",
+     "ozh": {
+      "compare the numbers as they are": "直接比较数字",
+      "pick the smaller number": "选小的那个数",
+      "change both into the same currency": "把两者换成同一种货币"
+     }
+    },
+    {
+     "q": "Why might you get less money than the rate suggests?",
+     "options": [
+      "money shrinks in your pocket",
+      "banks use a worse rate and may charge a fee",
+      "the rate is always exact"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The selling rate is worse and fees come off.",
+      "zh": "卖出汇率更差，还要扣手续费。"
+     },
+     "wrong": {
+      "money shrinks in your pocket": {
+       "en": "It is the bank's rate and fee.",
+       "zh": "是银行的汇率和手续费。"
+      },
+      "the rate is always exact": {
+       "en": "Banks add their own margin.",
+       "zh": "银行会加上自己的差价。"
+      }
+     },
+     "qzh": "为什么你拿到的钱可能比汇率算出来的少？",
+     "ozh": {
+      "money shrinks in your pocket": "钱在口袋里会变少",
+      "banks use a worse rate and may charge a fee": "银行用更差的汇率，还可能收手续费",
+      "the rate is always exact": "汇率总是精确的"
+     }
     }
    ]
   },
@@ -28220,6 +29747,88 @@
        "zh": "对应边相除：结果一样就相似。"
       }
      }
+    },
+    {
+     "title": {
+      "en": "Finding a missing side step by step",
+      "zh": "一步步求缺少的边"
+     },
+     "points": [
+      {
+       "en": "Step 1: match the corresponding sides. Mark them on both shapes with the same colour.",
+       "zh": "第 1 步：找出对应边，在两个图形上用同一种颜色标出来。"
+      },
+      {
+       "en": "Step 2: use a pair you know on both shapes to find the scale factor: big ÷ small.",
+       "zh": "第 2 步：用两个图形上都知道的一对边求比例因子：大 ÷ 小。"
+      },
+      {
+       "en": "Step 3: small to big, multiply by the scale factor. Big to small, divide by it.",
+       "zh": "第 3 步：从小到大乘以比例因子，从大到小除以比例因子。"
+      },
+      {
+       "en": "Step 4: check the answer makes sense. A side on the bigger shape must be longer.",
+       "zh": "第 4 步：检查答案是否合理。大图形上的边一定更长。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "Small triangle sides 4 cm and 7 cm. Big triangle: the side matching 4 cm is 10 cm. Scale factor = 10 ÷ 4 = 2.5. Missing side = 7 × 2.5 = 17.5 cm.",
+       "zh": "小三角形的边是 4 cm 和 7 cm。大三角形中和 4 cm 对应的边是 10 cm。比例因子 = 10 ÷ 4 = 2.5。缺少的边 = 7 × 2.5 = 17.5 cm。"
+      }
+     },
+     "remember": {
+      "en": "scale factor = big ÷ small",
+      "zh": "比例因子 = 大 ÷ 小"
+     },
+     "teach": {
+      "say": {
+       "en": "Colour-matching the corresponding sides stops most mistakes before they happen.",
+       "zh": "用颜色配对对应边，能在出错前避免大多数错误。"
+      },
+      "show": {
+       "en": "Draw two similar rectangles, colour the matching sides, and find a missing side.",
+       "zh": "画两个相似长方形，把对应边涂上颜色，求出缺少的边。"
+      }
+     },
+     "added": "2026-12-17"
+    },
+    {
+     "title": {
+      "en": "Scale drawings and maps",
+      "zh": "比例图和地图"
+     },
+     "points": [
+      {
+       "en": "A scale drawing is similar to the real thing. A scale of 1 : 100 means 1 cm on paper is 100 cm, or 1 m, in real life.",
+       "zh": "比例图和真实物体相似。1 : 100 的比例尺表示纸上 1 cm 等于实际 100 cm，也就是 1 m。"
+      },
+      {
+       "en": "Paper to real: multiply by the scale. Real to paper: divide, after changing to the same units.",
+       "zh": "纸上换实际：乘以比例。实际换纸上：先统一单位，再除。"
+      },
+      {
+       "en": "Maps use big scales like 1 : 50 000, so 1 cm on the map is 50 000 cm, which is 500 m.",
+       "zh": "地图用很大的比例尺，比如 1 : 50 000，地图上 1 cm 是 50 000 cm，也就是 500 m。"
+      }
+     ],
+     "example": {
+      "explain": {
+       "en": "A bedroom plan at 1 : 50 shows the room 8 cm long. Real length = 8 × 50 = 400 cm = 4 m.",
+       "zh": "一张卧室平面图比例 1 : 50，房间长 8 cm。实际长度 = 8 × 50 = 400 cm = 4 m。"
+      }
+     },
+     "remember": {
+      "en": "1 : 100 means 1 cm is 1 m",
+      "zh": "1 : 100 表示 1 cm 是 1 m"
+     },
+     "teach": {
+      "say": {
+       "en": "Measure your desk and draw it at 1 : 10. That is a real scale drawing.",
+       "zh": "量一量你的书桌，按 1 : 10 画出来，这就是真正的比例图。"
+      }
+     },
+     "added": "2026-12-17"
     }
    ],
    "check": [
@@ -28367,6 +29976,153 @@
        "en": "The shape keeps the same angles it had before.",
        "zh": "图形保持原来的角。"
       }
+     }
+    }
+   ],
+   "more": [
+    {
+     "q": "Small side 4 cm matches big side 10 cm. What is the scale factor?",
+     "options": [
+      "6",
+      "2.5",
+      "0.4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "10 ÷ 4 = 2.5.",
+      "zh": "10 ÷ 4 = 2.5。"
+     },
+     "wrong": {
+      "6": {
+       "en": "You subtracted. Divide big by small.",
+       "zh": "你用了减法，要用大除以小。"
+      },
+      "0.4": {
+       "en": "That is small ÷ big. Use big ÷ small.",
+       "zh": "那是小 ÷ 大，要用大 ÷ 小。"
+      }
+     },
+     "qzh": "小边 4 cm 对应大边 10 cm，比例因子是多少？",
+     "ozh": {
+      "6": "6",
+      "2.5": "2.5",
+      "0.4": "0.4"
+     }
+    },
+    {
+     "q": "Scale factor 2.5. A small side is 7 cm. What is the matching big side?",
+     "options": [
+      "9.5 cm",
+      "17.5 cm",
+      "2.8 cm"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "7 × 2.5 = 17.5 cm.",
+      "zh": "7 × 2.5 = 17.5 cm。"
+     },
+     "wrong": {
+      "9.5 cm": {
+       "en": "You added 2.5. Multiply instead.",
+       "zh": "你加了 2.5，要用乘法。"
+      },
+      "2.8 cm": {
+       "en": "You divided. Small to big: multiply.",
+       "zh": "你用了除法。从小到大要乘。"
+      }
+     },
+     "qzh": "比例因子 2.5，小边 7 cm，对应的大边是多少？",
+     "ozh": {
+      "9.5 cm": "9.5 cm",
+      "17.5 cm": "17.5 cm",
+      "2.8 cm": "2.8 cm"
+     }
+    },
+    {
+     "q": "A plan has scale 1 : 50. A room is 8 cm on the plan. How long is it really?",
+     "options": [
+      "4 m",
+      "58 cm",
+      "40 m"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "8 × 50 = 400 cm = 4 m.",
+      "zh": "8 × 50 = 400 cm = 4 m。"
+     },
+     "wrong": {
+      "58 cm": {
+       "en": "You added. Multiply 8 × 50.",
+       "zh": "你用了加法，要算 8 × 50。"
+      },
+      "40 m": {
+       "en": "8 × 50 = 400 cm, which is 4 m.",
+       "zh": "8 × 50 = 400 cm，就是 4 m。"
+      }
+     },
+     "qzh": "平面图比例 1 : 50，房间在图上长 8 cm，实际多长？",
+     "ozh": {
+      "4 m": "4 m",
+      "58 cm": "58 cm",
+      "40 m": "40 m"
+     }
+    },
+    {
+     "q": "On a 1 : 50 000 map, what is 1 cm in real life?",
+     "options": [
+      "500 m",
+      "50 m",
+      "5 km"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "50 000 cm ÷ 100 = 500 m.",
+      "zh": "50 000 cm ÷ 100 = 500 m。"
+     },
+     "wrong": {
+      "50 m": {
+       "en": "50 000 cm is 500 m.",
+       "zh": "50 000 cm 是 500 m。"
+      },
+      "5 km": {
+       "en": "That would be 500 000 cm.",
+       "zh": "那是 500 000 cm。"
+      }
+     },
+     "qzh": "在 1 : 50 000 的地图上，1 cm 实际是多少？",
+     "ozh": {
+      "500 m": "500 m",
+      "50 m": "50 m",
+      "5 km": "5 km"
+     }
+    },
+    {
+     "q": "Going from the big shape to the small shape, what do you do with the scale factor?",
+     "options": [
+      "multiply by it",
+      "divide by it",
+      "add it"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Big to small: divide.",
+      "zh": "从大到小：除。"
+     },
+     "wrong": {
+      "multiply by it": {
+       "en": "Multiplying makes it bigger.",
+       "zh": "乘会变大。"
+      },
+      "add it": {
+       "en": "Scale factors multiply or divide, never add.",
+       "zh": "比例因子只用乘除，不用加。"
+      }
+     },
+     "qzh": "从大图形到小图形，比例因子怎么用？",
+     "ozh": {
+      "multiply by it": "乘以它",
+      "divide by it": "除以它",
+      "add it": "加上它"
      }
     }
    ]
