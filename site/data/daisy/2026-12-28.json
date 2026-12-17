@@ -13,8 +13,8 @@
    "date": "2026-12-28",
    "kind": "homework",
    "title": {
-    "en": "Holiday: English: Reading: Reading: Bubble Tea Day",
-    "zh": "假期：英语：阅读：阅读：奶茶日"
+    "en": "Holiday: Reading: Bubble Tea Day",
+    "zh": "假期：阅读：奶茶日"
    },
    "book": [
     "R12"
@@ -29,8 +29,8 @@
    "modules": [
     {
      "subject": {
-      "en": "English: Reading: Reading: Bubble Tea Day",
-      "zh": "英语：阅读：阅读：奶茶日"
+      "en": "Reading: Bubble Tea Day",
+      "zh": "阅读：奶茶日"
      },
      "icon": "📖",
      "book": [
@@ -112,18 +112,20 @@
    "date": "2026-12-31",
    "kind": "homework",
    "title": {
-    "en": "Holiday: Maths: Coordinates",
-    "zh": "假期：数学：坐标"
+    "en": "Holiday: Maths: Coordinates + Reading: New Year Fireworks",
+    "zh": "假期：数学：坐标 + 阅读：新年烟花"
    },
    "book": [
-    "M21"
+    "M21",
+    "R13"
    ],
    "activities": [
-    "d11-20261231-1"
+    "d11-20261231-1",
+    "d11-20261231-2"
    ],
    "message": {
-    "en": "⏱ About 10 minutes. Light holiday day! Read the pages, do the 3-question quiz, then tap 🔤 Words and games if you want more.",
-    "zh": "⏱ 大约 10 分钟。轻松的假期日！读页面，做 3 道题的小测，想多练就点 🔤 单词和游戏。"
+    "en": "⏱ About 20 minutes. Two short modules today. Read the pages and do each 3-question quiz.",
+    "zh": "⏱ 大约 20 分钟。今天有两个短单元。读页面，每个单元做 3 道题的小测。"
    },
    "modules": [
     {
@@ -138,6 +140,19 @@
      "quiz": "d11-20261231-1",
      "min": 10,
      "words": true
+    },
+    {
+     "subject": {
+      "en": "Reading: New Year Fireworks",
+      "zh": "阅读：新年烟花"
+     },
+     "icon": "📖",
+     "book": [
+      "R13"
+     ],
+     "quiz": "d11-20261231-2",
+     "min": 10,
+     "words": false
     }
    ]
   },
@@ -6583,6 +6598,98 @@
       "social class": "社会阶层",
       "time zone": "时区",
       "latitude": "纬度"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d11-20261231-2",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Reading: New Year Fireworks",
+    "zh": "小测：阅读：新年烟花"
+   },
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now read a story and answer questions about it.",
+    "zh": "我现在能读一个故事，并回答关于它的问题。"
+   },
+   "questions": [
+    {
+     "q": "Why does Daisy stay up late?",
+     "options": [
+      "to read a book",
+      "to see the New Year fireworks"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Part 1: it is New Year's Eve and she does not want to miss the fireworks.",
+      "zh": "第 1 部分：今天是除夕夜，她不想错过烟花。"
+     },
+     "wrong": {
+      "to read a book": {
+       "en": "Reading is her wish for the new year. Tonight she stays up for the fireworks.",
+       "zh": "读书是她的新年愿望。今晚她熬夜是为了看烟花。"
+      }
+     },
+     "qzh": "Daisy 为什么熬夜？",
+     "ozh": {
+      "to read a book": "读书",
+      "to see the New Year fireworks": "看新年烟花"
+     }
+    },
+    {
+     "q": "What do they shout in the countdown?",
+     "options": [
+      "\"Three, two, one... Happy New Year!\"",
+      "\"Good night!\""
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Part 2: \"Three, two, one... Happy New Year!\"",
+      "zh": "第 2 部分：\"Three, two, one... Happy New Year!\""
+     },
+     "wrong": {
+      "\"Good night!\"": {
+       "en": "A countdown counts down to a big moment: \"... Happy New Year!\"",
+       "zh": "倒数是数到一个重要时刻：\"……新年快乐！\""
+      }
+     },
+     "qzh": "倒数的时候大家喊什么？",
+     "ozh": {
+      "\"Three, two, one... Happy New Year!\"": "\"三，二，一……新年快乐！\"",
+      "\"Good night!\"": "\"晚安！\""
+     }
+    },
+    {
+     "q": "What does \"midnight\" mean?",
+     "options": [
+      "12 o'clock in the day",
+      "12 o'clock at night"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "midnight = 12 o'clock at night, when the new year starts.",
+      "zh": "midnight = 晚上 12 点，新年就从这时开始。"
+     },
+     "wrong": {
+      "12 o'clock in the day": {
+       "en": "12 o'clock in the day is noon (midday). Midnight is at night.",
+       "zh": "白天 12 点叫 noon（中午）。midnight 是晚上。"
+      }
+     },
+     "qzh": "\"midnight\" 是什么意思？",
+     "ozh": {
+      "12 o'clock in the day": "白天 12 点",
+      "12 o'clock at night": "晚上 12 点"
      }
     }
    ]

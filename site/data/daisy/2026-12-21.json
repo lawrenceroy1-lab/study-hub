@@ -211,18 +211,20 @@
    "date": "2026-12-27",
    "kind": "homework",
    "title": {
-    "en": "Holiday: Maths: Negative Numbers",
-    "zh": "假期：数学：负数"
+    "en": "Holiday: Maths: Negative Numbers + English: Pronouns",
+    "zh": "假期：数学：负数 + 英语：代词"
    },
    "book": [
-    "M20"
+    "M20",
+    "E15"
    ],
    "activities": [
-    "d11-20261227-1"
+    "d11-20261227-1",
+    "d11-20261227-2"
    ],
    "message": {
-    "en": "⏱ About 10 minutes. Light holiday day! Read the pages, do the 3-question quiz, then tap 🔤 Words and games if you want more.",
-    "zh": "⏱ 大约 10 分钟。轻松的假期日！读页面，做 3 道题的小测，想多练就点 🔤 单词和游戏。"
+    "en": "⏱ About 20 minutes. Two short modules today. Read the pages and do each 3-question quiz.",
+    "zh": "⏱ 大约 20 分钟。今天有两个短单元。读页面，每个单元做 3 道题的小测。"
    },
    "modules": [
     {
@@ -237,6 +239,19 @@
      "quiz": "d11-20261227-1",
      "min": 10,
      "words": true
+    },
+    {
+     "subject": {
+      "en": "English: Pronouns",
+      "zh": "英语：代词"
+     },
+     "icon": "✍️",
+     "book": [
+      "E15"
+     ],
+     "quiz": "d11-20261227-2",
+     "min": 10,
+     "words": false
     }
    ]
   }
@@ -5468,6 +5483,98 @@
      "ozh": {
       "-4 °C": "-4 °C",
       "-10 °C": "-10 °C"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d11-20261227-2",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Pronouns",
+    "zh": "小测：代词"
+   },
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now use he, she, it, they, me, him, her and them.",
+    "zh": "我现在会用 he、she、it、they、me、him、her 和 them。"
+   },
+   "questions": [
+    {
+     "q": "\"Emma has a new bike. ___ rides it every day.\"",
+     "options": [
+      "She",
+      "They"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Emma is one girl, so use she.",
+      "zh": "Emma 是一个女孩，所以用 she。"
+     },
+     "wrong": {
+      "They": {
+       "en": "they is for two or more people. Emma is one girl: she.",
+       "zh": "they 用于两个或更多人。Emma 是一个女孩：she。"
+      }
+     },
+     "qzh": "\"Emma has a new bike. ___ rides it every day.\"",
+     "ozh": {
+      "She": "She",
+      "They": "They"
+     }
+    },
+    {
+     "q": "\"Tom and Lily are at the park. I can see ___.\"",
+     "options": [
+      "they",
+      "them"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "The pronoun comes after the verb (see), so use the object pronoun: them.",
+      "zh": "代词在动词（see）后面，所以用宾格：them。"
+     },
+     "wrong": {
+      "they": {
+       "en": "they goes before a verb (They play). After the verb, use them.",
+       "zh": "they 用在动词前（They play）。动词后面用 them。"
+      }
+     },
+     "qzh": "\"Tom and Lily are at the park. I can see ___.\"",
+     "ozh": {
+      "they": "they",
+      "them": "them"
+     }
+    },
+    {
+     "q": "Which sentence is correct?",
+     "options": [
+      "Emma and I went to the shop.",
+      "Emma and me went to the shop."
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Take Emma away: \"I went to the shop\" is right, so it is \"Emma and I\".",
+      "zh": "把 Emma 去掉：\"I went to the shop\" 是对的，所以用 \"Emma and I\"。"
+     },
+     "wrong": {
+      "Emma and me went to the shop.": {
+       "en": "Take Emma away: \"Me went to the shop\" sounds wrong. Before the verb, use I.",
+       "zh": "把 Emma 去掉：\"Me went to the shop\" 不对。动词前用 I。"
+      }
+     },
+     "qzh": "哪个句子是对的？",
+     "ozh": {
+      "Emma and I went to the shop.": "Emma and I went to the shop.",
+      "Emma and me went to the shop.": "Emma and me went to the shop."
      }
     }
    ]
