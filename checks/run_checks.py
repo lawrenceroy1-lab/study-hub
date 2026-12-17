@@ -287,6 +287,25 @@ for student_dir in sorted(p for p in DATA.iterdir() if p.is_dir()):
                         if not (ln.get("en") and ln.get("zh")): bad(w1, "line needs en and zh")
                         else: text_rules(w1, ln["en"])
             continue
+        if f.name == "party.json":   # last class party (party.js, 17 Dec 2026): games, drawing contest, holiday fun. EN + ZH everywhere
+            w0 = str(f.relative_to(ROOT))
+            for i, q in enumerate(d.get("quiz", [])):
+                if not (q.get("q") and q.get("qzh")): bad(f"{w0} quiz {i+1}", "needs q and qzh")
+                if len(q.get("options", [])) != len(q.get("ozh", [])): bad(f"{w0} quiz {i+1}", "options and ozh differ in length")
+                if not (0 <= q.get("answer", -1) < len(q.get("options", []))): bad(f"{w0} quiz {i+1}", "answer index out of range")
+                if not (q.get("why", {}).get("en") and q.get("why", {}).get("zh")): bad(f"{w0} quiz {i+1}", "why needs en and zh")
+                for s_ in [q.get("q", "")] + q.get("options", []) + [q.get("why", {}).get("en", "")]: text_rules(f"{w0} quiz {i+1}", s_)
+            for k in ("wheel", "prompts", "twists", "categories", "bingo"):
+                for i, it in enumerate(d.get(k, [])):
+                    if not (it.get("en") and it.get("zh")): bad(f"{w0} {k} {i+1}", "needs en and zh")
+                    else: text_rules(f"{w0} {k} {i+1}", it["en"])
+            for it in d.get("holiday", []):
+                for k in ("title", "text"):
+                    if not (it.get(k, {}).get("en") and it.get(k, {}).get("zh")): bad(f"{w0} holiday {it.get('id')}", f"{k} needs en and zh")
+                    else: text_rules(f"{w0} holiday {it.get('id')}", it[k]["en"])
+            for i, m in enumerate(d.get("memory", [])):
+                if len(m) != 3 or not all(m): bad(f"{w0} memory {i+1}", "needs picture, English word and Chinese word")
+            continue
         if f.name == "midterm-maths.json":
             w0 = str(f.relative_to(ROOT))
             if st.get("bilingual"): check_zh(w0, d)

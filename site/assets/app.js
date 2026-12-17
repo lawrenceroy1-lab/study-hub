@@ -393,6 +393,7 @@
     items.push(['practice', '#/practice', '🎯', 'More practice', '更多练习'], ['drawings', '#/drawings', '🎨', 'My drawings', '我的画']);
     if (window.TutComic && window.TutComic.hasComic) items.push(['comic', '#/comic', '💬', 'My comic strip', '我的连环漫画']);
     if (window.TutSong) items.push(['songs', '#/songs', '🎵', 'My songs', '我的歌']);
+    if (window.TutParty && window.TutParty.on()) items.push(['party', '#/party', '🎉', 'Party time', '派对时间']);   /* last class party (party.js) */
     items.forEach(function (it) {
       if (it[0] === 'g') { NAV.appendChild(h('div', { class: 'nav-group' }, it[1] + ' · ' + it[2])); return; }
       NAV.appendChild(h('a', { href: it[1], 'data-nav': it[0], class: S.nav === it[0] ? 'on' : '' }, h('span', { class: 'ni' }, it[2]), E(it[3], it[4])));
@@ -488,6 +489,7 @@
     if (parts[0] === 'drawings') return S.who === 'roy' && window.TutDraw ? window.TutDraw.renderTeacher() : renderDrawings();
     if (parts[0] === 'songs' && window.TutSong) return window.TutSong.render(parts);   /* daily songs live in song.js */
     if ((parts[0] === 'comic' || parts[0] === 'draw') && window.TutComic) return window.TutComic.render(parts);   /* comic + drawing of the day */   /* comic strip lives in comic.js */
+    if (parts[0] === 'party' && window.TutParty) return window.TutParty.render(parts);   /* last class party (party.js) */
     if (parts[0] === 'tables') return renderTables();
     if (parts[0] === 'bank') return renderBank(parts[1]);
     renderToday();
@@ -1115,14 +1117,14 @@
           return a;
         });
         steps.push(h('li', null,
-          h('div', { class: 'step-t' }, (m.icon || '📘') + ' ', E((d.modules.length > 1 ? 'Module ' + (k + 1) + ': ' : '') + (m.subject ? m.subject.en : ''), (d.modules.length > 1 ? '第 ' + (k + 1) + ' 单元：' : '') + (m.subject ? m.subject.zh : '')),
+          h('div', { class: 'step-t' }, (m.icon || '📘') + ' ', E((m.bonus ? 'Bonus, if there is time: ' : '') + (d.modules.length > 1 ? 'Module ' + (k + 1) + ': ' : '') + (m.subject ? m.subject.en : ''), (m.bonus ? '加分题（有时间再做）：' : '') + (d.modules.length > 1 ? '第 ' + (k + 1) + ' 单元：' : '') + (m.subject ? m.subject.zh : '')),
             m.min ? h('span', { class: 'chip' }, minsText(m.min)) : null),
           h('div', { class: 'small muted' }, E('Read the pages. At the end, tap "Are you ready for the quiz?"' + (n ? ' (' + n + ' questions).' : '.'), '读完这些页面，最后点“准备好做小测了吗？”' + (n ? '（' + n + ' 道题）。' : '。'))),
           h('div', { class: 'step-links' }, reads.concat(qa ? quizBtns(qa) : [], wordsOn ? items.map(function (it) { var c = it.split(':')[0]; return link('#/mw/' + c, '🔤 ' + L('Words and games', '单词和游戏') + (items.length > 1 ? ' ' + c : '')); }) : []))));
       });
       quizzes.filter(function (a) { return !used[a.id]; }).forEach(function (a) {
         var n = (a.questions || []).length;
-        steps.push(h('li', null, h('div', { class: 'step-t' }, E((hw ? 'Quiz: ' : 'Big class quiz: ') + n + ' questions from all the modules. The ones you get wrong come back at the end.', (hw ? '小测：' : '课堂大测：') + n + ' 道题，来自所有单元。做错的题最后会再出现。')),
+        steps.push(h('li', null, h('div', { class: 'step-t' }, E((d.bonusQuiz ? 'Bonus, if there is time: ' : '') + (hw ? 'Quiz: ' : 'Big class quiz: ') + n + ' questions from all the modules. The ones you get wrong come back at the end.', (d.bonusQuiz ? '加分题（有时间再做）：' : '') + (hw ? '小测：' : '课堂大测：') + n + ' 道题，来自所有单元。做错的题最后会再出现。')),
           h('div', { class: 'step-links' }, quizBtns(a))));
       });
       if (practice.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Extra practice (optional)', '额外练习（自选）')),
@@ -1160,6 +1162,7 @@
     }
     if (hw && window.TutComic && window.TutComic.dailyStep) { var dstep = window.TutComic.dailyStep(d.date); if (dstep) steps.push(dstep); }   /* 🎨 drawing of the day (comic.js) */
     if (hw && window.TutSong) { var sstep = window.TutSong.dailyStep(d.date); if (sstep) steps.push(sstep); }   /* 🎵 song of the day (song.js) */
+    if (window.TutParty) { var pstep = window.TutParty.dayStep(d.date); if (pstep) steps.push(pstep); }   /* 🎉 last class party (party.js) */
     var mins = minutes(d);
     return h('div', { class: 'card plan' + (big ? ' big' : '') },
       h('div', { class: 'plan-head' },
@@ -1281,7 +1284,7 @@
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
-      var out = [window.TutComic && window.TutComic.hasComic ? window.TutComic.todayCard() : null, h('h2', { class: 'sec' }, E('Today', '今天'))];
+      var out = [window.TutComic && window.TutComic.hasComic ? window.TutComic.todayCard() : null, window.TutParty ? window.TutParty.todayCard() : null, h('h2', { class: 'sec' }, E('Today', '今天'))];
       out.push(schoolToday(), askToday());
       if (now) out.push(dayPlan(now, false, all));
       if (now && now.d.kind === 'homework') out.push(carryOver(all, today));
