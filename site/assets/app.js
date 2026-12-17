@@ -6,6 +6,21 @@
 
   var STUDENT_ID = window.STUDENT_ID;
   var DATA = '../data/' + STUDENT_ID + '/';
+  var LESSON_FIRST = STUDENT_ID === 'issie' || STUDENT_ID === 'lyra';
+  var SUBJECT_ART = { M: 'maths', maths: 'maths', S: 'science', science: 'science',
+    E: 'english', R: 'english', geography: 'geography', SS: 'social', H: 'health' };
+  function subjectArt(sb, fallback) {
+    var id = sb && SUBJECT_ART[sb.id];
+    return LESSON_FIRST && id ? h('img', { class: 'subject-sticker', src: '../assets/img/lesson-stickers/' + id + '.webp',
+      width: 52, height: 52, loading: 'lazy', decoding: 'async', alt: '' }) : fallback;
+  }
+  function moduleArt(m) {
+    var code = String((m.book || [])[0] || '').split(':')[0];
+    var part = code && codePart(code);
+    var sb = (S.student.subjects || []).filter(function (x) { return subjParts(x).indexOf(part) >= 0; })[0];
+    var icon = m.icon || '📘';
+    return subjectArt(sb, icon + ' ');
+  }
   if (STUDENT_ID === 'lyra') document.documentElement.classList.add('lyra-view');
   var S = { student: null, weeks: {}, lang: 'en', cleanup: null, pos: {}, relang: null };
   var main;
@@ -1123,7 +1138,7 @@
       var used = {}, bk = function (it) { var m2 = /^(\w+):(\d+-\d+)$/.exec(it); return '#/book/' + (m2 ? m2[1] + '/' + m2[2] : it); };
       if (!hw) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Look back: last class and your homework mistakes, with Roy', '回顾：上节课和作业错题，和 Roy 一起')),
         h('div', { class: 'step-links' }, link('#/review', '📋 ' + L('Open Homework Review', '打开作业讲评'), 'go'))));
-      var wordsOn = S.student.wordsFrom && d.date >= S.student.wordsFrom;
+      var wordsOn = S.student.wordsFrom && d.date >= S.student.wordsFrom, games = [];
       d.modules.forEach(function (m, k) {
         var qa = actById(w, m.quiz), n = qa ? (qa.questions || []).length : 0;
         if (qa) used[qa.id] = 1;
@@ -1133,11 +1148,18 @@
           a.onclick = function () { S.returnTo = { hash: location.hash, label: dayName(d) + ': ' + dayLabel(d.date) }; S.modQuiz = qHref ? { items: items, quiz: qHref, n: n } : null; };
           return a;
         });
+        var gameLinks = wordsOn ? items.map(function (it) {
+          var c = it.split(':')[0];
+          return link('#/mw/' + c, '🔤 ' + L('Words and games', '单词和游戏') + (LESSON_FIRST ? ' · ' + c : items.length > 1 ? ' ' + c : ''));
+        }) : [];
+        if (LESSON_FIRST) gameLinks.forEach(function (a) {
+          if (!games.some(function (g) { return g.hash === a.hash; })) games.push(a);
+        });
         steps.push(h('li', null,
-          h('div', { class: 'step-t' }, (m.icon || '📘') + ' ', E((m.bonus ? 'Bonus, if there is time: ' : '') + (d.modules.length > 1 ? 'Module ' + (k + 1) + ': ' : '') + (m.subject ? m.subject.en : ''), (m.bonus ? '加分题（有时间再做）：' : '') + (d.modules.length > 1 ? '第 ' + (k + 1) + ' 单元：' : '') + (m.subject ? m.subject.zh : '')),
+          h('div', { class: 'step-t' }, LESSON_FIRST ? moduleArt(m) : (m.icon || '📘') + ' ', E((m.bonus ? 'Bonus, if there is time: ' : '') + (d.modules.length > 1 ? 'Module ' + (k + 1) + ': ' : '') + (m.subject ? m.subject.en : ''), (m.bonus ? '加分题（有时间再做）：' : '') + (d.modules.length > 1 ? '第 ' + (k + 1) + ' 单元：' : '') + (m.subject ? m.subject.zh : '')),
             m.min ? h('span', { class: 'chip' }, minsText(m.min)) : null, m.read ? h('span', { class: 'chip' }, '📖 ' + L(m.read + ' min reading', '阅读 ' + m.read + ' 分钟')) : null),
           h('div', { class: 'small muted' }, E('Read the pages. At the end, tap "Are you ready for the quiz?"' + (n ? ' (' + n + ' questions).' : '.'), '读完这些页面，最后点“准备好做小测了吗？”' + (n ? '（' + n + ' 道题）。' : '。'))),
-          h('div', { class: 'step-links' }, reads.concat(qa ? quizBtns(qa) : [], wordsOn ? items.map(function (it) { var c = it.split(':')[0]; return link('#/mw/' + c, '🔤 ' + L('Words and games', '单词和游戏') + (items.length > 1 ? ' ' + c : '')); }) : []))));
+          h('div', { class: 'step-links' }, reads.concat(qa ? quizBtns(qa) : [], LESSON_FIRST ? [] : gameLinks))));
       });
       quizzes.filter(function (a) { return !used[a.id]; }).forEach(function (a) {
         var n = (a.questions || []).length;
@@ -1151,6 +1173,10 @@
       if (practice.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('Extra practice (optional)', '额外练习（自选）')),
         h('div', { class: 'step-links' }, practice.map(function (a, n) { return link('#/w/' + w.week + '/' + a.id, numbered(a, n)); }))));
       reviewStep();
+      if (games.length) steps.push(h('li', { class: 'lesson-extras' },
+        h('div', { class: 'step-t' }, E('Words and games (optional)', '单词和游戏（自选）')),
+        h('div', { class: 'small muted' }, E('Play after studying the modules.', '学完这些单元后再玩。')),
+        h('div', { class: 'step-links' }, games)));
     }
     var steps = [];
     if (d.school && d.school.length) steps.push(h('li', null, h('div', { class: 'step-t' }, E('School homework with Roy\'s help: learn how, then copy onto your school paper', '学校作业（Roy 老师的帮助）：先学怎么做，再抄到学校作业纸上')),
@@ -1359,17 +1385,29 @@
       var now = all.filter(function (x) { return x.d.date === today; })[0];
       var next = all.filter(function (x) { return x.d.date > today; })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
-      var out = [window.TutComic && window.TutComic.hasComic ? window.TutComic.todayCard() : null, window.TutParty ? window.TutParty.todayCard() : null, h('h2', { class: 'sec' }, E('Today', '今天'))];
+      var extras = [window.TutComic && window.TutComic.hasComic ? window.TutComic.todayCard() : null,
+        window.TutParty ? window.TutParty.todayCard() : null];
+      var out = (LESSON_FIRST ? [] : extras).concat(h('h2', { class: 'sec' }, E('Today', '今天')));
       out.push(schoolToday(), askToday());
       if (now && !inBreak(today)) out.push(dayPlan(now, false, all));
       else if (!inBreak(today)) out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
       out.push(unfinishedCard(all, today));   /* "Unfinished from Thu 10 Dec": earlier work carries over to the next day */
       if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next, false, all));
+      if (LESSON_FIRST && S.student.subjects && S.student.subjects.length) {
+        out.push(h('h2', { class: 'sec' }, E('Learn by subject', '按科目学习')), h('div', { class: 'subj-grid lesson-subjects' },
+          S.student.subjects.map(function (sb) {
+            return h('a', { class: 'subj-card', href: '#/subject/' + sb.id },
+              h('div', { class: 'subj-band' }, h('span', { class: 'subj-ico', 'aria-hidden': 'true' }, subjectArt(sb, sb.icon || '📚'))),
+              h('div', { class: 'subj-body' }, h('b', { class: 'subj-title' }, bi(sb.title))));
+          })));
+      }
       out.push(reviewScoreCard(all, today), testsCard(today), wordsToday(all, today), midtermPrep(all, today));
       var thisMonday = mondayOf(today);
       var wk = all.filter(function (x) { return mondayOf(x.d.date) === thisMonday; });
       /* The whole week stays one tap away, folded so Today stays calm. */
       if (wk.length) out.push(h('details', { class: 'card fold-week' }, h('summary', null, '🗓️ ' + L('This week', '本周') + ' (' + wk.length + ')'), h('div', { class: 'list' }, wk.map(dayRow))));
+      if (LESSON_FIRST) out.push(extras, h('h2', { class: 'sec' }, E('Games and extra practice', '游戏和额外练习')),
+        h('a', { class: 'step-link', href: '#/practice' }, '🎯 ', E('Pick a game or practice activity', '选择游戏或练习')));
       clear(holder); add(holder, out);
     }).catch(function () { clear(holder); holder.appendChild(h('p', null, T('loadError'))); });
   }
@@ -4771,7 +4809,7 @@
         var nextUp = mine.filter(function (x) { return x.d.date >= today; })[0];
         var chs = res[0].book ? res[0].book.chapters.filter(function (c) { return ps.indexOf(c.part) >= 0; }).length : 0;
         return h('a', { class: 'subj-card', href: '#/subject/' + sb.id },
-          h('div', { class: 'subj-band' }, h('span', { class: 'subj-ico' }, sb.icon || '📚')),
+          h('div', { class: 'subj-band' }, h('span', { class: 'subj-ico', 'aria-hidden': 'true' }, subjectArt(sb, sb.icon || '📚'))),
           h('div', { class: 'subj-body' },
             h('b', { class: 'subj-title' }, tx(sb.title)),
             h('span', { class: 'small muted' }, todo.length + ' ' + L('homework to do', '份作业待做') + (late ? '  ·  ' + late + ' ' + L('late', '逾期') : '') + '  ·  ' + chs + ' ' + L('chapters', '章')),
@@ -4882,7 +4920,7 @@
         }));
       }
       show(backLink('#/subject'),
-        h('div', { class: 'subj-head' }, h('span', { class: 'subj-ico' }, sb.icon || '📚'), h('div', null, h('h1', null, tx(sb.title)),
+        h('div', { class: 'subj-head' }, h('span', { class: 'subj-ico', 'aria-hidden': 'true' }, subjectArt(sb, sb.icon || '📚')), h('div', null, h('h1', null, tx(sb.title)),
           h('p', { class: 'muted small' }, (book ? (book.parts || []).filter(function (p) { return inP(p.id); }).map(function (p) { return tx(p.title); }).join('  ·  ') : '')))),
         tabs, out);
     }).catch(renderError);
