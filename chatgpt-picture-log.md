@@ -143,3 +143,8 @@
 2026-12-16 | daisy | mainbook.json S4 slide 1 alternate | kept | cutaway shows the sinking plate clearly
 2026-12-16 | daisy | mainbook.json S4 slide 2 alternate | kept | satellite signals and ground markers show the measurement
 2026-12-16 | lyra | mainbook.json E2 slide 1 | kept | arrows make the direction of the resultant clear
+2026-12-18 | lyra | mainbook.json E4 slide 1 | kept | arrows distinguish useful light from thermal transfer
+2026-12-18 | lyra | mainbook.json GE4 slide 1 | kept | stages show the meander cutoff; quick-check overlap flagged
+2026-12-18 | lyra | mainbook.json GE4 slide 2 | kept | cross-section shows levees and floodplain sediment
+2026-12-18 | lyra | mainbook.json MR3 slide 1 | kept | equal groups are countable; quick-check and caption overlap flagged
+2026-12-18 | lyra | mainbook.json MR4 slide 1 | kept | equal measures show concentrate proportions
