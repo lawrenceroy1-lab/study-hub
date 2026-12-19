@@ -148,3 +148,12 @@
 2026-12-18 | lyra | mainbook.json GE4 slide 2 | kept | cross-section shows levees and floodplain sediment
 2026-12-18 | lyra | mainbook.json MR3 slide 1 | kept | equal groups are countable; quick-check and caption overlap flagged
 2026-12-18 | lyra | mainbook.json MR4 slide 1 | kept | equal measures show concentrate proportions
+2026-12-19 | daisy | mainbook.json R11 slide 2 | kept | market illustration matches the story
+2026-12-19 | daisy | mainbook.json M18 slide 4 | kept | number line shows distances clearly
+2026-12-19 | daisy | mainbook.json S6 slide 2 | kept | unlabelled diagram shows the focus and epicentre
+2026-12-19 | lyra | mainbook.json E5 slide 1 | swapped to gpt-e5-1.jpg | includes six circuit symbols from the lesson
+2026-12-19 | lyra | mainbook.json GE5 slide 1 | kept | icons or panels clarify river use and protection
+2026-12-19 | lyra | mainbook.json GE5 slide 2 | kept | icons or panels clarify river use and protection
+2026-12-19 | lyra | mainbook.json MP1 slide 1 | kept | worked visual supports direct proportion
+2026-12-19 | lyra | mainbook.json MP1 slide 2 | kept | worked visual supports direct proportion
+2026-12-19 | lyra | mainbook.json MP1 slide 3 | kept | worked visual supports direct proportion
