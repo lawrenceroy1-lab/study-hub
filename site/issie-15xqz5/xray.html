@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" class="t-issie">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>X-ray Camera</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../assets/app.css?v=2026121705">
+<link rel="stylesheet" href="../assets/theme.css?v=2026121605">
+
+<link rel="stylesheet" href="/p6-maths/games/games.css?v=20261220g4">
+<style>
+body{background:var(--bg,#f6f7fb);margin:0}
+.gp-top{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:1100px;margin:0 auto;padding:12px 14px 0;flex-wrap:wrap}
+.gp-top a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid #dfe3ec;color:#1d2b5a;font-weight:800;text-decoration:none}
+.th{display:block;color:#0f766e;font-weight:600}
+.backbar{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.backbtn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid #dfe3ec;color:#1d2b5a;font-weight:800;text-decoration:none}
+.footer{color:#667085;font-size:.9em;text-align:center;margin-top:20px}
+.ar-units{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+</style>
+</head>
+<body>
+<div class="gp-top"><a href="index.html#/practice">← Back to my page<span class="th" lang="zh">回到我的页面</span></a></div>
+<main class="xr-page">
+  <div class="backbar"><a class="backbtn" href="arcade.html">⬅ <span>Back to the Arcade</span><span class="th" lang="zh">回到游戏厅</span></a></div>
+  <div class="ar-head"><h1>💀 X-ray Camera<span class="th" lang="zh">X 光相机</span></h1><button class="ar-th" id="thSw" type="button">中文</button></div>
+  <div class="xr-safe">🔒 Safe and private: the camera picture stays on this device. Nothing is uploaded, recorded or saved.
+    <span class="th" lang="zh">安全私密：相机画面只在这台设备上，不会上传、录下或保存。</span></div>
+  <div class="xr-stage" id="stage">
+    <video id="cam" playsinline muted autoplay></video>
+    <canvas id="ov"></canvas>
+    <div class="xr-cover" id="cover">
+      <div style="font-size:64px" aria-hidden="true">🩻</div>
+      <p>Stand back so the camera sees your head, arms and hands.<span class="th" lang="zh">站远一点，让相机看到你的头、手臂和手。</span></p>
+      <button class="xr-btn go" id="startBtn" type="button">📷 Start the X-ray<span class="th" lang="zh">开始 X 光</span></button>
+      <button class="xr-btn" id="demoBtn" type="button">🦴 No camera? Watch a demo<span class="th" lang="zh">没有相机？看示范</span></button>
+    </div>
+  </div>
+  <p class="xr-msg" id="msg" aria-live="polite"></p>
+  <div class="xr-btns">
+    <button class="xr-btn on" id="labBtn" type="button">🏷️ Bone names<span class="th" lang="zh">骨头名称</span></button>
+    <button class="xr-btn" id="flipBtn" type="button">🔄 Switch camera<span class="th" lang="zh">换相机</span></button>
+    <button class="xr-btn" id="stopBtn" type="button">⏹️ Stop<span class="th" lang="zh">停止</span></button>
+  </div>
+  <h2>Bones you can see<span class="th" lang="zh">你能看到的骨头</span></h2>
+  <div class="xr-bones" id="boneList"></div>
+  <p class="footer">Made by Roy · Move your arms, wave your hands and open your mouth to watch your bones move.</p>
+</main>
+<script>window.STUDENT_ID = 'issie';</script>
+<script src="../config.js?v=2026120910"></script>
+<script src="../assets/games-site.js?v=20261220g4"></script>
+<script src="/p6-maths/games/lang.js?v=20261220g4"></script>
+<script src="/p6-maths/games/answer-check.js?v=20261220g4"></script>
+<script src="/p6-maths/games/skeleton.js?v=20261220g4"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {  });
+</script>
+</body>
+</html>

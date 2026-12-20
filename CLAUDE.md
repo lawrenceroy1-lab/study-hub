@@ -109,3 +109,9 @@ These come from Lawrence's own messages and win over older notes here. On this s
 - **One design:** keep the look uniform with the class sites. Back buttons on every page, a clean top bar.
 - **App install:** each student folder has a manifest.webmanifest (start_url "./") so the page can be added to a phone or iPad home screen. Keep it when editing index.html.
 - **Files for Lawrence** go in his project folder "Claude Projects/Tutoring/{Daisy, Lyra, Issie}". Log work in "Claude work log.txt".
+
+## Game Arcade (20 Dec 2026)
+
+- Every student page has the same games as every class site: `arcade.html`, `team.html` (games to play with Roy), `hero.html`, `thailand.html`, `xray.html` in her folder. The game code lives ONCE in the p6-maths repo (`/p6-maths/games/`, same web address); this repo only has the adapter `site/assets/games-site.js` and the data.
+- Questions and pairs: `site/data/<student>/games.json`, made from her own module quizzes by `python3 tools/build_games_data.py`. Rerun it after adding weeks. Pages: `python3 tools/build_game_pages.py`.
+- Game scores go to the score sheet with week `games`, activity `Game: <name> · <module>`, Score = points, Total = answers.

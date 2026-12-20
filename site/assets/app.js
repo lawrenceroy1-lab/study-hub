@@ -414,7 +414,7 @@
     if (st.schoolHomework) items.push(['school', '#/school', '🏫', 'School homework', '学校作业']);
     if (st.library) items.push(['library', '#/library', '📚', 'Library', '资料库']);
     items.push(['g', 'Extra', '更多']);
-    items.push(['practice', '#/practice', '🎯', 'More practice', '更多练习'], ['drawings', '#/drawings', '🎨', 'My drawings', '我的画']);
+    items.push(['practice', '#/practice', '🎯', 'More practice', '更多练习'], ['arcade', 'arcade.html', '🎮', 'Game Arcade', '游戏厅'], ['drawings', '#/drawings', '🎨', 'My drawings', '我的画']);
     if (window.TutComic && window.TutComic.hasComic) items.push(['comic', '#/comic', '💬', 'My comic strip', '我的连环漫画']);
     if (window.TutSong) items.push(['songs', '#/songs', '🎵', 'My songs', '我的歌']);
     if (window.TutParty && window.TutParty.on()) items.push(['party', '#/party', '🎉', 'Party time', '派对时间']);   /* last class party (party.js) */
@@ -1822,6 +1822,7 @@
           h('p', { class: 'mp-hero-zh' }, '好玩的额外练习，不是作业，想玩多少都可以。'))),
       h('h2', { class: 'mp-label' }, '⭐ Favourites', h('small', null, '最常用')),
       h('div', { class: 'mp-favs' },
+        mpFav('arcade.html', '🎮', 'Game Arcade: play with Roy or on your own', '游戏厅：和 Roy 一起玩，或自己玩', '#e8590c', '#fff1e6'),
         mpFav('#/tables', '✖️', 'Times tables', '乘法表', '#7b3fe4', '#f1eaff'),
         mpFav('#/bank/spelling', '🔤', 'All my spelling words', '我所有的拼写单词', '#d63aa6', '#ffe9f5'),
         typingLink),
