@@ -83,13 +83,12 @@ var GamesSite = (function () {
   var ready = fetch('../data/' + ID + '/games.json?v=20261220', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     DATA = d;
     window.ARCADE_SITE = {
-      name: NAME, tag: 'Tutoring', strict: false,
+      name: NAME, tag: 'Tutoring', strict: false, players: [NAME, 'Roy'],
       units: [{ id: '*', label: 'All my modules', icon: '🌈' }].concat(d.units.map(function (u) { return { id: u.id, label: u.en.replace(/\s*\(.*\)$/, ''), icon: icon(u) }; })),
       unitNo: function (uid) { return uid === '*' ? 'All' : uid; },
       load: load
     };
-    fetch('../data/' + ID + '/student.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (s) { if (s && s.name) NAME = s.name; }).catch(function () { });
-    return window.ARCADE_SITE;
+        return window.ARCADE_SITE;
   });
   return { ready: ready, id: ID };
 })();
