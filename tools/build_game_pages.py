@@ -2,13 +2,13 @@
 
 Every tutoring student gets the same five pages as every class site, running the shared games in
 /p6-maths/games/ (one copy of the games for all 7 sites):
-  arcade.html, team.html, hero.html, thailand.html, xray.html
+  arcade.html, team.html, hero.html, thailand.html
 Questions come from site/data/<student>/games.json (run tools/build_games_data.py first).
 Run:  python3 tools/build_game_pages.py
 """
 from pathlib import Path
 
-V = "20261220g5"
+V = "20261220g6"
 G = "/p6-maths/games/"
 SITE = Path(__file__).resolve().parent.parent / "site"
 STUDENTS = {"daisy": "daisy-rx4f9u", "lyra": "lyra-7uap6l", "issie": "issie-15xqz5"}
@@ -114,33 +114,6 @@ def build(sid, folder):
   <p class="footer">Made by Roy · 77 provinces, a fact for each one. Points are saved for Roy.</p>
 </main>
 """ + scripts(sid, ["arcade.js", "thmap-data.js", "thmap-zh.js", "thmap.js"], ""))
-    w("xray.html", head(sid, "X-ray Camera") + f"""
-<main class="xr-page">
-  {BACK}
-  <div class="ar-head"><h1>💀 X-ray Camera{z("", "X 光相机")}</h1><button class="ar-th" id="thSw" type="button">中文</button></div>
-  <div class="xr-safe">🔒 Safe and private: the camera picture stays on this device. Nothing is uploaded, recorded or saved.
-    {z("", "安全私密：相机画面只在这台设备上，不会上传、录下或保存。")}</div>
-  <div class="xr-stage" id="stage">
-    <video id="cam" playsinline muted autoplay></video>
-    <canvas id="ov"></canvas>
-    <div class="xr-cover" id="cover">
-      <div style="font-size:64px" aria-hidden="true">🩻</div>
-      <p>Stand back so the camera sees your head, arms and hands.{z("", "站远一点，让相机看到你的头、手臂和手。")}</p>
-      <button class="xr-btn go" id="startBtn" type="button">📷 Start the X-ray{z("", "开始 X 光")}</button>
-      <button class="xr-btn" id="demoBtn" type="button">🦴 No camera? Watch a demo{z("", "没有相机？看示范")}</button>
-    </div>
-  </div>
-  <p class="xr-msg" id="msg" aria-live="polite"></p>
-  <div class="xr-btns">
-    <button class="xr-btn on" id="labBtn" type="button">🏷️ Bone names{z("", "骨头名称")}</button>
-    <button class="xr-btn" id="flipBtn" type="button">🔄 Switch camera{z("", "换相机")}</button>
-    <button class="xr-btn" id="stopBtn" type="button">⏹️ Stop{z("", "停止")}</button>
-  </div>
-  <h2>Bones you can see{z("", "你能看到的骨头")}</h2>
-  <div class="xr-bones" id="boneList"></div>
-  <p class="footer">Made by Roy · Move your arms, wave your hands and open your mouth to watch your bones move.</p>
-</main>
-""" + scripts(sid, ["skeleton.js"], ""))
     print("built", folder)
 
 
