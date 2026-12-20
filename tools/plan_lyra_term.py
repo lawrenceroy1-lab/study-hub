@@ -1,11 +1,11 @@
-"""Lyra from 3 Jan 2027 (Lawrence, 20 Dec): no repeats. Every chapter she has not had yet is used exactly once, in book order
+"""Lyra from 3 Jan 2027 (Lawrence, 20 Dec): no repeats. Holiday from 10 Dec (last class 9 Dec), so work set 10 Dec on was not done and is planned again. Every chapter she has not had yet is used exactly once, in book order
 per subject, subjects interleaved so they move on evenly. Short chapters of the same unit are joined into one module of
 about 10 minutes. Class days get 2 modules, homework days 1. Run, then build_quizzes.py. Rerunnable (rebuilds from START)."""
 import json, glob, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_quizzes import en_words
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site', 'data', 'lyra')
-START, DONE_BEFORE = '2027-01-03', '2026-12-18'
+START, DONE_BEFORE = '2027-01-03', '2026-12-10'
 SUBJ = [('Maths', '数学', '🧮', r'^M'), ('Science', '科学', '🔬', r'^[CDEF]\d'), ('Geography', '地理', '🗺️', r'^GE')]
 WORDS = 450
 mb = json.load(open(os.path.join(ROOT, 'mainbook.json'))); chs = {c['code']: c for c in mb['chapters']}

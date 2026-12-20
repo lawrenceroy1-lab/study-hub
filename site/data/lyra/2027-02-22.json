@@ -10,18 +10,109 @@
  },
  "days": [
   {
+   "date": "2027-02-22",
+   "kind": "homework",
+   "title": {
+    "en": "Geography",
+    "zh": "地理"
+   },
+   "book": [
+    "GE14"
+   ],
+   "activities": [
+    "lt-20270222-1",
+    "l-20270222-day"
+   ],
+   "message": {
+    "en": "⏱ About 8 minutes. 1) Geography: Urbanisation and Megacities: read the pages (about 4 min), then the 3-question quiz. 2) Day quiz: 3 questions, 5 from each module.",
+    "zh": "⏱ 大约 8 分钟。1）地理：城市化和特大城市：读页面（大约 4 分钟），然后做 3 道题的小测。2）今日小测：3 道题，每个单元 5 道。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Geography: Urbanisation and Megacities",
+      "zh": "地理：城市化和特大城市"
+     },
+     "icon": "🗺️",
+     "book": [
+      "GE14"
+     ],
+     "quiz": "lt-20270222-1",
+     "words": true,
+     "read": 4,
+     "min": 6
+    }
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "kind": "homework",
+   "title": {
+    "en": "Science",
+    "zh": "科学"
+   },
+   "book": [
+    "F6"
+   ],
+   "activities": [
+    "lt-20270223-1",
+    "l-20270223-day"
+   ],
+   "message": {
+    "en": "⏱ About 8 minutes. 1) Science: Variation and Inheritance: read the pages (about 4 min), then the 3-question quiz. 2) Day quiz: 3 questions, 5 from each module.",
+    "zh": "⏱ 大约 8 分钟。1）科学：变异和遗传：读页面（大约 4 分钟），然后做 3 道题的小测。2）今日小测：3 道题，每个单元 5 道。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Science: Variation and Inheritance",
+      "zh": "科学：变异和遗传"
+     },
+     "icon": "🔬",
+     "book": [
+      "F6"
+     ],
+     "quiz": "lt-20270223-1",
+     "words": true,
+     "read": 4,
+     "min": 6
+    }
+   ]
+  },
+  {
    "date": "2027-02-24",
    "kind": "workbook",
    "title": {
-    "en": "Class: Free day",
-    "zh": "上课：自由日"
+    "en": "Class: Maths",
+    "zh": "上课：数学"
    },
-   "book": [],
-   "activities": [],
+   "book": [
+    "ME5"
+   ],
+   "activities": [
+    "lt-20270224-1",
+    "l-20270224-day"
+   ],
    "message": {
-    "en": "No new work today. Use the time to go back over anything you found hard.",
-    "zh": "今天没有新内容。用这段时间复习你觉得难的地方。"
-   }
+    "en": "⏱ About 9 minutes. 1) Maths: Solve Inequalities: read the pages (about 3 min), then the 5-question quiz. 2) Class quiz: 6 questions, 5 from each module plus 1 new ones.",
+    "zh": "⏱ 大约 9 分钟。1）数学：解不等式：读页面（大约 3 分钟），然后做 5 道题的小测。2）课堂小测：6 道题，每个单元 5 道再加 1 道新题。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Maths: Solve Inequalities",
+      "zh": "数学：解不等式"
+     },
+     "icon": "🧮",
+     "book": [
+      "ME5"
+     ],
+     "quiz": "lt-20270224-1",
+     "words": true,
+     "read": 3,
+     "min": 6
+    }
+   ]
   },
   {
    "date": "2027-02-28",
@@ -38,36 +129,762 @@
    }
   }
  ],
- "activities": [],
+ "activities": [
+  {
+   "id": "lt-20270222-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Urbanisation and Megacities",
+    "zh": "小测：城市化和特大城市"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Urbanisation and Megacities.",
+    "zh": "我现在能回答关于城市化和特大城市的问题。"
+   },
+   "questions": [
+    {
+     "q": "Urbanisation means...",
+     "qzh": "城市化是……",
+     "options": [
+      "a growing share of people living in cities",
+      "people moving to farms"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a growing share of people living in cities": "住在城市的人所占比例增长",
+      "people moving to farms": "人们搬到农场"
+     },
+     "why": {
+      "en": "More and more people live in urban areas.",
+      "zh": "越来越多的人住在城市地区。"
+     },
+     "wrong": {
+      "people moving to farms": {
+       "en": "That is the opposite: moving to the countryside.",
+       "zh": "那是相反的：搬到农村。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "How many people does a megacity have?",
+     "qzh": "特大城市有多少人？",
+     "options": [
+      "more than 10 million",
+      "more than 1 million"
+     ],
+     "answer": 0,
+     "ozh": {
+      "more than 10 million": "超过 1000 万",
+      "more than 1 million": "超过 100 万"
+     },
+     "why": {
+      "en": "The definition is over 10 million.",
+      "zh": "定义是超过 1000 万。"
+     },
+     "wrong": {
+      "more than 1 million": {
+       "en": "1 million makes a \"million city\", not a megacity.",
+       "zh": "100 万叫 \"百万城市\"，不是特大城市。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "How does a Skytrain help a city?",
+     "qzh": "轻轨怎样帮助城市？",
+     "options": [
+      "Fewer cars, less traffic and pollution",
+      "It makes the city bigger"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Fewer cars, less traffic and pollution": "车少了，交通和污染减少",
+      "It makes the city bigger": "让城市变大"
+     },
+     "why": {
+      "en": "Mass transit carries many people without cars.",
+      "zh": "公共交通不用汽车就能运很多人。"
+     },
+     "wrong": {
+      "It makes the city bigger": {
+       "en": "It helps people move, not grow the area.",
+       "zh": "它帮助人出行，不是扩大面积。"
+      }
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "lt-20270223-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Variation and Inheritance",
+    "zh": "小测：变异和遗传"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Variation and Inheritance.",
+    "zh": "我现在能回答关于变异和遗传的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which is environmental variation?",
+     "qzh": "哪个是环境变异？",
+     "options": [
+      "a scar",
+      "blood group"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a scar": "伤疤",
+      "blood group": "血型"
+     },
+     "why": {
+      "en": "A scar comes from an injury, not your genes.",
+      "zh": "伤疤来自受伤，不是基因。"
+     },
+     "wrong": {
+      "blood group": {
+       "en": "Blood group is inherited from your parents.",
+       "zh": "血型遗传自父母。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "How many chromosomes are in a normal human body cell?",
+     "qzh": "正常人体细胞有多少条染色体？",
+     "options": [
+      "46",
+      "23"
+     ],
+     "answer": 0,
+     "ozh": {
+      "23": "23",
+      "46": "46"
+     },
+     "why": {
+      "en": "46 chromosomes in 23 pairs.",
+      "zh": "46 条染色体，组成 23 对。"
+     },
+     "wrong": {
+      "23": {
+       "en": "23 is the number of PAIRS (or the number in a sex cell).",
+       "zh": "23 是对数（或生殖细胞里的数目）。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Who proposed the theory of natural selection?",
+     "qzh": "谁提出了自然选择理论？",
+     "options": [
+      "Charles Darwin",
+      "Isaac Newton"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Charles Darwin": "达尔文",
+      "Isaac Newton": "牛顿"
+     },
+     "why": {
+      "en": "Darwin published \"On the Origin of Species\" in 1859.",
+      "zh": "达尔文在 1859 年出版了《物种起源》。"
+     },
+     "wrong": {
+      "Isaac Newton": {
+       "en": "Newton worked on forces and gravity.",
+       "zh": "牛顿研究力和引力。"
+      }
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "lt-20270224-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Solve Inequalities",
+    "zh": "小测：解不等式"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Solve Inequalities.",
+    "zh": "我现在能回答关于解不等式的问题。"
+   },
+   "questions": [
+    {
+     "q": "Solve 3x + 4 > 19",
+     "qzh": "解不等式 3x + 4 > 19",
+     "options": [
+      "x > 23/3",
+      "x > 15",
+      "x > 5",
+      "x = 5"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Solve like an equation: 3x > 15, so x > 5.",
+      "zh": "像方程一样解：3x > 15，所以 x > 5。"
+     },
+     "wrong": {
+      "x > 23/3": {
+       "en": "Subtract 4 from both sides, do not add.",
+       "zh": "两边减 4，不是加。"
+      },
+      "x > 15": {
+       "en": "Then divide both sides by 3.",
+       "zh": "然后两边除以 3。"
+      },
+      "x = 5": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Solve 5x + 1 > 2x + 13",
+     "qzh": "解不等式 5x + 1 > 2x + 13",
+     "options": [
+      "x > 12/7",
+      "x > 14/3",
+      "x > 4",
+      "x = 4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3x + 1 > 13 → 3x > 12 → x > 4.",
+      "zh": "3x + 1 > 13 → 3x > 12 → x > 4。"
+     },
+     "wrong": {
+      "x > 12/7": {
+       "en": "Subtract 2x: 5x − 2x = 3x.",
+       "zh": "减 2x：5x − 2x = 3x。"
+      },
+      "x > 14/3": {
+       "en": "Subtract 1, do not add.",
+       "zh": "减 1，不是加。"
+      },
+      "x = 4": {
+       "en": "Keep the inequality sign.",
+       "zh": "保留不等号。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Solve 7x + 2 ≤ 3x + 18",
+     "qzh": "解不等式 7x + 2 ≤ 3x + 18",
+     "options": [
+      "x ≤ 1.6",
+      "x ≤ 4",
+      "x ≤ 5",
+      "x = 4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "4x + 2 ≤ 18 → 4x ≤ 16 → x ≤ 4.",
+      "zh": "4x + 2 ≤ 18 → 4x ≤ 16 → x ≤ 4。"
+     },
+     "wrong": {
+      "x ≤ 1.6": {
+       "en": "Subtract 3x: 7x − 3x = 4x.",
+       "zh": "减 3x：7x − 3x = 4x。"
+      },
+      "x ≤ 5": {
+       "en": "Subtract 2, do not add.",
+       "zh": "减 2，不是加。"
+      },
+      "x = 4": {
+       "en": "Keep the inequality sign.",
+       "zh": "保留不等号。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Solve 4x + 3 ≥ 23",
+     "qzh": "解不等式 4x + 3 ≥ 23",
+     "options": [
+      "x ≥ 5",
+      "x ≥ 6.5",
+      "x ≥ 20",
+      "x = 5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Solve like an equation: 4x ≥ 20, so x ≥ 5.",
+      "zh": "像方程一样解：4x ≥ 20，所以 x ≥ 5。"
+     },
+     "wrong": {
+      "x ≥ 6.5": {
+       "en": "Subtract 3 from both sides, do not add.",
+       "zh": "两边减 3，不是加。"
+      },
+      "x ≥ 20": {
+       "en": "Then divide both sides by 4.",
+       "zh": "然后两边除以 4。"
+      },
+      "x = 5": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Solve 5x + 2 ≤ 12",
+     "qzh": "解不等式 5x + 2 ≤ 12",
+     "options": [
+      "x ≤ 2.8",
+      "x ≤ 10",
+      "x = 2",
+      "x ≤ 2"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Solve like an equation: 5x ≤ 10, so x ≤ 2.",
+      "zh": "像方程一样解：5x ≤ 10，所以 x ≤ 2。"
+     },
+     "wrong": {
+      "x ≤ 2.8": {
+       "en": "Subtract 2 from both sides, do not add.",
+       "zh": "两边减 2，不是加。"
+      },
+      "x ≤ 10": {
+       "en": "Then divide both sides by 5.",
+       "zh": "然后两边除以 5。"
+      },
+      "x = 2": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "l-20270222-day",
+   "type": "hwquiz",
+   "icon": "🏁",
+   "classQuiz": true,
+   "dayQuiz": true,
+   "newQs": 0,
+   "title": {
+    "en": "Day quiz: 5 from each module",
+    "zh": "今日小测：每个单元 5 道"
+   },
+   "subtitle": {
+    "en": "3 questions. The ones you get wrong come back at the end.",
+    "zh": "3 道题。做错的题最后会再出现。"
+   },
+   "intro": {
+    "en": "5 questions from each module you studied today. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题。先自己作答。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on everything I studied today.",
+    "zh": "我现在能回答今天学过的所有内容。"
+   },
+   "questions": [
+    {
+     "q": "Urbanisation means...",
+     "qzh": "城市化是……",
+     "options": [
+      "a growing share of people living in cities",
+      "people moving to farms"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a growing share of people living in cities": "住在城市的人所占比例增长",
+      "people moving to farms": "人们搬到农场"
+     },
+     "why": {
+      "en": "More and more people live in urban areas.",
+      "zh": "越来越多的人住在城市地区。"
+     },
+     "wrong": {
+      "people moving to farms": {
+       "en": "That is the opposite: moving to the countryside.",
+       "zh": "那是相反的：搬到农村。"
+      }
+     }
+    },
+    {
+     "q": "How many people does a megacity have?",
+     "qzh": "特大城市有多少人？",
+     "options": [
+      "more than 10 million",
+      "more than 1 million"
+     ],
+     "answer": 0,
+     "ozh": {
+      "more than 10 million": "超过 1000 万",
+      "more than 1 million": "超过 100 万"
+     },
+     "why": {
+      "en": "The definition is over 10 million.",
+      "zh": "定义是超过 1000 万。"
+     },
+     "wrong": {
+      "more than 1 million": {
+       "en": "1 million makes a \"million city\", not a megacity.",
+       "zh": "100 万叫 \"百万城市\"，不是特大城市。"
+      }
+     }
+    },
+    {
+     "q": "How does a Skytrain help a city?",
+     "qzh": "轻轨怎样帮助城市？",
+     "options": [
+      "Fewer cars, less traffic and pollution",
+      "It makes the city bigger"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Fewer cars, less traffic and pollution": "车少了，交通和污染减少",
+      "It makes the city bigger": "让城市变大"
+     },
+     "why": {
+      "en": "Mass transit carries many people without cars.",
+      "zh": "公共交通不用汽车就能运很多人。"
+     },
+     "wrong": {
+      "It makes the city bigger": {
+       "en": "It helps people move, not grow the area.",
+       "zh": "它帮助人出行，不是扩大面积。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "l-20270223-day",
+   "type": "hwquiz",
+   "icon": "🏁",
+   "classQuiz": true,
+   "dayQuiz": true,
+   "newQs": 0,
+   "title": {
+    "en": "Day quiz: 5 from each module",
+    "zh": "今日小测：每个单元 5 道"
+   },
+   "subtitle": {
+    "en": "3 questions. The ones you get wrong come back at the end.",
+    "zh": "3 道题。做错的题最后会再出现。"
+   },
+   "intro": {
+    "en": "5 questions from each module you studied today. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题。先自己作答。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on everything I studied today.",
+    "zh": "我现在能回答今天学过的所有内容。"
+   },
+   "questions": [
+    {
+     "q": "Which is environmental variation?",
+     "qzh": "哪个是环境变异？",
+     "options": [
+      "a scar",
+      "blood group"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a scar": "伤疤",
+      "blood group": "血型"
+     },
+     "why": {
+      "en": "A scar comes from an injury, not your genes.",
+      "zh": "伤疤来自受伤，不是基因。"
+     },
+     "wrong": {
+      "blood group": {
+       "en": "Blood group is inherited from your parents.",
+       "zh": "血型遗传自父母。"
+      }
+     }
+    },
+    {
+     "q": "How many chromosomes are in a normal human body cell?",
+     "qzh": "正常人体细胞有多少条染色体？",
+     "options": [
+      "46",
+      "23"
+     ],
+     "answer": 0,
+     "ozh": {
+      "23": "23",
+      "46": "46"
+     },
+     "why": {
+      "en": "46 chromosomes in 23 pairs.",
+      "zh": "46 条染色体，组成 23 对。"
+     },
+     "wrong": {
+      "23": {
+       "en": "23 is the number of PAIRS (or the number in a sex cell).",
+       "zh": "23 是对数（或生殖细胞里的数目）。"
+      }
+     }
+    },
+    {
+     "q": "Who proposed the theory of natural selection?",
+     "qzh": "谁提出了自然选择理论？",
+     "options": [
+      "Charles Darwin",
+      "Isaac Newton"
+     ],
+     "answer": 0,
+     "ozh": {
+      "Charles Darwin": "达尔文",
+      "Isaac Newton": "牛顿"
+     },
+     "why": {
+      "en": "Darwin published \"On the Origin of Species\" in 1859.",
+      "zh": "达尔文在 1859 年出版了《物种起源》。"
+     },
+     "wrong": {
+      "Isaac Newton": {
+       "en": "Newton worked on forces and gravity.",
+       "zh": "牛顿研究力和引力。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "l-20270224-day",
+   "type": "hwquiz",
+   "icon": "🏁",
+   "classQuiz": true,
+   "dayQuiz": true,
+   "newQs": 1,
+   "title": {
+    "en": "Class quiz: 5 from each module + 1 new question",
+    "zh": "课堂小测：每个单元 5 道 + 1 道新题"
+   },
+   "subtitle": {
+    "en": "6 questions. The ones you get wrong come back at the end.",
+    "zh": "6 道题。做错的题最后会再出现。"
+   },
+   "intro": {
+    "en": "5 questions from each module you studied today, plus 1 new question you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 1 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on everything I studied today.",
+    "zh": "我现在能回答今天学过的所有内容。"
+   },
+   "questions": [
+    {
+     "q": "Solve 3x + 4 > 19",
+     "qzh": "解不等式 3x + 4 > 19",
+     "options": [
+      "x > 23/3",
+      "x > 15",
+      "x > 5",
+      "x = 5"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Solve like an equation: 3x > 15, so x > 5.",
+      "zh": "像方程一样解：3x > 15，所以 x > 5。"
+     },
+     "wrong": {
+      "x > 23/3": {
+       "en": "Subtract 4 from both sides, do not add.",
+       "zh": "两边减 4，不是加。"
+      },
+      "x > 15": {
+       "en": "Then divide both sides by 3.",
+       "zh": "然后两边除以 3。"
+      },
+      "x = 5": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x + 1 > 2x + 13",
+     "qzh": "解不等式 5x + 1 > 2x + 13",
+     "options": [
+      "x > 12/7",
+      "x > 14/3",
+      "x > 4",
+      "x = 4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3x + 1 > 13 → 3x > 12 → x > 4.",
+      "zh": "3x + 1 > 13 → 3x > 12 → x > 4。"
+     },
+     "wrong": {
+      "x > 12/7": {
+       "en": "Subtract 2x: 5x − 2x = 3x.",
+       "zh": "减 2x：5x − 2x = 3x。"
+      },
+      "x > 14/3": {
+       "en": "Subtract 1, do not add.",
+       "zh": "减 1，不是加。"
+      },
+      "x = 4": {
+       "en": "Keep the inequality sign.",
+       "zh": "保留不等号。"
+      }
+     }
+    },
+    {
+     "q": "Solve 7x + 2 ≤ 3x + 18",
+     "qzh": "解不等式 7x + 2 ≤ 3x + 18",
+     "options": [
+      "x ≤ 1.6",
+      "x ≤ 4",
+      "x ≤ 5",
+      "x = 4"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "4x + 2 ≤ 18 → 4x ≤ 16 → x ≤ 4.",
+      "zh": "4x + 2 ≤ 18 → 4x ≤ 16 → x ≤ 4。"
+     },
+     "wrong": {
+      "x ≤ 1.6": {
+       "en": "Subtract 3x: 7x − 3x = 4x.",
+       "zh": "减 3x：7x − 3x = 4x。"
+      },
+      "x ≤ 5": {
+       "en": "Subtract 2, do not add.",
+       "zh": "减 2，不是加。"
+      },
+      "x = 4": {
+       "en": "Keep the inequality sign.",
+       "zh": "保留不等号。"
+      }
+     }
+    },
+    {
+     "q": "Solve 4x + 3 ≥ 23",
+     "qzh": "解不等式 4x + 3 ≥ 23",
+     "options": [
+      "x ≥ 5",
+      "x ≥ 6.5",
+      "x ≥ 20",
+      "x = 5"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Solve like an equation: 4x ≥ 20, so x ≥ 5.",
+      "zh": "像方程一样解：4x ≥ 20，所以 x ≥ 5。"
+     },
+     "wrong": {
+      "x ≥ 6.5": {
+       "en": "Subtract 3 from both sides, do not add.",
+       "zh": "两边减 3，不是加。"
+      },
+      "x ≥ 20": {
+       "en": "Then divide both sides by 4.",
+       "zh": "然后两边除以 4。"
+      },
+      "x = 5": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x + 2 ≤ 12",
+     "qzh": "解不等式 5x + 2 ≤ 12",
+     "options": [
+      "x ≤ 2.8",
+      "x ≤ 10",
+      "x = 2",
+      "x ≤ 2"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Solve like an equation: 5x ≤ 10, so x ≤ 2.",
+      "zh": "像方程一样解：5x ≤ 10，所以 x ≤ 2。"
+     },
+     "wrong": {
+      "x ≤ 2.8": {
+       "en": "Subtract 2 from both sides, do not add.",
+       "zh": "两边减 2，不是加。"
+      },
+      "x ≤ 10": {
+       "en": "Then divide both sides by 5.",
+       "zh": "然后两边除以 5。"
+      },
+      "x = 2": {
+       "en": "Keep the inequality sign: the answer is a range of numbers.",
+       "zh": "保留不等号：答案是一个范围。"
+      }
+     }
+    },
+    {
+     "q": "Solve 6x + 4 < 4x + 1",
+     "qzh": "解不等式 6x + 4 < 4x + 1",
+     "options": [
+      "x < −0.3",
+      "x < 2.5",
+      "x = −1.5",
+      "x < −1.5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "2x + 4 < 1 → 2x < -3 → x < −1.5.",
+      "zh": "2x + 4 < 1 → 2x < -3 → x < −1.5。"
+     },
+     "wrong": {
+      "x < −0.3": {
+       "en": "Subtract 4x: 6x − 4x = 2x.",
+       "zh": "减 4x：6x − 4x = 2x。"
+      },
+      "x < 2.5": {
+       "en": "Subtract 4, do not add.",
+       "zh": "减 4，不是加。"
+      },
+      "x = −1.5": {
+       "en": "Keep the inequality sign.",
+       "zh": "保留不等号。"
+      }
+     }
+    }
+   ]
+  }
+ ],
  "parked": [
-  {
-   "date": "2027-02-22",
-   "kind": "homework",
-   "title": {
-    "en": "Free day",
-    "zh": "自由日"
-   },
-   "book": [],
-   "activities": [],
-   "message": {
-    "en": "No new work today. Use the time to go back over anything you found hard.",
-    "zh": "今天没有新内容。用这段时间复习你觉得难的地方。"
-   }
-  },
-  {
-   "date": "2027-02-23",
-   "kind": "homework",
-   "title": {
-    "en": "Free day",
-    "zh": "自由日"
-   },
-   "book": [],
-   "activities": [],
-   "message": {
-    "en": "No new work today. Use the time to go back over anything you found hard.",
-    "zh": "今天没有新内容。用这段时间复习你觉得难的地方。"
-   }
-  },
   {
    "date": "2027-02-25",
    "kind": "homework",

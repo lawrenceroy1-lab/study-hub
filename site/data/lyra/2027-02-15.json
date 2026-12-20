@@ -10,105 +10,3419 @@
  },
  "days": [
   {
-   "date": "2027-02-17",
-   "kind": "workbook",
-   "title": {
-    "en": "Class: Free day",
-    "zh": "上课：自由日"
-   },
-   "book": [],
-   "activities": [],
-   "message": {
-    "en": "No new work today. Use the time to go back over anything you found hard.",
-    "zh": "今天没有新内容。用这段时间复习你觉得难的地方。"
-   }
-  },
-  {
-   "date": "2027-02-21",
-   "kind": "workbook",
-   "title": {
-    "en": "Class: Free day",
-    "zh": "上课：自由日"
-   },
-   "book": [],
-   "activities": [],
-   "message": {
-    "en": "No new work today. Use the time to go back over anything you found hard.",
-    "zh": "今天没有新内容。用这段时间复习你觉得难的地方。"
-   }
-  }
- ],
- "activities": [],
- "parked": [
-  {
    "date": "2027-02-15",
    "kind": "homework",
    "title": {
-    "en": "Free day",
-    "zh": "自由日"
+    "en": "Science",
+    "zh": "科学"
    },
-   "book": [],
-   "activities": [],
+   "book": [
+    "F2"
+   ],
+   "activities": [
+    "lt-20270215-1",
+    "l-20270215-day"
+   ],
    "message": {
-    "en": "No new work today. Use the time to go back over anything you found hard.",
-    "zh": "今天没有新内容。用这段时间复习你觉得难的地方。"
-   }
+    "en": "⏱ About 23 minutes. 1) Science: Acids and Alkalis: read the pages (about 13 min), then the 10-question quiz. 2) Day quiz: 8 questions, 5 from each module plus 3 new ones.",
+    "zh": "⏱ 大约 23 分钟。1）科学：酸和碱：读页面（大约 13 分钟），然后做 10 道题的小测。2）今日小测：8 道题，每个单元 5 道再加 3 道新题。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Science: Acids and Alkalis",
+      "zh": "科学：酸和碱"
+     },
+     "icon": "🔬",
+     "book": [
+      "F2"
+     ],
+     "quiz": "lt-20270215-1",
+     "words": true,
+     "read": 13,
+     "min": 19
+    }
+   ]
   },
   {
    "date": "2027-02-16",
    "kind": "homework",
    "title": {
-    "en": "Free day",
-    "zh": "自由日"
+    "en": "Maths",
+    "zh": "数学"
    },
-   "book": [],
-   "activities": [],
+   "book": [
+    "MV3",
+    "MV4"
+   ],
+   "activities": [
+    "lt-20270216-1",
+    "l-20270216-day"
+   ],
    "message": {
-    "en": "No new work today. Use the time to go back over anything you found hard.",
-    "zh": "今天没有新内容。用这段时间复习你觉得难的地方。"
-   }
+    "en": "⏱ About 13 minutes. 1) Maths: Prisms and Volume + Metric Units of Mass and Capacity: read the pages (about 5 min), then the 5-question quiz. 2) Day quiz: 10 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 13 分钟。1）数学：棱柱与体积、质量和容量的公制单位：读页面（大约 5 分钟），然后做 5 道题的小测。2）今日小测：10 道题，每个单元 5 道再加 5 道新题。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Maths: Prisms and Volume + Metric Units of Mass and Capacity",
+      "zh": "数学：棱柱与体积、质量和容量的公制单位"
+     },
+     "icon": "🧮",
+     "book": [
+      "MV3",
+      "MV4"
+     ],
+     "quiz": "lt-20270216-1",
+     "words": true,
+     "read": 5,
+     "min": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-02-17",
+   "kind": "workbook",
+   "title": {
+    "en": "Class: Science · Maths",
+    "zh": "上课：科学·数学"
+   },
+   "book": [
+    "F3",
+    "MV5"
+   ],
+   "activities": [
+    "lt-20270217-1",
+    "lt-20270217-2",
+    "l-20270217-day"
+   ],
+   "message": {
+    "en": "⏱ About 17 minutes. 1) Science: Aerobic and Anaerobic Respiration: read the pages (about 4 min), then the 3-question quiz. 2) Maths: Density, Mass and Volume: read the pages (about 3 min), then the 5-question quiz. 3) Class quiz: 9 questions, 5 from each module plus 1 new ones.",
+    "zh": "⏱ 大约 17 分钟。1）科学：有氧呼吸和无氧呼吸：读页面（大约 4 分钟），然后做 3 道题的小测。2）数学：密度、质量与体积：读页面（大约 3 分钟），然后做 5 道题的小测。3）课堂小测：9 道题，每个单元 5 道再加 1 道新题。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Science: Aerobic and Anaerobic Respiration",
+      "zh": "科学：有氧呼吸和无氧呼吸"
+     },
+     "icon": "🔬",
+     "book": [
+      "F3"
+     ],
+     "quiz": "lt-20270217-1",
+     "words": true,
+     "read": 4,
+     "min": 6
+    },
+    {
+     "subject": {
+      "en": "Maths: Density, Mass and Volume",
+      "zh": "数学：密度、质量与体积"
+     },
+     "icon": "🧮",
+     "book": [
+      "MV5"
+     ],
+     "quiz": "lt-20270217-2",
+     "words": true,
+     "read": 3,
+     "min": 6
+    }
+   ]
   },
   {
    "date": "2027-02-18",
    "kind": "homework",
    "title": {
-    "en": "Free day",
-    "zh": "自由日"
+    "en": "Geography",
+    "zh": "地理"
    },
-   "book": [],
-   "activities": [],
+   "book": [
+    "GE13"
+   ],
+   "activities": [
+    "lt-20270218-1",
+    "l-20270218-day"
+   ],
    "message": {
-    "en": "No new work today. Use the time to go back over anything you found hard.",
-    "zh": "今天没有新内容。用这段时间复习你觉得难的地方。"
-   }
+    "en": "⏱ About 9 minutes. 1) Geography: Population and Migration: read the pages (about 5 min), then the 3-question quiz. 2) Day quiz: 3 questions, 5 from each module.",
+    "zh": "⏱ 大约 9 分钟。1）地理：人口和迁移：读页面（大约 5 分钟），然后做 3 道题的小测。2）今日小测：3 道题，每个单元 5 道。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Geography: Population and Migration",
+      "zh": "地理：人口和迁移"
+     },
+     "icon": "🗺️",
+     "book": [
+      "GE13"
+     ],
+     "quiz": "lt-20270218-1",
+     "words": true,
+     "read": 5,
+     "min": 7
+    }
+   ]
   },
   {
    "date": "2027-02-19",
    "kind": "homework",
    "title": {
-    "en": "Free day",
-    "zh": "自由日"
+    "en": "Science",
+    "zh": "科学"
    },
-   "book": [],
-   "activities": [],
+   "book": [
+    "F4"
+   ],
+   "activities": [
+    "lt-20270219-1",
+    "l-20270219-day"
+   ],
    "message": {
-    "en": "No new work today. Use the time to go back over anything you found hard.",
-    "zh": "今天没有新内容。用这段时间复习你觉得难的地方。"
-   }
+    "en": "⏱ About 8 minutes. 1) Science: Flowers and Plant Reproduction: read the pages (about 4 min), then the 3-question quiz. 2) Day quiz: 3 questions, 5 from each module.",
+    "zh": "⏱ 大约 8 分钟。1）科学：花和植物的繁殖：读页面（大约 4 分钟），然后做 3 道题的小测。2）今日小测：3 道题，每个单元 5 道。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Science: Flowers and Plant Reproduction",
+      "zh": "科学：花和植物的繁殖"
+     },
+     "icon": "🔬",
+     "book": [
+      "F4"
+     ],
+     "quiz": "lt-20270219-1",
+     "words": true,
+     "read": 4,
+     "min": 6
+    }
+   ]
   },
   {
    "date": "2027-02-20",
    "kind": "homework",
    "title": {
-    "en": "Free day",
-    "zh": "自由日"
+    "en": "Maths",
+    "zh": "数学"
    },
-   "book": [],
-   "activities": [],
+   "book": [
+    "ME1",
+    "ME2"
+   ],
+   "activities": [
+    "lt-20270220-1",
+    "l-20270220-day"
+   ],
    "message": {
-    "en": "No new work today. Use the time to go back over anything you found hard.",
-    "zh": "今天没有新内容。用这段时间复习你觉得难的地方。"
-   }
+    "en": "⏱ About 13 minutes. 1) Maths: Solve 1- and 2-Step Equations + Harder and Fractional Equations: read the pages (about 5 min), then the 5-question quiz. 2) Day quiz: 10 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 13 分钟。1）数学：解一步和两步方程、较难的方程和分数方程：读页面（大约 5 分钟），然后做 5 道题的小测。2）今日小测：10 道题，每个单元 5 道再加 5 道新题。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Maths: Solve 1- and 2-Step Equations + Harder and Fractional Equations",
+      "zh": "数学：解一步和两步方程、较难的方程和分数方程"
+     },
+     "icon": "🧮",
+     "book": [
+      "ME1",
+      "ME2"
+     ],
+     "quiz": "lt-20270220-1",
+     "words": true,
+     "read": 5,
+     "min": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "kind": "workbook",
+   "title": {
+    "en": "Class: Science · Maths",
+    "zh": "上课：科学·数学"
+   },
+   "book": [
+    "F5",
+    "ME3",
+    "ME4"
+   ],
+   "activities": [
+    "lt-20270221-1",
+    "lt-20270221-2",
+    "l-20270221-day"
+   ],
+   "message": {
+    "en": "⏱ About 22 minutes. 1) Science: Food Chains, Food Webs and Ecosystems: read the pages (about 5 min), then the 3-question quiz. 2) Maths: Form Equations and Unknowns on Both Sides + Inequalities and Number Lines: read the pages (about 5 min), then the 5-question quiz. 3) Class quiz: 13 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 22 分钟。1）科学：食物链、食物网和生态系统：读页面（大约 5 分钟），然后做 3 道题的小测。2）数学：列方程与两边都有未知数、不等式与数轴：读页面（大约 5 分钟），然后做 5 道题的小测。3）课堂小测：13 道题，每个单元 5 道再加 5 道新题。"
+   },
+   "modules": [
+    {
+     "subject": {
+      "en": "Science: Food Chains, Food Webs and Ecosystems",
+      "zh": "科学：食物链、食物网和生态系统"
+     },
+     "icon": "🔬",
+     "book": [
+      "F5"
+     ],
+     "quiz": "lt-20270221-1",
+     "words": true,
+     "read": 5,
+     "min": 7
+    },
+    {
+     "subject": {
+      "en": "Maths: Form Equations and Unknowns on Both Sides + Inequalities and Number Lines",
+      "zh": "数学：列方程与两边都有未知数、不等式与数轴"
+     },
+     "icon": "🧮",
+     "book": [
+      "ME3",
+      "ME4"
+     ],
+     "quiz": "lt-20270221-2",
+     "words": true,
+     "read": 5,
+     "min": 8
+    }
+   ]
   }
- ]
+ ],
+ "activities": [
+  {
+   "id": "lt-20270215-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Acids and Alkalis",
+    "zh": "小测：酸和碱"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Acids and Alkalis.",
+    "zh": "我现在能回答关于酸和碱的问题。"
+   },
+   "questions": [
+    {
+     "q": "A solution with pH 7 is...",
+     "qzh": "pH 为 7 的溶液是……",
+     "options": [
+      "neutral",
+      "an acid",
+      "an alkali"
+     ],
+     "answer": 0,
+     "ozh": {
+      "neutral": "中性",
+      "an acid": "酸性",
+      "an alkali": "碱性"
+     },
+     "why": {
+      "en": "pH 7 is exactly in the middle of the scale: neither acid nor alkali, so neutral. Pure water is pH 7.",
+      "zh": "pH 7 正好在中间：既不是酸也不是碱，所以是中性。纯水的 pH 是 7。"
+     },
+     "wrong": {
+      "an acid": {
+       "en": "Acids are BELOW 7.",
+       "zh": "酸的 pH 小于 7。"
+      },
+      "an alkali": {
+       "en": "Alkalis are ABOVE 7.",
+       "zh": "碱的 pH 大于 7。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "An alkali is dropped on red litmus paper. What colour does it turn?",
+     "qzh": "把碱滴在红色石蕊试纸上，它会变成什么颜色？",
+     "options": [
+      "blue",
+      "it stays red",
+      "green"
+     ],
+     "answer": 0,
+     "ozh": {
+      "blue": "蓝色",
+      "it stays red": "保持红色",
+      "green": "绿色"
+     },
+     "why": {
+      "en": "Alkalis turn red litmus blue.",
+      "zh": "碱让红色石蕊变蓝。"
+     },
+     "wrong": {
+      "it stays red": {
+       "en": "Red litmus stays red with an ACID. An alkali turns it blue.",
+       "zh": "遇到酸，红色石蕊保持红色。遇到碱会变蓝。"
+      },
+      "green": {
+       "en": "Litmus only goes red or blue. Green is the universal indicator colour for neutral.",
+       "zh": "石蕊只会变红或变蓝。绿色是通用指示剂的中性颜色。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "What are the products when an acid reacts with an alkali?",
+     "qzh": "酸和碱反应的产物是什么？",
+     "options": [
+      "a salt and water",
+      "only a gas",
+      "a stronger acid"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a salt and water": "盐和水",
+      "only a gas": "只有一种气体",
+      "a stronger acid": "更强的酸"
+     },
+     "why": {
+      "en": "Neutralisation always makes a salt and water.",
+      "zh": "中和反应总是生成盐和水。"
+     },
+     "wrong": {
+      "only a gas": {
+       "en": "No gas is made when an acid meets an alkali. (Acids with metals or carbonates make gases.)",
+       "zh": "酸和碱反应不产生气体。（酸和金属或碳酸盐反应才会产生气体。）"
+      },
+      "a stronger acid": {
+       "en": "The acid is cancelled out, so the pH moves towards 7, not stronger.",
+       "zh": "酸被抵消了，所以 pH 向 7 靠近，不会更强。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Which is an alkali found at home?",
+     "options": [
+      "vinegar",
+      "soap",
+      "lemon juice"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Soap is an alkali.",
+      "zh": "肥皂是碱。"
+     },
+     "wrong": {
+      "vinegar": {
+       "en": "Vinegar is an acid.",
+       "zh": "醋是酸。"
+      },
+      "lemon juice": {
+       "en": "Lemon juice is an acid.",
+       "zh": "柠檬汁是酸。"
+      }
+     },
+     "qzh": "哪个是家里的碱？",
+     "ozh": {
+      "vinegar": "醋",
+      "soap": "肥皂",
+      "lemon juice": "柠檬汁"
+     },
+     "auto": true
+    },
+    {
+     "q": "Why are fizzy sugary drinks bad for teeth?",
+     "options": [
+      "they are alkalis",
+      "they are cold",
+      "they are acidic and wear enamel"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Acid attacks tooth enamel.",
+      "zh": "酸会侵蚀牙釉质。"
+     },
+     "wrong": {
+      "they are alkalis": {
+       "en": "Cola is acidic, about pH 2.5.",
+       "zh": "可乐是酸性的，pH 约 2.5。"
+      },
+      "they are cold": {
+       "en": "Temperature is not the main problem.",
+       "zh": "温度不是主要问题。"
+      }
+     },
+     "qzh": "为什么含糖汽水对牙齿不好？",
+     "ozh": {
+      "they are alkalis": "它们是碱",
+      "they are cold": "它们是冰的",
+      "they are acidic and wear enamel": "它们是酸性的，会侵蚀牙釉质"
+     },
+     "auto": true
+    },
+    {
+     "q": "Which gas is made when an acid reacts with magnesium?",
+     "options": [
+      "oxygen",
+      "carbon dioxide",
+      "hydrogen"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "acid + metal → salt + hydrogen.",
+      "zh": "酸 + 金属 → 盐 + 氢气。"
+     },
+     "wrong": {
+      "oxygen": {
+       "en": "The test gives a squeaky pop: hydrogen.",
+       "zh": "检验有尖锐噗声：是氢气。"
+      },
+      "carbon dioxide": {
+       "en": "That comes from acids and carbonates.",
+       "zh": "那是酸和碳酸盐反应产生的。"
+      }
+     },
+     "qzh": "酸和镁反应产生什么气体？",
+     "ozh": {
+      "oxygen": "氧气",
+      "carbon dioxide": "二氧化碳",
+      "hydrogen": "氢气"
+     },
+     "auto": true
+    },
+    {
+     "q": "What is the test for hydrogen?",
+     "options": [
+      "limewater turns milky",
+      "a lit splint gives a squeaky pop",
+      "a glowing splint relights"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Squeaky pop = hydrogen.",
+      "zh": "尖锐噗声 = 氢气。"
+     },
+     "wrong": {
+      "limewater turns milky": {
+       "en": "That tests for carbon dioxide.",
+       "zh": "那是检验二氧化碳的。"
+      },
+      "a glowing splint relights": {
+       "en": "That tests for oxygen.",
+       "zh": "那是检验氧气的。"
+      }
+     },
+     "qzh": "氢气怎样检验？",
+     "ozh": {
+      "limewater turns milky": "石灰水变浑浊",
+      "a lit splint gives a squeaky pop": "点燃的木条发出尖锐噗声",
+      "a glowing splint relights": "带火星的木条复燃"
+     },
+     "auto": true
+    },
+    {
+     "q": "Which metal does NOT react with dilute acid?",
+     "options": [
+      "magnesium",
+      "zinc",
+      "gold"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Gold is very unreactive.",
+      "zh": "金非常不活泼。"
+     },
+     "wrong": {
+      "magnesium": {
+       "en": "Magnesium fizzes strongly.",
+       "zh": "镁会剧烈冒泡。"
+      },
+      "zinc": {
+       "en": "Zinc reacts and fizzes.",
+       "zh": "锌会反应冒泡。"
+      }
+     },
+     "qzh": "哪种金属不和稀酸反应？",
+     "ozh": {
+      "magnesium": "镁",
+      "zinc": "锌",
+      "gold": "金"
+     },
+     "auto": true
+    },
+    {
+     "q": "What causes acid rain?",
+     "options": [
+      "salt in the sea",
+      "gases from burning coal and oil",
+      "too many trees"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Sulfur dioxide dissolves in rain.",
+      "zh": "二氧化硫溶在雨水里。"
+     },
+     "wrong": {
+      "salt in the sea": {
+       "en": "Sea salt does not make rain acidic like this.",
+       "zh": "海盐不会让雨这样变酸。"
+      },
+      "too many trees": {
+       "en": "Trees are harmed by acid rain.",
+       "zh": "树木受酸雨伤害。"
+      }
+     },
+     "qzh": "什么导致酸雨？",
+     "ozh": {
+      "salt in the sea": "海里的盐",
+      "gases from burning coal and oil": "燃烧煤和石油产生的气体",
+      "too many trees": "树太多"
+     },
+     "auto": true
+    },
+    {
+     "q": "What can acid rain do to statues?",
+     "options": [
+      "make them grow",
+      "wear the stone away",
+      "turn them to gold"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Acid slowly dissolves marble.",
+      "zh": "酸慢慢溶解大理石。"
+     },
+     "wrong": {
+      "make them grow": {
+       "en": "Statues cannot grow.",
+       "zh": "雕像不会长大。"
+      },
+      "turn them to gold": {
+       "en": "Acid dissolves stone.",
+       "zh": "酸会溶解石头。"
+      }
+     },
+     "qzh": "酸雨会对雕像造成什么影响？",
+     "ozh": {
+      "make them grow": "让它们长大",
+      "wear the stone away": "侵蚀石头",
+      "turn them to gold": "把它们变成金子"
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "10 questions, try as often as you like",
+    "zh": "10 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "lt-20270216-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Prisms and Volume + Metric Units of Mass and Capacity",
+    "zh": "小测：棱柱与体积、质量和容量的公制单位"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Prisms and Volume + Metric Units of Mass and Capacity.",
+    "zh": "我现在能回答关于棱柱与体积、质量和容量的公制单位的问题。"
+   },
+   "questions": [
+    {
+     "q": "Find the volume of a cuboid 5 cm by 4 cm by 3 cm.",
+     "qzh": "求 5 cm × 4 cm × 3 cm 长方体的体积。",
+     "options": [
+      "12 cm³",
+      "94 cm³",
+      "60 cm³",
+      "60 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Volume = length × width × height = 5 × 4 × 3 = 60 cm³.",
+      "zh": "体积 = 长 × 宽 × 高 = 5 × 4 × 3 = 60 cm³。"
+     },
+     "wrong": {
+      "12 cm³": {
+       "en": "Multiply the three lengths, do not add.",
+       "zh": "三个长度相乘，不是相加。"
+      },
+      "94 cm³": {
+       "en": "That is the surface area (cm²), not the volume.",
+       "zh": "那是表面积（cm²），不是体积。"
+      },
+      "60 cm²": {
+       "en": "Volume is in CUBIC units: cm³.",
+       "zh": "体积用立方单位：cm³。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Convert 2.5 kg to g.",
+     "qzh": "把 2.5 kg 换算成 g。",
+     "options": [
+      "0.0025 g",
+      "2500 g",
+      "25 g",
+      "2.5 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 kg = 1000 g, so 2.5 × 1000 = 2500 g.",
+      "zh": "1 kg = 1000 g，所以 2.5 × 1000 = 2500 g。"
+     },
+     "wrong": {
+      "0.0025 g": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "25 g": {
+       "en": "1 kg = 1000 g.",
+       "zh": "1 kg = 1000 g。"
+      },
+      "2.5 g": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "A prism has a cross-section of area 24 cm² and length 10 cm. Find its volume.",
+     "qzh": "一个棱柱的横截面面积是 24 cm²，长 10 cm。求体积。",
+     "options": [
+      "240 cm³",
+      "34 cm³",
+      "120 cm³",
+      "240 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Volume = cross-section area × length = 24 × 10 = 240 cm³.",
+      "zh": "体积 = 横截面积 × 长 = 24 × 10 = 240 cm³。"
+     },
+     "wrong": {
+      "34 cm³": {
+       "en": "Multiply the area by the length.",
+       "zh": "用面积乘以长度。"
+      },
+      "120 cm³": {
+       "en": "Do not halve. Volume of a prism = area of cross-section × length.",
+       "zh": "不要除以 2。棱柱体积 = 横截面积 × 长度。"
+      },
+      "240 cm²": {
+       "en": "Volume is in cm³.",
+       "zh": "体积用 cm³。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "A prism has a cross-section of area 36 cm² and length 5 cm. Find its volume.",
+     "qzh": "一个棱柱的横截面面积是 36 cm²，长 5 cm。求体积。",
+     "options": [
+      "41 cm³",
+      "90 cm³",
+      "180 cm³",
+      "180 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Volume = cross-section area × length = 36 × 5 = 180 cm³.",
+      "zh": "体积 = 横截面积 × 长 = 36 × 5 = 180 cm³。"
+     },
+     "wrong": {
+      "41 cm³": {
+       "en": "Multiply the area by the length.",
+       "zh": "用面积乘以长度。"
+      },
+      "90 cm³": {
+       "en": "Do not halve. Volume of a prism = area of cross-section × length.",
+       "zh": "不要除以 2。棱柱体积 = 横截面积 × 长度。"
+      },
+      "180 cm²": {
+       "en": "Volume is in cm³.",
+       "zh": "体积用 cm³。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Find the volume of a cuboid 10 cm by 3 cm by 2 cm.",
+     "qzh": "求 10 cm × 3 cm × 2 cm 长方体的体积。",
+     "options": [
+      "15 cm³",
+      "112 cm³",
+      "60 cm²",
+      "60 cm³"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Volume = length × width × height = 10 × 3 × 2 = 60 cm³.",
+      "zh": "体积 = 长 × 宽 × 高 = 10 × 3 × 2 = 60 cm³。"
+     },
+     "wrong": {
+      "15 cm³": {
+       "en": "Multiply the three lengths, do not add.",
+       "zh": "三个长度相乘，不是相加。"
+      },
+      "112 cm³": {
+       "en": "That is the surface area (cm²), not the volume.",
+       "zh": "那是表面积（cm²），不是体积。"
+      },
+      "60 cm²": {
+       "en": "Volume is in CUBIC units: cm³.",
+       "zh": "体积用立方单位：cm³。"
+      }
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "lt-20270217-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Aerobic and Anaerobic Respiration",
+    "zh": "小测：有氧呼吸和无氧呼吸"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Aerobic and Anaerobic Respiration.",
+    "zh": "我现在能回答关于有氧呼吸和无氧呼吸的问题。"
+   },
+   "questions": [
+    {
+     "q": "Where does aerobic respiration happen?",
+     "qzh": "有氧呼吸在哪里进行？",
+     "options": [
+      "mitochondria",
+      "nucleus"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mitochondria": "线粒体",
+      "nucleus": "细胞核"
+     },
+     "why": {
+      "en": "Mitochondria are the \"power stations\" of the cell.",
+      "zh": "线粒体是细胞的 \"发电站\"。"
+     },
+     "wrong": {
+      "nucleus": {
+       "en": "The nucleus holds DNA and controls the cell.",
+       "zh": "细胞核储存 DNA，控制细胞。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Which releases more energy from each glucose?",
+     "qzh": "哪种从每个葡萄糖释放的能量更多？",
+     "options": [
+      "aerobic",
+      "anaerobic"
+     ],
+     "answer": 0,
+     "ozh": {
+      "aerobic": "有氧呼吸",
+      "anaerobic": "无氧呼吸"
+     },
+     "why": {
+      "en": "Aerobic respiration breaks glucose down completely.",
+      "zh": "有氧呼吸把葡萄糖完全分解。"
+     },
+     "wrong": {
+      "anaerobic": {
+       "en": "Anaerobic only partly breaks glucose down, so less energy.",
+       "zh": "无氧只把葡萄糖部分分解，所以能量少。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Which gas makes bread rise?",
+     "qzh": "哪种气体让面包发起来？",
+     "options": [
+      "carbon dioxide",
+      "oxygen"
+     ],
+     "answer": 0,
+     "ozh": {
+      "carbon dioxide": "二氧化碳",
+      "oxygen": "氧气"
+     },
+     "why": {
+      "en": "Yeast releases carbon dioxide bubbles that get trapped in the dough.",
+      "zh": "酵母放出二氧化碳气泡，困在面团里。"
+     },
+     "wrong": {
+      "oxygen": {
+       "en": "Fermentation makes carbon dioxide, not oxygen.",
+       "zh": "发酵产生二氧化碳，不是氧气。"
+      }
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "lt-20270217-2",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Density, Mass and Volume",
+    "zh": "小测：密度、质量与体积"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Density, Mass and Volume.",
+    "zh": "我现在能回答关于密度、质量与体积的问题。"
+   },
+   "questions": [
+    {
+     "q": "A block has mass 60 g and volume 20 cm³. Find its density.",
+     "qzh": "一块物体质量 60 g，体积 20 cm³。求密度。",
+     "options": [
+      "1/3 g/cm³",
+      "3 g/cm³",
+      "1200 g/cm³",
+      "3 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Density = mass ÷ volume = 60 ÷ 20 = 3 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 60 ÷ 20 = 3 g/cm³。"
+     },
+     "wrong": {
+      "1/3 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "1200 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "3 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "A metal has density 2.7 g/cm³. Find the mass of 10 cm³ of it.",
+     "qzh": "一种金属密度 2.7 g/cm³。求 10 cm³ 的质量。",
+     "options": [
+      "100/27 g",
+      "12.7 g",
+      "27 cm³",
+      "27 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 2.7 × 10 = 27 g.",
+      "zh": "质量 = 密度 × 体积 = 2.7 × 10 = 27 g。"
+     },
+     "wrong": {
+      "100/27 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "12.7 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "27 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "A metal has density 8 g/cm³. Find the mass of 15 cm³ of it.",
+     "qzh": "一种金属密度 8 g/cm³。求 15 cm³ 的质量。",
+     "options": [
+      "1.875 g",
+      "23 g",
+      "120 cm³",
+      "120 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 8 × 15 = 120 g.",
+      "zh": "质量 = 密度 × 体积 = 8 × 15 = 120 g。"
+     },
+     "wrong": {
+      "1.875 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "23 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "120 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "A block has mass 45 g and volume 50 cm³. Find its density.",
+     "qzh": "一块物体质量 45 g，体积 50 cm³。求密度。",
+     "options": [
+      "10/9 g/cm³",
+      "2250 g/cm³",
+      "0.9 g/cm³",
+      "0.9 g"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Density = mass ÷ volume = 45 ÷ 50 = 0.9 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 45 ÷ 50 = 0.9 g/cm³。"
+     },
+     "wrong": {
+      "10/9 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "2250 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "0.9 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "A block has mass 54 g and volume 20 cm³. Find its density.",
+     "qzh": "一块物体质量 54 g，体积 20 cm³。求密度。",
+     "options": [
+      "2.7 g/cm³",
+      "10/27 g/cm³",
+      "1080 g/cm³",
+      "2.7 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Density = mass ÷ volume = 54 ÷ 20 = 2.7 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 54 ÷ 20 = 2.7 g/cm³。"
+     },
+     "wrong": {
+      "10/27 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "1080 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "2.7 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "lt-20270218-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Population and Migration",
+    "zh": "小测：人口和迁移"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Population and Migration.",
+    "zh": "我现在能回答关于人口和迁移的问题。"
+   },
+   "questions": [
+    {
+     "q": "Birth rate 20, death rate 8. Natural increase = ?",
+     "qzh": "出生率 20，死亡率 8。自然增长 = ？",
+     "options": [
+      "12 per 1000",
+      "28 per 1000"
+     ],
+     "answer": 0,
+     "ozh": {
+      "12 per 1000": "每 1000 人 12",
+      "28 per 1000": "每 1000 人 28"
+     },
+     "why": {
+      "en": "20 − 8 = 12 per 1000.",
+      "zh": "20 − 8 = 12（每 1000 人）。"
+     },
+     "wrong": {
+      "28 per 1000": {
+       "en": "Subtract, do not add.",
+       "zh": "要减，不是加。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "A pyramid with a narrow base and wide top shows...",
+     "qzh": "底窄顶宽的金字塔表示……",
+     "options": [
+      "an ageing population",
+      "a very young population"
+     ],
+     "answer": 0,
+     "ozh": {
+      "an ageing population": "人口老龄化",
+      "a very young population": "人口很年轻"
+     },
+     "why": {
+      "en": "Few babies and many older people.",
+      "zh": "婴儿少，老年人多。"
+     },
+     "wrong": {
+      "a very young population": {
+       "en": "A young population has a wide base.",
+       "zh": "年轻人口的金字塔底很宽。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Which is a pull factor?",
+     "qzh": "哪个是拉力？",
+     "options": [
+      "well-paid jobs",
+      "war"
+     ],
+     "answer": 0,
+     "ozh": {
+      "well-paid jobs": "高薪工作",
+      "war": "战争"
+     },
+     "why": {
+      "en": "Good jobs attract people to a place.",
+      "zh": "好工作吸引人来到一个地方。"
+     },
+     "wrong": {
+      "war": {
+       "en": "War pushes people away: a push factor.",
+       "zh": "战争把人推走：是推力。"
+      }
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "lt-20270219-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Flowers and Plant Reproduction",
+    "zh": "小测：花和植物的繁殖"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Flowers and Plant Reproduction.",
+    "zh": "我现在能回答关于花和植物的繁殖的问题。"
+   },
+   "questions": [
+    {
+     "q": "Which part makes pollen?",
+     "qzh": "哪部分产生花粉？",
+     "options": [
+      "anther",
+      "ovary"
+     ],
+     "answer": 0,
+     "ozh": {
+      "anther": "花药",
+      "ovary": "子房"
+     },
+     "why": {
+      "en": "Pollen (male sex cells) is made in the anther.",
+      "zh": "花粉（雄性生殖细胞）在花药里产生。"
+     },
+     "wrong": {
+      "ovary": {
+       "en": "The ovary holds the ovules (female cells).",
+       "zh": "子房装着胚珠（雌性细胞）。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Grass flowers are pollinated by...",
+     "qzh": "草的花靠什么传粉？",
+     "options": [
+      "wind",
+      "insects"
+     ],
+     "answer": 0,
+     "ozh": {
+      "wind": "风",
+      "insects": "昆虫"
+     },
+     "why": {
+      "en": "Grasses have dull flowers and light pollen blown by the wind.",
+      "zh": "草的花颜色暗淡，花粉很轻，被风吹走。"
+     },
+     "wrong": {
+      "insects": {
+       "en": "Insect flowers are bright and scented; grass flowers are not.",
+       "zh": "虫媒花鲜艳有香味；草的花不是。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "After fertilisation the ovary becomes the...",
+     "qzh": "受精后子房变成……",
+     "options": [
+      "fruit",
+      "seed"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fruit": "果实",
+      "seed": "种子"
+     },
+     "why": {
+      "en": "Ovary → fruit; ovule → seed.",
+      "zh": "子房 → 果实；胚珠 → 种子。"
+     },
+     "wrong": {
+      "seed": {
+       "en": "The ovule becomes the seed, not the ovary.",
+       "zh": "变成种子的是胚珠，不是子房。"
+      }
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "lt-20270220-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Solve 1- and 2-Step Equations + Harder and Fractional Equations",
+    "zh": "小测：解一步和两步方程、较难的方程和分数方程"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Solve 1- and 2-Step Equations + Harder and Fractional Equations.",
+    "zh": "我现在能回答关于解一步和两步方程、较难的方程和分数方程的问题。"
+   },
+   "questions": [
+    {
+     "q": "Solve 3x + 5 = 20",
+     "qzh": "解方程 3x + 5 = 20",
+     "options": [
+      "x = 25/3",
+      "x = 15",
+      "x = 5",
+      "x = 5/3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5.",
+      "zh": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5。"
+     },
+     "wrong": {
+      "x = 25/3": {
+       "en": "Undo + 5 by SUBTRACTING 5 from both sides.",
+       "zh": "用两边减 5 来消掉 + 5。"
+      },
+      "x = 15": {
+       "en": "Then divide by 3: 3x means 3 × x.",
+       "zh": "然后除以 3：3x 表示 3 × x。"
+      },
+      "x = 5/3": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Solve x/5 + 3 = 7",
+     "qzh": "解方程 x/5 + 3 = 7",
+     "options": [
+      "x = 0.8",
+      "x = 20",
+      "x = 32",
+      "x = 50"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Subtract 3: x/5 = 4. Multiply by 5: x = 4 × 5 = 20.",
+      "zh": "减 3：x/5 = 4。乘 5：x = 4 × 5 = 20。"
+     },
+     "wrong": {
+      "x = 0.8": {
+       "en": "x/5 means x ÷ 5. To undo it, MULTIPLY by 5.",
+       "zh": "x/5 表示 x ÷ 5。要消掉它，乘以 5。"
+      },
+      "x = 32": {
+       "en": "Subtract 3 first, then multiply.",
+       "zh": "先减 3，再乘。"
+      },
+      "x = 50": {
+       "en": "Subtract 3, do not add.",
+       "zh": "要减 3，不是加。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Solve 5x − 3 = 22",
+     "qzh": "解方程 5x − 3 = 22",
+     "options": [
+      "x = 3.8",
+      "x = 25",
+      "x = 5",
+      "x = 7.4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "5x − 3 = 22 → 5x = 25 → x = 25 ÷ 5 = 5.",
+      "zh": "5x − 3 = 22 → 5x = 25 → x = 25 ÷ 5 = 5。"
+     },
+     "wrong": {
+      "x = 3.8": {
+       "en": "Undo − 3 by ADDING 3 to both sides.",
+       "zh": "用两边加 3 来消掉 − 3。"
+      },
+      "x = 25": {
+       "en": "Then divide by 5: 5x means 5 × x.",
+       "zh": "然后除以 5：5x 表示 5 × x。"
+      },
+      "x = 7.4": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "I think of a number, multiply it by 3 and add 4. The answer is 25. What is my number?",
+     "qzh": "我想一个数，乘以 3 再加 4，得 25。这个数是多少？",
+     "options": [
+      "29/3",
+      "7",
+      "21",
+      "13/3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Equation: 3x + 4 = 25. 3x = 21. x = 21 ÷ 3 = 7.",
+      "zh": "方程：3x + 4 = 25。3x = 21。x = 21 ÷ 3 = 7。"
+     },
+     "wrong": {
+      "21": {
+       "en": "Then divide by 3.",
+       "zh": "然后除以 3。"
+      },
+      "29/3": {
+       "en": "Undo + 4 by subtracting.",
+       "zh": "用减法消掉 + 4。"
+      },
+      "13/3": {
+       "en": "Undo in REVERSE order: subtract first, then divide.",
+       "zh": "倒过来做：先减，再除。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Solve 3x − 8 = 10",
+     "qzh": "解方程 3x − 8 = 10",
+     "options": [
+      "x = 2/3",
+      "x = 6",
+      "x = 18",
+      "x = 34/3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "3x − 8 = 10 → 3x = 18 → x = 18 ÷ 3 = 6.",
+      "zh": "3x − 8 = 10 → 3x = 18 → x = 18 ÷ 3 = 6。"
+     },
+     "wrong": {
+      "x = 2/3": {
+       "en": "Undo − 8 by ADDING 8 to both sides.",
+       "zh": "用两边加 8 来消掉 − 8。"
+      },
+      "x = 18": {
+       "en": "Then divide by 3: 3x means 3 × x.",
+       "zh": "然后除以 3：3x 表示 3 × x。"
+      },
+      "x = 34/3": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "lt-20270221-1",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Food Chains, Food Webs and Ecosystems",
+    "zh": "小测：食物链、食物网和生态系统"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Food Chains, Food Webs and Ecosystems.",
+    "zh": "我现在能回答关于食物链、食物网和生态系统的问题。"
+   },
+   "questions": [
+    {
+     "q": "In grass → rabbit → fox, the producer is...",
+     "qzh": "在草 → 兔子 → 狐狸中，生产者是……",
+     "options": [
+      "grass",
+      "fox"
+     ],
+     "answer": 0,
+     "ozh": {
+      "grass": "草",
+      "fox": "狐狸"
+     },
+     "why": {
+      "en": "Plants make their own food, so grass is the producer.",
+      "zh": "植物自己制造食物，所以草是生产者。"
+     },
+     "wrong": {
+      "fox": {
+       "en": "The fox is the top consumer.",
+       "zh": "狐狸是最高级消费者。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "In a food web, if all the frogs die, the snakes that eat them will probably...",
+     "qzh": "在食物网中，如果青蛙都死了，吃青蛙的蛇很可能……",
+     "options": [
+      "decrease",
+      "increase"
+     ],
+     "answer": 0,
+     "ozh": {
+      "decrease": "减少",
+      "increase": "增加"
+     },
+     "why": {
+      "en": "The snakes lose a food source.",
+      "zh": "蛇失去了一种食物。"
+     },
+     "wrong": {
+      "increase": {
+       "en": "Less food usually means fewer predators.",
+       "zh": "食物少通常意味着捕食者变少。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Which organism in a food chain gets the most pesticide?",
+     "qzh": "食物链中哪种生物体内杀虫剂最多？",
+     "options": [
+      "the top predator",
+      "the producer"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the top predator": "顶级捕食者",
+      "the producer": "生产者"
+     },
+     "why": {
+      "en": "Each animal eats many of the one below, so the poison builds up.",
+      "zh": "每种动物吃很多下一级的生物，毒素就越积越多。"
+     },
+     "wrong": {
+      "the producer": {
+       "en": "Producers have the least; it builds up as you go up.",
+       "zh": "生产者最少；越往上积累越多。"
+      }
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "3 questions, try as often as you like",
+    "zh": "3 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "lt-20270221-2",
+   "type": "hwquiz",
+   "icon": "📘",
+   "title": {
+    "en": "Quiz: Form Equations and Unknowns on Both Sides + Inequalities and Number Lines",
+    "zh": "小测：列方程与两边都有未知数、不等式与数轴"
+   },
+   "intro": {
+    "en": "You just read the module pages. Now show what you know. Read every option.",
+    "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on Form Equations and Unknowns on Both Sides + Inequalities and Number Lines.",
+    "zh": "我现在能回答关于列方程与两边都有未知数、不等式与数轴的问题。"
+   },
+   "questions": [
+    {
+     "q": "Solve 5x + 2 = 2x + 14",
+     "qzh": "解方程 5x + 2 = 2x + 14",
+     "options": [
+      "x = 12/7",
+      "x = 4",
+      "x = 16/3",
+      "x = 12"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Subtract 2x: 3x + 2 = 14. Subtract 2: 3x = 12. Divide: x = 4.",
+      "zh": "减 2x：3x + 2 = 14。减 2：3x = 12。除：x = 4。"
+     },
+     "wrong": {
+      "x = 12/7": {
+       "en": "Subtract 2x from both sides: 5x − 2x = 3x, not 7x.",
+       "zh": "两边减 2x：5x − 2x = 3x，不是 7x。"
+      },
+      "x = 16/3": {
+       "en": "Subtract 2 from both sides, do not add.",
+       "zh": "两边减 2，不是加。"
+      },
+      "x = 12": {
+       "en": "Then divide by 3.",
+       "zh": "然后除以 3。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "List the integers x such that −2 < x ≤ 3.",
+     "qzh": "列出满足 −2 < x ≤ 3 的整数 x。",
+     "options": [
+      "−2, −1, 0, 1, 2, 3",
+      "−1, 0, 1, 2",
+      "−1, 1, 2, 3",
+      "−1, 0, 1, 2, 3"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "< next to −2: do not include it. ≤ next to 3: include it. So: −1, 0, 1, 2, 3.",
+      "zh": "−2 旁边是 <：不包括。3 旁边是 ≤：包括。所以：−1, 0, 1, 2, 3。"
+     },
+     "wrong": {
+      "−2, −1, 0, 1, 2, 3": {
+       "en": "Check the signs: < does NOT include the end number.",
+       "zh": "注意符号：< 不包括端点。"
+      },
+      "−1, 0, 1, 2": {
+       "en": "≤ DOES include the end number.",
+       "zh": "≤ 包括端点。"
+      },
+      "−1, 1, 2, 3": {
+       "en": "Zero is an integer too, and check both ends.",
+       "zh": "0 也是整数，两端都要检查。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Solve 9x + 2 = 4x + 12",
+     "qzh": "解方程 9x + 2 = 4x + 12",
+     "options": [
+      "x = 10/13",
+      "x = 2.8",
+      "x = 2",
+      "x = 10"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Subtract 4x: 5x + 2 = 12. Subtract 2: 5x = 10. Divide: x = 2.",
+      "zh": "减 4x：5x + 2 = 12。减 2：5x = 10。除：x = 2。"
+     },
+     "wrong": {
+      "x = 10/13": {
+       "en": "Subtract 4x from both sides: 9x − 4x = 5x, not 13x.",
+       "zh": "两边减 4x：9x − 4x = 5x，不是 13x。"
+      },
+      "x = 2.8": {
+       "en": "Subtract 2 from both sides, do not add.",
+       "zh": "两边减 2，不是加。"
+      },
+      "x = 10": {
+       "en": "Then divide by 5.",
+       "zh": "然后除以 5。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "A rectangle has sides (x + 2) cm and (x + 6) cm. Its perimeter is 36 cm. Find x.",
+     "qzh": "长方形的边长是 (x + 2) cm 和 (x + 6) cm，周长 36 cm。求 x。",
+     "options": [
+      "x = 14",
+      "x = 9",
+      "x = 5",
+      "x = 10"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Perimeter: 2(x + 2) + 2(x + 6) = 4x + 16 = 36. 4x = 20. x = 5.",
+      "zh": "周长：2(x + 2) + 2(x + 6) = 4x + 16 = 36。4x = 20。x = 5。"
+     },
+     "wrong": {
+      "x = 14": {
+       "en": "The perimeter has FOUR sides: 2 of each.",
+       "zh": "周长有四条边：每种两条。"
+      },
+      "x = 9": {
+       "en": "Take away the numbers first: 2 × 2 + 2 × 6 = 16.",
+       "zh": "先减去数字：2 × 2 + 2 × 6 = 16。"
+      },
+      "x = 10": {
+       "en": "There are four x's, not two.",
+       "zh": "有四个 x，不是两个。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Solve 5x + 8 = 3x + 2",
+     "qzh": "解方程 5x + 8 = 3x + 2",
+     "options": [
+      "x = −0.75",
+      "x = 5",
+      "x = −3",
+      "x = −6"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Subtract 3x: 2x + 8 = 2. Subtract 8: 2x = -6. Divide: x = −3.",
+      "zh": "减 3x：2x + 8 = 2。减 8：2x = -6。除：x = −3。"
+     },
+     "wrong": {
+      "x = −0.75": {
+       "en": "Subtract 3x from both sides: 5x − 3x = 2x, not 8x.",
+       "zh": "两边减 3x：5x − 3x = 2x，不是 8x。"
+      },
+      "x = 5": {
+       "en": "Subtract 8 from both sides, do not add.",
+       "zh": "两边减 8，不是加。"
+      },
+      "x = −6": {
+       "en": "Then divide by 2.",
+       "zh": "然后除以 2。"
+      }
+     },
+     "auto": true
+    }
+   ],
+   "subtitle": {
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   }
+  },
+  {
+   "id": "l-20270215-day",
+   "type": "hwquiz",
+   "icon": "🏁",
+   "classQuiz": true,
+   "dayQuiz": true,
+   "newQs": 3,
+   "title": {
+    "en": "Day quiz: 5 from each module + 3 new questions",
+    "zh": "今日小测：每个单元 5 道 + 3 道新题"
+   },
+   "subtitle": {
+    "en": "8 questions. The ones you get wrong come back at the end.",
+    "zh": "8 道题。做错的题最后会再出现。"
+   },
+   "intro": {
+    "en": "5 questions from each module you studied today, plus 3 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 3 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on everything I studied today.",
+    "zh": "我现在能回答今天学过的所有内容。"
+   },
+   "questions": [
+    {
+     "q": "A solution with pH 7 is...",
+     "qzh": "pH 为 7 的溶液是……",
+     "options": [
+      "neutral",
+      "an acid",
+      "an alkali"
+     ],
+     "answer": 0,
+     "ozh": {
+      "neutral": "中性",
+      "an acid": "酸性",
+      "an alkali": "碱性"
+     },
+     "why": {
+      "en": "pH 7 is exactly in the middle of the scale: neither acid nor alkali, so neutral. Pure water is pH 7.",
+      "zh": "pH 7 正好在中间：既不是酸也不是碱，所以是中性。纯水的 pH 是 7。"
+     },
+     "wrong": {
+      "an acid": {
+       "en": "Acids are BELOW 7.",
+       "zh": "酸的 pH 小于 7。"
+      },
+      "an alkali": {
+       "en": "Alkalis are ABOVE 7.",
+       "zh": "碱的 pH 大于 7。"
+      }
+     }
+    },
+    {
+     "q": "An alkali is dropped on red litmus paper. What colour does it turn?",
+     "qzh": "把碱滴在红色石蕊试纸上，它会变成什么颜色？",
+     "options": [
+      "blue",
+      "it stays red",
+      "green"
+     ],
+     "answer": 0,
+     "ozh": {
+      "blue": "蓝色",
+      "it stays red": "保持红色",
+      "green": "绿色"
+     },
+     "why": {
+      "en": "Alkalis turn red litmus blue.",
+      "zh": "碱让红色石蕊变蓝。"
+     },
+     "wrong": {
+      "it stays red": {
+       "en": "Red litmus stays red with an ACID. An alkali turns it blue.",
+       "zh": "遇到酸，红色石蕊保持红色。遇到碱会变蓝。"
+      },
+      "green": {
+       "en": "Litmus only goes red or blue. Green is the universal indicator colour for neutral.",
+       "zh": "石蕊只会变红或变蓝。绿色是通用指示剂的中性颜色。"
+      }
+     }
+    },
+    {
+     "q": "What are the products when an acid reacts with an alkali?",
+     "qzh": "酸和碱反应的产物是什么？",
+     "options": [
+      "a salt and water",
+      "only a gas",
+      "a stronger acid"
+     ],
+     "answer": 0,
+     "ozh": {
+      "a salt and water": "盐和水",
+      "only a gas": "只有一种气体",
+      "a stronger acid": "更强的酸"
+     },
+     "why": {
+      "en": "Neutralisation always makes a salt and water.",
+      "zh": "中和反应总是生成盐和水。"
+     },
+     "wrong": {
+      "only a gas": {
+       "en": "No gas is made when an acid meets an alkali. (Acids with metals or carbonates make gases.)",
+       "zh": "酸和碱反应不产生气体。（酸和金属或碳酸盐反应才会产生气体。）"
+      },
+      "a stronger acid": {
+       "en": "The acid is cancelled out, so the pH moves towards 7, not stronger.",
+       "zh": "酸被抵消了，所以 pH 向 7 靠近，不会更强。"
+      }
+     }
+    },
+    {
+     "q": "Which is an alkali found at home?",
+     "options": [
+      "vinegar",
+      "soap",
+      "lemon juice"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Soap is an alkali.",
+      "zh": "肥皂是碱。"
+     },
+     "wrong": {
+      "vinegar": {
+       "en": "Vinegar is an acid.",
+       "zh": "醋是酸。"
+      },
+      "lemon juice": {
+       "en": "Lemon juice is an acid.",
+       "zh": "柠檬汁是酸。"
+      }
+     },
+     "qzh": "哪个是家里的碱？",
+     "ozh": {
+      "vinegar": "醋",
+      "soap": "肥皂",
+      "lemon juice": "柠檬汁"
+     }
+    },
+    {
+     "q": "Why are fizzy sugary drinks bad for teeth?",
+     "options": [
+      "they are alkalis",
+      "they are cold",
+      "they are acidic and wear enamel"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Acid attacks tooth enamel.",
+      "zh": "酸会侵蚀牙釉质。"
+     },
+     "wrong": {
+      "they are alkalis": {
+       "en": "Cola is acidic, about pH 2.5.",
+       "zh": "可乐是酸性的，pH 约 2.5。"
+      },
+      "they are cold": {
+       "en": "Temperature is not the main problem.",
+       "zh": "温度不是主要问题。"
+      }
+     },
+     "qzh": "为什么含糖汽水对牙齿不好？",
+     "ozh": {
+      "they are alkalis": "它们是碱",
+      "they are cold": "它们是冰的",
+      "they are acidic and wear enamel": "它们是酸性的，会侵蚀牙釉质"
+     }
+    },
+    {
+     "q": "How can farmers fix acidic lakes?",
+     "options": [
+      "add lime, an alkali",
+      "add more acid",
+      "add sugar"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Lime neutralises the acid.",
+      "zh": "石灰中和酸。"
+     },
+     "wrong": {
+      "add more acid": {
+       "en": "That makes it worse.",
+       "zh": "那会更糟。"
+      },
+      "add sugar": {
+       "en": "Sugar does not neutralise acid.",
+       "zh": "糖不能中和酸。"
+      }
+     },
+     "qzh": "农民怎样处理酸性湖泊？",
+     "ozh": {
+      "add lime, an alkali": "加入碱性的石灰",
+      "add more acid": "加更多酸",
+      "add sugar": "加糖"
+     }
+    },
+    {
+     "q": "Why store cleaning products away from children?",
+     "options": [
+      "many are strong, corrosive alkalis",
+      "they are too heavy",
+      "they smell nice"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Strong alkalis can burn skin and eyes.",
+      "zh": "强碱会灼伤皮肤和眼睛。"
+     },
+     "wrong": {
+      "they are too heavy": {
+       "en": "The danger is burns.",
+       "zh": "危险是灼伤。"
+      },
+      "they smell nice": {
+       "en": "The danger is the chemical.",
+       "zh": "危险在化学品本身。"
+      }
+     },
+     "qzh": "为什么清洁用品要放在孩子拿不到的地方？",
+     "ozh": {
+      "many are strong, corrosive alkalis": "很多是强腐蚀性的碱",
+      "they are too heavy": "它们太重",
+      "they smell nice": "它们闻起来很香"
+     }
+    },
+    {
+     "q": "acid + metal → ?",
+     "options": [
+      "salt + water",
+      "salt + hydrogen",
+      "only water"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Metals make hydrogen with acids.",
+      "zh": "金属和酸反应生成氢气。"
+     },
+     "wrong": {
+      "salt + water": {
+       "en": "That is acid + alkali.",
+       "zh": "那是酸 + 碱。"
+      },
+      "only water": {
+       "en": "A salt and a gas are made.",
+       "zh": "生成盐和气体。"
+      }
+     },
+     "qzh": "酸 + 金属 → ？",
+     "ozh": {
+      "salt + water": "盐 + 水",
+      "salt + hydrogen": "盐 + 氢气",
+      "only water": "只有水"
+     }
+    }
+   ]
+  },
+  {
+   "id": "l-20270216-day",
+   "type": "hwquiz",
+   "icon": "🏁",
+   "classQuiz": true,
+   "dayQuiz": true,
+   "newQs": 5,
+   "title": {
+    "en": "Day quiz: 5 from each module + 5 new questions",
+    "zh": "今日小测：每个单元 5 道 + 5 道新题"
+   },
+   "subtitle": {
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
+   },
+   "intro": {
+    "en": "5 questions from each module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on everything I studied today.",
+    "zh": "我现在能回答今天学过的所有内容。"
+   },
+   "questions": [
+    {
+     "q": "Find the volume of a cuboid 5 cm by 4 cm by 3 cm.",
+     "qzh": "求 5 cm × 4 cm × 3 cm 长方体的体积。",
+     "options": [
+      "12 cm³",
+      "94 cm³",
+      "60 cm³",
+      "60 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Volume = length × width × height = 5 × 4 × 3 = 60 cm³.",
+      "zh": "体积 = 长 × 宽 × 高 = 5 × 4 × 3 = 60 cm³。"
+     },
+     "wrong": {
+      "12 cm³": {
+       "en": "Multiply the three lengths, do not add.",
+       "zh": "三个长度相乘，不是相加。"
+      },
+      "94 cm³": {
+       "en": "That is the surface area (cm²), not the volume.",
+       "zh": "那是表面积（cm²），不是体积。"
+      },
+      "60 cm²": {
+       "en": "Volume is in CUBIC units: cm³.",
+       "zh": "体积用立方单位：cm³。"
+      }
+     }
+    },
+    {
+     "q": "Convert 2.5 kg to g.",
+     "qzh": "把 2.5 kg 换算成 g。",
+     "options": [
+      "0.0025 g",
+      "2500 g",
+      "25 g",
+      "2.5 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 kg = 1000 g, so 2.5 × 1000 = 2500 g.",
+      "zh": "1 kg = 1000 g，所以 2.5 × 1000 = 2500 g。"
+     },
+     "wrong": {
+      "0.0025 g": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "25 g": {
+       "en": "1 kg = 1000 g.",
+       "zh": "1 kg = 1000 g。"
+      },
+      "2.5 g": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "A prism has a cross-section of area 24 cm² and length 10 cm. Find its volume.",
+     "qzh": "一个棱柱的横截面面积是 24 cm²，长 10 cm。求体积。",
+     "options": [
+      "240 cm³",
+      "34 cm³",
+      "120 cm³",
+      "240 cm²"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Volume = cross-section area × length = 24 × 10 = 240 cm³.",
+      "zh": "体积 = 横截面积 × 长 = 24 × 10 = 240 cm³。"
+     },
+     "wrong": {
+      "34 cm³": {
+       "en": "Multiply the area by the length.",
+       "zh": "用面积乘以长度。"
+      },
+      "120 cm³": {
+       "en": "Do not halve. Volume of a prism = area of cross-section × length.",
+       "zh": "不要除以 2。棱柱体积 = 横截面积 × 长度。"
+      },
+      "240 cm²": {
+       "en": "Volume is in cm³.",
+       "zh": "体积用 cm³。"
+      }
+     }
+    },
+    {
+     "q": "A prism has a cross-section of area 36 cm² and length 5 cm. Find its volume.",
+     "qzh": "一个棱柱的横截面面积是 36 cm²，长 5 cm。求体积。",
+     "options": [
+      "41 cm³",
+      "90 cm³",
+      "180 cm³",
+      "180 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Volume = cross-section area × length = 36 × 5 = 180 cm³.",
+      "zh": "体积 = 横截面积 × 长 = 36 × 5 = 180 cm³。"
+     },
+     "wrong": {
+      "41 cm³": {
+       "en": "Multiply the area by the length.",
+       "zh": "用面积乘以长度。"
+      },
+      "90 cm³": {
+       "en": "Do not halve. Volume of a prism = area of cross-section × length.",
+       "zh": "不要除以 2。棱柱体积 = 横截面积 × 长度。"
+      },
+      "180 cm²": {
+       "en": "Volume is in cm³.",
+       "zh": "体积用 cm³。"
+      }
+     }
+    },
+    {
+     "q": "Find the volume of a cuboid 10 cm by 3 cm by 2 cm.",
+     "qzh": "求 10 cm × 3 cm × 2 cm 长方体的体积。",
+     "options": [
+      "15 cm³",
+      "112 cm³",
+      "60 cm²",
+      "60 cm³"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Volume = length × width × height = 10 × 3 × 2 = 60 cm³.",
+      "zh": "体积 = 长 × 宽 × 高 = 10 × 3 × 2 = 60 cm³。"
+     },
+     "wrong": {
+      "15 cm³": {
+       "en": "Multiply the three lengths, do not add.",
+       "zh": "三个长度相乘，不是相加。"
+      },
+      "112 cm³": {
+       "en": "That is the surface area (cm²), not the volume.",
+       "zh": "那是表面积（cm²），不是体积。"
+      },
+      "60 cm²": {
+       "en": "Volume is in CUBIC units: cm³.",
+       "zh": "体积用立方单位：cm³。"
+      }
+     }
+    },
+    {
+     "q": "Find the volume of a cuboid 6 cm by 5 cm by 4 cm.",
+     "qzh": "求 6 cm × 5 cm × 4 cm 长方体的体积。",
+     "options": [
+      "15 cm³",
+      "148 cm³",
+      "120 cm³",
+      "120 cm²"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Volume = length × width × height = 6 × 5 × 4 = 120 cm³.",
+      "zh": "体积 = 长 × 宽 × 高 = 6 × 5 × 4 = 120 cm³。"
+     },
+     "wrong": {
+      "15 cm³": {
+       "en": "Multiply the three lengths, do not add.",
+       "zh": "三个长度相乘，不是相加。"
+      },
+      "148 cm³": {
+       "en": "That is the surface area (cm²), not the volume.",
+       "zh": "那是表面积（cm²），不是体积。"
+      },
+      "120 cm²": {
+       "en": "Volume is in CUBIC units: cm³.",
+       "zh": "体积用立方单位：cm³。"
+      }
+     }
+    },
+    {
+     "q": "A prism has a cross-section of area 15 cm² and length 8 cm. Find its volume.",
+     "qzh": "一个棱柱的横截面面积是 15 cm²，长 8 cm。求体积。",
+     "options": [
+      "23 cm³",
+      "120 cm³",
+      "60 cm³",
+      "120 cm²"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Volume = cross-section area × length = 15 × 8 = 120 cm³.",
+      "zh": "体积 = 横截面积 × 长 = 15 × 8 = 120 cm³。"
+     },
+     "wrong": {
+      "23 cm³": {
+       "en": "Multiply the area by the length.",
+       "zh": "用面积乘以长度。"
+      },
+      "60 cm³": {
+       "en": "Do not halve. Volume of a prism = area of cross-section × length.",
+       "zh": "不要除以 2。棱柱体积 = 横截面积 × 长度。"
+      },
+      "120 cm²": {
+       "en": "Volume is in cm³.",
+       "zh": "体积用 cm³。"
+      }
+     }
+    },
+    {
+     "q": "Convert 2.5 t to kg.",
+     "qzh": "把 2.5 t 换算成 kg。",
+     "options": [
+      "2500 kg",
+      "0.0025 kg",
+      "25 kg",
+      "2.5 kg"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "1 t = 1000 kg, so 2.5 × 1000 = 2500 kg.",
+      "zh": "1 t = 1000 kg，所以 2.5 × 1000 = 2500 kg。"
+     },
+     "wrong": {
+      "0.0025 kg": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "25 kg": {
+       "en": "1 t = 1000 kg.",
+       "zh": "1 t = 1000 kg。"
+      },
+      "2.5 kg": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 250 ml to l.",
+     "qzh": "把 250 ml 换算成 l。",
+     "options": [
+      "250000 l",
+      "0.25 l",
+      "25 l",
+      "250 l"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 l = 1000 ml, so 250 ÷ 1000 = 0.25 l.",
+      "zh": "1 l = 1000 ml，所以 250 ÷ 1000 = 0.25 l。"
+     },
+     "wrong": {
+      "250000 l": {
+       "en": "Going to a bigger unit, the number gets SMALLER: divide.",
+       "zh": "换成更大的单位，数字变小：要除。"
+      },
+      "25 l": {
+       "en": "1 l = 1000 ml.",
+       "zh": "1 l = 1000 ml。"
+      },
+      "250 l": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    },
+    {
+     "q": "Convert 1.5 l to ml.",
+     "qzh": "把 1.5 l 换算成 ml。",
+     "options": [
+      "0.0015 ml",
+      "1500 ml",
+      "15 ml",
+      "1.5 ml"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "1 l = 1000 ml, so 1.5 × 1000 = 1500 ml.",
+      "zh": "1 l = 1000 ml，所以 1.5 × 1000 = 1500 ml。"
+     },
+     "wrong": {
+      "0.0015 ml": {
+       "en": "Going to a smaller unit, the number gets BIGGER: multiply.",
+       "zh": "换成更小的单位，数字变大：要乘。"
+      },
+      "15 ml": {
+       "en": "1 l = 1000 ml.",
+       "zh": "1 l = 1000 ml。"
+      },
+      "1.5 ml": {
+       "en": "The number must change when the unit changes.",
+       "zh": "单位变了，数字也要变。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "l-20270217-day",
+   "type": "hwquiz",
+   "icon": "🏁",
+   "classQuiz": true,
+   "dayQuiz": true,
+   "newQs": 1,
+   "title": {
+    "en": "Class quiz: 5 from each module + 1 new question",
+    "zh": "课堂小测：每个单元 5 道 + 1 道新题"
+   },
+   "subtitle": {
+    "en": "9 questions. The ones you get wrong come back at the end.",
+    "zh": "9 道题。做错的题最后会再出现。"
+   },
+   "intro": {
+    "en": "5 questions from each module you studied today, plus 1 new question you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 1 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on everything I studied today.",
+    "zh": "我现在能回答今天学过的所有内容。"
+   },
+   "questions": [
+    {
+     "q": "Where does aerobic respiration happen?",
+     "qzh": "有氧呼吸在哪里进行？",
+     "options": [
+      "mitochondria",
+      "nucleus"
+     ],
+     "answer": 0,
+     "ozh": {
+      "mitochondria": "线粒体",
+      "nucleus": "细胞核"
+     },
+     "why": {
+      "en": "Mitochondria are the \"power stations\" of the cell.",
+      "zh": "线粒体是细胞的 \"发电站\"。"
+     },
+     "wrong": {
+      "nucleus": {
+       "en": "The nucleus holds DNA and controls the cell.",
+       "zh": "细胞核储存 DNA，控制细胞。"
+      }
+     }
+    },
+    {
+     "q": "Which releases more energy from each glucose?",
+     "qzh": "哪种从每个葡萄糖释放的能量更多？",
+     "options": [
+      "aerobic",
+      "anaerobic"
+     ],
+     "answer": 0,
+     "ozh": {
+      "aerobic": "有氧呼吸",
+      "anaerobic": "无氧呼吸"
+     },
+     "why": {
+      "en": "Aerobic respiration breaks glucose down completely.",
+      "zh": "有氧呼吸把葡萄糖完全分解。"
+     },
+     "wrong": {
+      "anaerobic": {
+       "en": "Anaerobic only partly breaks glucose down, so less energy.",
+       "zh": "无氧只把葡萄糖部分分解，所以能量少。"
+      }
+     }
+    },
+    {
+     "q": "Which gas makes bread rise?",
+     "qzh": "哪种气体让面包发起来？",
+     "options": [
+      "carbon dioxide",
+      "oxygen"
+     ],
+     "answer": 0,
+     "ozh": {
+      "carbon dioxide": "二氧化碳",
+      "oxygen": "氧气"
+     },
+     "why": {
+      "en": "Yeast releases carbon dioxide bubbles that get trapped in the dough.",
+      "zh": "酵母放出二氧化碳气泡，困在面团里。"
+     },
+     "wrong": {
+      "oxygen": {
+       "en": "Fermentation makes carbon dioxide, not oxygen.",
+       "zh": "发酵产生二氧化碳，不是氧气。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 60 g and volume 20 cm³. Find its density.",
+     "qzh": "一块物体质量 60 g，体积 20 cm³。求密度。",
+     "options": [
+      "1/3 g/cm³",
+      "3 g/cm³",
+      "1200 g/cm³",
+      "3 g"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Density = mass ÷ volume = 60 ÷ 20 = 3 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 60 ÷ 20 = 3 g/cm³。"
+     },
+     "wrong": {
+      "1/3 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "1200 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "3 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A metal has density 2.7 g/cm³. Find the mass of 10 cm³ of it.",
+     "qzh": "一种金属密度 2.7 g/cm³。求 10 cm³ 的质量。",
+     "options": [
+      "100/27 g",
+      "12.7 g",
+      "27 cm³",
+      "27 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 2.7 × 10 = 27 g.",
+      "zh": "质量 = 密度 × 体积 = 2.7 × 10 = 27 g。"
+     },
+     "wrong": {
+      "100/27 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "12.7 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "27 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     }
+    },
+    {
+     "q": "A metal has density 8 g/cm³. Find the mass of 15 cm³ of it.",
+     "qzh": "一种金属密度 8 g/cm³。求 15 cm³ 的质量。",
+     "options": [
+      "1.875 g",
+      "23 g",
+      "120 cm³",
+      "120 g"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Mass = density × volume = 8 × 15 = 120 g.",
+      "zh": "质量 = 密度 × 体积 = 8 × 15 = 120 g。"
+     },
+     "wrong": {
+      "1.875 g": {
+       "en": "Mass = density × volume: multiply.",
+       "zh": "质量 = 密度 × 体积：要乘。"
+      },
+      "23 g": {
+       "en": "Multiply, do not add.",
+       "zh": "要乘，不是加。"
+      },
+      "120 cm³": {
+       "en": "Mass is in grams.",
+       "zh": "质量的单位是克。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 45 g and volume 50 cm³. Find its density.",
+     "qzh": "一块物体质量 45 g，体积 50 cm³。求密度。",
+     "options": [
+      "10/9 g/cm³",
+      "2250 g/cm³",
+      "0.9 g/cm³",
+      "0.9 g"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Density = mass ÷ volume = 45 ÷ 50 = 0.9 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 45 ÷ 50 = 0.9 g/cm³。"
+     },
+     "wrong": {
+      "10/9 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "2250 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "0.9 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A block has mass 54 g and volume 20 cm³. Find its density.",
+     "qzh": "一块物体质量 54 g，体积 20 cm³。求密度。",
+     "options": [
+      "2.7 g/cm³",
+      "10/27 g/cm³",
+      "1080 g/cm³",
+      "2.7 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Density = mass ÷ volume = 54 ÷ 20 = 2.7 g/cm³.",
+      "zh": "密度 = 质量 ÷ 体积 = 54 ÷ 20 = 2.7 g/cm³。"
+     },
+     "wrong": {
+      "10/27 g/cm³": {
+       "en": "Density = MASS ÷ VOLUME, not volume ÷ mass.",
+       "zh": "密度 = 质量 ÷ 体积，不是体积 ÷ 质量。"
+      },
+      "1080 g/cm³": {
+       "en": "Divide, do not multiply.",
+       "zh": "要除，不是乘。"
+      },
+      "2.7 g": {
+       "en": "Density has units g/cm³.",
+       "zh": "密度的单位是 g/cm³。"
+      }
+     }
+    },
+    {
+     "q": "A liquid has density 2 g/cm³. What volume has a mass of 50 g?",
+     "qzh": "一种液体密度 2 g/cm³。质量 50 g 的体积是多少？",
+     "options": [
+      "25 cm³",
+      "100 cm³",
+      "0.04 cm³",
+      "25 g"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Volume = mass ÷ density = 50 ÷ 2 = 25 cm³.",
+      "zh": "体积 = 质量 ÷ 密度 = 50 ÷ 2 = 25 cm³。"
+     },
+     "wrong": {
+      "100 cm³": {
+       "en": "Volume = mass ÷ density: divide.",
+       "zh": "体积 = 质量 ÷ 密度：要除。"
+      },
+      "0.04 cm³": {
+       "en": "Divide the MASS by the density, not the other way.",
+       "zh": "用质量除以密度，不是反过来。"
+      },
+      "25 g": {
+       "en": "Volume is in cm³.",
+       "zh": "体积的单位是 cm³。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "l-20270218-day",
+   "type": "hwquiz",
+   "icon": "🏁",
+   "classQuiz": true,
+   "dayQuiz": true,
+   "newQs": 0,
+   "title": {
+    "en": "Day quiz: 5 from each module",
+    "zh": "今日小测：每个单元 5 道"
+   },
+   "subtitle": {
+    "en": "3 questions. The ones you get wrong come back at the end.",
+    "zh": "3 道题。做错的题最后会再出现。"
+   },
+   "intro": {
+    "en": "5 questions from each module you studied today. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题。先自己作答。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on everything I studied today.",
+    "zh": "我现在能回答今天学过的所有内容。"
+   },
+   "questions": [
+    {
+     "q": "Birth rate 20, death rate 8. Natural increase = ?",
+     "qzh": "出生率 20，死亡率 8。自然增长 = ？",
+     "options": [
+      "12 per 1000",
+      "28 per 1000"
+     ],
+     "answer": 0,
+     "ozh": {
+      "12 per 1000": "每 1000 人 12",
+      "28 per 1000": "每 1000 人 28"
+     },
+     "why": {
+      "en": "20 − 8 = 12 per 1000.",
+      "zh": "20 − 8 = 12（每 1000 人）。"
+     },
+     "wrong": {
+      "28 per 1000": {
+       "en": "Subtract, do not add.",
+       "zh": "要减，不是加。"
+      }
+     }
+    },
+    {
+     "q": "A pyramid with a narrow base and wide top shows...",
+     "qzh": "底窄顶宽的金字塔表示……",
+     "options": [
+      "an ageing population",
+      "a very young population"
+     ],
+     "answer": 0,
+     "ozh": {
+      "an ageing population": "人口老龄化",
+      "a very young population": "人口很年轻"
+     },
+     "why": {
+      "en": "Few babies and many older people.",
+      "zh": "婴儿少，老年人多。"
+     },
+     "wrong": {
+      "a very young population": {
+       "en": "A young population has a wide base.",
+       "zh": "年轻人口的金字塔底很宽。"
+      }
+     }
+    },
+    {
+     "q": "Which is a pull factor?",
+     "qzh": "哪个是拉力？",
+     "options": [
+      "well-paid jobs",
+      "war"
+     ],
+     "answer": 0,
+     "ozh": {
+      "well-paid jobs": "高薪工作",
+      "war": "战争"
+     },
+     "why": {
+      "en": "Good jobs attract people to a place.",
+      "zh": "好工作吸引人来到一个地方。"
+     },
+     "wrong": {
+      "war": {
+       "en": "War pushes people away: a push factor.",
+       "zh": "战争把人推走：是推力。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "l-20270219-day",
+   "type": "hwquiz",
+   "icon": "🏁",
+   "classQuiz": true,
+   "dayQuiz": true,
+   "newQs": 0,
+   "title": {
+    "en": "Day quiz: 5 from each module",
+    "zh": "今日小测：每个单元 5 道"
+   },
+   "subtitle": {
+    "en": "3 questions. The ones you get wrong come back at the end.",
+    "zh": "3 道题。做错的题最后会再出现。"
+   },
+   "intro": {
+    "en": "5 questions from each module you studied today. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题。先自己作答。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on everything I studied today.",
+    "zh": "我现在能回答今天学过的所有内容。"
+   },
+   "questions": [
+    {
+     "q": "Which part makes pollen?",
+     "qzh": "哪部分产生花粉？",
+     "options": [
+      "anther",
+      "ovary"
+     ],
+     "answer": 0,
+     "ozh": {
+      "anther": "花药",
+      "ovary": "子房"
+     },
+     "why": {
+      "en": "Pollen (male sex cells) is made in the anther.",
+      "zh": "花粉（雄性生殖细胞）在花药里产生。"
+     },
+     "wrong": {
+      "ovary": {
+       "en": "The ovary holds the ovules (female cells).",
+       "zh": "子房装着胚珠（雌性细胞）。"
+      }
+     }
+    },
+    {
+     "q": "Grass flowers are pollinated by...",
+     "qzh": "草的花靠什么传粉？",
+     "options": [
+      "wind",
+      "insects"
+     ],
+     "answer": 0,
+     "ozh": {
+      "wind": "风",
+      "insects": "昆虫"
+     },
+     "why": {
+      "en": "Grasses have dull flowers and light pollen blown by the wind.",
+      "zh": "草的花颜色暗淡，花粉很轻，被风吹走。"
+     },
+     "wrong": {
+      "insects": {
+       "en": "Insect flowers are bright and scented; grass flowers are not.",
+       "zh": "虫媒花鲜艳有香味；草的花不是。"
+      }
+     }
+    },
+    {
+     "q": "After fertilisation the ovary becomes the...",
+     "qzh": "受精后子房变成……",
+     "options": [
+      "fruit",
+      "seed"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fruit": "果实",
+      "seed": "种子"
+     },
+     "why": {
+      "en": "Ovary → fruit; ovule → seed.",
+      "zh": "子房 → 果实；胚珠 → 种子。"
+     },
+     "wrong": {
+      "seed": {
+       "en": "The ovule becomes the seed, not the ovary.",
+       "zh": "变成种子的是胚珠，不是子房。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "l-20270220-day",
+   "type": "hwquiz",
+   "icon": "🏁",
+   "classQuiz": true,
+   "dayQuiz": true,
+   "newQs": 5,
+   "title": {
+    "en": "Day quiz: 5 from each module + 5 new questions",
+    "zh": "今日小测：每个单元 5 道 + 5 道新题"
+   },
+   "subtitle": {
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
+   },
+   "intro": {
+    "en": "5 questions from each module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on everything I studied today.",
+    "zh": "我现在能回答今天学过的所有内容。"
+   },
+   "questions": [
+    {
+     "q": "Solve 3x + 5 = 20",
+     "qzh": "解方程 3x + 5 = 20",
+     "options": [
+      "x = 25/3",
+      "x = 15",
+      "x = 5",
+      "x = 5/3"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5.",
+      "zh": "3x + 5 = 20 → 3x = 15 → x = 15 ÷ 3 = 5。"
+     },
+     "wrong": {
+      "x = 25/3": {
+       "en": "Undo + 5 by SUBTRACTING 5 from both sides.",
+       "zh": "用两边减 5 来消掉 + 5。"
+      },
+      "x = 15": {
+       "en": "Then divide by 3: 3x means 3 × x.",
+       "zh": "然后除以 3：3x 表示 3 × x。"
+      },
+      "x = 5/3": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "Solve x/5 + 3 = 7",
+     "qzh": "解方程 x/5 + 3 = 7",
+     "options": [
+      "x = 0.8",
+      "x = 20",
+      "x = 32",
+      "x = 50"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Subtract 3: x/5 = 4. Multiply by 5: x = 4 × 5 = 20.",
+      "zh": "减 3：x/5 = 4。乘 5：x = 4 × 5 = 20。"
+     },
+     "wrong": {
+      "x = 0.8": {
+       "en": "x/5 means x ÷ 5. To undo it, MULTIPLY by 5.",
+       "zh": "x/5 表示 x ÷ 5。要消掉它，乘以 5。"
+      },
+      "x = 32": {
+       "en": "Subtract 3 first, then multiply.",
+       "zh": "先减 3，再乘。"
+      },
+      "x = 50": {
+       "en": "Subtract 3, do not add.",
+       "zh": "要减 3，不是加。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x − 3 = 22",
+     "qzh": "解方程 5x − 3 = 22",
+     "options": [
+      "x = 3.8",
+      "x = 25",
+      "x = 5",
+      "x = 7.4"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "5x − 3 = 22 → 5x = 25 → x = 25 ÷ 5 = 5.",
+      "zh": "5x − 3 = 22 → 5x = 25 → x = 25 ÷ 5 = 5。"
+     },
+     "wrong": {
+      "x = 3.8": {
+       "en": "Undo − 3 by ADDING 3 to both sides.",
+       "zh": "用两边加 3 来消掉 − 3。"
+      },
+      "x = 25": {
+       "en": "Then divide by 5: 5x means 5 × x.",
+       "zh": "然后除以 5：5x 表示 5 × x。"
+      },
+      "x = 7.4": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "I think of a number, multiply it by 3 and add 4. The answer is 25. What is my number?",
+     "qzh": "我想一个数，乘以 3 再加 4，得 25。这个数是多少？",
+     "options": [
+      "29/3",
+      "7",
+      "21",
+      "13/3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Equation: 3x + 4 = 25. 3x = 21. x = 21 ÷ 3 = 7.",
+      "zh": "方程：3x + 4 = 25。3x = 21。x = 21 ÷ 3 = 7。"
+     },
+     "wrong": {
+      "21": {
+       "en": "Then divide by 3.",
+       "zh": "然后除以 3。"
+      },
+      "29/3": {
+       "en": "Undo + 4 by subtracting.",
+       "zh": "用减法消掉 + 4。"
+      },
+      "13/3": {
+       "en": "Undo in REVERSE order: subtract first, then divide.",
+       "zh": "倒过来做：先减，再除。"
+      }
+     }
+    },
+    {
+     "q": "Solve 3x − 8 = 10",
+     "qzh": "解方程 3x − 8 = 10",
+     "options": [
+      "x = 2/3",
+      "x = 6",
+      "x = 18",
+      "x = 34/3"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "3x − 8 = 10 → 3x = 18 → x = 18 ÷ 3 = 6.",
+      "zh": "3x − 8 = 10 → 3x = 18 → x = 18 ÷ 3 = 6。"
+     },
+     "wrong": {
+      "x = 2/3": {
+       "en": "Undo − 8 by ADDING 8 to both sides.",
+       "zh": "用两边加 8 来消掉 − 8。"
+      },
+      "x = 18": {
+       "en": "Then divide by 3: 3x means 3 × x.",
+       "zh": "然后除以 3：3x 表示 3 × x。"
+      },
+      "x = 34/3": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "Solve 7x + 5 = 47",
+     "qzh": "解方程 7x + 5 = 47",
+     "options": [
+      "x = 52/7",
+      "x = 6",
+      "x = 42",
+      "x = 12/7"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "7x + 5 = 47 → 7x = 42 → x = 42 ÷ 7 = 6.",
+      "zh": "7x + 5 = 47 → 7x = 42 → x = 42 ÷ 7 = 6。"
+     },
+     "wrong": {
+      "x = 52/7": {
+       "en": "Undo + 5 by SUBTRACTING 5 from both sides.",
+       "zh": "用两边减 5 来消掉 + 5。"
+      },
+      "x = 42": {
+       "en": "Then divide by 7: 7x means 7 × x.",
+       "zh": "然后除以 7：7x 表示 7 × x。"
+      },
+      "x = 12/7": {
+       "en": "Do the + or − first, then divide (reverse order).",
+       "zh": "先处理加减，再除（倒过来做）。"
+      }
+     }
+    },
+    {
+     "q": "I think of a number, multiply it by 5 and add 2. The answer is 37. What is my number?",
+     "qzh": "我想一个数，乘以 5 再加 2，得 37。这个数是多少？",
+     "options": [
+      "7.8",
+      "35",
+      "5.4",
+      "7"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "Equation: 5x + 2 = 37. 5x = 35. x = 35 ÷ 5 = 7.",
+      "zh": "方程：5x + 2 = 37。5x = 35。x = 35 ÷ 5 = 7。"
+     },
+     "wrong": {
+      "35": {
+       "en": "Then divide by 5.",
+       "zh": "然后除以 5。"
+      },
+      "7.8": {
+       "en": "Undo + 2 by subtracting.",
+       "zh": "用减法消掉 + 2。"
+      },
+      "5.4": {
+       "en": "Undo in REVERSE order: subtract first, then divide.",
+       "zh": "倒过来做：先减，再除。"
+      }
+     }
+    },
+    {
+     "q": "Solve x/4 + 2 = 5",
+     "qzh": "解方程 x/4 + 2 = 5",
+     "options": [
+      "x = 0.75",
+      "x = 12",
+      "x = 18",
+      "x = 28"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Subtract 2: x/4 = 3. Multiply by 4: x = 3 × 4 = 12.",
+      "zh": "减 2：x/4 = 3。乘 4：x = 3 × 4 = 12。"
+     },
+     "wrong": {
+      "x = 0.75": {
+       "en": "x/4 means x ÷ 4. To undo it, MULTIPLY by 4.",
+       "zh": "x/4 表示 x ÷ 4。要消掉它，乘以 4。"
+      },
+      "x = 18": {
+       "en": "Subtract 2 first, then multiply.",
+       "zh": "先减 2，再乘。"
+      },
+      "x = 28": {
+       "en": "Subtract 2, do not add.",
+       "zh": "要减 2，不是加。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5(x + 1) = 40",
+     "qzh": "解方程 5(x + 1) = 40",
+     "options": [
+      "x = 7.8",
+      "x = 9",
+      "x = 7",
+      "x = 39"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Divide by 5: x + 1 = 8. Subtract 1: x = 7.",
+      "zh": "两边除以 5：x + 1 = 8。减 1：x = 7。"
+     },
+     "wrong": {
+      "x = 7.8": {
+       "en": "Expand first: 5(x + 1) = 5x + 5, not 5x + 1.",
+       "zh": "先展开：5(x + 1) = 5x + 5，不是 5x + 1。"
+      },
+      "x = 9": {
+       "en": "Subtract 1, do not add it.",
+       "zh": "要减 1，不是加。"
+      },
+      "x = 39": {
+       "en": "You also need to divide by 5.",
+       "zh": "还要除以 5。"
+      }
+     }
+    },
+    {
+     "q": "Solve x/6 + 1 = 3",
+     "qzh": "解方程 x/6 + 1 = 3",
+     "options": [
+      "x = 1/3",
+      "x = 12",
+      "x = 17",
+      "x = 24"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Subtract 1: x/6 = 2. Multiply by 6: x = 2 × 6 = 12.",
+      "zh": "减 1：x/6 = 2。乘 6：x = 2 × 6 = 12。"
+     },
+     "wrong": {
+      "x = 1/3": {
+       "en": "x/6 means x ÷ 6. To undo it, MULTIPLY by 6.",
+       "zh": "x/6 表示 x ÷ 6。要消掉它，乘以 6。"
+      },
+      "x = 17": {
+       "en": "Subtract 1 first, then multiply.",
+       "zh": "先减 1，再乘。"
+      },
+      "x = 24": {
+       "en": "Subtract 1, do not add.",
+       "zh": "要减 1，不是加。"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "l-20270221-day",
+   "type": "hwquiz",
+   "icon": "🏁",
+   "classQuiz": true,
+   "dayQuiz": true,
+   "newQs": 5,
+   "title": {
+    "en": "Class quiz: 5 from each module + 5 new questions",
+    "zh": "课堂小测：每个单元 5 道 + 5 道新题"
+   },
+   "subtitle": {
+    "en": "13 questions. The ones you get wrong come back at the end.",
+    "zh": "13 道题。做错的题最后会再出现。"
+   },
+   "intro": {
+    "en": "5 questions from each module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+   },
+   "canNow": {
+    "en": "I can now answer questions on everything I studied today.",
+    "zh": "我现在能回答今天学过的所有内容。"
+   },
+   "questions": [
+    {
+     "q": "In grass → rabbit → fox, the producer is...",
+     "qzh": "在草 → 兔子 → 狐狸中，生产者是……",
+     "options": [
+      "grass",
+      "fox"
+     ],
+     "answer": 0,
+     "ozh": {
+      "grass": "草",
+      "fox": "狐狸"
+     },
+     "why": {
+      "en": "Plants make their own food, so grass is the producer.",
+      "zh": "植物自己制造食物，所以草是生产者。"
+     },
+     "wrong": {
+      "fox": {
+       "en": "The fox is the top consumer.",
+       "zh": "狐狸是最高级消费者。"
+      }
+     }
+    },
+    {
+     "q": "In a food web, if all the frogs die, the snakes that eat them will probably...",
+     "qzh": "在食物网中，如果青蛙都死了，吃青蛙的蛇很可能……",
+     "options": [
+      "decrease",
+      "increase"
+     ],
+     "answer": 0,
+     "ozh": {
+      "decrease": "减少",
+      "increase": "增加"
+     },
+     "why": {
+      "en": "The snakes lose a food source.",
+      "zh": "蛇失去了一种食物。"
+     },
+     "wrong": {
+      "increase": {
+       "en": "Less food usually means fewer predators.",
+       "zh": "食物少通常意味着捕食者变少。"
+      }
+     }
+    },
+    {
+     "q": "Which organism in a food chain gets the most pesticide?",
+     "qzh": "食物链中哪种生物体内杀虫剂最多？",
+     "options": [
+      "the top predator",
+      "the producer"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the top predator": "顶级捕食者",
+      "the producer": "生产者"
+     },
+     "why": {
+      "en": "Each animal eats many of the one below, so the poison builds up.",
+      "zh": "每种动物吃很多下一级的生物，毒素就越积越多。"
+     },
+     "wrong": {
+      "the producer": {
+       "en": "Producers have the least; it builds up as you go up.",
+       "zh": "生产者最少；越往上积累越多。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x + 2 = 2x + 14",
+     "qzh": "解方程 5x + 2 = 2x + 14",
+     "options": [
+      "x = 12/7",
+      "x = 4",
+      "x = 16/3",
+      "x = 12"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "Subtract 2x: 3x + 2 = 14. Subtract 2: 3x = 12. Divide: x = 4.",
+      "zh": "减 2x：3x + 2 = 14。减 2：3x = 12。除：x = 4。"
+     },
+     "wrong": {
+      "x = 12/7": {
+       "en": "Subtract 2x from both sides: 5x − 2x = 3x, not 7x.",
+       "zh": "两边减 2x：5x − 2x = 3x，不是 7x。"
+      },
+      "x = 16/3": {
+       "en": "Subtract 2 from both sides, do not add.",
+       "zh": "两边减 2，不是加。"
+      },
+      "x = 12": {
+       "en": "Then divide by 3.",
+       "zh": "然后除以 3。"
+      }
+     }
+    },
+    {
+     "q": "List the integers x such that −2 < x ≤ 3.",
+     "qzh": "列出满足 −2 < x ≤ 3 的整数 x。",
+     "options": [
+      "−2, −1, 0, 1, 2, 3",
+      "−1, 0, 1, 2",
+      "−1, 1, 2, 3",
+      "−1, 0, 1, 2, 3"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "< next to −2: do not include it. ≤ next to 3: include it. So: −1, 0, 1, 2, 3.",
+      "zh": "−2 旁边是 <：不包括。3 旁边是 ≤：包括。所以：−1, 0, 1, 2, 3。"
+     },
+     "wrong": {
+      "−2, −1, 0, 1, 2, 3": {
+       "en": "Check the signs: < does NOT include the end number.",
+       "zh": "注意符号：< 不包括端点。"
+      },
+      "−1, 0, 1, 2": {
+       "en": "≤ DOES include the end number.",
+       "zh": "≤ 包括端点。"
+      },
+      "−1, 1, 2, 3": {
+       "en": "Zero is an integer too, and check both ends.",
+       "zh": "0 也是整数，两端都要检查。"
+      }
+     }
+    },
+    {
+     "q": "Solve 9x + 2 = 4x + 12",
+     "qzh": "解方程 9x + 2 = 4x + 12",
+     "options": [
+      "x = 10/13",
+      "x = 2.8",
+      "x = 2",
+      "x = 10"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Subtract 4x: 5x + 2 = 12. Subtract 2: 5x = 10. Divide: x = 2.",
+      "zh": "减 4x：5x + 2 = 12。减 2：5x = 10。除：x = 2。"
+     },
+     "wrong": {
+      "x = 10/13": {
+       "en": "Subtract 4x from both sides: 9x − 4x = 5x, not 13x.",
+       "zh": "两边减 4x：9x − 4x = 5x，不是 13x。"
+      },
+      "x = 2.8": {
+       "en": "Subtract 2 from both sides, do not add.",
+       "zh": "两边减 2，不是加。"
+      },
+      "x = 10": {
+       "en": "Then divide by 5.",
+       "zh": "然后除以 5。"
+      }
+     }
+    },
+    {
+     "q": "A rectangle has sides (x + 2) cm and (x + 6) cm. Its perimeter is 36 cm. Find x.",
+     "qzh": "长方形的边长是 (x + 2) cm 和 (x + 6) cm，周长 36 cm。求 x。",
+     "options": [
+      "x = 14",
+      "x = 9",
+      "x = 5",
+      "x = 10"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Perimeter: 2(x + 2) + 2(x + 6) = 4x + 16 = 36. 4x = 20. x = 5.",
+      "zh": "周长：2(x + 2) + 2(x + 6) = 4x + 16 = 36。4x = 20。x = 5。"
+     },
+     "wrong": {
+      "x = 14": {
+       "en": "The perimeter has FOUR sides: 2 of each.",
+       "zh": "周长有四条边：每种两条。"
+      },
+      "x = 9": {
+       "en": "Take away the numbers first: 2 × 2 + 2 × 6 = 16.",
+       "zh": "先减去数字：2 × 2 + 2 × 6 = 16。"
+      },
+      "x = 10": {
+       "en": "There are four x's, not two.",
+       "zh": "有四个 x，不是两个。"
+      }
+     }
+    },
+    {
+     "q": "Solve 5x + 8 = 3x + 2",
+     "qzh": "解方程 5x + 8 = 3x + 2",
+     "options": [
+      "x = −0.75",
+      "x = 5",
+      "x = −3",
+      "x = −6"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "Subtract 3x: 2x + 8 = 2. Subtract 8: 2x = -6. Divide: x = −3.",
+      "zh": "减 3x：2x + 8 = 2。减 8：2x = -6。除：x = −3。"
+     },
+     "wrong": {
+      "x = −0.75": {
+       "en": "Subtract 3x from both sides: 5x − 3x = 2x, not 8x.",
+       "zh": "两边减 3x：5x − 3x = 2x，不是 8x。"
+      },
+      "x = 5": {
+       "en": "Subtract 8 from both sides, do not add.",
+       "zh": "两边减 8，不是加。"
+      },
+      "x = −6": {
+       "en": "Then divide by 2.",
+       "zh": "然后除以 2。"
+      }
+     }
+    },
+    {
+     "q": "A rectangle has sides (x + 1) cm and (x + 4) cm. Its perimeter is 26 cm. Find x.",
+     "qzh": "长方形的边长是 (x + 1) cm 和 (x + 4) cm，周长 26 cm。求 x。",
+     "options": [
+      "x = 4",
+      "x = 10.5",
+      "x = 6.5",
+      "x = 8"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Perimeter: 2(x + 1) + 2(x + 4) = 4x + 10 = 26. 4x = 16. x = 4.",
+      "zh": "周长：2(x + 1) + 2(x + 4) = 4x + 10 = 26。4x = 16。x = 4。"
+     },
+     "wrong": {
+      "x = 10.5": {
+       "en": "The perimeter has FOUR sides: 2 of each.",
+       "zh": "周长有四条边：每种两条。"
+      },
+      "x = 6.5": {
+       "en": "Take away the numbers first: 2 × 1 + 2 × 4 = 10.",
+       "zh": "先减去数字：2 × 1 + 2 × 4 = 10。"
+      },
+      "x = 8": {
+       "en": "There are four x's, not two.",
+       "zh": "有四个 x，不是两个。"
+      }
+     }
+    },
+    {
+     "q": "I think of a number, multiply it by 4 and add 7. The answer is 31. What is my number?",
+     "qzh": "我想一个数，乘以 4 再加 7，得 31。这个数是多少？",
+     "options": [
+      "6",
+      "9.5",
+      "24",
+      "0.75"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Equation: 4x + 7 = 31. 4x = 24. x = 24 ÷ 4 = 6.",
+      "zh": "方程：4x + 7 = 31。4x = 24。x = 24 ÷ 4 = 6。"
+     },
+     "wrong": {
+      "24": {
+       "en": "Then divide by 4.",
+       "zh": "然后除以 4。"
+      },
+      "9.5": {
+       "en": "Undo + 7 by subtracting.",
+       "zh": "用减法消掉 + 7。"
+      },
+      "0.75": {
+       "en": "Undo in REVERSE order: subtract first, then divide.",
+       "zh": "倒过来做：先减，再除。"
+      }
+     }
+    },
+    {
+     "q": "How do you show x ≥ 2 on a number line?",
+     "qzh": "怎样在数轴上表示 x ≥ 2？",
+     "options": [
+      "an open (empty) circle at 2 with an arrow to the right",
+      "a filled (solid) circle at 2 with an arrow to the left",
+      "an open (empty) circle at 2 with an arrow to the left",
+      "a filled (solid) circle at 2 with an arrow to the right"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "≤ or ≥: 实心圆. ≥: arrow to the right.",
+      "zh": "≤ 或 ≥：实心圆。≥：箭头向右。"
+     },
+     "wrong": {
+      "an open (empty) circle at 2 with an arrow to the right": {
+       "en": "Filled circle means the number IS included (≤ or ≥).",
+       "zh": "实心圆表示包括这个数（≤ 或 ≥）。"
+      },
+      "a filled (solid) circle at 2 with an arrow to the left": {
+       "en": "x ≥ 2 means numbers bigger, so go right.",
+       "zh": "x ≥ 2 表示比它大的数，所以往右。"
+      },
+      "an open (empty) circle at 2 with an arrow to the left": {
+       "en": "Both the circle and the direction are wrong.",
+       "zh": "圆和方向都错了。"
+      }
+     }
+    },
+    {
+     "q": "List the integers x such that −3 ≤ x < 2.",
+     "qzh": "列出满足 −3 ≤ x < 2 的整数 x。",
+     "options": [
+      "−3, −2, −1, 0, 1, 2",
+      "−2, −1, 0, 1",
+      "−3, −2, −1, 1",
+      "−3, −2, −1, 0, 1"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "≤ next to −3: include it. < next to 2: do not include it. So: −3, −2, −1, 0, 1.",
+      "zh": "−3 旁边是 ≤：包括。2 旁边是 <：不包括。所以：−3, −2, −1, 0, 1。"
+     },
+     "wrong": {
+      "−3, −2, −1, 0, 1, 2": {
+       "en": "Check the signs: < does NOT include the end number.",
+       "zh": "注意符号：< 不包括端点。"
+      },
+      "−2, −1, 0, 1": {
+       "en": "≤ DOES include the end number.",
+       "zh": "≤ 包括端点。"
+      },
+      "−3, −2, −1, 1": {
+       "en": "Zero is an integer too, and check both ends.",
+       "zh": "0 也是整数，两端都要检查。"
+      }
+     }
+    },
+    {
+     "q": "List the integers x such that 0 < x ≤ 4.",
+     "qzh": "列出满足 0 < x ≤ 4 的整数 x。",
+     "options": [
+      "1, 2, 3, 4",
+      "0, 1, 2, 3, 4",
+      "1, 2, 3",
+      "−1, 0, 1, 2, 3"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "< next to 0: do not include it. ≤ next to 4: include it. So: 1, 2, 3, 4.",
+      "zh": "0 旁边是 <：不包括。4 旁边是 ≤：包括。所以：1, 2, 3, 4。"
+     },
+     "wrong": {
+      "0, 1, 2, 3, 4": {
+       "en": "Check the signs: < does NOT include the end number.",
+       "zh": "注意符号：< 不包括端点。"
+      },
+      "1, 2, 3": {
+       "en": "≤ DOES include the end number.",
+       "zh": "≤ 包括端点。"
+      },
+      "−1, 0, 1, 2, 3": {
+       "en": "Zero is an integer too, and check both ends.",
+       "zh": "0 也是整数，两端都要检查。"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "parked": []
 }

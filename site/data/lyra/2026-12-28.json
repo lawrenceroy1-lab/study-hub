@@ -17,8 +17,8 @@
     "zh": "上课：数学·科学"
    },
    "book": [
-    "MR2",
-    "C5"
+    "MR1",
+    "C1"
    ],
    "activities": [
     "lt-20270103-1",
@@ -26,37 +26,37 @@
     "l-20270103-day"
    ],
    "message": {
-    "en": "⏱ About 36 minutes. 1) Maths: Ratio Problems: Whole, Part or Difference Given: read the pages (about 9 min), then the 5-question quiz. 2) Science: Absorption: Villi and the Blood: read the pages (about 10 min), then the 10-question quiz. 3) Class quiz: 15 questions, 5 from each module plus 5 new ones. Tap 🔤 Words and games for more practice.",
-    "zh": "⏱ 大约 36 分钟。1）数学：比的应用题：已知总数、部分或差：读页面（大约 9 分钟），然后做 5 道题的小测。2）科学：吸收：绒毛和血液：读页面（大约 10 分钟），然后做 10 道题的小测。3）课堂小测：15 道题，每个单元 5 道再加 5 道新题。想多练就点 🔤 单词和游戏。"
+    "en": "⏱ About 19 minutes. 1) Maths: Understand Ratio: read the pages (about 2 min), then the 5-question quiz. 2) Science: Nutrients and a Balanced Diet: read the pages (about 5 min), then the 5-question quiz. 3) Class quiz: 12 questions, 5 from each module plus 2 new ones. Tap 🔤 Words and games for more practice.",
+    "zh": "⏱ 大约 19 分钟。1）数学：理解比：读页面（大约 2 分钟），然后做 5 道题的小测。2）科学：营养素与均衡饮食：读页面（大约 5 分钟），然后做 5 道题的小测。3）课堂小测：12 道题，每个单元 5 道再加 2 道新题。想多练就点 🔤 单词和游戏。"
    },
    "modules": [
     {
      "subject": {
-      "en": "Maths: Ratio Problems: Whole, Part or Difference Given",
-      "zh": "数学：比的应用题：已知总数、部分或差"
+      "en": "Maths: Understand Ratio",
+      "zh": "数学：理解比"
      },
      "icon": "🧮",
      "book": [
-      "MR2"
+      "MR1"
      ],
      "quiz": "lt-20270103-1",
      "words": true,
-     "read": 9,
-     "min": 12
+     "read": 2,
+     "min": 5
     },
     {
      "subject": {
-      "en": "Science: Absorption: Villi and the Blood",
-      "zh": "科学：吸收：绒毛和血液"
+      "en": "Science: Nutrients and a Balanced Diet",
+      "zh": "科学：营养素与均衡饮食"
      },
      "icon": "🔬",
      "book": [
-      "C5"
+      "C1"
      ],
      "quiz": "lt-20270103-2",
      "words": true,
-     "read": 10,
-     "min": 16
+     "read": 5,
+     "min": 8
     }
    ]
   }
@@ -67,165 +67,160 @@
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Ratio Problems: Whole, Part or Difference Given",
-    "zh": "小测：比的应用题：已知总数、部分或差"
+    "en": "Quiz: Understand Ratio",
+    "zh": "小测：理解比"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Ratio Problems: Whole, Part or Difference Given.",
-    "zh": "我现在能回答关于比的应用题：已知总数、部分或差的问题。"
+    "en": "I can now answer questions on Understand Ratio.",
+    "zh": "我现在能回答关于理解比的问题。"
    },
    "questions": [
     {
-     "q": "Share £40 between Lily and Tom in the ratio 3 : 5. How much does Lily get?",
-     "qzh": "把 £40 按 3 : 5 分给 Lily 和 Tom。Lily 得多少？",
+     "q": "Boys to girls is 2 : 3. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 2 : 3。男生占全班的几分之几？",
      "options": [
-      "£15",
-      "£5",
-      "£25",
-      "£20"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Total parts: 3 + 5 = 8. One part: £40 ÷ 8 = £5. Lily: 3 × £5 = £15.",
-      "zh": "总份数：3 + 5 = 8。一份：£40 ÷ 8 = £5。Lily：3 × £5 = £15。"
-     },
-     "wrong": {
-      "£5": {
-       "en": "£5 is ONE part. Lily has 3 parts: 3 × £5.",
-       "zh": "£5 是一份。Lily 有 3 份：3 × £5。"
-      },
-      "£25": {
-       "en": "That is Tom's share. The question asks for Lily.",
-       "zh": "那是 Tom 的份额。题目问的是 Lily。"
-      },
-      "£20": {
-       "en": "Count the parts again.",
-       "zh": "再数一数份数。"
-      }
-     },
-     "auto": true
-    },
-    {
-     "q": "Red and blue beads are in the ratio 2 : 5. There are 15 more blue beads than red. How many beads altogether?",
-     "qzh": "红珠和蓝珠的比是 2 : 5。蓝珠比红珠多 15 颗。一共多少颗？",
-     "options": [
-      "105",
-      "35",
-      "25",
-      "22"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Difference = 5 − 2 = 3 parts = 15. One part = 15 ÷ 3 = 5. Total = 7 parts = 7 × 5 = 35.",
-      "zh": "差 = 5 − 2 = 3 份 = 15。一份 = 15 ÷ 3 = 5。总数 = 7 份 = 7 × 5 = 35。"
-     },
-     "wrong": {
-      "22": {
-       "en": "Do not add the ratio numbers to the beads. Find one part first.",
-       "zh": "不要把比的数字和珠子数相加。先求一份。"
-      },
-      "25": {
-       "en": "That is only the blue beads.",
-       "zh": "那只是蓝珠的数量。"
-      },
-      "105": {
-       "en": "The difference is 3 parts, not 1 part. One part = 15 ÷ 3.",
-       "zh": "差是 3 份，不是 1 份。一份 = 15 ÷ 3。"
-      }
-     },
-     "auto": true
-    },
-    {
-     "q": "Share £50 in the ratio 2 : 3. What is the bigger share?",
-     "options": [
-      "£20",
-      "£30",
-      "£25"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "5 parts, one part = 50 ÷ 5 = £10, bigger share = 3 × 10 = £30.",
-      "zh": "共 5 份，一份 = 50 ÷ 5 = £10，较大的一份 = 3 × 10 = £30。"
-     },
-     "wrong": {
-      "£20": {
-       "en": "£20 is the smaller share (2 parts of £10).",
-       "zh": "£20 是较小的一份（2 份，每份 £10）。"
-      },
-      "£25": {
-       "en": "£25 is half. The shares are not equal in a 2 : 3 ratio.",
-       "zh": "£25 是一半，2 : 3 的两份不相等。"
-      }
-     },
-     "qzh": "把 £50 按 2 : 3 分。较大的一份是多少？",
-     "ozh": {
-      "£20": "£20",
-      "£30": "£30",
-      "£25": "£25"
-     },
-     "auto": true
-    },
-    {
-     "q": "Boys : girls = 4 : 5. There are 20 boys. How many girls?",
-     "options": [
-      "21",
-      "16",
-      "25"
+      "2/3",
+      "3/5",
+      "2/5",
+      "1/2"
      ],
      "answer": 2,
      "why": {
-      "en": "One part = 20 ÷ 4 = 5, girls = 5 × 5 = 25.",
-      "zh": "一份 = 20 ÷ 4 = 5，女生 = 5 × 5 = 25。"
+      "en": "There are 2 + 3 = 5 parts in total, and 2 are boys: 2/5.",
+      "zh": "一共 2 + 3 = 5 份，男生占 2 份：2/5。"
      },
      "wrong": {
-      "16": {
-       "en": "That uses the parts the wrong way round. Girls are 5 parts, not fewer than boys.",
-       "zh": "份数用反了。女生是 5 份，不会比男生少。"
+      "2/3": {
+       "en": "2/3 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
+       "zh": "2/3 是男生比女生。占全班的分数，分母要用总数（5）。"
       },
-      "21": {
-       "en": "Adding 1 does not keep the ratio. Find one part: 20 ÷ 4 = 5.",
-       "zh": "加 1 不能保持比例。先求一份：20 ÷ 4 = 5。"
+      "3/5": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/2": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
       }
-     },
-     "qzh": "男生 : 女生 = 4 : 5，有 20 个男生。有多少女生？",
-     "ozh": {
-      "16": "16",
-      "21": "21",
-      "25": "25"
      },
      "auto": true
     },
     {
-     "q": "Share 60 sweets in the ratio 1 : 2 : 3. How many does the middle person get?",
+     "q": "Boys to girls is 5 : 6. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 5 : 6。男生占全班的几分之几？",
      "options": [
-      "10",
-      "20",
-      "30"
+      "5/6",
+      "5/11",
+      "6/11",
+      "1/5"
      ],
      "answer": 1,
      "why": {
-      "en": "6 parts, one part = 60 ÷ 6 = 10, middle = 2 × 10 = 20.",
-      "zh": "共 6 份，一份 = 60 ÷ 6 = 10，中间 = 2 × 10 = 20。"
+      "en": "There are 5 + 6 = 11 parts in total, and 5 are boys: 5/11.",
+      "zh": "一共 5 + 6 = 11 份，男生占 5 份：5/11。"
      },
      "wrong": {
-      "10": {
-       "en": "10 is one part, which is the first person's share.",
-       "zh": "10 是一份，是第一个人的份数。"
+      "5/6": {
+       "en": "5/6 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
+       "zh": "5/6 是男生比女生。占全班的分数，分母要用总数（11）。"
       },
-      "30": {
-       "en": "30 is 3 parts, the last person's share.",
-       "zh": "30 是 3 份，是最后一个人的份数。"
+      "6/11": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/5": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
       }
      },
-     "qzh": "把 60 颗糖按 1 : 2 : 3 分。中间的人得到多少？",
-     "ozh": {
-      "10": "10",
-      "20": "20",
-      "30": "30"
+     "auto": true
+    },
+    {
+     "q": "Boys to girls is 4 : 7. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 4 : 7。男生占全班的几分之几？",
+     "options": [
+      "4/7",
+      "7/11",
+      "1/4",
+      "4/11"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 4 + 7 = 11 parts in total, and 4 are boys: 4/11.",
+      "zh": "一共 4 + 7 = 11 份，男生占 4 份：4/11。"
+     },
+     "wrong": {
+      "4/7": {
+       "en": "4/7 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
+       "zh": "4/7 是男生比女生。占全班的分数，分母要用总数（11）。"
+      },
+      "7/11": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/4": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Share £24 between Lily and Tom in the ratio 1 : 2. How much does Lily get?",
+     "qzh": "把 £24 按 1 : 2 分给 Lily 和 Tom。Lily 得多少？",
+     "options": [
+      "£8",
+      "£16",
+      "£24"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Total parts: 1 + 2 = 3. One part: £24 ÷ 3 = £8. Lily: 1 × £8 = £8.",
+      "zh": "总份数：1 + 2 = 3。一份：£24 ÷ 3 = £8。Lily：1 × £8 = £8。"
+     },
+     "wrong": {
+      "£16": {
+       "en": "That is Tom's share. The question asks for Lily.",
+       "zh": "那是 Tom 的份额。题目问的是 Lily。"
+      },
+      "£24": {
+       "en": "Divide by the TOTAL number of parts, 3, not by 1.",
+       "zh": "要除以总份数 3，不是 1。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Boys to girls is 1 : 4. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 1 : 4。男生占全班的几分之几？",
+     "options": [
+      "1/4",
+      "4/5",
+      "1/1",
+      "1/5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 1 + 4 = 5 parts in total, and 1 are boys: 1/5.",
+      "zh": "一共 1 + 4 = 5 份，男生占 1 份：1/5。"
+     },
+     "wrong": {
+      "1/4": {
+       "en": "1/4 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
+       "zh": "1/4 是男生比女生。占全班的分数，分母要用总数（5）。"
+      },
+      "4/5": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/1": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
      },
      "auto": true
     }
@@ -240,322 +235,172 @@
    "type": "hwquiz",
    "icon": "📘",
    "title": {
-    "en": "Quiz: Absorption: Villi and the Blood",
-    "zh": "小测：吸收：绒毛和血液"
+    "en": "Quiz: Nutrients and a Balanced Diet",
+    "zh": "小测：营养素与均衡饮食"
    },
    "intro": {
     "en": "You just read the module pages. Now show what you know. Read every option.",
     "zh": "你刚读完这个单元的页面。现在来答题，每个选项都要读。"
    },
    "canNow": {
-    "en": "I can now answer questions on Absorption: Villi and the Blood.",
-    "zh": "我现在能回答关于吸收：绒毛和血液的问题。"
+    "en": "I can now answer questions on Nutrients and a Balanced Diet.",
+    "zh": "我现在能回答关于营养素与均衡饮食的问题。"
    },
    "questions": [
     {
-     "q": "Why does the small intestine have villi?",
-     "qzh": "小肠为什么有绒毛？",
+     "q": "Which nutrient is needed for growth and repair?",
+     "qzh": "哪种营养素用于生长和修复？",
      "options": [
-      "to give a big surface area for absorption",
-      "to chew the food",
-      "to make bile"
-     ],
-     "answer": 0,
-     "ozh": {
-      "to give a big surface area for absorption": "提供大的吸收表面积",
-      "to chew the food": "咀嚼食物",
-      "to make bile": "产生胆汁"
-     },
-     "why": {
-      "en": "More surface area means more digested food can pass into the blood at the same time.",
-      "zh": "表面积越大，同一时间能有越多消化后的食物进入血液。"
-     },
-     "wrong": {
-      "to chew the food": {
-       "en": "Chewing is done by teeth in the mouth.",
-       "zh": "咀嚼是口腔里的牙齿做的。"
-      },
-      "to make bile": {
-       "en": "Bile is made by the liver.",
-       "zh": "胆汁由肝脏产生。"
-      }
-     },
-     "auto": true
-    },
-    {
-     "q": "What is the lacteal inside a villus for?",
-     "options": [
-      "making enzymes",
-      "absorbing products of fat digestion",
-      "absorbing water"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Fatty acids and glycerol go into the lacteal.",
-      "zh": "脂肪酸和甘油进入乳糜管。"
-     },
-     "wrong": {
-      "making enzymes": {
-       "en": "Enzymes are made by glands like the pancreas.",
-       "zh": "酶由胰腺等腺体制造。"
-      },
-      "absorbing water": {
-       "en": "Water is mostly absorbed in the large intestine.",
-       "zh": "水主要在大肠吸收。"
-      }
-     },
-     "qzh": "绒毛里的乳糜管有什么作用？",
-     "ozh": {
-      "making enzymes": "制造酶",
-      "absorbing products of fat digestion": "吸收脂肪消化的产物",
-      "absorbing water": "吸收水"
-     },
-     "auto": true
-    },
-    {
-     "q": "Glucose moves from the gut into the blood mainly by...",
-     "options": [
-      "egestion",
-      "chewing",
-      "diffusion"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "High to low concentration.",
-      "zh": "从高浓度到低浓度。"
-     },
-     "wrong": {
-      "egestion": {
-       "en": "Egestion is getting rid of faeces.",
-       "zh": "排遗是排出粪便。"
-      },
-      "chewing": {
-       "en": "Chewing happens in the mouth.",
-       "zh": "咀嚼在口腔里进行。"
-      }
-     },
-     "qzh": "葡萄糖从肠道进入血液主要靠……",
-     "ozh": {
-      "egestion": "排遗",
-      "chewing": "咀嚼",
-      "diffusion": "扩散"
-     },
-     "auto": true
-    },
-    {
-     "q": "Where does blood from the small intestine go first?",
-     "options": [
-      "the liver",
-      "the brain",
-      "the lungs"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Gut, liver, heart, cells.",
-      "zh": "肠、肝、心、细胞。"
-     },
-     "wrong": {
-      "the brain": {
-       "en": "It passes the liver and heart first.",
-       "zh": "它先经过肝脏和心脏。"
-      },
-      "the lungs": {
-       "en": "The liver checks and stores food first.",
-       "zh": "肝脏先检查和储存食物。"
-      }
-     },
-     "qzh": "小肠的血液首先去哪里？",
-     "ozh": {
-      "the liver": "肝脏",
-      "the brain": "大脑",
-      "the lungs": "肺"
-     },
-     "auto": true
-    },
-    {
-     "q": "Why does fibre help the gut?",
-     "options": [
-      "it is absorbed as glucose",
-      "it makes bile",
-      "it helps food keep moving along"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Fibre keeps the gut moving.",
-      "zh": "纤维让肠道保持运动。"
-     },
-     "wrong": {
-      "it is absorbed as glucose": {
-       "en": "Fibre cannot be digested or absorbed.",
-       "zh": "纤维不能被消化或吸收。"
-      },
-      "it makes bile": {
-       "en": "Bile comes from the liver.",
-       "zh": "胆汁来自肝脏。"
-      }
-     },
-     "qzh": "为什么纤维对肠道有帮助？",
-     "ozh": {
-      "it is absorbed as glucose": "它被吸收成葡萄糖",
-      "it makes bile": "它制造胆汁",
-      "it helps food keep moving along": "它帮助食物向前移动"
-     },
-     "auto": true
-    },
-    {
-     "q": "In coeliac disease the villi become flat. What happens?",
-     "options": [
-      "more food is absorbed",
-      "less food is absorbed",
-      "food is not digested in the mouth"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Smaller surface area.",
-      "zh": "表面积变小。"
-     },
-     "wrong": {
-      "more food is absorbed": {
-       "en": "Flat means less surface area.",
-       "zh": "变平意味着表面积变小。"
-      },
-      "food is not digested in the mouth": {
-       "en": "The mouth is not affected.",
-       "zh": "口腔不受影响。"
-      }
-     },
-     "qzh": "乳糜泻时绒毛变平，会怎样？",
-     "ozh": {
-      "more food is absorbed": "吸收的食物变多",
-      "less food is absorbed": "吸收的食物变少",
-      "food is not digested in the mouth": "食物在口腔里不被消化"
-     },
-     "auto": true
-    },
-    {
-     "q": "Which feature of a villus helps absorption?",
-     "qzh": "绒毛的哪个特点有助于吸收？",
-     "options": [
-      "a wall only one cell thick",
-      "a thick muscle wall",
-      "a covering of hair"
-     ],
-     "answer": 0,
-     "ozh": {
-      "a wall only one cell thick": "只有一个细胞厚的壁",
-      "a thick muscle wall": "很厚的肌肉壁",
-      "a covering of hair": "覆盖着毛发"
-     },
-     "why": {
-      "en": "A very thin wall means molecules have only a short distance to travel into the blood.",
-      "zh": "壁很薄，分子进入血液的距离很短。"
-     },
-     "wrong": {
-      "a thick muscle wall": {
-       "en": "A thick wall would SLOW absorption: a longer distance to cross.",
-       "zh": "厚壁会减慢吸收：要穿过的距离更长。"
-      },
-      "a covering of hair": {
-       "en": "Villi are not hair. They are folds of the lining full of blood vessels.",
-       "zh": "绒毛不是毛发，是充满血管的内壁褶皱。"
-      }
-     },
-     "auto": true
-    },
-    {
-     "q": "Absorption is...",
-     "qzh": "吸收是……",
-     "options": [
-      "digested food moving from the intestine into the blood",
-      "food being chewed",
-      "waste leaving the body"
-     ],
-     "answer": 0,
-     "ozh": {
-      "digested food moving from the intestine into the blood": "消化后的食物从肠道进入血液",
-      "food being chewed": "食物被咀嚼",
-      "waste leaving the body": "废物离开身体"
-     },
-     "why": {
-      "en": "Absorption is the movement of digested food molecules from the intestine into the blood.",
-      "zh": "吸收是消化后的食物分子从肠道进入血液。"
-     },
-     "wrong": {
-      "food being chewed": {
-       "en": "That is mechanical digestion.",
-       "zh": "那是物理消化。"
-      },
-      "waste leaving the body": {
-       "en": "That is egestion.",
-       "zh": "那是排遗。"
-      }
-     },
-     "auto": true
-    },
-    {
-     "q": "The large intestine mainly absorbs...",
-     "qzh": "大肠主要吸收……",
-     "options": [
-      "water",
       "protein",
-      "starch"
+      "carbohydrate",
+      "fibre"
      ],
      "answer": 0,
      "ozh": {
-      "water": "水",
       "protein": "蛋白质",
-      "starch": "淀粉"
+      "carbohydrate": "碳水化合物",
+      "fibre": "纤维"
      },
      "why": {
-      "en": "By the large intestine, nutrients are already absorbed. It takes WATER back, so faeces become solid.",
-      "zh": "到大肠时营养已被吸收。大肠吸回水分，所以粪便变成固体。"
+      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
+      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
+     },
+     "wrong": {
+      "carbohydrate": {
+       "en": "Carbohydrate gives ENERGY, not growth and repair.",
+       "zh": "碳水化合物提供能量，不是生长和修复。"
+      },
+      "fibre": {
+       "en": "Fibre cannot even be digested. It helps food move through the gut.",
+       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
+     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
+     "options": [
+      "vitamin C",
+      "protein",
+      "fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "vitamin C": "维生素 C",
+      "protein": "蛋白质",
+      "fat": "脂肪"
+     },
+     "why": {
+      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
+      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
      },
      "wrong": {
       "protein": {
-       "en": "Protein is digested into amino acids and absorbed in the small intestine.",
-       "zh": "蛋白质被消化成氨基酸，在小肠被吸收。"
+       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
+       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
       },
-      "starch": {
-       "en": "Starch is digested to sugar and absorbed in the small intestine.",
-       "zh": "淀粉被消化成糖，在小肠被吸收。"
+      "fat": {
+       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
+       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
       }
      },
      "auto": true
     },
     {
-     "q": "After absorption, the blood carries the food molecules to...",
-     "qzh": "吸收以后，血液把食物分子运到……",
+     "q": "Fibre is...",
+     "qzh": "纤维是……",
      "options": [
-      "every cell in the body",
-      "the large intestine",
-      "the mouth"
+      "the part of plant food that cannot be digested",
+      "a mineral for strong bones",
+      "a type of fat"
      ],
      "answer": 0,
      "ozh": {
-      "every cell in the body": "身体的每个细胞",
-      "the large intestine": "大肠",
-      "the mouth": "口腔"
+      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
+      "a mineral for strong bones": "对骨骼有益的矿物质",
+      "a type of fat": "一种脂肪"
      },
      "why": {
-      "en": "Blood delivers sugars, amino acids and other nutrients to every cell for energy, growth and repair.",
-      "zh": "血液把糖、氨基酸等营养送到每个细胞，用于能量、生长和修复。"
+      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
+      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
      },
      "wrong": {
-      "the large intestine": {
-       "en": "The large intestine is part of the gut, not where nutrients are used.",
-       "zh": "大肠是消化道的一部分，不是使用营养的地方。"
+      "a mineral for strong bones": {
+       "en": "That is calcium, a mineral.",
+       "zh": "那是钙，一种矿物质。"
       },
-      "the mouth": {
-       "en": "The mouth is the start of digestion, not where nutrients are delivered.",
-       "zh": "口腔是消化的开始，不是营养送达的地方。"
+      "a type of fat": {
+       "en": "Fat stores energy. Fibre gives no energy at all.",
+       "zh": "脂肪储存能量。纤维完全不提供能量。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Not enough iron in the diet causes...",
+     "qzh": "饮食中缺铁会导致……",
+     "options": [
+      "anaemia",
+      "scurvy",
+      "obesity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "anaemia": "贫血",
+      "scurvy": "坏血病",
+      "obesity": "肥胖"
+     },
+     "why": {
+      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
+      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
+     },
+     "wrong": {
+      "scurvy": {
+       "en": "Scurvy comes from too little vitamin C.",
+       "zh": "坏血病是缺乏维生素 C 造成的。"
+      },
+      "obesity": {
+       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
+       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
+      }
+     },
+     "auto": true
+    },
+    {
+     "q": "Which nutrient stores energy and keeps the body warm?",
+     "qzh": "哪种营养素储存能量并让身体保暖？",
+     "options": [
+      "fat",
+      "vitamins",
+      "water"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fat": "脂肪",
+      "vitamins": "维生素",
+      "water": "水"
+     },
+     "why": {
+      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
+      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
+     },
+     "wrong": {
+      "vitamins": {
+       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
+       "zh": "维生素少量需要，用于保持健康，不储存能量。"
+      },
+      "water": {
+       "en": "Water gives no energy.",
+       "zh": "水不提供能量。"
       }
      },
      "auto": true
     }
    ],
    "subtitle": {
-    "en": "10 questions, try as often as you like",
-    "zh": "10 道题，可以做很多次"
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
    }
   },
   {
@@ -564,18 +409,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 5,
+   "newQs": 2,
    "title": {
-    "en": "Class quiz: 5 from each module + 5 new questions",
-    "zh": "课堂小测：每个单元 5 道 + 5 道新题"
+    "en": "Class quiz: 5 from each module + 2 new questions",
+    "zh": "课堂小测：每个单元 5 道 + 2 道新题"
    },
    "subtitle": {
-    "en": "15 questions. The ones you get wrong come back at the end.",
-    "zh": "15 道题。做错的题最后会再出现。"
+    "en": "12 questions. The ones you get wrong come back at the end.",
+    "zh": "12 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题，再加 5 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "5 questions from each module you studied today, plus 2 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 2 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -583,432 +428,345 @@
    },
    "questions": [
     {
-     "q": "Share £40 between Lily and Tom in the ratio 3 : 5. How much does Lily get?",
-     "qzh": "把 £40 按 3 : 5 分给 Lily 和 Tom。Lily 得多少？",
+     "q": "Boys to girls is 2 : 3. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 2 : 3。男生占全班的几分之几？",
      "options": [
-      "£15",
-      "£5",
-      "£25",
-      "£20"
+      "2/3",
+      "3/5",
+      "2/5",
+      "1/2"
+     ],
+     "answer": 2,
+     "why": {
+      "en": "There are 2 + 3 = 5 parts in total, and 2 are boys: 2/5.",
+      "zh": "一共 2 + 3 = 5 份，男生占 2 份：2/5。"
+     },
+     "wrong": {
+      "2/3": {
+       "en": "2/3 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
+       "zh": "2/3 是男生比女生。占全班的分数，分母要用总数（5）。"
+      },
+      "3/5": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/2": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 5 : 6. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 5 : 6。男生占全班的几分之几？",
+     "options": [
+      "5/6",
+      "5/11",
+      "6/11",
+      "1/5"
+     ],
+     "answer": 1,
+     "why": {
+      "en": "There are 5 + 6 = 11 parts in total, and 5 are boys: 5/11.",
+      "zh": "一共 5 + 6 = 11 份，男生占 5 份：5/11。"
+     },
+     "wrong": {
+      "5/6": {
+       "en": "5/6 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
+       "zh": "5/6 是男生比女生。占全班的分数，分母要用总数（11）。"
+      },
+      "6/11": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/5": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 4 : 7. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 4 : 7。男生占全班的几分之几？",
+     "options": [
+      "4/7",
+      "7/11",
+      "1/4",
+      "4/11"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 4 + 7 = 11 parts in total, and 4 are boys: 4/11.",
+      "zh": "一共 4 + 7 = 11 份，男生占 4 份：4/11。"
+     },
+     "wrong": {
+      "4/7": {
+       "en": "4/7 compares boys to GIRLS. A fraction of the class needs the TOTAL (11) on the bottom.",
+       "zh": "4/7 是男生比女生。占全班的分数，分母要用总数（11）。"
+      },
+      "7/11": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/4": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Share £24 between Lily and Tom in the ratio 1 : 2. How much does Lily get?",
+     "qzh": "把 £24 按 1 : 2 分给 Lily 和 Tom。Lily 得多少？",
+     "options": [
+      "£8",
+      "£16",
+      "£24"
      ],
      "answer": 0,
      "why": {
-      "en": "Total parts: 3 + 5 = 8. One part: £40 ÷ 8 = £5. Lily: 3 × £5 = £15.",
-      "zh": "总份数：3 + 5 = 8。一份：£40 ÷ 8 = £5。Lily：3 × £5 = £15。"
+      "en": "Total parts: 1 + 2 = 3. One part: £24 ÷ 3 = £8. Lily: 1 × £8 = £8.",
+      "zh": "总份数：1 + 2 = 3。一份：£24 ÷ 3 = £8。Lily：1 × £8 = £8。"
+     },
+     "wrong": {
+      "£16": {
+       "en": "That is Tom's share. The question asks for Lily.",
+       "zh": "那是 Tom 的份额。题目问的是 Lily。"
+      },
+      "£24": {
+       "en": "Divide by the TOTAL number of parts, 3, not by 1.",
+       "zh": "要除以总份数 3，不是 1。"
+      }
+     }
+    },
+    {
+     "q": "Boys to girls is 1 : 4. What fraction of the class are boys?",
+     "qzh": "男生和女生的比是 1 : 4。男生占全班的几分之几？",
+     "options": [
+      "1/4",
+      "4/5",
+      "1/1",
+      "1/5"
+     ],
+     "answer": 3,
+     "why": {
+      "en": "There are 1 + 4 = 5 parts in total, and 1 are boys: 1/5.",
+      "zh": "一共 1 + 4 = 5 份，男生占 1 份：1/5。"
+     },
+     "wrong": {
+      "1/4": {
+       "en": "1/4 compares boys to GIRLS. A fraction of the class needs the TOTAL (5) on the bottom.",
+       "zh": "1/4 是男生比女生。占全班的分数，分母要用总数（5）。"
+      },
+      "4/5": {
+       "en": "That is the fraction of girls.",
+       "zh": "那是女生占的分数。"
+      },
+      "1/1": {
+       "en": "Use the parts: boys are a parts out of a + b parts.",
+       "zh": "用份数：男生是总份数中的几份。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient is needed for growth and repair?",
+     "qzh": "哪种营养素用于生长和修复？",
+     "options": [
+      "protein",
+      "carbohydrate",
+      "fibre"
+     ],
+     "answer": 0,
+     "ozh": {
+      "protein": "蛋白质",
+      "carbohydrate": "碳水化合物",
+      "fibre": "纤维"
+     },
+     "why": {
+      "en": "Protein is made of amino acids, the building blocks the body uses to grow and repair muscles, skin and other tissues.",
+      "zh": "蛋白质由氨基酸组成，身体用它们来生长和修复肌肉、皮肤等组织。"
+     },
+     "wrong": {
+      "carbohydrate": {
+       "en": "Carbohydrate gives ENERGY, not growth and repair.",
+       "zh": "碳水化合物提供能量，不是生长和修复。"
+      },
+      "fibre": {
+       "en": "Fibre cannot even be digested. It helps food move through the gut.",
+       "zh": "纤维根本不能被消化，它帮助食物在肠道里移动。"
+      }
+     }
+    },
+    {
+     "q": "A sailor eats no fruit for months and gets bleeding gums. Which nutrient is missing?",
+     "qzh": "一个水手几个月没吃水果，牙龈出血。缺少哪种营养素？",
+     "options": [
+      "vitamin C",
+      "protein",
+      "fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "vitamin C": "维生素 C",
+      "protein": "蛋白质",
+      "fat": "脂肪"
+     },
+     "why": {
+      "en": "Bleeding gums is a sign of scurvy, caused by too little vitamin C. Fruit like oranges is full of vitamin C.",
+      "zh": "牙龈出血是坏血病的症状，由缺乏维生素 C 引起。橙子等水果富含维生素 C。"
+     },
+     "wrong": {
+      "protein": {
+       "en": "Too little protein slows growth and repair. It does not cause scurvy.",
+       "zh": "缺乏蛋白质会影响生长和修复，不会导致坏血病。"
+      },
+      "fat": {
+       "en": "Fat stores energy. It is not found mainly in fruit, and missing it does not cause bleeding gums.",
+       "zh": "脂肪储存能量，主要不在水果里，缺乏它不会导致牙龈出血。"
+      }
+     }
+    },
+    {
+     "q": "Fibre is...",
+     "qzh": "纤维是……",
+     "options": [
+      "the part of plant food that cannot be digested",
+      "a mineral for strong bones",
+      "a type of fat"
+     ],
+     "answer": 0,
+     "ozh": {
+      "the part of plant food that cannot be digested": "植物食物中不能被消化的部分",
+      "a mineral for strong bones": "对骨骼有益的矿物质",
+      "a type of fat": "一种脂肪"
+     },
+     "why": {
+      "en": "Fibre is the part of plant food that cannot be digested and helps food move through the gut.",
+      "zh": "纤维是植物食物中不能被消化的部分，帮助食物在肠道中移动。"
+     },
+     "wrong": {
+      "a mineral for strong bones": {
+       "en": "That is calcium, a mineral.",
+       "zh": "那是钙，一种矿物质。"
+      },
+      "a type of fat": {
+       "en": "Fat stores energy. Fibre gives no energy at all.",
+       "zh": "脂肪储存能量。纤维完全不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "Not enough iron in the diet causes...",
+     "qzh": "饮食中缺铁会导致……",
+     "options": [
+      "anaemia",
+      "scurvy",
+      "obesity"
+     ],
+     "answer": 0,
+     "ozh": {
+      "anaemia": "贫血",
+      "scurvy": "坏血病",
+      "obesity": "肥胖"
+     },
+     "why": {
+      "en": "Iron is a mineral used to make red blood cells. Too little gives anaemia: tired and pale.",
+      "zh": "铁是制造红细胞的矿物质。缺铁会贫血：疲倦、脸色苍白。"
+     },
+     "wrong": {
+      "scurvy": {
+       "en": "Scurvy comes from too little vitamin C.",
+       "zh": "坏血病是缺乏维生素 C 造成的。"
+      },
+      "obesity": {
+       "en": "Obesity comes from too MUCH energy (fat and sugar), not too little iron.",
+       "zh": "肥胖是能量（脂肪和糖）太多造成的，不是缺铁。"
+      }
+     }
+    },
+    {
+     "q": "Which nutrient stores energy and keeps the body warm?",
+     "qzh": "哪种营养素储存能量并让身体保暖？",
+     "options": [
+      "fat",
+      "vitamins",
+      "water"
+     ],
+     "answer": 0,
+     "ozh": {
+      "fat": "脂肪",
+      "vitamins": "维生素",
+      "water": "水"
+     },
+     "why": {
+      "en": "Fat (lipid) stores energy, helps insulate the body and forms cell membranes.",
+      "zh": "脂肪（脂质）储存能量，帮助身体保温，并构成细胞膜。"
+     },
+     "wrong": {
+      "vitamins": {
+       "en": "Vitamins are needed in small amounts to stay healthy. They do not store energy.",
+       "zh": "维生素少量需要，用于保持健康，不储存能量。"
+      },
+      "water": {
+       "en": "Water gives no energy.",
+       "zh": "水不提供能量。"
+      }
+     }
+    },
+    {
+     "q": "Share £35 between Lily and Tom in the ratio 2 : 5. How much does Lily get?",
+     "qzh": "把 £35 按 2 : 5 分给 Lily 和 Tom。Lily 得多少？",
+     "options": [
+      "£10",
+      "£5",
+      "£25",
+      "£15"
+     ],
+     "answer": 0,
+     "why": {
+      "en": "Total parts: 2 + 5 = 7. One part: £35 ÷ 7 = £5. Lily: 2 × £5 = £10.",
+      "zh": "总份数：2 + 5 = 7。一份：£35 ÷ 7 = £5。Lily：2 × £5 = £10。"
      },
      "wrong": {
       "£5": {
-       "en": "£5 is ONE part. Lily has 3 parts: 3 × £5.",
-       "zh": "£5 是一份。Lily 有 3 份：3 × £5。"
+       "en": "£5 is ONE part. Lily has 2 parts: 2 × £5.",
+       "zh": "£5 是一份。Lily 有 2 份：2 × £5。"
       },
       "£25": {
        "en": "That is Tom's share. The question asks for Lily.",
        "zh": "那是 Tom 的份额。题目问的是 Lily。"
       },
-      "£20": {
+      "£15": {
        "en": "Count the parts again.",
        "zh": "再数一数份数。"
       }
      }
     },
     {
-     "q": "Red and blue beads are in the ratio 2 : 5. There are 15 more blue beads than red. How many beads altogether?",
-     "qzh": "红珠和蓝珠的比是 2 : 5。蓝珠比红珠多 15 颗。一共多少颗？",
+     "q": "Which nutrient gives the body energy most quickly?",
+     "qzh": "哪种营养素最快地给身体能量？",
      "options": [
-      "105",
-      "35",
-      "25",
-      "22"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Difference = 5 − 2 = 3 parts = 15. One part = 15 ÷ 3 = 5. Total = 7 parts = 7 × 5 = 35.",
-      "zh": "差 = 5 − 2 = 3 份 = 15。一份 = 15 ÷ 3 = 5。总数 = 7 份 = 7 × 5 = 35。"
-     },
-     "wrong": {
-      "22": {
-       "en": "Do not add the ratio numbers to the beads. Find one part first.",
-       "zh": "不要把比的数字和珠子数相加。先求一份。"
-      },
-      "25": {
-       "en": "That is only the blue beads.",
-       "zh": "那只是蓝珠的数量。"
-      },
-      "105": {
-       "en": "The difference is 3 parts, not 1 part. One part = 15 ÷ 3.",
-       "zh": "差是 3 份，不是 1 份。一份 = 15 ÷ 3。"
-      }
-     }
-    },
-    {
-     "q": "Share £50 in the ratio 2 : 3. What is the bigger share?",
-     "options": [
-      "£20",
-      "£30",
-      "£25"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "5 parts, one part = 50 ÷ 5 = £10, bigger share = 3 × 10 = £30.",
-      "zh": "共 5 份，一份 = 50 ÷ 5 = £10，较大的一份 = 3 × 10 = £30。"
-     },
-     "wrong": {
-      "£20": {
-       "en": "£20 is the smaller share (2 parts of £10).",
-       "zh": "£20 是较小的一份（2 份，每份 £10）。"
-      },
-      "£25": {
-       "en": "£25 is half. The shares are not equal in a 2 : 3 ratio.",
-       "zh": "£25 是一半，2 : 3 的两份不相等。"
-      }
-     },
-     "qzh": "把 £50 按 2 : 3 分。较大的一份是多少？",
-     "ozh": {
-      "£20": "£20",
-      "£30": "£30",
-      "£25": "£25"
-     }
-    },
-    {
-     "q": "Boys : girls = 4 : 5. There are 20 boys. How many girls?",
-     "options": [
-      "21",
-      "16",
-      "25"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "One part = 20 ÷ 4 = 5, girls = 5 × 5 = 25.",
-      "zh": "一份 = 20 ÷ 4 = 5，女生 = 5 × 5 = 25。"
-     },
-     "wrong": {
-      "16": {
-       "en": "That uses the parts the wrong way round. Girls are 5 parts, not fewer than boys.",
-       "zh": "份数用反了。女生是 5 份，不会比男生少。"
-      },
-      "21": {
-       "en": "Adding 1 does not keep the ratio. Find one part: 20 ÷ 4 = 5.",
-       "zh": "加 1 不能保持比例。先求一份：20 ÷ 4 = 5。"
-      }
-     },
-     "qzh": "男生 : 女生 = 4 : 5，有 20 个男生。有多少女生？",
-     "ozh": {
-      "16": "16",
-      "21": "21",
-      "25": "25"
-     }
-    },
-    {
-     "q": "Share 60 sweets in the ratio 1 : 2 : 3. How many does the middle person get?",
-     "options": [
-      "10",
-      "20",
-      "30"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "6 parts, one part = 60 ÷ 6 = 10, middle = 2 × 10 = 20.",
-      "zh": "共 6 份，一份 = 60 ÷ 6 = 10，中间 = 2 × 10 = 20。"
-     },
-     "wrong": {
-      "10": {
-       "en": "10 is one part, which is the first person's share.",
-       "zh": "10 是一份，是第一个人的份数。"
-      },
-      "30": {
-       "en": "30 is 3 parts, the last person's share.",
-       "zh": "30 是 3 份，是最后一个人的份数。"
-      }
-     },
-     "qzh": "把 60 颗糖按 1 : 2 : 3 分。中间的人得到多少？",
-     "ozh": {
-      "10": "10",
-      "20": "20",
-      "30": "30"
-     }
-    },
-    {
-     "q": "Why does the small intestine have villi?",
-     "qzh": "小肠为什么有绒毛？",
-     "options": [
-      "to give a big surface area for absorption",
-      "to chew the food",
-      "to make bile"
+      "carbohydrate",
+      "protein",
+      "minerals"
      ],
      "answer": 0,
      "ozh": {
-      "to give a big surface area for absorption": "提供大的吸收表面积",
-      "to chew the food": "咀嚼食物",
-      "to make bile": "产生胆汁"
+      "carbohydrate": "碳水化合物",
+      "protein": "蛋白质",
+      "minerals": "矿物质"
      },
      "why": {
-      "en": "More surface area means more digested food can pass into the blood at the same time.",
-      "zh": "表面积越大，同一时间能有越多消化后的食物进入血液。"
+      "en": "Carbohydrates (sugars and starches) are the body's main energy source.",
+      "zh": "碳水化合物（糖和淀粉）是身体的主要能量来源。"
      },
      "wrong": {
-      "to chew the food": {
-       "en": "Chewing is done by teeth in the mouth.",
-       "zh": "咀嚼是口腔里的牙齿做的。"
+      "protein": {
+       "en": "Protein is mainly for growth and repair.",
+       "zh": "蛋白质主要用于生长和修复。"
       },
-      "to make bile": {
-       "en": "Bile is made by the liver.",
-       "zh": "胆汁由肝脏产生。"
-      }
-     }
-    },
-    {
-     "q": "What is the lacteal inside a villus for?",
-     "options": [
-      "making enzymes",
-      "absorbing products of fat digestion",
-      "absorbing water"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Fatty acids and glycerol go into the lacteal.",
-      "zh": "脂肪酸和甘油进入乳糜管。"
-     },
-     "wrong": {
-      "making enzymes": {
-       "en": "Enzymes are made by glands like the pancreas.",
-       "zh": "酶由胰腺等腺体制造。"
-      },
-      "absorbing water": {
-       "en": "Water is mostly absorbed in the large intestine.",
-       "zh": "水主要在大肠吸收。"
-      }
-     },
-     "qzh": "绒毛里的乳糜管有什么作用？",
-     "ozh": {
-      "making enzymes": "制造酶",
-      "absorbing products of fat digestion": "吸收脂肪消化的产物",
-      "absorbing water": "吸收水"
-     }
-    },
-    {
-     "q": "Glucose moves from the gut into the blood mainly by...",
-     "options": [
-      "egestion",
-      "chewing",
-      "diffusion"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "High to low concentration.",
-      "zh": "从高浓度到低浓度。"
-     },
-     "wrong": {
-      "egestion": {
-       "en": "Egestion is getting rid of faeces.",
-       "zh": "排遗是排出粪便。"
-      },
-      "chewing": {
-       "en": "Chewing happens in the mouth.",
-       "zh": "咀嚼在口腔里进行。"
-      }
-     },
-     "qzh": "葡萄糖从肠道进入血液主要靠……",
-     "ozh": {
-      "egestion": "排遗",
-      "chewing": "咀嚼",
-      "diffusion": "扩散"
-     }
-    },
-    {
-     "q": "Where does blood from the small intestine go first?",
-     "options": [
-      "the liver",
-      "the brain",
-      "the lungs"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Gut, liver, heart, cells.",
-      "zh": "肠、肝、心、细胞。"
-     },
-     "wrong": {
-      "the brain": {
-       "en": "It passes the liver and heart first.",
-       "zh": "它先经过肝脏和心脏。"
-      },
-      "the lungs": {
-       "en": "The liver checks and stores food first.",
-       "zh": "肝脏先检查和储存食物。"
-      }
-     },
-     "qzh": "小肠的血液首先去哪里？",
-     "ozh": {
-      "the liver": "肝脏",
-      "the brain": "大脑",
-      "the lungs": "肺"
-     }
-    },
-    {
-     "q": "Why does fibre help the gut?",
-     "options": [
-      "it is absorbed as glucose",
-      "it makes bile",
-      "it helps food keep moving along"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Fibre keeps the gut moving.",
-      "zh": "纤维让肠道保持运动。"
-     },
-     "wrong": {
-      "it is absorbed as glucose": {
-       "en": "Fibre cannot be digested or absorbed.",
-       "zh": "纤维不能被消化或吸收。"
-      },
-      "it makes bile": {
-       "en": "Bile comes from the liver.",
-       "zh": "胆汁来自肝脏。"
-      }
-     },
-     "qzh": "为什么纤维对肠道有帮助？",
-     "ozh": {
-      "it is absorbed as glucose": "它被吸收成葡萄糖",
-      "it makes bile": "它制造胆汁",
-      "it helps food keep moving along": "它帮助食物向前移动"
-     }
-    },
-    {
-     "q": "Ratio 3 : 8. The difference between the two amounts is 35. What is one part?",
-     "options": [
-      "5",
-      "7",
-      "35"
-     ],
-     "answer": 1,
-     "why": {
-      "en": "Difference = 8 − 3 = 5 parts. One part = 35 ÷ 5 = 7.",
-      "zh": "差 = 8 − 3 = 5 份，一份 = 35 ÷ 5 = 7。"
-     },
-     "wrong": {
-      "5": {
-       "en": "The difference is 8 − 3 = 5 parts, so divide 35 by 5, not use 5 itself.",
-       "zh": "差是 8 − 3 = 5 份，要用 35 除以 5，而不是答案就是 5。"
-      },
-      "35": {
-       "en": "35 is the difference, which is 5 parts, not 1 part.",
-       "zh": "35 是差，是 5 份，不是 1 份。"
-      }
-     },
-     "qzh": "比 3 : 8，两个数的差是 35。一份是多少？",
-     "ozh": {
-      "5": "5",
-      "7": "7",
-      "35": "35"
-     }
-    },
-    {
-     "q": "Sweets are shared in the ratio 3 : 4. The first person gets 18. How many does the second person get?",
-     "qzh": "糖果按 3 : 4 分。第一个人得到 18 颗。第二个人得到多少颗？",
-     "options": [
-      "22",
-      "42",
-      "24",
-      "72"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "One part: 18 ÷ 3 = 6. Second person: 4 × 6 = 24.",
-      "zh": "一份：18 ÷ 3 = 6。第二个人：4 × 6 = 24。"
-     },
-     "wrong": {
-      "22": {
-       "en": "You added 4. Find one part first: 18 ÷ 3 = 6.",
-       "zh": "你加了 4。先求一份：18 ÷ 3 = 6。"
-      },
-      "42": {
-       "en": "That is the TOTAL. The question asks for the second person only.",
-       "zh": "那是总数。题目只问第二个人。"
-      },
-      "72": {
-       "en": "You multiplied 18 by 4. Find one part first: 18 ÷ 3.",
-       "zh": "你用 18 乘了 4。先求一份：18 ÷ 3。"
-      }
-     }
-    },
-    {
-     "q": "Sweets are shared in the ratio 2 : 7. The first person gets 10. How many does the second person get?",
-     "qzh": "糖果按 2 : 7 分。第一个人得到 10 颗。第二个人得到多少颗？",
-     "options": [
-      "35",
-      "17",
-      "45",
-      "70"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "One part: 10 ÷ 2 = 5. Second person: 7 × 5 = 35.",
-      "zh": "一份：10 ÷ 2 = 5。第二个人：7 × 5 = 35。"
-     },
-     "wrong": {
-      "17": {
-       "en": "You added 7. Find one part first: 10 ÷ 2 = 5.",
-       "zh": "你加了 7。先求一份：10 ÷ 2 = 5。"
-      },
-      "45": {
-       "en": "That is the TOTAL. The question asks for the second person only.",
-       "zh": "那是总数。题目只问第二个人。"
-      },
-      "70": {
-       "en": "You multiplied 10 by 7. Find one part first: 10 ÷ 2.",
-       "zh": "你用 10 乘了 7。先求一份：10 ÷ 2。"
-      }
-     }
-    },
-    {
-     "q": "Share £60 between Emma and James in the ratio 1 : 4. How much does Emma get?",
-     "qzh": "把 £60 按 1 : 4 分给 Emma 和 James。Emma 得多少？",
-     "options": [
-      "£48",
-      "£60",
-      "£12"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "Total parts: 1 + 4 = 5. One part: £60 ÷ 5 = £12. Emma: 1 × £12 = £12.",
-      "zh": "总份数：1 + 4 = 5。一份：£60 ÷ 5 = £12。Emma：1 × £12 = £12。"
-     },
-     "wrong": {
-      "£48": {
-       "en": "That is James's share. The question asks for Emma.",
-       "zh": "那是 James 的份额。题目问的是 Emma。"
-      },
-      "£60": {
-       "en": "Divide by the TOTAL number of parts, 5, not by 1.",
-       "zh": "要除以总份数 5，不是 1。"
-      }
-     }
-    },
-    {
-     "q": "Red and blue beads are in the ratio 1 : 4. There are 12 more blue beads than red. How many beads altogether?",
-     "qzh": "红珠和蓝珠的比是 1 : 4。蓝珠比红珠多 12 颗。一共多少颗？",
-     "options": [
-      "20",
-      "60",
-      "16",
-      "17"
-     ],
-     "answer": 0,
-     "why": {
-      "en": "Difference = 4 − 1 = 3 parts = 12. One part = 12 ÷ 3 = 4. Total = 5 parts = 5 × 4 = 20.",
-      "zh": "差 = 4 − 1 = 3 份 = 12。一份 = 12 ÷ 3 = 4。总数 = 5 份 = 5 × 4 = 20。"
-     },
-     "wrong": {
-      "16": {
-       "en": "That is only the blue beads.",
-       "zh": "那只是蓝珠的数量。"
-      },
-      "17": {
-       "en": "Do not add the ratio numbers to the beads. Find one part first.",
-       "zh": "不要把比的数字和珠子数相加。先求一份。"
-      },
-      "60": {
-       "en": "The difference is 3 parts, not 1 part. One part = 12 ÷ 3.",
-       "zh": "差是 3 份，不是 1 份。一份 = 12 ÷ 3。"
+      "minerals": {
+       "en": "Minerals give no energy. They keep bones, blood and nerves healthy.",
+       "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
       }
      }
     }
