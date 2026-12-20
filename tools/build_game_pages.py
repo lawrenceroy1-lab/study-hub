@@ -15,6 +15,7 @@ STUDENTS = {"daisy": "daisy-rx4f9u", "lyra": "lyra-7uap6l", "issie": "issie-15xq
 
 STYLE = """<style>
 body{background:var(--bg,#f6f7fb);margin:0}
+h1,h2,h3{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
 .gp-top{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:1100px;margin:0 auto;padding:12px 14px 0;flex-wrap:wrap}
 .gp-top a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid #dfe3ec;color:#1d2b5a;font-weight:800;text-decoration:none}
 .th{display:block;color:#0f766e;font-weight:600}

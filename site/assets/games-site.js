@@ -65,8 +65,8 @@ var GamesSite = (function () {
       alts: [], why: x.w ? two(x.w, x.wz) : '', typeable: AnswerCheck.typeable(x.q, a) };
   }
   var DATA = null;
-  var ICONS = { M: '🧮', R: '📖', E: '✍️', S: '🔬', SS: '🌏', W: '⛅', H: '🩺', GE: '🗺️' };
-  function icon(u) { return ICONS[u.id] || (/^M/.test(u.id) ? '🧮' : '🔬'); }
+  var ICONS = [[/maths/i, '🧮'], [/reading/i, '📖'], [/english/i, '✍️'], [/social|geograph/i, '🌏'], [/weather/i, '⛅'], [/health/i, '🩺'], [/food|digest|plant|living/i, '🌱'], [/light|sound|force|energy|electric/i, '⚡']];
+  function icon(u) { for (var i = 0; i < ICONS.length; i++) if (ICONS[i][0].test(u.en)) return ICONS[i][1]; return '🔬'; }
   function load(uid) {
     var list = uid === '*' ? DATA.units : DATA.units.filter(function (u) { return u.id === uid; });
     var items = [], pairs = [];
