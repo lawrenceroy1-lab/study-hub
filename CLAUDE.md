@@ -116,3 +116,8 @@ These come from Lawrence's own messages and win over older notes here. On this s
 - Questions and pairs: `site/data/<student>/games.json`, made from her own module quizzes by `python3 tools/build_games_data.py`. Rerun it after adding weeks. Pages: `python3 tools/build_game_pages.py`.
 - Game scores go to the score sheet with week `games`, activity `Game: <name> · <module>`, Score = points, Total = answers.
 - No camera features (Lawrence, 20 Dec 2026): the X-ray Camera was removed from every site.
+
+## Fair points (21 Dec 2026)
+
+- The same rules as the class sites, from `/p6-maths/games/fair.js`: learning points = 10 the first time each question is right, best try only for quizzes; game points = about 100 new, about 10 repeat, 1,000 a day in full then 1 a right answer; weeks start again every Monday.
+- Each student sees only her own points (My results page and the Game Arcade), never the other students'. "How points work" is in English with Chinese.
