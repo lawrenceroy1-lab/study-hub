@@ -14,6 +14,12 @@ import re
 ROOT = os.path.join(os.path.dirname(__file__), '..', 'site', 'data')
 PER_PART = 120
 SKIP_KEYS = ('img', 'fig', 'clue', 'context')
+# These Daisy R17 prompts depend on the full reading passage, absent in Arcade.
+DAISY_READING_CONTEXT = {
+    'why do they get lost?',
+    'what does the map show?',
+    'why do the girls feel proud at the end?',
+}
 
 
 def part_of(code):
@@ -90,6 +96,8 @@ def build(sid):
                 if not isinstance(ai, int) or not (0 <= ai < len(opts)) or len(opts) < 2:
                     continue
                 key = q['q'].strip().lower()
+                if sid == 'daisy' and p == 'R' and key in DAISY_READING_CONTEXT:
+                    continue
                 if key in seen:
                     continue
                 seen.add(key)
