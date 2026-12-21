@@ -1527,10 +1527,29 @@
   function renderResults() {
     S.nav = 'results'; setNav('results');
     var body = h('div', null, h('p', { class: 'muted' }, '…'));
+    /* Fair points (21 Dec 2026): the same rules as every class site, worked out from her own results.
+       Learning points = 10 the first time each question is right, best try only for quizzes; game points
+       = the Game Arcade with its 1,000-a-day limit; both start again every Monday. */
+    var pointsBox = h('div', { class: 'fp-wrap' });
+    function fillPoints() {
+      if (typeof FairPoints === 'undefined') return;
+      var me = (S.who === 'roy' ? 'roy' : STUDENT_ID) + '|tutoring-' + STUDENT_ID;
+      FairPoints.setMe(me);
+      FairPoints.setLang('zh', function () { return S.lang !== 'en'; });
+      var rows = allResultRows().map(function (r) {
+        var cd = (r.codes && r.codes[0]) || (Array.isArray(r.missed) ? r.missed[0] : r.missed) || '';
+        var m = /#\d+:\d+/.exec(String(cd));
+        return { time: r.time, name: me.split('|')[0], cls: 'tutoring-' + STUDENT_ID, unit: r.week, section: '', activity: r.activity,
+          score: r.score, total: r.total, item: r.week === 'book' && m ? m[0] : '' };
+      });
+      pointsBox.innerHTML = FairPoints.myCard(rows) + '<details class="fp-how"><summary>⭐ How points work' + (S.lang !== 'en' ? ' · 分数怎么算' : '') + '</summary>' + FairPoints.explain(true) + '</details>';
+    }
     show(h('div', { class: 'page-head' }, h('h1', null, E('My results', '我的成绩')),
       h('p', { class: 'muted' }, E('Everything you do: homework, quizzes, games, the Main Book and your study time. Newest on top. Tap a line to see every question with the right answer, why, a picture and an example.',
-        '你做的所有练习：作业、小测、游戏、主课本和学习时间。最新的在上面。点一行看每道题的正确答案、原因、图和例子。'))), body);
+        '你做的所有练习：作业、小测、游戏、主课本和学习时间。最新的在上面。点一行看每道题的正确答案、原因、图和例子。'))), pointsBox, body);
+    try { fillPoints(); } catch (e) { }
     function paint(all) {
+      try { fillPoints(); } catch (e) { }
       var revTitles = {}, weeks = {};
       all.forEach(function (x) { weeks[x.w.week] = x.w; });
       (S.student.reviewPapers || []).forEach(function (p) { var w = weeks[p.week], a = w && actById(w, p.id); if (a) revTitles[enText(a.title)] = 1; });

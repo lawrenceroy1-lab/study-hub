@@ -8,7 +8,7 @@ Run:  python3 tools/build_game_pages.py
 """
 from pathlib import Path
 
-V = "20261220g9"
+V = "20261221fair"
 G = "/p6-maths/games/"
 SITE = Path(__file__).resolve().parent.parent / "site"
 STUDENTS = {"daisy": "daisy-rx4f9u", "lyra": "lyra-7uap6l", "issie": "issie-15xqz5"}
@@ -51,7 +51,7 @@ def head(sid, title):
 def scripts(sid, files, init):
     s = [f'<script>window.STUDENT_ID = \'{sid}\';</script>', '<script src="../config.js?v=2026120910"></script>',
          f'<script src="../assets/games-site.js?v={V}"></script>'] + \
-        [f'<script src="{G}{f}?v={V}"></script>' for f in ["lang.js", "answer-check.js"] + files]
+        [f'<script src="{G}{f}?v={V}"></script>' for f in ["lang.js", "fair.js", "answer-check.js"] + files]
     return "\n".join(s) + f"""
 <script>
 document.addEventListener("DOMContentLoaded", () => {{ {init} }});
