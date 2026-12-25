@@ -8,7 +8,7 @@ Run:  python3 tools/build_game_pages.py
 """
 from pathlib import Path
 
-V = "20261225btn"
+V = "20261225card"
 G = "/p6-maths/games/"
 SITE = Path(__file__).resolve().parent.parent / "site"
 STUDENTS = {"daisy": "daisy-rx4f9u", "lyra": "lyra-7uap6l", "issie": "issie-15xqz5"}
@@ -43,6 +43,7 @@ def head(sid, title):
 {'<link rel="stylesheet" href="../assets/theme-gold.css?v=2026121605">' if gold else ''}
 <link rel="stylesheet" href="{G}games.css?v={V}">
 {STYLE}
+<link rel="stylesheet" href="../assets/winter.css?v=2026122501">
 </head>
 <body>
 <div class="gp-top"><a href="index.html#/practice">← Back to my page<span class="th" lang="zh">回到我的页面</span></a></div>"""
