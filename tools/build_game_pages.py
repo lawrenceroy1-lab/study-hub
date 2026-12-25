@@ -8,7 +8,7 @@ Run:  python3 tools/build_game_pages.py
 """
 from pathlib import Path
 
-V = "20261222fp4"
+V = "20261225fix"
 G = "/p6-maths/games/"
 SITE = Path(__file__).resolve().parent.parent / "site"
 STUDENTS = {"daisy": "daisy-rx4f9u", "lyra": "lyra-7uap6l", "issie": "issie-15xqz5"}
