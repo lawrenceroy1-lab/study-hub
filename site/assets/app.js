@@ -621,7 +621,8 @@
     var out = [];
     (a.questions || []).forEach(function (q, n) {
       var p = st.ans[n];
-      if (p !== q.answer) out.push({ q: q.q, img: q.img, qzh: q.qzh, ozh: q.ozh, your: p == null ? null : q.options[p], right: q.options[q.answer], why: q.why, wrongWhy: p == null || !q.wrong ? undefined : q.wrong[q.options[p]] });
+      var typed = p != null && p < 0;   /* typed answer that is none of the options */
+      if (p !== q.answer) out.push({ q: q.q, img: q.img, qzh: q.qzh, ozh: q.ozh, your: p == null ? null : typed ? ((st.typed && st.typed[n]) || '?') : q.options[p], right: q.options[q.answer], why: q.why, wrongWhy: p == null || typed || !q.wrong ? undefined : q.wrong[q.options[p]] });
     });
     return out;
   }
@@ -1506,8 +1507,8 @@
     var ans = {}, time = {}, aid = '', m, re = /#(\d+):(\d+|-)(ok|x) (\d+)s/g;
     while ((m = re.exec(txt))) { ans[+m[1] - 1] = m[2] === '-' ? null : +m[2]; time[+m[1] - 1] = +m[4]; }
     /* 9 Dec 2026: homework and class quizzes save "Q1:Bx 66s" (letter B = option 2). Read those too, so they open the full review. */
-    var re2 = /(?:^|[\s,])Q(\d+):([A-Z]|-)(ok|x) (\d+)s/g;
-    while ((m = re2.exec(txt))) { var qi = +m[1] - 1; if (qi in ans) continue; ans[qi] = m[2] === '-' ? null : m[2].charCodeAt(0) - 65; time[qi] = +m[4]; }
+    var re2 = /(?:^|[\s,])Q(\d+):([A-Z]|-|\?)(ok|x) (\d+)s/g;   /* "?" = a typed answer that is none of the options (wrong) */
+    while ((m = re2.exec(txt))) { var qi = +m[1] - 1; if (qi in ans) continue; ans[qi] = m[2] === '-' ? null : m[2] === '?' ? -1 : m[2].charCodeAt(0) - 65; time[qi] = +m[4]; }
     m = /aid:([^,\s]+)/.exec(txt); if (m) aid = m[1];
     return { ans: ans, time: time, aid: aid, n: Object.keys(ans).length };
   }
@@ -1704,8 +1705,8 @@
   /* One try (or one day of Main Book quick questions) as a full page: every question, her answer, right or wrong, the right answer, why, picture, example. */
   function answerCards(items) {
     return items.map(function (it, i) {
-      var q = it.q, pick = it.pick, ok = pick === q.answer, unknown = pick === undefined;
-      var mineTxt = pick == null ? null : q.options[pick], rightTxt = q.options[q.answer];
+      var q = it.q, pick = it.pick, ok = pick === q.answer, unknown = pick === undefined, typedOwn = pick != null && pick < 0;
+      var mineTxt = pick == null ? null : typedOwn ? (it.typed || null) : q.options[pick], rightTxt = q.options[q.answer];
       return h('div', { class: 'card rv-q ' + (ok ? 'ok' : 'bad') },
         h('div', { class: 'rv-qhead' }, h('span', { class: 'wn' }, String(it.n || i + 1)),
           h('span', { class: 'rv-mark' }, ok ? '✅ ' + L('Right', '对') : unknown ? '❌ ' + L('You got this wrong', '这题你做错了') : pick == null ? '⚪ ' + L('No answer', '没有作答') : '❌ ' + L('Wrong', '错')),
@@ -1713,14 +1714,14 @@
         q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null, q.clue ? clueFig(q.clue) : null,
         h('div', { class: 'rv-qtext' }, QT(q)),
         h('div', { class: 'rv-sum' },
-          !ok && !unknown ? h('div', { class: 'rv-sum-row bad' }, h('b', null, L('Your answer: ', '你的答案：')), mineTxt == null ? E('(no answer)', '（没有作答）') : OT(q, mineTxt)) : null,
+          !ok && !unknown ? h('div', { class: 'rv-sum-row bad' }, h('b', null, L('Your answer: ', '你的答案：')), typedOwn ? (mineTxt == null ? E('(you typed an answer that is not one of the choices)', '（你输入的答案不是任何一个选项）') : h('span', null, '✏️ \u201c' + mineTxt + '\u201d')) : mineTxt == null ? E('(no answer)', '（没有作答）') : OT(q, mineTxt)) : null,
           h('div', { class: 'rv-sum-row good' }, h('b', null, ok ? L('Your answer (right!): ', '你的答案（对了！）：') : L('Right answer: ', '正确答案：')), OT(q, rightTxt))),
         h('ul', { class: 'rv-opts' }, q.options.map(function (o, j) {
           var mine = pick === j, right = j === q.answer, cls = mine && right ? 'mine right' : mine ? 'mine wrong' : right ? 'right' : '';
           var tag = mine && right ? '✅ ' + L('Your answer. Right!', '你的答案，答对了！') : mine ? '❌ ' + L('Your answer. This is wrong.', '你的答案，这是错的。') : right ? '✅ ' + L('Right answer', '正确答案') : null;
           return h('li', { class: cls }, h('span', { class: 'rv-letter' }, String.fromCharCode(65 + j)), h('span', { class: 'rv-otext' }, OT(q, o)), tag ? h('span', { class: 'rv-tag' }, tag) : null);
         })),
-        whyBox(q, pick == null ? null : q.options[pick]),
+        whyBox(q, pick == null ? null : typedOwn ? (mineTxt || '?') : q.options[pick]),
         learnBox(q, it.ref));
     });
   }
@@ -1755,7 +1756,7 @@
       if (parts[1] === 'm') return loadWeek(week).then(function (w) {
         var a = actById(w, aid); if (!a || !a.questions) return renderError();
         var items = [];
-        if (r.wrong && r.wrong.length) r.wrong.forEach(function (x) { var q = a.questions.filter(function (y) { return enText(y.q) === enText(x.q); })[0]; if (q) items.push({ q: q, pick: x.your == null ? null : q.options.indexOf(x.your) }); });
+        if (r.wrong && r.wrong.length) r.wrong.forEach(function (x) { var q = a.questions.filter(function (y) { return enText(y.q) === enText(x.q); })[0]; if (q) { var oi = x.your == null ? null : q.options.indexOf(x.your); items.push({ q: q, pick: oi, typed: oi === -1 && x.your !== '?' ? x.your : undefined }); } });
         else String(r.missedText || (r.missed || []).join(', ')).split(/,? (?=Q\d+ )/).forEach(function (bit) {
           var m = /^Q\d+ (.+)$/.exec(bit.trim()); if (!m) return;
           var start = m[1].replace(/\.\.\.$/, '').trim().slice(0, 30);
@@ -3107,7 +3108,7 @@
     function stopClock() { if (tStart && st && pos) { st.time[pos.i] = Math.round((st.time[pos.i] || 0) + (Date.now() - tStart) / 1000); tStart = 0; save(); } clearInterval(tick); }
     function go(n) { stopClock(); if (n < pos.i) { st.backs++; save(); } pos.i = n; ask(); window.scrollTo(0, 0); }
     function begin() {
-      if (!st) { st = { ans: {}, time: {}, backs: 0, started: localTime() }; save(); }
+      if (!st) { st = { ans: {}, time: {}, backs: 0, typed: {}, shown: {}, started: localTime() }; save(); }
       pos = keep('hw', function () { return { i: 0 }; }, true); ask();
     }
     S.cleanup = stopClock;
@@ -3130,25 +3131,65 @@
       var i = pos.i, q = qs[i], clock = h('span', null, '⏱️ 0:00');
       tStart = Date.now();
       tick = setInterval(function () { clock.textContent = '⏱️ ' + fmtTime((st.time[i] || 0) + (Date.now() - tStart) / 1000); }, 500);
+      st.typed = st.typed || {}; st.shown = st.shown || {};
       var btns = q.options.map(function (o, j) {
         return h('button', { class: 'ansbtn c' + (j % 4) + (st.ans[i] === j ? ' chosen' : ''), onclick: function () {
-          st.ans[i] = j; save(); btns.forEach(function (b, n) { b.classList.toggle('chosen', n === j); });
+          st.ans[i] = j; delete st.typed[i]; save(); btns.forEach(function (b, n) { b.classList.toggle('chosen', n === j); });
           var cell = strip && strip.children[i]; if (cell) cell.classList.add('done');
           count.textContent = '✏️ ' + Object.keys(st.ans).length + ' ' + L('answered', '已答');
         } }, h('span', { class: 'shape' }, SHAPES[j % 4]), h('span', null, OT(q, o)));
       });
       var answered = Object.keys(st.ans).length, count = h('span', null, '✏️ ' + answered + ' ' + L('answered', '已答'));
       var strip = numStrip(qs.length, i, function (n) { return st.ans[n] != null ? 'done' : ''; }, go);
+      /* 25 Dec 2026 (Lawrence's test rule): in a day quiz the child types the answer first (forgiving marking, the
+         shared AnswerCheck from the class sites). "Show choices" brings back the buttons. A question that was
+         answered with a button, or that cannot be typed, shows the buttons. */
+      var typing = a.dayQuiz && canType(q) && !st.shown[i] && !(st.ans[i] != null && st.ans[i] >= 0 && st.typed[i] == null);
+      var answerArea = typing ? typeBox(q, i, function () { count.textContent = '✏️ ' + Object.keys(st.ans).length + ' ' + L('answered', '已答');
+        var cell = strip && strip.children[i]; if (cell) cell.classList.toggle('done', st.ans[i] != null); }) : h('div', { class: 'answers' }, btns);
       add(area, h('div', { class: 'card' },
         strip,
         h('div', { class: 'stats' }, h('span', null, (i + 1) + ' / ' + qs.length), clock, count),
         q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null, q.clue ? clueFig(q.clue) : null,
         h('div', { class: 'box q' }, QT(q)),
-        h('div', { class: 'answers' }, btns),
+        answerArea,
         h('div', { class: 'row', style: 'justify-content:space-between;margin-top:16px' },
           h('button', { class: 'btn ghost', disabled: i === 0, onclick: function () { go(i - 1); } }, T('prev')),
           i + 1 < qs.length ? h('button', { class: 'btn big', onclick: function () { go(i + 1); } }, T('next'))
             : h('button', { class: 'btn big green', onclick: submit }, '📨 ' + L('Submit', '提交')))));
+    }
+    /* Typeable only when the question makes sense without the choices, and the forgiving checker can tell every
+       choice apart (so "its" / "it's", "x > 5" / "x = 5" or "Daisy's" / "Daisys'" stay as buttons). */
+    function canType(q) {
+      if (typeof AnswerCheck === 'undefined' || !q.options || q.options[q.answer] == null) return false;
+      if (!AnswerCheck.typeable(String(q.q), String(q.options[q.answer]))) return false;
+      if (/\b(which (one|is right|is correct|is best|is the best|is wrong|of)|these|the following|above|below|choose|pick)\b/i.test(String(q.q))) return false;
+      return q.options.every(function (o, j) { return typedPick(q, String(o)) === j; });
+    }
+    /* Typed text -> the option it means: the right one, a wrong one, or -1 (makes sense as none of them). */
+    function typedPick(q, text) {
+      var ops = q.options.map(String);
+      function others(j) { return ops.filter(function (o, n) { return n !== j; }); }
+      if (AnswerCheck.match(text, ops[q.answer], { wrongs: others(q.answer) })) return q.answer;
+      for (var j = 0; j < ops.length; j++) if (j !== q.answer && AnswerCheck.match(text, ops[j], { wrongs: others(j) })) return j;
+      return -1;
+    }
+    function typeBox(q, i, changed) {
+      var inp = h('input', { type: 'text', class: 'spell-input', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', spellcheck: 'false',
+        placeholder: dual() ? 'Type your answer · 输入你的答案' : 'Type your answer', 'aria-label': 'Type your answer' });
+      inp.value = st.typed[i] || '';
+      inp.addEventListener('input', function () {
+        var t = inp.value.trim();
+        if (!t) { delete st.typed[i]; delete st.ans[i]; }
+        else { st.typed[i] = t; st.ans[i] = typedPick(q, t); }
+        save(); changed();
+      });
+      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); if (pos.i + 1 < qs.length) go(pos.i + 1); else submit(); } });
+      return h('div', { class: 'answers' },
+        h('div', { class: 'muted small', style: 'font-weight:700' }, '✏️ ', E('Type your answer. Small spelling slips are fine. It is saved as you type.', '输入你的答案。小的拼写错误没关系。边输入边保存。')),
+        inp,
+        h('div', { class: 'row center', style: 'margin-top:10px' },
+          h('button', { class: 'btn ghost', onclick: function () { stopClock(); st.shown[i] = true; save(); ask(); } }, '🔘 ' + L('Show choices', '显示选项'))));
     }
     function submit() {
       var left = qs.length - Object.keys(st.ans).length;
@@ -3156,7 +3197,7 @@
       stopClock();
       var t = makeTry(a, st, localTime());
       st = null; lsSet(K.draft, null);
-      var detail = qs.map(function (q, n) { return 'Q' + (n + 1) + ':' + (t.ans[n] == null ? '-' : String.fromCharCode(65 + t.ans[n])) + (t.ans[n] === q.answer ? 'ok' : 'x') + ' ' + (t.time[n] || 0) + 's'; });
+      var detail = qs.map(function (q, n) { return 'Q' + (n + 1) + ':' + (t.ans[n] == null ? '-' : t.ans[n] < 0 ? '?' : String.fromCharCode(65 + t.ans[n])) + (t.ans[n] === q.answer ? 'ok' : 'x') + ' ' + (t.time[n] || 0) + 's'; });
       detail.unshift('try ' + tries.length);
       if (t.backs) detail.push('went back ' + t.backs + 'x');
       detail.push('aid:' + a.id);
@@ -3745,7 +3786,7 @@
       /\/map-/.test(im.src) ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null,
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '23';
+  var IMGV = '24';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex, photoInGallery) {
     if (!ex) return null;
@@ -4589,12 +4630,15 @@
   /* =========== HOMEWORK TRIES (25 Nov 2026): no limit on tries; every finished try is kept with its time =========== */
   function hwKeys(week, id) { return { old: key('hw_' + week + '_' + id), draft: key('hwd_' + week + '_' + id), tries: key('hwt_' + week + '_' + id) }; }
   function makeTry(a, st, when) {
-    var qs = a.questions || [], ans = {}, time = {};
+    var qs = a.questions || [], ans = {}, time = {}, typed = {};
     Object.keys(st.ans || {}).forEach(function (n) { ans[n] = st.ans[n]; });
+    Object.keys(st.typed || {}).forEach(function (n) { if (ans[n] != null) typed[n] = st.typed[n]; });
     Object.keys(st.time || {}).forEach(function (n) { time[n] = st.time[n]; });
     var right = qs.filter(function (q, n) { return ans[n] === q.answer; }).length;
     var secs = Object.keys(time).reduce(function (s, n) { return s + (time[n] || 0); }, 0);
-    return { when: when || '', ans: ans, time: time, secs: secs, right: right, total: qs.length, backs: st.backs || 0 };
+    var out = { when: when || '', ans: ans, time: time, secs: secs, right: right, total: qs.length, backs: st.backs || 0 };
+    if (Object.keys(typed).length) out.typed = typed;
+    return out;
   }
   /* Older one-try homework (saved before 25 Nov) becomes try 1; an unfinished one becomes the current try. */
   function localTries(week, a) {
@@ -4658,8 +4702,8 @@
       }
       var t = { when: c[0], right: +c[4], total: +c[5], secs: +c[6], ans: {}, time: {}, backs: 0, id: c[8] || '', remote: true }, aid = '';
       String(c[7] || '').split(', ').forEach(function (bit) {
-        var m = /^Q(\d+):([A-Z-])(ok|x) (\d+)s$/.exec(bit);
-        if (m) { var n = +m[1] - 1; if (m[2] !== '-') t.ans[n] = m[2].charCodeAt(0) - 65; t.time[n] = +m[4]; return; }
+        var m = /^Q(\d+):([A-Z?-])(ok|x) (\d+)s$/.exec(bit);
+        if (m) { var n = +m[1] - 1; if (m[2] === '?') t.ans[n] = -1; else if (m[2] !== '-') t.ans[n] = m[2].charCodeAt(0) - 65; t.time[n] = +m[4]; return; }
         m = /^went back (\d+)x$/.exec(bit); if (m) { t.backs = +m[1]; return; }
         m = /^aid:(.+)$/.exec(bit); if (m) aid = m[1];
       });
@@ -4758,7 +4802,7 @@
       if (!t) return renderError();
       var d = (w.days || []).filter(function (x) { return (x.activities || []).indexOf(aid) >= 0 && x.kind === 'homework'; })[0];
       var wrong = t.total - t.right;
-      var items = (a.questions || []).map(function (q, i) { return { q: q, pick: t.ans[i] == null ? null : t.ans[i], secs: t.time[i] }; });
+      var items = (a.questions || []).map(function (q, i) { return { q: q, pick: t.ans[i] == null ? null : t.ans[i], typed: t.typed && t.typed[i], secs: t.time[i] }; });
       return addRefs(items, w, a).then(function () {
       var nav = function () { return h('div', { class: 'row noprint' },
         n > 1 ? h('a', { class: 'btn ghost', href: tryHref(week, aid, n - 1) }, '‹ ' + L('Try ', '第 ') + (n - 1) + L('', ' 次')) : null,
