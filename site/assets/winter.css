@@ -34,3 +34,8 @@ main.ar-page {
   background: var(--page-bg, #f6f7fb); border-radius: 26px; box-shadow: 0 16px 40px rgba(0,0,0,.4);
 }
 @media print { body::before { display: none; } html, html body { background: #fff !important; } .app > .wrap, main.ar-page { box-shadow: none; margin: 0 !important; } }
+/* Laptop: the menu floats on the sky too, so the night theme frames the whole page */
+@media (min-width: 1120px) {
+  .side { margin: 14px 0 14px 14px; height: calc(100vh - 28px) !important; top: 14px !important; border-radius: 22px; box-shadow: 0 16px 40px rgba(0,0,0,.35); }
+  .app > .wrap { margin-left: 14px !important; }
+}
