@@ -214,6 +214,8 @@
       var recBox = h('div', { class: 'sg-rec' });
       function paintRec(msg) {
         t.clear(recBox);
+        /* No microphone on Roy's sites (his rule): just sing along out loud */
+        return t.add(recBox, h('p', { class: 'small muted' }, E('Sing it out loud with the tune!', '跟着曲调大声唱出来吧！')));
         var canRec = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
         if (!canRec) return t.add(recBox, h('p', { class: 'small muted' }, E('Recording does not work in this browser. Just sing out loud!', '这个浏览器不能录音。那就大声唱出来吧！')));
         var recording = rec && rec.date === s.date;
