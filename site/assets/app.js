@@ -3104,14 +3104,33 @@
     var K = hwKeys(ctx.week, a.id), tries = hwTries(ctx.week, a);
     var st = lsGet(K.draft, null), qs = a.questions, tStart = 0, tick = null;
     var pos = keep('hw');   /* which question is on screen (kept when the language changes) */
+    /* 25 Dec 2026 (Lawrence: tests are shuffled and timed, like Moodle and Canvas quizzes): every new try mixes the
+       question order and the order of the choices. Answers are still saved by each question's own number and choice,
+       so results, My results and the score sheet read them as before. The whole quiz has a time limit (about a minute
+       a question, counted only while the quiz is open); at 0 it is sent in by itself. Pupils can jump to any number on
+       the right, flag one to check later, and change any answer until they press Submit. */
+    var LIMIT = Math.round((a.minutes || Math.max(3, qs.length)) * 60);
+    var fixedOpts = /\b(all|none|both|neither) of (the )?(above|these)\b|\b[A-D] and [A-D]\b/i;
+    function orders(t) {
+      if (!t.qord || t.qord.length !== qs.length) t.qord = a.shuffle === false ? qs.map(function (_, n) { return n; }) : shuffle(qs.map(function (_, n) { return n; }));
+      t.oord = t.oord || {};
+      qs.forEach(function (q, n) {
+        if (t.oord[n] && t.oord[n].length === q.options.length) return;
+        var idx = q.options.map(function (_, j) { return j; });
+        t.oord[n] = a.shuffle === false || q.options.some(function (o) { return fixedOpts.test(String(o)); }) ? idx : shuffle(idx);
+      });
+      t.flag = t.flag || {};
+    }
+    function used() { var u = Object.keys(st.time || {}).reduce(function (x, n) { return x + (st.time[n] || 0); }, 0); return u + (tStart ? (Date.now() - tStart) / 1000 : 0); }
     function save() { lsSet(K.draft, st); }
-    function stopClock() { if (tStart && st && pos) { st.time[pos.i] = Math.round((st.time[pos.i] || 0) + (Date.now() - tStart) / 1000); tStart = 0; save(); } clearInterval(tick); }
+    function stopClock() { if (tStart && st && pos) { var qn = st.qord ? st.qord[pos.i] : pos.i; st.time[qn] = Math.round((st.time[qn] || 0) + (Date.now() - tStart) / 1000); tStart = 0; save(); } clearInterval(tick); }
     function go(n) { stopClock(); if (n < pos.i) { st.backs++; save(); } pos.i = n; ask(); window.scrollTo(0, 0); }
     function begin() {
-      if (!st) { st = { ans: {}, time: {}, backs: 0, typed: {}, shown: {}, started: localTime() }; save(); }
+      if (!st) { st = { ans: {}, time: {}, backs: 0, typed: {}, shown: {}, started: localTime() }; orders(st); save(); }
       pos = keep('hw', function () { return { i: 0 }; }, true); ask();
     }
     S.cleanup = stopClock;
+    if (st) { orders(st); save(); }
     if (st && pos) return ask();
     intro();
     function intro() {
@@ -3121,6 +3140,7 @@
         a.classQuiz ? h('div', { class: 'box teach', style: 'text-align:left' }, bi(a.dayQuiz && a.intro ? a.intro : { en: 'Class quiz. Answer every question on your own first, then press Submit. The ones you get wrong come back at the end, and then we look at every answer together.', zh: '课堂小测。先自己答完每一题，再按“提交”。做错的题最后会再出现，然后我们一起看每道题。' })) :
         h('div', { class: 'box teach', style: 'text-align:left' }, bi({ en: 'You can do this homework as many times as you like. Every try is timed. When you press Submit, the try is saved in 📋 Homework Review with every question, your answer and the right answer.',
           zh: '这份作业可以做很多次。每次都会计时。按“提交”后，这一次会保存在“📋 作业讲评”里，有每道题、你的答案和正确答案。' })),
+        h('p', { class: 'muted', style: 'font-weight:700' }, '⏳ ' + L(qs.length + ' questions in ' + Math.round(LIMIT / 60) + ' minutes. The questions and choices are mixed up every try. Tap a number on the right to go back and change an answer before you press Submit.', qs.length + ' 题，' + Math.round(LIMIT / 60) + ' 分钟。每次题目和选项的顺序都会打乱。按右边的题号可以回去改答案，再按“提交”。')),
         last ? h('p', { class: 'muted' }, L('Tries so far: ', '已做次数：') + tries.length + '  ·  ' + L('Last try: ', '上一次：') + last.when + '  ·  ' + last.right + ' / ' + last.total + '  ·  ⏱️ ' + fmtTime(last.secs)) : null,
         h('div', { class: 'row center' },
           h('button', { class: 'btn big', onclick: begin }, st ? '▶️ ' + L('Continue this try', '继续这一次') : last ? '🔁 ' + L('Try again', '再做一次') : '▶️ ' + T('start')),
@@ -3128,35 +3148,49 @@
     }
     function ask() {
       clear(area); clearInterval(tick);
-      var i = pos.i, q = qs[i], clock = h('span', null, '⏱️ 0:00');
+      orders(st);
+      var i = pos.i, qi = st.qord[i], q = qs[qi], oo = st.oord[qi], clock = h('span', { class: 'hw-clock' }, '⏳ ' + fmtTime(Math.max(0, LIMIT - used())));
       tStart = Date.now();
-      tick = setInterval(function () { clock.textContent = '⏱️ ' + fmtTime((st.time[i] || 0) + (Date.now() - tStart) / 1000); }, 500);
+      tick = setInterval(function () {
+        var l = LIMIT - used();
+        clock.textContent = '⏳ ' + fmtTime(Math.max(0, l)) + ' ' + L('left', '剩余'); clock.classList.toggle('low', l <= 60);
+        if (l <= 0) { clearInterval(tick); submit(true); }
+      }, 500);
       st.typed = st.typed || {}; st.shown = st.shown || {};
-      var btns = q.options.map(function (o, j) {
-        return h('button', { class: 'ansbtn c' + (j % 4) + (st.ans[i] === j ? ' chosen' : ''), onclick: function () {
-          st.ans[i] = j; delete st.typed[i]; save(); btns.forEach(function (b, n) { b.classList.toggle('chosen', n === j); });
-          var cell = strip && strip.children[i]; if (cell) cell.classList.add('done');
+      var btns = oo.map(function (oi, j) {
+        return h('button', { class: 'ansbtn c' + (j % 4) + (st.ans[qi] === oi ? ' chosen' : ''), onclick: function () {
+          st.ans[qi] = oi; delete st.typed[qi]; save(); btns.forEach(function (b, n) { b.classList.toggle('chosen', n === j); });
+          var cell = strip && strip.querySelectorAll('.num')[i]; if (cell) cell.classList.add('done');
           count.textContent = '✏️ ' + Object.keys(st.ans).length + ' ' + L('answered', '已答');
-        } }, h('span', { class: 'shape' }, SHAPES[j % 4]), h('span', null, OT(q, o)));
+        } }, h('span', { class: 'shape' }, SHAPES[j % 4]), h('span', null, OT(q, q.options[oi])));
       });
       var answered = Object.keys(st.ans).length, count = h('span', null, '✏️ ' + answered + ' ' + L('answered', '已答'));
-      var strip = numStrip(qs.length, i, function (n) { return st.ans[n] != null ? 'done' : ''; }, go);
+      var strip = numStrip(qs.length, i, function (n) { var o = st.qord[n]; return (st.ans[o] != null ? 'done' : '') + (st.flag[o] ? ' flag' : ''); }, go);
+      if (strip) strip.classList.add('hw-index');
+      var flagBtn = h('button', { class: 'btn ghost small' + (st.flag[qi] ? ' on' : ''), onclick: function () {
+        st.flag[qi] = !st.flag[qi]; save(); flagBtn.classList.toggle('on', !!st.flag[qi]);
+        flagBtn.textContent = st.flag[qi] ? '🚩 ' + L('Flagged to check', '已标记') : '🏳️ ' + L('Flag to check later', '标记，稍后再看');
+        var cell = strip && strip.querySelectorAll('.num')[i]; if (cell) cell.classList.toggle('flag', !!st.flag[qi]);
+      } }, st.flag[qi] ? '🚩 ' + L('Flagged to check', '已标记') : '🏳️ ' + L('Flag to check later', '标记，稍后再看'));
       /* 25 Dec 2026 (Lawrence's test rule): in a day quiz the child types the answer first (forgiving marking, the
          shared AnswerCheck from the class sites). "Show choices" brings back the buttons. A question that was
          answered with a button, or that cannot be typed, shows the buttons. */
-      var typing = a.dayQuiz && canType(q) && !st.shown[i] && !(st.ans[i] != null && st.ans[i] >= 0 && st.typed[i] == null);
-      var answerArea = typing ? typeBox(q, i, function () { count.textContent = '✏️ ' + Object.keys(st.ans).length + ' ' + L('answered', '已答');
-        var cell = strip && strip.children[i]; if (cell) cell.classList.toggle('done', st.ans[i] != null); }) : h('div', { class: 'answers' }, btns);
-      add(area, h('div', { class: 'card' },
-        strip,
+      var typing = a.dayQuiz && canType(q) && !st.shown[qi] && !(st.ans[qi] != null && st.ans[qi] >= 0 && st.typed[qi] == null);
+      var answerArea = typing ? typeBox(q, qi, function () { count.textContent = '✏️ ' + Object.keys(st.ans).length + ' ' + L('answered', '已答');
+        var cell = strip && strip.querySelectorAll('.num')[i]; if (cell) cell.classList.toggle('done', st.ans[qi] != null); }) : h('div', { class: 'answers' }, btns);
+      var side = strip ? h('div', { class: 'hw-side' }, h('div', { class: 'hw-side-t' }, '🔢 ' + L('Questions', '题号')), strip,
+        h('div', { class: 'muted small' }, L('Tap a number to go back and change it.', '按题号可以回去修改。'))) : null;
+      add(area, h('div', { class: 'card hw-test' },
         h('div', { class: 'stats' }, h('span', null, (i + 1) + ' / ' + qs.length), clock, count),
+        h('div', { class: 'hw-wrap' }, h('div', { class: 'hw-main' },
         q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null, q.clue ? clueFig(q.clue) : null,
         h('div', { class: 'box q' }, QT(q)),
         answerArea,
+        h('div', { class: 'row center', style: 'margin-top:10px' }, flagBtn),
         h('div', { class: 'row', style: 'justify-content:space-between;margin-top:16px' },
           h('button', { class: 'btn ghost', disabled: i === 0, onclick: function () { go(i - 1); } }, T('prev')),
-          i + 1 < qs.length ? h('button', { class: 'btn big', onclick: function () { go(i + 1); } }, T('next'))
-            : h('button', { class: 'btn big green', onclick: submit }, '📨 ' + L('Submit', '提交')))));
+          i + 1 < qs.length ? h('button', { class: 'btn big', onclick: function () { go(i + 1); } }, T('next')) : null,
+          h('button', { class: 'btn big green', onclick: function () { submit(false); } }, '📨 ' + L('Submit', '提交')))), side)));
     }
     /* Typeable only when the question makes sense without the choices, and the forgiving checker can tell every
        choice apart (so "its" / "it's", "x > 5" / "x = 5" or "Daisy's" / "Daisys'" stay as buttons). */
@@ -3184,17 +3218,21 @@
         else { st.typed[i] = t; st.ans[i] = typedPick(q, t); }
         save(); changed();
       });
-      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); if (pos.i + 1 < qs.length) go(pos.i + 1); else submit(); } });
+      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); if (pos.i + 1 < qs.length) go(pos.i + 1); else submit(false); } });
       return h('div', { class: 'answers' },
         h('div', { class: 'muted small', style: 'font-weight:700' }, '✏️ ', E('Type your answer. Small spelling slips are fine. It is saved as you type.', '输入你的答案。小的拼写错误没关系。边输入边保存。')),
         inp,
         h('div', { class: 'row center', style: 'margin-top:10px' },
           h('button', { class: 'btn ghost', onclick: function () { stopClock(); st.shown[i] = true; save(); ask(); } }, '🔘 ' + L('Show choices', '显示选项'))));
     }
-    function submit() {
+    function submit(timeUp) {
+      if (!st) return;
       var left = qs.length - Object.keys(st.ans).length;
-      if (left && !confirm(L(left + ' question(s) have no answer. Submit anyway?', '还有 ' + left + ' 题没答。确定提交吗？'))) return;
+      var flagged = (st.qord || []).map(function (o, p) { return st.flag && st.flag[o] ? p + 1 : 0; }).filter(Boolean);
+      if (!timeUp && (left || flagged.length) && !confirm((left ? L(left + ' question(s) have no answer. ', '还有 ' + left + ' 题没答。') : '') +
+        (flagged.length ? L('Flagged to check: ' + flagged.join(', ') + '. ', '标记的题：' + flagged.join('、') + '。') : '') + L('Submit anyway?', '确定提交吗？'))) return;
       stopClock();
+      if (timeUp) alert(L('⏰ Time is up! Your quiz has been sent in.', '⏰ 时间到！小测已提交。'));
       var t = makeTry(a, st, localTime());
       st = null; lsSet(K.draft, null);
       var detail = qs.map(function (q, n) { return 'Q' + (n + 1) + ':' + (t.ans[n] == null ? '-' : t.ans[n] < 0 ? '?' : String.fromCharCode(65 + t.ans[n])) + (t.ans[n] === q.answer ? 'ok' : 'x') + ' ' + (t.time[n] || 0) + 's'; });

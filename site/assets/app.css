@@ -1004,3 +1004,21 @@ input[type=text]:focus, input[type=number]:focus, textarea:focus, .who-input:foc
 .mu-head b { font-size: 1.02em; }
 .mod-unit .day-row { border-radius: 0; }
 @media (max-width: 600px) { .uf-row { padding: 10px 12px; } .mu-head { flex-wrap: wrap; } }
+
+/* 25 Dec 2026: tests (homework, day, class and module quizzes) are timed, shuffled and have a question index on the right */
+.hw-wrap { display: flex; flex-direction: column; gap: 14px; }
+.hw-side { order: -1; }
+.hw-side-t { font-weight: 800; margin-bottom: 6px; color: var(--title); }
+.hw-side .numstrip { margin-bottom: 6px; }
+.numstrip .num.flag { box-shadow: inset 0 -4px 0 #e8590c; }
+.numstrip .num.flag::after { content: "🚩"; font-size: .7em; margin-left: 2px; }
+.hw-clock { font-weight: 800; }
+.hw-clock.low { color: #c92a2a; animation: hwpulse 1s ease-in-out infinite; }
+@keyframes hwpulse { 50% { opacity: .55; } }
+@media (min-width: 900px) {
+  .hw-wrap { flex-direction: row; align-items: flex-start; }
+  .hw-main { flex: 1 1 auto; min-width: 0; }
+  .hw-side { order: 0; flex: 0 0 220px; position: sticky; top: 12px; background: var(--accent-soft, #eef3ff); border-radius: 14px; padding: 12px; }
+  .hw-side .numstrip { flex-wrap: wrap; overflow: visible; }
+}
+@media (prefers-reduced-motion: reduce) { .hw-clock.low { animation: none; } }
