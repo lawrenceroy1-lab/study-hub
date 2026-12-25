@@ -1434,12 +1434,12 @@
     {
      "q": "Iris could not wait any longer for her bubble tea. She was...",
      "options": [
-      "impatient",
+      "imperfect",
       "impolite",
-      "immobile",
-      "imperfect"
+      "impatient",
+      "immobile"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "impatient = annoyed when you have to wait.",
       "zh": "impatient = 等待时不耐烦。"
@@ -1469,12 +1469,12 @@
     {
      "q": "Not legal: which spelling?",
      "options": [
-      "illegal",
-      "inlegal",
       "ilegal",
-      "irlegal"
+      "inlegal",
+      "irlegal",
+      "illegal"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "legal starts with l, so il- + legal = illegal (two l's).",
       "zh": "legal 以 l 开头，il- + legal = illegal（两个 l）。"
@@ -1508,12 +1508,12 @@
     {
      "q": "Sophie showed great __________ while she waited for her turn.",
      "options": [
+      "patience",
       "patients",
       "patiance",
-      "patience",
       "patient"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "After \"showed great\" we need a NOUN (a thing she showed). The adjective patient becomes the noun patience (-ent → -ence).",
       "zh": "showed great 后面要一个名词（她表现出的东西）。形容词 patient 变成名词 patience（-ent → -ence）。"
@@ -1544,11 +1544,11 @@
      "q": "Which spelling is correct?",
      "options": [
       "operatoin",
-      "opperation",
       "operation",
-      "operateion"
+      "operateion",
+      "opperation"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "operate ends in e: drop the e, then add -ion. operate → operat + ion = operation.",
       "zh": "operate 以 e 结尾：去掉 e，再加 -ion。operate → operat + ion = operation。"
@@ -1578,12 +1578,12 @@
     {
      "q": "Which is correct for 'not logical'?",
      "options": [
-      "illogical",
-      "inlogical",
       "irlogical",
-      "imlogical"
+      "illogical",
+      "imlogical",
+      "inlogical"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "logical starts with l, so use il-: illogical.",
       "zh": "logical 以 l 开头，所以用 il-：illogical。"
@@ -1614,9 +1614,9 @@
      "q": "To change pounds to ounces you...",
      "options": [
       "multiply by 16",
-      "divide by 16",
       "multiply by 12",
-      "divide by 12"
+      "divide by 12",
+      "divide by 16"
      ],
      "answer": 0,
      "why": {
@@ -1653,8 +1653,8 @@
      "q": "12 qt = ? gal",
      "options": [
       "48 gal",
-      "6 gal",
       "4 gal",
+      "6 gal",
       "3 gal"
      ],
      "answer": 3,
@@ -1721,9 +1721,9 @@
      "q": "A recipe needs 3/4 c of milk. Daisy makes 2 1/2 recipes. How many cups?",
      "options": [
       "3 1/4 c",
-      "1 3/4 c",
+      "3 1/3 c",
       "1 7/8 c",
-      "3 1/3 c"
+      "1 3/4 c"
      ],
      "answer": 2,
      "why": {
@@ -1959,12 +1959,12 @@
     {
      "q": "Sophie was nervous about the test, and Sarah was worried about her too. Their teacher felt sure they would both do well.\nWhich kind of third person is it?",
      "options": [
-      "Third person objective",
+      "First person",
       "Third person limited",
-      "Third person omniscient",
-      "First person"
+      "Third person objective",
+      "Third person omniscient"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "We know the feelings of Sophie, Sarah AND the teacher. All of them = omniscient.",
       "zh": "我们知道 Sophie、Sarah 和老师的感受。所有人 = 全知。"
@@ -1998,10 +1998,10 @@
     {
      "q": "Tom smiled at the new girl. He hoped she would sit next to him at lunch.\nWhich kind of third person is it?",
      "options": [
-      "Third person objective",
+      "First person",
       "Third person limited",
       "Third person omniscient",
-      "First person"
+      "Third person objective"
      ],
      "answer": 1,
      "why": {
@@ -2037,12 +2037,12 @@
     {
      "q": "Sarah wanted to sing on stage, but she was scared her voice would shake.\nWhich kind of third person is it?",
      "options": [
-      "Third person objective",
-      "Third person limited",
       "Third person omniscient",
-      "First person"
+      "Third person objective",
+      "First person",
+      "Third person limited"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "We know the feelings of ONE person: Sarah. That is limited.",
       "zh": "我们只知道一个人（Sarah）的感受，所以是有限。"
@@ -2099,12 +2099,12 @@
     {
      "q": "James and Tom carried the bread to the hall. They put it on the long table.\nWhich kind of third person is it?",
      "options": [
-      "Third person objective",
-      "Third person limited",
       "Third person omniscient",
-      "First person"
+      "First person",
+      "Third person limited",
+      "Third person objective"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "We only SEE actions. We know nobody's feelings, like a camera. That is objective.",
       "zh": "我们只看到动作，不知道任何人的感受，像摄像机，所以是客观。"
@@ -2138,10 +2138,10 @@
     {
      "q": "A theme has...",
      "options": [
-      "the main character's name",
-      "no names"
+      "no names",
+      "the main character's name"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "A theme is a life lesson for everyone, so no names.",
       "zh": "主题是给每个人的道理，所以不写名字。"
@@ -2161,10 +2161,10 @@
     {
      "q": "In a story, words inside speech marks \" \" are...",
      "options": [
-      "dialogue",
-      "the narrator"
+      "the narrator",
+      "dialogue"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Dialogue = what the characters SAY, inside speech marks.",
       "zh": "对话 = 人物说的话，在引号里。"
@@ -3553,10 +3553,10 @@
     {
      "q": "A context clue is...",
      "options": [
-      "a page at the back of a dictionary",
-      "a hint in the words around a new word"
+      "a hint in the words around a new word",
+      "a page at the back of a dictionary"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Context = the words around it. The clue is right there in the sentence.",
       "zh": "上下文就是词的前后。线索就在句子里。"
@@ -3599,10 +3599,10 @@
     {
      "q": "Which clue word tells you an opposite is coming?",
      "options": [
-      "but",
-      "such as"
+      "such as",
+      "but"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "But = opposite. Such as = examples.",
       "zh": "but = 相反；such as = 举例。"
@@ -3624,10 +3624,10 @@
      "options": [
       "very tired",
       "very cold",
-      "very happy",
-      "very hungry"
+      "very hungry",
+      "very happy"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "Clue: she ate three bowls of noodles.",
       "zh": "线索：她吃了三碗面。"
@@ -3661,12 +3661,12 @@
     {
      "q": "Tom is usually TIMID, but on stage he was brave and loud.\nTIMID means...",
      "options": [
-      "very loud",
-      "shy and easily scared",
+      "angry",
       "very tall",
-      "angry"
+      "very loud",
+      "shy and easily scared"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "Clue word \"but\": timid is the opposite of brave and loud.",
       "zh": "线索词 but：timid 和 brave、loud 相反。"
@@ -3700,12 +3700,12 @@
     {
      "q": "Emma loves STATIONERY, such as gel pens, stickers and notebooks.\nSTATIONERY means...",
      "options": [
-      "clothes",
-      "snacks",
+      "things for writing and school",
       "toys for babies",
-      "things for writing and school"
+      "clothes",
+      "snacks"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
       "en": "Clue words \"such as\" give examples: pens, stickers, notebooks.",
       "zh": "线索词 such as 后面是例子：笔、贴纸、本子。"
@@ -3739,12 +3739,12 @@
     {
      "q": "The puppy was RAVENOUS, so it gobbled up all its food in seconds.\nRAVENOUS means...",
      "options": [
+      "dirty",
       "very sleepy",
       "frightened",
-      "extremely hungry",
-      "dirty"
+      "extremely hungry"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "Clue: it gobbled up its food in seconds.",
       "zh": "线索：它几秒钟就把食物吃光了。"
@@ -3779,11 +3779,11 @@
      "q": "Unlike her TIDY sister, Sophie had a very messy room.\nTIDY means...",
      "options": [
       "messy",
+      "small",
       "neat and clean",
-      "noisy",
-      "small"
+      "noisy"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Clue word \"unlike\": tidy is the opposite of messy.",
       "zh": "线索词 unlike：tidy 和 messy 相反。"
@@ -3817,12 +3817,12 @@
     {
      "q": "At the festival, the streets were PACKED. There was no room to move.\nPACKED means...",
      "options": [
-      "very full of people",
+      "quiet",
       "empty",
-      "wet",
-      "quiet"
+      "very full of people",
+      "wet"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Clue: there was no room to move.",
       "zh": "线索：没有地方可以动。"
@@ -3857,8 +3857,8 @@
      "q": "James was ELATED when his team won the swimming gala. He jumped and cheered.\nELATED means...",
      "options": [
       "very sad",
-      "bored",
       "worried",
+      "bored",
       "very happy"
      ],
      "answer": 3,
@@ -3918,12 +3918,12 @@
     {
      "q": "Choose the best joining word: Iris was late ___ she missed the bus.",
      "options": [
-      "but",
-      "because",
+      "although",
       "or",
-      "although"
+      "but",
+      "because"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "Missing the bus is the REASON she was late: because.",
       "zh": "错过公交车是迟到的原因：because。"
@@ -3956,12 +3956,12 @@
     {
      "q": "Which sentence has the comma in the right place?",
      "options": [
-      "I love, cats so I visit the cat cafe.",
-      "I love cats so, I visit the cat cafe.",
       "I, love cats so I visit the cat cafe.",
-      "I love cats, so I visit the cat cafe."
+      "I love cats, so I visit the cat cafe.",
+      "I love, cats so I visit the cat cafe.",
+      "I love cats so, I visit the cat cafe."
      ],
-     "answer": 3,
+     "answer": 1,
      "why": {
       "en": "Two full sentences joined by so: the comma goes before so.",
       "zh": "so 连接两个完整的句子：逗号放在 so 前面。"
@@ -3997,8 +3997,8 @@
      "qzh": "哪个是连词？",
      "options": [
       "but",
-      "writer",
-      "these"
+      "these",
+      "writer"
      ],
      "answer": 0,
      "why": {
@@ -4024,11 +4024,11 @@
      "q": "Where does the comma go? \"Lisa likes candy but she doesn't like ice cream.\"",
      "qzh": "逗号放哪里？",
      "options": [
-      "Lisa likes candy, but she doesn't like ice cream.",
+      "Lisa likes candy but, she doesn't like ice cream.",
       "Lisa likes, candy but she doesn't like ice cream.",
-      "Lisa likes candy but, she doesn't like ice cream."
+      "Lisa likes candy, but she doesn't like ice cream."
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Two sentences joined: put the comma BEFORE the conjunction.",
       "zh": "连接两个句子时，逗号放在连词前面。"
@@ -4080,11 +4080,11 @@
      "q": "Which is a COMPOUND sentence?",
      "qzh": "哪个是复合句？",
      "options": [
-      "Luis was thirsty, so he bought an iced tea.",
       "Luis was thirsty.",
+      "Luis was thirsty, so he bought an iced tea.",
       "Luis and his friend."
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Two sentences joined with a comma + conjunction (so).",
       "zh": "两个句子用逗号 + 连词连起来。"
@@ -4108,11 +4108,11 @@
      "q": "Combine with \"but\": \"Andie has brown eyes. Her twin has green eyes.\"",
      "qzh": "用 but 连接",
      "options": [
-      "Andie has brown eyes, but her twin has green eyes.",
       "Andie has brown eyes but, her twin has green eyes.",
-      "Andie has brown eyes. But her twin has green eyes"
+      "Andie has brown eyes. But her twin has green eyes",
+      "Andie has brown eyes, but her twin has green eyes."
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Comma before \"but\", small h, full stop at the end.",
       "zh": "but 前加逗号，结尾句号。"
@@ -4132,11 +4132,11 @@
      "q": "Which list has the commas right?",
      "qzh": "哪个列举的逗号正确？",
      "options": [
-      "sleep, attention, and behavior",
+      "sleep, attention and, behavior",
       "sleep attention, and behavior",
-      "sleep, attention and, behavior"
+      "sleep, attention, and behavior"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Put a comma after each item in a list.",
       "zh": "列举时每项后加逗号。"
@@ -4160,11 +4160,11 @@
      "q": "Which sentence needs NO comma?",
      "qzh": "哪句不需要逗号？",
      "options": [
+      "I was tired so I slept.",
       "Iris and Tom ran to the bus.",
-      "Iris ran and Tom walked.",
-      "I was tired so I slept."
+      "Iris ran and Tom walked."
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "and joins two names (two subjects), not two sentences.",
       "zh": "and 连接两个名字，不是两个句子。"
@@ -4285,8 +4285,8 @@
      "q": "A person who acts in films is an...",
      "options": [
       "acter",
-      "actour",
       "actar",
+      "actour",
       "actor"
      ],
      "answer": 3,
@@ -4323,12 +4323,12 @@
     {
      "q": "A person who swims is a...",
      "options": [
-      "swimer",
-      "swimmer",
       "swimor",
-      "swimmor"
+      "swimmor",
+      "swimmer",
+      "swimer"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Short vowel + one m: double the m, then add -er.",
       "zh": "短元音加一个 m：双写 m，再加 -er。"
@@ -4362,12 +4362,12 @@
     {
      "q": "A person who visits is a...",
      "options": [
-      "visiter",
-      "visittor",
       "visitar",
-      "visitor"
+      "visitor",
+      "visittor",
+      "visiter"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": {
       "en": "visit + -or = visitor. Many \"person who\" words ending in -t take -or (actor, visitor, inventor).",
       "zh": "visit + -or = visitor。很多以 -t 结尾的“做……的人”用 -or（actor、visitor、inventor）。"
@@ -4401,12 +4401,12 @@
     {
      "q": "A person who bakes bread is a...",
      "options": [
-      "bakor",
-      "bakeer",
       "baker",
-      "bakker"
+      "bakor",
+      "bakker",
+      "bakeer"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Bake ends in e: drop the e, add -er.",
       "zh": "bake 以 e 结尾：去掉 e，加 -er。"
@@ -4442,10 +4442,10 @@
      "options": [
       "investigater",
       "investigatter",
-      "investigator",
-      "investigatior"
+      "investigatior",
+      "investigator"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "Words ending in -ate drop the e and add -or.",
       "zh": "以 -ate 结尾的词去掉 e，加 -or。"
@@ -4480,11 +4480,11 @@
      "q": "The suffixes -er and -or mean...",
      "qzh": "后缀 -er / -or 的意思是……",
      "options": [
-      "one who",
       "the action of",
-      "full of"
+      "full of",
+      "one who"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "writer = one who writes; survivor = one who survives.",
       "zh": "“……的人”。"
@@ -4504,11 +4504,11 @@
      "q": "\"one who directs a band\" is a...",
      "qzh": "指挥乐队的人是……",
      "options": [
-      "conductor",
       "conducter",
-      "conduction"
+      "conduction",
+      "conductor"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "conductor ends in -or.",
       "zh": "conductor 以 -or 结尾。"
@@ -4528,11 +4528,11 @@
      "q": "\"I'm going out on a limb, but I think your answer is wrong.\" Meaning?",
      "qzh": "这句话是什么意思？",
      "options": [
-      "I am taking a chance by saying this",
       "I am climbing a tree",
+      "I am taking a chance by saying this",
       "I am very sure"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "go out on a limb = take a chance or a risk.",
       "zh": "冒险说出来。"
@@ -5919,10 +5919,10 @@
     {
      "q": "Melted rock UNDER the ground is called...",
      "options": [
-      "magma",
-      "lava"
+      "lava",
+      "magma"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Underground it is magma. On the surface it is lava.",
       "zh": "在地下叫岩浆，在地面上叫熔岩。"
@@ -5988,8 +5988,8 @@
     {
      "q": "What is the big pool of magma under a volcano called?",
      "options": [
-      "the crater",
       "the ash cloud",
+      "the crater",
       "the magma chamber"
      ],
      "answer": 2,
@@ -6019,8 +6019,8 @@
      "q": "What is the opening at the top of a volcano?",
      "options": [
       "the crater",
-      "the vent",
-      "the chamber"
+      "the chamber",
+      "the vent"
      ],
      "answer": 0,
      "why": {
@@ -6048,11 +6048,11 @@
     {
      "q": "What makes magma push up hard?",
      "options": [
-      "trapped gas",
       "cold water",
-      "the wind"
+      "the wind",
+      "trapped gas"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Gas pushes like shaking a fizzy drink.",
       "zh": "气体像摇过的汽水一样往外推。"
@@ -6078,8 +6078,8 @@
     {
      "q": "Why can volcanic ash stop planes?",
      "options": [
-      "it is soft and fluffy",
       "it is wet",
+      "it is soft and fluffy",
       "it is tiny bits of rock and glass"
      ],
      "answer": 2,
@@ -6108,11 +6108,11 @@
     {
      "q": "Which country's volcano stopped planes in Europe in 2010?",
      "options": [
-      "Thailand",
       "Brazil",
-      "Iceland"
+      "Iceland",
+      "Thailand"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "A volcano in Iceland made a huge ash cloud.",
       "zh": "冰岛的一座火山喷出巨大的火山灰云。"
@@ -6168,11 +6168,11 @@
     {
      "q": "What do scientists watch to predict an eruption?",
      "options": [
-      "the colour of the sky only",
       "birds singing",
-      "small earthquakes, gas and swelling ground"
+      "small earthquakes, gas and swelling ground",
+      "the colour of the sky only"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "These signs warn that magma is moving.",
       "zh": "这些迹象说明岩浆在移动。"
@@ -6221,11 +6221,11 @@
     {
      "q": "Kush is in today’s...",
      "options": [
-      "Iraq",
       "Sudan",
+      "Iraq",
       "Thailand"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Kush was in what is now Sudan.",
       "zh": "库施在今天的苏丹。"
@@ -6250,11 +6250,11 @@
     {
      "q": "Ivory comes from...",
      "options": [
+      "tree bark",
       "elephant tusks",
-      "rocks",
-      "tree bark"
+      "rocks"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Ivory is made from elephant tusks.",
       "zh": "象牙来自大象的长牙。"
@@ -6279,8 +6279,8 @@
     {
      "q": "Which river did Kush and Egypt share?",
      "options": [
-      "the Tigris",
       "the Mekong",
+      "the Tigris",
       "the Nile"
      ],
      "answer": 2,
@@ -6308,9 +6308,9 @@
     {
      "q": "What did Egyptians call Kush?",
      "options": [
-      "the Land of Ice",
+      "the Land of Ships",
       "the Land of the Bow",
-      "the Land of Ships"
+      "the Land of Ice"
      ],
      "answer": 1,
      "why": {
@@ -6338,11 +6338,11 @@
     {
      "q": "Kush was famous for its...",
      "options": [
-      "ships at sea",
       "archers",
-      "ice skating"
+      "ice skating",
+      "ships at sea"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Kushite archers were skilled and famous.",
       "zh": "库施弓箭手技术高超，很有名。"
@@ -6368,11 +6368,11 @@
     {
      "q": "Which city was famous for iron?",
      "options": [
-      "Meroë",
       "Cairo",
-      "Pompeii"
+      "Pompeii",
+      "Meroë"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Meroë had iron ore and wood.",
       "zh": "麦罗埃有铁矿石和木材。"
@@ -6398,11 +6398,11 @@
     {
      "q": "How did iron tools help Kush?",
      "options": [
-      "they made it rain",
       "farmers grew more food",
-      "they made the Nile flood"
+      "they made the Nile flood",
+      "they made it rain"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Better hoes and axes meant more food.",
       "zh": "更好的锄头和斧头带来更多粮食。"
@@ -6458,11 +6458,11 @@
     {
      "q": "Who did Amanirenas fight against?",
      "options": [
-      "the Vikings",
       "Japan",
-      "the Roman Empire"
+      "the Roman Empire",
+      "the Vikings"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "She led Kush against Rome.",
       "zh": "她带领库施对抗罗马。"
@@ -6488,8 +6488,8 @@
     {
      "q": "How are Kush pyramids different from Egypt's?",
      "options": [
-      "made of ice",
       "much bigger and flatter",
+      "made of ice",
       "smaller and steeper"
      ],
      "answer": 2,
@@ -6541,8 +6541,8 @@
     {
      "q": "Which is the smallest?",
      "options": [
-      "0",
       "-1",
+      "0",
       "-9"
      ],
      "answer": 2,
@@ -6593,10 +6593,10 @@
     {
      "q": "Which is warmer?",
      "options": [
-      "-4 °C",
-      "-10 °C"
+      "-10 °C",
+      "-4 °C"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "-4 is closer to zero than -10, so -4 °C is warmer.",
       "zh": "-4 比 -10 更接近 0，所以 -4 °C 更暖和。"
@@ -6616,8 +6616,8 @@
     {
      "q": "Start at -2 and move 6 steps right. Where do you land?",
      "options": [
-      "-8",
       "8",
+      "-8",
       "4"
      ],
      "answer": 2,
@@ -6676,11 +6676,11 @@
     {
      "q": "What is the difference between -3 and 5?",
      "options": [
-      "2",
       "8",
+      "2",
       "-8"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "3 steps to zero, then 5 more: 8.",
       "zh": "3 步到零，再走 5 步：8。"
@@ -6707,8 +6707,8 @@
      "q": "It was -4 °C, then 6 °C. How much did it go up?",
      "options": [
       "10 degrees",
-      "2 degrees",
-      "6 degrees"
+      "6 degrees",
+      "2 degrees"
      ],
      "answer": 0,
      "why": {
@@ -6737,10 +6737,10 @@
      "q": "What does floor -2 in a lift mean?",
      "options": [
       "the second floor up",
-      "a broken lift",
-      "2 floors below the ground floor"
+      "2 floors below the ground floor",
+      "a broken lift"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Negative floors are underground.",
       "zh": "负数楼层在地下。"
@@ -6766,11 +6766,11 @@
     {
      "q": "From floor 3 down to floor -2. How many floors?",
      "options": [
+      "-5",
       "1",
-      "5",
-      "-5"
+      "5"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "3 + 2 = 5 floors.",
       "zh": "3 + 2 = 5 层。"
@@ -6978,11 +6978,11 @@
     {
      "q": "\"The cat licked ___ paw.\"",
      "options": [
+      "it",
       "its",
-      "it's",
-      "it"
+      "it's"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "its = belonging to it.",
       "zh": "its = 它的。"
@@ -7038,11 +7038,11 @@
     {
      "q": "\"Is this pencil yours?\" \"No, it's ___.\" (Tom's)",
      "options": [
-      "his",
+      "he",
       "him",
-      "he"
+      "his"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Tom's = his.",
       "zh": "Tom 的 = his。"
@@ -7068,11 +7068,11 @@
     {
      "q": "Why is \"Lily told Emma she was late\" unclear?",
      "options": [
-      "it is too short",
       "we don't know who she is",
+      "it is too short",
       "late is spelled wrong"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "she could be Lily or Emma.",
       "zh": "she 可能是 Lily，也可能是 Emma。"
@@ -7099,10 +7099,10 @@
      "q": "At the start of a story, what should you use first?",
      "options": [
       "a pronoun like she",
-      "nothing",
-      "the person's name"
+      "the person's name",
+      "nothing"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Name first, pronoun after.",
       "zh": "先名字，后代词。"
@@ -8786,10 +8786,10 @@
     {
      "q": "Many volcanoes are found...",
      "options": [
-      "at plate boundaries",
-      "only in deserts"
+      "only in deserts",
+      "at plate boundaries"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Magma can rise where plates meet or pull apart, so many volcanoes are at plate boundaries.",
       "zh": "板块相遇或分开的地方岩浆能上升，所以很多火山在板块边界。"
@@ -8809,10 +8809,10 @@
     {
      "q": "A volcano that will probably never erupt again is...",
      "options": [
-      "active",
-      "extinct"
+      "extinct",
+      "active"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Extinct means finished: it will probably never erupt again.",
       "zh": "死火山就是结束了：大概不会再喷发。"
@@ -8861,11 +8861,11 @@
     {
      "q": "What is the opening at the top of a volcano?",
      "options": [
-      "the crater",
+      "the chamber",
       "the vent",
-      "the chamber"
+      "the crater"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Lava comes out of the crater.",
       "zh": "熔岩从火山口喷出。"
@@ -8890,11 +8890,11 @@
     {
      "q": "What makes magma push up hard?",
      "options": [
-      "trapped gas",
       "cold water",
+      "trapped gas",
       "the wind"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Gas pushes like shaking a fizzy drink.",
       "zh": "气体像摇过的汽水一样往外推。"
@@ -8919,11 +8919,11 @@
     {
      "q": "Why can volcanic ash stop planes?",
      "options": [
+      "it is tiny bits of rock and glass",
       "it is soft and fluffy",
-      "it is wet",
-      "it is tiny bits of rock and glass"
+      "it is wet"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Sharp ash can damage engines.",
       "zh": "锋利的火山灰会损坏发动机。"
@@ -8948,8 +8948,8 @@
     {
      "q": "Which country's volcano stopped planes in Europe in 2010?",
      "options": [
-      "Thailand",
       "Brazil",
+      "Thailand",
       "Iceland"
      ],
      "answer": 2,
@@ -8977,11 +8977,11 @@
     {
      "q": "Why do farmers live near volcanoes?",
      "options": [
-      "the soil is very fertile",
       "it is always cold",
+      "the soil is very fertile",
       "there are no rocks"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Volcanic soil helps crops grow.",
       "zh": "火山土壤帮助庄稼生长。"
@@ -9006,11 +9006,11 @@
     {
      "q": "What do scientists watch to predict an eruption?",
      "options": [
+      "small earthquakes, gas and swelling ground",
       "the colour of the sky only",
-      "birds singing",
-      "small earthquakes, gas and swelling ground"
+      "birds singing"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "These signs warn that magma is moving.",
       "zh": "这些迹象说明岩浆在移动。"
@@ -9035,11 +9035,11 @@
     {
      "q": "Which town was buried by Mount Vesuvius?",
      "options": [
+      "Tokyo",
       "Pompeii",
-      "Rome",
-      "Tokyo"
+      "Rome"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Pompeii was buried in the year 79.",
       "zh": "庞贝在公元 79 年被埋。"
@@ -9093,11 +9093,11 @@
     {
      "q": "What happens when lava reaches the sea?",
      "options": [
+      "it cools and makes new land",
       "it keeps burning under water forever",
-      "it turns into sand straight away",
-      "it cools and makes new land"
+      "it turns into sand straight away"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Hawaii is still growing this way.",
       "zh": "夏威夷就是这样还在长大。"
@@ -9122,10 +9122,10 @@
     {
      "q": "Melted rock on the SURFACE is called...",
      "options": [
-      "lava",
-      "magma"
+      "magma",
+      "lava"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "On the surface it is lava. Underground it is magma.",
       "zh": "在地面上叫熔岩，在地下叫岩浆。"
@@ -9223,11 +9223,11 @@
     {
      "q": "Ivory comes from...",
      "options": [
-      "elephant tusks",
+      "tree bark",
       "rocks",
-      "tree bark"
+      "elephant tusks"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Ivory is made from elephant tusks.",
       "zh": "象牙来自大象的长牙。"
@@ -9252,11 +9252,11 @@
     {
      "q": "Which river did Kush and Egypt share?",
      "options": [
-      "the Tigris",
+      "the Nile",
       "the Mekong",
-      "the Nile"
+      "the Tigris"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Both lived along the Nile.",
       "zh": "两个国家都住在尼罗河边。"
@@ -9281,11 +9281,11 @@
     {
      "q": "What did Egyptians call Kush?",
      "options": [
+      "the Land of Ships",
       "the Land of Ice",
-      "the Land of the Bow",
-      "the Land of Ships"
+      "the Land of the Bow"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Ta-Seti means the Land of the Bow.",
       "zh": "塔塞提的意思是弓之地。"
@@ -9310,11 +9310,11 @@
     {
      "q": "Kush was famous for its...",
      "options": [
-      "ships at sea",
       "archers",
+      "ships at sea",
       "ice skating"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Kushite archers were skilled and famous.",
       "zh": "库施弓箭手技术高超，很有名。"
@@ -9339,11 +9339,11 @@
     {
      "q": "Which city was famous for iron?",
      "options": [
-      "Meroë",
       "Cairo",
+      "Meroë",
       "Pompeii"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Meroë had iron ore and wood.",
       "zh": "麦罗埃有铁矿石和木材。"
@@ -9397,11 +9397,11 @@
     {
      "q": "What were the queens of Kush called?",
      "options": [
+      "Kandakes",
       "pharaohs",
-      "scribes",
-      "Kandakes"
+      "scribes"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Kandake means queen.",
       "zh": "坎达克就是女王。"
@@ -9456,10 +9456,10 @@
      "q": "How are Kush pyramids different from Egypt's?",
      "options": [
       "made of ice",
-      "much bigger and flatter",
-      "smaller and steeper"
+      "smaller and steeper",
+      "much bigger and flatter"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Kush pyramids are small and steep.",
       "zh": "库施金字塔小而陡。"
@@ -9484,8 +9484,8 @@
     {
      "q": "What is Meroitic?",
      "options": [
-      "a kind of iron",
       "a river",
+      "a kind of iron",
       "the writing of Kush"
      ],
      "answer": 2,
@@ -9542,11 +9542,11 @@
     {
      "q": "Why were wooden archer models put in tombs?",
      "options": [
-      "as toys for children",
+      "to protect the leader in the afterlife",
       "to sell at the market",
-      "to protect the leader in the afterlife"
+      "as toys for children"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Egyptians believed the models would help in the afterlife.",
       "zh": "埃及人相信这些模型在来世会有帮助。"
@@ -9571,10 +9571,10 @@
     {
      "q": "Where was Kush?",
      "options": [
-      "north of Egypt, by the sea",
-      "south of Egypt, on the Nile"
+      "south of Egypt, on the Nile",
+      "north of Egypt, by the sea"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Kush was south of Egypt in what is now Sudan.",
       "zh": "库施在埃及南边，就是今天的苏丹。"
@@ -9594,10 +9594,10 @@
     {
      "q": "Which one did Kush sell to Egypt?",
      "options": [
-      "rice and tea",
-      "gold and ivory"
+      "gold and ivory",
+      "rice and tea"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Kush was rich in gold and ivory.",
       "zh": "库施有很多黄金和象牙。"
@@ -9644,10 +9644,10 @@
      "q": "Which is the smallest?",
      "options": [
       "0",
-      "-1",
-      "-9"
+      "-9",
+      "-1"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "-9 is furthest left on the number line, so it is the smallest.",
       "zh": "-9 在数轴最左边，所以最小。"
@@ -9672,10 +9672,10 @@
     {
      "q": "It is 3 °C. It drops 4 degrees. Now it is...",
      "options": [
-      "-1 °C",
-      "1 °C"
+      "1 °C",
+      "-1 °C"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Count down 4: 3 → 2 → 1 → 0 → -1. Now -1 °C.",
       "zh": "往下数 4：3 → 2 → 1 → 0 → -1。现在是 -1 °C。"
@@ -9747,11 +9747,11 @@
     {
      "q": "Which is bigger, -1 or -5?",
      "options": [
-      "-5",
       "-1",
-      "they are the same"
+      "they are the same",
+      "-5"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "-1 is closer to zero.",
       "zh": "-1 离零更近。"
@@ -9776,11 +9776,11 @@
     {
      "q": "What is the difference between -3 and 5?",
      "options": [
+      "-8",
       "2",
-      "8",
-      "-8"
+      "8"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "3 steps to zero, then 5 more: 8.",
       "zh": "3 步到零，再走 5 步：8。"
@@ -9805,11 +9805,11 @@
     {
      "q": "It was -4 °C, then 6 °C. How much did it go up?",
      "options": [
-      "10 degrees",
       "2 degrees",
-      "6 degrees"
+      "6 degrees",
+      "10 degrees"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "4 + 6 = 10.",
       "zh": "4 + 6 = 10。"
@@ -9834,11 +9834,11 @@
     {
      "q": "What does floor -2 in a lift mean?",
      "options": [
-      "the second floor up",
       "a broken lift",
-      "2 floors below the ground floor"
+      "2 floors below the ground floor",
+      "the second floor up"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Negative floors are underground.",
       "zh": "负数楼层在地下。"
@@ -9863,11 +9863,11 @@
     {
      "q": "From floor 3 down to floor -2. How many floors?",
      "options": [
-      "1",
       "5",
+      "1",
       "-5"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "3 + 2 = 5 floors.",
       "zh": "3 + 2 = 5 层。"
@@ -9892,11 +9892,11 @@
     {
      "q": "Order from smallest: -4, 3, -7, 0",
      "options": [
+      "0, 3, -4, -7",
       "-4, -7, 0, 3",
-      "-7, -4, 0, 3",
-      "0, 3, -4, -7"
+      "-7, -4, 0, 3"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Furthest left first.",
       "zh": "最左边的排第一。"
@@ -9921,10 +9921,10 @@
     {
      "q": "\"Emma has a new bike. ___ rides it every day.\"",
      "options": [
-      "She",
-      "They"
+      "They",
+      "She"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Emma is one girl, so use she.",
       "zh": "Emma 是一个女孩，所以用 she。"
@@ -9944,10 +9944,10 @@
     {
      "q": "\"Tom and Lily are at the park. I can see ___.\"",
      "options": [
-      "they",
-      "them"
+      "them",
+      "they"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "The pronoun comes after the verb (see), so use the object pronoun: them.",
       "zh": "代词在动词（see）后面，所以用宾格：them。"
@@ -9967,10 +9967,10 @@
     {
      "q": "Which sentence is correct?",
      "options": [
-      "Emma and I went to the shop.",
-      "Emma and me went to the shop."
+      "Emma and me went to the shop.",
+      "Emma and I went to the shop."
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Take Emma away: \"I went to the shop\" is right, so it is \"Emma and I\".",
       "zh": "把 Emma 去掉：\"I went to the shop\" 是对的，所以用 \"Emma and I\"。"
@@ -9990,11 +9990,11 @@
     {
      "q": "\"This bag is ___.\" (belongs to me)",
      "options": [
+      "mine",
       "my",
-      "me",
-      "mine"
+      "me"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "The bag is mine.",
       "zh": "The bag is mine。"
@@ -10019,8 +10019,8 @@
     {
      "q": "Which is correct?",
      "options": [
-      "The book is her's.",
       "The book is she.",
+      "The book is her's.",
       "The book is hers."
      ],
      "answer": 2,
@@ -10048,11 +10048,11 @@
     {
      "q": "\"The cat licked ___ paw.\"",
      "options": [
-      "its",
       "it's",
+      "its",
       "it"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "its = belonging to it.",
       "zh": "its = 它的。"
@@ -10077,11 +10077,11 @@
     {
      "q": "\"___ raining today.\"",
      "options": [
-      "Its",
       "It's",
-      "It"
+      "It",
+      "Its"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "It's = it is.",
       "zh": "It's = it is。"
@@ -10106,11 +10106,11 @@
     {
      "q": "\"Is this pencil yours?\" \"No, it's ___.\" (Tom's)",
      "options": [
-      "his",
       "him",
-      "he"
+      "he",
+      "his"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Tom's = his.",
       "zh": "Tom 的 = his。"
@@ -10135,11 +10135,11 @@
     {
      "q": "Why is \"Lily told Emma she was late\" unclear?",
      "options": [
+      "late is spelled wrong",
       "it is too short",
-      "we don't know who she is",
-      "late is spelled wrong"
+      "we don't know who she is"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "she could be Lily or Emma.",
       "zh": "she 可能是 Lily，也可能是 Emma。"
@@ -10164,11 +10164,11 @@
     {
      "q": "At the start of a story, what should you use first?",
      "options": [
-      "a pronoun like she",
       "nothing",
-      "the person's name"
+      "the person's name",
+      "a pronoun like she"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Name first, pronoun after.",
       "zh": "先名字，后代词。"
@@ -10222,11 +10222,11 @@
     {
      "q": "You owe a friend 50 baht. How can you write it?",
      "options": [
-      "-50",
       "50",
+      "-50",
       "0"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Money owed is negative.",
       "zh": "欠的钱是负数。"
@@ -10252,10 +10252,10 @@
      "q": "Which is smaller, -9 or -2?",
      "options": [
       "-2",
-      "-9",
-      "they are equal"
+      "they are equal",
+      "-9"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "-9 is further left.",
       "zh": "-9 更靠左。"
@@ -10281,8 +10281,8 @@
      "q": "\"They saw a lion. It was sleeping.\" What does It mean?",
      "options": [
       "the lion",
-      "the zoo",
-      "they"
+      "they",
+      "the zoo"
      ],
      "answer": 0,
      "why": {
@@ -10310,10 +10310,10 @@
      "q": "\"We won the game! The cup is ___.\"",
      "options": [
       "our's",
-      "ours",
-      "us"
+      "us",
+      "ours"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "The cup belongs to us: ours.",
       "zh": "奖杯属于我们：ours。"

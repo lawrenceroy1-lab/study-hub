@@ -317,11 +317,11 @@
      "q": "Why do snowshoes stop you sinking into snow?",
      "qzh": "为什么雪鞋能让你不陷进雪里？",
      "options": [
-      "Bigger area, so less pressure",
       "They make you lighter",
+      "Bigger area, so less pressure",
       "Smaller area, so more pressure"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "Bigger area, so less pressure": "面积更大，所以压强更小",
       "They make you lighter": "它们让你变轻",
@@ -347,11 +347,11 @@
      "q": "A force of 80 N acts on an area of 4 m². What is the pressure?",
      "qzh": "80 牛的力作用在 4 m² 的面积上。压强是多少？",
      "options": [
-      "20 N/m²",
+      "0.05 N/m²",
       "320 N/m²",
-      "0.05 N/m²"
+      "20 N/m²"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "20 N/m²": "20 N/m²",
       "320 N/m²": "320 N/m²",
@@ -378,8 +378,8 @@
      "qzh": "一个高瓶子上有三个孔。哪个孔喷水最远？",
      "options": [
       "the bottom hole",
-      "the top hole",
-      "the middle hole"
+      "the middle hole",
+      "the top hole"
      ],
      "answer": 0,
      "ozh": {
@@ -406,11 +406,11 @@
     {
      "q": "A force of 100 N acts on 5 m². What is the pressure?",
      "options": [
-      "500 N/m²",
       "20 N/m²",
+      "500 N/m²",
       "0.05 N/m²"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "100 ÷ 5 = 20 N/m².",
       "zh": "100 ÷ 5 = 20 N/m²。"
@@ -436,11 +436,11 @@
     {
      "q": "Why is a knife sharp edge good for cutting?",
      "options": [
+      "it makes the force smaller",
       "big area, so big pressure",
-      "tiny area, so big pressure",
-      "it makes the force smaller"
+      "tiny area, so big pressure"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "The edge has a tiny area, so the same push gives a big pressure.",
       "zh": "刃的面积很小，同样的推力产生很大的压强。"
@@ -466,11 +466,11 @@
     {
      "q": "Pressure 5 N/m² acts on 8 m². What is the force?",
      "options": [
-      "1.6 N",
       "13 N",
-      "40 N"
+      "40 N",
+      "1.6 N"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "force = pressure × area = 5 × 8 = 40 N.",
       "zh": "力 = 压强 × 面积 = 5 × 8 = 40 N。"
@@ -526,9 +526,9 @@
     {
      "q": "What happens to air pressure as you climb a mountain?",
      "options": [
-      "it gets higher",
+      "it stays the same",
       "it gets lower",
-      "it stays the same"
+      "it gets higher"
      ],
      "answer": 1,
      "why": {
@@ -586,11 +586,11 @@
     {
      "q": "How does drinking through a straw work?",
      "options": [
-      "air pressure on the drink pushes it up",
       "your mouth pulls the drink up by suction force",
-      "gravity pushes it up"
+      "gravity pushes it up",
+      "air pressure on the drink pushes it up"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Lower pressure in your mouth, bigger air pressure on the drink, so the drink is pushed up.",
       "zh": "嘴里气压低，饮料表面气压大，所以饮料被推上去。"
@@ -640,11 +640,11 @@
      "q": "Find the midpoint of (2, 3) and (8, 7)",
      "qzh": "求 (2, 3) 和 (8, 7) 的中点",
      "options": [
+      "(5, 5)",
       "(3, 2)",
-      "(10, 10)",
-      "(5, 5)"
+      "(10, 10)"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "x: (2 + 8) ÷ 2 = 5. y: (3 + 7) ÷ 2 = 5. Midpoint (5, 5).",
       "zh": "x：(2 + 8) ÷ 2 = 5。y：(3 + 7) ÷ 2 = 5。中点 (5, 5)。"
@@ -665,8 +665,8 @@
      "q": "For y = x² + 2, find y when x = −3",
      "qzh": "对于 y = x² + 2，求 x = −3 时的 y",
      "options": [
-      "−7",
       "−4",
+      "−7",
       "11",
       "7"
      ],
@@ -695,12 +695,12 @@
      "q": "Find the midpoint of (−3, −2) and (5, −8)",
      "qzh": "求 (−3, −2) 和 (5, −8) 的中点",
      "options": [
+      "(−5, 1)",
       "(4, −3)",
       "(2, −10)",
-      "(1, −5)",
-      "(−5, 1)"
+      "(1, −5)"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "x: (−3 + 5) ÷ 2 = 1. y: (−2 + −8) ÷ 2 = −5. Midpoint (1, −5).",
       "zh": "x：(−3 + 5) ÷ 2 = 1。y：(−2 + −8) ÷ 2 = −5。中点 (1, −5)。"
@@ -725,12 +725,12 @@
      "q": "Find the midpoint of (0, −6) and (4, 2)",
      "qzh": "求 (0, −6) 和 (4, 2) 的中点",
      "options": [
+      "(−2, 2)",
       "(2, −2)",
       "(2, 4)",
-      "(4, −4)",
-      "(−2, 2)"
+      "(4, −4)"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "x: (0 + 4) ÷ 2 = 2. y: (−6 + 2) ÷ 2 = −2. Midpoint (2, −2).",
       "zh": "x：(0 + 4) ÷ 2 = 2。y：(−6 + 2) ÷ 2 = −2。中点 (2, −2)。"
@@ -755,12 +755,12 @@
      "q": "Find the midpoint of (−4, 1) and (2, 5)",
      "qzh": "求 (−4, 1) 和 (2, 5) 的中点",
      "options": [
-      "(3, 2)",
       "(−2, 6)",
-      "(−1, 3)",
-      "(3, −1)"
+      "(3, −1)",
+      "(3, 2)",
+      "(−1, 3)"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "x: (−4 + 2) ÷ 2 = −1. y: (1 + 5) ÷ 2 = 3. Midpoint (−1, 3).",
       "zh": "x：(−4 + 2) ÷ 2 = −1。y：(1 + 5) ÷ 2 = 3。中点 (−1, 3)。"
@@ -808,11 +808,11 @@
      "q": "A stretched rubber band stores energy in which store?",
      "qzh": "一根拉长的橡皮筋把能量存在哪种储存方式里？",
      "options": [
-      "elastic",
+      "chemical",
       "kinetic",
-      "chemical"
+      "elastic"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "elastic": "弹性势能",
       "kinetic": "动能",
@@ -839,8 +839,8 @@
      "qzh": "你把一个包举到高架子上，能量进入包的哪种储存方式？",
      "options": [
       "gravitational potential",
-      "elastic",
-      "nuclear"
+      "nuclear",
+      "elastic"
      ],
      "answer": 0,
      "ozh": {
@@ -868,11 +868,11 @@
      "q": "A motor takes in 200 J and gives out 150 J of useful energy. How much is wasted?",
      "qzh": "一个电动机输入 200 焦，输出 150 焦有用能量。浪费了多少？",
      "options": [
-      "50 J",
       "350 J",
+      "50 J",
       "150 J"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "50 J": "50 焦",
       "350 J": "350 焦",
@@ -897,11 +897,11 @@
     {
      "q": "Food is a store of which kind of energy?",
      "options": [
-      "chemical",
       "kinetic",
+      "chemical",
       "elastic"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Food, fuel and batteries are chemical stores.",
       "zh": "食物、燃料和电池都是化学能储存。"
@@ -927,11 +927,11 @@
     {
      "q": "Why do bike brakes get warm?",
      "options": [
-      "kinetic energy is transferred to the thermal store",
+      "electricity flows through them",
       "the sun heats them",
-      "electricity flows through them"
+      "kinetic energy is transferred to the thermal store"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Friction transfers kinetic energy to the thermal store of the brakes.",
       "zh": "摩擦把动能转移到刹车片的热能。"
@@ -957,11 +957,11 @@
     {
      "q": "At the top of a roller coaster, the cars have a big store of...",
      "options": [
+      "gravitational potential energy",
       "nuclear energy",
-      "sound energy",
-      "gravitational potential energy"
+      "sound energy"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Raised up high means a big gravitational potential store.",
       "zh": "被升高就有大量重力势能。"
@@ -988,10 +988,10 @@
      "q": "In a Sankey diagram, what does the width of an arrow show?",
      "options": [
       "how fast the energy moves",
-      "the colour of the light",
-      "how much energy"
+      "how much energy",
+      "the colour of the light"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "A wider arrow means more energy.",
       "zh": "箭头越宽表示能量越多。"
@@ -1018,8 +1018,8 @@
      "q": "A lamp takes in 50 J and gives 10 J of light. How much is wasted?",
      "options": [
       "40 J",
-      "60 J",
-      "10 J"
+      "10 J",
+      "60 J"
      ],
      "answer": 0,
      "why": {
@@ -1047,11 +1047,11 @@
     {
      "q": "What is the efficiency of a lamp that turns 50 J into 10 J of light?",
      "options": [
-      "20%",
+      "5%",
       "40%",
-      "5%"
+      "20%"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "10 ÷ 50 × 100% = 20%.",
       "zh": "10 ÷ 50 × 100% = 20%。"
@@ -1078,8 +1078,8 @@
      "q": "What does insulation do?",
      "options": [
       "slows heat moving in or out",
-      "makes electricity",
-      "makes rooms brighter"
+      "makes rooms brighter",
+      "makes electricity"
      ],
      "answer": 0,
      "why": {
@@ -1161,11 +1161,11 @@
      "q": "Afternoon thunderstorms in Chiang Mai's rainy season are mostly...",
      "qzh": "清迈雨季的午后雷雨大多是……",
      "options": [
-      "convectional rain",
       "relief rain",
+      "convectional rain",
       "frontal rain"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "convectional rain": "对流雨",
       "relief rain": "地形雨",
@@ -1191,11 +1191,11 @@
      "q": "On a climate graph, rainfall is usually shown as...",
      "qzh": "在气候图上，降雨量通常用什么表示？",
      "options": [
-      "bars",
+      "a pie chart",
       "a line",
-      "a pie chart"
+      "bars"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "bars": "柱子",
       "a line": "一条线",
@@ -1244,12 +1244,12 @@
      "q": "Work out 2/3 × 4/5",
      "qzh": "计算 2/3 × 4/5",
      "options": [
+      "2 2/3",
       "8/15",
       "3/4",
-      "5/6",
-      "2 2/3"
+      "5/6"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Top × top: 2 × 4 = 8. Bottom × bottom: 3 × 5 = 15. 8/15 = 8/15.",
       "zh": "分子相乘：2 × 4 = 8。分母相乘：3 × 5 = 15。8/15 = 8/15。"
@@ -1274,12 +1274,12 @@
      "q": "Work out 4 ÷ 2/3",
      "qzh": "计算 4 ÷ 2/3",
      "options": [
-      "2 2/3",
       "2/3",
-      "3 2/3",
-      "6"
+      "2 2/3",
+      "6",
+      "3 2/3"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6.",
       "zh": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6。"
@@ -1306,8 +1306,8 @@
      "options": [
       "1 2/3",
       "5/6",
-      "5/12",
-      "1 1/6"
+      "1 1/6",
+      "5/12"
      ],
      "answer": 0,
      "why": {
@@ -1334,12 +1334,12 @@
      "q": "Work out 2/5 × 3",
      "qzh": "计算 2/5 × 3",
      "options": [
-      "1 1/5",
       "2/5",
+      "1",
       "2/15",
-      "1"
+      "1 1/5"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "2/5 × 3 = 6/5 = 1 1/5.",
       "zh": "2/5 × 3 = 6/5 = 1 1/5。"
@@ -1364,8 +1364,8 @@
      "q": "Work out 5/8 × 2/3",
      "qzh": "计算 5/8 × 2/3",
      "options": [
-      "7/11",
       "15/16",
+      "7/11",
       "1 1/4",
       "5/12"
      ],
@@ -1418,8 +1418,8 @@
      "qzh": "电流表测量的是……",
      "options": [
       "current",
-      "voltage",
-      "resistance"
+      "resistance",
+      "voltage"
      ],
      "answer": 0,
      "ozh": {
@@ -1447,11 +1447,11 @@
      "q": "In a parallel circuit, the branches carry 2 A and 3 A. What is the main current?",
      "qzh": "在一个并联电路里，两条支路的电流是 2 安和 3 安。干路电流是多少？",
      "options": [
-      "5 A",
+      "6 A",
       "1 A",
-      "6 A"
+      "5 A"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "5 A": "5 安",
       "1 A": "1 安",
@@ -1507,11 +1507,11 @@
      "q": "A lamp has 12 V across it and 4 A through it. What is its resistance?",
      "qzh": "一个灯泡两端电压 12 伏，电流 4 安。它的电阻是多少？",
      "options": [
+      "16 Ω",
       "3 Ω",
-      "48 Ω",
-      "16 Ω"
+      "48 Ω"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "3 Ω": "3 Ω",
       "48 Ω": "48 Ω",
@@ -1537,10 +1537,10 @@
      "q": "How is a voltmeter connected?",
      "options": [
       "in series, in the main loop",
-      "it is not connected to the circuit",
-      "in parallel, across the component"
+      "in parallel, across the component",
+      "it is not connected to the circuit"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Across the component.",
       "zh": "跨接在元件两端。"
@@ -1567,8 +1567,8 @@
      "q": "Emma's lamp will not light. What should she check first?",
      "options": [
       "that the loop has no gaps",
-      "the colour of the wires",
-      "the size of the lamp"
+      "the size of the lamp",
+      "the colour of the wires"
      ],
      "answer": 0,
      "why": {
@@ -1596,11 +1596,11 @@
     {
      "q": "In a series circuit with two identical lamps on 6 V, what voltage does each lamp get?",
      "options": [
-      "6 V",
       "3 V",
-      "12 V"
+      "12 V",
+      "6 V"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "6 ÷ 2 = 3 V each.",
       "zh": "6 ÷ 2 = 3 V，每盏 3 V。"
@@ -1656,11 +1656,11 @@
     {
      "q": "Three 1.5 V cells are joined in series. What is the total voltage?",
      "options": [
+      "3 V",
       "1.5 V",
-      "4.5 V",
-      "3 V"
+      "4.5 V"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "1.5 + 1.5 + 1.5 = 4.5 V.",
       "zh": "1.5 + 1.5 + 1.5 = 4.5 V。"
@@ -1686,8 +1686,8 @@
     {
      "q": "Which wire has the most resistance?",
      "options": [
-      "short and thick",
       "short and thin",
+      "short and thick",
       "long and thin"
      ],
      "answer": 2,
@@ -1740,12 +1740,12 @@
      "q": "Work out 1 1/2 × 2 1/3",
      "qzh": "计算 1 1/2 × 2 1/3",
      "options": [
-      "2 1/6",
-      "3 1/2",
       "9/14",
-      "4 1/2"
+      "4 1/2",
+      "2 1/6",
+      "3 1/2"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "Improper fractions: 1 1/2 = 3/2, 2 1/3 = 7/3. 3/2 × 7/3 = 7/2 = 3 1/2.",
       "zh": "化成假分数：1 1/2 = 3/2，2 1/3 = 7/3。3/2 × 7/3 = 7/2 = 3 1/2。"
@@ -1770,12 +1770,12 @@
      "q": "Work out x/3 × 2/5",
      "qzh": "计算 x/3 × 2/5",
      "options": [
-      "2x/8",
+      "2x/15",
       "5x/6",
-      "2x/3",
-      "2x/15"
+      "2x/8",
+      "2x/3"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
       "en": "x × 2 = 2x on top, 3 × 5 = 15 on the bottom: 2x/15.",
       "zh": "分子 x × 2 = 2x，分母 3 × 5 = 15：2x/15。"
@@ -1800,12 +1800,12 @@
      "q": "Work out 1 2/3 × 1 1/5",
      "qzh": "计算 1 2/3 × 1 1/5",
      "options": [
-      "1 2/15",
-      "1 7/18",
+      "3",
       "2",
-      "3"
+      "1 2/15",
+      "1 7/18"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Improper fractions: 1 2/3 = 5/3, 1 1/5 = 6/5. 5/3 × 6/5 = 2 = 2.",
       "zh": "化成假分数：1 2/3 = 5/3，1 1/5 = 6/5。5/3 × 6/5 = 2 = 2。"
@@ -1830,11 +1830,11 @@
      "q": "Work out 2 1/4 ÷ 1 1/2",
      "qzh": "计算 2 1/4 ÷ 1 1/2",
      "options": [
-      "1 1/2",
       "2 1/2",
-      "3 3/8"
+      "3 3/8",
+      "1 1/2"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Improper fractions: 2 1/4 = 9/4, 1 1/2 = 3/2. 9/4 ÷ 3/2 = 3/2 = 1 1/2.",
       "zh": "化成假分数：2 1/4 = 9/4，1 1/2 = 3/2。9/4 ÷ 3/2 = 3/2 = 1 1/2。"
@@ -1855,12 +1855,12 @@
      "q": "Work out 3 1/3 ÷ 1 2/3",
      "qzh": "计算 3 1/3 ÷ 1 2/3",
      "options": [
-      "3 1/2",
+      "3",
       "5 5/9",
-      "2",
-      "3"
+      "3 1/2",
+      "2"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "Improper fractions: 3 1/3 = 10/3, 1 2/3 = 5/3. 10/3 ÷ 5/3 = 2 = 2.",
       "zh": "化成假分数：3 1/3 = 10/3，1 2/3 = 5/3。10/3 ÷ 5/3 = 2 = 2。"
@@ -1909,8 +1909,8 @@
      "qzh": "两个北极被推到一起。会怎样？",
      "options": [
       "They repel",
-      "They attract",
-      "Nothing happens"
+      "Nothing happens",
+      "They attract"
      ],
      "answer": 0,
      "ozh": {
@@ -1938,11 +1938,11 @@
      "q": "Where is the magnetic field of a bar magnet strongest?",
      "qzh": "条形磁铁的磁场在哪里最强？",
      "options": [
-      "at the poles",
       "in the middle",
-      "far away from it"
+      "far away from it",
+      "at the poles"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "at the poles": "在两极",
       "in the middle": "在中间",
@@ -1968,11 +1968,11 @@
      "q": "Which change makes an electromagnet stronger?",
      "qzh": "哪种改变能让电磁铁更强？",
      "options": [
-      "more turns of wire",
       "less current",
+      "more turns of wire",
       "a plastic core"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "more turns of wire": "更多圈导线",
       "less current": "更小的电流",
@@ -2027,11 +2027,11 @@
     {
      "q": "Which country used the first compasses?",
      "options": [
-      "England",
+      "China",
       "Brazil",
-      "China"
+      "England"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Over 2,000 years ago in China.",
       "zh": "2,000 多年前在中国。"
@@ -2057,11 +2057,11 @@
     {
      "q": "In a fair test of electromagnets, what do you change?",
      "options": [
-      "only one thing",
+      "nothing",
       "everything at once",
-      "nothing"
+      "only one thing"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Change one, keep the rest the same.",
       "zh": "改一个，其余不变。"
@@ -2087,11 +2087,11 @@
     {
      "q": "10 turns pick up 3 clips, 20 turns pick up 6. Predict 40 turns.",
      "options": [
-      "9 clips",
+      "12 clips",
       "40 clips",
-      "12 clips"
+      "9 clips"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Double 20 turns, double 6 clips: 12.",
       "zh": "20 匝加倍，6 个也加倍：12 个。"
@@ -2117,11 +2117,11 @@
     {
      "q": "Why repeat each test three times?",
      "options": [
+      "to use more paper clips",
       "because three is lucky",
-      "to find an average and spot odd results",
-      "to use more paper clips"
+      "to find an average and spot odd results"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Averages make results more reliable.",
       "zh": "平均值让结果更可靠。"
@@ -2147,9 +2147,9 @@
     {
      "q": "What is the variable you measure called?",
      "options": [
-      "the independent variable",
+      "the control",
       "the dependent variable",
-      "the control"
+      "the independent variable"
      ],
      "answer": 1,
      "why": {
@@ -2177,11 +2177,11 @@
     {
      "q": "What makes a loudspeaker cone move?",
      "options": [
-      "wind",
       "a changing current in a coil",
+      "wind",
       "a battery leaking"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "The coil and magnet push the cone back and forth.",
       "zh": "线圈和磁铁推动纸盆来回运动。"
@@ -2231,11 +2231,11 @@
      "q": "How fast do tectonic plates move?",
      "qzh": "板块移动得有多快？",
      "options": [
-      "a few centimetres a year",
       "a few metres a day",
+      "a few centimetres a year",
       "they do not move"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "a few centimetres a year": "每年几厘米",
       "a few metres a day": "每天几米",
@@ -2261,11 +2261,11 @@
      "q": "The San Andreas Fault, where two plates slide past each other, is a...",
      "qzh": "圣安德烈亚斯断层是两个板块互相擦过的地方，它是……",
      "options": [
-      "conservative boundary",
+      "destructive boundary",
       "constructive boundary",
-      "destructive boundary"
+      "conservative boundary"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "conservative boundary": "保守性边界",
       "constructive boundary": "建设性边界",
@@ -2351,11 +2351,11 @@
      "q": "Why do snowshoes stop you sinking into snow?",
      "qzh": "为什么雪鞋能让你不陷进雪里？",
      "options": [
-      "Bigger area, so less pressure",
+      "Smaller area, so more pressure",
       "They make you lighter",
-      "Smaller area, so more pressure"
+      "Bigger area, so less pressure"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "Bigger area, so less pressure": "面积更大，所以压强更小",
       "They make you lighter": "它们让你变轻",
@@ -2380,11 +2380,11 @@
      "q": "A force of 80 N acts on an area of 4 m². What is the pressure?",
      "qzh": "80 牛的力作用在 4 m² 的面积上。压强是多少？",
      "options": [
-      "20 N/m²",
       "320 N/m²",
+      "20 N/m²",
       "0.05 N/m²"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "20 N/m²": "20 N/m²",
       "320 N/m²": "320 N/m²",
@@ -2438,10 +2438,10 @@
      "q": "A force of 100 N acts on 5 m². What is the pressure?",
      "options": [
       "500 N/m²",
-      "20 N/m²",
-      "0.05 N/m²"
+      "0.05 N/m²",
+      "20 N/m²"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "100 ÷ 5 = 20 N/m².",
       "zh": "100 ÷ 5 = 20 N/m²。"
@@ -2466,11 +2466,11 @@
     {
      "q": "Why is a knife sharp edge good for cutting?",
      "options": [
-      "big area, so big pressure",
       "tiny area, so big pressure",
+      "big area, so big pressure",
       "it makes the force smaller"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "The edge has a tiny area, so the same push gives a big pressure.",
       "zh": "刃的面积很小，同样的推力产生很大的压强。"
@@ -2495,11 +2495,11 @@
     {
      "q": "A camel has wide feet. What does that do?",
      "options": [
+      "increases the pressure on the sand",
       "spreads its weight so it does not sink in sand",
-      "makes it run faster",
-      "increases the pressure on the sand"
+      "makes it run faster"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Big area, small pressure, so the camel does not sink.",
       "zh": "面积大，压强小，所以骆驼不会下陷。"
@@ -2524,11 +2524,11 @@
     {
      "q": "Force 90 N, pressure 30 N/m². What is the area?",
      "options": [
-      "2700 m²",
+      "3 m²",
       "120 m²",
-      "3 m²"
+      "2700 m²"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "area = force ÷ pressure = 90 ÷ 30 = 3 m².",
       "zh": "面积 = 力 ÷ 压强 = 90 ÷ 30 = 3 m²。"
@@ -2553,11 +2553,11 @@
     {
      "q": "Which unit is the same as N/m²?",
      "options": [
-      "newton (N)",
       "joule (J)",
-      "pascal (Pa)"
+      "pascal (Pa)",
+      "newton (N)"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "1 pascal = 1 N/m².",
       "zh": "1 帕斯卡 = 1 N/m²。"
@@ -2582,8 +2582,8 @@
     {
      "q": "Water squirts out of holes in a bottle. Which way does liquid pressure push?",
      "options": [
-      "only down",
       "only up",
+      "only down",
       "in all directions"
      ],
      "answer": 2,
@@ -2638,8 +2638,8 @@
      "q": "Find the midpoint of (2, 3) and (8, 7)",
      "qzh": "求 (2, 3) 和 (8, 7) 的中点",
      "options": [
-      "(3, 2)",
       "(10, 10)",
+      "(3, 2)",
       "(5, 5)"
      ],
      "answer": 2,
@@ -2662,12 +2662,12 @@
      "q": "For y = x² + 2, find y when x = −3",
      "qzh": "对于 y = x² + 2，求 x = −3 时的 y",
      "options": [
-      "−7",
-      "−4",
+      "7",
       "11",
-      "7"
+      "−7",
+      "−4"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "(−3)² = 9. y = 1 × 9 + 2 = 11.",
       "zh": "(−3)² = 9。y = 1 × 9 + 2 = 11。"
@@ -2691,12 +2691,12 @@
      "q": "Find the midpoint of (−3, −2) and (5, −8)",
      "qzh": "求 (−3, −2) 和 (5, −8) 的中点",
      "options": [
-      "(4, −3)",
-      "(2, −10)",
       "(1, −5)",
-      "(−5, 1)"
+      "(4, −3)",
+      "(−5, 1)",
+      "(2, −10)"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "x: (−3 + 5) ÷ 2 = 1. y: (−2 + −8) ÷ 2 = −5. Midpoint (1, −5).",
       "zh": "x：(−3 + 5) ÷ 2 = 1。y：(−2 + −8) ÷ 2 = −5。中点 (1, −5)。"
@@ -2720,12 +2720,12 @@
      "q": "Find the midpoint of (0, −6) and (4, 2)",
      "qzh": "求 (0, −6) 和 (4, 2) 的中点",
      "options": [
-      "(2, −2)",
       "(2, 4)",
       "(4, −4)",
-      "(−2, 2)"
+      "(−2, 2)",
+      "(2, −2)"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "x: (0 + 4) ÷ 2 = 2. y: (−6 + 2) ÷ 2 = −2. Midpoint (2, −2).",
       "zh": "x：(0 + 4) ÷ 2 = 2。y：(−6 + 2) ÷ 2 = −2。中点 (2, −2)。"
@@ -2750,11 +2750,11 @@
      "qzh": "求 (−4, 1) 和 (2, 5) 的中点",
      "options": [
       "(3, 2)",
+      "(3, −1)",
       "(−2, 6)",
-      "(−1, 3)",
-      "(3, −1)"
+      "(−1, 3)"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "x: (−4 + 2) ÷ 2 = −1. y: (1 + 5) ÷ 2 = 3. Midpoint (−1, 3).",
       "zh": "x：(−4 + 2) ÷ 2 = −1。y：(1 + 5) ÷ 2 = 3。中点 (−1, 3)。"
@@ -2778,11 +2778,11 @@
      "q": "For y = x² − 4, find y when x = −2",
      "qzh": "对于 y = x² − 4，求 x = −2 时的 y",
      "options": [
+      "8",
       "−8",
-      "0",
-      "8"
+      "0"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "(−2)² = 4. y = 1 × 4 − 4 = 0.",
       "zh": "(−2)² = 4。y = 1 × 4 − 4 = 0。"
@@ -2802,12 +2802,12 @@
      "q": "For y = 2x² + 1, find y when x = −1",
      "qzh": "对于 y = 2x² + 1，求 x = −1 时的 y",
      "options": [
-      "−1",
       "3",
-      "−3",
-      "1"
+      "1",
+      "−1",
+      "−3"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "(−1)² = 1. y = 2 × 1 + 1 = 3.",
       "zh": "(−1)² = 1。y = 2 × 1 + 1 = 3。"
@@ -2831,12 +2831,12 @@
      "q": "For y = x², find y when x = −5",
      "qzh": "对于 y = x²，求 x = −5 时的 y",
      "options": [
-      "−25",
       "−10",
       "25",
+      "−25",
       "27"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "(−5)² = 25. y = 1 × 25 + 0 = 25.",
       "zh": "(−5)² = 25。y = 1 × 25 + 0 = 25。"
@@ -2886,11 +2886,11 @@
      "q": "A stretched rubber band stores energy in which store?",
      "qzh": "一根拉长的橡皮筋把能量存在哪种储存方式里？",
      "options": [
-      "elastic",
       "kinetic",
+      "elastic",
       "chemical"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "elastic": "弹性势能",
       "kinetic": "动能",
@@ -2944,11 +2944,11 @@
      "q": "A motor takes in 200 J and gives out 150 J of useful energy. How much is wasted?",
      "qzh": "一个电动机输入 200 焦，输出 150 焦有用能量。浪费了多少？",
      "options": [
-      "50 J",
+      "150 J",
       "350 J",
-      "150 J"
+      "50 J"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "50 J": "50 焦",
       "350 J": "350 焦",
@@ -2972,11 +2972,11 @@
     {
      "q": "Food is a store of which kind of energy?",
      "options": [
-      "chemical",
       "kinetic",
-      "elastic"
+      "elastic",
+      "chemical"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Food, fuel and batteries are chemical stores.",
       "zh": "食物、燃料和电池都是化学能储存。"
@@ -3001,11 +3001,11 @@
     {
      "q": "Why do bike brakes get warm?",
      "options": [
-      "kinetic energy is transferred to the thermal store",
       "the sun heats them",
+      "kinetic energy is transferred to the thermal store",
       "electricity flows through them"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Friction transfers kinetic energy to the thermal store of the brakes.",
       "zh": "摩擦把动能转移到刹车片的热能。"
@@ -3060,11 +3060,11 @@
      "q": "Afternoon thunderstorms in Chiang Mai's rainy season are mostly...",
      "qzh": "清迈雨季的午后雷雨大多是……",
      "options": [
+      "frontal rain",
       "convectional rain",
-      "relief rain",
-      "frontal rain"
+      "relief rain"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "convectional rain": "对流雨",
       "relief rain": "地形雨",
@@ -3090,8 +3090,8 @@
      "qzh": "在气候图上，降雨量通常用什么表示？",
      "options": [
       "bars",
-      "a line",
-      "a pie chart"
+      "a pie chart",
+      "a line"
      ],
      "answer": 0,
      "ozh": {
@@ -3117,11 +3117,11 @@
     {
      "q": "Charging a phone moves energy into which store?",
      "options": [
+      "the elastic store of the cable",
       "the kinetic store of the phone",
-      "the chemical store of the battery",
-      "the elastic store of the cable"
+      "the chemical store of the battery"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Electricity transfers energy to the battery's chemical store.",
       "zh": "电能转移到电池的化学能。"
@@ -3147,10 +3147,10 @@
      "q": "Which is a way energy is transferred?",
      "options": [
       "by thermal store",
-      "by kinetic store",
-      "by heating"
+      "by heating",
+      "by kinetic store"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "The four transfers: heating, forces, electricity and waves.",
       "zh": "四种转移方式：加热、力、电和波。"
@@ -3176,10 +3176,10 @@
      "q": "Why is setting air conditioning to 26 °C better than 20 °C?",
      "options": [
       "it makes the room hotter than outside",
-      "it uses much less energy",
-      "it uses more energy"
+      "it uses more energy",
+      "it uses much less energy"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "The less it has to cool, the less energy it uses.",
       "zh": "需要降温越少，用电越少。"
@@ -3232,9 +3232,9 @@
      "qzh": "计算 2/3 × 4/5",
      "options": [
       "8/15",
-      "3/4",
+      "2 2/3",
       "5/6",
-      "2 2/3"
+      "3/4"
      ],
      "answer": 0,
      "why": {
@@ -3260,12 +3260,12 @@
      "q": "Work out 4 ÷ 2/3",
      "qzh": "计算 4 ÷ 2/3",
      "options": [
-      "2 2/3",
       "2/3",
       "3 2/3",
-      "6"
+      "6",
+      "2 2/3"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6.",
       "zh": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6。"
@@ -3289,12 +3289,12 @@
      "q": "Work out 5/6 × 2",
      "qzh": "计算 5/6 × 2",
      "options": [
-      "1 2/3",
       "5/6",
-      "5/12",
-      "1 1/6"
+      "1 2/3",
+      "1 1/6",
+      "5/12"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "5/6 × 2 = 10/6 = 1 2/3.",
       "zh": "5/6 × 2 = 10/6 = 1 2/3。"
@@ -3318,12 +3318,12 @@
      "q": "Work out 2/5 × 3",
      "qzh": "计算 2/5 × 3",
      "options": [
-      "1 1/5",
+      "1",
       "2/5",
       "2/15",
-      "1"
+      "1 1/5"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "2/5 × 3 = 6/5 = 1 1/5.",
       "zh": "2/5 × 3 = 6/5 = 1 1/5。"
@@ -3347,9 +3347,9 @@
      "q": "Work out 5/8 × 2/3",
      "qzh": "计算 5/8 × 2/3",
      "options": [
-      "7/11",
-      "15/16",
       "1 1/4",
+      "15/16",
+      "7/11",
       "5/12"
      ],
      "answer": 3,
@@ -3376,12 +3376,12 @@
      "q": "Work out 1/2 × 5/7",
      "qzh": "计算 1/2 × 5/7",
      "options": [
-      "2/3",
-      "7/10",
       "5/14",
-      "2 1/2"
+      "2/3",
+      "2 1/2",
+      "7/10"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Top × top: 1 × 5 = 5. Bottom × bottom: 2 × 7 = 14. 5/14 = 5/14.",
       "zh": "分子相乘：1 × 5 = 5。分母相乘：2 × 7 = 14。5/14 = 5/14。"
@@ -3405,8 +3405,8 @@
      "q": "Work out 3/8 × 4",
      "qzh": "计算 3/8 × 4",
      "options": [
-      "3/8",
       "3/32",
+      "3/8",
       "1 1/2",
       "7/8"
      ],
@@ -3487,12 +3487,12 @@
      "q": "Work out 5 ÷ 3/4",
      "qzh": "计算 5 ÷ 3/4",
      "options": [
-      "3 3/4",
       "6 2/3",
-      "5/12",
-      "4 3/4"
+      "4 3/4",
+      "3 3/4",
+      "5/12"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "5 ÷ 3/4 = 5 × 4/3 = 20/3 = 6 2/3.",
       "zh": "5 ÷ 3/4 = 5 × 4/3 = 20/3 = 6 2/3。"
@@ -3571,11 +3571,11 @@
      "q": "In a parallel circuit, the branches carry 2 A and 3 A. What is the main current?",
      "qzh": "在一个并联电路里，两条支路的电流是 2 安和 3 安。干路电流是多少？",
      "options": [
-      "5 A",
       "1 A",
-      "6 A"
+      "6 A",
+      "5 A"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "5 A": "5 安",
       "1 A": "1 安",
@@ -3629,11 +3629,11 @@
      "q": "A lamp has 12 V across it and 4 A through it. What is its resistance?",
      "qzh": "一个灯泡两端电压 12 伏，电流 4 安。它的电阻是多少？",
      "options": [
-      "3 Ω",
       "48 Ω",
+      "3 Ω",
       "16 Ω"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "3 Ω": "3 Ω",
       "48 Ω": "48 Ω",
@@ -3657,11 +3657,11 @@
     {
      "q": "How is a voltmeter connected?",
      "options": [
-      "in series, in the main loop",
       "it is not connected to the circuit",
-      "in parallel, across the component"
+      "in parallel, across the component",
+      "in series, in the main loop"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Across the component.",
       "zh": "跨接在元件两端。"
@@ -3687,8 +3687,8 @@
      "q": "What does a variable resistor do?",
      "options": [
       "lets you change the resistance",
-      "stores energy",
-      "measures current"
+      "measures current",
+      "stores energy"
      ],
      "answer": 0,
      "why": {
@@ -3744,11 +3744,11 @@
     {
      "q": "Where do you connect a voltmeter?",
      "options": [
-      "in the main loop, in series",
       "across the component, in parallel",
-      "anywhere with no wires"
+      "anywhere with no wires",
+      "in the main loop, in series"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "A voltmeter measures the push across one component.",
       "zh": "电压表测量一个元件两端的电压。"
@@ -3773,11 +3773,11 @@
     {
      "q": "What does a fuse do?",
      "options": [
-      "makes the current bigger",
       "stores charge",
-      "cuts the current if it gets too big"
+      "cuts the current if it gets too big",
+      "makes the current bigger"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "It stops wires overheating and starting a fire.",
       "zh": "防止导线过热起火。"
@@ -3802,11 +3802,11 @@
     {
      "q": "Why keep water away from sockets?",
      "options": [
+      "water stops the current",
       "water makes plugs rust only",
-      "water conducts electricity",
-      "water stops the current"
+      "water conducts electricity"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Water can carry current to you and give a shock.",
       "zh": "水会把电流传到你身上，造成触电。"
@@ -3858,10 +3858,10 @@
      "q": "Work out 1 1/2 × 2 1/3",
      "qzh": "计算 1 1/2 × 2 1/3",
      "options": [
-      "2 1/6",
+      "4 1/2",
       "3 1/2",
-      "9/14",
-      "4 1/2"
+      "2 1/6",
+      "9/14"
      ],
      "answer": 1,
      "why": {
@@ -3887,9 +3887,9 @@
      "q": "Work out x/3 × 2/5",
      "qzh": "计算 x/3 × 2/5",
      "options": [
-      "2x/8",
-      "5x/6",
       "2x/3",
+      "5x/6",
+      "2x/8",
       "2x/15"
      ],
      "answer": 3,
@@ -3916,12 +3916,12 @@
      "q": "Work out 1 2/3 × 1 1/5",
      "qzh": "计算 1 2/3 × 1 1/5",
      "options": [
-      "1 2/15",
-      "1 7/18",
       "2",
-      "3"
+      "3",
+      "1 2/15",
+      "1 7/18"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Improper fractions: 1 2/3 = 5/3, 1 1/5 = 6/5. 5/3 × 6/5 = 2 = 2.",
       "zh": "化成假分数：1 2/3 = 5/3，1 1/5 = 6/5。5/3 × 6/5 = 2 = 2。"
@@ -3945,11 +3945,11 @@
      "q": "Work out 2 1/4 ÷ 1 1/2",
      "qzh": "计算 2 1/4 ÷ 1 1/2",
      "options": [
-      "1 1/2",
+      "3 3/8",
       "2 1/2",
-      "3 3/8"
+      "1 1/2"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Improper fractions: 2 1/4 = 9/4, 1 1/2 = 3/2. 9/4 ÷ 3/2 = 3/2 = 1 1/2.",
       "zh": "化成假分数：2 1/4 = 9/4，1 1/2 = 3/2。9/4 ÷ 3/2 = 3/2 = 1 1/2。"
@@ -3969,10 +3969,10 @@
      "q": "Work out 3 1/3 ÷ 1 2/3",
      "qzh": "计算 3 1/3 ÷ 1 2/3",
      "options": [
-      "3 1/2",
+      "3",
       "5 5/9",
       "2",
-      "3"
+      "3 1/2"
      ],
      "answer": 2,
      "why": {
@@ -3999,11 +3999,11 @@
      "qzh": "化简 2a/5 × 10/a（a 不为 0）",
      "options": [
       "20a/5",
-      "4",
+      "4a",
       "12a/5a",
-      "4a"
+      "4"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "2a × 10 = 20a, 5 × a = 5a. 20a/5a = 4.",
       "zh": "2a × 10 = 20a，5 × a = 5a。20a/5a = 4。"
@@ -4027,12 +4027,12 @@
      "q": "Work out x/4 ÷ 3/8",
      "qzh": "计算 x/4 ÷ 3/8",
      "options": [
-      "3x/32",
-      "8x/3",
       "2x/3",
-      "x/2"
+      "3x/32",
+      "x/2",
+      "8x/3"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "x/4 × 8/3 = 8x/12 = 2x/3.",
       "zh": "x/4 × 8/3 = 8x/12 = 2x/3。"
@@ -4082,11 +4082,11 @@
      "q": "Two north poles are pushed together. What happens?",
      "qzh": "两个北极被推到一起。会怎样？",
      "options": [
+      "Nothing happens",
       "They repel",
-      "They attract",
-      "Nothing happens"
+      "They attract"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "They repel": "互相排斥",
       "They attract": "互相吸引",
@@ -4140,11 +4140,11 @@
      "q": "Which change makes an electromagnet stronger?",
      "qzh": "哪种改变能让电磁铁更强？",
      "options": [
-      "more turns of wire",
       "less current",
-      "a plastic core"
+      "a plastic core",
+      "more turns of wire"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "more turns of wire": "更多圈导线",
       "less current": "更小的电流",
@@ -4168,11 +4168,11 @@
     {
      "q": "Why does a compass point north?",
      "options": [
+      "north is downhill",
       "it is pulled by the North Star",
-      "its needle lines up with Earth's magnetic field",
-      "north is downhill"
+      "its needle lines up with Earth's magnetic field"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "The Earth acts like a giant magnet.",
       "zh": "地球就像一块巨大的磁铁。"
@@ -4197,11 +4197,11 @@
     {
      "q": "Which country used the first compasses?",
      "options": [
-      "England",
       "Brazil",
-      "China"
+      "China",
+      "England"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Over 2,000 years ago in China.",
       "zh": "2,000 多年前在中国。"
@@ -4228,8 +4228,8 @@
      "qzh": "板块移动得有多快？",
      "options": [
       "a few centimetres a year",
-      "a few metres a day",
-      "they do not move"
+      "they do not move",
+      "a few metres a day"
      ],
      "answer": 0,
      "ozh": {
@@ -4256,11 +4256,11 @@
      "q": "The San Andreas Fault, where two plates slide past each other, is a...",
      "qzh": "圣安德烈亚斯断层是两个板块互相擦过的地方，它是……",
      "options": [
-      "conservative boundary",
       "constructive boundary",
+      "conservative boundary",
       "destructive boundary"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "conservative boundary": "保守性边界",
       "constructive boundary": "建设性边界",
@@ -4286,8 +4286,8 @@
      "qzh": "地震开始的地方正上方的地面点叫……",
      "options": [
       "epicentre",
-      "crater",
-      "magma chamber"
+      "magma chamber",
+      "crater"
      ],
      "answer": 0,
      "ozh": {
@@ -4313,11 +4313,11 @@
     {
      "q": "How do maglev trains move without touching the track?",
      "options": [
-      "magnetic fields lift and push them",
       "they have very big wheels",
-      "they fly with wings"
+      "they fly with wings",
+      "magnetic fields lift and push them"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Electromagnets lift and drive the train.",
       "zh": "电磁铁托起并驱动列车。"
@@ -4342,11 +4342,11 @@
     {
      "q": "Why should a compass be kept away from steel?",
      "options": [
+      "steel is too heavy",
       "steel can pull the needle the wrong way",
-      "steel makes it rust",
-      "steel is too heavy"
+      "steel makes it rust"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Magnetic materials disturb the needle.",
       "zh": "磁性材料会干扰指针。"

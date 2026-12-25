@@ -310,8 +310,8 @@
      "qzh": "什么是汇流处？",
      "options": [
       "the place where two rivers meet",
-      "the place where a river starts",
-      "a small river that joins a bigger one"
+      "a small river that joins a bigger one",
+      "the place where a river starts"
      ],
      "answer": 0,
      "ozh": {
@@ -339,11 +339,11 @@
      "q": "Where is the river channel widest and deepest?",
      "qzh": "河道在哪里最宽最深？",
      "options": [
-      "lower course",
       "upper course",
-      "at the source"
+      "at the source",
+      "lower course"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "lower course": "下游",
       "upper course": "上游",
@@ -369,11 +369,11 @@
      "q": "In the upper course, which way does the river mainly erode?",
      "qzh": "在上游，河流主要向哪个方向侵蚀？",
      "options": [
+      "it does not erode at all",
       "downwards (vertical erosion)",
-      "sideways (lateral erosion)",
-      "it does not erode at all"
+      "sideways (lateral erosion)"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "downwards (vertical erosion)": "向下（垂直侵蚀）",
       "sideways (lateral erosion)": "向两侧（侧向侵蚀）",
@@ -399,11 +399,11 @@
      "q": "What is the watershed?",
      "qzh": "什么是分水岭？",
      "options": [
-      "the high edge of a drainage basin",
       "the place where a river starts",
+      "the high edge of a drainage basin",
       "a lake at the end of a river"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "the high edge of a drainage basin": "流域的高地边缘",
       "the place where a river starts": "河流开始的地方",
@@ -482,12 +482,12 @@
      "q": "Share £40 between Lily and Tom in the ratio 3 : 5. How much does Lily get?",
      "qzh": "把 £40 按 3 : 5 分给 Lily 和 Tom。Lily 得多少？",
      "options": [
-      "£15",
       "£5",
       "£25",
+      "£15",
       "£20"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Total parts: 3 + 5 = 8. One part: £40 ÷ 8 = £5. Lily: 3 × £5 = £15.",
       "zh": "总份数：3 + 5 = 8。一份：£40 ÷ 8 = £5。Lily：3 × £5 = £15。"
@@ -512,12 +512,12 @@
      "q": "Red and blue beads are in the ratio 2 : 5. There are 15 more blue beads than red. How many beads altogether?",
      "qzh": "红珠和蓝珠的比是 2 : 5。蓝珠比红珠多 15 颗。一共多少颗？",
      "options": [
-      "105",
-      "35",
+      "22",
       "25",
-      "22"
+      "105",
+      "35"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "Difference = 5 − 2 = 3 parts = 15. One part = 15 ÷ 3 = 5. Total = 7 parts = 7 × 5 = 35.",
       "zh": "差 = 5 − 2 = 3 份 = 15。一份 = 15 ÷ 3 = 5。总数 = 7 份 = 7 × 5 = 35。"
@@ -571,11 +571,11 @@
     {
      "q": "Boys : girls = 4 : 5. There are 20 boys. How many girls?",
      "options": [
-      "21",
+      "25",
       "16",
-      "25"
+      "21"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "One part = 20 ÷ 4 = 5, girls = 5 × 5 = 25.",
       "zh": "一份 = 20 ÷ 4 = 5，女生 = 5 × 5 = 25。"
@@ -601,11 +601,11 @@
     {
      "q": "Share 60 sweets in the ratio 1 : 2 : 3. How many does the middle person get?",
      "options": [
-      "10",
       "20",
-      "30"
+      "30",
+      "10"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "6 parts, one part = 60 ÷ 6 = 10, middle = 2 × 10 = 20.",
       "zh": "共 6 份，一份 = 60 ÷ 6 = 10，中间 = 2 × 10 = 20。"
@@ -685,11 +685,11 @@
      "q": "Which test shows PROTEIN?",
      "qzh": "哪个检测能显示蛋白质？",
      "options": [
-      "biuret test: turns purple",
       "iodine test: turns blue-black",
+      "biuret test: turns purple",
       "Benedict's test: turns brick-red"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "biuret test: turns purple": "双缩脲检测：变紫色",
       "iodine test: turns blue-black": "碘液检测：变蓝黑色",
@@ -715,11 +715,11 @@
      "q": "To get a lumpy food ready for testing, you first...",
      "qzh": "要检测有块的食物，首先……",
      "options": [
-      "crush and dissolve it in water, then filter",
+      "add iodine to the dry food",
       "heat it until it burns",
-      "add iodine to the dry food"
+      "crush and dissolve it in water, then filter"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "crush and dissolve it in water, then filter": "捣碎并溶解在水中，再过滤",
       "heat it until it burns": "加热直到烧焦",
@@ -745,11 +745,11 @@
      "q": "Which food test needs HEAT?",
      "qzh": "哪个食物检测需要加热？",
      "options": [
-      "Benedict's test for sugar",
+      "biuret test for protein",
       "iodine test for starch",
-      "biuret test for protein"
+      "Benedict's test for sugar"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "Benedict's test for sugar": "本尼迪克特检测糖",
       "iodine test for starch": "碘液检测淀粉",
@@ -775,11 +775,11 @@
      "q": "A positive Benedict's test turns the solution...",
      "qzh": "本尼迪克特检测阳性时，溶液变成……",
      "options": [
+      "blue-black",
       "brick-red",
-      "purple",
-      "blue-black"
+      "purple"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "brick-red": "砖红色",
       "purple": "紫色",
@@ -829,11 +829,11 @@
      "qzh": "把 18 : 30 化成最简比。",
      "options": [
       "9 : 15",
-      "5 : 3",
+      "3 : 5",
       "12 : 24",
-      "3 : 5"
+      "5 : 3"
      ],
-     "answer": 3,
+     "answer": 1,
      "ozh": {
       "9 : 15": "9 : 15",
       "5 : 3": "5 : 3",
@@ -863,11 +863,11 @@
     {
      "q": "Simplify 40 cm : 1 m",
      "options": [
-      "40 : 1",
       "2 : 5",
-      "4 : 1"
+      "4 : 1",
+      "40 : 1"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "40 cm : 100 cm, HCF 20, so 2 : 5.",
       "zh": "40 cm : 100 cm，最大公因数 20，所以 2 : 5。"
@@ -923,11 +923,11 @@
     {
      "q": "Write 8 : 20 in the form 1 : n",
      "options": [
-      "1 : 2.5",
+      "2 : 5",
       "1 : 12",
-      "2 : 5"
+      "1 : 2.5"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "8 ÷ 8 = 1 and 20 ÷ 8 = 2.5, so 1 : 2.5.",
       "zh": "8 ÷ 8 = 1，20 ÷ 8 = 2.5，所以 1 : 2.5。"
@@ -953,11 +953,11 @@
     {
      "q": "Simplify 500 g : 2 kg",
      "options": [
-      "1 : 4",
       "250 : 1",
+      "1 : 4",
       "5 : 2"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "500 g : 2000 g, divide by 500, so 1 : 4.",
       "zh": "500 g : 2000 g，都除以 500，所以 1 : 4。"
@@ -1037,11 +1037,11 @@
      "q": "Where are most nutrients absorbed into the blood?",
      "qzh": "大部分营养在哪里被吸收进血液？",
      "options": [
+      "stomach",
       "small intestine",
-      "large intestine",
-      "stomach"
+      "large intestine"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "small intestine": "小肠",
       "large intestine": "大肠",
@@ -1067,11 +1067,11 @@
      "q": "The removal of undigested food from the body as faeces is called...",
      "qzh": "把未消化的食物以粪便形式排出体外叫……",
      "options": [
-      "egestion",
       "absorption",
-      "digestion"
+      "digestion",
+      "egestion"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "egestion": "排遗",
       "absorption": "吸收",
@@ -1098,8 +1098,8 @@
      "qzh": "哪个顺序是对的？",
      "options": [
       "mouth, oesophagus, stomach, small intestine",
-      "mouth, stomach, oesophagus, small intestine",
-      "mouth, oesophagus, large intestine, stomach"
+      "mouth, oesophagus, large intestine, stomach",
+      "mouth, stomach, oesophagus, small intestine"
      ],
      "answer": 0,
      "ozh": {
@@ -1127,11 +1127,11 @@
      "q": "What does stomach acid do?",
      "qzh": "胃酸的作用是？",
      "options": [
-      "kills germs in food",
       "absorbs water",
-      "makes bile"
+      "makes bile",
+      "kills germs in food"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "kills germs in food": "杀死食物中的细菌",
       "absorbs water": "吸收水分",
@@ -1180,11 +1180,11 @@
      "q": "Rocks in a river bang into each other and become smaller and rounder. Which process is this?",
      "qzh": "河里的石头互相碰撞，变得更小更圆。这是哪种过程？",
      "options": [
-      "attrition",
       "abrasion",
+      "attrition",
       "solution"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "attrition": "碰撞磨圆",
       "abrasion": "刮擦",
@@ -1210,11 +1210,11 @@
      "q": "Why does a river deposit its load?",
      "qzh": "河流为什么会沉积负载？",
      "options": [
-      "it slows down and loses energy",
       "it speeds up after rain",
-      "the water gets colder"
+      "the water gets colder",
+      "it slows down and loses energy"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "it slows down and loses energy": "它变慢、失去能量",
       "it speeds up after rain": "下雨后它变快",
@@ -1270,11 +1270,11 @@
      "q": "Rocks carried by the river scrape against the river bed like sandpaper. Which process is this?",
      "qzh": "河水带着的石头像砂纸一样刮擦河床。这是哪种过程？",
      "options": [
-      "abrasion",
       "attrition",
-      "solution"
+      "solution",
+      "abrasion"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "abrasion": "刮擦",
       "attrition": "碰撞磨圆",
@@ -1301,8 +1301,8 @@
      "qzh": "河流在哪里沉积最多？",
      "options": [
       "where it slows down, such as the inside of a bend",
-      "where it flows fastest",
-      "at the top of a waterfall"
+      "at the top of a waterfall",
+      "where it flows fastest"
      ],
      "answer": 0,
      "ozh": {
@@ -1353,12 +1353,12 @@
      "q": "Boys to girls is 3 : 5. What fraction of the class are boys?",
      "qzh": "男生和女生的比是 3 : 5。男生占全班的几分之几？",
      "options": [
+      "3/8",
       "3/5",
       "5/8",
-      "1/3",
-      "3/8"
+      "1/3"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
       "en": "There are 3 + 5 = 8 parts in total, and 3 are boys: 3/8.",
       "zh": "一共 3 + 5 = 8 份，男生占 3 份：3/8。"
@@ -1412,11 +1412,11 @@
     {
      "q": "Squash : water = 1 : 5. How much squash is in 600 ml of drink?",
      "options": [
-      "100 ml",
       "120 ml",
+      "100 ml",
       "500 ml"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "6 parts, one part = 600 ÷ 6 = 100 ml of squash.",
       "zh": "共 6 份，一份 = 600 ÷ 6 = 100 ml 浓缩汁。"
@@ -1521,11 +1521,11 @@
      "q": "Chewing food is an example of...",
      "qzh": "咀嚼食物是……的例子",
      "options": [
-      "mechanical digestion",
       "chemical digestion",
-      "absorption"
+      "absorption",
+      "mechanical digestion"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "mechanical digestion": "物理消化",
       "chemical digestion": "化学消化",
@@ -1581,11 +1581,11 @@
      "q": "Amylase breaks down starch into...",
      "qzh": "淀粉酶把淀粉分解成……",
      "options": [
-      "sugars",
       "amino acids",
+      "sugars",
       "glycerol"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "sugars": "糖",
       "amino acids": "氨基酸",
@@ -1641,11 +1641,11 @@
      "q": "An enzyme is...",
      "qzh": "酶是……",
      "options": [
+      "a type of fibre",
       "a biological catalyst that speeds up reactions",
-      "a nutrient that gives energy",
-      "a type of fibre"
+      "a nutrient that gives energy"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "a biological catalyst that speeds up reactions": "加快反应的生物催化剂",
       "a nutrient that gives energy": "提供能量的营养素",
@@ -1694,12 +1694,12 @@
      "q": "2 bags of rice weigh 5 kg. How much do 8 bags of rice weigh?",
      "qzh": "2 袋米重 5 kg。8 袋米重多少？",
      "options": [
-      "11 kg",
+      "40 kg",
       "2.5 kg",
-      "20 kg",
-      "40 kg"
+      "11 kg",
+      "20 kg"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "8 ÷ 2 = 4, so it is 4 times as much: 5 × 4 = 20 kg.",
       "zh": "8 ÷ 2 = 4，所以是 4 倍：5 × 4 = 20 kg。"
@@ -1724,12 +1724,12 @@
      "q": "5 apples cost £2.40. How much do 7 apples cost?",
      "qzh": "5 个苹果要 £2.40。7 个苹果要多少钱？",
      "options": [
+      "£4.40",
       "£0.48",
       "£3.36",
-      "£16.80",
-      "£4.40"
+      "£16.80"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "One: 2.4 ÷ 5 = 0.48, so £0.48. Then 7: 0.48 × 7 = 3.36, so £3.36.",
       "zh": "1 个：2.4 ÷ 5 = 0.48，即 £0.48。7 个：0.48 × 7 = 3.36，即 £3.36。"
@@ -1783,9 +1783,9 @@
     {
      "q": "£1 = 9 yuan. How many yuan is £15?",
      "options": [
-      "24 yuan",
+      "1.67 yuan",
       "135 yuan",
-      "1.67 yuan"
+      "24 yuan"
      ],
      "answer": 1,
      "why": {
@@ -1813,11 +1813,11 @@
     {
      "q": "x: 3, 6, 9 and y: 12, 24, ?. Find the gap.",
      "options": [
-      "36",
+      "48",
       "27",
-      "48"
+      "36"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "k = 12 ÷ 3 = 4, so 9 × 4 = 36.",
       "zh": "k = 12 ÷ 3 = 4，所以 9 × 4 = 36。"
@@ -1844,10 +1844,10 @@
      "q": "Which of these is NOT direct proportion?",
      "options": [
       "the cost of apples at £0.50 each",
-      "pounds changed into yuan",
-      "a taxi with a £3 starting fee"
+      "a taxi with a £3 starting fee",
+      "pounds changed into yuan"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "With a starting fee, 0 miles still costs £3, so it does not go through (0, 0).",
       "zh": "有起步价时，0 英里也要 £3，不经过 (0, 0)。"
@@ -1874,12 +1874,12 @@
      "q": "3 bags of rice weigh 6 kg. How much do 9 bags of rice weigh?",
      "qzh": "3 袋米重 6 kg。9 袋米重多少？",
      "options": [
+      "18 kg",
       "12 kg",
-      "2 kg",
       "54 kg",
-      "18 kg"
+      "2 kg"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
       "en": "9 ÷ 3 = 3, so it is 3 times as much: 6 × 3 = 18 kg.",
       "zh": "9 ÷ 3 = 3，所以是 3 倍：6 × 3 = 18 kg。"
@@ -1904,12 +1904,12 @@
      "q": "Which table shows y in direct proportion to x?",
      "qzh": "哪个表格中 y 与 x 成正比例？",
      "options": [
-      "x: 1, 2, 3  y: 5, 7, 9",
+      "x: 1, 2, 3  y: 1, 4, 9",
       "x: 1, 2, 3  y: 30, 15, 10",
-      "x: 1, 2, 3  y: 5, 10, 15",
-      "x: 1, 2, 3  y: 1, 4, 9"
+      "x: 1, 2, 3  y: 5, 7, 9",
+      "x: 1, 2, 3  y: 5, 10, 15"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "y ÷ x is always 5: 5 ÷ 1 = 5, 10 ÷ 2 = 5, 15 ÷ 3 = 5.",
       "zh": "y ÷ x 总是 5：5 ÷ 1 = 5，10 ÷ 2 = 5，15 ÷ 3 = 5。"
@@ -1934,12 +1934,12 @@
      "q": "8 pencils cost £2. How much do 5 pencils cost?",
      "qzh": "8 个铅笔要 £2。5 个铅笔要多少钱？",
      "options": [
-      "£0.25",
       "£1.25",
-      "£10",
-      "£3.20"
+      "£0.25",
+      "£3.20",
+      "£10"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "One: 2 ÷ 8 = 0.25, so £0.25. Then 5: 0.25 × 5 = 1.25, so £1.25.",
       "zh": "1 个：2 ÷ 8 = 0.25，即 £0.25。5 个：0.25 × 5 = 1.25，即 £1.25。"
@@ -1964,12 +1964,12 @@
      "q": "Emma walks at a steady speed. She walks 3 km in 45 minutes. How long does 5 km take?",
      "qzh": "Emma 匀速走路。她 45 分钟走 3 公里。走 5 公里要多久？",
      "options": [
-      "75 minutes",
-      "15 minutes",
       "47 minutes",
+      "15 minutes",
+      "75 minutes",
       "27 minutes"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "One km: 45 ÷ 3 = 15 minutes. 5 km: 15 × 5 = 75 minutes.",
       "zh": "1 公里：45 ÷ 3 = 15 分钟。5 公里：15 × 5 = 75 分钟。"
@@ -2024,11 +2024,11 @@
      "q": "What is a confluence?",
      "qzh": "什么是汇流处？",
      "options": [
-      "the place where two rivers meet",
+      "a small river that joins a bigger one",
       "the place where a river starts",
-      "a small river that joins a bigger one"
+      "the place where two rivers meet"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "the place where two rivers meet": "两条河相遇的地方",
       "the place where a river starts": "河流开始的地方",
@@ -2053,11 +2053,11 @@
      "q": "Where is the river channel widest and deepest?",
      "qzh": "河道在哪里最宽最深？",
      "options": [
-      "lower course",
       "upper course",
+      "lower course",
       "at the source"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "lower course": "下游",
       "upper course": "上游",
@@ -2111,11 +2111,11 @@
      "q": "What is the watershed?",
      "qzh": "什么是分水岭？",
      "options": [
-      "the high edge of a drainage basin",
       "the place where a river starts",
-      "a lake at the end of a river"
+      "a lake at the end of a river",
+      "the high edge of a drainage basin"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "the high edge of a drainage basin": "流域的高地边缘",
       "the place where a river starts": "河流开始的地方",
@@ -2140,11 +2140,11 @@
      "q": "What is the source of a river?",
      "qzh": "河流的源头是什么？",
      "options": [
+      "a river that joins another river",
       "where the river starts",
-      "where the river meets the sea",
-      "a river that joins another river"
+      "where the river meets the sea"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "where the river starts": "河流开始的地方",
       "where the river meets the sea": "河流入海的地方",
@@ -2198,11 +2198,11 @@
      "q": "A small stream flows into the River Severn. The small stream is a...",
      "qzh": "一条小溪流入塞文河。这条小溪是……",
      "options": [
-      "tributary",
+      "watershed",
       "mouth",
-      "watershed"
+      "tributary"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "tributary": "支流",
       "mouth": "河口",
@@ -2253,12 +2253,12 @@
      "q": "Share £40 between Lily and Tom in the ratio 3 : 5. How much does Lily get?",
      "qzh": "把 £40 按 3 : 5 分给 Lily 和 Tom。Lily 得多少？",
      "options": [
-      "£15",
-      "£5",
       "£25",
-      "£20"
+      "£5",
+      "£20",
+      "£15"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "Total parts: 3 + 5 = 8. One part: £40 ÷ 8 = £5. Lily: 3 × £5 = £15.",
       "zh": "总份数：3 + 5 = 8。一份：£40 ÷ 8 = £5。Lily：3 × £5 = £15。"
@@ -2282,12 +2282,12 @@
      "q": "Red and blue beads are in the ratio 2 : 5. There are 15 more blue beads than red. How many beads altogether?",
      "qzh": "红珠和蓝珠的比是 2 : 5。蓝珠比红珠多 15 颗。一共多少颗？",
      "options": [
-      "105",
       "35",
       "25",
-      "22"
+      "22",
+      "105"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Difference = 5 − 2 = 3 parts = 15. One part = 15 ÷ 3 = 5. Total = 7 parts = 7 × 5 = 35.",
       "zh": "差 = 5 − 2 = 3 份 = 15。一份 = 15 ÷ 3 = 5。总数 = 7 份 = 7 × 5 = 35。"
@@ -2310,9 +2310,9 @@
     {
      "q": "Share £50 in the ratio 2 : 3. What is the bigger share?",
      "options": [
-      "£20",
+      "£25",
       "£30",
-      "£25"
+      "£20"
      ],
      "answer": 1,
      "why": {
@@ -2368,9 +2368,9 @@
     {
      "q": "Share 60 sweets in the ratio 1 : 2 : 3. How many does the middle person get?",
      "options": [
-      "10",
+      "30",
       "20",
-      "30"
+      "10"
      ],
      "answer": 1,
      "why": {
@@ -2398,10 +2398,10 @@
      "q": "Ratio 3 : 8. The difference between the two amounts is 35. What is one part?",
      "options": [
       "5",
-      "7",
-      "35"
+      "35",
+      "7"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Difference = 8 − 3 = 5 parts. One part = 35 ÷ 5 = 7.",
       "zh": "差 = 8 − 3 = 5 份，一份 = 35 ÷ 5 = 7。"
@@ -2427,12 +2427,12 @@
      "q": "Sweets are shared in the ratio 3 : 4. The first person gets 18. How many does the second person get?",
      "qzh": "糖果按 3 : 4 分。第一个人得到 18 颗。第二个人得到多少颗？",
      "options": [
+      "72",
       "22",
       "42",
-      "24",
-      "72"
+      "24"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "One part: 18 ÷ 3 = 6. Second person: 4 × 6 = 24.",
       "zh": "一份：18 ÷ 3 = 6。第二个人：4 × 6 = 24。"
@@ -2457,8 +2457,8 @@
      "qzh": "糖果按 2 : 7 分。第一个人得到 10 颗。第二个人得到多少颗？",
      "options": [
       "35",
-      "17",
       "45",
+      "17",
       "70"
      ],
      "answer": 0,
@@ -2486,10 +2486,10 @@
      "qzh": "把 £60 按 1 : 4 分给 Emma 和 James。Emma 得多少？",
      "options": [
       "£48",
-      "£60",
-      "£12"
+      "£12",
+      "£60"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Total parts: 1 + 4 = 5. One part: £60 ÷ 5 = £12. Emma: 1 × £12 = £12.",
       "zh": "总份数：1 + 4 = 5。一份：£60 ÷ 5 = £12。Emma：1 × £12 = £12。"
@@ -2510,9 +2510,9 @@
      "qzh": "红珠和蓝珠的比是 1 : 4。蓝珠比红珠多 12 颗。一共多少颗？",
      "options": [
       "20",
-      "60",
+      "17",
       "16",
-      "17"
+      "60"
      ],
      "answer": 0,
      "why": {
@@ -2564,11 +2564,11 @@
      "q": "Iodine solution turns blue-black. What is in the food?",
      "qzh": "碘液变成蓝黑色。食物里有什么？",
      "options": [
-      "starch",
+      "protein",
       "sugar",
-      "protein"
+      "starch"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "starch": "淀粉",
       "sugar": "糖",
@@ -2594,8 +2594,8 @@
      "qzh": "哪个检测能显示蛋白质？",
      "options": [
       "biuret test: turns purple",
-      "iodine test: turns blue-black",
-      "Benedict's test: turns brick-red"
+      "Benedict's test: turns brick-red",
+      "iodine test: turns blue-black"
      ],
      "answer": 0,
      "ozh": {
@@ -2622,11 +2622,11 @@
      "q": "To get a lumpy food ready for testing, you first...",
      "qzh": "要检测有块的食物，首先……",
      "options": [
-      "crush and dissolve it in water, then filter",
       "heat it until it burns",
+      "crush and dissolve it in water, then filter",
       "add iodine to the dry food"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "crush and dissolve it in water, then filter": "捣碎并溶解在水中，再过滤",
       "heat it until it burns": "加热直到烧焦",
@@ -2680,11 +2680,11 @@
      "q": "A positive Benedict's test turns the solution...",
      "qzh": "本尼迪克特检测阳性时，溶液变成……",
      "options": [
-      "brick-red",
       "purple",
-      "blue-black"
+      "blue-black",
+      "brick-red"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "brick-red": "砖红色",
       "purple": "紫色",
@@ -2709,9 +2709,9 @@
      "q": "Simplify 18 : 30 fully.",
      "qzh": "把 18 : 30 化成最简比。",
      "options": [
-      "9 : 15",
-      "5 : 3",
       "12 : 24",
+      "5 : 3",
+      "9 : 15",
       "3 : 5"
      ],
      "answer": 3,
@@ -2773,10 +2773,10 @@
      "q": "Simplify 1.5 : 6",
      "options": [
       "15 : 6",
-      "3 : 2",
-      "1 : 4"
+      "1 : 4",
+      "3 : 2"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "× 10 gives 15 : 60, HCF 15, so 1 : 4.",
       "zh": "乘 10 得 15 : 60，最大公因数 15，所以 1 : 4。"
@@ -2802,8 +2802,8 @@
      "q": "Write 8 : 20 in the form 1 : n",
      "options": [
       "1 : 2.5",
-      "1 : 12",
-      "2 : 5"
+      "2 : 5",
+      "1 : 12"
      ],
      "answer": 0,
      "why": {
@@ -2830,11 +2830,11 @@
     {
      "q": "Simplify 500 g : 2 kg",
      "options": [
-      "1 : 4",
       "250 : 1",
-      "5 : 2"
+      "5 : 2",
+      "1 : 4"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "500 g : 2000 g, divide by 500, so 1 : 4.",
       "zh": "500 g : 2000 g，都除以 500，所以 1 : 4。"
@@ -2860,11 +2860,11 @@
      "q": "Rice is tested with iodine. What colour do you expect?",
      "qzh": "用碘液检测米饭，你预计是什么颜色？",
      "options": [
-      "blue-black",
+      "brick-red",
       "orange-brown",
-      "brick-red"
+      "blue-black"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "blue-black": "蓝黑色",
       "orange-brown": "橙棕色",
@@ -2889,12 +2889,12 @@
      "q": "Simplify 36 : 48",
      "qzh": "化简 36 : 48",
      "options": [
-      "18 : 24",
+      "12 : 1",
       "4 : 3",
-      "3 : 4",
-      "12 : 1"
+      "18 : 24",
+      "3 : 4"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "The highest common factor of 36 and 48 is 12. 36 ÷ 12 = 3, 48 ÷ 12 = 4. So 3 : 4.",
       "zh": "36 和 48 的最大公因数是 12。36 ÷ 12 = 3，48 ÷ 12 = 4。所以是 3 : 4。"
@@ -2918,12 +2918,12 @@
      "q": "Write 4 : 10 in the form 1 : n",
      "qzh": "把 4 : 10 写成 1 : n 的形式",
      "options": [
-      "1 : 2.5",
       "1 : 6",
+      "4 : 1",
       "1 : 0.4",
-      "4 : 1"
+      "1 : 2.5"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "Divide both by 4: 4 ÷ 4 = 1, 10 ÷ 4 = 2.5.",
       "zh": "两个数都除以 4：4 ÷ 4 = 1，10 ÷ 4 = 2.5。"
@@ -2947,12 +2947,12 @@
      "q": "Write 5 : 12 in the form 1 : n",
      "qzh": "把 5 : 12 写成 1 : n 的形式",
      "options": [
-      "1 : 7",
       "1 : 2.4",
+      "5 : 1",
       "1 : 0.416",
-      "5 : 1"
+      "1 : 7"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Divide both by 5: 5 ÷ 5 = 1, 12 ÷ 5 = 2.4.",
       "zh": "两个数都除以 5：5 ÷ 5 = 1，12 ÷ 5 = 2.4。"
@@ -2976,9 +2976,9 @@
      "q": "Simplify 20 : 45",
      "qzh": "化简 20 : 45",
      "options": [
-      "9 : 4",
+      "25 : 1",
       "4 : 9",
-      "25 : 1"
+      "9 : 4"
      ],
      "answer": 1,
      "why": {
@@ -3027,8 +3027,8 @@
      "qzh": "食物经过胃之后到……",
      "options": [
       "small intestine",
-      "large intestine",
-      "oesophagus"
+      "oesophagus",
+      "large intestine"
      ],
      "answer": 0,
      "ozh": {
@@ -3055,11 +3055,11 @@
      "q": "Where are most nutrients absorbed into the blood?",
      "qzh": "大部分营养在哪里被吸收进血液？",
      "options": [
-      "small intestine",
       "large intestine",
+      "small intestine",
       "stomach"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "small intestine": "小肠",
       "large intestine": "大肠",
@@ -3084,11 +3084,11 @@
      "q": "The removal of undigested food from the body as faeces is called...",
      "qzh": "把未消化的食物以粪便形式排出体外叫……",
      "options": [
-      "egestion",
+      "digestion",
       "absorption",
-      "digestion"
+      "egestion"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "egestion": "排遗",
       "absorption": "吸收",
@@ -3142,11 +3142,11 @@
      "q": "What does stomach acid do?",
      "qzh": "胃酸的作用是？",
      "options": [
-      "kills germs in food",
+      "makes bile",
       "absorbs water",
-      "makes bile"
+      "kills germs in food"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "kills germs in food": "杀死食物中的细菌",
       "absorbs water": "吸收水分",
@@ -3171,11 +3171,11 @@
      "q": "Which organ makes bile?",
      "qzh": "哪个器官产生胆汁？",
      "options": [
-      "liver",
       "stomach",
+      "liver",
       "large intestine"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "liver": "肝脏",
       "stomach": "胃",
@@ -3226,11 +3226,11 @@
      "q": "Rocks in a river bang into each other and become smaller and rounder. Which process is this?",
      "qzh": "河里的石头互相碰撞，变得更小更圆。这是哪种过程？",
      "options": [
+      "solution",
       "attrition",
-      "abrasion",
-      "solution"
+      "abrasion"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "attrition": "碰撞磨圆",
       "abrasion": "刮擦",
@@ -3255,11 +3255,11 @@
      "q": "Why does a river deposit its load?",
      "qzh": "河流为什么会沉积负载？",
      "options": [
-      "it slows down and loses energy",
+      "the water gets colder",
       "it speeds up after rain",
-      "the water gets colder"
+      "it slows down and loses energy"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "it slows down and loses energy": "它变慢、失去能量",
       "it speeds up after rain": "下雨后它变快",
@@ -3285,8 +3285,8 @@
      "qzh": "为什么大雨后河水常常是棕色的？",
      "options": [
       "lots of silt and clay carried in suspension",
-      "the river is carrying boulders by traction",
-      "the water has dissolved the fish"
+      "the water has dissolved the fish",
+      "the river is carrying boulders by traction"
      ],
      "answer": 0,
      "ozh": {
@@ -3313,11 +3313,11 @@
      "q": "Rocks carried by the river scrape against the river bed like sandpaper. Which process is this?",
      "qzh": "河水带着的石头像砂纸一样刮擦河床。这是哪种过程？",
      "options": [
-      "abrasion",
+      "solution",
       "attrition",
-      "solution"
+      "abrasion"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "abrasion": "刮擦",
       "attrition": "碰撞磨圆",
@@ -3342,11 +3342,11 @@
      "q": "Where does a river deposit most material?",
      "qzh": "河流在哪里沉积最多？",
      "options": [
-      "where it slows down, such as the inside of a bend",
       "where it flows fastest",
+      "where it slows down, such as the inside of a bend",
       "at the top of a waterfall"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "where it slows down, such as the inside of a bend": "变慢的地方，比如弯道内侧",
       "where it flows fastest": "流得最快的地方",
@@ -3400,11 +3400,11 @@
      "q": "Large boulders rolled along the river bed are moved by...",
      "qzh": "沿河床滚动的大石头靠……移动",
      "options": [
-      "traction",
+      "solution",
       "suspension",
-      "solution"
+      "traction"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "traction": "推移",
       "suspension": "悬移",
@@ -3455,12 +3455,12 @@
      "q": "Boys to girls is 3 : 5. What fraction of the class are boys?",
      "qzh": "男生和女生的比是 3 : 5。男生占全班的几分之几？",
      "options": [
-      "3/5",
       "5/8",
       "1/3",
-      "3/8"
+      "3/8",
+      "3/5"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "There are 3 + 5 = 8 parts in total, and 3 are boys: 3/8.",
       "zh": "一共 3 + 5 = 8 份，男生占 3 份：3/8。"
@@ -3483,11 +3483,11 @@
     {
      "q": "A recipe for 4 uses 6 eggs. How many eggs for 10 people?",
      "options": [
+      "15",
       "12",
-      "24",
-      "15"
+      "24"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "10 ÷ 4 = 2.5, and 6 × 2.5 = 15 eggs.",
       "zh": "10 ÷ 4 = 2.5，6 × 2.5 = 15 个鸡蛋。"
@@ -3512,11 +3512,11 @@
     {
      "q": "Squash : water = 1 : 5. How much squash is in 600 ml of drink?",
      "options": [
+      "500 ml",
       "100 ml",
-      "120 ml",
-      "500 ml"
+      "120 ml"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "6 parts, one part = 600 ÷ 6 = 100 ml of squash.",
       "zh": "共 6 份，一份 = 600 ÷ 6 = 100 ml 浓缩汁。"
@@ -3571,11 +3571,11 @@
      "q": "Sweets are shared in the ratio 1 : 4. The first person gets 100. How many does the second person get?",
      "qzh": "糖果按 1 : 4 分。第一个人得到 100 颗。第二个人得到多少颗？",
      "options": [
-      "400",
       "104",
-      "500"
+      "500",
+      "400"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "One part: 100 ÷ 1 = 100. Second person: 4 × 100 = 400.",
       "zh": "一份：100 ÷ 1 = 100。第二个人：4 × 100 = 400。"
@@ -3595,12 +3595,12 @@
      "q": "Simplify 25 : 100",
      "qzh": "化简 25 : 100",
      "options": [
-      "1 : 4",
+      "75 : 1",
       "5 : 20",
       "4 : 1",
-      "75 : 1"
+      "1 : 4"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "The highest common factor of 25 and 100 is 25. 25 ÷ 25 = 1, 100 ÷ 25 = 4. So 1 : 4.",
       "zh": "25 和 100 的最大公因数是 25。25 ÷ 25 = 1，100 ÷ 25 = 4。所以是 1 : 4。"
@@ -3624,12 +3624,12 @@
      "q": "Boys to girls is 7 : 2. What fraction of the class are boys?",
      "qzh": "男生和女生的比是 7 : 2。男生占全班的几分之几？",
      "options": [
+      "7/9",
       "7/2",
       "2/9",
-      "1/7",
-      "7/9"
+      "1/7"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
       "en": "There are 7 + 2 = 9 parts in total, and 7 are boys: 7/9.",
       "zh": "一共 7 + 2 = 9 份，男生占 7 份：7/9。"
@@ -3653,11 +3653,11 @@
      "q": "Share £500 between squash and water in the ratio 1 : 4. How much does squash get?",
      "qzh": "把 £500 按 1 : 4 分给 squash 和 water。squash 得多少？",
      "options": [
-      "£100",
       "£400",
-      "£500"
+      "£500",
+      "£100"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Total parts: 1 + 4 = 5. One part: £500 ÷ 5 = £100. squash: 1 × £100 = £100.",
       "zh": "总份数：1 + 4 = 5。一份：£500 ÷ 5 = £100。squash：1 × £100 = £100。"
@@ -3732,11 +3732,11 @@
      "q": "Which enzyme breaks down protein?",
      "qzh": "哪种酶分解蛋白质？",
      "options": [
+      "amylase",
       "protease",
-      "lipase",
-      "amylase"
+      "lipase"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "protease": "蛋白酶",
       "lipase": "脂肪酶",
@@ -3761,11 +3761,11 @@
      "q": "Amylase breaks down starch into...",
      "qzh": "淀粉酶把淀粉分解成……",
      "options": [
-      "sugars",
+      "glycerol",
       "amino acids",
-      "glycerol"
+      "sugars"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "sugars": "糖",
       "amino acids": "氨基酸",
@@ -3790,11 +3790,11 @@
      "q": "Lipase breaks down fats into...",
      "qzh": "脂肪酶把脂肪分解成……",
      "options": [
-      "fatty acids and glycerol",
+      "simple sugars",
       "amino acids",
-      "simple sugars"
+      "fatty acids and glycerol"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "fatty acids and glycerol": "脂肪酸和甘油",
       "amino acids": "氨基酸",
@@ -3848,12 +3848,12 @@
      "q": "2 bags of rice weigh 5 kg. How much do 8 bags of rice weigh?",
      "qzh": "2 袋米重 5 kg。8 袋米重多少？",
      "options": [
+      "40 kg",
       "11 kg",
       "2.5 kg",
-      "20 kg",
-      "40 kg"
+      "20 kg"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "8 ÷ 2 = 4, so it is 4 times as much: 5 × 4 = 20 kg.",
       "zh": "8 ÷ 2 = 4，所以是 4 倍：5 × 4 = 20 kg。"
@@ -3877,12 +3877,12 @@
      "q": "5 apples cost £2.40. How much do 7 apples cost?",
      "qzh": "5 个苹果要 £2.40。7 个苹果要多少钱？",
      "options": [
+      "£4.40",
       "£0.48",
-      "£3.36",
       "£16.80",
-      "£4.40"
+      "£3.36"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "One: 2.4 ÷ 5 = 0.48, so £0.48. Then 7: 0.48 × 7 = 3.36, so £3.36.",
       "zh": "1 个：2.4 ÷ 5 = 0.48，即 £0.48。7 个：0.48 × 7 = 3.36，即 £3.36。"
@@ -3906,12 +3906,12 @@
      "q": "Which of these is a direct proportion graph?",
      "qzh": "下面哪个是正比例的图像？",
      "options": [
-      "y = 3x",
       "y = 3x + 2",
-      "y = 3",
-      "y = x²"
+      "y = 3x",
+      "y = x²",
+      "y = 3"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "y = 3x is a straight line through (0, 0): when x doubles, y doubles.",
       "zh": "y = 3x 是经过 (0, 0) 的直线：x 翻倍时，y 也翻倍。"
@@ -3934,11 +3934,11 @@
     {
      "q": "£1 = 9 yuan. How many yuan is £15?",
      "options": [
-      "24 yuan",
       "135 yuan",
+      "24 yuan",
       "1.67 yuan"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "15 × 9 = 135 yuan.",
       "zh": "15 × 9 = 135 元。"
@@ -3963,11 +3963,11 @@
     {
      "q": "x: 3, 6, 9 and y: 12, 24, ?. Find the gap.",
      "options": [
-      "36",
       "27",
-      "48"
+      "48",
+      "36"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "k = 12 ÷ 3 = 4, so 9 × 4 = 36.",
       "zh": "k = 12 ÷ 3 = 4，所以 9 × 4 = 36。"
@@ -3993,11 +3993,11 @@
      "q": "Why must large food molecules be digested?",
      "qzh": "为什么大的食物分子必须被消化？",
      "options": [
+      "they are poisonous",
       "they are too big to pass into the blood",
-      "they taste bad",
-      "they are poisonous"
+      "they taste bad"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "they are too big to pass into the blood": "它们太大，不能进入血液",
       "they taste bad": "它们味道不好",
@@ -4022,9 +4022,9 @@
      "q": "Two quantities are in direct proportion. What does their graph look like?",
      "qzh": "两个量成正比例。它们的图像是什么样的？",
      "options": [
+      "A flat horizontal line",
       "A curve",
       "A straight line that starts at 5 on the y-axis",
-      "A flat horizontal line",
       "A straight line through (0, 0)"
      ],
      "answer": 3,

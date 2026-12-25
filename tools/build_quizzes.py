@@ -6,8 +6,13 @@ Rules, from START onward, for every day that has modules:
     Short quizzes are topped up from the chapter's own new questions ("more"), then its check quiz, then its page checks.
  3. Every day (class AND homework days) ends with a day quiz: 5 questions from each module quiz + 5 NEW questions that
     were not in any module quiz (3 modules = 20 questions). Questions come from the pages actually read first. Wrong ones come back at the end (classQuiz).
-Rerunnable: questions added by this script carry "auto": true and are rebuilt each run. Day quizzes are rebuilt each run."""
+Rerunnable: questions added by this script carry "auto": true and are rebuilt each run. Day quizzes are rebuilt each run.
+ 4. (25 Dec 2026) Last step: the options of every module quiz and day quiz on days from SPREAD_FROM onward are re-ordered
+    with spread() from tools/spread_answers.py, so the right answers sit in A, B, C and D, not always A. It is stable
+    (same order every run), and a day quiz copy of a module question gets a different order from the module quiz."""
 import json, glob, os, sys, math, re, copy
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from spread_answers import spread, module_orders, FROM as SPREAD_FROM
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site', 'data')
 START = {'lyra': '2026-12-17', 'daisy': '2026-12-18', 'issie': '2026-12-17'}
 SKIP = {('daisy', '2026-12-17')}          # tonight's party class: left exactly as it is
@@ -136,6 +141,10 @@ def run(st):
                 'canNow': {'en': "I can now answer questions on everything I studied today.", 'zh': "我现在能回答今天学过的所有内容。"},
                 'questions': day_qs + extra})
             if did not in acts: w['activities'].append(dq); acts[did] = dq
+            if d['date'] >= SPREAD_FROM:     # 4. right answers spread over A to D (module quizzes first, then the day quiz)
+                for m in d['modules']:
+                    if acts.get(m.get('quiz')): spread(acts[m['quiz']]['questions'], m['quiz'])
+                spread(dq['questions'], did, module_orders(acts, d))
             if did not in d['activities']: d['activities'].append(did)
             if cls: d.pop('bonusQuiz', None)
             total = mins + math.ceil(nq * 0.5)

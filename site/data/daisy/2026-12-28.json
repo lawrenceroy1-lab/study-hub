@@ -118,12 +118,12 @@
     {
      "q": "\"Emma gave the card back to Sophie.\"\nIs this a theme or a summary?",
      "options": [
-      "Theme",
-      "Summary",
+      "Narrator",
       "Dialogue",
-      "Narrator"
+      "Summary",
+      "Theme"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "It tells WHAT HAPPENED and uses names. That is a summary.",
       "zh": "它讲的是发生了什么，还有名字，所以是概要。"
@@ -158,11 +158,11 @@
      "q": "It rains all day. Daisy is sad because her swimming lesson is cancelled. Farmer Tom is happy because his plants need water.\nThis shows that the two characters have different...",
      "options": [
       "themes",
-      "perspectives",
       "narrators",
-      "dialogues"
+      "dialogues",
+      "perspectives"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "They see the SAME rain in different ways. HOW a character sees something is perspective.",
       "zh": "他们看同一场雨的感受不同。人物怎样看一件事就是“看法”。"
@@ -192,12 +192,12 @@
     {
      "q": "Daisy felt proud of her drawing. Emma felt a little jealous, and the teacher was delighted.\nWhich kind of third person is it?",
      "options": [
-      "Third person objective",
-      "Third person limited",
       "Third person omniscient",
-      "First person"
+      "Third person limited",
+      "First person",
+      "Third person objective"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "We know how EVERYONE feels: Daisy, Emma and the teacher. That is omniscient.",
       "zh": "我们知道每个人的感受：Daisy、Emma 和老师，所以是全知。"
@@ -270,10 +270,10 @@
     {
      "q": "James was bitten by a dog once. Now he is scared of the new puppy. What shapes his perspective?",
      "options": [
-      "his past experience",
-      "the weather"
+      "the weather",
+      "his past experience"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Something that happened to him before changes how he sees dogs now.",
       "zh": "他以前的经历改变了他现在怎样看狗。"
@@ -294,11 +294,11 @@
      "q": "5/6 × 3/10 = ?",
      "qzh": "5/6 × 3/10 = ？",
      "options": [
-      "1/4",
       "1 2/15",
+      "1/4",
       "3/4"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "5/6 × 3/10 = 15/60 = 1/4.",
       "zh": "5/6 × 3/10 = 15/60 = 1/4。"
@@ -321,12 +321,12 @@
     {
      "q": "4 × 1/8 = ?",
      "options": [
+      "5/8",
       "4/32",
       "1/2",
-      "5/8",
       "1/32"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "4 = 4/1. 4 × 1 = 4 and 1 × 8 = 8, so 4/8 = 1/2.",
       "zh": "4 = 4/1。4 × 1 = 4，1 × 8 = 8，得 4/8 = 1/2。"
@@ -355,11 +355,11 @@
      "q": "Amy reads 2/5 of a 60-page book. How many pages?",
      "qzh": "Amy 读了 60 页书的 2/5，读了多少页？",
      "options": [
-      "24 pages",
+      "12 pages",
       "150 pages",
-      "12 pages"
+      "24 pages"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "2/5 × 60 = 120/5 = 24 pages.",
       "zh": "2/5 × 60 = 120/5 = 24 页。"
@@ -384,8 +384,8 @@
      "qzh": "1 1/2 × 2/3 = ？",
      "options": [
       "1",
-      "1 1/6",
-      "2 1/6"
+      "2 1/6",
+      "1 1/6"
      ],
      "answer": 0,
      "why": {
@@ -411,11 +411,11 @@
      "q": "3 3/4 ÷ 1 1/4 = ?",
      "qzh": "3 3/4 ÷ 1 1/4 = ？",
      "options": [
+      "1/3",
       "3",
-      "4 11/16",
-      "1/3"
+      "4 11/16"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Keep, Change, Flip: 15/4 × 4/5 = 3/1 = 3.",
       "zh": "不变、变号、倒过来：15/4 × 4/5 = 3。"
@@ -462,12 +462,12 @@
     {
      "q": "\"On a snowy morning in the mountains\" is the...",
      "options": [
-      "characters",
-      "solution",
       "setting",
-      "events"
+      "events",
+      "characters",
+      "solution"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Where and when = setting.",
       "zh": "在哪里、什么时候 = 背景。"
@@ -497,12 +497,12 @@
     {
      "q": "\"They found the puppy asleep under a tree and carried him home.\" This is the...",
      "options": [
-      "problem",
       "setting",
-      "solution",
-      "characters"
+      "problem",
+      "characters",
+      "solution"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "The problem is fixed = solution.",
       "zh": "问题解决了 = 解决。"
@@ -591,11 +591,11 @@
      "q": "A draft is...",
      "options": [
       "the final perfect copy",
+      "a picture",
       "a first try that you will improve",
-      "a list of spelling words",
-      "a picture"
+      "a list of spelling words"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Draft = first try. You check and improve it later.",
       "zh": "草稿 = 第一次尝试，之后再检查、修改。"
@@ -648,12 +648,12 @@
     {
      "q": "Which sentence SHOWS a feeling best?",
      "options": [
-      "She was scared.",
       "She was a girl.",
       "It was Monday.",
-      "Her hands shook as she opened the letter."
+      "Her hands shook as she opened the letter.",
+      "She was scared."
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "Showing (shaking hands) paints a picture. Telling (\"scared\") does not.",
       "zh": "“手在发抖”能让人看到画面，只说“害怕”不行。"
@@ -747,11 +747,11 @@
      "q": "\"Winning the prize was the icing on the cake.\" This means...",
      "qzh": "这句话的意思是……",
      "options": [
+      "they baked a cake",
       "something extra that made a good thing even better",
-      "something went wrong",
-      "they baked a cake"
+      "something went wrong"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "The icing on the cake = an extra good thing.",
       "zh": "锦上添花。"
@@ -775,11 +775,11 @@
      "q": "socks : feet as mittens : ___",
      "qzh": "袜子 : 脚，就像连指手套 : ___",
      "options": [
-      "hands",
+      "winter",
       "warm",
-      "winter"
+      "hands"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Mittens cover hands, like socks cover feet.",
       "zh": "手套套在手上，就像袜子穿在脚上。"
@@ -800,8 +800,8 @@
      "qzh": "optional 的意思是……",
      "options": [
       "available, but not required",
-      "the best possible",
-      "about the eyes"
+      "about the eyes",
+      "the best possible"
      ],
      "answer": 0,
      "why": {
@@ -918,12 +918,12 @@
     {
      "q": "\"Tom and his little sister Sia\" are the...",
      "options": [
-      "setting",
       "problem",
       "solution",
-      "characters"
+      "characters",
+      "setting"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "Who = characters.",
       "zh": "谁 = 人物。"
@@ -953,12 +953,12 @@
     {
      "q": "\"Their puppy ran away into the forest.\" This is the...",
      "options": [
-      "problem",
+      "characters",
       "setting",
       "solution",
-      "characters"
+      "problem"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "Something goes wrong = problem.",
       "zh": "出了问题 = 问题。"
@@ -989,11 +989,11 @@
      "q": "hatchet : ___ (like rolling pin : flatten)",
      "qzh": "小斧头 : ___（像擀面杖 : 压平）",
      "options": [
-      "chop",
       "wood",
-      "sharp"
+      "sharp",
+      "chop"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "A hatchet is used to chop. Object : what it does.",
       "zh": "小斧头用来砍。"
@@ -1069,11 +1069,11 @@
      "q": "Which is a sentence FRAGMENT?",
      "qzh": "哪个是不完整的句子？",
      "options": [
-      "Went to the movies.",
       "The family went to the beach.",
+      "Went to the movies.",
       "The class went on a field trip."
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "\"Went to the movies\" has no subject. WHO went?",
       "zh": "没有主语，谁去了？"
@@ -1097,11 +1097,11 @@
      "q": "abrupt means...",
      "qzh": "abrupt 的意思是……",
      "options": [
-      "sudden",
+      "quiet",
       "slow",
-      "quiet"
+      "sudden"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "An abrupt stop is a sudden stop.",
       "zh": "abrupt = 突然的。"
@@ -1148,10 +1148,10 @@
     {
      "q": "Which one is a RUN-ON sentence?",
      "options": [
-      "I like bread.",
+      "Soft bread is nice.",
       "I like bread it is soft.",
       "I like soft bread.",
-      "Soft bread is nice."
+      "I like bread."
      ],
      "answer": 1,
      "why": {
@@ -1189,8 +1189,8 @@
      "qzh": "哪个动词是不规则的？",
      "options": [
       "write",
-      "play",
-      "bake"
+      "bake",
+      "play"
      ],
      "answer": 0,
      "why": {
@@ -1217,11 +1217,11 @@
      "q": "\"The volcano erupted with a loud boom.\" What is the SIMPLE predicate?",
      "qzh": "\"The volcano erupted with a loud boom.\" 简单谓语是什么？",
      "options": [
-      "erupted",
+      "volcano",
       "erupted with a loud boom",
-      "volcano"
+      "erupted"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "The simple predicate is just the verb: erupted.",
       "zh": "简单谓语就是动词：erupted。"
@@ -1269,11 +1269,11 @@
      "q": "The suffixes -ance and -ence mean...",
      "qzh": "后缀 -ance / -ence 的意思是……",
      "options": [
-      "the action or state of",
       "one who",
+      "the action or state of",
       "not"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "independence = the state of being independent.",
       "zh": "表示“……的状态或行为”。"
@@ -1297,11 +1297,11 @@
      "q": "Which is the most VIVID verb for: \"The dog ___ the bone.\"",
      "qzh": "哪个动词最生动？",
      "options": [
-      "gobbled",
       "ate",
-      "had"
+      "had",
+      "gobbled"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "gobbled shows HOW: fast and hungry.",
       "zh": "gobbled 表现出狼吞虎咽。"
@@ -1326,11 +1326,11 @@
      "q": "Where does the comma go? \"Lisa likes candy but she doesn't like ice cream.\"",
      "qzh": "逗号放哪里？",
      "options": [
-      "Lisa likes candy, but she doesn't like ice cream.",
+      "Lisa likes candy but, she doesn't like ice cream.",
       "Lisa likes, candy but she doesn't like ice cream.",
-      "Lisa likes candy but, she doesn't like ice cream."
+      "Lisa likes candy, but she doesn't like ice cream."
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Two sentences joined: put the comma BEFORE the conjunction.",
       "zh": "连接两个句子时，逗号放在连词前面。"
@@ -1354,11 +1354,11 @@
      "q": "Which is correct?",
      "qzh": "哪个正确？",
      "options": [
-      "The teachers talked to them about their behavior.",
       "the teachers talked to they about thair behavior",
+      "The teachers talked to them about their behavior.",
       "The teachers talked to they about their behavior."
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Capital T, \"them\" (not they) after \"to\", their, full stop.",
       "zh": "大写、them、their、句号。"
@@ -1379,8 +1379,8 @@
      "qzh": "decorate 加 -tion = ？",
      "options": [
       "decoration",
-      "decoratetion",
-      "decorasion"
+      "decorasion",
+      "decoratetion"
      ],
      "answer": 0,
      "why": {
@@ -1426,11 +1426,11 @@
      "q": "\"The chef prepares lunch.\" When does it happen?",
      "qzh": "这件事什么时候发生？",
      "options": [
+      "future",
       "present",
-      "past",
-      "future"
+      "past"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "\"prepares\" is happening now: present.",
       "zh": "prepares 表示现在：现在时。"
@@ -1450,11 +1450,11 @@
      "q": "Change \"brilliant\" to a noun.",
      "qzh": "把 brilliant 变成名词",
      "options": [
-      "brilliance",
       "brilliantance",
-      "brillience"
+      "brillience",
+      "brilliance"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "brilliant → brilliance.",
       "zh": "brilliant → brilliance。"
@@ -1516,11 +1516,11 @@
      "q": "The root \"rupt\" means...",
      "qzh": "词根 rupt 的意思是……",
      "options": [
-      "break",
+      "choose",
       "see",
-      "choose"
+      "break"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "rupt = break: erupt, interrupt, rupture.",
       "zh": "rupt = 破、断。"
@@ -1544,11 +1544,11 @@
      "q": "What is the past tense of \"carry\"?",
      "qzh": "carry 的过去式是什么？",
      "options": [
-      "carried",
       "carryed",
+      "carried",
       "carry"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Consonant + y: change y to i, then add -ed: carried.",
       "zh": "辅音 + y：把 y 变成 i，再加 -ed：carried。"
@@ -1572,11 +1572,11 @@
      "q": "optician means...",
      "qzh": "optician 的意思是……",
      "options": [
-      "a person who checks eyes and makes glasses",
+      "a big choice",
       "a hopeful person",
-      "a big choice"
+      "a person who checks eyes and makes glasses"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "opt = eye: an eye specialist.",
       "zh": "opt = 眼睛：眼镜师。"
@@ -1599,9 +1599,9 @@
     {
      "q": "Which part of a speech is this?\n\"I learned that making mistakes is part of learning something new.\"",
      "options": [
+      "End",
       "Beginning",
       "Middle",
-      "End",
       "Conclusion"
      ],
      "answer": 3,
@@ -1635,9 +1635,9 @@
      "q": "To change pounds to ounces you...",
      "options": [
       "multiply by 16",
-      "divide by 16",
       "multiply by 12",
-      "divide by 12"
+      "divide by 12",
+      "divide by 16"
      ],
      "answer": 0,
      "why": {
@@ -1673,8 +1673,8 @@
     {
      "q": "1 1/2 c = ? fl oz",
      "options": [
-      "9 fl oz",
       "10 fl oz",
+      "9 fl oz",
       "16 fl oz",
       "12 fl oz"
      ],
@@ -1730,8 +1730,8 @@
      "q": "40 oz = ? lb",
      "options": [
       "2 1/2 lb",
-      "640 lb",
       "2 2/5 lb",
+      "640 lb",
       "4 lb"
      ],
      "answer": 0,
@@ -1762,10 +1762,10 @@
     {
      "q": "2 lb = ? oz",
      "options": [
-      "32 oz",
-      "8 oz"
+      "8 oz",
+      "32 oz"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Big to small: multiply. 2 × 16 = 32 oz.",
       "zh": "大到小：乘。2 × 16 = 32 盎司。"
@@ -1829,12 +1829,12 @@
     {
      "q": "\"Be honest, even when nobody is watching.\"\nIs this a theme or a summary?",
      "options": [
-      "Theme",
-      "Summary",
       "Dialogue",
-      "Narrator"
+      "Theme",
+      "Narrator",
+      "Summary"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "It is a life lesson for EVERYONE, with no names. That is a theme.",
       "zh": "这是对每个人都适用的道理，没有名字，所以是主题。"
@@ -1891,10 +1891,10 @@
     {
      "q": "Two characters see the same rain in different ways. They have different...",
      "options": [
-      "narrators",
-      "perspectives"
+      "perspectives",
+      "narrators"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "How a character sees something = perspective.",
       "zh": "人物怎样看一件事 = 看法。"
@@ -1953,10 +1953,10 @@
     {
      "q": "Sophie says, \"Shopping for new pens is the best day ever!\" What is her perspective on stationery shopping?",
      "options": [
-      "She thinks it is boring.",
-      "She loves it."
+      "She loves it.",
+      "She thinks it is boring."
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "\"The best day ever\" shows she loves it.",
       "zh": "\"The best day ever\"（最棒的一天）说明她很喜欢。"
@@ -1976,12 +1976,12 @@
     {
      "q": "James was ELATED when his team won the swimming gala. He jumped and cheered.\nELATED means...",
      "options": [
-      "very sad",
-      "bored",
       "worried",
-      "very happy"
+      "very sad",
+      "very happy",
+      "bored"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "Clue: he jumped and cheered.",
       "zh": "线索：他跳起来欢呼。"
@@ -2015,12 +2015,12 @@
     {
      "q": "The puppy was RAVENOUS, so it gobbled up all its food in seconds.\nRAVENOUS means...",
      "options": [
+      "dirty",
       "very sleepy",
       "frightened",
-      "extremely hungry",
-      "dirty"
+      "extremely hungry"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "Clue: it gobbled up its food in seconds.",
       "zh": "线索：它几秒钟就把食物吃光了。"
@@ -2054,12 +2054,12 @@
     {
      "q": "Which clue word tells you that an OPPOSITE is coming?",
      "options": [
-      "but",
-      "such as",
       "which means",
+      "such as",
+      "but",
       "for example"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "But and unlike = opposite. Such as and for example = examples. Which means = the meaning.",
       "zh": "but、unlike = 相反；such as、for example = 举例；which means = 意思。"
@@ -2135,12 +2135,12 @@
     {
      "q": "Tom is usually TIMID, but on stage he was brave and loud.\nTIMID means...",
      "options": [
-      "very loud",
-      "shy and easily scared",
+      "angry",
       "very tall",
-      "angry"
+      "very loud",
+      "shy and easily scared"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "Clue word \"but\": timid is the opposite of brave and loud.",
       "zh": "线索词 but：timid 和 brave、loud 相反。"
@@ -2174,12 +2174,12 @@
     {
      "q": "5 ÷ 1 1/4 = ?",
      "options": [
-      "6 1/4",
-      "4",
+      "3",
       "5 4/5",
-      "3"
+      "6 1/4",
+      "4"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "Change to improper fractions, then Keep, Change, Flip: 5/1 × 4/5 = 4.",
       "zh": "先变成假分数，再 Keep、Change、Flip：5/1 × 4/5 = 4。"
@@ -2207,8 +2207,8 @@
     {
      "q": "A bottle holds 2 litres. Each glass holds 1/4 litre. How many glasses can you fill?",
      "options": [
-      "1/2",
       "6",
+      "1/2",
       "8",
       "4"
      ],
@@ -2236,12 +2236,12 @@
     {
      "q": "3/4 × 2 2/3 = ?",
      "options": [
-      "2",
-      "1 1/2",
+      "6/12",
       "2 1/2",
-      "6/12"
+      "1 1/2",
+      "2"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "Change mixed numbers to improper fractions first: 3/4 × 8/3. Multiply tops and bottoms: 24/12 = 2.",
       "zh": "先把带分数变成假分数：3/4 × 8/3。分子乘分子、分母乘分母：24/12 = 2。"
@@ -2271,10 +2271,10 @@
      "options": [
       "3 2/3",
       "4",
-      "3 2/9",
-      "5"
+      "5",
+      "3 2/9"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "Change mixed numbers to improper fractions first: 5/3 × 3/1. Multiply tops and bottoms: 15/3 = 5.",
       "zh": "先把带分数变成假分数：5/3 × 3/1。分子乘分子、分母乘分母：15/3 = 5。"
@@ -2302,12 +2302,12 @@
     {
      "q": "James has 5 1/4 m of string. Each bracelet needs 3/4 m. How many bracelets?",
      "options": [
-      "3 15/16",
+      "7",
       "6",
-      "8",
-      "7"
+      "3 15/16",
+      "8"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
       "en": "\"How many 3/4 in 5 1/4?\" = divide: 21/4 × 4/3 = 84/12 = 7 bracelets.",
       "zh": "“5 1/4 里有几个 3/4”就是除：21/4 × 4/3 = 84/12 = 7 条。"
@@ -2336,11 +2336,11 @@
      "q": "Emma has 4 m of ribbon. Each bow needs 2/3 m. How many bows?",
      "qzh": "Emma 有 4 米丝带，每个蝴蝶结要 2/3 米，能做几个？",
      "options": [
-      "6 bows",
       "2 2/3 bows",
-      "4 bows"
+      "4 bows",
+      "6 bows"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6 bows.",
       "zh": "4 × 3/2 = 12/2 = 6 个。"
@@ -2363,12 +2363,12 @@
     {
      "q": "Emma swims 2/5 km every day. How far does she swim in 5 days?",
      "options": [
-      "2/25 km",
-      "2 km",
+      "10 km",
       "7/5 km",
-      "10 km"
+      "2/25 km",
+      "2 km"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "The same amount every day means MULTIPLY: 2/5 × 5 = 10/5 = 2 km.",
       "zh": "每天一样多就用乘法：2/5 × 5 = 10/5 = 2 公里。"
@@ -2397,11 +2397,11 @@
      "q": "2 1/4 × 1 1/3 = ?",
      "qzh": "2 1/4 × 1 1/3 = ？",
      "options": [
-      "3",
       "3 7/12",
+      "3",
       "3 1/2"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Change to fractions: 9/4 × 4/3 = 3/1 → 3.",
       "zh": "变成分数相乘再化简，答案 3。"
@@ -2425,11 +2425,11 @@
      "q": "3 1/2 × 1/7 = ?",
      "qzh": "3 1/2 × 1/7 = ？",
      "options": [
+      "3 9/14",
       "1/2",
-      "13/14",
-      "3 9/14"
+      "13/14"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Step 1: 3 1/2 = 7/2. Step 2: 7/2 × 1/7 = 7/14. Step 3: simplify: 7/14 = 1/2.",
       "zh": "第 1 步：3 1/2 = 7/2。第 2 步：7/2 × 1/7 = 7/14。第 3 步：化简：7/14 = 1/2。"
@@ -2452,12 +2452,12 @@
     {
      "q": "3/4 × 4/5 = ?",
      "options": [
-      "7/9",
       "3/5",
       "4/5",
-      "12/9"
+      "12/9",
+      "7/9"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Top × top = 3 × 4 = 12, bottom × bottom = 4 × 5 = 20, so 12/20. Simplify (÷ 4): 3/5.",
       "zh": "分子 3 × 4 = 12，分母 4 × 5 = 20，得 12/20。约分（÷ 4）：3/5。"
@@ -2486,11 +2486,11 @@
      "q": "6 1/4 ÷ 1 1/4 = ?",
      "options": [
       "7 13/16",
+      "4",
       "5",
-      "6",
-      "4"
+      "6"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Change to improper fractions, then Keep, Change, Flip: 25/4 × 4/5 = 5.",
       "zh": "先变成假分数，再 Keep、Change、Flip：25/4 × 4/5 = 5。"
@@ -2518,8 +2518,8 @@
     {
      "q": "1 1/2 × 1 1/2 = ?",
      "options": [
-      "1 1/4",
       "2",
+      "1 1/4",
       "3",
       "2 1/4"
      ],
@@ -2552,11 +2552,11 @@
      "q": "1 2/3 × 3/5 = ?",
      "qzh": "1 2/3 × 3/5 = ？",
      "options": [
+      "1 1/2",
       "1",
-      "2 4/15",
-      "1 1/2"
+      "2 4/15"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "5/3 × 3/5 = 15/15 = 1.",
       "zh": "5/3 × 3/5 = 15/15 = 1。"
@@ -2602,10 +2602,10 @@
     {
      "q": "\"How many 1/4 cups are in 3 cups?\" Do you × or ÷?",
      "options": [
-      "÷",
-      "×"
+      "×",
+      "÷"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "How many ___ in ___ = divide: 3 ÷ 1/4 = 12.",
       "zh": "“……里有几个……” = 除法：3 ÷ 1/4 = 12。"
@@ -2621,10 +2621,10 @@
     {
      "q": "A puppy eats 3/5 cup of food each day. How much does it eat in 10 days?",
      "options": [
-      "3/50 cup",
-      "6 cups"
+      "6 cups",
+      "3/50 cup"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Same amount 10 times: 3/5 × 10 = 30/5 = 6 cups.",
       "zh": "同样的量 10 次：3/5 × 10 = 30/5 = 6 杯。"
@@ -2644,10 +2644,10 @@
     {
      "q": "A shop has 2 kg of sweets. It puts them in bags of 1/5 kg. How many bags?",
      "options": [
-      "10 bags",
-      "2/5 bag"
+      "2/5 bag",
+      "10 bags"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "How many 1/5 in 2? 2 ÷ 1/5 = 2/1 × 5/1 = 10 bags.",
       "zh": "2 里有几个 1/5？2 ÷ 1/5 = 2/1 × 5/1 = 10 袋。"
@@ -2667,10 +2667,10 @@
     {
      "q": "Anna has 12 K-pop cards. She gives away 3/4 of them. How many cards does she give away?",
      "options": [
-      "16 cards",
-      "9 cards"
+      "9 cards",
+      "16 cards"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "3/4 of 12 = 3/4 × 12 = 36/4 = 9 cards. (16 comes from dividing by 3/4.)",
       "zh": "12 的 3/4 = 3/4 × 12 = 36/4 = 9 张。（16 是除以 3/4 得到的。）"
@@ -2690,12 +2690,12 @@
     {
      "q": "Iris drinks 3/4 of a 1/2 litre bottle of juice. How much does she drink?",
      "options": [
-      "3/8 L",
-      "4/6 L",
+      "5/4 L",
       "1/4 L",
-      "5/4 L"
+      "3/8 L",
+      "4/6 L"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Of means ×: 3/4 × 1/2 = 3/8 L.",
       "zh": "of 就是 ×：3/4 × 1/2 = 3/8 升。"
@@ -2723,12 +2723,12 @@
     {
      "q": "Amy has 3/4 of a pizza. She eats 1/3 of it. What fraction of the WHOLE pizza does she eat?",
      "options": [
-      "1/4",
       "4/7",
+      "1 1/4",
       "3/7",
-      "1 1/4"
+      "1/4"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "Of means ×: 3/4 × 1/3 = 3/12 = 1/4.",
       "zh": "of 就是 ×：3/4 × 1/3 = 3/12 = 1/4。"
@@ -2756,12 +2756,12 @@
     {
      "q": "Tom has 4 m of ribbon. Each bow needs 1/2 m. How many bows can he make?",
      "options": [
+      "6",
       "2",
       "4 1/2",
-      "8",
-      "6"
+      "8"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "How many ... in ... = divide: 4 ÷ 1/2 = 4 × 2 = 8 bows.",
       "zh": "“……里有几个” = 除法：4 ÷ 1/2 = 4 × 2 = 8 个。"
@@ -2790,11 +2790,11 @@
      "q": "Emma swims 2/5 km every day. How far does she swim in 5 days?",
      "options": [
       "2/25 km",
+      "10 km",
       "2 km",
-      "7/5 km",
-      "10 km"
+      "7/5 km"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "The same amount every day means MULTIPLY: 2/5 × 5 = 10/5 = 2 km.",
       "zh": "每天一样多就用乘法：2/5 × 5 = 10/5 = 2 公里。"
@@ -2823,9 +2823,9 @@
      "q": "3 friends share 3/4 kg of sweets equally. How much does each get?",
      "options": [
       "1/4 kg",
-      "9/4 kg",
+      "1 kg",
       "1/3 kg",
-      "1 kg"
+      "9/4 kg"
      ],
      "answer": 0,
      "why": {
@@ -2856,11 +2856,11 @@
      "q": "Sophie has 200 baht. She spends 3/4 of it on a phone case. How much does she spend?",
      "options": [
       "50 baht",
+      "150 baht",
       "75 baht",
-      "800 baht",
-      "150 baht"
+      "800 baht"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": {
       "en": "3/4 of 200: first find 1/4: 200 ÷ 4 = 50. Then 3 quarters: 50 × 3 = 150 baht.",
       "zh": "200 的 3/4：先算 1/4：200 ÷ 4 = 50，再乘 3：50 × 3 = 150 泰铢。"
@@ -2955,10 +2955,10 @@
     {
      "q": "2 ÷ 1/3 = ?",
      "options": [
-      "2/3",
-      "6"
+      "6",
+      "2/3"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Change to improper fractions, then Keep, Change, Flip: 2/1 × 3/1 = 6.",
       "zh": "先变成假分数，再 Keep、Change、Flip：2/1 × 3/1 = 6。"
@@ -2974,10 +2974,10 @@
     {
      "q": "3/4 ÷ 3/8 = ?",
      "options": [
-      "2",
-      "9/32"
+      "9/32",
+      "2"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Change to improper fractions, then Keep, Change, Flip: 3/4 × 8/3 = 2.",
       "zh": "先变成假分数，再 Keep、Change、Flip：3/4 × 8/3 = 2。"
@@ -2993,10 +2993,10 @@
     {
      "q": "1/2 ÷ 1/4 = ?",
      "options": [
-      "2/8",
+      "1/8",
       "1/2",
       "2",
-      "1/8"
+      "2/8"
      ],
      "answer": 2,
      "why": {
@@ -3026,8 +3026,8 @@
     {
      "q": "4/5 ÷ 2/3 = ?",
      "options": [
-      "8/15",
       "2/3",
+      "8/15",
       "6/10",
       "1 1/5"
      ],
@@ -3059,12 +3059,12 @@
     {
      "q": "Daisy swims 4 laps in 2/3 of an hour. Is 4 ÷ 2/3 bigger or smaller than 4?",
      "options": [
-      "bigger: 6",
       "smaller: 2 2/3",
       "the same: 4",
-      "smaller: 1/6"
+      "smaller: 1/6",
+      "bigger: 6"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "2/3 is less than 1, so the answer is bigger: 4/1 × 3/2 = 12/2 = 6.",
       "zh": "2/3 小于 1，所以答案变大：4/1 × 3/2 = 12/2 = 6。"
@@ -3099,11 +3099,11 @@
      "q": "3 ÷ 3/4 = ?",
      "options": [
       "2 1/4",
+      "9/4",
       "4",
-      "1/4",
-      "9/4"
+      "1/4"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Change to improper fractions, then Keep, Change, Flip: 3/1 × 4/3 = 4.",
       "zh": "先变成假分数，再 Keep、Change、Flip：3/1 × 4/3 = 4。"
@@ -3131,12 +3131,12 @@
     {
      "q": "4/5 ÷ 2/5 = ?",
      "options": [
-      "2",
-      "8/25",
       "2/5",
+      "8/25",
+      "2",
       "1/2"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Change to improper fractions, then Keep, Change, Flip: 4/5 × 5/2 = 2.",
       "zh": "先变成假分数，再 Keep、Change、Flip：4/5 × 5/2 = 2。"
@@ -3165,9 +3165,9 @@
      "q": "6 ÷ 2/3 = ?",
      "options": [
       "9",
-      "4",
+      "3",
       "1/9",
-      "3"
+      "4"
      ],
      "answer": 0,
      "why": {
@@ -3220,10 +3220,10 @@
     {
      "q": "A fictional narrative is...",
      "options": [
-      "a true diary",
-      "a made-up story"
+      "a made-up story",
+      "a true diary"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Fiction = made up.",
       "zh": "fiction = 编出来的。"
@@ -3301,8 +3301,8 @@
     {
      "q": "\"On a snowy morning in the mountains\" is the...",
      "options": [
-      "characters",
       "solution",
+      "characters",
       "setting",
       "events"
      ],
@@ -3372,11 +3372,11 @@
      "q": "\"They followed the paw prints and called his name.\" These are the...",
      "options": [
       "setting",
+      "theme",
       "events",
-      "problem",
-      "theme"
+      "problem"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "What the characters do, step by step = events.",
       "zh": "人物一步一步做的事 = 事件。"
@@ -3407,11 +3407,11 @@
      "q": "\"They found the puppy asleep under a tree and carried him home.\" This is the...",
      "options": [
       "problem",
-      "setting",
       "solution",
+      "setting",
       "characters"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "The problem is fixed = solution.",
       "zh": "问题解决了 = 解决。"
@@ -3442,8 +3442,8 @@
      "q": "Which sentence SHOWS a feeling best?",
      "options": [
       "She was scared.",
-      "She was a girl.",
       "It was Monday.",
+      "She was a girl.",
       "Her hands shook as she opened the letter."
      ],
      "answer": 3,
@@ -3476,12 +3476,12 @@
     {
      "q": "A draft is...",
      "options": [
+      "a picture",
       "the final perfect copy",
-      "a first try that you will improve",
       "a list of spelling words",
-      "a picture"
+      "a first try that you will improve"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "Draft = first try. You check and improve it later.",
       "zh": "草稿 = 第一次尝试，之后再检查、修改。"
@@ -3512,11 +3512,11 @@
      "q": "Which is a FICTION story?",
      "options": [
       "How to make fried rice",
-      "My trip to the dentist yesterday",
       "The life of a real scientist",
-      "A dragon who is scared of the dark"
+      "A dragon who is scared of the dark",
+      "My trip to the dentist yesterday"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "Fiction = made up. Dragons are not real!",
       "zh": "虚构 = 编的。龙不是真的！"
@@ -3598,12 +3598,12 @@
     {
      "q": "Which is correct for 'not logical'?",
      "options": [
-      "illogical",
-      "inlogical",
       "irlogical",
-      "imlogical"
+      "imlogical",
+      "inlogical",
+      "illogical"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "logical starts with l, so use il-: illogical.",
       "zh": "logical 以 l 开头，所以用 il-：illogical。"
@@ -3633,11 +3633,11 @@
     {
      "q": "Which spelling is correct?",
      "options": [
-      "irresistible",
       "iresistible",
-      "irresistable"
+      "irresistable",
+      "irresistible"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "ir + resistible keeps both r's: irresistible.",
       "zh": "ir + resistible 两个 r 都保留：irresistible。"
@@ -3662,12 +3662,12 @@
     {
      "q": "Which word does NOT use in- to mean 'not'?",
      "options": [
-      "individual",
       "insecure",
-      "inaudible",
-      "ineffective"
+      "individual",
+      "ineffective",
+      "inaudible"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "individual means one person. Take off in- and 'dividual' is not a real word, so in- is not 'not' here.",
       "zh": "individual 是 \"个人\"。去掉 in- 后 dividual 不是真实的词，所以这里 in- 不是 \"不\"。"
@@ -3697,12 +3697,12 @@
     {
      "q": "Not legal: which spelling?",
      "options": [
-      "illegal",
       "inlegal",
-      "ilegal",
-      "irlegal"
+      "illegal",
+      "irlegal",
+      "ilegal"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "legal starts with l, so il- + legal = illegal (two l's).",
       "zh": "legal 以 l 开头，il- + legal = illegal（两个 l）。"
@@ -3738,8 +3738,8 @@
      "options": [
       "immobile",
       "inmobile",
-      "imobile",
-      "irmobile"
+      "irmobile",
+      "imobile"
      ],
      "answer": 0,
      "why": {
@@ -3775,12 +3775,12 @@
     {
      "q": "Not regular: which spelling?",
      "options": [
-      "irregular",
       "iregular",
       "inregular",
-      "unregular"
+      "unregular",
+      "irregular"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "regular starts with r, so ir- + regular = irregular (two r's).",
       "zh": "regular 以 r 开头，ir- + regular = irregular（两个 r）。"
@@ -3814,12 +3814,12 @@
     {
      "q": "Not secure: which spelling?",
      "options": [
-      "insecure",
-      "imsecure",
       "ilsecure",
-      "unsecure"
+      "unsecure",
+      "insecure",
+      "imsecure"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "secure starts with s, not m, p, l or r, so use in-: insecure.",
       "zh": "secure 以 s 开头，用 in-：insecure。"
@@ -3853,12 +3853,12 @@
     {
      "q": "My writing was so messy that nobody could read it. It was...",
      "options": [
-      "illegible",
       "illogical",
       "irrelevant",
-      "impartial"
+      "impartial",
+      "illegible"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "illegible = writing that cannot be read.",
       "zh": "illegible = 字迹无法辨认。"
@@ -3888,12 +3888,12 @@
     {
      "q": "A referee who is fair to both teams is...",
      "options": [
+      "ineffective",
       "impartial",
       "irrational",
-      "ineffective",
       "insecure"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "impartial = fair, not on either side.",
       "zh": "impartial = 公正，不偏向任何一方。"
@@ -3948,8 +3948,8 @@
      "qzh": "哪句逗号用对了？",
      "options": [
       "I was tired, so I went to bed.",
-      "I like cats, and dogs.",
-      "Tom, and Iris are friends."
+      "Tom, and Iris are friends.",
+      "I like cats, and dogs."
      ],
      "answer": 0,
      "why": {
@@ -3971,11 +3971,11 @@
      "q": "It was raining. We stayed inside. Which is the best compound sentence?",
      "qzh": "哪个是最好的复合句？",
      "options": [
-      "It was raining, so we stayed inside.",
       "It was raining, but we stayed inside.",
-      "It was raining or we stayed inside."
+      "It was raining or we stayed inside.",
+      "It was raining, so we stayed inside."
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Staying inside is the RESULT of the rain, so use \"so\".",
       "zh": "待在屋里是下雨的结果，所以用 so。"
@@ -3995,11 +3995,11 @@
      "q": "silent + -ance or -ence = ?",
      "options": [
       "silance",
-      "silence",
+      "silents",
       "silentce",
-      "silents"
+      "silence"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "Words ending in -ent change to -ence: silent → silence. Take off the t, add -ce.",
       "zh": "以 -ent 结尾的词改成 -ence：silent → silence。去掉 t，加 -ce。"
@@ -4064,12 +4064,12 @@
     {
      "q": "confident + -ance or -ence = ?",
      "options": [
-      "confidance",
-      "confidentce",
       "confidence",
-      "confidense"
+      "confidentce",
+      "confidense",
+      "confidance"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "-ent → -ence: confident → confidence. Take off the t, add -ce.",
       "zh": "-ent → -ence：confident → confidence。去掉 t，加 -ce。"
@@ -4099,12 +4099,12 @@
     {
      "q": "distant + -ance or -ence = ?",
      "options": [
-      "distence",
-      "distance",
       "distants",
-      "distanse"
+      "distanse",
+      "distence",
+      "distance"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "-ant → -ance: distant → distance. Take off the t, add -ce.",
       "zh": "-ant → -ance：distant → distance。去掉 t，加 -ce。"
@@ -4135,11 +4135,11 @@
      "q": "independent + -ance or -ence = ?",
      "options": [
       "independance",
-      "independense",
       "independents",
-      "independence"
+      "independence",
+      "independense"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "-ent → -ence: independent → independence.",
       "zh": "-ent → -ence：independent → independence。"
@@ -4169,12 +4169,12 @@
     {
      "q": "guide + -ance or -ence = ? (drop the e!)",
      "options": [
-      "guidance",
-      "guideance",
       "guidence",
-      "guidanse"
+      "guidance",
+      "guidanse",
+      "guideance"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Drop the e, then add -ance: guide → guidance.",
       "zh": "去掉 e，再加 -ance：guide → guidance。"
@@ -4205,11 +4205,11 @@
      "q": "Sophie showed great __________ while she waited for her turn.",
      "options": [
       "patients",
-      "patiance",
       "patience",
+      "patiance",
       "patient"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "After \"showed great\" we need a NOUN (a thing she showed). The adjective patient becomes the noun patience (-ent → -ence).",
       "zh": "showed great 后面要一个名词（她表现出的东西）。形容词 patient 变成名词 patience（-ent → -ence）。"
@@ -4239,12 +4239,12 @@
     {
      "q": "Which sentence uses the idiom \"the icing on the cake\" correctly?",
      "options": [
+      "I put pink icing on the cake.",
       "I fell over, and that was the icing on the cake.",
       "Our trip was great, and seeing an elephant was the icing on the cake.",
-      "I put pink icing on the cake.",
       "The test was hard, the icing on the cake."
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "The idiom means something extra that makes a GOOD thing even better.",
       "zh": "这个习语的意思是让好事变得更好的额外惊喜（锦上添花）。"
@@ -4303,8 +4303,8 @@
      "qzh": "哪个是连写句？",
      "options": [
       "I like pizza it is yummy.",
-      "I like pizza. It is yummy.",
-      "I like pizza because it is yummy."
+      "I like pizza because it is yummy.",
+      "I like pizza. It is yummy."
      ],
      "answer": 0,
      "why": {
@@ -4329,10 +4329,10 @@
     {
      "q": "\"I love swimming I go every day.\" This is...",
      "options": [
-      "a run-on sentence",
-      "a complete sentence"
+      "a complete sentence",
+      "a run-on sentence"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Two sentences squashed with no full stop or joining word. Fix: I love swimming, so I go every day.",
       "zh": "两个句子挤在一起，没有句号也没有连词。改正：I love swimming, so I go every day."
@@ -4353,11 +4353,11 @@
      "q": "Which one is a RUN-ON sentence?",
      "options": [
       "I like bread.",
-      "I like bread it is soft.",
+      "Soft bread is nice.",
       "I like soft bread.",
-      "Soft bread is nice."
+      "I like bread it is soft."
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "A run-on sentence is TWO complete sentences pushed together with no full stop or joining word. \"I like bread\" + \"it is soft\" = two sentences with nothing between.",
       "zh": "连写句是两个完整的句子挤在一起，中间没有句号或连接词。I like bread + it is soft = 两个句子中间什么都没有。"
@@ -4391,10 +4391,10 @@
     {
      "q": "Which one is a RUN-ON sentence?",
      "options": [
-      "Tom ran, but he was late.",
       "Tom ran fast.",
+      "Tom was late.",
       "Tom ran fast, he was late.",
-      "Tom was late."
+      "Tom ran, but he was late."
      ],
      "answer": 2,
      "why": {
@@ -4430,10 +4430,10 @@
     {
      "q": "Choose the best fix: Emma loves K-pop she dances every day.",
      "options": [
-      "Emma loves K-pop, she dances every day.",
+      "emma loves K-pop. she dances every day.",
       "Emma loves K-pop. She dances every day.",
       "Emma loves K-pop she. Dances every day.",
-      "emma loves K-pop. she dances every day."
+      "Emma loves K-pop, she dances every day."
      ],
      "answer": 1,
      "why": {
@@ -4465,10 +4465,10 @@
     {
      "q": "Choose the best fix: My grandma smiled she gave me a big hug.",
      "options": [
-      "My grandma smiled, she gave me a big hug.",
+      "my grandma smiled. she gave me a big hug.",
       "My grandma smiled and, she gave me a big hug.",
       "My grandma smiled, and she gave me a big hug.",
-      "my grandma smiled. she gave me a big hug."
+      "My grandma smiled, she gave me a big hug."
      ],
      "answer": 2,
      "why": {
@@ -4500,12 +4500,12 @@
     {
      "q": "Choose the best fix: I dropped my phone, the screen cracked.",
      "options": [
-      "I dropped my phone, so the screen cracked.",
       "I dropped my phone the screen cracked.",
       "I dropped, my phone the screen cracked.",
-      "I dropped my phone, the Screen cracked."
+      "I dropped my phone, the Screen cracked.",
+      "I dropped my phone, so the screen cracked."
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "A comma alone cannot join two sentences. Add a joining word: comma + so. \"So\" also shows the reason: dropping the phone caused the crack.",
       "zh": "逗号不能单独连接两个句子，要加连接词：逗号 + so。so 还表示因果：手机掉了导致屏幕裂了。"
@@ -4537,8 +4537,8 @@
      "qzh": "哪个是不完整的句子？",
      "options": [
       "Went to the movies.",
-      "The family went to the beach.",
-      "The class went on a field trip."
+      "The class went on a field trip.",
+      "The family went to the beach."
      ],
      "answer": 0,
      "why": {
@@ -4564,11 +4564,11 @@
      "q": "Fix the fragment: \"flew through the air\"",
      "qzh": "把不完整的句子改完整",
      "options": [
-      "The ball flew through the air.",
+      "flew through the air!",
       "Flew through the air quickly.",
-      "flew through the air!"
+      "The ball flew through the air."
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Add a subject (WHO or WHAT flew) and a capital letter.",
       "zh": "加主语，开头大写。"
@@ -4642,10 +4642,10 @@
     {
      "q": "The mean of 4, 6 and 8 = ?",
      "options": [
-      "6",
-      "18"
+      "18",
+      "6"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "4 + 6 + 8 = 18. 3 numbers: 18 ÷ 3 = 6.",
       "zh": "4 + 6 + 8 = 18。3 个数：18 ÷ 3 = 6。"
@@ -4688,11 +4688,11 @@
     {
      "q": "The mean of 2, 3, 4 and 7 = ?",
      "options": [
+      "16",
       "5",
-      "4",
-      "16"
+      "4"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "2 + 3 + 4 + 7 = 16. 4 numbers: 16 ÷ 4 = 4.",
       "zh": "2 + 3 + 4 + 7 = 16。4 个数：16 ÷ 4 = 4。"
@@ -4740,10 +4740,10 @@
     {
      "q": "Daisy swam 20, 25 and 30 laps. What is the mean?",
      "options": [
-      "75 laps",
-      "25 laps"
+      "25 laps",
+      "75 laps"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "20 + 25 + 30 = 75. 3 days: 75 ÷ 3 = 25 laps.",
       "zh": "20 + 25 + 30 = 75。3 天：75 ÷ 3 = 25 圈。"
@@ -4809,10 +4809,10 @@
     {
      "q": "Convection is caused by differences in...",
      "options": [
-      "density and thermal energy",
-      "colour and shape"
+      "colour and shape",
+      "density and thermal energy"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Convection is circulation in fluids caused by differences in density and thermal energy.",
       "zh": "对流是流体中由密度和热能的不同引起的循环。"
@@ -4832,11 +4832,11 @@
     {
      "q": "What happens to magma when it cools down?",
      "options": [
-      "It becomes denser and moves down.",
+      "It becomes less dense and moves up.",
       "It stops being a fluid at once and floats.",
-      "It becomes less dense and moves up."
+      "It becomes denser and moves down."
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Cooling makes a fluid denser, so it sinks (moves down).",
       "zh": "变冷让流体密度变大，所以下沉（向下移动）。"
@@ -4861,11 +4861,11 @@
     {
      "q": "When a fluid is heated, its molecules...",
      "options": [
-      "disappear",
+      "spread out, so it becomes less dense",
       "squeeze together, so it becomes denser",
-      "spread out, so it becomes less dense"
+      "disappear"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Heating spreads the molecules out: less matter in the same space, so less dense.",
       "zh": "加热让分子散开：同样空间里物质更少，所以密度变小。"
@@ -4890,11 +4890,11 @@
     {
      "q": "On a sunny day at the beach, warm air rises over the land and cool air sinks over the sea, round and round. This is an example of...",
      "options": [
-      "convection",
       "a transform boundary",
+      "convection",
       "subduction"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Warm air rises, cool air sinks, round and round: that loop is convection.",
       "zh": "热空气上升，冷空气下沉，一圈圈循环：这就是对流。"
@@ -4971,11 +4971,11 @@
     {
      "q": "\"Careless\" means...",
      "options": [
+      "full of care",
       "without care",
-      "a lot of cars",
-      "full of care"
+      "a lot of cars"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "-less means without.",
       "zh": "-less 表示没有。"
@@ -5000,11 +5000,11 @@
     {
      "q": "A broken umbrella is ___ in the rain.",
      "options": [
-      "careful",
       "useless",
+      "careful",
       "useful"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "A broken umbrella cannot help you, so it is useless (no use).",
       "zh": "坏伞帮不了你，所以没用（useless）。"
@@ -5029,11 +5029,11 @@
     {
      "q": "What is the opposite of \"hopeful\"?",
      "options": [
-      "hopefull",
       "hopeless",
-      "hoping"
+      "hoping",
+      "hopefull"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "-ful ↔ -less: hopeful ↔ hopeless.",
       "zh": "-ful ↔ -less：hopeful ↔ hopeless。"
@@ -5110,11 +5110,11 @@
     {
      "q": "What does social hierarchy mean?",
      "options": [
+      "a kind of food",
       "a list of cities",
-      "ranking people from top to bottom",
-      "a kind of food"
+      "ranking people from top to bottom"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "A hierarchy ranks people by status and power.",
       "zh": "等级按地位和权力给人排名。"
@@ -5169,8 +5169,8 @@
      "q": "Farmers grew all the food. Where were they in the hierarchy?",
      "options": [
       "near the bottom",
-      "at the top",
-      "in the middle"
+      "in the middle",
+      "at the top"
      ],
      "answer": 0,
      "why": {
@@ -5197,11 +5197,11 @@
     {
      "q": "Which one is a hereditary position?",
      "options": [
-      "a pharaoh whose son becomes the next pharaoh",
       "a shop that sells ice cream",
+      "a pharaoh whose son becomes the next pharaoh",
       "a student who wins a prize"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "The pharaoh’s son took his father’s place.",
       "zh": "法老的儿子接替父亲的位置。"
@@ -5226,8 +5226,8 @@
     {
      "q": "Which of these is about money, power or education?",
      "options": [
-      "latitude",
       "time zone",
+      "latitude",
       "social class"
      ],
      "answer": 2,
@@ -5303,10 +5303,10 @@
     {
      "q": "The mean of 10 and 20 = ?",
      "options": [
-      "15",
-      "30"
+      "30",
+      "15"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "10 + 20 = 30. 2 numbers: 30 ÷ 2 = 15.",
       "zh": "10 + 20 = 30。2 个数：30 ÷ 2 = 15。"
@@ -5327,10 +5327,10 @@
      "q": "The mean of 2, 3, 4 and 7 = ?",
      "options": [
       "5",
-      "4",
-      "16"
+      "16",
+      "4"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "2 + 3 + 4 + 7 = 16. 4 numbers: 16 ÷ 4 = 4.",
       "zh": "2 + 3 + 4 + 7 = 16。4 个数：16 ÷ 4 = 4。"
@@ -5355,10 +5355,10 @@
     {
      "q": "The mean of 5 and 6 = ?",
      "options": [
-      "11",
-      "5.5"
+      "5.5",
+      "11"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "5 + 6 = 11. 11 ÷ 2 = 5.5.",
       "zh": "5 + 6 = 11。11 ÷ 2 = 5.5。"
@@ -5401,10 +5401,10 @@
     {
      "q": "When magma is heated, which way does it move?",
      "options": [
-      "up",
-      "down"
+      "down",
+      "up"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Heated magma becomes less dense, so it rises (moves up).",
       "zh": "岩浆加热后密度变小，所以上升（向上移动）。"
@@ -5447,11 +5447,11 @@
     {
      "q": "What happens to magma when it cools down?",
      "options": [
-      "It becomes denser and moves down.",
       "It stops being a fluid at once and floats.",
-      "It becomes less dense and moves up."
+      "It becomes less dense and moves up.",
+      "It becomes denser and moves down."
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Cooling makes a fluid denser, so it sinks (moves down).",
       "zh": "变冷让流体密度变大，所以下沉（向下移动）。"
@@ -5506,8 +5506,8 @@
      "q": "On a sunny day at the beach, warm air rises over the land and cool air sinks over the sea, round and round. This is an example of...",
      "options": [
       "convection",
-      "a transform boundary",
-      "subduction"
+      "subduction",
+      "a transform boundary"
      ],
      "answer": 0,
      "why": {
@@ -5534,8 +5534,8 @@
     {
      "q": "help + ful = ?",
      "options": [
-      "helpfull",
       "helpfel",
+      "helpfull",
       "helpful"
      ],
      "answer": 2,
@@ -5563,11 +5563,11 @@
     {
      "q": "\"Careless\" means...",
      "options": [
-      "without care",
       "a lot of cars",
+      "without care",
       "full of care"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "-less means without.",
       "zh": "-less 表示没有。"
@@ -5593,10 +5593,10 @@
      "q": "A broken umbrella is ___ in the rain.",
      "options": [
       "careful",
-      "useless",
-      "useful"
+      "useful",
+      "useless"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "A broken umbrella cannot help you, so it is useless (no use).",
       "zh": "坏伞帮不了你，所以没用（useless）。"
@@ -5621,9 +5621,9 @@
     {
      "q": "What is the opposite of \"hopeful\"?",
      "options": [
-      "hopefull",
+      "hoping",
       "hopeless",
-      "hoping"
+      "hopefull"
      ],
      "answer": 1,
      "why": {
@@ -5650,11 +5650,11 @@
     {
      "q": "The brave cat was ___. It was not scared of the big dog.",
      "options": [
-      "fearful",
       "fearless",
-      "helpless"
+      "helpless",
+      "fearful"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Not scared = without fear = fearless.",
       "zh": "不害怕 = 没有恐惧 = fearless。"
@@ -5680,10 +5680,10 @@
      "q": "What does social hierarchy mean?",
      "options": [
       "a list of cities",
-      "ranking people from top to bottom",
-      "a kind of food"
+      "a kind of food",
+      "ranking people from top to bottom"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "A hierarchy ranks people by status and power.",
       "zh": "等级按地位和权力给人排名。"
@@ -5708,11 +5708,11 @@
     {
      "q": "In Egypt, who had the most power?",
      "options": [
-      "the scribes",
       "the pharaoh",
-      "the farmers"
+      "the farmers",
+      "the scribes"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "The pharaoh had the most power.",
       "zh": "法老权力最大。"
@@ -5737,11 +5737,11 @@
     {
      "q": "Farmers grew all the food. Where were they in the hierarchy?",
      "options": [
-      "near the bottom",
       "at the top",
+      "near the bottom",
       "in the middle"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Farmers were important but had less power.",
       "zh": "农民很重要，但权力小。"
@@ -5766,11 +5766,11 @@
     {
      "q": "Which one is a hereditary position?",
      "options": [
-      "a pharaoh whose son becomes the next pharaoh",
+      "a student who wins a prize",
       "a shop that sells ice cream",
-      "a student who wins a prize"
+      "a pharaoh whose son becomes the next pharaoh"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "The pharaoh’s son took his father’s place.",
       "zh": "法老的儿子接替父亲的位置。"
@@ -5795,11 +5795,11 @@
     {
      "q": "Which of these is about money, power or education?",
      "options": [
+      "social class",
       "latitude",
-      "time zone",
-      "social class"
+      "time zone"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Social class depends on wealth, power and education.",
       "zh": "社会阶层取决于财富、权力和教育。"
@@ -5824,10 +5824,10 @@
     {
      "q": "The mean of 3 and 5 = ?",
      "options": [
-      "4",
-      "8"
+      "8",
+      "4"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "3 + 5 = 8. There are 2 numbers, so 8 ÷ 2 = 4.",
       "zh": "3 + 5 = 8。一共 2 个数，所以 8 ÷ 2 = 4。"
@@ -5847,10 +5847,10 @@
     {
      "q": "The mean of 5, 7 and 9 = ?",
      "options": [
-      "21",
-      "7"
+      "7",
+      "21"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "5 + 7 + 9 = 21. 3 numbers, so 21 ÷ 3 = 7.",
       "zh": "5 + 7 + 9 = 21。3 个数，所以 21 ÷ 3 = 7。"
@@ -5870,10 +5870,10 @@
     {
      "q": "The mean of 1 and 2 = ?",
      "options": [
-      "1.5",
-      "3"
+      "3",
+      "1.5"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "1 + 2 = 3. 3 ÷ 2 = 1.5.",
       "zh": "1 + 2 = 3。3 ÷ 2 = 1.5。"
@@ -5916,10 +5916,10 @@
     {
      "q": "\"Fearless\" means...",
      "options": [
-      "without fear",
-      "full of fear"
+      "full of fear",
+      "without fear"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "-less means without, so fearless means not afraid.",
       "zh": "-less 表示没有，所以 fearless 是不害怕。"
@@ -6194,10 +6194,10 @@
     {
      "q": "What flavour does Daisy get?",
      "options": [
-      "strawberry",
-      "mango"
+      "mango",
+      "strawberry"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Part 2: \"Daisy gets mango tea with pearls.\"",
       "zh": "第 2 部分：\"Daisy gets mango tea with pearls.\""
@@ -6217,10 +6217,10 @@
     {
      "q": "What does Daisy do to help Tom?",
      "options": [
-      "She shares her drink.",
-      "She goes home."
+      "She goes home.",
+      "She shares her drink."
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Part 2: \"Let's share mine,\" she says, and she gets a second straw.",
       "zh": "第 2 部分：\"Let's share mine,\" 她还拿了第二根吸管。"
@@ -6264,10 +6264,10 @@
      "q": "What does the lost boy's mum wear?",
      "options": [
       "blue shoes",
-      "a red hat",
-      "a green bag"
+      "a green bag",
+      "a red hat"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "A red hat.",
       "zh": "一顶红帽子。"
@@ -6293,8 +6293,8 @@
     {
      "q": "Where does Daisy see the red hat?",
      "options": [
-      "in the school",
       "on the bus",
+      "in the school",
       "outside the fruit shop"
      ],
      "answer": 2,
@@ -6323,11 +6323,11 @@
     {
      "q": "What does the mum give Daisy and Tom?",
      "options": [
-      "money",
+      "two free bubble tea coupons",
       "a toy",
-      "two free bubble tea coupons"
+      "money"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Two coupons.",
       "zh": "两张券。"
@@ -6353,11 +6353,11 @@
     {
      "q": "What does 'share' mean?",
      "options": [
+      "to buy",
       "to throw away",
-      "to give some of what you have",
-      "to buy"
+      "to give some of what you have"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Daisy shares her drink.",
       "zh": "Daisy 分享她的饮料。"
@@ -6413,11 +6413,11 @@
     {
      "q": "What kind of person is Daisy in this story?",
      "options": [
+      "kind",
       "rude",
-      "lazy",
-      "kind"
+      "lazy"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "She shares and helps a stranger.",
       "zh": "她分享并帮助陌生人。"
@@ -6443,11 +6443,11 @@
     {
      "q": "Why is the little boy crying?",
      "options": [
-      "He dropped his drink.",
       "He lost his mum.",
+      "He dropped his drink.",
       "He is hungry."
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "He lost his mum in the busy street.",
       "zh": "他在热闹的街上和妈妈走散了。"
@@ -6496,10 +6496,10 @@
     {
      "q": "Fold mountains form when...",
      "options": [
-      "a volcano erupts",
-      "plates push together"
+      "plates push together",
+      "a volcano erupts"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Plates pushing together make the crust fold up.",
       "zh": "板块互相挤压，让地壳向上弯折。"
@@ -6542,10 +6542,10 @@
     {
      "q": "Why are the Himalayas still growing?",
      "options": [
-      "It rains a lot.",
-      "The plates are still pushing."
+      "The plates are still pushing.",
+      "It rains a lot."
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "The plates are still pushing together, so the mountains rise a tiny bit each year.",
       "zh": "板块还在互相挤压，所以山每年升高一点点。"
@@ -6595,11 +6595,11 @@
     {
      "q": "Mount Fuji is a...",
      "options": [
-      "volcanic mountain",
+      "sand dune",
       "block mountain",
-      "sand dune"
+      "volcanic mountain"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Fuji is a volcano.",
       "zh": "富士山是火山。"
@@ -6655,11 +6655,11 @@
     {
      "q": "What is the highest mountain in Thailand?",
      "options": [
-      "Mount Everest",
       "Doi Inthanon",
+      "Mount Everest",
       "Mount Fuji"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Near Chiang Mai.",
       "zh": "在清迈附近。"
@@ -6686,10 +6686,10 @@
      "q": "What happens to the air as you go higher?",
      "options": [
       "it gets hotter",
-      "nothing changes",
-      "it gets colder and thinner"
+      "it gets colder and thinner",
+      "nothing changes"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Higher = colder.",
       "zh": "越高越冷。"
@@ -6715,8 +6715,8 @@
     {
      "q": "Why do yaks have thick fur?",
      "options": [
-      "to swim",
       "to look pretty",
+      "to swim",
       "to keep warm"
      ],
      "answer": 2,
@@ -6745,11 +6745,11 @@
     {
      "q": "What are terraces?",
      "options": [
+      "volcanoes",
       "flat steps cut into a hillside",
-      "mountain animals",
-      "volcanoes"
+      "mountain animals"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "For growing rice and tea.",
       "zh": "用来种水稻和茶。"
@@ -6798,11 +6798,11 @@
     {
      "q": "Specialization means...",
      "options": [
-      "people do different kinds of work",
       "nobody works",
-      "everyone does the same job"
+      "everyone does the same job",
+      "people do different kinds of work"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Each person has their own job.",
       "zh": "每个人有自己的工作。"
@@ -6827,11 +6827,11 @@
     {
      "q": "Who made bowls and jars from clay?",
      "options": [
-      "a scribe",
+      "a potter",
       "a soldier",
-      "a potter"
+      "a scribe"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "A potter works with clay.",
       "zh": "陶工用黏土做东西。"
@@ -6857,10 +6857,10 @@
      "q": "What is barter?",
      "options": [
       "stealing",
-      "buying with gold only",
-      "swapping goods for goods"
+      "swapping goods for goods",
+      "buying with gold only"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Barter is a swap with no money.",
       "zh": "以物换物是不用钱的交换。"
@@ -6885,11 +6885,11 @@
     {
      "q": "What was the first writing in Mesopotamia called?",
      "options": [
+      "emoji",
       "cuneiform",
-      "English",
-      "emoji"
+      "English"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Wedge-shaped marks in clay.",
       "zh": "泥板上的楔形记号。"
@@ -6915,11 +6915,11 @@
     {
      "q": "What did scribes write on in Mesopotamia?",
      "options": [
-      "paper",
       "wet clay",
+      "paper",
       "phones"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "They pressed a reed into clay.",
       "zh": "用芦苇压在泥板上。"
@@ -6945,11 +6945,11 @@
     {
      "q": "Early Chinese writing was carved on...",
      "options": [
-      "bones and shells",
       "glass",
-      "plastic"
+      "plastic",
+      "bones and shells"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Oracle bones.",
       "zh": "甲骨。"
@@ -6976,8 +6976,8 @@
      "q": "Who wrote 282 laws on a stone?",
      "options": [
       "King Hammurabi",
-      "a farmer",
-      "Tom"
+      "Tom",
+      "a farmer"
      ],
      "answer": 0,
      "why": {
@@ -7006,10 +7006,10 @@
      "q": "Why do cities need laws?",
      "options": [
       "to make people sad",
-      "to keep everyone safe and fair",
-      "cities do not need laws"
+      "cities do not need laws",
+      "to keep everyone safe and fair"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Rules help people live together.",
       "zh": "规则帮助人们一起生活。"
@@ -7035,11 +7035,11 @@
     {
      "q": "What were wheels first used for?",
      "options": [
-      "making pots",
       "cars",
+      "making pots",
       "bikes"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "The potter's wheel came first.",
       "zh": "先有陶轮。"
@@ -7065,11 +7065,11 @@
     {
      "q": "What is a canal?",
      "options": [
+      "a law",
       "a channel that carries water",
-      "a kind of cart",
-      "a law"
+      "a kind of cart"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "It brings river water to crops.",
       "zh": "把河水引到庄稼地。"
@@ -7118,10 +7118,10 @@
     {
      "q": "In (2, 7), how far do you go up?",
      "options": [
-      "2",
-      "7"
+      "7",
+      "2"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "The second number goes up: 7.",
       "zh": "第二个数是往上：7。"
@@ -7141,10 +7141,10 @@
     {
      "q": "Which point is 4 across and 3 up?",
      "options": [
-      "(4, 3)",
-      "(3, 4)"
+      "(3, 4)",
+      "(4, 3)"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Across first: (4, 3).",
       "zh": "横的在前：(4, 3)。"
@@ -7187,8 +7187,8 @@
     {
      "q": "Which point is on the x-axis?",
      "options": [
-      "(0, 3)",
       "(2, 2)",
+      "(0, 3)",
       "(4, 0)"
      ],
      "answer": 2,
@@ -7217,8 +7217,8 @@
     {
      "q": "(2, 3) moves 4 to the right. Where is it now?",
      "options": [
-      "(2, 7)",
       "(6, 7)",
+      "(2, 7)",
       "(6, 3)"
      ],
      "answer": 2,
@@ -7270,10 +7270,10 @@
     {
      "q": "Sophie is ___ than her brother.",
      "options": [
-      "tallest",
-      "taller"
+      "taller",
+      "tallest"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Two people with \"than\", so use -er: taller.",
       "zh": "两个人加 \"than\"，所以用 -er：taller。"
@@ -7316,10 +7316,10 @@
     {
      "q": "This is the ___ cat in the shop.",
      "options": [
-      "cutest",
-      "cuter"
+      "cuter",
+      "cutest"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "\"the ___ in the shop\" means of all of them, so -est: cutest.",
       "zh": "\"the ___ in the shop\" 是所有里面最……，所以用 -est：cutest。"
@@ -7339,11 +7339,11 @@
     {
      "q": "A train is ___ than a bus.",
      "options": [
-      "longer",
       "more longer",
-      "longest"
+      "longest",
+      "longer"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "long → longer than.",
       "zh": "long → longer than。"
@@ -7369,11 +7369,11 @@
     {
      "q": "What is the -er form of 'nice'?",
      "options": [
-      "nicer",
       "niceer",
-      "more nice"
+      "more nice",
+      "nicer"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "nice → nicer.",
       "zh": "nice → nicer。"
@@ -7399,11 +7399,11 @@
     {
      "q": "good → better → ___",
      "options": [
-      "goodest",
       "best",
+      "goodest",
       "betterest"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "good, better, best.",
       "zh": "good, better, best。"
@@ -7429,9 +7429,9 @@
     {
      "q": "bad → ___ → worst",
      "options": [
-      "badder",
+      "more bad",
       "worse",
-      "more bad"
+      "badder"
      ],
      "answer": 1,
      "why": {
@@ -7459,11 +7459,11 @@
     {
      "q": "Which is the fastest land animal?",
      "options": [
-      "the cheetah",
       "the sloth",
-      "the tortoise"
+      "the tortoise",
+      "the cheetah"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "About 100 km an hour.",
       "zh": "每小时约 100 千米。"
@@ -7490,8 +7490,8 @@
      "q": "The blue whale is the ___ animal that has ever lived.",
      "options": [
       "biggest",
-      "bigest",
-      "bigger"
+      "bigger",
+      "bigest"
      ],
      "answer": 0,
      "why": {
@@ -7519,11 +7519,11 @@
     {
      "q": "What is the -est form of 'large'?",
      "options": [
+      "most large",
       "largest",
-      "largeest",
-      "most large"
+      "largeest"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "large → largest.",
       "zh": "large → largest。"
@@ -7595,10 +7595,10 @@
     {
      "q": "Wind blows sand across a desert. This is...",
      "options": [
-      "erosion",
-      "weathering"
+      "weathering",
+      "erosion"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Carrying pieces away is erosion.",
       "zh": "把碎块带走是侵蚀。"
@@ -7618,10 +7618,10 @@
     {
      "q": "What is the right order?",
      "options": [
-      "erosion, weathering, deposition",
-      "weathering, erosion, deposition"
+      "weathering, erosion, deposition",
+      "erosion, weathering, deposition"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "First break (weathering), then move (erosion), then drop (deposition).",
       "zh": "先碎（风化），再搬（侵蚀），最后放（沉积）。"
@@ -7641,8 +7641,8 @@
     {
      "q": "How does heat cause weathering?",
      "options": [
-      "heat melts rock into lava",
       "heat makes rock grow",
+      "heat melts rock into lava",
       "rock swells and shrinks until it cracks"
      ],
      "answer": 2,
@@ -7671,11 +7671,11 @@
     {
      "q": "Which rock does rain slowly dissolve?",
      "options": [
-      "limestone",
       "gold",
+      "limestone",
       "glass"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Limestone dissolves into caves.",
       "zh": "石灰岩溶成洞穴。"
@@ -7731,11 +7731,11 @@
     {
      "q": "How does wind wear away rock?",
      "options": [
+      "it adds rock",
       "it blows sand against rock like sandpaper",
-      "it freezes rock",
-      "it adds rock"
+      "it freezes rock"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Sand rubs the rock.",
       "zh": "沙子摩擦岩石。"
@@ -7761,8 +7761,8 @@
     {
      "q": "What can waves carve in cliffs?",
      "options": [
-      "mountains",
       "volcanoes",
+      "mountains",
       "caves and arches"
      ],
      "answer": 2,
@@ -7792,8 +7792,8 @@
      "q": "How do plant roots help stop erosion?",
      "options": [
       "they hold soil together",
-      "they make soil wet",
-      "they eat the soil"
+      "they eat the soil",
+      "they make soil wet"
      ],
      "answer": 0,
      "why": {
@@ -7821,11 +7821,11 @@
     {
      "q": "What can happen when forests are cut down?",
      "options": [
-      "landslides",
       "more snow",
-      "bigger trees"
+      "bigger trees",
+      "landslides"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Soil is washed away.",
       "zh": "土壤被冲走。"
@@ -7920,10 +7920,10 @@
     {
      "q": "What does \"midnight\" mean?",
      "options": [
-      "12 o'clock in the day",
-      "12 o'clock at night"
+      "12 o'clock at night",
+      "12 o'clock in the day"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "midnight = 12 o'clock at night, when the new year starts.",
       "zh": "midnight = 晚上 12 点，新年就从这时开始。"
@@ -7943,8 +7943,8 @@
     {
      "q": "What is Grandma making on New Year's Day?",
      "options": [
-      "a cake",
       "noodles",
+      "a cake",
       "dumplings"
      ],
      "answer": 2,
@@ -7973,11 +7973,11 @@
     {
      "q": "What does 'practice makes perfect' mean?",
      "options": [
-      "if you keep trying, you get better",
       "you must be perfect at once",
+      "if you keep trying, you get better",
       "practice is boring"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Daisy's folds get neat.",
       "zh": "Daisy 包得越来越整齐。"
@@ -8075,10 +8075,10 @@
     {
      "q": "What kind of friend is Daisy in this story?",
      "options": [
-      "mean",
-      "kind"
+      "kind",
+      "mean"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "She shares her drink so Tom is happy again. That is kind.",
       "zh": "她分享自己的饮料，让 Tom 又开心起来。这很善良。"
@@ -8098,11 +8098,11 @@
     {
      "q": "What does the lost boy's mum wear?",
      "options": [
+      "a green bag",
       "blue shoes",
-      "a red hat",
-      "a green bag"
+      "a red hat"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "A red hat.",
       "zh": "一顶红帽子。"
@@ -8128,10 +8128,10 @@
      "q": "Where does Daisy see the red hat?",
      "options": [
       "in the school",
-      "on the bus",
-      "outside the fruit shop"
+      "outside the fruit shop",
+      "on the bus"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Outside the fruit shop.",
       "zh": "水果店外面。"
@@ -8186,10 +8186,10 @@
      "q": "What does 'share' mean?",
      "options": [
       "to throw away",
-      "to give some of what you have",
-      "to buy"
+      "to buy",
+      "to give some of what you have"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Daisy shares her drink.",
       "zh": "Daisy 分享她的饮料。"
@@ -8214,9 +8214,9 @@
     {
      "q": "What is the SETTING of the story?",
      "options": [
-      "a beach",
+      "a school",
       "a bubble tea shop and a busy street",
-      "a school"
+      "a beach"
      ],
      "answer": 1,
      "why": {
@@ -8243,11 +8243,11 @@
     {
      "q": "What kind of person is Daisy in this story?",
      "options": [
-      "rude",
+      "kind",
       "lazy",
-      "kind"
+      "rude"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "She shares and helps a stranger.",
       "zh": "她分享并帮助陌生人。"
@@ -8273,10 +8273,10 @@
      "q": "Why is the little boy crying?",
      "options": [
       "He dropped his drink.",
-      "He lost his mum.",
-      "He is hungry."
+      "He is hungry.",
+      "He lost his mum."
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "He lost his mum in the busy street.",
       "zh": "他在热闹的街上和妈妈走散了。"
@@ -8302,8 +8302,8 @@
      "q": "What is a coupon?",
      "options": [
       "a paper to get something free or cheaper",
-      "a kind of tea",
-      "a hat"
+      "a hat",
+      "a kind of tea"
      ],
      "answer": 0,
      "why": {
@@ -8330,11 +8330,11 @@
     {
      "q": "Which word is the past tense of 'give'?",
      "options": [
+      "given",
       "gave",
-      "gived",
-      "given"
+      "gived"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "give → gave.",
       "zh": "give → gave。"
@@ -8411,10 +8411,10 @@
     {
      "q": "Why is Tom sad?",
      "options": [
-      "He drops his cup.",
-      "He hates bubble tea."
+      "He hates bubble tea.",
+      "He drops his cup."
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "\"Tom trips and drops his cup. Now he has no drink.\"",
       "zh": "\"Tom trips and drops his cup.\" 他没有喝的了。"
@@ -8483,10 +8483,10 @@
     {
      "q": "Mount Everest is in the...",
      "options": [
-      "Ring of Fire",
-      "Himalayas"
+      "Himalayas",
+      "Ring of Fire"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Mount Everest is in the Himalayas.",
       "zh": "珠穆朗玛峰在喜马拉雅山脉。"
@@ -8529,8 +8529,8 @@
     {
      "q": "How do volcanic mountains form?",
      "options": [
-      "plates fold",
       "wind piles up sand",
+      "plates fold",
       "layers of lava cool and build up"
      ],
      "answer": 2,
@@ -8587,11 +8587,11 @@
     {
      "q": "What is a fault?",
      "options": [
+      "a mountain top",
       "a kind of lava",
-      "a crack in the crust",
-      "a mountain top"
+      "a crack in the crust"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Blocks move along faults.",
       "zh": "岩块沿断层移动。"
@@ -8616,11 +8616,11 @@
     {
      "q": "What is the highest mountain in Thailand?",
      "options": [
+      "Mount Fuji",
       "Mount Everest",
-      "Doi Inthanon",
-      "Mount Fuji"
+      "Doi Inthanon"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Near Chiang Mai.",
       "zh": "在清迈附近。"
@@ -8645,11 +8645,11 @@
     {
      "q": "What happens to the air as you go higher?",
      "options": [
-      "it gets hotter",
       "nothing changes",
-      "it gets colder and thinner"
+      "it gets colder and thinner",
+      "it gets hotter"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Higher = colder.",
       "zh": "越高越冷。"
@@ -8674,11 +8674,11 @@
     {
      "q": "Why do yaks have thick fur?",
      "options": [
-      "to swim",
+      "to keep warm",
       "to look pretty",
-      "to keep warm"
+      "to swim"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Mountains are cold.",
       "zh": "山上很冷。"
@@ -8703,11 +8703,11 @@
     {
      "q": "What are terraces?",
      "options": [
-      "flat steps cut into a hillside",
       "mountain animals",
+      "flat steps cut into a hillside",
       "volcanoes"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "For growing rice and tea.",
       "zh": "用来种水稻和茶。"
@@ -8732,11 +8732,11 @@
     {
      "q": "What should you do in an earthquake?",
      "options": [
-      "Drop, Cover, Hold on",
       "run outside fast",
-      "stand by a window"
+      "stand by a window",
+      "Drop, Cover, Hold on"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Get under a table and hold on.",
       "zh": "躲到桌子下抓牢。"
@@ -8761,11 +8761,11 @@
     {
      "q": "Why are there many earthquakes near the Himalayas?",
      "options": [
-      "it is very cold",
+      "plates are still pushing there",
       "there are many yaks",
-      "plates are still pushing there"
+      "it is very cold"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Plates slip suddenly.",
       "zh": "板块突然滑动。"
@@ -8819,10 +8819,10 @@
     {
      "q": "Fold mountains form when plates...",
      "options": [
-      "push together",
-      "stay still"
+      "stay still",
+      "push together"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "When plates push together, the crust folds up into mountains.",
       "zh": "板块互相挤压，地壳向上弯折成山。"
@@ -8891,11 +8891,11 @@
     {
      "q": "Specialization means...",
      "options": [
-      "people do different kinds of work",
+      "everyone does the same job",
       "nobody works",
-      "everyone does the same job"
+      "people do different kinds of work"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Each person has their own job.",
       "zh": "每个人有自己的工作。"
@@ -8921,10 +8921,10 @@
      "q": "Who made bowls and jars from clay?",
      "options": [
       "a scribe",
-      "a soldier",
-      "a potter"
+      "a potter",
+      "a soldier"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "A potter works with clay.",
       "zh": "陶工用黏土做东西。"
@@ -8949,11 +8949,11 @@
     {
      "q": "What is barter?",
      "options": [
+      "swapping goods for goods",
       "stealing",
-      "buying with gold only",
-      "swapping goods for goods"
+      "buying with gold only"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Barter is a swap with no money.",
       "zh": "以物换物是不用钱的交换。"
@@ -9007,11 +9007,11 @@
     {
      "q": "What did scribes write on in Mesopotamia?",
      "options": [
+      "phones",
       "paper",
-      "wet clay",
-      "phones"
+      "wet clay"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "They pressed a reed into clay.",
       "zh": "用芦苇压在泥板上。"
@@ -9036,11 +9036,11 @@
     {
      "q": "Early Chinese writing was carved on...",
      "options": [
+      "plastic",
       "bones and shells",
-      "glass",
-      "plastic"
+      "glass"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Oracle bones.",
       "zh": "甲骨。"
@@ -9094,9 +9094,9 @@
     {
      "q": "Why do cities need laws?",
      "options": [
-      "to make people sad",
+      "cities do not need laws",
       "to keep everyone safe and fair",
-      "cities do not need laws"
+      "to make people sad"
      ],
      "answer": 1,
      "why": {
@@ -9123,11 +9123,11 @@
     {
      "q": "What were wheels first used for?",
      "options": [
-      "making pots",
+      "bikes",
       "cars",
-      "bikes"
+      "making pots"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "The potter's wheel came first.",
       "zh": "先有陶轮。"
@@ -9152,11 +9152,11 @@
     {
      "q": "What is a canal?",
      "options": [
-      "a channel that carries water",
       "a kind of cart",
+      "a channel that carries water",
       "a law"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "It brings river water to crops.",
       "zh": "把河水引到庄稼地。"
@@ -9211,10 +9211,10 @@
      "q": "What is the same then and now?",
      "options": [
       "we still write on clay",
-      "people still trade",
-      "we still use only barter"
+      "we still use only barter",
+      "people still trade"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Trade continues today.",
       "zh": "贸易延续至今。"
@@ -9239,9 +9239,9 @@
     {
      "q": "Where is the best place to build an old city?",
      "options": [
-      "in a desert far from water",
+      "on top of a volcano",
       "near a river",
-      "on top of a volcano"
+      "in a desert far from water"
      ],
      "answer": 1,
      "why": {
@@ -9268,10 +9268,10 @@
     {
      "q": "A scribe is a person who...",
      "options": [
-      "builds boats",
-      "can write and keep records"
+      "can write and keep records",
+      "builds boats"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Scribes wrote and kept records.",
       "zh": "抄写员写字、做记录。"
@@ -9291,10 +9291,10 @@
     {
      "q": "Barter means...",
      "options": [
-      "paying with a coin",
-      "swapping things without money"
+      "swapping things without money",
+      "paying with a coin"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Barter is swapping goods for goods.",
       "zh": "以物换物就是用货物换货物。"
@@ -9386,10 +9386,10 @@
     {
      "q": "What is the origin?",
      "options": [
-      "(1, 1)",
-      "(0, 0)"
+      "(0, 0)",
+      "(1, 1)"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "The origin is where the axes meet: (0, 0).",
       "zh": "原点是两条轴相交的地方：(0, 0)。"
@@ -9438,11 +9438,11 @@
     {
      "q": "(2, 3) moves 4 to the right. Where is it now?",
      "options": [
-      "(2, 7)",
       "(6, 7)",
-      "(6, 3)"
+      "(6, 3)",
+      "(2, 7)"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "2 + 4 = 6.",
       "zh": "2 + 4 = 6。"
@@ -9467,10 +9467,10 @@
     {
      "q": "Why does Daisy stay up late?",
      "options": [
-      "to read a book",
-      "to see the New Year fireworks"
+      "to see the New Year fireworks",
+      "to read a book"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Part 1: it is New Year's Eve and she does not want to miss the fireworks.",
       "zh": "第 1 部分：今天是除夕夜，她不想错过烟花。"
@@ -9490,10 +9490,10 @@
     {
      "q": "What do they shout in the countdown?",
      "options": [
-      "\"Three, two, one... Happy New Year!\"",
-      "\"Good night!\""
+      "\"Good night!\"",
+      "\"Three, two, one... Happy New Year!\""
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Part 2: \"Three, two, one... Happy New Year!\"",
       "zh": "第 2 部分：\"Three, two, one... Happy New Year!\""
@@ -9565,11 +9565,11 @@
     {
      "q": "What does 'practice makes perfect' mean?",
      "options": [
-      "if you keep trying, you get better",
       "you must be perfect at once",
-      "practice is boring"
+      "practice is boring",
+      "if you keep trying, you get better"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Daisy's folds get neat.",
       "zh": "Daisy 包得越来越整齐。"
@@ -9594,11 +9594,11 @@
     {
      "q": "A robot at (1, 1) moves 3 right and 2 up. Where is it?",
      "options": [
-      "(3, 2)",
       "(4, 3)",
-      "(2, 4)"
+      "(2, 4)",
+      "(3, 2)"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "(1 + 3, 1 + 2).",
       "zh": "(1 + 3, 1 + 2)。"
@@ -9624,10 +9624,10 @@
      "q": "In the house picture, which point is the top of the roof?",
      "options": [
       "(2, 0)",
-      "(4, 6)",
-      "(6, 0)"
+      "(6, 0)",
+      "(4, 6)"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "It has the biggest y.",
       "zh": "它的 y 最大。"
@@ -9681,11 +9681,11 @@
     {
      "q": "What is Daisy's new book about?",
      "options": [
-      "a dog",
+      "a girl who sails around the world",
       "fireworks",
-      "a girl who sails around the world"
+      "a dog"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "A sailing adventure.",
       "zh": "航海冒险。"
@@ -9710,11 +9710,11 @@
     {
      "q": "How does Daisy feel when her dumplings get neat?",
      "options": [
+      "scared",
       "angry",
-      "proud",
-      "scared"
+      "proud"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "She improved.",
       "zh": "她进步了。"
@@ -9788,10 +9788,10 @@
     {
      "q": "Which spelling is correct?",
      "options": [
-      "biger",
-      "bigger"
+      "bigger",
+      "biger"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "big is short (b-i-g), so double the g: bigger.",
       "zh": "big 是短词（b-i-g），所以双写 g：bigger。"
@@ -9834,11 +9834,11 @@
     {
      "q": "A train is ___ than a bus.",
      "options": [
-      "longer",
+      "longest",
       "more longer",
-      "longest"
+      "longer"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "long → longer than.",
       "zh": "long → longer than。"
@@ -9863,11 +9863,11 @@
     {
      "q": "What is the -er form of 'nice'?",
      "options": [
-      "nicer",
+      "more nice",
       "niceer",
-      "more nice"
+      "nicer"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "nice → nicer.",
       "zh": "nice → nicer。"
@@ -9950,11 +9950,11 @@
     {
      "q": "Which is the fastest land animal?",
      "options": [
-      "the cheetah",
+      "the tortoise",
       "the sloth",
-      "the tortoise"
+      "the cheetah"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "About 100 km an hour.",
       "zh": "每小时约 100 千米。"
@@ -10008,11 +10008,11 @@
     {
      "q": "What is the -est form of 'large'?",
      "options": [
-      "largest",
       "largeest",
+      "largest",
       "most large"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "large → largest.",
       "zh": "large → largest。"
@@ -10038,8 +10038,8 @@
      "q": "Chiang Mai is ___ than Bangkok in December.",
      "options": [
       "cooler",
-      "coolest",
-      "more cool"
+      "more cool",
+      "coolest"
      ],
      "answer": 0,
      "why": {
@@ -10066,11 +10066,11 @@
     {
      "q": "far → further → ___",
      "options": [
+      "farther most",
       "farest",
-      "furthest",
-      "farther most"
+      "furthest"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "far, further, furthest.",
       "zh": "far, further, furthest。"
@@ -10196,10 +10196,10 @@
     {
      "q": "Ice in a crack makes the rock break. This is...",
      "options": [
-      "weathering",
-      "deposition"
+      "deposition",
+      "weathering"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Breaking rock is weathering.",
       "zh": "让岩石碎裂是风化。"
@@ -10323,8 +10323,8 @@
     {
      "q": "What happens when chalk is put in vinegar?",
      "options": [
-      "it turns to ice",
       "nothing",
+      "it turns to ice",
       "it fizzes and dissolves"
      ],
      "answer": 2,
@@ -10410,11 +10410,11 @@
     {
      "q": "How do plant roots help stop erosion?",
      "options": [
+      "they eat the soil",
       "they hold soil together",
-      "they make soil wet",
-      "they eat the soil"
+      "they make soil wet"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Roots keep soil in place.",
       "zh": "根固定土壤。"
@@ -10468,11 +10468,11 @@
     {
      "q": "Which trees protect Thai beaches from waves?",
      "options": [
-      "mangroves",
       "pine trees",
-      "apple trees"
+      "apple trees",
+      "mangroves"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Their tangled roots.",
       "zh": "交错的根系。"
@@ -10526,11 +10526,11 @@
     {
      "q": "A plant grows out of a crack in a wall. What happens?",
      "options": [
-      "its roots make the crack bigger",
+      "the wall grows",
       "the crack closes",
-      "the wall grows"
+      "its roots make the crack bigger"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Roots weather the wall.",
       "zh": "根让墙风化。"

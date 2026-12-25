@@ -175,10 +175,10 @@
      "q": "How many people does a megacity have?",
      "qzh": "特大城市有多少人？",
      "options": [
-      "more than 10 million",
-      "more than 1 million"
+      "more than 1 million",
+      "more than 10 million"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "more than 10 million": "超过 1000 万",
       "more than 1 million": "超过 100 万"
@@ -246,10 +246,10 @@
      "q": "Which is environmental variation?",
      "qzh": "哪个是环境变异？",
      "options": [
-      "a scar",
-      "blood group"
+      "blood group",
+      "a scar"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "a scar": "伤疤",
       "blood group": "血型"
@@ -294,10 +294,10 @@
      "q": "Who proposed the theory of natural selection?",
      "qzh": "谁提出了自然选择理论？",
      "options": [
-      "Charles Darwin",
-      "Isaac Newton"
+      "Isaac Newton",
+      "Charles Darwin"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "Charles Darwin": "达尔文",
       "Isaac Newton": "牛顿"
@@ -341,12 +341,12 @@
      "q": "Solve 3x + 4 > 19",
      "qzh": "解不等式 3x + 4 > 19",
      "options": [
-      "x > 23/3",
       "x > 15",
       "x > 5",
-      "x = 5"
+      "x = 5",
+      "x > 23/3"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Solve like an equation: 3x > 15, so x > 5.",
       "zh": "像方程一样解：3x > 15，所以 x > 5。"
@@ -371,12 +371,12 @@
      "q": "Solve 5x + 1 > 2x + 13",
      "qzh": "解不等式 5x + 1 > 2x + 13",
      "options": [
-      "x > 12/7",
-      "x > 14/3",
       "x > 4",
-      "x = 4"
+      "x > 12/7",
+      "x = 4",
+      "x > 14/3"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "3x + 1 > 13 → 3x > 12 → x > 4.",
       "zh": "3x + 1 > 13 → 3x > 12 → x > 4。"
@@ -401,12 +401,12 @@
      "q": "Solve 7x + 2 ≤ 3x + 18",
      "qzh": "解不等式 7x + 2 ≤ 3x + 18",
      "options": [
+      "x = 4",
       "x ≤ 1.6",
       "x ≤ 4",
-      "x ≤ 5",
-      "x = 4"
+      "x ≤ 5"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "4x + 2 ≤ 18 → 4x ≤ 16 → x ≤ 4.",
       "zh": "4x + 2 ≤ 18 → 4x ≤ 16 → x ≤ 4。"
@@ -431,12 +431,12 @@
      "q": "Solve 4x + 3 ≥ 23",
      "qzh": "解不等式 4x + 3 ≥ 23",
      "options": [
-      "x ≥ 5",
       "x ≥ 6.5",
+      "x = 5",
       "x ≥ 20",
-      "x = 5"
+      "x ≥ 5"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "Solve like an equation: 4x ≥ 20, so x ≥ 5.",
       "zh": "像方程一样解：4x ≥ 20，所以 x ≥ 5。"
@@ -521,10 +521,10 @@
      "q": "Urbanisation means...",
      "qzh": "城市化是……",
      "options": [
-      "a growing share of people living in cities",
-      "people moving to farms"
+      "people moving to farms",
+      "a growing share of people living in cities"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "a growing share of people living in cities": "住在城市的人所占比例增长",
       "people moving to farms": "人们搬到农场"
@@ -567,10 +567,10 @@
      "q": "How does a Skytrain help a city?",
      "qzh": "轻轨怎样帮助城市？",
      "options": [
-      "Fewer cars, less traffic and pollution",
-      "It makes the city bigger"
+      "It makes the city bigger",
+      "Fewer cars, less traffic and pollution"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "Fewer cars, less traffic and pollution": "车少了，交通和污染减少",
       "It makes the city bigger": "让城市变大"
@@ -639,10 +639,10 @@
      "q": "How many chromosomes are in a normal human body cell?",
      "qzh": "正常人体细胞有多少条染色体？",
      "options": [
-      "46",
-      "23"
+      "23",
+      "46"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "23": "23",
       "46": "46"
@@ -712,11 +712,11 @@
      "qzh": "解不等式 3x + 4 > 19",
      "options": [
       "x > 23/3",
-      "x > 15",
       "x > 5",
-      "x = 5"
+      "x = 5",
+      "x > 15"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Solve like an equation: 3x > 15, so x > 5.",
       "zh": "像方程一样解：3x > 15，所以 x > 5。"
@@ -740,12 +740,12 @@
      "q": "Solve 5x + 1 > 2x + 13",
      "qzh": "解不等式 5x + 1 > 2x + 13",
      "options": [
-      "x > 12/7",
-      "x > 14/3",
       "x > 4",
-      "x = 4"
+      "x = 4",
+      "x > 12/7",
+      "x > 14/3"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "3x + 1 > 13 → 3x > 12 → x > 4.",
       "zh": "3x + 1 > 13 → 3x > 12 → x > 4。"
@@ -770,11 +770,11 @@
      "qzh": "解不等式 7x + 2 ≤ 3x + 18",
      "options": [
       "x ≤ 1.6",
-      "x ≤ 4",
       "x ≤ 5",
+      "x ≤ 4",
       "x = 4"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "4x + 2 ≤ 18 → 4x ≤ 16 → x ≤ 4.",
       "zh": "4x + 2 ≤ 18 → 4x ≤ 16 → x ≤ 4。"
@@ -798,12 +798,12 @@
      "q": "Solve 4x + 3 ≥ 23",
      "qzh": "解不等式 4x + 3 ≥ 23",
      "options": [
-      "x ≥ 5",
+      "x = 5",
       "x ≥ 6.5",
       "x ≥ 20",
-      "x = 5"
+      "x ≥ 5"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "Solve like an equation: 4x ≥ 20, so x ≥ 5.",
       "zh": "像方程一样解：4x ≥ 20，所以 x ≥ 5。"
@@ -828,11 +828,11 @@
      "qzh": "解不等式 5x + 2 ≤ 12",
      "options": [
       "x ≤ 2.8",
-      "x ≤ 10",
       "x = 2",
-      "x ≤ 2"
+      "x ≤ 2",
+      "x ≤ 10"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "Solve like an equation: 5x ≤ 10, so x ≤ 2.",
       "zh": "像方程一样解：5x ≤ 10，所以 x ≤ 2。"
@@ -856,12 +856,12 @@
      "q": "Solve 6x + 4 < 4x + 1",
      "qzh": "解不等式 6x + 4 < 4x + 1",
      "options": [
-      "x < −0.3",
+      "x < −1.5",
       "x < 2.5",
       "x = −1.5",
-      "x < −1.5"
+      "x < −0.3"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
       "en": "2x + 4 < 1 → 2x < -3 → x < −1.5.",
       "zh": "2x + 4 < 1 → 2x < -3 → x < −1.5。"

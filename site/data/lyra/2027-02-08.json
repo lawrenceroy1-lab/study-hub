@@ -311,10 +311,10 @@
      "q": "When reflecting in a diagonal line, a corner moves...",
      "qzh": "沿斜线反射时，顶点……",
      "options": [
-      "diagonally, at a right angle to the line",
-      "straight across, left or right"
+      "straight across, left or right",
+      "diagonally, at a right angle to the line"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "diagonally, at a right angle to the line": "斜着走，与线垂直",
       "straight across, left or right": "横着走，向左或向右"
@@ -335,12 +335,12 @@
      "q": "Reflect the point (2, 5) in y = x. Where does it go?",
      "qzh": "把点 (2, 5) 沿直线 y = x反射。它到哪里？",
      "options": [
+      "(5, 2)",
       "(−5, −2)",
-      "(−2, 5)",
       "(2, −5)",
-      "(5, 2)"
+      "(−2, 5)"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
       "en": "In y = x the two numbers swap places: (2, 5) → (5, 2).",
       "zh": "沿 y = x 反射，两个数交换位置：(2, 5) → (5, 2)。"
@@ -370,12 +370,12 @@
      "q": "Reflect the point (3, 2) in y = −x. Where does it go?",
      "qzh": "把点 (3, 2) 沿直线 y = −x反射。它到哪里？",
      "options": [
-      "(2, 3)",
-      "(−3, −2)",
       "(−2, 3)",
-      "(−2, −3)"
+      "(2, 3)",
+      "(−2, −3)",
+      "(−3, −2)"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "In y = −x the two numbers swap AND both change sign: (3, 2) → (−2, −3).",
       "zh": "沿 y = −x 反射，两个数交换，并且都变号：(3, 2) → (−2, −3)。"
@@ -452,10 +452,10 @@
      "q": "A seesaw has 400 N at 2 m on one side. What force at 4 m on the other side balances it?",
      "qzh": "跷跷板一边 2 m 处有 400 N。另一边 4 m 处要多大的力才平衡？",
      "options": [
-      "200 N",
-      "800 N"
+      "800 N",
+      "200 N"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "200 N": "200 N",
       "800 N": "800 N"
@@ -476,10 +476,10 @@
      "q": "Why does a long crowbar make lifting easier?",
      "qzh": "为什么长撬棍让抬东西更容易？",
      "options": [
-      "A longer distance gives a bigger moment",
-      "It makes the object lighter"
+      "It makes the object lighter",
+      "A longer distance gives a bigger moment"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "A longer distance gives a bigger moment": "距离越长力矩越大",
       "It makes the object lighter": "它让物体变轻"
@@ -523,10 +523,10 @@
      "q": "What kind of line is x = 4?",
      "qzh": "x = 4 是什么样的线？",
      "options": [
-      "vertical",
-      "horizontal"
+      "horizontal",
+      "vertical"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "vertical": "竖直的",
       "horizontal": "水平的"
@@ -547,9 +547,9 @@
      "q": "Reflect (6, 3) in the line x = 2.",
      "qzh": "把 (6, 3) 沿直线 x = 2 反射。",
      "options": [
-      "(−6, 3)",
-      "(6, 1)",
       "(−1, 3)",
+      "(6, 1)",
+      "(−6, 3)",
       "(−2, 3)"
      ],
      "answer": 3,
@@ -581,12 +581,12 @@
      "q": "Reflect (3, 6) in the line y = x.",
      "qzh": "把 (3, 6) 沿直线 y = x 反射。",
      "options": [
+      "(6, 3)",
       "(−6, −3)",
-      "(−3, 6)",
       "(3, −6)",
-      "(6, 3)"
+      "(−3, 6)"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
       "en": "In y = x the two numbers swap places: (3, 6) → (6, 3).",
       "zh": "沿 y = x 反射，两个数交换位置：(3, 6) → (6, 3)。"
@@ -615,12 +615,12 @@
      "q": "Reflect (5, −3) in the x-axis.",
      "qzh": "把 (5, −3) 沿 x 轴反射。",
      "options": [
-      "(5, 3)",
       "(−5, −3)",
-      "(5, 2)",
-      "(−5, 3)"
+      "(−5, 3)",
+      "(5, 3)",
+      "(5, 2)"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "(5, −3) is 3 squares below the x-axis, so the image is 3 above it: y = 3. The x stays 5. Answer: (5, 3).",
       "zh": "(5, −3) 在 the x-axis 的下方 3 格，所以像在它的上方 3 格：y = 3。x 不变，还是 5。答案：(5, 3)。"
@@ -649,12 +649,12 @@
      "q": "Reflect the point (4, −1) in y = 1. Where does it go?",
      "qzh": "把点 (4, −1) 沿直线 y = 1反射。它到哪里？",
      "options": [
-      "(4, 3)",
-      "(4, 1)",
       "(−2, −1)",
-      "(4, 2)"
+      "(4, 2)",
+      "(4, 1)",
+      "(4, 3)"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "(4, −1) is 2 squares below y = 1, so the image is 2 above it: y = 3. The x stays 4. Answer: (4, 3).",
       "zh": "(4, −1) 在 y = 1 的下方 2 格，所以像在它的上方 2 格：y = 3。x 不变，还是 4。答案：(4, 3)。"
@@ -684,12 +684,12 @@
      "q": "Reflect the point (1, 3) in y = −1. Where does it go?",
      "qzh": "把点 (1, 3) 沿直线 y = −1反射。它到哪里？",
      "options": [
-      "(1, −3)",
-      "(1, −5)",
       "(−3, 3)",
-      "(1, −4)"
+      "(1, −4)",
+      "(1, −5)",
+      "(1, −3)"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "(1, 3) is 4 squares above y = −1, so the image is 4 below it: y = −5. The x stays 1. Answer: (1, −5).",
       "zh": "(1, 3) 在 y = −1 的上方 4 格，所以像在它的下方 4 格：y = −5。x 不变，还是 1。答案：(1, −5)。"
@@ -719,12 +719,12 @@
      "q": "Reflect the point (5, 1) in x = 2. Where does it go?",
      "qzh": "把点 (5, 1) 沿直线 x = 2反射。它到哪里？",
      "options": [
-      "(−5, 1)",
       "(5, 3)",
       "(−1, 1)",
+      "(−5, 1)",
       "(0, 1)"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "(5, 1) is 3 squares right of x = 2, so the image is 3 left of it: x = −1. The y stays 1. Answer: (−1, 1).",
       "zh": "(5, 1) 在 x = 2 的右边 3 格，所以像在它的左边 3 格：x = −1。y 不变，还是 1。答案：(−1, 1)。"
@@ -754,12 +754,12 @@
      "q": "Reflect the point (−3, 4) in x = −1. Where does it go?",
      "qzh": "把点 (−3, 4) 沿直线 x = −1反射。它到哪里？",
      "options": [
-      "(3, 4)",
-      "(−3, −6)",
       "(1, 4)",
+      "(−3, −6)",
+      "(3, 4)",
       "(0, 4)"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "(−3, 4) is 2 squares left of x = −1, so the image is 2 right of it: x = 1. The y stays 4. Answer: (1, 4).",
       "zh": "(−3, 4) 在 x = −1 的左边 2 格，所以像在它的右边 2 格：x = 1。y 不变，还是 4。答案：(1, 4)。"
@@ -836,10 +836,10 @@
      "q": "Why does hot air rise?",
      "qzh": "为什么热空气上升？",
      "options": [
-      "It is less dense",
-      "It is heavier"
+      "It is heavier",
+      "It is less dense"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "It is less dense": "它的密度更小",
       "It is heavier": "它更重"
@@ -931,10 +931,10 @@
      "q": "What forms when an arch collapses?",
      "qzh": "拱门坍塌后形成什么？",
      "options": [
-      "a stack",
-      "a bay"
+      "a bay",
+      "a stack"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "a stack": "海蚀柱",
       "a bay": "海湾"
@@ -955,10 +955,10 @@
      "q": "Wooden fences built down a beach to trap sand are...",
      "qzh": "在海滩上修建拦沙的木栅栏是……",
      "options": [
-      "groynes",
-      "sea walls"
+      "sea walls",
+      "groynes"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "groynes": "丁坝",
       "sea walls": "海堤"
@@ -1002,10 +1002,10 @@
      "q": "A corner of A is at x = 1 and the matching corner of B is at x = 5 (same y). What is the mirror line?",
      "qzh": "A 的顶点在 x = 1，B 的对应顶点在 x = 5（y 相同）。镜面线是哪条？",
      "options": [
-      "x = 3",
-      "x = 4"
+      "x = 4",
+      "x = 3"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "Halfway between 1 and 5: (1 + 5) ÷ 2 = 6 ÷ 2 = 3. So the mirror line is x = 3.",
       "zh": "1 和 5 的中间：(1 + 5) ÷ 2 = 6 ÷ 2 = 3。所以镜面线是 x = 3。"
@@ -1046,12 +1046,12 @@
      "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
      "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
      "options": [
+      "y = −1",
       "y = 10",
       "y = −2",
-      "x = −2",
-      "y = −1"
+      "x = −2"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
       "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
@@ -1077,12 +1077,12 @@
      "q": "A corner of shape A is at (−3, 1). The matching corner of shape B is at (−3, −5). Which line was A reflected in?",
      "qzh": "图形 A 的一个顶点在 (−3, 1)，图形 B 的对应顶点在 (−3, −5)。A 是沿哪条线反射的？",
      "options": [
-      "y = −2",
+      "y = −1",
       "y = 6",
       "x = −2",
-      "y = −1"
+      "y = −2"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "The mirror line is halfway between matching corners: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
       "zh": "镜面线在对应顶点的中间：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
@@ -1108,9 +1108,9 @@
      "q": "A corner of shape A is at (1, 4). The matching corner of shape B is at (7, 4). Which line was A reflected in?",
      "qzh": "图形 A 的一个顶点在 (1, 4)，图形 B 的对应顶点在 (7, 4)。A 是沿哪条线反射的？",
      "options": [
-      "x = 6",
-      "x = 4",
       "y = 4",
+      "x = 4",
+      "x = 6",
       "x = 5"
      ],
      "answer": 1,
@@ -1192,11 +1192,11 @@
      "q": "What are the tiny holes on the underside of a leaf called?",
      "qzh": "叶子背面的小孔叫什么？",
      "options": [
+      "roots",
       "stomata",
-      "chloroplasts",
-      "roots"
+      "chloroplasts"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "stomata": "气孔",
       "chloroplasts": "叶绿体",
@@ -1222,11 +1222,11 @@
      "q": "Iodine turns blue-black on a leaf. What does this show?",
      "qzh": "碘液在叶子上变成蓝黑色。这说明什么？",
      "options": [
-      "starch is present",
+      "the leaf is dead",
       "oxygen is present",
-      "the leaf is dead"
+      "starch is present"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "starch is present": "有淀粉",
       "oxygen is present": "有氧气",
@@ -1251,11 +1251,11 @@
     {
      "q": "What is a limiting factor?",
      "options": [
+      "the one in shortest supply that slows the rate",
       "the fastest part",
-      "a type of leaf",
-      "the one in shortest supply that slows the rate"
+      "a type of leaf"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "The shortest supply limits photosynthesis.",
       "zh": "供应最少的因素限制光合作用。"
@@ -1281,11 +1281,11 @@
     {
      "q": "What happens above about 40 °C?",
      "options": [
+      "the plant makes more chlorophyll",
       "enzymes stop working well and the rate falls",
-      "the rate keeps rising",
-      "the plant makes more chlorophyll"
+      "the rate keeps rising"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "High temperature slows it down.",
       "zh": "高温让它变慢。"
@@ -1311,8 +1311,8 @@
     {
      "q": "In the pondweed experiment, what are the bubbles?",
      "options": [
-      "carbon dioxide",
       "air from the tap",
+      "carbon dioxide",
       "oxygen"
      ],
      "answer": 2,
@@ -1342,8 +1342,8 @@
      "q": "The lamp moves further away. What happens to the bubbles?",
      "options": [
       "fewer bubbles",
-      "more bubbles",
-      "no change"
+      "no change",
+      "more bubbles"
      ],
      "answer": 0,
      "why": {
@@ -1371,11 +1371,11 @@
     {
      "q": "Why put a glass of water between lamp and pondweed?",
      "options": [
-      "to give the plant a drink",
       "to make more light",
-      "to keep the temperature the same"
+      "to keep the temperature the same",
+      "to give the plant a drink"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "It absorbs heat from the lamp.",
       "zh": "它吸收灯的热量。"
@@ -1402,10 +1402,10 @@
      "q": "How do farmers speed up photosynthesis in greenhouses?",
      "options": [
       "keep them dark",
-      "add lamps, heat and extra carbon dioxide",
-      "remove all water"
+      "remove all water",
+      "add lamps, heat and extra carbon dioxide"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "They remove limiting factors.",
       "zh": "他们消除限制因素。"
@@ -1432,10 +1432,10 @@
      "q": "Where does about half of Earth's oxygen come from?",
      "options": [
       "volcanoes",
-      "ocean phytoplankton",
-      "cars"
+      "cars",
+      "ocean phytoplankton"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": {
       "en": "Tiny algae make lots of oxygen.",
       "zh": "微小的藻类制造大量氧气。"
@@ -1485,12 +1485,12 @@
      "q": "A triangle has base 10 cm and perpendicular height 6 cm. Find its area.",
      "qzh": "三角形底 10 cm，垂直高 6 cm。求面积。",
      "options": [
-      "60 cm²",
-      "30 cm²",
       "16 cm²",
-      "8 cm²"
+      "60 cm²",
+      "8 cm²",
+      "30 cm²"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "Area = base × height ÷ 2 = 10 × 6 ÷ 2 = 60 ÷ 2 = 30 cm².",
       "zh": "面积 = 底 × 高 ÷ 2 = 10 × 6 ÷ 2 = 60 ÷ 2 = 30 cm²。"
@@ -1515,12 +1515,12 @@
      "q": "An L-shape is a 10 cm by 8 cm rectangle with a 4 cm by 3 cm rectangle cut out of one corner. Find its area.",
      "qzh": "一个 L 形是从 10 cm × 8 cm 的长方形的一个角切掉 4 cm × 3 cm 的长方形。求面积。",
      "options": [
-      "80 cm²",
-      "92 cm²",
       "68 cm²",
-      "36 cm²"
+      "80 cm²",
+      "36 cm²",
+      "92 cm²"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Big rectangle: 10 × 8 = 80 cm². Cut-out: 4 × 3 = 12 cm². Area = 80 − 12 = 68 cm².",
       "zh": "大长方形：10 × 8 = 80 cm²。切掉：4 × 3 = 12 cm²。面积 = 80 − 12 = 68 cm²。"
@@ -1546,9 +1546,9 @@
      "qzh": "求长 12 cm、宽 5 cm 的长方形面积。",
      "options": [
       "34 cm²",
-      "17 cm²",
+      "60 cm",
       "60 cm²",
-      "60 cm"
+      "17 cm²"
      ],
      "answer": 2,
      "why": {
@@ -1575,12 +1575,12 @@
      "q": "A trapezium has parallel sides 5 cm and 9 cm and height 4 cm. Find its area.",
      "qzh": "梯形的平行边是 5 cm 和 9 cm，高 4 cm。求面积。",
      "options": [
-      "56 cm²",
-      "180 cm²",
       "19 cm²",
-      "28 cm²"
+      "28 cm²",
+      "56 cm²",
+      "180 cm²"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": {
       "en": "Area = (a + b) × h ÷ 2 = (5 + 9) × 4 ÷ 2 = 14 × 4 ÷ 2 = 28 cm².",
       "zh": "面积 = (a + b) × h ÷ 2 = (5 + 9) × 4 ÷ 2 = 14 × 4 ÷ 2 = 28 cm²。"
@@ -1607,8 +1607,8 @@
      "options": [
       "66 cm²",
       "33 cm²",
-      "144 cm²",
-      "17 cm²"
+      "17 cm²",
+      "144 cm²"
      ],
      "answer": 1,
      "why": {
@@ -1682,10 +1682,10 @@
      "q": "Why do leaves have drip tips?",
      "qzh": "为什么叶子有滴水叶尖？",
      "options": [
-      "to let heavy rain run off",
-      "to catch insects"
+      "to catch insects",
+      "to let heavy rain run off"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "to let heavy rain run off": "让大雨流走",
       "to catch insects": "捉昆虫"
@@ -1783,12 +1783,12 @@
      "q": "Reflect the point (2, 5) in y = x. Where does it go?",
      "qzh": "把点 (2, 5) 沿直线 y = x反射。它到哪里？",
      "options": [
-      "(−5, −2)",
-      "(−2, 5)",
       "(2, −5)",
-      "(5, 2)"
+      "(5, 2)",
+      "(−2, 5)",
+      "(−5, −2)"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": {
       "en": "In y = x the two numbers swap places: (2, 5) → (5, 2).",
       "zh": "沿 y = x 反射，两个数交换位置：(2, 5) → (5, 2)。"
@@ -1817,12 +1817,12 @@
      "q": "Reflect the point (3, 2) in y = −x. Where does it go?",
      "qzh": "把点 (3, 2) 沿直线 y = −x反射。它到哪里？",
      "options": [
-      "(2, 3)",
-      "(−3, −2)",
       "(−2, 3)",
-      "(−2, −3)"
+      "(−3, −2)",
+      "(−2, −3)",
+      "(2, 3)"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "In y = −x the two numbers swap AND both change sign: (3, 2) → (−2, −3).",
       "zh": "沿 y = −x 反射，两个数交换，并且都变号：(3, 2) → (−2, −3)。"
@@ -1877,10 +1877,10 @@
      "q": "A 10 N force acts 0.5 m from a pivot. Moment = ?",
      "qzh": "10 N 的力作用在离支点 0.5 m 处。力矩 = ？",
      "options": [
-      "5 N m",
-      "20 N m"
+      "20 N m",
+      "5 N m"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "5 N m": "5 N m",
       "20 N m": "20 N m"
@@ -1996,11 +1996,11 @@
      "qzh": "把 (6, 3) 沿直线 x = 2 反射。",
      "options": [
       "(−6, 3)",
-      "(6, 1)",
+      "(−2, 3)",
       "(−1, 3)",
-      "(−2, 3)"
+      "(6, 1)"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": {
       "en": "(6, 3) is 4 squares right of x = 2, so the image is 4 left of it: x = −2. The y stays 3. Answer: (−2, 3).",
       "zh": "(6, 3) 在 x = 2 的右边 4 格，所以像在它的左边 4 格：x = −2。y 不变，还是 3。答案：(−2, 3)。"
@@ -2028,12 +2028,12 @@
      "q": "Reflect (3, 6) in the line y = x.",
      "qzh": "把 (3, 6) 沿直线 y = x 反射。",
      "options": [
-      "(−6, −3)",
-      "(−3, 6)",
       "(3, −6)",
-      "(6, 3)"
+      "(−3, 6)",
+      "(6, 3)",
+      "(−6, −3)"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "In y = x the two numbers swap places: (3, 6) → (6, 3).",
       "zh": "沿 y = x 反射，两个数交换位置：(3, 6) → (6, 3)。"
@@ -2061,12 +2061,12 @@
      "q": "Reflect (5, −3) in the x-axis.",
      "qzh": "把 (5, −3) 沿 x 轴反射。",
      "options": [
-      "(5, 3)",
+      "(−5, 3)",
       "(−5, −3)",
       "(5, 2)",
-      "(−5, 3)"
+      "(5, 3)"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "(5, −3) is 3 squares below the x-axis, so the image is 3 above it: y = 3. The x stays 5. Answer: (5, 3).",
       "zh": "(5, −3) 在 the x-axis 的下方 3 格，所以像在它的上方 3 格：y = 3。x 不变，还是 5。答案：(5, 3)。"
@@ -2094,12 +2094,12 @@
      "q": "Reflect the point (4, −1) in y = 1. Where does it go?",
      "qzh": "把点 (4, −1) 沿直线 y = 1反射。它到哪里？",
      "options": [
-      "(4, 3)",
-      "(4, 1)",
+      "(4, 2)",
       "(−2, −1)",
-      "(4, 2)"
+      "(4, 1)",
+      "(4, 3)"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": {
       "en": "(4, −1) is 2 squares below y = 1, so the image is 2 above it: y = 3. The x stays 4. Answer: (4, 3).",
       "zh": "(4, −1) 在 y = 1 的下方 2 格，所以像在它的上方 2 格：y = 3。x 不变，还是 4。答案：(4, 3)。"
@@ -2128,10 +2128,10 @@
      "q": "Why do pans have plastic handles?",
      "qzh": "为什么锅有塑料把手？",
      "options": [
-      "Plastic is an insulator",
-      "Plastic is a conductor"
+      "Plastic is a conductor",
+      "Plastic is an insulator"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "Plastic is an insulator": "塑料是绝热体",
       "Plastic is a conductor": "塑料是导体"
@@ -2174,10 +2174,10 @@
      "q": "How does heat from the Sun reach Earth?",
      "qzh": "太阳的热怎样到达地球？",
      "options": [
-      "radiation",
-      "conduction"
+      "conduction",
+      "radiation"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "radiation": "辐射",
       "conduction": "传导"
@@ -2223,10 +2223,10 @@
      "q": "Pebbles becoming smaller and rounder is...",
      "qzh": "卵石变得更小更圆是……",
      "options": [
-      "attrition",
-      "abrasion"
+      "abrasion",
+      "attrition"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "attrition": "磨损",
       "abrasion": "磨蚀"
@@ -2337,10 +2337,10 @@
      "q": "Which answer describes the reflection fully?",
      "qzh": "哪个答案描述得完整？",
      "options": [
-      "Shape A has been reflected in the line y = −2 to give shape B.",
-      "Shape A has been flipped to give shape B."
+      "Shape A has been flipped to give shape B.",
+      "Shape A has been reflected in the line y = −2 to give shape B."
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "Shape A has been reflected in the line y = −2 to give shape B.": "图形 A 沿直线 y = −2 反射得到图形 B。",
       "Shape A has been flipped to give shape B.": "图形 A 翻过来得到图形 B。"
@@ -2360,12 +2360,12 @@
      "q": "A corner of shape A is at (2, 3). The matching corner of shape B is at (2, −7). Which line was A reflected in?",
      "qzh": "图形 A 的一个顶点在 (2, 3)，图形 B 的对应顶点在 (2, −7)。A 是沿哪条线反射的？",
      "options": [
+      "y = −1",
       "y = 10",
-      "y = −2",
       "x = −2",
-      "y = −1"
+      "y = −2"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": {
       "en": "The mirror line is halfway between matching corners: (3 + (−7)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
       "zh": "镜面线在对应顶点的中间：(3 + (−7)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
@@ -2390,12 +2390,12 @@
      "q": "A corner of shape A is at (−3, 1). The matching corner of shape B is at (−3, −5). Which line was A reflected in?",
      "qzh": "图形 A 的一个顶点在 (−3, 1)，图形 B 的对应顶点在 (−3, −5)。A 是沿哪条线反射的？",
      "options": [
-      "y = −2",
-      "y = 6",
       "x = −2",
+      "y = 6",
+      "y = −2",
       "y = −1"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "The mirror line is halfway between matching corners: (1 + (−5)) ÷ 2 = −4 ÷ 2 = −2. So the line is y = −2. Full answer: Shape A has been reflected in the line y = −2 to give shape B.",
       "zh": "镜面线在对应顶点的中间：(1 + (−5)) ÷ 2 = −4 ÷ 2 = −2。所以是 y = −2。完整答案：Shape A has been reflected in the line y = −2 to give shape B。"
@@ -2422,8 +2422,8 @@
      "options": [
       "x = 6",
       "x = 4",
-      "y = 4",
-      "x = 5"
+      "x = 5",
+      "y = 4"
      ],
      "answer": 1,
      "why": {
@@ -2450,12 +2450,12 @@
      "q": "A corner of shape A is at (−4, −3). The matching corner of shape B is at (2, −3). Which line was A reflected in?",
      "qzh": "图形 A 的一个顶点在 (−4, −3)，图形 B 的对应顶点在 (2, −3)。A 是沿哪条线反射的？",
      "options": [
-      "x = 6",
       "y = −1",
-      "x = 0",
-      "x = −1"
+      "x = 6",
+      "x = −1",
+      "x = 0"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": {
       "en": "The mirror line is halfway between matching corners: (−4 + 2) ÷ 2 = −2 ÷ 2 = −1. So the line is x = −1. Full answer: Shape A has been reflected in the line x = −1 to give shape B.",
       "zh": "镜面线在对应顶点的中间：(−4 + 2) ÷ 2 = −2 ÷ 2 = −1。所以是 x = −1。完整答案：Shape A has been reflected in the line x = −1 to give shape B。"
@@ -2506,11 +2506,11 @@
      "q": "Which gas do plants take in for photosynthesis?",
      "qzh": "植物进行光合作用时吸入哪种气体？",
      "options": [
-      "carbon dioxide",
       "oxygen",
+      "carbon dioxide",
       "nitrogen"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "carbon dioxide": "二氧化碳",
       "oxygen": "氧气",
@@ -2536,8 +2536,8 @@
      "qzh": "叶子背面的小孔叫什么？",
      "options": [
       "stomata",
-      "chloroplasts",
-      "roots"
+      "roots",
+      "chloroplasts"
      ],
      "answer": 0,
      "ozh": {
@@ -2564,11 +2564,11 @@
      "q": "Iodine turns blue-black on a leaf. What does this show?",
      "qzh": "碘液在叶子上变成蓝黑色。这说明什么？",
      "options": [
-      "starch is present",
       "oxygen is present",
-      "the leaf is dead"
+      "the leaf is dead",
+      "starch is present"
      ],
-     "answer": 0,
+     "answer": 2,
      "ozh": {
       "starch is present": "有淀粉",
       "oxygen is present": "有氧气",
@@ -2592,8 +2592,8 @@
     {
      "q": "What is a limiting factor?",
      "options": [
-      "the fastest part",
       "a type of leaf",
+      "the fastest part",
       "the one in shortest supply that slows the rate"
      ],
      "answer": 2,
@@ -2621,11 +2621,11 @@
     {
      "q": "What happens above about 40 °C?",
      "options": [
-      "enzymes stop working well and the rate falls",
       "the rate keeps rising",
+      "enzymes stop working well and the rate falls",
       "the plant makes more chlorophyll"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": {
       "en": "High temperature slows it down.",
       "zh": "高温让它变慢。"
@@ -2650,11 +2650,11 @@
     {
      "q": "Why does photosynthesis help slow climate change?",
      "options": [
+      "it takes carbon dioxide out of the air",
       "it makes the sun cooler",
-      "it adds carbon dioxide",
-      "it takes carbon dioxide out of the air"
+      "it adds carbon dioxide"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": {
       "en": "Plants store carbon in their bodies.",
       "zh": "植物把碳储存在身体里。"
@@ -2679,11 +2679,11 @@
     {
      "q": "What were coal and oil made from?",
      "options": [
-      "melted rock",
       "ancient plants",
+      "melted rock",
       "seawater"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Plants that photosynthesised millions of years ago.",
       "zh": "几百万年前进行光合作用的植物。"
@@ -2709,10 +2709,10 @@
      "q": "On a graph, the rate stops rising as light increases. Why?",
      "options": [
       "the plant died",
-      "light stopped working",
-      "another factor is now limiting"
+      "another factor is now limiting",
+      "light stopped working"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": {
       "en": "Carbon dioxide or temperature now limits it.",
       "zh": "现在是二氧化碳或温度在限制它。"
@@ -2764,9 +2764,9 @@
      "q": "A triangle has base 10 cm and perpendicular height 6 cm. Find its area.",
      "qzh": "三角形底 10 cm，垂直高 6 cm。求面积。",
      "options": [
-      "60 cm²",
-      "30 cm²",
       "16 cm²",
+      "30 cm²",
+      "60 cm²",
       "8 cm²"
      ],
      "answer": 1,
@@ -2793,12 +2793,12 @@
      "q": "An L-shape is a 10 cm by 8 cm rectangle with a 4 cm by 3 cm rectangle cut out of one corner. Find its area.",
      "qzh": "一个 L 形是从 10 cm × 8 cm 的长方形的一个角切掉 4 cm × 3 cm 的长方形。求面积。",
      "options": [
-      "80 cm²",
+      "36 cm²",
       "92 cm²",
-      "68 cm²",
-      "36 cm²"
+      "80 cm²",
+      "68 cm²"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "Big rectangle: 10 × 8 = 80 cm². Cut-out: 4 × 3 = 12 cm². Area = 80 − 12 = 68 cm².",
       "zh": "大长方形：10 × 8 = 80 cm²。切掉：4 × 3 = 12 cm²。面积 = 80 − 12 = 68 cm²。"
@@ -2822,10 +2822,10 @@
      "q": "Find the area of a rectangle 12 cm long and 5 cm wide.",
      "qzh": "求长 12 cm、宽 5 cm 的长方形面积。",
      "options": [
+      "60 cm",
       "34 cm²",
-      "17 cm²",
       "60 cm²",
-      "60 cm"
+      "17 cm²"
      ],
      "answer": 2,
      "why": {
@@ -2851,12 +2851,12 @@
      "q": "A trapezium has parallel sides 5 cm and 9 cm and height 4 cm. Find its area.",
      "qzh": "梯形的平行边是 5 cm 和 9 cm，高 4 cm。求面积。",
      "options": [
+      "28 cm²",
       "56 cm²",
       "180 cm²",
-      "19 cm²",
-      "28 cm²"
+      "19 cm²"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": {
       "en": "Area = (a + b) × h ÷ 2 = (5 + 9) × 4 ÷ 2 = 14 × 4 ÷ 2 = 28 cm².",
       "zh": "面积 = (a + b) × h ÷ 2 = (5 + 9) × 4 ÷ 2 = 14 × 4 ÷ 2 = 28 cm²。"
@@ -2880,12 +2880,12 @@
      "q": "A trapezium has parallel sides 3 cm and 8 cm and height 6 cm. Find its area.",
      "qzh": "梯形的平行边是 3 cm 和 8 cm，高 6 cm。求面积。",
      "options": [
-      "66 cm²",
       "33 cm²",
+      "17 cm²",
       "144 cm²",
-      "17 cm²"
+      "66 cm²"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": {
       "en": "Area = (a + b) × h ÷ 2 = (3 + 8) × 6 ÷ 2 = 11 × 6 ÷ 2 = 33 cm².",
       "zh": "面积 = (a + b) × h ÷ 2 = (3 + 8) × 6 ÷ 2 = 11 × 6 ÷ 2 = 33 cm²。"
@@ -2909,10 +2909,10 @@
      "q": "Where are tropical rainforests found?",
      "qzh": "热带雨林在哪里？",
      "options": [
-      "near the Equator",
-      "near the poles"
+      "near the poles",
+      "near the Equator"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "near the Equator": "赤道附近",
       "near the poles": "两极附近"
@@ -2955,10 +2955,10 @@
      "q": "Which product causes much deforestation in South-East Asia?",
      "qzh": "哪种产品在东南亚造成大量森林砍伐？",
      "options": [
-      "palm oil",
-      "wool"
+      "wool",
+      "palm oil"
      ],
-     "answer": 0,
+     "answer": 1,
      "ozh": {
       "palm oil": "棕榈油",
       "wool": "羊毛"
@@ -2978,12 +2978,12 @@
      "q": "A trapezium has parallel sides 6 cm and 10 cm and height 5 cm. Find its area.",
      "qzh": "梯形的平行边是 6 cm 和 10 cm，高 5 cm。求面积。",
      "options": [
-      "40 cm²",
+      "25 cm²",
       "80 cm²",
-      "300 cm²",
-      "25 cm²"
+      "40 cm²",
+      "300 cm²"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": {
       "en": "Area = (a + b) × h ÷ 2 = (6 + 10) × 5 ÷ 2 = 16 × 5 ÷ 2 = 40 cm².",
       "zh": "面积 = (a + b) × h ÷ 2 = (6 + 10) × 5 ÷ 2 = 16 × 5 ÷ 2 = 40 cm²。"
@@ -3007,12 +3007,12 @@
      "q": "A parallelogram has base 12 cm, perpendicular height 6 cm and slanted side 7 cm. Find its area.",
      "qzh": "平行四边形底 12 cm，垂直高 6 cm，斜边 7 cm。求面积。",
      "options": [
-      "84 cm²",
       "36 cm²",
-      "72 cm²",
-      "38 cm²"
+      "84 cm²",
+      "38 cm²",
+      "72 cm²"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "Area = base × perpendicular height = 12 × 6 = 72 cm².",
       "zh": "面积 = 底 × 垂直高 = 12 × 6 = 72 cm²。"
@@ -3038,10 +3038,10 @@
      "options": [
       "108 cm²",
       "21 cm²",
-      "54 cm²",
-      "10.5 cm²"
+      "10.5 cm²",
+      "54 cm²"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": {
       "en": "Area = base × height ÷ 2 = 12 × 9 ÷ 2 = 108 ÷ 2 = 54 cm².",
       "zh": "面积 = 底 × 高 ÷ 2 = 12 × 9 ÷ 2 = 108 ÷ 2 = 54 cm²。"
@@ -3065,8 +3065,8 @@
      "q": "An L-shape is a 8 cm by 7 cm rectangle with a 3 cm by 2 cm rectangle cut out of one corner. Find its area.",
      "qzh": "一个 L 形是从 8 cm × 7 cm 的长方形的一个角切掉 3 cm × 2 cm 的长方形。求面积。",
      "options": [
-      "56 cm²",
       "62 cm²",
+      "56 cm²",
       "50 cm²",
       "30 cm²"
      ],
@@ -3095,9 +3095,9 @@
      "qzh": "求长 15 cm、宽 4 cm 的长方形面积。",
      "options": [
       "60 cm²",
-      "38 cm²",
+      "60 cm",
       "19 cm²",
-      "60 cm"
+      "38 cm²"
      ],
      "answer": 0,
      "why": {
