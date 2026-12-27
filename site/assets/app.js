@@ -2114,10 +2114,11 @@
 
   function dayQuizName(a) {
     var daily = /^Day quiz/.test((a.title && a.title.en) || '');
+    if (a.displayTitle) return tx(a.displayTitle);
     return L(daily ? 'Day quiz' : 'Class quiz', daily ? '今日小测' : '课堂小测');
   }
   function dayQuizIntro(a, count) {
-    var n = Math.max(0, (a.newQs || 0) - ((a.questions || []).length - count));
+    var n = a.priorNewQs != null && count === a.priorQuestionCount ? a.priorNewQs : Math.max(0, (a.newQs || 0) - ((a.questions || []).length - count));
     return { en: 'Questions from the modules you studied today' + (n ? ', plus ' + n + ' new question' + (n === 1 ? '' : 's') : '') + '. Answer on your own first. The ones you get wrong come back at the end.',
       zh: '今天学过的单元的题目' + (n ? '，再加 ' + n + ' 道新题' : '') + '。先自己作答。做错的题最后会再出现。' };
   }
@@ -3390,6 +3391,10 @@
       /* Reviewed exact variants, including the translated correct choice, are safe; never match a distractor. */
       var normalize = function (t) { return String(t).trim().toLowerCase().replace(/\s+/g, ' '); };
       var typed = normalize(text), wrongVariants = others(q.answer).reduce(function (out, o) { return out.concat([o, q.ozh && q.ozh[o] || o]); }, []);
+      /* Reject a precise translated distractor before permissive numeric matching drops its direction or unit. */
+      var exactChoices = ops.map(function(o,j){return normalize(o) === typed || (q.ozh && q.ozh[o] && normalize(q.ozh[o]) === typed) ? j : -1;}).filter(function(j){return j >= 0;});
+      if (exactChoices.length === 1) return exactChoices[0];
+      if (exactChoices.length > 1) return -1;
       if (variants.some(function (v) { return normalize(v) === typed; }) && !wrongVariants.some(function (v) { return normalize(v) === typed; })) return q.answer;
       if (AnswerCheck.match(text, ops[q.answer], { wrongs: others(q.answer), alts: variants })) return q.answer;
       for (var j = 0; j < ops.length; j++) if (j !== q.answer && AnswerCheck.match(text, ops[j], { wrongs: others(j) })) return j;

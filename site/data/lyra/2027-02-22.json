@@ -24,8 +24,8 @@
     "l-20270222-day"
    ],
    "message": {
-    "en": "⏱ About 8 minutes. 1) Geography: Urbanisation and Megacities: read the pages (about 4 min), then the 3-question quiz. 2) Day quiz: 3 questions, 5 from each module.",
-    "zh": "⏱ 大约 8 分钟。1）地理：城市化和特大城市：读页面（大约 4 分钟），然后做 3 道题的小测。2）今日小测：3 道题，每个单元 5 道。"
+    "en": "⏱ About 12 minutes. 1) Geography: Urbanisation and Megacities: read the pages (about 4 min), then the 5-question quiz. 2) Day quiz: 10 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 12 分钟。 1）地理：城市化和特大城市：读页面（大约 4 分钟），然后做 5 道题的小测。 2）今日小测：10 道题，每个单元 5 道再加 5 道新题。"
    },
    "modules": [
     {
@@ -40,7 +40,7 @@
      "quiz": "lt-20270222-1",
      "words": true,
      "read": 4,
-     "min": 6
+     "min": 7
     }
    ]
   },
@@ -59,8 +59,8 @@
     "l-20270223-day"
    ],
    "message": {
-    "en": "⏱ About 8 minutes. 1) Science: Variation and Inheritance: read the pages (about 4 min), then the 3-question quiz. 2) Day quiz: 3 questions, 5 from each module.",
-    "zh": "⏱ 大约 8 分钟。1）科学：变异和遗传：读页面（大约 4 分钟），然后做 3 道题的小测。2）今日小测：3 道题，每个单元 5 道。"
+    "en": "⏱ About 12 minutes. 1) Science: Variation and Inheritance: read the pages (about 4 min), then the 5-question quiz. 2) Day quiz: 10 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 12 分钟。 1）科学：变异和遗传：读页面（大约 4 分钟），然后做 5 道题的小测。 2）今日小测：10 道题，每个单元 5 道再加 5 道新题。"
    },
    "modules": [
     {
@@ -75,7 +75,7 @@
      "quiz": "lt-20270223-1",
      "words": true,
      "read": 4,
-     "min": 6
+     "min": 7
     }
    ]
   },
@@ -94,8 +94,8 @@
     "l-20270224-day"
    ],
    "message": {
-    "en": "⏱ About 9 minutes. 1) Maths: Solve Inequalities: read the pages (about 3 min), then the 5-question quiz. 2) Class quiz: 6 questions, 5 from each module plus 1 new ones.",
-    "zh": "⏱ 大约 9 分钟。1）数学：解不等式：读页面（大约 3 分钟），然后做 5 道题的小测。2）课堂小测：6 道题，每个单元 5 道再加 1 道新题。"
+    "en": "⏱ About 11 minutes. 1) Maths: Solve Inequalities: read the pages (about 3 min), then the 5-question quiz. 2) Class quiz: 10 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 11 分钟。 1）数学：解不等式：读页面（大约 3 分钟），然后做 5 道题的小测。 2）课堂小测：10 道题，每个单元 5 道再加 5 道新题。"
    },
    "modules": [
     {
@@ -218,12 +218,99 @@
       }
      },
      "auto": true
+    },
+    {
+     "id": "lyra-20270222-rural-migration",
+     "source": {
+      "chapter": "GE14",
+      "page": 1
+     },
+     "q": "Which change directly increases the share of people living in urban areas?",
+     "qzh": "哪种变化直接增加居住在城市地区的人口比例？",
+     "options": [
+      "people moving from towns to farms",
+      "roads becoming shorter",
+      "people moving from rural areas to towns",
+      "rivers changing course"
+     ],
+     "ozh": {
+      "people moving from rural areas to towns": "人们从农村迁往城镇",
+      "people moving from towns to farms": "人们从城镇搬到农场",
+      "roads becoming shorter": "道路变短",
+      "rivers changing course": "河流改道"
+     },
+     "answer": 2,
+     "why": {
+      "en": "Rural-urban migration moves people into urban areas.",
+      "zh": "农村向城市迁移将人口带入城市地区。"
+     },
+     "wrong": {
+      "people moving from towns to farms": {
+       "en": "That moves people out of urban areas.",
+       "zh": "这使人口离开城市地区。"
+      },
+      "roads becoming shorter": {
+       "en": "Road length is not itself the urban population share.",
+       "zh": "道路长度本身不是城市人口比例。"
+      },
+      "rivers changing course": {
+       "en": "A river changing direction does not directly determine urbanisation.",
+       "zh": "河流改道不直接决定城市化。"
+      }
+     },
+     "answerVariants": [
+      "人们从农村迁往城镇"
+     ]
+    },
+    {
+     "id": "lyra-20270222-metro-area",
+     "source": {
+      "chapter": "GE14",
+      "page": 2
+     },
+     "q": "What is included in a city's metropolitan area in the lesson?",
+     "qzh": "本课所说的城市都市区包括什么？",
+     "options": [
+      "only the central square",
+      "only distant farms",
+      "every city in the country",
+      "the city and its suburbs"
+     ],
+     "ozh": {
+      "the city and its suburbs": "城市及其郊区",
+      "only the central square": "仅中心广场",
+      "only distant farms": "仅远处农场",
+      "every city in the country": "全国所有城市"
+     },
+     "answer": 3,
+     "why": {
+      "en": "A metro area includes the city together with surrounding connected suburbs.",
+      "zh": "都市区包括城市和周围相连的郊区。"
+     },
+     "wrong": {
+      "only the central square": {
+       "en": "The metropolitan area is much larger than one square.",
+       "zh": "都市区远大于一个广场。"
+      },
+      "only distant farms": {
+       "en": "The metro area centres on the city and suburbs.",
+       "zh": "都市区以城市和郊区为中心。"
+      },
+      "every city in the country": {
+       "en": "A metropolitan area concerns one city region.",
+       "zh": "都市区指一个城市区域。"
+      }
+     },
+     "answerVariants": [
+      "城市及其郊区"
+     ]
     }
    ],
    "subtitle": {
-    "en": "3 questions, try as often as you like",
-    "zh": "3 道题，可以做很多次"
-   }
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "priorQuestionCount": 3
   },
   {
    "id": "lt-20270223-1",
@@ -313,12 +400,99 @@
       }
      },
      "auto": true
+    },
+    {
+     "id": "lyra-20270223-height-both",
+     "source": {
+      "chapter": "F6",
+      "page": 1
+     },
+     "q": "Which example can depend on both inherited genes and the environment?",
+     "qzh": "哪个例子可能同时受遗传基因和环境影响？",
+     "options": [
+      "blood group alone",
+      "a scar from injury",
+      "height",
+      "a language learned at school"
+     ],
+     "ozh": {
+      "height": "身高",
+      "blood group alone": "仅血型",
+      "a scar from injury": "受伤留下的伤疤",
+      "a language learned at school": "在学校学习的语言"
+     },
+     "answer": 2,
+     "why": {
+      "en": "Height can depend on inherited traits and nutrition or other environmental conditions.",
+      "zh": "身高可能受遗传特征和营养等环境条件影响。"
+     },
+     "wrong": {
+      "blood group alone": {
+       "en": "Blood group is primarily inherited.",
+       "zh": "血型主要由遗传决定。"
+      },
+      "a scar from injury": {
+       "en": "The scar results from the environment.",
+       "zh": "伤疤由环境造成。"
+      },
+      "a language learned at school": {
+       "en": "Language learned from surroundings is an environmental feature.",
+       "zh": "从周围环境学到的语言属于环境特征。"
+      }
+     },
+     "answerVariants": [
+      "身高"
+     ]
+    },
+    {
+     "id": "lyra-20270223-gene-definition",
+     "source": {
+      "chapter": "F6",
+      "page": 2
+     },
+     "q": "What is a gene?",
+     "qzh": "什么是基因？",
+     "options": [
+      "an entire living organism",
+      "the cell wall",
+      "a nutrient in food",
+      "a section of DNA carrying genetic information"
+     ],
+     "ozh": {
+      "a section of DNA carrying genetic information": "携带遗传信息的一段 DNA",
+      "an entire living organism": "完整的生物体",
+      "the cell wall": "细胞壁",
+      "a nutrient in food": "食物中的营养素"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Genes are sections of DNA that contain instructions connected to features.",
+      "zh": "基因是含有与特征有关的指令的一段 DNA。"
+     },
+     "wrong": {
+      "an entire living organism": {
+       "en": "A gene is much smaller than an organism.",
+       "zh": "基因远小于整个生物体。"
+      },
+      "the cell wall": {
+       "en": "A cell wall is a cell structure, not a section of DNA.",
+       "zh": "细胞壁是细胞结构，不是一段 DNA。"
+      },
+      "a nutrient in food": {
+       "en": "Nutrients provide materials or energy; genes carry instructions.",
+       "zh": "营养素提供物质或能量；基因携带指令。"
+      }
+     },
+     "answerVariants": [
+      "携带遗传信息的一段 DNA"
+     ]
     }
    ],
    "subtitle": {
-    "en": "3 questions, try as often as you like",
-    "zh": "3 道题，可以做很多次"
-   }
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "priorQuestionCount": 3
   },
   {
    "id": "lt-20270224-1",
@@ -499,18 +673,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 0,
+   "newQs": 5,
    "title": {
     "en": "Day quiz: 5 from each module",
     "zh": "今日小测：每个单元 5 道"
    },
    "subtitle": {
-    "en": "3 questions. The ones you get wrong come back at the end.",
-    "zh": "3 道题。做错的题最后会再出现。"
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题。先自己作答。做错的题最后会再出现。"
+    "en": "5 questions from each module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -585,8 +759,315 @@
        "zh": "它帮助人出行，不是扩大面积。"
       }
      }
+    },
+    {
+     "id": "lyra-20270222-rural-migration-review",
+     "source": {
+      "chapter": "GE14",
+      "page": 1
+     },
+     "q": "Which change directly increases the share of people living in urban areas?",
+     "qzh": "哪种变化直接增加居住在城市地区的人口比例？",
+     "options": [
+      "people moving from towns to farms",
+      "roads becoming shorter",
+      "rivers changing course",
+      "people moving from rural areas to towns"
+     ],
+     "ozh": {
+      "people moving from rural areas to towns": "人们从农村迁往城镇",
+      "people moving from towns to farms": "人们从城镇搬到农场",
+      "roads becoming shorter": "道路变短",
+      "rivers changing course": "河流改道"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Rural-urban migration moves people into urban areas.",
+      "zh": "农村向城市迁移将人口带入城市地区。"
+     },
+     "wrong": {
+      "people moving from towns to farms": {
+       "en": "That moves people out of urban areas.",
+       "zh": "这使人口离开城市地区。"
+      },
+      "roads becoming shorter": {
+       "en": "Road length is not itself the urban population share.",
+       "zh": "道路长度本身不是城市人口比例。"
+      },
+      "rivers changing course": {
+       "en": "A river changing direction does not directly determine urbanisation.",
+       "zh": "河流改道不直接决定城市化。"
+      }
+     },
+     "answerVariants": [
+      "人们从农村迁往城镇"
+     ]
+    },
+    {
+     "id": "lyra-20270222-metro-area-review",
+     "source": {
+      "chapter": "GE14",
+      "page": 2
+     },
+     "q": "What is included in a city's metropolitan area in the lesson?",
+     "qzh": "本课所说的城市都市区包括什么？",
+     "options": [
+      "only the central square",
+      "only distant farms",
+      "the city and its suburbs",
+      "every city in the country"
+     ],
+     "ozh": {
+      "the city and its suburbs": "城市及其郊区",
+      "only the central square": "仅中心广场",
+      "only distant farms": "仅远处农场",
+      "every city in the country": "全国所有城市"
+     },
+     "answer": 2,
+     "why": {
+      "en": "A metro area includes the city together with surrounding connected suburbs.",
+      "zh": "都市区包括城市和周围相连的郊区。"
+     },
+     "wrong": {
+      "only the central square": {
+       "en": "The metropolitan area is much larger than one square.",
+       "zh": "都市区远大于一个广场。"
+      },
+      "only distant farms": {
+       "en": "The metro area centres on the city and suburbs.",
+       "zh": "都市区以城市和郊区为中心。"
+      },
+      "every city in the country": {
+       "en": "A metropolitan area concerns one city region.",
+       "zh": "都市区指一个城市区域。"
+      }
+     },
+     "answerVariants": [
+      "城市及其郊区"
+     ]
+    },
+    {
+     "id": "lyra-20270222-waste-collection",
+     "source": {
+      "chapter": "GE14",
+      "page": 3
+     },
+     "q": "A rapidly growing city has rubbish piling up in neighbourhoods. Which problem is this?",
+     "qzh": "一个快速增长的城市各社区垃圾堆积。这是什么问题？",
+     "options": [
+      "successful green-space expansion",
+      "a well-functioning transport network",
+      "a decrease in the need for services",
+      "inadequate waste collection"
+     ],
+     "ozh": {
+      "inadequate waste collection": "垃圾收集服务不足",
+      "successful green-space expansion": "成功扩大绿地",
+      "a well-functioning transport network": "运行良好的交通网络",
+      "a decrease in the need for services": "服务需求下降"
+     },
+     "answer": 3,
+     "why": {
+      "en": "A growing city must expand services such as rubbish collection.",
+      "zh": "人口增长的城市需扩大垃圾收集等服务。"
+     },
+     "wrong": {
+      "successful green-space expansion": {
+       "en": "More green space does not itself describe rubbish piling up.",
+       "zh": "扩大绿地本身不表示垃圾堆积。"
+      },
+      "a well-functioning transport network": {
+       "en": "The problem described is waste service, not transport.",
+       "zh": "描述的问题是垃圾服务，不是交通。"
+      },
+      "a decrease in the need for services": {
+       "en": "Growing population usually increases service demand.",
+       "zh": "人口增长通常增加服务需求。"
+      }
+     },
+     "answerVariants": [
+      "垃圾收集服务不足"
+     ]
+    },
+    {
+     "id": "lyra-20270222-housing-solution",
+     "source": {
+      "chapter": "GE14",
+      "page": 3
+     },
+     "q": "A city has severe informal overcrowded housing. Which solution directly addresses this problem?",
+     "qzh": "城市存在严重拥挤的非正规住房。哪种解决办法直接应对这个问题？",
+     "options": [
+      "removing all trains",
+      "increasing air pollution",
+      "better affordable housing",
+      "closing all clean water supplies"
+     ],
+     "ozh": {
+      "better affordable housing": "改善可负担住房",
+      "removing all trains": "拆除所有列车",
+      "increasing air pollution": "增加空气污染",
+      "closing all clean water supplies": "关闭所有清洁供水"
+     },
+     "answer": 2,
+     "why": {
+      "en": "Better housing can give residents safer living conditions.",
+      "zh": "改善住房能为居民提供更安全的居住条件。"
+     },
+     "wrong": {
+      "removing all trains": {
+       "en": "That reduces transport options and does not directly improve housing.",
+       "zh": "这减少交通选择，不能直接改善住房。"
+      },
+      "increasing air pollution": {
+       "en": "More pollution worsens city conditions.",
+       "zh": "更多污染使城市环境恶化。"
+      },
+      "closing all clean water supplies": {
+       "en": "This worsens basic services.",
+       "zh": "这样会使基本服务恶化。"
+      }
+     },
+     "answerVariants": [
+      "改善可负担住房"
+     ]
+    },
+    {
+     "id": "lyra-20270222-flood-defence",
+     "source": {
+      "chapter": "GE14",
+      "page": 3
+     },
+     "q": "Which improvement directly helps a city cope with flooding?",
+     "qzh": "哪种改进能直接帮助城市应对洪水？",
+     "options": [
+      "flood defences",
+      "more unmanaged rubbish",
+      "fewer drainage routes",
+      "more traffic congestion"
+     ],
+     "ozh": {
+      "flood defences": "防洪设施",
+      "more unmanaged rubbish": "更多未处理垃圾",
+      "fewer drainage routes": "更少排水通道",
+      "more traffic congestion": "更多交通拥堵"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Flood defences help protect city areas against flooding.",
+      "zh": "防洪设施有助于保护城市区域免受洪水侵害。"
+     },
+     "wrong": {
+      "more unmanaged rubbish": {
+       "en": "Rubbish may block drains, making flooding worse.",
+       "zh": "垃圾可能堵塞排水设施，使洪水更严重。"
+      },
+      "fewer drainage routes": {
+       "en": "Reducing routes for water can worsen flooding.",
+       "zh": "减少水流通道可能加剧洪水。"
+      },
+      "more traffic congestion": {
+       "en": "Traffic congestion does not protect against flooding.",
+       "zh": "交通拥堵不能防洪。"
+      }
+     },
+     "answerVariants": [
+      "防洪设施"
+     ]
+    },
+    {
+     "id": "lyra-20270222-natural-city-growth",
+     "source": {
+      "chapter": "GE14",
+      "page": 1
+     },
+     "q": "A city's population grows because more people are born there than die there. What process is this?",
+     "qzh": "某城市出生人数多于死亡人数，人口增长。这是什么过程？",
+     "options": [
+      "natural increase",
+      "rural-urban migration",
+      "emigration",
+      "urban population decline"
+     ],
+     "ozh": {
+      "natural increase": "自然增长",
+      "rural-urban migration": "农村向城市迁移",
+      "emigration": "移出",
+      "urban population decline": "城市人口下降"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Natural increase occurs when births exceed deaths.",
+      "zh": "出生人数超过死亡人数时发生自然增长。"
+     },
+     "wrong": {
+      "rural-urban migration": {
+       "en": "That is people moving into the city, not births minus deaths.",
+       "zh": "这是人口迁入城市，而非出生减死亡。"
+      },
+      "emigration": {
+       "en": "Emigration means leaving a country.",
+       "zh": "移出指离开一个国家。"
+      },
+      "urban population decline": {
+       "en": "The population is growing, not declining.",
+       "zh": "人口正在增长，不是下降。"
+      }
+     },
+     "answerVariants": [
+      "自然增长"
+     ]
+    },
+    {
+     "id": "lyra-20270222-green-space",
+     "source": {
+      "chapter": "GE14",
+      "page": 3
+     },
+     "q": "Why are parks and green spaces useful in a sustainable city?",
+     "qzh": "为什么公园和绿地有助于城市可持续发展？",
+     "options": [
+      "They create more traffic automatically.",
+      "They remove the need for clean water.",
+      "They turn cities into oil fields.",
+      "They improve the living environment."
+     ],
+     "ozh": {
+      "They improve the living environment.": "它们改善生活环境。",
+      "They create more traffic automatically.": "它们自动增加交通。",
+      "They remove the need for clean water.": "它们消除清洁用水需求。",
+      "They turn cities into oil fields.": "它们把城市变成油田。"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Green spaces are one way to make cities healthier and better places to live.",
+      "zh": "绿地是让城市更健康、更宜居的方法之一。"
+     },
+     "wrong": {
+      "They create more traffic automatically.": {
+       "en": "Green space is intended to improve urban conditions.",
+       "zh": "绿地旨在改善城市环境。"
+      },
+      "They remove the need for clean water.": {
+       "en": "People still need reliable clean water.",
+       "zh": "人们仍需要可靠的清洁用水。"
+      },
+      "They turn cities into oil fields.": {
+       "en": "Parks are not oil fields.",
+       "zh": "公园不是油田。"
+      }
+     },
+     "answerVariants": [
+      "它们改善生活环境。"
+     ]
     }
-   ]
+   ],
+   "priorQuestionCount": 3,
+   "priorNewQs": 0,
+   "displayTitle": {
+    "en": "Day quiz · 10 questions",
+    "zh": "今日小测 · 10 道题"
+   }
   },
   {
    "id": "l-20270223-day",
@@ -594,18 +1075,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 0,
+   "newQs": 5,
    "title": {
     "en": "Day quiz: 5 from each module",
     "zh": "今日小测：每个单元 5 道"
    },
    "subtitle": {
-    "en": "3 questions. The ones you get wrong come back at the end.",
-    "zh": "3 道题。做错的题最后会再出现。"
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题。先自己作答。做错的题最后会再出现。"
+    "en": "5 questions from each module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -680,8 +1161,315 @@
        "zh": "牛顿研究力和引力。"
       }
      }
+    },
+    {
+     "id": "lyra-20270223-height-both-review",
+     "source": {
+      "chapter": "F6",
+      "page": 1
+     },
+     "q": "Which example can depend on both inherited genes and the environment?",
+     "qzh": "哪个例子可能同时受遗传基因和环境影响？",
+     "options": [
+      "blood group alone",
+      "a scar from injury",
+      "a language learned at school",
+      "height"
+     ],
+     "ozh": {
+      "height": "身高",
+      "blood group alone": "仅血型",
+      "a scar from injury": "受伤留下的伤疤",
+      "a language learned at school": "在学校学习的语言"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Height can depend on inherited traits and nutrition or other environmental conditions.",
+      "zh": "身高可能受遗传特征和营养等环境条件影响。"
+     },
+     "wrong": {
+      "blood group alone": {
+       "en": "Blood group is primarily inherited.",
+       "zh": "血型主要由遗传决定。"
+      },
+      "a scar from injury": {
+       "en": "The scar results from the environment.",
+       "zh": "伤疤由环境造成。"
+      },
+      "a language learned at school": {
+       "en": "Language learned from surroundings is an environmental feature.",
+       "zh": "从周围环境学到的语言属于环境特征。"
+      }
+     },
+     "answerVariants": [
+      "身高"
+     ]
+    },
+    {
+     "id": "lyra-20270223-gene-definition-review",
+     "source": {
+      "chapter": "F6",
+      "page": 2
+     },
+     "q": "What is a gene?",
+     "qzh": "什么是基因？",
+     "options": [
+      "an entire living organism",
+      "the cell wall",
+      "a section of DNA carrying genetic information",
+      "a nutrient in food"
+     ],
+     "ozh": {
+      "a section of DNA carrying genetic information": "携带遗传信息的一段 DNA",
+      "an entire living organism": "完整的生物体",
+      "the cell wall": "细胞壁",
+      "a nutrient in food": "食物中的营养素"
+     },
+     "answer": 2,
+     "why": {
+      "en": "Genes are sections of DNA that contain instructions connected to features.",
+      "zh": "基因是含有与特征有关的指令的一段 DNA。"
+     },
+     "wrong": {
+      "an entire living organism": {
+       "en": "A gene is much smaller than an organism.",
+       "zh": "基因远小于整个生物体。"
+      },
+      "the cell wall": {
+       "en": "A cell wall is a cell structure, not a section of DNA.",
+       "zh": "细胞壁是细胞结构，不是一段 DNA。"
+      },
+      "a nutrient in food": {
+       "en": "Nutrients provide materials or energy; genes carry instructions.",
+       "zh": "营养素提供物质或能量；基因携带指令。"
+      }
+     },
+     "answerVariants": [
+      "携带遗传信息的一段 DNA"
+     ]
+    },
+    {
+     "id": "lyra-20270223-chromosome-location",
+     "source": {
+      "chapter": "F6",
+      "page": 2
+     },
+     "q": "Where are chromosomes found in a human body cell with a nucleus?",
+     "qzh": "在具有细胞核的人体细胞中，染色体位于哪里？",
+     "options": [
+      "outside the skin",
+      "cell wall",
+      "in food before digestion",
+      "nucleus"
+     ],
+     "ozh": {
+      "nucleus": "细胞核",
+      "outside the skin": "皮肤外部",
+      "cell wall": "细胞壁",
+      "in food before digestion": "消化前的食物里"
+     },
+     "answer": 3,
+     "why": {
+      "en": "DNA is packaged into chromosomes inside the cell nucleus.",
+      "zh": "DNA 在细胞核内包装成染色体。"
+     },
+     "wrong": {
+      "outside the skin": {
+       "en": "Chromosomes are within cells, not outside the body.",
+       "zh": "染色体在细胞内部，不在体外。"
+      },
+      "cell wall": {
+       "en": "Human body cells do not have a cell wall.",
+       "zh": "人体细胞没有细胞壁。"
+      },
+      "in food before digestion": {
+       "en": "The question asks about the location inside a body cell.",
+       "zh": "题目问人体细胞内的位置。"
+      }
+     },
+     "answerVariants": [
+      "细胞核"
+     ]
+    },
+    {
+     "id": "lyra-20270223-dna-shape",
+     "source": {
+      "chapter": "F6",
+      "page": 2
+     },
+     "q": "Which description matches the shape of DNA?",
+     "qzh": "哪种描述符合 DNA 的形状？",
+     "options": [
+      "a flat triangle",
+      "a solid cube",
+      "double helix like a twisted ladder",
+      "a straight single rod"
+     ],
+     "ozh": {
+      "double helix like a twisted ladder": "像扭曲梯子一样的双螺旋",
+      "a flat triangle": "平面三角形",
+      "a solid cube": "实心立方体",
+      "a straight single rod": "笔直的单杆"
+     },
+     "answer": 2,
+     "why": {
+      "en": "The lesson describes DNA as a twisted ladder, called a double helix.",
+      "zh": "本课把 DNA 描述为扭曲的梯子，称为双螺旋。"
+     },
+     "wrong": {
+      "a flat triangle": {
+       "en": "DNA is a long coiled molecular structure, not a triangle.",
+       "zh": "DNA 是长的缠绕分子结构，而非三角形。"
+      },
+      "a solid cube": {
+       "en": "A cube does not represent DNA's structure.",
+       "zh": "立方体不能表示 DNA 的结构。"
+      },
+      "a straight single rod": {
+       "en": "DNA has two strands forming a helix.",
+       "zh": "DNA 具有形成螺旋的两条链。"
+      }
+     },
+     "answerVariants": [
+      "像扭曲梯子一样的双螺旋"
+     ]
+    },
+    {
+     "id": "lyra-20270223-adaptation-selection",
+     "source": {
+      "chapter": "F6",
+      "page": 3
+     },
+     "q": "Some individuals have an inherited feature that helps them survive and reproduce. What can happen over generations?",
+     "qzh": "某些个体拥有有助于生存和繁殖的遗传特征。经过多代后可能发生什么？",
+     "options": [
+      "Every individual changes the feature instantly.",
+      "The helpful feature becomes more common.",
+      "Helpful genes cannot be passed on.",
+      "All variation disappears immediately."
+     ],
+     "ozh": {
+      "The helpful feature becomes more common.": "有利特征变得更常见。",
+      "Every individual changes the feature instantly.": "每个个体立刻改变该特征。",
+      "Helpful genes cannot be passed on.": "有利基因不能遗传。",
+      "All variation disappears immediately.": "所有变异立刻消失。"
+     },
+     "answer": 1,
+     "why": {
+      "en": "Individuals with helpful inherited features may reproduce more and pass on those genes.",
+      "zh": "拥有有利遗传特征的个体可能繁殖更多并传递这些基因。"
+     },
+     "wrong": {
+      "Every individual changes the feature instantly.": {
+       "en": "Natural selection occurs across generations, not instantly within every individual.",
+       "zh": "自然选择跨多代发生，不是每个个体瞬间改变。"
+      },
+      "Helpful genes cannot be passed on.": {
+       "en": "Inherited features can be passed to offspring.",
+       "zh": "遗传特征可以传给后代。"
+      },
+      "All variation disappears immediately.": {
+       "en": "Variation is the starting point of natural selection.",
+       "zh": "变异是自然选择的起点。"
+      }
+     },
+     "answerVariants": [
+      "有利特征变得更常见。"
+     ]
+    },
+    {
+     "id": "lyra-20270223-species-differences",
+     "source": {
+      "chapter": "F6",
+      "page": 1
+     },
+     "q": "Two individuals of the same species differ in a feature such as height. What is the general term for these differences?",
+     "qzh": "同一物种的两个个体在身高等特征上存在差异。这些差异的总称是什么？",
+     "options": [
+      "variation",
+      "pollination",
+      "respiration",
+      "decomposition"
+     ],
+     "ozh": {
+      "variation": "变异",
+      "pollination": "传粉",
+      "respiration": "呼吸作用",
+      "decomposition": "分解"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Variation refers to differences between individuals of the same species.",
+      "zh": "变异指同一物种个体间的差异。"
+     },
+     "wrong": {
+      "pollination": {
+       "en": "Pollination is transfer of pollen.",
+       "zh": "传粉是花粉的转移。"
+      },
+      "respiration": {
+       "en": "Respiration releases energy from food in cells.",
+       "zh": "呼吸作用在细胞内从食物释放能量。"
+      },
+      "decomposition": {
+       "en": "Decomposition breaks down dead material.",
+       "zh": "分解作用分解死亡物质。"
+      }
+     },
+     "answerVariants": [
+      "变异"
+     ]
+    },
+    {
+     "id": "lyra-20270223-learned-language",
+     "source": {
+      "chapter": "F6",
+      "page": 1
+     },
+     "q": "A child learns a new language after moving to a different country. Which source of variation best explains the learned language?",
+     "qzh": "孩子搬到另一个国家后学会一种新语言。哪种变异来源最能解释这种学来的语言？",
+     "options": [
+      "inherited variation only",
+      "change in chromosome number",
+      "natural selection of a new species",
+      "environmental variation"
+     ],
+     "ozh": {
+      "environmental variation": "环境变异",
+      "inherited variation only": "仅遗传变异",
+      "change in chromosome number": "染色体数变化",
+      "natural selection of a new species": "新物种的自然选择"
+     },
+     "answer": 3,
+     "why": {
+      "en": "The learned language depends on experiences and surroundings.",
+      "zh": "学来的语言取决于经历及周围环境。"
+     },
+     "wrong": {
+      "inherited variation only": {
+       "en": "A specific learned language is not automatically inherited in genes.",
+       "zh": "具体学来的语言不会自动由基因遗传。"
+      },
+      "change in chromosome number": {
+       "en": "Learning a language does not change chromosome number.",
+       "zh": "学习语言不会改变染色体数。"
+      },
+      "natural selection of a new species": {
+       "en": "Learning during one lifetime is not speciation.",
+       "zh": "一生中的学习不是新物种形成。"
+      }
+     },
+     "answerVariants": [
+      "环境变异"
+     ]
     }
-   ]
+   ],
+   "priorQuestionCount": 3,
+   "priorNewQs": 0,
+   "displayTitle": {
+    "en": "Day quiz · 10 questions",
+    "zh": "今日小测 · 10 道题"
+   }
   },
   {
    "id": "l-20270224-day",
@@ -689,18 +1477,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 1,
+   "newQs": 5,
    "title": {
     "en": "Class quiz: 5 from each module + 1 new question",
     "zh": "课堂小测：每个单元 5 道 + 1 道新题"
    },
    "subtitle": {
-    "en": "6 questions. The ones you get wrong come back at the end.",
-    "zh": "6 道题。做错的题最后会再出现。"
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today, plus 1 new question you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题，再加 1 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "5 questions from each module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -880,8 +1668,178 @@
        "zh": "保留不等号。"
       }
      }
+    },
+    {
+     "id": "lyra-20270224-negative-division",
+     "source": {
+      "chapter": "ME5",
+      "page": 1
+     },
+     "q": "Solve −2x > 8.",
+     "qzh": "解不等式 −2x > 8。",
+     "options": [
+      "x > −4",
+      "x < 4",
+      "x = −4",
+      "x < −4"
+     ],
+     "ozh": {
+      "x < −4": "x < −4",
+      "x > −4": "x > −4",
+      "x < 4": "x < 4",
+      "x = −4": "x = −4"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Divide both sides by −2 and reverse the inequality sign: x < −4.",
+      "zh": "两边同除以 −2，不等号反向：x < −4。"
+     },
+     "wrong": {
+      "x > −4": {
+       "en": "Dividing by a negative reverses the sign.",
+       "zh": "除以负数要改变不等号方向。"
+      },
+      "x < 4": {
+       "en": "8 ÷ (−2) is −4, not +4.",
+       "zh": "8 ÷ (−2) 等于 −4，不是 +4。"
+      },
+      "x = −4": {
+       "en": "The strict inequality represents a range and excludes the boundary.",
+       "zh": "严格不等式表示范围，不包含边界。"
+      }
+     },
+     "answerVariants": []
+    },
+    {
+     "id": "lyra-20270224-boundary-check",
+     "source": {
+      "chapter": "ME5",
+      "page": 1
+     },
+     "q": "Which value satisfies 2x + 1 ≤ 9 and is exactly at the boundary?",
+     "qzh": "哪个值满足 2x + 1 ≤ 9 且正好位于边界？",
+     "options": [
+      "5",
+      "4",
+      "3",
+      "9"
+     ],
+     "ozh": {
+      "4": "4",
+      "5": "5",
+      "3": "3",
+      "9": "9"
+     },
+     "answer": 1,
+     "why": {
+      "en": "2 × 4 + 1 = 9, and equality is allowed by ≤.",
+      "zh": "2 × 4 + 1 = 9，≤ 允许等号成立。"
+     },
+     "wrong": {
+      "5": {
+       "en": "2 × 5 + 1 = 11, which is greater than 9.",
+       "zh": "2 × 5 + 1 = 11，大于 9。"
+      },
+      "3": {
+       "en": "3 satisfies the inequality but is not the boundary value.",
+       "zh": "3 满足不等式，但不是边界值。"
+      },
+      "9": {
+       "en": "9 is the right-hand value, not the value of x at the boundary.",
+       "zh": "9 是右侧的数值，不是边界处的 x 值。"
+      }
+     },
+     "answerVariants": []
+    },
+    {
+     "id": "lyra-20270224-both-sides",
+     "source": {
+      "chapter": "ME5",
+      "page": 1
+     },
+     "q": "Solve 8x − 3 ≥ 5x + 9.",
+     "qzh": "解不等式 8x − 3 ≥ 5x + 9。",
+     "options": [
+      "x ≥ 4",
+      "x ≤ 4",
+      "x ≥ 2",
+      "x = 4"
+     ],
+     "ozh": {
+      "x ≥ 4": "x ≥ 4",
+      "x ≤ 4": "x ≤ 4",
+      "x ≥ 2": "x ≥ 2",
+      "x = 4": "x = 4"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Subtract 5x then add 3: 3x ≥ 12. Divide by 3: x ≥ 4.",
+      "zh": "减 5x 再加 3：3x ≥ 12。同除以 3：x ≥ 4。"
+     },
+     "wrong": {
+      "x ≤ 4": {
+       "en": "Dividing by positive 3 does not flip the sign.",
+       "zh": "除以正数 3 不改变不等号。"
+      },
+      "x ≥ 2": {
+       "en": "Adding 3 to both sides gives 12, not 6.",
+       "zh": "两边加 3 得 12，而非 6。"
+      },
+      "x = 4": {
+       "en": "Keep the inequality; values greater than 4 also satisfy it.",
+       "zh": "保留不等号；大于 4 的值也满足。"
+      }
+     },
+     "answerVariants": []
+    },
+    {
+     "id": "lyra-20270224-range-meaning",
+     "source": {
+      "chapter": "ME5",
+      "page": 1
+     },
+     "q": "After solving an inequality you get x > 6. Which value does not satisfy this result?",
+     "qzh": "解不等式得到 x > 6。哪个值不满足？",
+     "options": [
+      "7",
+      "8",
+      "10",
+      "6"
+     ],
+     "ozh": {
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "10": "10"
+     },
+     "answer": 3,
+     "why": {
+      "en": "The sign > means strictly greater than 6; the boundary 6 is excluded.",
+      "zh": "符号 > 表示严格大于 6；边界 6 不包含。"
+     },
+     "wrong": {
+      "7": {
+       "en": "7 is greater than 6, so it satisfies the inequality.",
+       "zh": "7 大于 6，因此满足不等式。"
+      },
+      "8": {
+       "en": "8 is greater than 6, so it satisfies the inequality.",
+       "zh": "8 大于 6，因此满足不等式。"
+      },
+      "10": {
+       "en": "10 is greater than 6, so it satisfies the inequality.",
+       "zh": "10 大于 6，因此满足不等式。"
+      }
+     },
+     "answerVariants": []
     }
-   ]
+   ],
+   "priorQuestionCount": 6,
+   "priorNewQs": 1,
+   "displayTitle": {
+    "en": "Class quiz · 10 questions",
+    "zh": "课堂小测 · 10 道题"
+   }
   }
  ],
  "parked": [

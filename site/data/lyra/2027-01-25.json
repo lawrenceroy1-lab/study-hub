@@ -36,12 +36,12 @@
      "quiz": "lt-20270125-1",
      "words": true,
      "read": 5,
-     "min": 7
+     "min": 8
     }
    ],
    "message": {
-    "en": "⏱ About 9 minutes. 1) Science: The Reactivity Series: read the pages (about 5 min), then the 3-question quiz. 2) Day quiz: 3 questions, 5 from each module.",
-    "zh": "⏱ 大约 9 分钟。1）科学：金属活动性顺序：读页面（大约 5 分钟），然后做 3 道题的小测。2）今日小测：3 道题，每个单元 5 道。"
+    "en": "⏱ About 13 minutes. 1) Science: The Reactivity Series: read the pages (about 5 min), then the 5-question quiz. 2) Day quiz: 10 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 13 分钟。 1）科学：金属活动性顺序：读页面（大约 5 分钟），然后做 5 道题的小测。 2）今日小测：10 道题，每个单元 5 道再加 5 道新题。"
    }
   },
   {
@@ -122,12 +122,12 @@
      "quiz": "lt-20270127-2",
      "words": true,
      "read": 6,
-     "min": 8
+     "min": 9
     }
    ],
    "message": {
-    "en": "⏱ About 33 minutes. 1) Geography: Effects of TNCs: read the pages (about 12 min), then the 10-question quiz. 2) Science: Speed: read the pages (about 6 min), then the 3-question quiz. 3) Class quiz: 13 questions, 5 from each module plus 5 new ones.",
-    "zh": "⏱ 大约 33 分钟。1）地理：跨国公司的影响：读页面（大约 12 分钟），然后做 10 道题的小测。2）科学：速度：读页面（大约 6 分钟），然后做 3 道题的小测。3）课堂小测：13 道题，每个单元 5 道再加 5 道新题。"
+    "en": "⏱ About 35 minutes. 1) Geography: Effects of TNCs: read the pages (about 12 min), then the 10-question quiz. 2) Science: Speed: read the pages (about 6 min), then the 5-question quiz. 3) Class quiz: 15 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 35 分钟。 1）地理：跨国公司的影响：读页面（大约 12 分钟），然后做 10 道题的小测。 2）科学：速度：读页面（大约 6 分钟），然后做 5 道题的小测。 3）课堂小测：15 道题，每个单元 5 道再加 5 道新题。"
    }
   },
   {
@@ -161,8 +161,8 @@
     }
    ],
    "message": {
-    "en": "⏱ About 9 minutes. 1) Maths: Double Brackets and Quadratics (Extend): read the pages (about 3 min), then the 5-question quiz. 2) Day quiz: 6 questions, 5 from each module plus 1 new ones.",
-    "zh": "⏱ 大约 9 分钟。1）数学：双括号与二次式（拓展）：读页面（大约 3 分钟），然后做 5 道题的小测。2）今日小测：6 道题，每个单元 5 道再加 1 道新题。"
+    "en": "⏱ About 11 minutes. 1) Maths: Double Brackets and Quadratics (Extend): read the pages (about 3 min), then the 5-question quiz. 2) Day quiz: 10 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 11 分钟。 1）数学：双括号与二次式（拓展）：读页面（大约 3 分钟），然后做 5 道题的小测。 2）今日小测：10 道题，每个单元 5 道再加 5 道新题。"
    }
   },
   {
@@ -233,8 +233,8 @@
     }
    ],
    "message": {
-    "en": "⏱ About 25 minutes. 1) Science: Balanced and Unbalanced Forces: read the pages (about 15 min), then the 10-question quiz. 2) Day quiz: 8 questions, 5 from each module plus 3 new ones.",
-    "zh": "⏱ 大约 25 分钟。1）科学：平衡力与不平衡力：读页面（大约 15 分钟），然后做 10 道题的小测。2）今日小测：8 道题，每个单元 5 道再加 3 道新题。"
+    "en": "⏱ About 26 minutes. 1) Science: Balanced and Unbalanced Forces: read the pages (about 15 min), then the 10-question quiz. 2) Day quiz: 10 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 26 分钟。 1）科学：平衡力与不平衡力：读页面（大约 15 分钟），然后做 10 道题的小测。 2）今日小测：10 道题，每个单元 5 道再加 5 道新题。"
    }
   },
   {
@@ -380,12 +380,99 @@
       }
      },
      "auto": true
+    },
+    {
+     "id": "lyra-20270125-rank-middle",
+     "source": {
+      "chapter": "D7",
+      "page": 1
+     },
+     "q": "Which metal is more reactive: zinc or copper?",
+     "qzh": "锌和铜，哪种金属活动性更强？",
+     "options": [
+      "copper",
+      "both equally reactive",
+      "zinc",
+      "neither is a metal"
+     ],
+     "ozh": {
+      "zinc": "锌",
+      "copper": "铜",
+      "both equally reactive": "两者活动性相同",
+      "neither is a metal": "都不是金属"
+     },
+     "answer": 2,
+     "why": {
+      "en": "Zinc is higher than copper in the reactivity series.",
+      "zh": "锌在金属活动性顺序中位于铜之前。"
+     },
+     "wrong": {
+      "copper": {
+       "en": "Copper is lower than zinc in the series.",
+       "zh": "铜在活动性顺序中位于锌之后。"
+      },
+      "both equally reactive": {
+       "en": "They occupy different positions in the series.",
+       "zh": "两者在顺序中的位置不同。"
+      },
+      "neither is a metal": {
+       "en": "Both zinc and copper are metals.",
+       "zh": "锌和铜都是金属。"
+      }
+     },
+     "answerVariants": [
+      "锌"
+     ]
+    },
+    {
+     "id": "lyra-20270125-salt-name",
+     "source": {
+      "chapter": "D7",
+      "page": 2
+     },
+     "q": "Which salt forms when magnesium reacts with hydrochloric acid?",
+     "qzh": "镁与盐酸反应生成哪种盐？",
+     "options": [
+      "magnesium sulfate",
+      "sodium chloride",
+      "magnesium oxide",
+      "magnesium chloride"
+     ],
+     "ozh": {
+      "magnesium chloride": "氯化镁",
+      "magnesium sulfate": "硫酸镁",
+      "sodium chloride": "氯化钠",
+      "magnesium oxide": "氧化镁"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Hydrochloric acid produces a chloride salt; the reacting metal is magnesium.",
+      "zh": "盐酸生成氯化物；参与反应的金属是镁。"
+     },
+     "wrong": {
+      "magnesium sulfate": {
+       "en": "Sulfate salts come from sulfuric acid.",
+       "zh": "硫酸盐由硫酸生成。"
+      },
+      "sodium chloride": {
+       "en": "The metal is magnesium, not sodium.",
+       "zh": "反应金属是镁，而不是钠。"
+      },
+      "magnesium oxide": {
+       "en": "A metal-acid reaction forms a salt and hydrogen, not this oxide.",
+       "zh": "金属与酸反应生成盐和氢气，而不是这种氧化物。"
+      }
+     },
+     "answerVariants": [
+      "氯化镁"
+     ]
     }
    ],
    "subtitle": {
-    "en": "3 questions, try as often as you like",
-    "zh": "3 道题，可以做很多次"
-   }
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "priorQuestionCount": 3
   },
   {
    "id": "lt-20270126-1",
@@ -989,12 +1076,97 @@
       }
      },
      "auto": true
+    },
+    {
+     "id": "lyra-20270127-travel-time",
+     "source": {
+      "chapter": "E1",
+      "page": 2
+     },
+     "q": "A runner travels 150 m at 5 m/s. How long does the run take?",
+     "qzh": "跑步者以 5 m/s 跑了 150 m，用时多少？",
+     "options": [
+      "750 s",
+      "145 s",
+      "5 s",
+      "30 s"
+     ],
+     "ozh": {
+      "30 s": "30 s",
+      "750 s": "750 s",
+      "145 s": "145 s",
+      "5 s": "5 s"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Time = distance ÷ speed = 150 ÷ 5 = 30 s.",
+      "zh": "时间 = 距离 ÷ 速度 = 150 ÷ 5 = 30 s。"
+     },
+     "wrong": {
+      "750 s": {
+       "en": "Multiplying distance by speed does not give time.",
+       "zh": "距离乘以速度不能得到时间。"
+      },
+      "145 s": {
+       "en": "Subtracting speed from distance mixes units.",
+       "zh": "距离减速度混淆了单位。"
+      },
+      "5 s": {
+       "en": "5 is the given speed value, not the time.",
+       "zh": "5 是已知速度数值，不是时间。"
+      }
+     },
+     "answerVariants": []
+    },
+    {
+     "id": "lyra-20270127-gradient-compare",
+     "source": {
+      "chapter": "E1",
+      "page": 3
+     },
+     "q": "Two distance-time graphs have straight sloping lines. Which represents a faster steady speed?",
+     "qzh": "两张距离-时间图都有倾斜直线，哪条表示更快的匀速运动？",
+     "options": [
+      "the steeper line",
+      "the flatter line",
+      "the horizontal line",
+      "the one drawn in a darker colour"
+     ],
+     "ozh": {
+      "the steeper line": "更陡的线",
+      "the flatter line": "较平缓的线",
+      "the horizontal line": "水平线",
+      "the one drawn in a darker colour": "颜色更深的线"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Gradient is distance change divided by time change; a steeper line has greater speed.",
+      "zh": "斜率是距离变化除以时间变化；线越陡，速度越大。"
+     },
+     "wrong": {
+      "the flatter line": {
+       "en": "A smaller gradient means lower speed.",
+       "zh": "斜率越小，速度越低。"
+      },
+      "the horizontal line": {
+       "en": "A horizontal line represents stopping.",
+       "zh": "水平线表示停止。"
+      },
+      "the one drawn in a darker colour": {
+       "en": "Colour does not determine speed.",
+       "zh": "颜色不决定速度。"
+      }
+     },
+     "answerVariants": [
+      "更陡的线"
+     ]
     }
    ],
    "subtitle": {
-    "en": "3 questions, try as often as you like",
-    "zh": "3 道题，可以做很多次"
-   }
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "priorQuestionCount": 3
   },
   {
    "id": "lt-20270128-1",
@@ -2030,18 +2202,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 0,
+   "newQs": 5,
    "title": {
     "en": "Day quiz: 5 from each module",
     "zh": "今日小测：每个单元 5 道"
    },
    "subtitle": {
-    "en": "3 questions. The ones you get wrong come back at the end.",
-    "zh": "3 道题。做错的题最后会再出现。"
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题。先自己作答。做错的题最后会再出现。"
+    "en": "5 questions from each module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -2116,8 +2288,315 @@
        "zh": "只有金属更不活泼时才不反应。"
       }
      }
+    },
+    {
+     "id": "lyra-20270125-rank-middle-review",
+     "source": {
+      "chapter": "D7",
+      "page": 1
+     },
+     "q": "Which metal is more reactive: zinc or copper?",
+     "qzh": "锌和铜，哪种金属活动性更强？",
+     "options": [
+      "copper",
+      "both equally reactive",
+      "neither is a metal",
+      "zinc"
+     ],
+     "ozh": {
+      "zinc": "锌",
+      "copper": "铜",
+      "both equally reactive": "两者活动性相同",
+      "neither is a metal": "都不是金属"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Zinc is higher than copper in the reactivity series.",
+      "zh": "锌在金属活动性顺序中位于铜之前。"
+     },
+     "wrong": {
+      "copper": {
+       "en": "Copper is lower than zinc in the series.",
+       "zh": "铜在活动性顺序中位于锌之后。"
+      },
+      "both equally reactive": {
+       "en": "They occupy different positions in the series.",
+       "zh": "两者在顺序中的位置不同。"
+      },
+      "neither is a metal": {
+       "en": "Both zinc and copper are metals.",
+       "zh": "锌和铜都是金属。"
+      }
+     },
+     "answerVariants": [
+      "锌"
+     ]
+    },
+    {
+     "id": "lyra-20270125-salt-name-review",
+     "source": {
+      "chapter": "D7",
+      "page": 2
+     },
+     "q": "Which salt forms when magnesium reacts with hydrochloric acid?",
+     "qzh": "镁与盐酸反应生成哪种盐？",
+     "options": [
+      "magnesium sulfate",
+      "sodium chloride",
+      "magnesium chloride",
+      "magnesium oxide"
+     ],
+     "ozh": {
+      "magnesium chloride": "氯化镁",
+      "magnesium sulfate": "硫酸镁",
+      "sodium chloride": "氯化钠",
+      "magnesium oxide": "氧化镁"
+     },
+     "answer": 2,
+     "why": {
+      "en": "Hydrochloric acid produces a chloride salt; the reacting metal is magnesium.",
+      "zh": "盐酸生成氯化物；参与反应的金属是镁。"
+     },
+     "wrong": {
+      "magnesium sulfate": {
+       "en": "Sulfate salts come from sulfuric acid.",
+       "zh": "硫酸盐由硫酸生成。"
+      },
+      "sodium chloride": {
+       "en": "The metal is magnesium, not sodium.",
+       "zh": "反应金属是镁，而不是钠。"
+      },
+      "magnesium oxide": {
+       "en": "A metal-acid reaction forms a salt and hydrogen, not this oxide.",
+       "zh": "金属与酸反应生成盐和氢气，而不是这种氧化物。"
+      }
+     },
+     "answerVariants": [
+      "氯化镁"
+     ]
+    },
+    {
+     "id": "lyra-20270125-bubble-rate",
+     "source": {
+      "chapter": "D7",
+      "page": 2
+     },
+     "q": "Equal pieces of two metals are placed in equal amounts of the same dilute acid. Metal A fizzes faster. What can you infer?",
+     "qzh": "把大小相同的两块金属放入等量同种稀酸中，金属 A 起泡更快。可推断什么？",
+     "options": [
+      "A is less reactive.",
+      "A produces no gas.",
+      "A must be gold.",
+      "A is more reactive in this test."
+     ],
+     "ozh": {
+      "A is more reactive in this test.": "A 在该实验中活动性更强。",
+      "A is less reactive.": "A 的活动性更弱。",
+      "A produces no gas.": "A 不产生气体。",
+      "A must be gold.": "A 一定是金。"
+     },
+     "answer": 3,
+     "why": {
+      "en": "With other conditions the same, faster gas production indicates faster reaction.",
+      "zh": "其他条件相同时，气体产生更快表示反应更快。"
+     },
+     "wrong": {
+      "A is less reactive.": {
+       "en": "The faster fizzing indicates the opposite.",
+       "zh": "更快的起泡表明相反情况。"
+      },
+      "A produces no gas.": {
+       "en": "Fizzing is evidence of gas production.",
+       "zh": "起泡是气体产生的迹象。"
+      },
+      "A must be gold.": {
+       "en": "Gold does not react with dilute acid in the lesson.",
+       "zh": "本课说明金不与稀酸反应。"
+      }
+     },
+     "answerVariants": [
+      "A 在该实验中活动性更强。"
+     ]
+    },
+    {
+     "id": "lyra-20270125-gas-test",
+     "source": {
+      "chapter": "D7",
+      "page": 2
+     },
+     "q": "Which observation identifies hydrogen in the lesson's gas test?",
+     "qzh": "本课气体检验中，哪种现象能识别氢气？",
+     "options": [
+      "a blue liquid turning red",
+      "a glowing splint relights",
+      "a squeaky pop",
+      "a solid turning magnetic"
+     ],
+     "ozh": {
+      "a squeaky pop": "爆鸣声",
+      "a blue liquid turning red": "蓝色液体变红",
+      "a glowing splint relights": "带火星木条复燃",
+      "a solid turning magnetic": "固体变得有磁性"
+     },
+     "answer": 2,
+     "why": {
+      "en": "A lit splint gives a characteristic squeaky pop with hydrogen.",
+      "zh": "氢气遇点燃的木条会发出特有的爆鸣声。"
+     },
+     "wrong": {
+      "a blue liquid turning red": {
+       "en": "That is not the hydrogen gas test.",
+       "zh": "这不是氢气检验。"
+      },
+      "a glowing splint relights": {
+       "en": "That is a different gas test for oxygen.",
+       "zh": "那是检验氧气的另一种方法。"
+      },
+      "a solid turning magnetic": {
+       "en": "Magnetism does not identify hydrogen gas.",
+       "zh": "磁性不能识别氢气。"
+      }
+     },
+     "answerVariants": [
+      "爆鸣声"
+     ]
+    },
+    {
+     "id": "lyra-20270125-iron-displacement",
+     "source": {
+      "chapter": "D7",
+      "page": 3
+     },
+     "q": "Iron is placed in copper sulfate solution. What metal is displaced?",
+     "qzh": "把铁放入硫酸铜溶液中，哪种金属被置换？",
+     "options": [
+      "copper",
+      "iron",
+      "gold",
+      "sodium"
+     ],
+     "ozh": {
+      "copper": "铜",
+      "iron": "铁",
+      "gold": "金",
+      "sodium": "钠"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Iron is more reactive than copper, so it displaces copper from the compound.",
+      "zh": "铁比铜活泼，因此从化合物中置换出铜。"
+     },
+     "wrong": {
+      "iron": {
+       "en": "Iron is the added metal, not the displaced one.",
+       "zh": "铁是加入的金属，不是被置换的金属。"
+      },
+      "gold": {
+       "en": "Copper sulfate contains no gold.",
+       "zh": "硫酸铜不含金。"
+      },
+      "sodium": {
+       "en": "Copper sulfate contains no sodium.",
+       "zh": "硫酸铜不含钠。"
+      }
+     },
+     "answerVariants": [
+      "铜"
+     ]
+    },
+    {
+     "id": "lyra-20270125-reverse-displacement",
+     "source": {
+      "chapter": "D7",
+      "page": 3
+     },
+     "q": "Copper is put into iron sulfate solution. Why is no displacement expected?",
+     "qzh": "把铜放入硫酸亚铁溶液中，为什么预计不会发生置换？",
+     "options": [
+      "Copper is less reactive than iron.",
+      "Copper is more reactive than iron.",
+      "The solution has no metal ions.",
+      "All metal reactions require oxygen gas."
+     ],
+     "ozh": {
+      "Copper is less reactive than iron.": "铜比铁的活动性弱。",
+      "Copper is more reactive than iron.": "铜比铁更活泼。",
+      "The solution has no metal ions.": "溶液没有金属离子。",
+      "All metal reactions require oxygen gas.": "所有金属反应都需要氧气。"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A less reactive metal cannot displace a more reactive metal from its compound.",
+      "zh": "活动性较弱的金属不能把更活泼的金属从其化合物中置换出来。"
+     },
+     "wrong": {
+      "Copper is more reactive than iron.": {
+       "en": "The series places copper below iron.",
+       "zh": "活动性顺序中铜排在铁之后。"
+      },
+      "The solution has no metal ions.": {
+       "en": "Iron sulfate contains iron ions.",
+       "zh": "硫酸亚铁含铁离子。"
+      },
+      "All metal reactions require oxygen gas.": {
+       "en": "Displacement depends on relative reactivity.",
+       "zh": "置换取决于相对活动性。"
+      }
+     },
+     "answerVariants": [
+      "铜比铁的活动性弱。"
+     ]
+    },
+    {
+     "id": "lyra-20270125-gold-jewellery",
+     "source": {
+      "chapter": "D7",
+      "page": 1
+     },
+     "q": "Why does the lesson associate gold with jewellery that keeps its appearance?",
+     "qzh": "为什么本课把金与能够保持外观的首饰联系起来？",
+     "options": [
+      "Gold reacts vigorously with water.",
+      "Gold is a non-metal.",
+      "Gold is always a liquid.",
+      "Gold is very unreactive."
+     ],
+     "ozh": {
+      "Gold is very unreactive.": "金的化学性质很不活泼。",
+      "Gold reacts vigorously with water.": "金与水剧烈反应。",
+      "Gold is a non-metal.": "金是非金属。",
+      "Gold is always a liquid.": "金总是液体。"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Gold is near the bottom of the reactivity series, so it reacts very little.",
+      "zh": "金在活动性顺序靠后，因此很少发生反应。"
+     },
+     "wrong": {
+      "Gold reacts vigorously with water.": {
+       "en": "Gold is not a highly reactive metal.",
+       "zh": "金不是高活泼性金属。"
+      },
+      "Gold is a non-metal.": {
+       "en": "Gold is a metal.",
+       "zh": "金是金属。"
+      },
+      "Gold is always a liquid.": {
+       "en": "Gold is solid at room temperature.",
+       "zh": "金在室温下是固体。"
+      }
+     },
+     "answerVariants": [
+      "金的化学性质很不活泼。"
+     ]
     }
-   ]
+   ],
+   "priorQuestionCount": 3,
+   "priorNewQs": 0,
+   "displayTitle": {
+    "en": "Day quiz · 10 questions",
+    "zh": "今日小测 · 10 道题"
+   }
   },
   {
    "id": "l-20270126-day",
@@ -2437,12 +2916,12 @@
     "zh": "课堂小测：每个单元 5 道 + 5 道新题"
    },
    "subtitle": {
-    "en": "13 questions. The ones you get wrong come back at the end.",
-    "zh": "13 道题。做错的题最后会再出现。"
+    "en": "15 questions. The ones you get wrong come back at the end.",
+    "zh": "15 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today, plus 5 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题，再加 5 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "5 questions from each module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -2825,8 +3304,98 @@
        "zh": "修路不会让人失业。"
       }
      }
+    },
+    {
+     "id": "lyra-20270127-travel-time-review",
+     "source": {
+      "chapter": "E1",
+      "page": 2
+     },
+     "q": "A runner travels 150 m at 5 m/s. How long does the run take?",
+     "qzh": "跑步者以 5 m/s 跑了 150 m，用时多少？",
+     "options": [
+      "750 s",
+      "145 s",
+      "5 s",
+      "30 s"
+     ],
+     "ozh": {
+      "30 s": "30 s",
+      "750 s": "750 s",
+      "145 s": "145 s",
+      "5 s": "5 s"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Time = distance ÷ speed = 150 ÷ 5 = 30 s.",
+      "zh": "时间 = 距离 ÷ 速度 = 150 ÷ 5 = 30 s。"
+     },
+     "wrong": {
+      "750 s": {
+       "en": "Multiplying distance by speed does not give time.",
+       "zh": "距离乘以速度不能得到时间。"
+      },
+      "145 s": {
+       "en": "Subtracting speed from distance mixes units.",
+       "zh": "距离减速度混淆了单位。"
+      },
+      "5 s": {
+       "en": "5 is the given speed value, not the time.",
+       "zh": "5 是已知速度数值，不是时间。"
+      }
+     },
+     "answerVariants": []
+    },
+    {
+     "id": "lyra-20270127-gradient-compare-review",
+     "source": {
+      "chapter": "E1",
+      "page": 3
+     },
+     "q": "Two distance-time graphs have straight sloping lines. Which represents a faster steady speed?",
+     "qzh": "两张距离-时间图都有倾斜直线，哪条表示更快的匀速运动？",
+     "options": [
+      "the flatter line",
+      "the horizontal line",
+      "the one drawn in a darker colour",
+      "the steeper line"
+     ],
+     "ozh": {
+      "the steeper line": "更陡的线",
+      "the flatter line": "较平缓的线",
+      "the horizontal line": "水平线",
+      "the one drawn in a darker colour": "颜色更深的线"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Gradient is distance change divided by time change; a steeper line has greater speed.",
+      "zh": "斜率是距离变化除以时间变化；线越陡，速度越大。"
+     },
+     "wrong": {
+      "the flatter line": {
+       "en": "A smaller gradient means lower speed.",
+       "zh": "斜率越小，速度越低。"
+      },
+      "the horizontal line": {
+       "en": "A horizontal line represents stopping.",
+       "zh": "水平线表示停止。"
+      },
+      "the one drawn in a darker colour": {
+       "en": "Colour does not determine speed.",
+       "zh": "颜色不决定速度。"
+      }
+     },
+     "answerVariants": [
+      "更陡的线"
+     ]
     }
-   ]
+   ],
+   "priorQuestionCount": 13,
+   "priorNewQs": 5,
+   "displayTitle": {
+    "en": "Class quiz · 15 questions",
+    "zh": "课堂小测 · 15 道题"
+   }
   },
   {
    "id": "l-20270128-day",
@@ -2834,18 +3403,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 1,
+   "newQs": 5,
    "title": {
     "en": "Day quiz: 5 from each module + 1 new question",
     "zh": "今日小测：每个单元 5 道 + 1 道新题"
    },
    "subtitle": {
-    "en": "6 questions. The ones you get wrong come back at the end.",
-    "zh": "6 道题。做错的题最后会再出现。"
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today, plus 1 new question you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题，再加 1 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "5 questions from each module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -3025,8 +3594,178 @@
        "zh": "检查：6 × 1 = 6，不是 5。"
       }
      }
+    },
+    {
+     "id": "lyra-20270128-expand-negative-constant",
+     "source": {
+      "chapter": "MA6",
+      "page": 1
+     },
+     "q": "Expand (x + 4)(x − 2).",
+     "qzh": "展开 (x + 4)(x − 2)。",
+     "options": [
+      "x² + 6x − 8",
+      "x² + 2x + 8",
+      "x² + 2x − 8",
+      "x² − 8"
+     ],
+     "ozh": {
+      "x² + 2x − 8": "x² + 2x − 8",
+      "x² + 6x − 8": "x² + 6x − 8",
+      "x² + 2x + 8": "x² + 2x + 8",
+      "x² − 8": "x² − 8"
+     },
+     "answer": 2,
+     "why": {
+      "en": "Four products: x², −2x, 4x, −8. Collect to get x² + 2x − 8.",
+      "zh": "四个乘积：x²、−2x、4x、−8。合并得 x² + 2x − 8。"
+     },
+     "wrong": {
+      "x² + 6x − 8": {
+       "en": "The middle terms are −2x and +4x, giving +2x.",
+       "zh": "中间项为 −2x 和 +4x，合并得 +2x。"
+      },
+      "x² + 2x + 8": {
+       "en": "4 × (−2) = −8.",
+       "zh": "4 × (−2) = −8。"
+      },
+      "x² − 8": {
+       "en": "The middle terms do not cancel.",
+       "zh": "中间项不能抵消。"
+      }
+     },
+     "answerVariants": []
+    },
+    {
+     "id": "lyra-20270128-factor-pair-negative",
+     "source": {
+      "chapter": "MA6",
+      "page": 1
+     },
+     "q": "Factorise x² + x − 12.",
+     "qzh": "因式分解 x² + x − 12。",
+     "options": [
+      "(x + 4)(x − 3)",
+      "(x − 4)(x + 3)",
+      "(x + 4)(x + 3)",
+      "(x − 6)(x + 2)"
+     ],
+     "ozh": {
+      "(x + 4)(x − 3)": "(x + 4)(x − 3)",
+      "(x − 4)(x + 3)": "(x − 4)(x + 3)",
+      "(x + 4)(x + 3)": "(x + 4)(x + 3)",
+      "(x − 6)(x + 2)": "(x − 6)(x + 2)"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Find numbers whose product is −12 and sum is +1: +4 and −3.",
+      "zh": "找乘积为 −12、和为 +1 的数：+4 和 −3。"
+     },
+     "wrong": {
+      "(x − 4)(x + 3)": {
+       "en": "Their sum is −1, not +1.",
+       "zh": "它们的和为 −1，不是 +1。"
+      },
+      "(x + 4)(x + 3)": {
+       "en": "Their product is +12, not −12.",
+       "zh": "它们的乘积为 +12，不是 −12。"
+      },
+      "(x − 6)(x + 2)": {
+       "en": "Their sum is −4, not +1.",
+       "zh": "它们的和为 −4，不是 +1。"
+      }
+     },
+     "answerVariants": []
+    },
+    {
+     "id": "lyra-20270128-coefficient-from-products",
+     "source": {
+      "chapter": "MA6",
+      "page": 1
+     },
+     "q": "In (x + 5)(x + 2), which calculation gives the coefficient of x after expansion?",
+     "qzh": "展开 (x + 5)(x + 2) 后，哪种计算得到 x 的系数？",
+     "options": [
+      "5 + 2 = 7",
+      "5 × 2 = 10",
+      "5 − 2 = 3",
+      "5² + 2² = 29"
+     ],
+     "ozh": {
+      "5 + 2 = 7": "5 + 2 = 7",
+      "5 × 2 = 10": "5 × 2 = 10",
+      "5 − 2 = 3": "5 − 2 = 3",
+      "5² + 2² = 29": "5² + 2² = 29"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The two middle products are 5x and 2x, so their coefficients add.",
+      "zh": "两个中间乘积是 5x 和 2x，因此系数相加。"
+     },
+     "wrong": {
+      "5 × 2 = 10": {
+       "en": "The product of constants gives the constant term, not the x coefficient.",
+       "zh": "常数相乘得到常数项，而不是 x 的系数。"
+      },
+      "5 − 2 = 3": {
+       "en": "Both middle terms are positive, so add them.",
+       "zh": "两个中间项都为正，因此相加。"
+      },
+      "5² + 2² = 29": {
+       "en": "There is no need to square either constant.",
+       "zh": "两个常数都不需要平方。"
+      }
+     },
+     "answerVariants": []
+    },
+    {
+     "id": "lyra-20270128-missing-factor",
+     "source": {
+      "chapter": "MA6",
+      "page": 1
+     },
+     "q": "One factor of x² + 9x + 20 is (x + 4). What is the other factor?",
+     "qzh": "(x + 4) 是 x² + 9x + 20 的一个因式。另一个因式是什么？",
+     "options": [
+      "(x + 9)",
+      "(x − 5)",
+      "(x + 20)",
+      "(x + 5)"
+     ],
+     "ozh": {
+      "(x + 5)": "(x + 5)",
+      "(x + 9)": "(x + 9)",
+      "(x − 5)": "(x − 5)",
+      "(x + 20)": "(x + 20)"
+     },
+     "answer": 3,
+     "why": {
+      "en": "4 × 5 = 20 and 4 + 5 = 9, so the other factor is x + 5.",
+      "zh": "4 × 5 = 20，4 + 5 = 9，所以另一个因式是 x + 5。"
+     },
+     "wrong": {
+      "(x + 9)": {
+       "en": "4 × 9 = 36, not 20.",
+       "zh": "4 × 9 = 36，不是 20。"
+      },
+      "(x − 5)": {
+       "en": "4 × (−5) = −20, not +20.",
+       "zh": "4 × (−5) = −20，不是 +20。"
+      },
+      "(x + 20)": {
+       "en": "4 × 20 = 80, not 20.",
+       "zh": "4 × 20 = 80，不是 20。"
+      }
+     },
+     "answerVariants": []
     }
-   ]
+   ],
+   "priorQuestionCount": 6,
+   "priorNewQs": 1,
+   "displayTitle": {
+    "en": "Day quiz · 10 questions",
+    "zh": "今日小测 · 10 道题"
+   }
   },
   {
    "id": "l-20270129-day",
@@ -3356,18 +4095,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 3,
+   "newQs": 5,
    "title": {
     "en": "Day quiz: 5 from each module + 3 new questions",
     "zh": "今日小测：每个单元 5 道 + 3 道新题"
    },
    "subtitle": {
-    "en": "8 questions. The ones you get wrong come back at the end.",
-    "zh": "8 道题。做错的题最后会再出现。"
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today, plus 3 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题，再加 3 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "5 questions from each module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -3605,8 +4344,100 @@
       "mass in kg, weight in N": "质量用 kg，重量用 N",
       "both in kg": "都用 kg"
      }
+    },
+    {
+     "id": "lyra-20270130-force-instrument",
+     "source": {
+      "chapter": "E2",
+      "page": 1
+     },
+     "q": "Which instrument measures the pull of a force in newtons?",
+     "qzh": "什么仪器以牛顿为单位测量拉力？",
+     "options": [
+      "thermometer",
+      "rain gauge",
+      "ruler",
+      "newtonmeter"
+     ],
+     "ozh": {
+      "newtonmeter": "弹簧测力计",
+      "thermometer": "温度计",
+      "rain gauge": "雨量计",
+      "ruler": "直尺"
+     },
+     "answer": 3,
+     "why": {
+      "en": "A newtonmeter or spring balance measures force in N.",
+      "zh": "弹簧测力计用 N 测量力。"
+     },
+     "wrong": {
+      "thermometer": {
+       "en": "A thermometer measures temperature.",
+       "zh": "温度计测量温度。"
+      },
+      "rain gauge": {
+       "en": "A rain gauge measures rainfall.",
+       "zh": "雨量计测量降雨量。"
+      },
+      "ruler": {
+       "en": "A ruler measures length.",
+       "zh": "直尺测量长度。"
+      }
+     },
+     "answerVariants": [
+      "弹簧测力计"
+     ]
+    },
+    {
+     "id": "lyra-20270130-cup-pair",
+     "source": {
+      "chapter": "E2",
+      "page": 4
+     },
+     "q": "A cup on a table has weight 7 N downwards and is still. What is its upward support force?",
+     "qzh": "桌上静止杯子的重力为 7 N，向上的支持力是多少？",
+     "options": [
+      "0 N",
+      "14 N upwards",
+      "7 N downwards",
+      "7 N upwards"
+     ],
+     "ozh": {
+      "7 N upwards": "向上 7 N",
+      "0 N": "0 N",
+      "14 N upwards": "向上 14 N",
+      "7 N downwards": "向下 7 N"
+     },
+     "answer": 3,
+     "why": {
+      "en": "The forces balance; the upward support must equal the 7 N weight.",
+      "zh": "力平衡；向上的支持力必须等于 7 N 重力。"
+     },
+     "wrong": {
+      "0 N": {
+       "en": "Without support, the downward weight would be unbalanced.",
+       "zh": "若没有支持力，向下的重力就不平衡。"
+      },
+      "14 N upwards": {
+       "en": "An upward force of 14 N would not balance 7 N downwards.",
+       "zh": "向上 14 N 不会与向下 7 N 平衡。"
+      },
+      "7 N downwards": {
+       "en": "Support must point upwards, opposite the weight.",
+       "zh": "支持力必须向上，与重力方向相反。"
+      }
+     },
+     "answerVariants": [
+      "向上 7 N"
+     ]
     }
-   ]
+   ],
+   "priorQuestionCount": 8,
+   "priorNewQs": 3,
+   "displayTitle": {
+    "en": "Day quiz · 10 questions",
+    "zh": "今日小测 · 10 道题"
+   }
   },
   {
    "id": "l-20270131-day",

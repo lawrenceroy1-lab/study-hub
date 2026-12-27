@@ -161,8 +161,8 @@
     }
    ],
    "message": {
-    "en": "⏱ About 10 minutes. 1) Science: Metals and Non-metals: read the pages (about 4 min), then the 5-question quiz. 2) Day quiz: 6 questions, 5 from each module plus 1 new ones.",
-    "zh": "⏱ 大约 10 分钟。1）科学：金属与非金属：读页面（大约 4 分钟），然后做 5 道题的小测。2）今日小测：6 道题，每个单元 5 道再加 1 道新题。"
+    "en": "⏱ About 12 minutes. 1) Science: Metals and Non-metals: read the pages (about 4 min), then the 5-question quiz. 2) Day quiz: 10 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 12 分钟。 1）科学：金属与非金属：读页面（大约 4 分钟），然后做 5 道题的小测。 2）今日小测：10 道题，每个单元 5 道再加 5 道新题。"
    }
   },
   {
@@ -196,8 +196,8 @@
     }
    ],
    "message": {
-    "en": "⏱ About 19 minutes. 1) Maths: Substitution with Directed Number: read the pages (about 10 min), then the 10-question quiz. 2) Day quiz: 6 questions, 5 from each module plus 1 new ones.",
-    "zh": "⏱ 大约 19 分钟。1）数学：代入正负数：读页面（大约 10 分钟），然后做 10 道题的小测。2）今日小测：6 道题，每个单元 5 道再加 1 道新题。"
+    "en": "⏱ About 21 minutes. 1) Maths: Substitution with Directed Number: read the pages (about 10 min), then the 10-question quiz. 2) Day quiz: 10 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 21 分钟。 1）数学：代入正负数：读页面（大约 10 分钟），然后做 10 道题的小测。 2）今日小测：10 道题，每个单元 5 道再加 5 道新题。"
    }
   },
   {
@@ -264,7 +264,7 @@
      "quiz": "lt-20270124-1",
      "words": true,
      "read": 5,
-     "min": 7
+     "min": 8
     },
     {
      "subject": {
@@ -282,8 +282,8 @@
     }
    ],
    "message": {
-    "en": "⏱ About 27 minutes. 1) Science: The Periodic Table: read the pages (about 5 min), then the 3-question quiz. 2) Maths: Expand Brackets and Simplify: read the pages (about 10 min), then the 10-question quiz. 3) Class quiz: 8 questions, 5 from each module.",
-    "zh": "⏱ 大约 27 分钟。1）科学：元素周期表：读页面（大约 5 分钟），然后做 3 道题的小测。2）数学：展开括号并化简：读页面（大约 10 分钟），然后做 10 道题的小测。3）课堂小测：8 道题，每个单元 5 道。"
+    "en": "⏱ About 32 minutes. 1) Science: The Periodic Table: read the pages (about 5 min), then the 5-question quiz. 2) Maths: Expand Brackets and Simplify: read the pages (about 10 min), then the 10-question quiz. 3) Class quiz: 15 questions, 5 from each module plus 5 new ones.",
+    "zh": "⏱ 大约 32 分钟。 1）科学：元素周期表：读页面（大约 5 分钟），然后做 5 道题的小测。 2）数学：展开括号并化简：读页面（大约 10 分钟），然后做 10 道题的小测。 3）课堂小测：15 道题，每个单元 5 道再加 5 道新题。"
    }
   }
  ],
@@ -2028,12 +2028,99 @@
       }
      },
      "auto": true
+    },
+    {
+     "id": "lyra-20270124-table-order",
+     "source": {
+      "chapter": "D6",
+      "page": 1
+     },
+     "q": "What determines the position of an element in the periodic table?",
+     "qzh": "什么决定元素在元素周期表中的位置？",
+     "options": [
+      "alphabetical order",
+      "melting point",
+      "atomic number",
+      "mass of a sample"
+     ],
+     "ozh": {
+      "atomic number": "原子序数",
+      "alphabetical order": "字母顺序",
+      "melting point": "熔点",
+      "mass of a sample": "样品质量"
+     },
+     "answer": 2,
+     "why": {
+      "en": "Elements are ordered by atomic number, the number of protons.",
+      "zh": "元素按原子序数即质子数排列。"
+     },
+     "wrong": {
+      "alphabetical order": {
+       "en": "Element names do not determine the table order.",
+       "zh": "元素名称不决定周期表的排列。"
+      },
+      "melting point": {
+       "en": "Melting points vary and do not order all elements.",
+       "zh": "熔点各不相同，不能决定所有元素的排列。"
+      },
+      "mass of a sample": {
+       "en": "Sample mass depends on the amount of substance.",
+       "zh": "样品质量取决于物质的量。"
+      }
+     },
+     "answerVariants": [
+      "原子序数"
+     ]
+    },
+    {
+     "id": "lyra-20270124-halogen-trend",
+     "source": {
+      "chapter": "D6",
+      "page": 3
+     },
+     "q": "As you move down Group 7 from chlorine to bromine to iodine, what happens to reactivity?",
+     "qzh": "从氯到溴再到碘，沿第 7 族向下，活动性如何变化？",
+     "options": [
+      "It increases.",
+      "It is always zero.",
+      "It depends only on colour.",
+      "It decreases."
+     ],
+     "ozh": {
+      "It decreases.": "活动性降低。",
+      "It increases.": "活动性升高。",
+      "It is always zero.": "活动性始终为零。",
+      "It depends only on colour.": "只取决于颜色。"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Halogens become less reactive down Group 7.",
+      "zh": "卤素沿第 7 族向下活动性降低。"
+     },
+     "wrong": {
+      "It increases.": {
+       "en": "That is the trend for alkali metals, not halogens.",
+       "zh": "这是碱金属的趋势，不是卤素。"
+      },
+      "It is always zero.": {
+       "en": "Halogens are reactive non-metals.",
+       "zh": "卤素是活泼的非金属。"
+      },
+      "It depends only on colour.": {
+       "en": "The group trend is not determined by colour.",
+       "zh": "族的变化趋势不是由颜色决定的。"
+      }
+     },
+     "answerVariants": [
+      "活动性降低。"
+     ]
     }
    ],
    "subtitle": {
-    "en": "3 questions, try as often as you like",
-    "zh": "3 道题，可以做很多次"
-   }
+    "en": "5 questions, try as often as you like",
+    "zh": "5 道题，可以做很多次"
+   },
+   "priorQuestionCount": 3
   },
   {
    "id": "lt-20270124-2",
@@ -3477,18 +3564,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 1,
+   "newQs": 5,
    "title": {
     "en": "Day quiz: 5 from each module + 1 new question",
     "zh": "今日小测：每个单元 5 道 + 1 道新题"
    },
    "subtitle": {
-    "en": "6 questions. The ones you get wrong come back at the end.",
-    "zh": "6 道题。做错的题最后会再出现。"
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today, plus 1 new question you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题，再加 1 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "5 questions from each module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -3668,8 +3755,186 @@
        "zh": "那是脆，正好相反。"
       }
      }
+    },
+    {
+     "id": "lyra-20270121-mercury-state",
+     "source": {
+      "chapter": "D5",
+      "page": 1
+     },
+     "q": "Which metal is unusual because it is liquid at room temperature?",
+     "qzh": "哪种金属的特殊之处是在室温下呈液态？",
+     "options": [
+      "iron",
+      "gold",
+      "bromine",
+      "mercury"
+     ],
+     "ozh": {
+      "mercury": "汞",
+      "iron": "铁",
+      "gold": "金",
+      "bromine": "溴"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Mercury is the liquid metal at room temperature in this lesson.",
+      "zh": "本课指出汞是在室温下呈液态的金属。"
+     },
+     "wrong": {
+      "iron": {
+       "en": "Iron is solid at room temperature.",
+       "zh": "铁在室温下是固体。"
+      },
+      "gold": {
+       "en": "Gold is solid at room temperature.",
+       "zh": "金在室温下是固体。"
+      },
+      "bromine": {
+       "en": "Bromine is a liquid non-metal.",
+       "zh": "溴是液态非金属。"
+      }
+     },
+     "answerVariants": [
+      "汞"
+     ]
+    },
+    {
+     "id": "lyra-20270121-pan-melting",
+     "source": {
+      "chapter": "D5",
+      "page": 1
+     },
+     "q": "A metal cooking pan must keep its shape at cooking temperatures. Which property is especially important for this?",
+     "qzh": "金属锅在烹饪温度下必须保持形状。哪种性质尤其重要？",
+     "options": [
+      "a very low melting point",
+      "brittleness",
+      "being monatomic",
+      "a high melting point"
+     ],
+     "ozh": {
+      "a high melting point": "较高的熔点",
+      "a very low melting point": "很低的熔点",
+      "brittleness": "脆性",
+      "being monatomic": "单原子性"
+     },
+     "answer": 3,
+     "why": {
+      "en": "A high melting point helps the metal stay solid while heated.",
+      "zh": "较高熔点帮助金属在受热时保持固态。"
+     },
+     "wrong": {
+      "a very low melting point": {
+       "en": "A low melting point could make it lose its solid shape when heated.",
+       "zh": "熔点很低可能使锅受热时失去固态形状。"
+      },
+      "brittleness": {
+       "en": "A brittle pan may break if hit.",
+       "zh": "脆的锅受撞击可能碎裂。"
+      },
+      "being monatomic": {
+       "en": "Monatomic describes particles such as separate noble gas atoms, not a pan staying solid.",
+       "zh": "单原子性描述独立的稀有气体原子等粒子，不解释锅保持固态。"
+      }
+     },
+     "answerVariants": [
+      "较高的熔点"
+     ]
+    },
+    {
+     "id": "lyra-20270121-oxygen-molecule",
+     "source": {
+      "chapter": "D5",
+      "page": 2
+     },
+     "q": "Why is oxygen gas not monatomic?",
+     "qzh": "为什么氧气不是单原子气体？",
+     "options": [
+      "Its particles are two oxygen atoms joined together.",
+      "Every oxygen particle is a single atom.",
+      "Oxygen particles contain metal atoms.",
+      "Oxygen is solid at room temperature."
+     ],
+     "ozh": {
+      "Its particles are two oxygen atoms joined together.": "它的粒子由两个氧原子相连构成。",
+      "Every oxygen particle is a single atom.": "每个氧气粒子都是单个原子。",
+      "Oxygen particles contain metal atoms.": "氧气粒子含有金属原子。",
+      "Oxygen is solid at room temperature.": "氧在室温下是固体。"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Oxygen gas consists of O₂ molecules; monatomic gases have separate single atoms.",
+      "zh": "氧气由 O₂ 分子组成；单原子气体由独立的单个原子组成。"
+     },
+     "wrong": {
+      "Every oxygen particle is a single atom.": {
+       "en": "That describes a monatomic gas, not oxygen.",
+       "zh": "这描述的是单原子气体，不是氧气。"
+      },
+      "Oxygen particles contain metal atoms.": {
+       "en": "O₂ contains only oxygen atoms.",
+       "zh": "O₂ 仅含氧原子。"
+      },
+      "Oxygen is solid at room temperature.": {
+       "en": "Oxygen is a gas; the term describes its particles.",
+       "zh": "氧是气体；这个术语描述其粒子。"
+      }
+     },
+     "answerVariants": [
+      "它的粒子由两个氧原子相连构成。"
+     ]
+    },
+    {
+     "id": "lyra-20270121-bromine-class",
+     "source": {
+      "chapter": "D5",
+      "page": 2
+     },
+     "q": "A scientist finds a non-metal that is liquid at room temperature. Which element fits?",
+     "qzh": "科学家发现一种室温下呈液态的非金属。哪种元素符合？",
+     "options": [
+      "mercury",
+      "helium",
+      "sulfur",
+      "bromine"
+     ],
+     "ozh": {
+      "bromine": "溴",
+      "mercury": "汞",
+      "helium": "氦",
+      "sulfur": "硫"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Bromine is the liquid non-metal named in the lesson.",
+      "zh": "溴是本课所说的液态非金属。"
+     },
+     "wrong": {
+      "mercury": {
+       "en": "Mercury is a metal.",
+       "zh": "汞是金属。"
+      },
+      "helium": {
+       "en": "Helium is a gas at room temperature.",
+       "zh": "氦在室温下是气体。"
+      },
+      "sulfur": {
+       "en": "Sulfur is a solid non-metal.",
+       "zh": "硫是固态非金属。"
+      }
+     },
+     "answerVariants": [
+      "溴"
+     ]
     }
-   ]
+   ],
+   "priorQuestionCount": 6,
+   "priorNewQs": 1,
+   "displayTitle": {
+    "en": "Day quiz · 10 questions",
+    "zh": "今日小测 · 10 道题"
+   }
   },
   {
    "id": "l-20270122-day",
@@ -3677,18 +3942,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 1,
+   "newQs": 5,
    "title": {
     "en": "Day quiz: 5 from each module + 1 new question",
     "zh": "今日小测：每个单元 5 道 + 1 道新题"
    },
    "subtitle": {
-    "en": "6 questions. The ones you get wrong come back at the end.",
-    "zh": "6 道题。做错的题最后会再出现。"
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today, plus 1 new question you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题，再加 1 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "5 questions from each module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -3863,8 +4128,178 @@
        "zh": "乘的时候要保留 x 的负号。"
       }
      }
+    },
+    {
+     "id": "lyra-20270122-subtract-negative",
+     "source": {
+      "chapter": "MA3",
+      "page": 2
+     },
+     "q": "When t = −6, find 8 − t.",
+     "qzh": "当 t = −6 时，求 8 − t。",
+     "options": [
+      "2",
+      "−14",
+      "−2",
+      "14"
+     ],
+     "ozh": {
+      "14": "14",
+      "2": "2",
+      "−14": "−14",
+      "−2": "−2"
+     },
+     "answer": 3,
+     "why": {
+      "en": "8 − (−6) = 8 + 6 = 14.",
+      "zh": "8 − (−6) = 8 + 6 = 14。"
+     },
+     "wrong": {
+      "2": {
+       "en": "Subtracting a negative becomes addition, not subtraction of 6.",
+       "zh": "减负数变成加法，而不是减 6。"
+      },
+      "−14": {
+       "en": "Both added quantities are positive.",
+       "zh": "相加的两个量都是正数。"
+      },
+      "−2": {
+       "en": "Use brackets around the negative substitution.",
+       "zh": "代入负数时使用括号。"
+      }
+     },
+     "answerVariants": []
+    },
+    {
+     "id": "lyra-20270122-square-before-coefficient",
+     "source": {
+      "chapter": "MA3",
+      "page": 3
+     },
+     "q": "If x = −4, find 2x².",
+     "qzh": "当 x = −4 时，求 2x²。",
+     "options": [
+      "32",
+      "64",
+      "−32",
+      "16"
+     ],
+     "ozh": {
+      "32": "32",
+      "64": "64",
+      "−32": "−32",
+      "16": "16"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Square x first: (−4)² = 16. Multiply by 2: 32.",
+      "zh": "先求 x 的平方：(−4)² = 16。再乘 2：32。"
+     },
+     "wrong": {
+      "64": {
+       "en": "This squares 2x instead of multiplying 2 by x².",
+       "zh": "这求的是 2x 的平方，而不是 2 乘 x²。"
+      },
+      "−32": {
+       "en": "A negative number squared is positive.",
+       "zh": "负数的平方为正。"
+      },
+      "16": {
+       "en": "You squared x but forgot the coefficient 2.",
+       "zh": "已求 x 的平方，但漏乘系数 2。"
+      }
+     },
+     "answerVariants": []
+    },
+    {
+     "id": "lyra-20270122-two-negative-letters",
+     "source": {
+      "chapter": "MA3",
+      "page": 4
+     },
+     "q": "When a = −2 and b = −5, find ab + a.",
+     "qzh": "当 a = −2，b = −5 时，求 ab + a。",
+     "options": [
+      "8",
+      "12",
+      "−12",
+      "−8"
+     ],
+     "ozh": {
+      "8": "8",
+      "12": "12",
+      "−12": "−12",
+      "−8": "−8"
+     },
+     "answer": 0,
+     "why": {
+      "en": "ab = (−2) × (−5) = 10. Then 10 + (−2) = 8.",
+      "zh": "ab = (−2) × (−5) = 10。然后 10 + (−2) = 8。"
+     },
+     "wrong": {
+      "12": {
+       "en": "The added value a is −2, not +2.",
+       "zh": "相加的 a 是 −2，而不是 +2。"
+      },
+      "−12": {
+       "en": "The product of two negatives is positive.",
+       "zh": "两个负数相乘为正。"
+      },
+      "−8": {
+       "en": "The sign of the product is positive before adding a.",
+       "zh": "加 a 前乘积为正。"
+      }
+     },
+     "answerVariants": []
+    },
+    {
+     "id": "lyra-20270122-lift-formula",
+     "source": {
+      "chapter": "MA3",
+      "page": 5
+     },
+     "q": "A car park lift starts on floor 4 and descends 3 floors at each stop. Use f = 4 − 3s. What floor after 3 stops?",
+     "qzh": "停车场电梯从 4 楼开始，每停一次下降 3 层。用 f = 4 − 3s，停 3 次后在哪一层？",
+     "options": [
+      "5",
+      "1",
+      "13",
+      "−5"
+     ],
+     "ozh": {
+      "−5": "−5",
+      "5": "5",
+      "1": "1",
+      "13": "13"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Substitute s = 3: 4 − 3 × 3 = 4 − 9 = −5.",
+      "zh": "代入 s = 3：4 − 3 × 3 = 4 − 9 = −5。"
+     },
+     "wrong": {
+      "5": {
+       "en": "The lift is below ground; keep the negative sign.",
+       "zh": "电梯在地下；保留负号。"
+      },
+      "1": {
+       "en": "This subtracts only once, not 3 times.",
+       "zh": "这只减了一次，而不是 3 次。"
+      },
+      "13": {
+       "en": "The lift descends, so subtract 9 rather than add 9.",
+       "zh": "电梯下降，因此减 9 而不是加 9。"
+      }
+     },
+     "answerVariants": []
     }
-   ]
+   ],
+   "priorQuestionCount": 6,
+   "priorNewQs": 1,
+   "displayTitle": {
+    "en": "Day quiz · 10 questions",
+    "zh": "今日小测 · 10 道题"
+   }
   },
   {
    "id": "l-20270123-day",
@@ -4188,18 +4623,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 0,
+   "newQs": 5,
    "title": {
     "en": "Class quiz: 5 from each module",
     "zh": "课堂小测：每个单元 5 道"
    },
    "subtitle": {
-    "en": "8 questions. The ones you get wrong come back at the end.",
-    "zh": "8 道题。做错的题最后会再出现。"
+    "en": "15 questions. The ones you get wrong come back at the end.",
+    "zh": "15 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题。先自己作答。做错的题最后会再出现。"
+    "en": "5 questions from each module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元各 5 道题，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -4419,8 +4854,313 @@
       "10x + 22": "10x + 22",
       "7x − 2": "7x − 2"
      }
+    },
+    {
+     "id": "lyra-20270124-table-order-review",
+     "source": {
+      "chapter": "D6",
+      "page": 1
+     },
+     "q": "What determines the position of an element in the periodic table?",
+     "qzh": "什么决定元素在元素周期表中的位置？",
+     "options": [
+      "alphabetical order",
+      "melting point",
+      "mass of a sample",
+      "atomic number"
+     ],
+     "ozh": {
+      "atomic number": "原子序数",
+      "alphabetical order": "字母顺序",
+      "melting point": "熔点",
+      "mass of a sample": "样品质量"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Elements are ordered by atomic number, the number of protons.",
+      "zh": "元素按原子序数即质子数排列。"
+     },
+     "wrong": {
+      "alphabetical order": {
+       "en": "Element names do not determine the table order.",
+       "zh": "元素名称不决定周期表的排列。"
+      },
+      "melting point": {
+       "en": "Melting points vary and do not order all elements.",
+       "zh": "熔点各不相同，不能决定所有元素的排列。"
+      },
+      "mass of a sample": {
+       "en": "Sample mass depends on the amount of substance.",
+       "zh": "样品质量取决于物质的量。"
+      }
+     },
+     "answerVariants": [
+      "原子序数"
+     ]
+    },
+    {
+     "id": "lyra-20270124-halogen-trend-review",
+     "source": {
+      "chapter": "D6",
+      "page": 3
+     },
+     "q": "As you move down Group 7 from chlorine to bromine to iodine, what happens to reactivity?",
+     "qzh": "从氯到溴再到碘，沿第 7 族向下，活动性如何变化？",
+     "options": [
+      "It increases.",
+      "It decreases.",
+      "It is always zero.",
+      "It depends only on colour."
+     ],
+     "ozh": {
+      "It decreases.": "活动性降低。",
+      "It increases.": "活动性升高。",
+      "It is always zero.": "活动性始终为零。",
+      "It depends only on colour.": "只取决于颜色。"
+     },
+     "answer": 1,
+     "why": {
+      "en": "Halogens become less reactive down Group 7.",
+      "zh": "卤素沿第 7 族向下活动性降低。"
+     },
+     "wrong": {
+      "It increases.": {
+       "en": "That is the trend for alkali metals, not halogens.",
+       "zh": "这是碱金属的趋势，不是卤素。"
+      },
+      "It is always zero.": {
+       "en": "Halogens are reactive non-metals.",
+       "zh": "卤素是活泼的非金属。"
+      },
+      "It depends only on colour.": {
+       "en": "The group trend is not determined by colour.",
+       "zh": "族的变化趋势不是由颜色决定的。"
+      }
+     },
+     "answerVariants": [
+      "活动性降低。"
+     ]
+    },
+    {
+     "id": "lyra-20270124-period-identify",
+     "source": {
+      "chapter": "D6",
+      "page": 1
+     },
+     "q": "Which word names a horizontal row of the periodic table?",
+     "qzh": "元素周期表中的横行叫什么？",
+     "options": [
+      "group",
+      "molecule",
+      "period",
+      "nucleus"
+     ],
+     "ozh": {
+      "period": "周期",
+      "group": "族",
+      "molecule": "分子",
+      "nucleus": "原子核"
+     },
+     "answer": 2,
+     "why": {
+      "en": "A horizontal row is a period; a vertical column is a group.",
+      "zh": "横行称为周期；竖列称为族。"
+     },
+     "wrong": {
+      "group": {
+       "en": "Groups are vertical columns.",
+       "zh": "族是竖列。"
+      },
+      "molecule": {
+       "en": "A molecule is made of bonded atoms.",
+       "zh": "分子由相连的原子组成。"
+      },
+      "nucleus": {
+       "en": "The nucleus is inside an atom.",
+       "zh": "原子核位于原子内部。"
+      }
+     },
+     "answerVariants": [
+      "周期"
+     ]
+    },
+    {
+     "id": "lyra-20270124-oil-storage",
+     "source": {
+      "chapter": "D6",
+      "page": 2
+     },
+     "q": "Why are reactive alkali metals kept under oil?",
+     "qzh": "为什么活泼的碱金属保存在油里？",
+     "options": [
+      "to make them react faster",
+      "to make them into gases",
+      "to change their group",
+      "to keep air and water away"
+     ],
+     "ozh": {
+      "to keep air and water away": "隔绝空气和水",
+      "to make them react faster": "让反应更快",
+      "to make them into gases": "把金属变成气体",
+      "to change their group": "改变所属族"
+     },
+     "answer": 3,
+     "why": {
+      "en": "The oil helps prevent contact with air and water that can react with the metal.",
+      "zh": "油有助于防止金属与可能发生反应的空气和水接触。"
+     },
+     "wrong": {
+      "to make them react faster": {
+       "en": "Storage aims to prevent reaction, not speed it up.",
+       "zh": "储存的目的是防止反应，不是加快反应。"
+      },
+      "to make them into gases": {
+       "en": "Oil does not change them into gases.",
+       "zh": "油不会将它们变成气体。"
+      },
+      "to change their group": {
+       "en": "Storage does not change the identity of an element.",
+       "zh": "储存方式不会改变元素的身份。"
+      }
+     },
+     "answerVariants": [
+      "隔绝空气和水"
+     ]
+    },
+    {
+     "id": "lyra-20270124-alkaline-products",
+     "source": {
+      "chapter": "D6",
+      "page": 2
+     },
+     "q": "The reaction of sodium with water produces sodium hydroxide and which gas?",
+     "qzh": "钠与水反应生成氢氧化钠和哪种气体？",
+     "options": [
+      "hydrogen",
+      "oxygen",
+      "carbon dioxide",
+      "neon"
+     ],
+     "ozh": {
+      "hydrogen": "氢气",
+      "oxygen": "氧气",
+      "carbon dioxide": "二氧化碳",
+      "neon": "氖"
+     },
+     "answer": 0,
+     "why": {
+      "en": "The lesson word equation is sodium + water → sodium hydroxide + hydrogen.",
+      "zh": "本课反应式为钠 + 水 → 氢氧化钠 + 氢气。"
+     },
+     "wrong": {
+      "oxygen": {
+       "en": "Oxygen is not the gas in this word equation.",
+       "zh": "氧气不是该反应式中的气体。"
+      },
+      "carbon dioxide": {
+       "en": "The reactants contain no carbon.",
+       "zh": "反应物不含碳。"
+      },
+      "neon": {
+       "en": "Neon is a noble gas, not a product of this reaction.",
+       "zh": "氖是稀有气体，不是此反应的产物。"
+      }
+     },
+     "answerVariants": [
+      "氢气"
+     ]
+    },
+    {
+     "id": "lyra-20270124-argon-use",
+     "source": {
+      "chapter": "D6",
+      "page": 3
+     },
+     "q": "Which noble gas is used inside light bulbs in the lesson?",
+     "qzh": "本课介绍哪种稀有气体用于灯泡内部？",
+     "options": [
+      "chlorine",
+      "potassium",
+      "iodine",
+      "argon"
+     ],
+     "ozh": {
+      "argon": "氩",
+      "chlorine": "氯",
+      "potassium": "钾",
+      "iodine": "碘"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Argon is very unreactive and is used to fill light bulbs.",
+      "zh": "氩的化学性质很不活泼，用于填充灯泡。"
+     },
+     "wrong": {
+      "chlorine": {
+       "en": "Chlorine is a reactive halogen used in pool treatment.",
+       "zh": "氯是活泼的卤素，用于泳池水处理。"
+      },
+      "potassium": {
+       "en": "Potassium is a reactive alkali metal.",
+       "zh": "钾是活泼的碱金属。"
+      },
+      "iodine": {
+       "en": "Iodine is a halogen, not a noble gas.",
+       "zh": "碘是卤素，不是稀有气体。"
+      }
+     },
+     "answerVariants": [
+      "氩"
+     ]
+    },
+    {
+     "id": "lyra-20270124-minus-bracket",
+     "source": {
+      "chapter": "MA4",
+      "page": 4
+     },
+     "q": "Expand and simplify 9 − 2(x − 4).",
+     "qzh": "展开并化简 9 − 2(x − 4)。",
+     "options": [
+      "1 − 2x",
+      "17 + 2x",
+      "17 − 2x",
+      "9 − 2x − 4"
+     ],
+     "ozh": {
+      "17 − 2x": "17 − 2x",
+      "1 − 2x": "1 − 2x",
+      "17 + 2x": "17 + 2x",
+      "9 − 2x − 4": "9 − 2x − 4"
+     },
+     "answer": 2,
+     "why": {
+      "en": "Multiply both terms by −2: 9 − 2x + 8 = 17 − 2x.",
+      "zh": "两项都乘 −2：9 − 2x + 8 = 17 − 2x。"
+     },
+     "wrong": {
+      "1 − 2x": {
+       "en": "The product −2 × −4 is +8, not −8.",
+       "zh": "乘积 −2 × −4 是 +8，而不是 −8。"
+      },
+      "17 + 2x": {
+       "en": "−2 multiplies x to give −2x.",
+       "zh": "−2 与 x 相乘得 −2x。"
+      },
+      "9 − 2x − 4": {
+       "en": "The −4 must also be multiplied by −2.",
+       "zh": "−4 也必须乘以 −2。"
+      }
+     },
+     "answerVariants": []
     }
-   ]
+   ],
+   "priorQuestionCount": 8,
+   "priorNewQs": 0,
+   "displayTitle": {
+    "en": "Class quiz · 15 questions",
+    "zh": "课堂小测 · 15 道题"
+   }
   }
  ]
 }
