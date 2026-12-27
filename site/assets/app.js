@@ -2092,6 +2092,7 @@
       h('h2', { class: 'section-title' }, '🏃 ' + T('anytime')),
       h('div', { class: 'tiles' },
         h('a', { class: 'tile', href: '#/tables' }, h('span', { class: 'ico' }, '✖️'), h('span', null, T('tables'))),
+        h('a', { class: 'tile', href: 'grammar-practice.html' }, h('span', { class: 'ico' }, '✍️'), h('span', null, L('Grammar practice', '语法练习'))),
         h('a', { class: 'tile', href: '#/bank/spelling' }, h('span', { class: 'ico' }, '🔤'), h('span', null, T('spellingBank'))),
         h('a', { class: 'tile', href: '#/bank/cards' }, h('span', { class: 'ico' }, '🃏'), h('span', null, T('cardsBank'))),
         S.student.homeworkLog ? h('a', { class: 'tile', href: '#/log' }, h('span', { class: 'ico' }, '📒'), h('span', null, T('hwLog'))) : null));
