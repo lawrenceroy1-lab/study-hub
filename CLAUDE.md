@@ -119,5 +119,5 @@ These come from Lawrence's own messages and win over older notes here. On this s
 
 ## Fair points (21 Dec 2026)
 
-- The same rules as the class sites, from `/p6-maths/games/fair.js`: learning points = 10 the first time each question is right, best try only for quizzes; game points = about 100 new, about 10 repeat, 1,000 a day in full then 1 a right answer; weeks start again every Monday.
+- The same rules as the class sites, from `/p6-maths/games/fair.js`: learning points = 10 the first time each question is right, best try only for quizzes; game points = about 100 new, about 10 repeat, 1,000 a day in full then 1 a right answer; monthly leaderboards start again on the 1st at 00:00 Thai time.
 - Each student sees only her own points (My results page and the Game Arcade), never the other students'. "How points work" is in English with Chinese.

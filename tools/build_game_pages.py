@@ -62,7 +62,7 @@ def head(sid, title):
 def scripts(sid, files, init):
     s = [f'<script>window.STUDENT_ID = \'{sid}\';</script>', '<script src="../config.js?v=2026120910"></script>',
          '<script src="../assets/games-site.js?v=20261222fp4"></script>'] + \
-        [f'<script src="{G}{f}?v={ENGINE_V if f in ("arcade.js", "team.js", "hero.js", "thmap.js", "answer-check.js") else "20261222fp4" if f in ("lang.js", "thmap-data.js", "thmap-zh.js") else "20261225fix" if f == "fair.js" else V}"></script>' for f in ["lang.js", "fair.js", "answer-check.js"] + files]
+        [f'<script src="{G}{f}?v={ENGINE_V if f in ("arcade.js", "team.js", "hero.js", "thmap.js", "answer-check.js") else "20261222fp4" if f in ("lang.js", "thmap-data.js", "thmap-zh.js") else "20261227monthly1" if f == "fair.js" else V}"></script>' for f in ["lang.js", "fair.js", "answer-check.js"] + files]
     return "\n".join(s) + f"""
 <script>
 document.addEventListener("DOMContentLoaded", () => {{ {init} }});

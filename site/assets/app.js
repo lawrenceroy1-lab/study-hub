@@ -1694,7 +1694,7 @@
     var body = h('div', null, h('p', { class: 'muted' }, '…'));
     /* Fair points (21 Dec 2026): the same rules as every class site, worked out from her own results.
        Learning points = 10 the first time each question is right, best try only for quizzes; game points
-       = the Game Arcade with its 1,000-a-day limit; both start again every Monday. */
+       = the Game Arcade with its 1,000-a-day limit; all three point categories start again on the 1st of each month. */
     var pointsBox = h('div', { class: 'fp-wrap' });
     function fillPoints() {
       if (typeof FairPoints === 'undefined') return;
