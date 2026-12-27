@@ -380,59 +380,126 @@
 
   /* English with the Chinese in small letters underneath (menus, titles, labels) */
   function E(en, zh) { return dual() && zh ? h('span', { class: 'ez' }, en, h('small', { lang: 'zh' }, zh)) : en; }
-  var NAV = null;
+  var NAV = null, NAV_TOGGLE = null;
+  /* Shared, lightweight outline icons for the left menu. Content art stays unchanged. */
+  var MENU_PATHS = {
+    menu: 'M4 6h16M4 12h16M4 18h16',
+    work: 'M6 4h12a2 2 0 0 1 2 2v14H4V6a2 2 0 0 1 2-2zM9 3h6v4H9zM8 12h8M8 16h8',
+    learn: 'M12 5v15M12 5C9 3 5 3 3 4v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-2-1-6-1-9 1z',
+    extra: 'M12 3l2.3 6.4H21l-5.4 4 2.1 6.6-5.7-4-5.7 4 2.1-6.6-5.4-4h6.7z',
+    today: 'M3 11l9-8 9 8M5 10v11h14V10M10 21v-7h4v7',
+    results: 'M4 20V4M4 20h16M8 16v-4M12 16V8M16 16V5M20 16V9',
+    homework: 'M6 3h9l3 3v15H6zM15 3v4h4M9 12h6M9 16h6',
+    class: 'M3 4h18v13H3zM7 21l5-4 5 4M7 8h10M7 12h6',
+    calendar: 'M3 5h18v16H3zM7 3v4M17 3v4M3 10h18M7 14h2M12 14h2M17 14h1M7 17h2M12 17h2',
+    ask: 'M3 4h18v13H9l-6 4zM9 9a3 3 0 0 1 6 0c0 2-3 2-3 4M12 15v.1',
+    words: 'M4 19L10 5l6 14M6.5 13h7M16 5h5M18.5 5v14',
+    subjects: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+    library: 'M4 4h4v16H4zM10 4h4v16h-4zM16 5l4-1 3 15-4 1z',
+    practice: 'M12 3a9 9 0 1 0 9 9 9 9 0 0 0-9-9zM12 7a5 5 0 1 0 5 5 5 5 0 0 0-5-5zM12 11h.1',
+    arcade: 'M7 7h10c2 0 4 3 5 7s-1 5-3 3l-4-3H9l-4 3c-2 2-4 1-3-3s3-7 5-7zM7 9v5M4.5 11.5h5M16 10h.1M19 13h.1',
+    drawings: 'M4 19l1-5L16 3l5 5-11 11zM14 5l5 5M4 19l5-1',
+    comic: 'M3 4h18v16l-6-4H3zM7 9h10M7 12h6',
+    songs: 'M9 18V5l12-2v13M9 18a3 3 0 1 1-3-3c2 0 3 1 3 3zM21 16a3 3 0 1 1-3-3c2 0 3 1 3 3z',
+    party: 'M4 20l4-14 10 10zM14 5l2-2M19 9l2-1M18 5l2-3M11 10l3 3',
+    person: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21v-2a8 8 0 0 1 16 0v2'
+  };
+  function menuIcon(name) {
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('focusable', 'false'); svg.setAttribute('class', 'menu-icon');
+    var path = document.createElementNS(svg.namespaceURI, 'path');
+    path.setAttribute('d', MENU_PATHS[name] || (name.indexOf('book') === 0 ? MENU_PATHS.learn : MENU_PATHS.homework));
+    svg.appendChild(path);
+    return svg;
+  }
+  function closeMobileMenu(restoreFocus) {
+    if (!NAV || !NAV_TOGGLE || !window.matchMedia('(max-width: 899px)').matches) return;
+    var focusedInMenu = NAV.contains(document.activeElement);
+    NAV.classList.remove('mobile-open');
+    NAV_TOGGLE.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) NAV_TOGGLE.focus();
+    else if (focusedInMenu && main) main.focus({ preventScroll: true });
+  }
   function frame() {
-    NAV = h('nav', { class: 'nav' });
-    var side = h('aside', { class: 'side' },
-      h('a', { class: 'brand', href: '#/' }, h('span', { class: 'brand-dot' }, S.student.name.charAt(0)),
+    NAV = h('nav', { class: 'nav hub-menu', id: 'study-menu', 'aria-label': 'Study navigation' });
+    NAV_TOGGLE = h('button', { class: 'menu-toggle', type: 'button', 'aria-controls': 'study-menu', 'aria-expanded': 'false', onclick: function () {
+      var open = NAV.classList.toggle('mobile-open');
+      NAV_TOGGLE.setAttribute('aria-expanded', String(open));
+    } }, menuIcon('menu'), h('span', {class: 'menu-toggle-text'}, E('Menu', '菜单')), h('span', {class: 'menu-chevron', 'aria-hidden': 'true'}));
+    NAV.addEventListener('click', function (e) { if (e.target.closest('a')) closeMobileMenu(false); });
+    var side = h('aside', { class: 'side', onkeydown: function(e) { if (e.key === 'Escape') closeMobileMenu(true); } },
+      h('a', { class: 'brand', href: '#/', onclick: function() { closeMobileMenu(false); } }, h('span', { class: 'brand-dot' }, S.student.name.charAt(0)),
         h('span', null, h('b', null, S.student.name), h('small', null, L('My study space', '我的学习空间')))),
-      NAV);
-    main = h('main', { class: 'wrap', id: 'main' });
+      NAV_TOGGLE, NAV);
+    main = h('main', { class: 'wrap', id: 'main', tabindex: '-1' });
     document.body.appendChild(h('div', { class: 'app' }, side, main));
     paintFrame();
   }
   function paintFrame() {
     if (!NAV) return;
+    var openGroups = {};
+    [].forEach.call(NAV.querySelectorAll('details[data-menu-group]'), function (group) { openGroups[group.getAttribute('data-menu-group')] = group.open; });
     clear(NAV);
-    /* Three small groups so the menu is easy to scan: My work, Learn, Extra. */
-    /* 中文 on/off switch, first in the menu so it shows on phones without scrolling. */
+    clear(NAV_TOGGLE.querySelector('.menu-toggle-text'));
+    add(NAV_TOGGLE.querySelector('.menu-toggle-text'), E('Menu', '菜单'));
+    /* 中文 on/off switch stays first inside the menu. */
     if (bilingual() && !window.TEACHER_MODE) {
       var zhOn = S.lang === 'both';
       NAV.appendChild(h('button', { class: 'zh-switch' + (zhOn ? ' on' : ''), 'aria-pressed': zhOn ? 'true' : 'false', title: zhOn ? 'Turn Chinese off' : 'Turn Chinese on',
         onclick: function () { var l = S.lang === 'both' ? 'en' : 'both'; try { localStorage.setItem(ZH_KEY, l); } catch (e) {} setLang(l); } },
         h('span', { class: 'zh-dot' }), h('span', null, '中文 ' + (zhOn ? 'ON' : 'OFF'))));
     }
-    var st = S.student, items = [['g', 'My work', '我的功课'], ['today', '#/', '🏠', 'Today', '今天'], ['results', '#/results', '📊', 'My results', '我的成绩'],
+    var st = S.student, items = [['g', 'My work', '我的功课', 'work'], ['today', '#/', '🏠', 'Today', '今天'], ['results', '#/results', '📊', 'My results', '我的成绩'],
       ['homework', '#/homework', '📝', 'Homework', '作业'], ['class', '#/class', '👩‍🏫', 'Class with Roy', '和 Roy 上课'],
       ['calendar', '#/calendar', '📅', 'Calendar', '日历'], ['ask', '#/ask', '🙋', 'Ask your teacher', '问老师']];
     /* School Review papers: the school's own review questions as daily quizzes. */
-    if (st.reviewPapers && st.reviewPapers.length) { items.push(['g', 'School Review', '学校复习卷']); st.reviewPapers.forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '📋', x.en, x.zh]); }); }
-    items.push(['g', 'Learn', '学习'], ['words', '#/words', '🔤', 'Words of the Week', '本周单词'], ['subjects', '#/subject', '🗂️', 'Subjects', '科目']);
+    if (st.reviewPapers && st.reviewPapers.length) { items.push(['g', 'School Review', '学校复习卷', 'homework']); st.reviewPapers.forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '📋', x.en, x.zh]); }); }
+    items.push(['g', 'Learn', '学习', 'learn'], ['words', '#/words', '🔤', 'Words of the Week', '本周单词'], ['subjects', '#/subject', '🗂️', 'Subjects', '科目']);
     (st.important || []).forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '⭐', x.en, x.zh]); });
     if (st.mainBook && splitBooks()) splitBooks().forEach(function (sb) { items.push(['book-' + sb.id, '#/book/' + sb.id, sb.icon || '📖', sb.book.en, sb.book.zh]); });
     else if (st.mainBook) items.push(['book', '#/book', '📖', 'Main Book', '主课本']);
     if (st.schoolHomework) items.push(['school', '#/school', '🏫', 'School homework', '学校作业']);
     if (st.library) items.push(['library', '#/library', '📚', 'Library', '资料库']);
-    items.push(['g', 'Extra', '更多']);
+    items.push(['g', 'Extra', '更多', 'extra']);
     items.push(['practice', '#/practice', '🎯', 'More practice', '更多练习'], ['arcade', 'arcade.html', '🎮', 'Game Arcade', '游戏厅'], ['drawings', '#/drawings', '🎨', 'My drawings', '我的画']);
     if (window.TutComic && window.TutComic.hasComic) items.push(['comic', '#/comic', '💬', 'My comic strip', '我的连环漫画']);
     if (window.TutSong) items.push(['songs', '#/songs', '🎵', 'My songs', '我的歌']);
     if (window.TutParty && window.TutParty.on()) items.push(['party', '#/party', '🎉', 'Party time', '派对时间']);   /* last class party (party.js) */
+    var rows = NAV;
     items.forEach(function (it) {
-      if (it[0] === 'g') { NAV.appendChild(h('div', { class: 'nav-group' }, it[1] + ' · ' + it[2])); return; }
-      NAV.appendChild(h('a', { href: it[1], 'data-nav': it[0], class: S.nav === it[0] ? 'on' : '' }, h('span', { class: 'ni' }, it[2]), E(it[3], it[4])));
+      if (it[0] === 'g') {
+        var group = h('details', { class: 'menu-section', 'data-menu-group': it[3],
+          open: openGroups[it[3]] !== undefined ? openGroups[it[3]] : it[3] === 'work' });
+        var heading = h('summary', { class: 'menu-heading' }, menuIcon(it[3]),
+          h('span', { class: 'menu-label' }, E(it[1], it[2])), h('span', { class: 'menu-chevron', 'aria-hidden': 'true' }));
+        rows = h('div', { class: 'menu-rows' });
+        group.appendChild(heading); group.appendChild(rows); NAV.appendChild(group);
+        return;
+      }
+      rows.appendChild(h('a', { href: it[1], 'data-nav': it[0], class: 'menu-row' + (S.nav === it[0] ? ' on' : ''),
+        'aria-current': S.nav === it[0] ? 'location' : null }, menuIcon(it[0] === 'school' ? 'homework' : it[0]), h('span', { class: 'menu-label' }, E(it[3], it[4]))));
     });
-    if (S.who) NAV.appendChild(h('button', { class: 'who-chip', onclick: function () { S.who = null; try { localStorage.removeItem(WHO_KEY); } catch (e) {} route(); } },
-      h('span', { class: 'ni' }, S.who === 'roy' ? '👨‍🏫' : '👤'), E(whoName() + ' · ' + 'log out', whoName() + ' · 退出')));
-    if (S.who && S.who !== 'roy') NAV.appendChild(h('button', { class: 'who-chip', onclick: function () { S.who = null; S.wantTeacher = true; try { localStorage.removeItem(WHO_KEY); } catch (e) {} paintFrame(); route(); } },
-      h('span', { class: 'ni' }, '👨‍🏫'), E('Teacher login', '老师登录')));
+    if (S.who) NAV.appendChild(h('button', { class: 'who-chip', onclick: function () { S.who = null; try { localStorage.removeItem(WHO_KEY); } catch (e) {} closeMobileMenu(false); route(); } },
+      menuIcon('person'), E(whoName() + ' · ' + 'log out', whoName() + ' · 退出')));
+    if (S.who && S.who !== 'roy') NAV.appendChild(h('button', { class: 'who-chip', onclick: function () { S.who = null; S.wantTeacher = true; try { localStorage.removeItem(WHO_KEY); } catch (e) {} closeMobileMenu(false); paintFrame(); route(); } },
+      menuIcon('class'), E('Teacher login', '老师登录')));
   }
   function setNav(id) {
     var map = { '': 'today', w: S.nav, log: 'results', subject: 'subjects', tables: 'practice', bank: 'practice' };
     S.nav = map.hasOwnProperty(id) ? map[id] : id;
-    if (NAV) [].forEach.call(NAV.querySelectorAll('a'), function (a) { a.classList.toggle('on', a.getAttribute('data-nav') === S.nav); });
+    if (!NAV) return;
+    var links = NAV.querySelectorAll('a[data-nav]');
+    /* Exact links for review papers and fixed lessons take precedence over the current section. */
+    if (id === 'w') [].forEach.call(links, function (a) { if (a.getAttribute('href') === location.hash) S.nav = a.getAttribute('data-nav'); });
+    [].forEach.call(links, function (a) {
+      var active = a.getAttribute('data-nav') === S.nav;
+      a.classList.toggle('on', active);
+      if (active) { a.setAttribute('aria-current', 'location'); var group = a.closest('details'); if (group) group.open = true; }
+      else a.removeAttribute('aria-current');
+    });
   }
-  function setLang(l) { S.lang = l; lsSet(key('lang'), l); paintFrame(); S.relang = location.hash; var y = window.scrollY; route(); setTimeout(function () { window.scrollTo(0, y); }, 300); }
+  function setLang(l) { var restoreFocus = document.activeElement && document.activeElement.classList.contains('zh-switch'); S.lang = l; lsSet(key('lang'), l); paintFrame(); if (restoreFocus && NAV) { var toggle = NAV.querySelector('.zh-switch'); if (toggle) toggle.focus(); } S.relang = location.hash; var y = window.scrollY; route(); setTimeout(function () { window.scrollTo(0, y); }, 300); }
   /* Remember where she is (page, question, answers) so changing language does not start again. */
   function keep(name, fresh, force) {
     var pk = location.hash + '|' + name;

@@ -212,3 +212,43 @@ html.t-daisy .side::after { height: 120px; }
 }
 html.t-daisy .page-head::after { top: 10px; bottom: 6px; height: auto; width: 230px; right: 14px; background-position: right center; }
 @media (max-width: 640px) { html.t-daisy .page-head::after { top: auto; height: 116px; width: 116px; bottom: 4px; } }
+
+
+/* Shared left-sidebar navigation (27 Dec 2026). The student colours and right lesson index
+   stay as they are. Only navigation adopts the compact, neutral, expandable outline style. */
+html[class*="t-"] .hub-menu { --menu-hover: rgba(15, 23, 42, .05); --menu-selected: rgba(15, 23, 42, .10); gap: 6px; }
+html[class*="t-"] .hub-menu .menu-heading, html[class*="t-"] .hub-menu .menu-row,
+html[class*="t-"] .hub-menu .who-chip, html[class*="t-"] .menu-toggle {
+  display: flex; align-items: center; gap: 9px; min-height: 44px; padding: 7px 10px;
+  border: 0; border-radius: 11px; background: transparent; color: var(--text);
+  text-decoration: none; font: inherit; font-size: .87em; line-height: 1.35; text-align: left;
+  cursor: pointer; box-shadow: none; white-space: normal; min-width: 0;
+}
+html[class*="t-"] .hub-menu .menu-heading { font-weight: 800; list-style: none; }
+.hub-menu .menu-heading::-webkit-details-marker { display: none; }
+.hub-menu .menu-label { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+.hub-menu .menu-rows { display: flex; flex-direction: column; gap: 2px; padding-inline-start: 15px; }
+.hub-menu details:not([open]) .menu-rows { display: none; }
+.hub-menu .menu-row { font-weight: 600; }
+.hub-menu .menu-icon, .menu-toggle .menu-icon { flex: 0 0 20px; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.menu-chevron { flex: 0 0 7px; width: 7px; height: 7px; border: solid currentColor; border-width: 0 1.7px 1.7px 0; transform: rotate(-45deg); margin-inline: 3px; }
+.hub-menu details[open] .menu-chevron, .menu-toggle[aria-expanded="true"] .menu-chevron { transform: rotate(45deg); }
+html[class*="t-"] .hub-menu .menu-heading:hover, html[class*="t-"] .hub-menu a.menu-row:hover,
+html[class*="t-"] .hub-menu .who-chip:hover, html[class*="t-"] .menu-toggle:hover { background: var(--menu-hover, rgba(15,23,42,.05)); }
+html[class*="t-"] .hub-menu a.menu-row.on, html.t-daisy.gold .hub-menu a.menu-row.on {
+  background: var(--menu-selected); color: var(--text); box-shadow: none; font-weight: 800;
+}
+html[class*="t-"] .hub-menu a.menu-row.on .ez small, html.t-daisy.gold .hub-menu a.menu-row.on .ez small { color: var(--muted); opacity: 1; }
+html[class*="t-"] .hub-menu .menu-heading:focus-visible, html[class*="t-"] .hub-menu a:focus-visible,
+html[class*="t-"] .hub-menu button:focus-visible, html[class*="t-"] .menu-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+html[class*="t-"] .hub-menu .who-chip { margin-top: 2px; }
+html[class*="t-"] .hub-menu .zh-switch { margin: 0 6px 4px; min-height: 44px; }
+html[class*="t-"] .menu-toggle { display: none; }
+@media (max-width: 899px) {
+  html[class*="t-"] .side { flex-wrap: wrap; justify-content: space-between; overflow: visible; gap: 4px 12px; }
+  html[class*="t-"] .menu-toggle { display: flex; }
+  html[class*="t-"] .hub-menu { display: none; flex: 0 0 100%; flex-direction: column; width: 100%; max-height: min(65vh, 520px); overflow-y: auto; }
+  html[class*="t-"] .hub-menu.mobile-open { display: flex; }
+  html[class*="t-"] .hub-menu .ez small { display: block; }
+  html[class*="t-"] .menu-toggle .ez small { display: none; }
+}
