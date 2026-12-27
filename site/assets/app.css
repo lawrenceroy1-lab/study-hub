@@ -1044,3 +1044,6 @@ input[type=text]:focus, input[type=number]:focus, textarea:focus, .who-input:foc
   .home-unit { min-height: 56px; padding: 6px 9px; }
   .home-unit-text > small .ez small { display: inline; margin-inline-start: 4px; }
 }
+
+/* Revision cards: readable at phone and projection widths. */
+.revision-card{min-width:0;overflow-wrap:anywhere;}.revision-card .btn,.revision-card .ansbtn{min-height:44px;max-width:100%;white-space:normal}.revision-card .ansbtn{display:flex;width:100%;margin:.55rem 0;text-align:left}.revision-card .btn{margin:.3rem .35rem .3rem 0}.revision-card summary{cursor:pointer;padding:.4rem 0;font-weight:700}.revision-card [role=status]{min-width:0}.revision-card img{max-width:100%;height:auto}@media(max-width:380px){.revision-card .btn{display:flex;width:100%;justify-content:center}}
