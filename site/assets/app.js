@@ -451,7 +451,7 @@
         onclick: function () { var l = S.lang === 'both' ? 'en' : 'both'; try { localStorage.setItem(ZH_KEY, l); } catch (e) {} setLang(l); } },
         h('span', { class: 'zh-dot' }), h('span', null, '中文 ' + (zhOn ? 'ON' : 'OFF'))));
     }
-    var st = S.student, items = [['g', 'My work', '我的功课', 'work'], ['today', '#/', '🏠', 'Today', '今天'], ['results', '#/results', '📊', 'My results', '我的成绩'],
+    var st = S.student, items = [['g', 'My work', '我的功课', 'work'], ['today', '#/', '🏠', 'Today', '今天'], ['results', '#/results', '📊', 'My results', '我的成绩'], ['revision', '#/revision', '📖', 'My revision', '错题复习'],
       ['calendar', '#/calendar', '📅', 'Calendar', '日历'], ['ask', '#/ask', '🙋', 'Ask your teacher', '问老师']];
     items.push(['g', 'Learn', '学习', 'learn'], ['subjects', '#/subject', '🗂️', 'Subjects', '科目']);
     if (st.mainBook && splitBooks()) splitBooks().forEach(function (sb) { items.push(['book-' + sb.id, '#/book/' + sb.id, sb.icon || '📖', sb.book.en, sb.book.zh]); });
@@ -601,6 +601,7 @@
     if (parts[0] === 'calendar') return renderDayList('all');
     if (parts[0] === 'review') return parts[3] ? renderTry(parts[1], parts[2], +parts[3]) : renderResults();   /* Homework Review is now inside My results */
     if (parts[0] === 'res') return renderRes(parts);
+    if (parts[0] === 'revision') return renderRevision(parts[1], parts[2]);
     if (parts[0] === 'results' || parts[0] === 'log') return renderResults();
     if (parts[0] === 'practice') return renderPractice();
     if (parts[0] === 'words') return renderWords();
@@ -1565,7 +1566,7 @@
       else if (!inBreak(today)) out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
       out.push(unfinishedCard(all, today));   /* "Unfinished from Thu 10 Dec": earlier work carries over to the next day */
       if (next && !now) out.push(h('details', { class: 'card fold-week' }, h('summary', null, E('Coming next: ' + shortDay(next.d.date).en, '接下来：' + shortDay(next.d.date).zh)), dayPlan(next, false, all)));
-      if (!inBreak(today)) out.push(reviewScoreCard(all, today), testsCard(today), wordsToday(all, today), midtermPrep(all, today));
+      if (!inBreak(today)) out.push(h('div', {class:'card revision-card'}, h('h2',null,E('My revision','错题复习')), h('a',{class:'btn ghost',href:'#/revision'},E('Review my mistakes','复习我的错题')), h('a',{class:'btn ghost',href:'practical.html'},E('Practical activities','实践活动'))), reviewScoreCard(all, today), testsCard(today), wordsToday(all, today), midtermPrep(all, today));
       var thisMonday = mondayOf(today);
       var wk = all.filter(function (x) { return mondayOf(x.d.date) === thisMonday; });
       /* The whole week stays one tap away, folded so Today stays calm. */
@@ -1689,6 +1690,156 @@
     rows.sort(function (x, y) { return String(x.time) < String(y.time) ? 1 : -1; });
     return rows;
   }
+
+  /* Revision: derived from real attempts. No points or score submissions here.
+     If an older question bank cannot be reproduced, never assert which answers were wrong. */
+  var REV_MEMORY = {};
+  function revisionHref(week, aid) { return '#/revision/' + week + '/' + aid; }
+  function revisionTitle(a) { return typeof a.title === 'string' ? a.title : (a.title || {}).en; }
+  function revisionAttempt(week, a, tries) {
+    var last = (tries || hwTries(week, a)).slice(-1)[0];
+    if (S.who === 'roy') return last;
+    allResultRows().forEach(function (r) {
+      if (r.week !== week || !/^(Homework|Class quiz|Day quiz): /.test(r.activity) || !(r.total > 0)) return;
+      var c = codesOf(r);
+      if (!c.aid || c.aid !== a.id) return;
+      if (last && (r.id && r.id === last.id || String(r.time) < String(last.when) || (String(r.time)===String(last.when) && (!r.id || !last.id || String(r.id)<=String(last.id))))) return;
+      last = { id:r.id, when:r.time, right:r.score, total:r.total, secs:r.secs||0, ans:c.ans, remote:true };
+    });
+    return last;
+  }
+  function revisionWrong(a, t) {
+    if (!t || !t.ans || !Number.isInteger(t.total) || !Number.isInteger(t.right) || t.right < 0 || t.right > t.total) return null;
+    var qs = questionsForAttempt(a,t);
+    if (qs.length !== t.total || (t.remote && Object.keys(t.ans).length !== t.total)) return null;
+    var wrong = [];
+    for (var n=0;n<qs.length;n++) {
+      if (!qs[n] || !Array.isArray(qs[n].options) || !Number.isInteger(qs[n].answer) || qs[n].answer<0 || qs[n].answer>=qs[n].options.length) return null;
+      if (t.ans[n] !== qs[n].answer) wrong.push({n:n,q:qs[n]});
+    }
+    return wrong.length === t.total-t.right ? wrong : null;
+  }
+  function revisionKey(week,a) { return key('revision_'+week+'_'+a.id); }
+  function revisionState(week,a,t) {
+    var k=revisionKey(week,a), sig=JSON.stringify([t.id||'',t.when,t.right,t.total,t.ans||{}]);
+    var st=REV_MEMORY[k]||lsGet(k,null);
+    if (!st || st.sig!==sig) st={sig:sig,opened:{},read:{},fixed:{},ready:false};
+    REV_MEMORY[k]=st; return st;
+  }
+  function revisionSave(week,a,st) { REV_MEMORY[revisionKey(week,a)]=st; lsSet(revisionKey(week,a),st); }
+  function revisionPending(week,a,t) {
+    return S.who!=='roy' && t && t.right<t.total && revisionWrong(a,t)!==null && !revisionState(week,a,t).ready;
+  }
+  function revisionLink(week,a,label) { return h('a',{class:'btn big green',href:revisionHref(week,a.id)}, label||E('Review mistakes before retaking','重测前先复习错题')); }
+  function revisionCompleteLesson(ctx) {
+    var r=S.revLesson;
+    if(r && ctx.back===r.hash && ctx.resume===r.id.replace('/',':') && S.who===r.who) {
+      r.st.read[r.id]=true; revisionSave(r.week,r.a,r.st); S.revLesson=null;
+    }
+  }
+  function revisionModules(book,w,a,wrong) {
+    var chapters={}, out={}, assigned=[];
+    (book.chapters||[]).forEach(function(c){if(c.slides&&c.slides.length) chapters[c.code]=c;});
+    function add(code,range) {
+      var c=chapters[code]; if(!c) return;
+      var id=code+(range?'/'+range:'');
+      out[id]={id:id,code:code,title:c.title,range:range};
+    }
+    function parse(v) {
+      if(typeof v!=='string') return;
+      var m=/^([A-Za-z]+\d+)(?::(\d+)-(\d+))?$/.exec(v);
+      if(!m||!chapters[m[1]]) return;
+      var from=+m[2],to=+m[3];
+      if(m[2] && (from<1||to<from||to>chapters[m[1]].slides.length)) return;
+      assigned.push([m[1],m[2]?from+'-'+to:null]);
+    }
+    (w.days||[]).forEach(function(d){
+      (d.modules||[]).forEach(function(m){if(m.quiz===a.id)(m.book||[]).forEach(parse);});
+      if((d.activities||[]).indexOf(a.id)>=0)(d.book||[]).forEach(parse);
+    });
+    var missing=false;
+    (wrong||[]).forEach(function(item){
+      var src=item.q.source,c=src&&chapters[src.chapter];
+      if(c&&Number.isInteger(src.page)&&src.page>=1&&src.page<=c.slides.length) add(c.code,src.page+'-'+src.page);
+      else missing=true;
+    });
+    if(missing||!wrong) assigned.forEach(function(x){add(x[0],x[1]);});
+    return Object.keys(out).map(function(k){return out[k];});
+  }
+  function renderRevision(week,aid) {
+    S.nav='revision';setNav('revision');var here=location.hash, holder=h('div',null,h('p',{class:'muted'},'…'));
+    show(h('a',{class:'btn ghost',href:week?'#/revision':'#/'},week?E('All revision','全部复习'):E('Back to Today','回到今天')),h('h1',null,E('My revision','错题复习')),holder);
+    if(S.who==='roy'){clear(holder);add(holder,h('p',null,E('The student’s revision list is available in her own login. Teacher practice is separate.','学生的复习列表在她自己的登录中。老师练习单独保存。')));return;}
+    function fail(){if(location.hash!==here)return;clear(holder);add(holder,h('div',{class:'box hint'},E('Unable to load revision. Your saved work is unchanged. Try again later.','无法加载复习。已保存的作业不受影响。请稍后再试。')));}
+    if(!week||!aid){
+      return loadRemote(false).then(function(){
+      if(location.hash!==here)return;
+      var rows=allResultRows().filter(function(r){return /^(Homework|Class quiz|Day quiz): /.test(r.activity)&&r.total>0;});
+      var ids=weekIds().filter(function(id){return rows.some(function(r){return r.week===id;});});
+      Promise.all(ids.map(function(id){return loadWeek(id).catch(function(){return null;});})).then(function(weeks){
+        if(location.hash!==here)return;clear(holder);
+        var open=[],seen={};
+        weeks.filter(Boolean).forEach(function(w){(w.activities||[]).forEach(function(a){
+          if(a.type!=='hwquiz')return;
+          var row=rows.some(function(r){if(r.week!==w.week)return false;var c=codesOf(r);return c.aid?c.aid===a.id:r.activity.replace(/^(Homework|Class quiz|Day quiz): /,'')===revisionTitle(a);});
+          if(!row)return;var k=w.week+'|'+a.id;if(seen[k])return;seen[k]=1;
+          var t=revisionAttempt(w.week,a);if(t&&t.right<t.total)open.push({w:w,a:a,t:t});
+        });});
+        open.sort(function(x,y){return String(y.t.when).localeCompare(String(x.t.when));});
+        add(holder,h('p',{class:'muted'},E('Start with a recent mistake: review the lesson, correct the missed questions, then take the whole test again. Revision earns no extra points.','从最近的错题开始：复习课程、改正错题，然后重做完整测验。复习不额外加分。')));
+        if(!open.length)add(holder,h('div',{class:'box ans'},E('No missed quiz attempts found in the results currently available.','当前可用成绩中没有发现需要复习的小测。')));
+        open.forEach(function(x){var st=revisionState(x.w.week,x.a,x.t);add(holder,h('div',{class:'card revision-card'},h('h2',null,bi(x.a.title)),h('p',null,x.t.right+' / '+x.t.total+' · '+x.t.when),revisionLink(x.w.week,x.a,st.ready?E('Ready to retake','可以重测'):E('Start or resume revision','开始或继续复习'))));});
+      }).catch(fail); }).catch(fail);
+    }
+    Promise.all([loadWeek(week),loadBook().catch(function(){return {chapters:[]};}),loadRemote(false)]).then(function(p){
+      if(location.hash!==here)return;
+      var w=p[0],a=actById(w,aid);
+      if(!a||a.type!=='hwquiz')return fail();
+      var t=revisionAttempt(week,a), retake='#/w/'+week+'/'+a.id;
+      if(!t||t.right===t.total){clear(holder);add(holder,h('div',{class:'box ans'},E('No missed questions on the latest available try.','上一次可用记录没有错题。')),h('a',{class:'btn',href:retake},E('Open quiz','打开小测')));return;}
+      var wrong=revisionWrong(a,t), modules=revisionModules(p[1],w,a,wrong), st=revisionState(week,a,t);
+      function save(){revisionSave(week,a,st);}
+      function paint(){
+        clear(holder);add(holder,h('h2',null,bi(a.title)),h('p',{class:'muted'},E('Latest score: ','最近成绩：'),t.right+' / '+t.total));
+        if(wrong===null){add(holder,h('div',{class:'box hint'},E('The original detailed answers are unavailable or no longer match this bank. Review the available lesson and retake the test; no mistakes will be guessed.','原答题明细不可用或与当前题库不一致。请复习可用课程并重测；不会猜测错题。')));}
+        add(holder,h('h2',null,E('1. Relearn','1. 重新学习')));
+        modules.forEach(function(m){
+          var opening=h('a',{class:'btn ghost',href:'#/book/'+m.id,onclick:function(){
+            st.opened[m.id]=true;save();S.modQuiz=null;S.returnTo={hash:here,label:L('revision','复习')};S.revLesson={week:week,a:a,st:st,id:m.id,hash:here,who:S.who};
+          }},m.code+' · ',bi(m.title),m.range?' · '+L('Pages ','页 ')+m.range:'');
+          add(holder,h('div',{class:'card revision-card'},opening,h('p',{class:'muted',role:'status'},st.read[m.id]?E('Reviewed','已复习'):E('Read to the end and press Done to return here.','读到最后并按完成，返回这里。'))));
+        });
+        if(!modules.length)add(holder,h('div',{class:'box teach'},E('No exact lesson link is recorded for this test. Use the explanations for the missed questions below.','这次测验没有记录准确的课程链接，请阅读下面错题的讲解。')));
+        if(modules.some(function(m){return !st.read[m.id];})){
+          if(wrong===null)add(holder,h('a',{class:'btn ghost',href:retake},E('Return to quiz (old answers unavailable)','返回小测（旧答题明细不可用）')));
+          return;
+        }
+        add(holder,h('h2',null,E('2. Correct the missed questions','2. 改正错题')));
+        if(wrong!==null){
+          var todo=wrong.filter(function(it){return !st.fixed[it.n];});
+          add(holder,h('p',{class:'muted',role:'status'},E('Corrected: ','已改正：'),(wrong.length-todo.length)+' / '+wrong.length));
+          if(todo.length){
+            var it=todo[0],q=it.q,feedback=h('div',{role:'status'}),buttons=[],clicked=false;
+            var old=t.ans[it.n],oldAnswer=old!=null&&old>=0?q.options[old]:null;
+            var body=h('div',{class:'card revision-card'},h('h3',null,QT(q)),q.img?clueFig(q.img):null,
+              h('details',{class:'box teach',open:!modules.length},h('summary',null,E('Review the explanation','复习讲解')),whyBox(q,oldAnswer),!q.why?h('p',null,E('Correct answer: ','正确答案：'),OT(q,q.options[q.answer])):null));
+            buttons=q.options.map(function(o,j){return h('button',{class:'ansbtn c'+(j%4),onclick:function(){
+              if(clicked)return;clicked=true;buttons.forEach(function(b){b.disabled=true;});
+              var ok=j===q.answer;clear(feedback);
+              if(ok){st.fixed[it.n]=true;save();}
+              add(feedback,h('div',{class:'box '+(ok?'ans':'bad')},ok?E('Correct!','答对了！'):E('Not yet. Read why and try again.','还不对。看讲解后再试。'),whyBox(q,o)),
+                h('button',{class:'btn big',onclick:paint},ok?E('Continue','继续'):E('Try this question again','重试本题')));
+            }},OT(q,o));});
+            add(body,buttons,feedback);add(holder,body);return;
+          }
+        }
+        st.ready=true;save();S.returnTo=null;S.revLesson=null;
+        add(holder,h('h2',null,E('3. Retake the whole quiz','3. 重新完成整份测验')),h('div',{class:'box ans'},wrong===null?E('Review finished. Take a fresh quiz.','复习完成，请重测。'):E('Every recorded missed question is now corrected. Show what you know on a fresh quiz.','记录中的错题均已改正。请通过新测验检验所学。')),h('a',{class:'btn big green',href:retake},E('Retake full quiz','重做完整小测')));
+      }
+      paint();
+    }).catch(fail);
+  }
+
   function renderResults() {
     S.nav = 'results'; setNav('results');
     var body = h('div', null, h('p', { class: 'muted' }, '…'));
@@ -3322,7 +3473,7 @@
     intro();
     function intro() {
       clear(area);
-      var last = tries[tries.length - 1];
+      var last = revisionAttempt(ctx.week, a, tries);
       add(area, h('div', { class: 'card center' },
         a.classQuiz ? h('div', { class: 'box teach', style: 'text-align:left' }, bi(a.dayQuiz ? dayQuizIntro(a, qs.length) : { en: 'Class quiz. Answer every question on your own first, then press Submit. The ones you get wrong come back at the end, and then we look at every answer together.', zh: '课堂小测。先自己答完每一题，再按“提交”。做错的题最后会再出现，然后我们一起看每道题。' })) :
         h('div', { class: 'box teach', style: 'text-align:left' }, bi({ en: 'You can do this homework as many times as you like. Every try is timed. When you press Submit, the try is saved in 📋 Homework Review with every question, your answer and the right answer.',
@@ -3330,8 +3481,8 @@
         h('p', { class: 'muted', style: 'font-weight:700' }, '⏳ ' + L(qs.length + ' questions in ' + Math.round(LIMIT / 60) + ' minutes. The questions and choices are mixed up every try. Tap a number on the right to go back and change an answer before you press Submit.', qs.length + ' 题，' + Math.round(LIMIT / 60) + ' 分钟。每次题目和选项的顺序都会打乱。按右边的题号可以回去改答案，再按“提交”。')),
         last ? h('p', { class: 'muted' }, L('Tries so far: ', '已做次数：') + tries.length + '  ·  ' + L('Last try: ', '上一次：') + last.when + '  ·  ' + last.right + ' / ' + last.total + '  ·  ⏱️ ' + fmtTime(last.secs)) : null,
         h('div', { class: 'row center' },
-          h('button', { class: 'btn big', onclick: begin }, st ? '▶️ ' + L('Continue this try', '继续这一次') : last ? '🔁 ' + L('Try again', '再做一次') : '▶️ ' + T('start')),
-          last ? h('a', { class: 'btn ghost', href: tryHref(ctx.week, a.id, tries.length) }, '📋 ' + L('Review my last try', '看上一次的讲评')) : null)));
+          (!st && revisionPending(ctx.week,a,last)) ? revisionLink(ctx.week,a) : h('button', { class: 'btn big', onclick: begin }, st ? '▶️ ' + L('Continue this try', '继续这一次') : last ? '🔁 ' + L('Try again', '再做一次') : '▶️ ' + T('start')),
+          tries.length ? h('a', { class: 'btn ghost', href: tryHref(ctx.week, a.id, tries.length) }, '📋 ' + L('Review my last try', '看上一次的讲评')) : null)));
     }
     function ask() {
       clear(area); clearInterval(tick);
@@ -3446,11 +3597,11 @@
         h('div', { class: 'bigscore' }, t.right + ' / ' + t.total),
         h('p', { class: 'praise' }, t.right === t.total ? praise() : L('Well done for finishing! Now look at every answer in Homework Review.', '完成了，真棒！现在去作业讲评看看每道题。')),
         h('p', { class: 'muted small' }, L('Try ', '第 ') + tries.length + L('', ' 次') + '  ·  ' + t.when + '  ·  ⏱️ ' + fmtTime(t.secs)),
-        t.right < t.total ? h('div', { class: 'box teach', style: 'text-align:left' }, bi({ en: 'Now try the ones you got wrong again. Each one explains itself after you answer.', zh: '现在把做错的题再做一遍。每题答完都会有讲解。' })) : null,
+        t.right < t.total ? h('div', { class: 'box teach', style: 'text-align:left' }, E('Review the lesson, correct the missed questions, then retake the full quiz.', '复习课程，改正错题，再重做完整测验。')) : null,
         h('div', { class: 'row center' },
-          t.right < t.total ? h('button', { class: 'btn big green', onclick: function () { retryWrong(t); } }, '🔁 ' + L('Try my wrong ones again (' + (t.total - t.right) + ')', '再做错题（' + (t.total - t.right) + '）')) : null,
+          t.right < t.total ? (S.who==='roy' ? h('button',{class:'btn ghost',onclick:function(){retryWrong(t);}},E('Review wrong answers','复习错题')) : revisionLink(ctx.week,a)) : null,
           h('a', { class: 'btn ' + (t.right < t.total ? 'ghost' : 'big'), href: tryHref(ctx.week, a.id, tries.length) }, '📋 ' + L('See every answer', '看每道题的答案')),
-          h('button', { class: 'btn ghost', onclick: begin }, '🔁 ' + L('Try again', '再做一次')),
+          (!revisionPending(ctx.week,a,t)) ? h('button', { class: 'btn ghost', onclick: begin }, '🔁 ' + L('Try again', '再做一次')) : null,
           h('a', { class: 'btn ghost', href: (ctx && ctx.back) || '#/' }, (ctx && ctx.back && ctx.back !== '#/') ? L('Back to this day', '回到这一天') : L('Back to Today', '回到今天')))));
     }
     /* 7 Dec 2026: after a try, the wrong ones come back one by one (with the why) until every one is right */
@@ -4022,11 +4173,11 @@
   }
   function oneSlideImg(im) {
     return h('figure', { class: 'slide-img' },
-      h('a', { href: '../assets/img/' + im.src + '?v=' + IMGV, target: '_blank', rel: 'noopener', title: L('Tap to open big', '点一下放大') }, h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' })),
+      h('a', { href: '../assets/img/' + im.src + '?v=' + IMGV, target: '_blank', rel: 'noopener noreferrer', title: L('Tap to open big', '点一下放大') }, h('img', { src: '../assets/img/' + im.src + '?v=' + IMGV, alt: tx(im.alt || im.caption || ''), loading: 'lazy' })),
       /\/map-/.test(im.src) ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null,
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
-  var IMGV = '24';
+  var IMGV = '25-revision';
   /* s.example = { explain: {en, zh}, more: [{en, zh}, ...] }   s.fun = {en, zh}   (same on every student's page) */
   function slideExample(ex, photoInGallery) {
     if (!ex) return null;
@@ -4118,7 +4269,7 @@
         checkPage,
         mathLesson ? pointList : null,
         vis,
-        s.draw && s.img && s.img.src === s.draw.sample ? null : slideImg(s.img, s.example && s.example.img),
+        s.draw && s.img && s.img.src === s.draw.sample ? null : slideImg(s.img || (STUDENT_ID==='daisy' && a.code==='S9' && pageOffset+i===6 && !s.isCheck && !s.check ? {src:'projects/soil-erosion.webp',alt:{en:'Two equal soil trays, one covered with grass and one bare, collect different amounts of sediment in water.',zh:'相同的两个土盘，一个有草，一个裸露，流出的水中泥沙量不同。'},caption:{en:'Illustration: plant roots and ground cover can reduce soil erosion. Test this yourself in Practical activities.',zh:'示意图：植物根系和地面覆盖可减少水土流失。可以在实践活动中亲自测试。'}} : null), s.example && s.example.img),
         mathLesson ? null : pointList,
         s.remember ? h('div', { class: 'box hint' }, h('b', null, '⭐ ' + L('Remember: ', '记住：')), bi(s.remember, true)) : null,
         slideExample(s.example, !!(s.img && s.img.src)),
@@ -4128,7 +4279,7 @@
         h('div', { class: 'row noprint', style: 'justify-content:space-between;margin-top:18px' },
           h('button', { class: 'btn ghost big', disabled: i === 0, onclick: function () { go(i - 1); } }, T('prev')),
           i < slides.length - 1 ? h('button', { class: 'btn big', onclick: function () { go(i + 1); } }, T('next'))
-            : h('a', { class: 'btn big green', href: ctx.back }, '🎉 ' + (ctx.doneText ? tx(ctx.doneText) : L('Done! Now the activities', '完成！现在做练习')))),
+            : h('a', { class: 'btn big green', href: ctx.back, onclick: function(){revisionCompleteLesson(ctx);} }, '🎉 ' + (ctx.doneText ? tx(ctx.doneText) : L('Done! Now the activities', '完成！现在做练习')))),
         pageKey && i > 0 ? h('div', { class: 'row noprint' },
           h('button', { class: 'btn ghost small lesson-start-over', onclick: function () { go(0); } }, E('Start over', '从头阅读'))) : null,
         i === slides.length - 1 ? canNow(a) : null);
