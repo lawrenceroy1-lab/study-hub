@@ -29,11 +29,20 @@ h1,h2,h3{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
 
 def head(sid, title):
     gold = sid == "daisy"
+    icon = "icon-gold" if gold else "icon"
+    color = "#d4a017" if gold else "#0ea5e9"
     return f"""<!doctype html>
 <html lang="en" class="t-{sid}{' gold' if gold else ''}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="{color}">
+<link rel="icon" type="image/png" href="../assets/img/app/{icon}-192.png">
+<link rel="apple-touch-icon" href="../assets/img/app/{icon}-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Study">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <title>{title}</title>
@@ -52,8 +61,8 @@ def head(sid, title):
 
 def scripts(sid, files, init):
     s = [f'<script>window.STUDENT_ID = \'{sid}\';</script>', '<script src="../config.js?v=2026120910"></script>',
-         f'<script src="../assets/games-site.js?v={V}"></script>'] + \
-        [f'<script src="{G}{f}?v={ENGINE_V if f in ("arcade.js", "team.js", "hero.js", "thmap.js", "answer-check.js") else V}"></script>' for f in ["lang.js", "fair.js", "answer-check.js"] + files]
+         '<script src="../assets/games-site.js?v=20261222fp4"></script>'] + \
+        [f'<script src="{G}{f}?v={ENGINE_V if f in ("arcade.js", "team.js", "hero.js", "thmap.js", "answer-check.js") else "20261222fp4" if f in ("lang.js", "thmap-data.js", "thmap-zh.js") else "20261225fix" if f == "fair.js" else V}"></script>' for f in ["lang.js", "fair.js", "answer-check.js"] + files]
     return "\n".join(s) + f"""
 <script>
 document.addEventListener("DOMContentLoaded", () => {{ {init} }});
