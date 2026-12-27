@@ -26,8 +26,8 @@
     "l-20270103-day"
    ],
    "message": {
-    "en": "⏱ About 19 minutes. 1) Maths: Understand Ratio: read the pages (about 2 min), then the 5-question quiz. 2) Science: Nutrients and a Balanced Diet: read the pages (about 5 min), then the 5-question quiz. 3) Class quiz: 12 questions, 5 from each module plus 2 new ones. Tap 🔤 Words and games for more practice.",
-    "zh": "⏱ 大约 19 分钟。1）数学：理解比：读页面（大约 2 分钟），然后做 5 道题的小测。2）科学：营养素与均衡饮食：读页面（大约 5 分钟），然后做 5 道题的小测。3）课堂小测：12 道题，每个单元 5 道再加 2 道新题。想多练就点 🔤 单词和游戏。"
+    "en": "⏱ About 21 minutes. 1) Maths: Understand Ratio: read the pages (about 2 min), then the 5-question quiz. 2) Science: Nutrients and a Balanced Diet: read the pages (about 5 min), then the 5-question quiz. 3) Class quiz: 15 questions total, covering all modules and including 5 new ones. Tap 🔤 Words and games for more practice.",
+    "zh": "⏱ 大约 21 分钟。1）数学：理解比：读页面（大约 2 分钟），然后做 5 道题的小测。2）科学：营养素与均衡饮食：读页面（大约 5 分钟），然后做 5 道题的小测。3）课堂小测：共 15 道题，涵盖所有单元，包括 5 道新题。想多练就点 🔤 单词和游戏。"
    },
    "modules": [
     {
@@ -409,18 +409,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 2,
+   "newQs": 5,
    "title": {
     "en": "Class quiz: 5 from each module + 2 new questions",
     "zh": "课堂小测：每个单元 5 道 + 2 道新题"
    },
    "subtitle": {
-    "en": "12 questions. The ones you get wrong come back at the end.",
-    "zh": "12 道题。做错的题最后会再出现。"
+    "en": "15 questions. The ones you get wrong come back at the end.",
+    "zh": "15 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today, plus 2 new questions you have not seen in the module quizzes. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题，再加 2 道单元小测里没有的新题。先自己作答。做错的题最后会再出现。"
+    "en": "Questions from every module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元的题目，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -769,8 +769,143 @@
        "zh": "矿物质不提供能量，它们保持骨骼、血液和神经健康。"
       }
      }
+    },
+    {
+     "id": "lyra-20270103-ratio-order",
+     "source": {
+      "chapter": "MR1",
+      "page": 1
+     },
+     "q": "Red beads : green beads = 3 : 8. What is the ratio of green beads to red beads?",
+     "qzh": "红珠 : 绿珠 = 3 : 8。绿珠 : 红珠的比是多少？",
+     "options": [
+      "3 : 8",
+      "8 : 11",
+      "11 : 3",
+      "8 : 3"
+     ],
+     "ozh": {
+      "3 : 8": "3 : 8",
+      "8 : 11": "8 : 11",
+      "11 : 3": "11 : 3",
+      "8 : 3": "8 : 3"
+     },
+     "answer": 3,
+     "why": {
+      "en": "In green : red, green comes first. There are 8 green parts and 3 red parts.",
+      "zh": "绿珠 : 红珠时，绿珠在前。绿珠有 8 份，红珠有 3 份。"
+     },
+     "wrong": {
+      "3 : 8": {
+       "en": "This is red : green, the original order.",
+       "zh": "这是红珠 : 绿珠，是原来的顺序。"
+      },
+      "8 : 11": {
+       "en": "This compares green beads with all 11 parts, not red beads.",
+       "zh": "这是把绿珠和总共 11 份相比，不是和红珠相比。"
+      },
+      "11 : 3": {
+       "en": "This compares the total with red beads.",
+       "zh": "这是把总份数和红珠相比。"
+      }
+     },
+     "answerVariants": [
+      "8 : 3",
+      "8 to 3",
+      "8:3"
+     ]
+    },
+    {
+     "id": "lyra-20270103-balanced-amounts",
+     "source": {
+      "chapter": "C1",
+      "page": 2
+     },
+     "q": "What makes a diet balanced?",
+     "qzh": "怎样的饮食才算均衡？",
+     "options": [
+      "the right amounts of different nutrients",
+      "as much fat and sugar as possible",
+      "only protein foods",
+      "avoiding all carbohydrates"
+     ],
+     "ozh": {
+      "the right amounts of different nutrients": "各种营养素的摄入量合适",
+      "as much fat and sugar as possible": "尽可能多吃脂肪和糖",
+      "only protein foods": "只吃蛋白质食物",
+      "avoiding all carbohydrates": "完全不吃碳水化合物"
+     },
+     "answer": 0,
+     "why": {
+      "en": "A balanced diet gives the body the right amount of every nutrient, not just one kind of food.",
+      "zh": "均衡饮食让身体得到适量的每种营养素，而不只是某一种食物。"
+     },
+     "wrong": {
+      "as much fat and sugar as possible": {
+       "en": "Too much fat and sugar can lead to obesity.",
+       "zh": "脂肪和糖吃得太多可能导致肥胖。"
+      },
+      "only protein foods": {
+       "en": "The body also needs other nutrients, such as carbohydrates and vitamins.",
+       "zh": "身体还需要碳水化合物、维生素等其他营养素。"
+      },
+      "avoiding all carbohydrates": {
+       "en": "Carbohydrates provide energy, so the right amount is important.",
+       "zh": "碳水化合物提供能量，因此需要摄入适量。"
+      }
+     },
+     "answerVariants": [
+      "各种营养素的摄入量合适",
+      "right amounts of nutrients",
+      "a suitable amount of each nutrient"
+     ]
+    },
+    {
+     "id": "lyra-20270103-sandwich-addition",
+     "source": {
+      "chapter": "C1",
+      "page": 1
+     },
+     "q": "A sandwich contains bread, chicken and butter. What addition provides fibre and vitamins, like the lesson example?",
+     "qzh": "三明治里有面包、鸡肉和黄油。像课文中的例子一样，加什么能提供膳食纤维和维生素？",
+     "options": [
+      "more butter",
+      "lettuce",
+      "more chicken",
+      "more white bread"
+     ],
+     "ozh": {
+      "more butter": "更多黄油",
+      "lettuce": "生菜",
+      "more chicken": "更多鸡肉",
+      "more white bread": "更多白面包"
+     },
+     "answer": 1,
+     "why": {
+      "en": "The lettuce in the lesson sandwich supplies fibre and vitamins.",
+      "zh": "课文三明治中的生菜提供膳食纤维和维生素。"
+     },
+     "wrong": {
+      "more butter": {
+       "en": "Butter is the lesson example of fat, not fibre.",
+       "zh": "黄油是课文中脂肪的例子，不是膳食纤维的例子。"
+      },
+      "more chicken": {
+       "en": "Chicken is the example of protein.",
+       "zh": "鸡肉是蛋白质的例子。"
+      },
+      "more white bread": {
+       "en": "In this lesson, bread is the carbohydrate example. Lettuce is the fibre and vitamin example.",
+       "zh": "在这节课里，面包是碳水化合物的例子。生菜是膳食纤维和维生素的例子。"
+      }
+     },
+     "answerVariants": [
+      "生菜",
+      "a leaf of lettuce"
+     ]
     }
-   ]
+   ],
+   "priorQuestionCount": 12
   }
  ],
  "parked": [

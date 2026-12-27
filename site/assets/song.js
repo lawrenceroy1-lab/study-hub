@@ -94,21 +94,6 @@
     return true;
   }
 
-  /* ---------------- recording (kept on this device) ---------------- */
-  function idb() {
-    return new Promise(function (ok, no) {
-      if (!window.indexedDB) return no();
-      var r = indexedDB.open('tut_songs', 1);
-      r.onupgradeneeded = function () { r.result.createObjectStore('rec'); };
-      r.onsuccess = function () { ok(r.result); }; r.onerror = function () { no(); };
-    });
-  }
-  function recKey(s) { return T().key('song_' + s.date); }
-  function recGet(s) { return idb().then(function (db) { return new Promise(function (ok) { var q = db.transaction('rec').objectStore('rec').get(recKey(s)); q.onsuccess = function () { ok(q.result || null); }; q.onerror = function () { ok(null); }; }); }).catch(function () { return null; }); }
-  function recPut(s, blob) { return idb().then(function (db) { return new Promise(function (ok) { var tx = db.transaction('rec', 'readwrite'); tx.objectStore('rec').put(blob, recKey(s)); tx.oncomplete = function () { ok(true); }; tx.onerror = function () { ok(false); }; }); }).catch(function () { return false; }); }
-  var rec = null;
-  function stopRec() { if (rec && rec.mr && rec.mr.state !== 'inactive') rec.mr.stop(); }
-
   /* ---------------- pieces ---------------- */
   function navOn(id) {
     T().S.nav = id;
@@ -210,43 +195,8 @@
       var alertBox = h('p', { class: 'small muted', style: 'display:none' }, E('Sorry, this browser cannot play the tune.', '抱歉，这个浏览器不能播放曲调。'));
       paintCtl();
 
-      /* record */
-      var recBox = h('div', { class: 'sg-rec' });
-      function paintRec(msg) {
-        t.clear(recBox);
-        /* No microphone on Roy's sites (his rule): just sing along out loud */
-        return t.add(recBox, h('p', { class: 'small muted' }, E('Sing it out loud with the tune!', '跟着曲调大声唱出来吧！')));
-        var canRec = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
-        if (!canRec) return t.add(recBox, h('p', { class: 'small muted' }, E('Recording does not work in this browser. Just sing out loud!', '这个浏览器不能录音。那就大声唱出来吧！')));
-        var recording = rec && rec.date === s.date;
-        var b = h('button', { class: 'btn ' + (recording ? 'red' : 'ghost'), type: 'button' }, recording ? '⏹ ' + L('Stop recording', '停止录音') : '🎤 ' + L('Record me singing', '录下我唱歌'));
-        b.onclick = function () {
-          if (recording) { stopRec(); return; }
-          navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
-            var mime = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm'].filter(function (m) { return MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(m); })[0];
-            var mr = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream), bits = [];
-            rec = { date: s.date, mr: mr };
-            mr.ondataavailable = function (e) { if (e.data && e.data.size) bits.push(e.data); };
-            mr.onstop = function () {
-              stream.getTracks().forEach(function (x) { x.stop(); });
-              rec = null;
-              var blob = new Blob(bits, { type: mr.mimeType || mime || 'audio/webm' });
-              recPut(s, blob).then(function () { paintRec(); });
-            };
-            mr.start();
-            paintRec();
-            if (!player) start();   /* the tune plays so she can sing along */
-          }).catch(function () { paintRec(L('The microphone is not allowed. Ask a grown-up to allow it in Settings.', '没有麦克风权限。请大人在设置里打开。')); });
-        };
-        t.add(recBox, h('div', { class: 'row' }, b), msg ? h('p', { class: 'small', style: 'color:var(--bad-line)' }, msg) : null);
-        recGet(s).then(function (blob) {
-          if (!blob || (rec && rec.date === s.date)) return;
-          var a = h('audio', { controls: true, preload: 'metadata', class: 'sg-audio' });
-          a.src = URL.createObjectURL(blob);
-          t.add(recBox, h('div', { class: 'sg-mine' }, h('div', { class: 'small' }, E('🎧 Listen to me:', '🎧 听听我唱的：')), a));
-        });
-      }
-      paintRec();
+      /* Singing stays entirely offline: listen and sing aloud, no recording or permission prompts. */
+      var singBox = h('p', { class: 'small muted' }, E('Sing it out loud with the tune!', '跟着曲调大声唱出来吧！'));
 
       /* I sang it */
       var doneBox = h('div');
@@ -279,14 +229,13 @@
           h('h1', null, E('🎵 ' + s.title.en, s.title.zh)),
           h('p', { class: 'muted' }, E('Sing it to the tune of: ' + tn.en, '用这首歌的曲调唱：' + tn.zh))),
         h('div', { class: 'card sg-ctl' },
-          h('div', { class: 'sg-steps' }, E('1) Listen to the tune.  2) Sing along: the line to sing lights up.  3) Record yourself if you like.  4) Tap "I sang it!".',
-            '1）先听曲调。2）跟着唱：要唱的那一行会亮起来。3）想的话可以录音。4）点“我唱了！”。')),
+          h('div', { class: 'sg-steps' }, E('1) Listen to the tune.  2) Sing along: the line to sing lights up.  3) Tap "I sang it!".',
+            '1）先听曲调。2）跟着唱：要唱的那一行会亮起来。3）点“我唱了！”。')),
           h('div', { class: 'row' }, playBtn, slowBtn, chBtn),
           h('p', { class: 'small muted' }, E('No sound on an iPhone or iPad? Turn off silent mode and turn the volume up.', '在 iPhone 或 iPad 上没有声音？关掉静音，把音量调大。')),
           alertBox),
         lyrics,
-        h('div', { class: 'card' }, h('h2', { class: 'sec' }, E('🎤 Sing and record', '🎤 唱歌和录音')), recBox,
-          h('p', { class: 'small muted' }, E('Your recording stays on this device. Play it to Roy in class!', '录音只保存在这台设备上。上课时放给 Roy 老师听吧！')), doneBox),
+        h('div', { class: 'card' }, h('h2', { class: 'sec' }, E('🎵 Sing along', '🎵 一起唱')), singBox, doneBox),
         piano,
         h('div', { class: 'row sg-nav' },
           s.book ? s.book.split(' ').map(function (c) { return h('a', { class: 'btn ghost', href: '#/book/' + c }, '📖 ' + L('Main Book ' + c, '主课本 ' + c)); }) : null,
@@ -296,7 +245,7 @@
     });
   }
 
-  window.addEventListener('hashchange', function () { stopTune(); stopRec(); });
+  window.addEventListener('hashchange', function () { stopTune(); });
 
   window.TutSong = {
     dailyStep: dailyStep,

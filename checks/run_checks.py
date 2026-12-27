@@ -322,6 +322,19 @@ for student_dir in sorted(p for p in DATA.iterdir() if p.is_dir()):
                 for qq in t.get("bank", []):
                     for s_ in [qq["q"]] + qq["options"]: text_rules(f"{w0} [{qq['id']}]", s_)
             continue
+        if f.name == "games.json":
+            units = d.get("units", [])
+            ids = set()
+            for unit in units:
+                uid = unit.get("id")
+                if not uid or uid in ids: bad(str(f), "missing or repeated arcade unit ID")
+                ids.add(uid)
+                for q in unit.get("items", []):
+                    opts = q.get("o", [])
+                    if not q.get("q") or not q.get("w") or len(opts) < 2 or len(set(map(str, opts))) != len(opts):
+                        bad(str(f), f"arcade unit {uid}: invalid question, options or explanation")
+            if not units: bad(str(f), "arcade question bank is empty")
+            continue
         if f.name == "student.json":
             for wk in d.get("weeks", []):
                 if not (student_dir / f"{wk}.json").exists():

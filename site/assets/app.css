@@ -1013,8 +1013,7 @@ input[type=text]:focus, input[type=number]:focus, textarea:focus, .who-input:foc
 .numstrip .num.flag { box-shadow: inset 0 -4px 0 #e8590c; }
 .numstrip .num.flag::after { content: "🚩"; font-size: .7em; margin-left: 2px; }
 .hw-clock { font-weight: 800; }
-.hw-clock.low { color: #c92a2a; animation: hwpulse 1s ease-in-out infinite; }
-@keyframes hwpulse { 50% { opacity: .55; } }
+.hw-clock.low { color: #c92a2a; }
 @media (min-width: 900px) {
   .hw-wrap { flex-direction: row; align-items: flex-start; }
   .hw-main { flex: 1 1 auto; min-width: 0; }
@@ -1022,3 +1021,26 @@ input[type=text]:focus, input[type=number]:focus, textarea:focus, .who-input:foc
   .hw-side .numstrip { flex-wrap: wrap; overflow: visible; }
 }
 @media (prefers-reduced-motion: reduce) { .hw-clock.low { animation: none; } }
+
+
+/* Compact shared tutoring home. Keep the real lesson cards above greeting and extra games. */
+.home-subjects { margin: 0 0 16px; }
+.home-subjects h1 { margin: 0 0 12px; }
+.home-unit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); gap: 9px; }
+.home-unit { display: flex; gap: 10px; align-items: center; min-width: 0; min-height: 66px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 14px; background: #fff; color: var(--text); text-decoration: none; }
+.home-unit:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.home-unit-icon { display: grid; place-items: center; flex: 0 0 32px; width: 32px; height: 32px; font-size: 1.35em; }
+.home-unit-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.home-unit-text b { font-size: .94em; }
+.home-unit-text .zh-sub { font-size: .72em; }
+.home-unit-text > small { color: var(--muted); display: block; font-size: .74em; line-height: 1.25; }
+.home-unit-pill { background: rgba(15, 23, 42, .08); color: var(--text); border-radius: 999px; flex: 0 0 auto; font-size: .75em; font-weight: 800; padding: 5px 10px; text-align: center; }
+.home-welcome { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; border: 1px solid var(--line); border-radius: 14px; padding: 12px 15px; background: var(--hero-bg, #fff); }
+.home-welcome h2, .home-welcome p { margin: 0 0 3px; }
+.home-quote { font-size: .85em; color: var(--muted); }
+.home-quote .ez small { display: inline; margin-inline-start: 6px; }
+@media (max-width: 480px) {
+  .home-unit-grid { grid-template-columns: 1fr; gap: 6px; }
+  .home-unit { min-height: 56px; padding: 6px 9px; }
+  .home-unit-text > small .ez small { display: inline; margin-inline-start: 4px; }
+}

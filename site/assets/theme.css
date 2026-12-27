@@ -252,3 +252,20 @@ html[class*="t-"] .menu-toggle { display: none; }
   html[class*="t-"] .hub-menu .ez small { display: block; }
   html[class*="t-"] .menu-toggle .ez small { display: none; }
 }
+
+/* Subject or chapter context uses the same LMS menu, with the actual lesson page index still on the right. */
+.hub-menu .menu-course-context { margin: 0 0 5px 4px; border-inline-start: 1px solid var(--line); padding-inline-start: 3px; min-width: 0; }
+.hub-menu .menu-course-title { font-size: .78em; display: block; padding: 6px 8px 2px; color: var(--muted); overflow-wrap: anywhere; }
+.hub-menu .menu-course-group > .menu-heading { padding: 6px 8px; font-size: .78em; }
+.hub-menu .menu-course-group > .menu-rows { padding-inline-start: 1px; }
+html[class*="t-"] .hub-menu .menu-course-row { font-size: .81em; padding-inline: 7px; }
+.hub-menu .menu-course-row .menu-icon { width: 16px; height: 16px; flex: 0 0 16px; }
+@media (min-width: 900px) { .subject-page-tabs { display: none; } }
+
+@media (min-width: 900px) {
+  html[class*="t-"] .side { overflow: hidden; }
+  html[class*="t-"] .side .hub-menu { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; padding-inline-end: 3px; }
+  html[class*="t-"] .hub-menu > * { flex-shrink: 0; }
+  html[class*="t-"] .hub-menu > .zh-switch { position: sticky; top: 0; z-index: 3; background: #fff; }
+  html[class*="t-"] .side > .brand { flex-shrink: 0; }
+}

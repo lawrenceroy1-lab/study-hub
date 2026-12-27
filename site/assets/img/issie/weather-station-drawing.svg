@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+<title id="title">Four weather tools drawing model</title>
+<desc id="desc">Thermometer, barometer, three-cup anemometer, and wind vane with correct compass directions and measuring units, labelled in English and Simplified Chinese.</desc>
+<defs>
+ <linearGradient id="silver" x1="0" x2="1"><stop stop-color="#d9e3ea"/><stop offset=".48" stop-color="#fcfdfe"/><stop offset="1" stop-color="#b0c2cf"/></linearGradient>
+ <linearGradient id="dial" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2ddb5"/><stop offset="1" stop-color="#927047"/></linearGradient>
+ <linearGradient id="red" x1="0" x2="1"><stop stop-color="#b93038"/><stop offset=".55" stop-color="#fa7275"/><stop offset="1" stop-color="#ad2531"/></linearGradient>
+ <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b3c3cc"/><stop offset="1" stop-color="#405b6c"/></linearGradient>
+ <style>
+ text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",Arial,sans-serif;fill:#203344}
+ .label{font-size:29px;font-weight:700;text-anchor:middle}.sub{font-size:21px;font-weight:500;text-anchor:middle}
+ .line{fill:none;stroke:#304a5d;stroke-linecap:round;stroke-linejoin:round}
+ .small{font-size:16px;font-weight:600;text-anchor:middle}
+ </style>
+</defs>
+<rect width="1200" height="790" rx="28" fill="#fff"/>
+<text x="600" y="42" font-size="32" font-weight="700" text-anchor="middle">Draw four weather tools · 画四种天气仪器</text>
+<text x="600" y="72" font-size="19" text-anchor="middle">Write each tool, what it measures, and its unit. 写出名称、测量内容和单位。</text>
+<rect x="24" y="92" width="564" height="324" rx="22" fill="#eef6fa" stroke="#d3e6ef"/>
+<rect x="612" y="92" width="564" height="324" rx="22" fill="#fbf5e8" stroke="#ebdfbf"/>
+<rect x="24" y="438" width="564" height="324" rx="22" fill="#eef8f2" stroke="#d5e7db"/>
+<rect x="612" y="438" width="564" height="324" rx="22" fill="#f3f1fb" stroke="#e1dbed"/>
+<!-- Thermometer: liquid column with a valid scale increasing upwards. -->
+<g>
+ <rect x="249" y="110" width="114" height="206" rx="24" fill="url(#silver)" stroke="#607888" stroke-width="3"/>
+ <rect x="294" y="124" width="24" height="163" rx="12" fill="#fbfdff" stroke="#304a5d" stroke-width="2.5"/>
+ <circle cx="306" cy="288" r="20" fill="#fbfdff" stroke="#304a5d" stroke-width="2.5"/>
+ <path d="M306 284V202" stroke="#d9444c" stroke-width="10" stroke-linecap="round"/>
+ <circle cx="306" cy="289" r="13" fill="url(#red)" stroke="#a12f39" stroke-width="2"/>
+ <text x="338" y="131" class="small">°C</text>
+<path d="M323 257.0h13" class="line" stroke-width="2"/>
+<text x="345" y="262.0" font-size="13" text-anchor="middle">0</text>
+<path d="M323 243.5h7" class="line" stroke-width="2"/>
+<path d="M323 230.0h13" class="line" stroke-width="2"/>
+<text x="345" y="235.0" font-size="13" text-anchor="middle">10</text>
+<path d="M323 216.5h7" class="line" stroke-width="2"/>
+<path d="M323 203.0h13" class="line" stroke-width="2"/>
+<text x="345" y="208.0" font-size="13" text-anchor="middle">20</text>
+<path d="M323 189.5h7" class="line" stroke-width="2"/>
+<path d="M323 176.0h13" class="line" stroke-width="2"/>
+<text x="345" y="181.0" font-size="13" text-anchor="middle">30</text>
+<path d="M323 162.5h7" class="line" stroke-width="2"/>
+<path d="M323 149.0h13" class="line" stroke-width="2"/>
+<text x="345" y="154.0" font-size="13" text-anchor="middle">40</text>
+</g>
+<text x="306" y="350" class="label">Thermometer · 温度计</text>
+<text x="306" y="384" class="sub">Temperature (°C) · 温度</text>
+<!-- Barometer: simplified scale deliberately has unlabeled ticks; no misleading invented reading. -->
+<g>
+ <circle cx="894" cy="217" r="103" fill="url(#dial)" stroke="#7d613c" stroke-width="3"/>
+ <circle cx="894" cy="217" r="91" fill="#fffdfa" stroke="#fff" stroke-width="3"/>
+ <circle cx="894" cy="217" r="87" fill="none" stroke="#857b65" stroke-width="2"/>
+ <text x="894" y="180" class="small">mb / hPa</text>
+<path d="M836.5 265.2L845.7 257.5" class="line" stroke-width="2.6"/>
+<path d="M830.3 256.6L836.3 252.9" class="line" stroke-width="1.4"/>
+<path d="M825.4 247.2L831.8 244.4" class="line" stroke-width="1.4"/>
+<path d="M821.8 237.2L828.5 235.3" class="line" stroke-width="1.4"/>
+<path d="M819.6 226.8L831.5 225.2" class="line" stroke-width="2.6"/>
+<path d="M819.0 216.2L826.0 216.3" class="line" stroke-width="1.4"/>
+<path d="M819.9 205.6L826.8 206.7" class="line" stroke-width="1.4"/>
+<path d="M822.2 195.2L828.9 197.3" class="line" stroke-width="1.4"/>
+<path d="M826.0 185.3L836.9 190.4" class="line" stroke-width="2.6"/>
+<path d="M831.2 176.0L837.1 179.8" class="line" stroke-width="1.4"/>
+<path d="M837.6 167.5L842.9 172.2" class="line" stroke-width="1.4"/>
+<path d="M845.2 160.1L849.7 165.4" class="line" stroke-width="1.4"/>
+<path d="M853.7 153.7L860.2 163.9" class="line" stroke-width="2.6"/>
+<path d="M863.0 148.7L865.9 155.1" class="line" stroke-width="1.4"/>
+<path d="M873.0 145.0L875.0 151.7" class="line" stroke-width="1.4"/>
+<path d="M883.4 142.8L884.4 149.7" class="line" stroke-width="1.4"/>
+<path d="M894.0 142.0L894.0 154.0" class="line" stroke-width="2.6"/>
+<path d="M904.6 142.8L903.6 149.7" class="line" stroke-width="1.4"/>
+<path d="M915.0 145.0L913.0 151.7" class="line" stroke-width="1.4"/>
+<path d="M925.0 148.7L922.1 155.1" class="line" stroke-width="1.4"/>
+<path d="M934.3 153.7L927.8 163.9" class="line" stroke-width="2.6"/>
+<path d="M942.8 160.1L938.3 165.4" class="line" stroke-width="1.4"/>
+<path d="M950.4 167.5L945.1 172.2" class="line" stroke-width="1.4"/>
+<path d="M956.8 176.0L950.9 179.8" class="line" stroke-width="1.4"/>
+<path d="M962.0 185.3L951.1 190.4" class="line" stroke-width="2.6"/>
+<path d="M965.8 195.2L959.1 197.3" class="line" stroke-width="1.4"/>
+<path d="M968.1 205.6L961.2 206.7" class="line" stroke-width="1.4"/>
+<path d="M969.0 216.2L962.0 216.3" class="line" stroke-width="1.4"/>
+<path d="M968.4 226.8L956.5 225.2" class="line" stroke-width="2.6"/>
+<path d="M966.2 237.2L959.5 235.3" class="line" stroke-width="1.4"/>
+<path d="M962.6 247.2L956.2 244.4" class="line" stroke-width="1.4"/>
+<path d="M957.7 256.6L951.7 252.9" class="line" stroke-width="1.4"/>
+<path d="M951.5 265.2L942.3 257.5" class="line" stroke-width="2.6"/>
+<path d="M888 226L932 170L901 220z" fill="#304a5d"/>
+ <circle cx="894" cy="217" r="7" fill="#d4b073" stroke="#625136" stroke-width="2"/>
+</g>
+<text x="894" y="350" class="label">Barometer · 气压计</text>
+<text x="894" y="384" class="sub">Air pressure (mb / hPa) · 气压</text>
+<!-- Cup anemometer: three arms around one vertical shaft and three open cups. -->
+<g>
+ <rect x="298" y="552" width="16" height="117" rx="5" fill="url(#silver)" stroke="#304a5d" stroke-width="2.5"/>
+ <path d="M279 670h54l12 12h-78z" fill="url(#silver)" stroke="#304a5d" stroke-width="3"/>
+ <path d="M306 553L218 534M306 553L394 534M306 553L306 486" class="line" stroke="#687f8d" stroke-width="11"/>
+ <path d="M306 553L218 534M306 553L394 534M306 553L306 486" stroke="#e2edf2" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <circle cx="306" cy="553" r="13" fill="url(#silver)" stroke="#304a5d" stroke-width="3"/>
+ <g transform="translate(204 534) rotate(102)"><path d="M-23-23Q20-30 27 0Q20 30-23 23Z" fill="url(#cup)" stroke="#304a5d" stroke-width="2.5"/><ellipse cx="-23" cy="0" rx="16" ry="23" fill="#748d99" stroke="#304a5d" stroke-width="2.5"/></g>
+ <g transform="translate(408 534) rotate(-102)"><path d="M-23-23Q20-30 27 0Q20 30-23 23Z" fill="url(#cup)" stroke="#304a5d" stroke-width="2.5"/><ellipse cx="-23" cy="0" rx="16" ry="23" fill="#748d99" stroke="#304a5d" stroke-width="2.5"/></g>
+ <g transform="translate(306 486) rotate(180)"><path d="M-20-22Q21-27 26 0Q21 27-20 22Z" fill="url(#cup)" stroke="#304a5d" stroke-width="2.5"/><ellipse cx="-20" cy="0" rx="14" ry="22" fill="#748d99" stroke="#304a5d" stroke-width="2.5"/></g>
+</g>
+<text x="306" y="706" class="label">Anemometer · 风速计</text>
+<text x="306" y="739" class="sub">Wind speed (km/h) · 风速</text>
+<!-- Wind vane: clear top view of compass. North/South and East/West are opposite. -->
+<g>
+ <circle cx="894" cy="568" r="93" fill="#fff" stroke="#d1d7e5" stroke-width="2"/>
+ <path d="M894 486V650M812 568H976" class="line" stroke-width="5"/>
+ <circle cx="894" cy="568" r="10" fill="#cbd5dd" stroke="#304a5d" stroke-width="3"/>
+ <text x="894" y="467" font-size="23" font-weight="700" text-anchor="middle">N</text>
+ <text x="894" y="675" font-size="23" font-weight="700" text-anchor="middle">S</text>
+ <text x="795" y="576" font-size="23" font-weight="700" text-anchor="middle">W</text>
+ <text x="993" y="576" font-size="23" font-weight="700" text-anchor="middle">E</text>
+ <g transform="rotate(-45 894 568)">
+  <path d="M809 568l36-22v16h94l11-17h38v46h-38l-11-17h-94v16z" fill="#82a9b3" stroke="#304a5d" stroke-width="2.5" stroke-linejoin="round"/>
+ </g>
+ <circle cx="894" cy="568" r="7" fill="#e9f3f3" stroke="#304a5d" stroke-width="2"/>
+</g>
+<text x="894" y="706" class="label">Wind vane · 风向标</text>
+<text x="894" y="739" class="sub">Wind direction (N, E, S, W) · 风向</text>
+</svg>

@@ -7,11 +7,18 @@ const Gallery = (() => {
     list = (list || []).filter(Boolean);
     if (list.length < 2) return list[0] || "";
     const n = list.length;
+    const thumbnail = (markup) => {
+      const t = document.createElement('template'); t.innerHTML = markup;
+      const img = t.content.querySelector('img');
+      if (!img) return '';
+      const tile = img.cloneNode(false); tile.alt = ''; tile.removeAttribute('id'); tile.removeAttribute('title');
+      return tile.outerHTML;
+    };
     return `<div class="pg" data-pg><div class="pg-wrap">` +
       `<div class="pg-stage">${list.map((h, k) => `<div class="pg-slide"${k ? " hidden" : ""}>${h}</div>`).join("")}` +
       `<span class="pg-count" aria-live="polite">1 of ${n}</span></div>` +
       `<div class="pg-strip" role="group" aria-label="More pictures">${list.map((h, k) =>
-        `<button type="button" class="pg-tile${k ? "" : " on"}" data-k="${k}" aria-pressed="${k ? "false" : "true"}" aria-label="Show picture ${k + 1} of ${n}">${h}</button>`).join("")}</div>` +
+        `<button type="button" class="pg-tile${k ? "" : " on"}" data-k="${k}" aria-pressed="${k ? "false" : "true"}" aria-label="Show picture ${k + 1} of ${n}">${thumbnail(h)}</button>`).join("")}</div>` +
       `</div></div>`;
   };
   function show(g, k) {

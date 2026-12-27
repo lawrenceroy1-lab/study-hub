@@ -13,8 +13,10 @@ Run: python3 tools/spread_answers.py [--dry] [--report]
     A to Z order, so running it again gives exactly the same file. A day quiz copy of a module question gets a
     different order from the module quiz.
   * tools/build_quizzes.py calls spread() too, so rebuilding the quizzes keeps the answers spread.
+  * Actual writes are future dates only. Append-protected banks never have their existing answer indexes changed.
 """
 import json, glob, os, sys, re, hashlib, random, collections
+from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site', 'data')
 FROM = '2026-12-25'
@@ -126,6 +128,7 @@ def why_check(q):
 
 
 def run(dry=False, report=False):
+    today = datetime.now(timezone(timedelta(hours=7))).date().isoformat()
     before, after = collections.Counter(), collections.Counter()
     lines, whys, moved, fixed_n, total = [], collections.Counter(), 0, 0, 0
     flagged = []
@@ -134,7 +137,7 @@ def run(dry=False, report=False):
             raw = open(f).read(); w = json.loads(raw)
             acts = {a['id']: a for a in (w.get('activities') or []) + (w.get('parkedActivities') or []) if isinstance(a, dict) and 'id' in a}
             dates = act_dates(w)
-            todo = [a for a in acts.values() if a.get('type') in TYPES and a.get('questions') and (date_of(a, dates) or '') >= FROM]
+            todo = [a for a in acts.values() if a.get('type') in TYPES and a.get('questions') and not a.get('priorQuestionCount') and (date_of(a, dates) or '') >= FROM and (dry or (date_of(a, dates) or '') > today)]
             todo.sort(key=lambda a: bool(a.get('dayQuiz')))          # module quizzes first, then the day quizzes copy from them
             for a in todo:
                 qs = a['questions']

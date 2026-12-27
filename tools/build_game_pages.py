@@ -9,6 +9,7 @@ Run:  python3 tools/build_game_pages.py
 from pathlib import Path
 
 V = "20261225moon"
+ENGINE_V = "20261227qa1"
 G = "/p6-maths/games/"
 SITE = Path(__file__).resolve().parent.parent / "site"
 STUDENTS = {"daisy": "daisy-rx4f9u", "lyra": "lyra-7uap6l", "issie": "issie-15xqz5"}
@@ -38,9 +39,9 @@ def head(sid, title):
 <title>{title}</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="../assets/app.css?v=2026121705">
-<link rel="stylesheet" href="../assets/theme.css?v=2026121605">
-{'<link rel="stylesheet" href="../assets/theme-gold.css?v=2026121605">' if gold else ''}
+<link rel="stylesheet" href="../assets/app.css?v=20261227qa1">
+<link rel="stylesheet" href="../assets/theme.css?v=20261227qa1">
+{'<link rel="stylesheet" href="../assets/theme-gold.css?v=20261227qa1">' if gold else ''}
 <link rel="stylesheet" href="{G}games.css?v={V}">
 {STYLE}
 <link rel="stylesheet" href="../assets/winter.css?v=2026122502">
@@ -52,7 +53,7 @@ def head(sid, title):
 def scripts(sid, files, init):
     s = [f'<script>window.STUDENT_ID = \'{sid}\';</script>', '<script src="../config.js?v=2026120910"></script>',
          f'<script src="../assets/games-site.js?v={V}"></script>'] + \
-        [f'<script src="{G}{f}?v={V}"></script>' for f in ["lang.js", "fair.js", "answer-check.js"] + files]
+        [f'<script src="{G}{f}?v={ENGINE_V if f in ("arcade.js", "team.js", "hero.js", "thmap.js", "answer-check.js") else V}"></script>' for f in ["lang.js", "fair.js", "answer-check.js"] + files]
     return "\n".join(s) + f"""
 <script>
 document.addEventListener("DOMContentLoaded", () => {{ {init} }});

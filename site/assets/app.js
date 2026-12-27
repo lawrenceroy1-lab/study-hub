@@ -386,6 +386,7 @@
     menu: 'M4 6h16M4 12h16M4 18h16',
     work: 'M6 4h12a2 2 0 0 1 2 2v14H4V6a2 2 0 0 1 2-2zM9 3h6v4H9zM8 12h8M8 16h8',
     learn: 'M12 5v15M12 5C9 3 5 3 3 4v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-2-1-6-1-9 1z',
+    exercises: 'M5 3h14v18H5zM8 7h8M8 11h8M8 15h4',
     extra: 'M12 3l2.3 6.4H21l-5.4 4 2.1 6.6-5.7-4-5.7 4 2.1-6.6-5.4-4h6.7z',
     today: 'M3 11l9-8 9 8M5 10v11h14V10M10 21v-7h4v7',
     results: 'M4 20V4M4 20h16M8 16v-4M12 16V8M16 16V5M20 16V9',
@@ -451,17 +452,17 @@
         h('span', { class: 'zh-dot' }), h('span', null, '中文 ' + (zhOn ? 'ON' : 'OFF'))));
     }
     var st = S.student, items = [['g', 'My work', '我的功课', 'work'], ['today', '#/', '🏠', 'Today', '今天'], ['results', '#/results', '📊', 'My results', '我的成绩'],
-      ['homework', '#/homework', '📝', 'Homework', '作业'], ['class', '#/class', '👩‍🏫', 'Class with Roy', '和 Roy 上课'],
       ['calendar', '#/calendar', '📅', 'Calendar', '日历'], ['ask', '#/ask', '🙋', 'Ask your teacher', '问老师']];
-    /* School Review papers: the school's own review questions as daily quizzes. */
-    if (st.reviewPapers && st.reviewPapers.length) { items.push(['g', 'School Review', '学校复习卷', 'homework']); st.reviewPapers.forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '📋', x.en, x.zh]); }); }
-    items.push(['g', 'Learn', '学习', 'learn'], ['words', '#/words', '🔤', 'Words of the Week', '本周单词'], ['subjects', '#/subject', '🗂️', 'Subjects', '科目']);
-    (st.important || []).forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '⭐', x.en, x.zh]); });
+    items.push(['g', 'Learn', '学习', 'learn'], ['subjects', '#/subject', '🗂️', 'Subjects', '科目']);
     if (st.mainBook && splitBooks()) splitBooks().forEach(function (sb) { items.push(['book-' + sb.id, '#/book/' + sb.id, sb.icon || '📖', sb.book.en, sb.book.zh]); });
     else if (st.mainBook) items.push(['book', '#/book', '📖', 'Main Book', '主课本']);
-    if (st.schoolHomework) items.push(['school', '#/school', '🏫', 'School homework', '学校作业']);
+    items.push(['words', '#/words', '🔤', 'Words of the Week', '本周单词']);
+    (st.important || []).forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '⭐', x.en, x.zh]); });
     if (st.library) items.push(['library', '#/library', '📚', 'Library', '资料库']);
-    items.push(['g', 'Extra', '更多', 'extra']);
+    items.push(['g', 'Exercises', '练习', 'exercises'], ['homework', '#/homework', '📝', 'Homework', '作业'], ['class', '#/class', '👩‍🏫', 'Class with Roy', '和 Roy 上课']);
+    if (st.schoolHomework) items.push(['school', '#/school', '🏫', 'School homework', '学校作业']);
+    if (st.reviewPapers && st.reviewPapers.length) { items.push(['g', 'School Review', '学校复习卷', 'homework']); st.reviewPapers.forEach(function (x) { items.push([x.id, '#/w/' + x.week + '/' + x.id, x.icon || '📋', x.en, x.zh]); }); }
+    items.push(['g', 'Practise and play', '练习和游戏', 'extra']);
     items.push(['practice', '#/practice', '🎯', 'More practice', '更多练习'], ['arcade', 'arcade.html', '🎮', 'Game Arcade', '游戏厅'], ['drawings', '#/drawings', '🎨', 'My drawings', '我的画']);
     if (window.TutComic && window.TutComic.hasComic) items.push(['comic', '#/comic', '💬', 'My comic strip', '我的连环漫画']);
     if (window.TutSong) items.push(['songs', '#/songs', '🎵', 'My songs', '我的歌']);
@@ -470,7 +471,7 @@
     items.forEach(function (it) {
       if (it[0] === 'g') {
         var group = h('details', { class: 'menu-section', 'data-menu-group': it[3],
-          open: openGroups[it[3]] !== undefined ? openGroups[it[3]] : it[3] === 'work' });
+          open: openGroups[it[3]] !== undefined ? openGroups[it[3]] : it[3] === 'work' && !location.hash.replace(/^#\/?/, '') });
         var heading = h('summary', { class: 'menu-heading' }, menuIcon(it[3]),
           h('span', { class: 'menu-label' }, E(it[1], it[2])), h('span', { class: 'menu-chevron', 'aria-hidden': 'true' }));
         rows = h('div', { class: 'menu-rows' });
@@ -498,6 +499,38 @@
       if (active) { a.setAttribute('aria-current', 'location'); var group = a.closest('details'); if (group) group.open = true; }
       else a.removeAttribute('aria-current');
     });
+  }
+  function clearCourseMenu() {
+    if (!NAV) return;
+    var existing = NAV.querySelector('.menu-course-context');
+    if (existing) existing.remove();
+  }
+  function courseMenu(parentId, title, groups) {
+    if (!NAV) return;
+    clearCourseMenu();
+    var parent = NAV.querySelector('a[data-nav="' + parentId + '"]');
+    if (!parent) return;
+    var context = h('div', { class: 'menu-course-context', 'aria-label': tx(title) }, h('b', { class: 'menu-course-title' }, bi(title)));
+    groups.forEach(function (g) {
+      if (!g.rows.length) return;
+      var selected = g.rows.some(function (r) { return r.current; });
+      var children = h('div', { class: 'menu-rows' }, g.rows.map(function (r) {
+        return h('a', { class: 'menu-row menu-course-row' + (r.current ? ' on' : ''), href: r.href,
+          'aria-current': r.current ? 'page' : null }, menuIcon(r.icon || 'learn'), h('span', { class: 'menu-label' }, bi(r.title)));
+      }));
+      context.appendChild(h('details', { class: 'menu-course-group', open: selected || g.open },
+        h('summary', { class: 'menu-heading' }, h('span', { class: 'menu-label' }, bi(g.title)),
+          h('span', { class: 'menu-chevron', 'aria-hidden': 'true' })), children));
+    });
+    if (context.querySelector('[aria-current]')) parent.removeAttribute('aria-current');
+    parent.after(context);
+    if (window.matchMedia('(min-width: 900px)').matches) {
+      var side = NAV, current = context.querySelector('[aria-current]') || parent;
+      if (side && current) {
+        var box = current.getBoundingClientRect(), rail = side.getBoundingClientRect();
+        if (box.bottom > rail.bottom || box.top < rail.top) side.scrollTop += box.top - rail.top - 60;
+      }
+    }
   }
   function setLang(l) { var restoreFocus = document.activeElement && document.activeElement.classList.contains('zh-switch'); S.lang = l; lsSet(key('lang'), l); paintFrame(); if (restoreFocus && NAV) { var toggle = NAV.querySelector('.zh-switch'); if (toggle) toggle.focus(); } S.relang = location.hash; var y = window.scrollY; route(); setTimeout(function () { window.scrollTo(0, y); }, 300); }
   /* Remember where she is (page, question, answers) so changing language does not start again. */
@@ -527,6 +560,9 @@
   function show() {
     clear(main);
     for (var i = 0; i < arguments.length; i++) add(main, arguments[i]);
+    /* All learner routes have a visible return path, unless the lesson already supplies its own. */
+    var hash = location.hash.replace(/^#\/?/, '');
+    if (S.who && hash && !main.querySelector('a.back, a.lesson-back')) main.insertBefore(backLink('#/'), main.firstChild);
   }
   /* Back always goes to the page you came from (kept for this tab, even after a reload) */
   var TRAIL_KEY = 'trail_' + (window.STUDENT_ID || '');
@@ -557,6 +593,7 @@
     noteTrail();
     var parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
     window.scrollTo(0, 0);
+    clearCourseMenu();
     setNav(parts[0] || 'today');
     if (!S.who) return renderWho();
     if (parts[0] === 'homework') return renderDayList('homework');
@@ -664,7 +701,7 @@
   /* ---------------- shared pieces ---------------- */
   /* Chinese under every question and option (q.qzh, q.ozh = {"option text": "中文"}). */
   function QT(q) { return h('span', null, rich(String(q.q)), q.qzh && dual() ? h('span', { class: 'zh-sub', lang: 'zh' }, rich(String(q.qzh))) : null); }
-  function OT(q, o) { var z = q.ozh && q.ozh[o]; return h('span', null, rich(String(o)), z && dual() ? h('span', { class: 'zh-sub', lang: 'zh' }, rich(z)) : null); }
+  function OT(q, o) { var z = q.ozh && q.ozh[o]; return h('span', null, rich(String(o)), z && z !== String(o) && dual() ? h('span', { class: 'zh-sub', lang: 'zh' }, rich(z)) : null); }
   /* Every answer explains itself: why the right answer is right, and (when the child picked another) why that one is wrong.
      q.wrong is {"option text": {en, zh}}. */
   function optLabel(o) { o = String(o == null ? '' : o).replace(/[*_`]/g, ''); return o.length <= 32 ? '\u201c' + o + '\u201d' : null; }
@@ -684,9 +721,16 @@
   function clueFig(src) { var u = '../assets/img/' + src + '?v=' + IMGV; return h('figure', { class: 'slide-img pic-map clue-fig' }, h('div', { class: 'clue-head' }, '🗺️ ' + L('Clue map: use it to answer', '线索地图：用它来答题')), h('a', { href: u, target: '_blank', rel: 'noopener' }, h('img', { src: u, alt: '', loading: 'lazy' })), h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。'))); }
   /* a picture that explains (only ever shown AFTER the answer: card backs and why boxes) */
   function picFig(src) { var u = '../assets/img/' + src + '?v=' + IMGV, big = /\/map-/.test(src); return h('figure', { class: 'slide-img' + (big ? ' pic-map' : ' pic-small') }, h('a', { href: u, target: '_blank', rel: 'noopener' }, h('img', { src: u, alt: '', loading: 'lazy' })), big ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null); }
+  function questionsForAttempt(a, state) {
+    var bank = a.questions || [];
+    if (!state || !a.priorQuestionCount) return bank;
+    /* A future bank may gain questions. An earlier draft or completed try keeps its original prefix. */
+    var n = Number(state.total || state.questionCount || (Array.isArray(state.qord) && state.qord.length) || a.priorQuestionCount);
+    return Number.isInteger(n) && n > 0 && n < bank.length ? bank.slice(0, n) : bank;
+  }
   function hwWrong(a, st) {
     var out = [];
-    (a.questions || []).forEach(function (q, n) {
+    questionsForAttempt(a, st).forEach(function (q, n) {
       var p = st.ans[n];
       var typed = p != null && p < 0;   /* typed answer that is none of the options */
       if (p !== q.answer) out.push({ q: q.q, img: q.img, qzh: q.qzh, ozh: q.ozh, your: p == null ? null : typed ? ((st.typed && st.typed[n]) || '?') : q.options[p], right: q.options[q.answer], why: q.why, wrongWhy: p == null || typed || !q.wrong ? undefined : q.wrong[q.options[p]] });
@@ -956,7 +1000,7 @@
   function allDays() {
     return Promise.all(weekIds().map(function (id) { return loadWeek(id).catch(function () { return null; }); })).then(function (weeks) {
       var all = [];
-      weeks.forEach(function (w) { if (w) (w.days || []).forEach(function (d) { all.push({ w: w, d: d, s: dayStatus(w, d) }); }); });
+      weeks.forEach(function (w) { if (w) (w.days || []).forEach(function (d) { if (!inBreak(d.date)) all.push({ w: w, d: d, s: dayStatus(w, d) }); }); });
       all.sort(function (a, b) { return a.d.date > b.d.date ? 1 : -1; });
       return all;
     });
@@ -970,6 +1014,7 @@
     if (!s) return chip(L('Homework', '作业'));
     if (s.done) return chip('✅ ' + s.right + ' / ' + s.total, 'done');
     if (s.started) return chip(L('Started', '已开始'), 'started');
+    if (S.student.breakDays && x.d.date < S.student.breakDays[0] && todayISO() >= S.student.breakDays[0]) return chip(L('Past plan', '过往计划'), 'todo');
     return x.d.date < todayISO() ? chip(L('Not done', '没做'), 'late') : chip(L('To do', '待做'), 'todo');
   }
   /* One line per day: a small calendar badge, then what it is, its title and its status (never in a staggered grid). */
@@ -1074,7 +1119,7 @@
       if (!tries.length) return null;
       var latest = tries[tries.length - 1];
       return h('div', { class: 'ct-act' },
-        h('div', { class: 'ct-title' }, (a.icon || '⚡') + ' ', bi(a.title)),
+        h('div', { class: 'ct-title' }, (a.icon || '⚡') + ' ', a.dayQuiz ? dayQuizName(a) : bi(a.title)),
         h('div', { class: 'ct-latest' }, L('Latest try: ', '最新一次：'), h('b', { class: latest.right === latest.total ? 'ts-ok' : 'ts-bad' }, latest.right + ' / ' + latest.total),
           h('small', { class: 'muted' }, '  🕒 ' + niceWhen(latest.when) + '  ⏱️ ' + fmtTime(latest.secs))),
         h('div', { class: 'try-steps ct' }, tries.map(function (t, i) {
@@ -1151,7 +1196,7 @@
     function quizBtns(a) {
       var tries = hwTries(w.week, a), last = tries[tries.length - 1];
       var draft = lsGet(hwKeys(w.week, a.id).draft, null), href = '#/w/' + w.week + '/' + a.id, btns = [];
-      var nm = tx(a.title).split(' · ')[0];
+      var nm = a.dayQuiz ? dayQuizName(a) : tx(a.title).split(' · ')[0];
       if (draft) btns.push(link(href, '▶️ ' + L('Continue', '继续') + ': ' + nm, 'go'));
       else if (!last) btns.push(link(href, '▶️ ' + L('Start', '开始') + ': ' + nm, 'go'));
       else btns.push(link(tryHref(w.week, a.id, tries.length), '✅ ' + nm + ' · ' + last.right + ' / ' + last.total + ' · ' + L('see every answer', '看每道题'), 'done'),
@@ -1388,6 +1433,7 @@
      module on its own; an older homework day carries as one row. student.json "breakDays": [from, to] = no homework
      at all (nothing shows then, and nothing from those days is owed). */
   function inBreak(iso) { var b = S.student.breakDays; return !!(b && iso >= b[0] && iso <= b[1]); }
+  function activeWork(iso, today) { var b = S.student.breakDays; return !inBreak(iso) && !(b && today >= b[0] && iso < b[0]); }
   function fromDay(iso) {
     var dt = isoDate(iso), zhw = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'][dt.getDay()];
     return { en: 'Unfinished from ' + DAYS_EN[dt.getDay()].slice(0, 3) + ' ' + dt.getDate() + ' ' + MONTHS[dt.getMonth()].slice(0, 3),
@@ -1402,6 +1448,10 @@
           var a = actById(x.w, m.quiz);
           if (a && !hwTries(x.w.week, a).length) out.push({ x: x, m: m, a: a });
         });
+        (x.d.activities || []).forEach(function (id) {
+          var a = actById(x.w, id);
+          if (a && a.dayQuiz && !hwTries(x.w.week, a).length) out.push({ x: x, a: a, dayQuiz: true });
+        });
       } else if (x.d.kind === 'homework' && x.s && !x.s.done) out.push({ x: x });
     });
     return out;
@@ -1414,10 +1464,11 @@
         a.onclick = function () { S.returnTo = { hash: location.hash, label: L('Today', '今天') }; S.modQuiz = { items: o.m.book, quiz: '#/w/' + x.w.week + '/' + o.a.id, n: (o.a.questions || []).length }; };
         return a;
       }).concat([h('a', { class: 'step-link go', href: '#/w/' + x.w.week + '/' + o.a.id }, '▶️ ' + L('Start the quiz', '开始小测'))]);
-    } else links = [h('a', { class: 'step-link go', href: '#/w/' + x.w.week + '/day/' + x.d.date }, '▶️ ' + L('Open this homework', '打开这份作业'))];
+    } else if (o.dayQuiz) links = [h('a', { class: 'step-link go', href: '#/w/' + x.w.week + '/' + o.a.id }, '▶️ ' + L('Open the day quiz', '打开今日小测'))];
+    else links = [h('a', { class: 'step-link go', href: '#/w/' + x.w.week + '/day/' + x.d.date }, '▶️ ' + L('Open this homework', '打开这份作业'))];
     return h('div', { class: 'uf-row' },
       h('div', { class: 'uf-from' }, '⏭️ ', E(lab.en, lab.zh)),
-      h('div', { class: 'uf-what' }, o.m ? [(o.m.icon || '📘') + ' ', bi(o.m.subject)] : bi(x.d.title || { en: 'Homework', zh: '作业' }),
+      h('div', { class: 'uf-what' }, o.m ? [(o.m.icon || '📘') + ' ', bi(o.m.subject)] : o.dayQuiz ? E('Final day quiz', '今日综合小测') : bi(x.d.title || { en: 'Homework', zh: '作业' }),
         o.m && o.m.min ? h('span', { class: 'chip' }, minsText(o.m.min)) : null),
       h('div', { class: 'step-links' }, links));
   }
@@ -1438,43 +1489,84 @@
       rest.length ? h('details', { class: 'uf-more' }, h('summary', null, L(rest.length + ' more, after these', '之后还有 ' + rest.length + ' 个')), rest.map(unfinishedRow)) : null);
   }
 
+  /* One learning encouragement each date; original bilingual lines, not attributed quotations. */
+  var DAILY_QUOTES = [
+    ['Small steps make big changes.', '小小的一步也能带来大大的改变。'],
+    ['Mistakes help your brain grow.', '错误帮助大脑成长。'],
+    ['Try once more before you give up.', '放弃前再试一次。'],
+    ['Ask a question when you are unsure.', '不确定时就问一个问题。'],
+    ['Practice makes a hard task easier.', '练习让困难的任务变容易。'],
+    ['Learn a little every day.', '每天学一点。'],
+    ['Be proud of your effort.', '为自己的努力感到骄傲。'],
+    ['Read carefully, then think.', '仔细阅读，然后思考。'],
+    ['Take your time and check your work.', '慢慢来，检查自己的答案。'],
+    ['Curiosity is a superpower.', '好奇心是一种超能力。'],
+    ['You can learn from every try.', '每一次尝试都能让你学到东西。'],
+    ['A good question is a great start.', '一个好问题就是一个好开始。'],
+    ['Explain it in your own words.', '用自己的话解释出来。'],
+    ['Keep going, even when it feels tricky.', '即使觉得难，也继续努力。'],
+    ['Choose progress, not perfection.', '追求进步，不必追求完美。'],
+    ['Listen, think, and try.', '倾听、思考、尝试。'],
+    ['Give your ideas room to grow.', '给自己的想法成长的空间。'],
+    ['A little patience goes a long way.', '一点耐心会有很大帮助。'],
+    ['One clear step at a time.', '一步一步，清清楚楚。'],
+    ['Share what you discover.', '分享你的新发现。'],
+    ['Look for the reason, not only the answer.', '不只看答案，还要找原因。'],
+    ['Every day brings something to discover.', '每天都有新的发现。'],
+    ['Your ideas matter.', '你的想法很重要。'],
+    ['Be kind to yourself as you learn.', '学习时也要善待自己。'],
+    ['Keep your mind open to new ideas.', '保持开放心态，接受新想法。'],
+    ['Start with what you know.', '从自己已经知道的开始。'],
+    ['Check, correct, and celebrate.', '检查、改正，再庆祝进步。'],
+    ['Good learning takes practice.', '学得好需要练习。'],
+    ['A challenge is a chance to grow.', '挑战是成长的机会。'],
+    ['Today is a new chance to learn.', '今天又是学习的新机会。'],
+    ['Celebrate the little things you understand.', '为每一个学懂的小知识喝彩。'],
+    ['Rest when you need to, then begin again.', '需要时休息一下，再重新开始。']
+  ];
+  function quoteFor(iso) {
+    var day = Math.floor(Date.parse(iso + 'T00:00:00Z') / 86400000), q = DAILY_QUOTES[(day % DAILY_QUOTES.length + DAILY_QUOTES.length) % DAILY_QUOTES.length];
+    return h('div', { class: 'home-quote' }, E(q[0], q[1]));
+  }
+  function homeSubjects() {
+    var subjects = S.student.subjects || [];
+    if (!subjects.length) return null;
+    return h('section', { class: 'home-subjects' },
+      h('h1', null, E('Learn by subject', '按科目学习')),
+      h('div', { class: 'home-unit-grid' }, subjects.map(function (sb) {
+        return h('a', { class: 'home-unit', href: '#/subject/' + sb.id }, h('span', { class: 'home-unit-icon', 'aria-hidden': 'true' }, sb.icon || '📚'),
+          h('span', { class: 'home-unit-text' }, h('b', null, bi(sb.title)), h('small', null, E('Lessons and practice', '课程与练习'))),
+          h('span', { class: 'home-unit-pill' }, E('Open', '打开')));
+      })));
+  }
   function renderToday() {
     var holder = h('div', null, h('p', { class: 'muted' }, '…'));
-    show(h('div', { class: 'page-head' },
-        h('h1', null, (S.who === 'roy' ? 'Hi Lawrence' : 'Hi ' + S.student.name) + ' 👋'),
-        h('p', { class: 'muted' }, dayLabel(todayISO()),
-          S.who !== 'roy' ? h('button', { class: 'btn ghost', style: 'margin-left:12px;padding:4px 12px;font-size:.85em', onclick: function () { S.who = null; S.wantTeacher = true; try { localStorage.removeItem(WHO_KEY); } catch (e) {} paintFrame(); route(); } }, '👨‍🏫 ' + L('Teacher login', '老师登录')) : null)),
+    show(homeSubjects(), h('div', { class: 'home-welcome' },
+        h('div', null, h('h2', null, (S.who === 'roy' ? 'Hi Lawrence' : 'Hi ' + S.student.name) + ' 👋'),
+          h('p', { class: 'muted small' }, dayLabel(todayISO())), quoteFor(todayISO())),
+        S.who !== 'roy' ? h('button', { class: 'btn ghost small', onclick: function () { S.who = null; S.wantTeacher = true; try { localStorage.removeItem(WHO_KEY); } catch (e) {} paintFrame(); route(); } }, '👨‍🏫 ' + L('Teacher login', '老师登录')) : null),
       S.who === 'roy' ? h('div', { class: 'box hint' }, E('Teacher login (LAWRENCE). Your tries are kept apart from ' + loginName() + "'s. Her scores reach your Google Sheet.",
         '老师登录（LAWRENCE）。你做的题和 ' + loginName() + ' 的分开保存。她的成绩会发到你的 Google 表格。')) : null,
-      S.who === 'roy' ? oldTriesCard() : null,
-      holder);
+      S.who === 'roy' ? oldTriesCard() : null, holder);
     allDays().then(function (all) {
       var today = todayISO();
       var now = all.filter(function (x) { return x.d.date === today; })[0];
-      var next = all.filter(function (x) { return x.d.date > today; })[0];
+      var next = all.filter(function (x) { return x.d.date > today && !inBreak(x.d.date); })[0];
       /* Today stays calm: today's plan first, then one line each for school homework and late work, then the rest. */
       var extras = [window.TutComic && window.TutComic.hasComic ? window.TutComic.todayCard() : null,
         window.TutParty ? window.TutParty.todayCard() : null];
-      var out = (LESSON_FIRST ? [] : extras).concat(h('h2', { class: 'sec' }, E('Today', '今天')));
-      out.push(schoolToday(), askToday());
+      var out = [h('h2', { class: 'sec' }, E('Today', '今天'))];
+      if (!inBreak(today)) out.push(schoolToday(), askToday());
       if (now && !inBreak(today)) out.push(dayPlan(now, false, all));
       else if (!inBreak(today)) out.push(h('div', { class: 'card empty-today' }, E('No homework and no class today. 🎉', '今天没有作业，也没有课。🎉')));
       out.push(unfinishedCard(all, today));   /* "Unfinished from Thu 10 Dec": earlier work carries over to the next day */
-      if (next && !now) out.push(h('h2', { class: 'sec' }, E('Coming next', '接下来')), dayPlan(next, false, all));
-      if (LESSON_FIRST && S.student.subjects && S.student.subjects.length) {
-        out.push(h('h2', { class: 'sec' }, E('Learn by subject', '按科目学习')), h('div', { class: 'subj-grid lesson-subjects' },
-          S.student.subjects.map(function (sb) {
-            return h('a', { class: 'subj-card', href: '#/subject/' + sb.id },
-              h('div', { class: 'subj-band' }, h('span', { class: 'subj-ico', 'aria-hidden': 'true' }, subjectArt(sb, sb.icon || '📚'))),
-              h('div', { class: 'subj-body' }, h('b', { class: 'subj-title' }, bi(sb.title))));
-          })));
-      }
-      out.push(reviewScoreCard(all, today), testsCard(today), wordsToday(all, today), midtermPrep(all, today));
+      if (next && !now) out.push(h('details', { class: 'card fold-week' }, h('summary', null, E('Coming next: ' + shortDay(next.d.date).en, '接下来：' + shortDay(next.d.date).zh)), dayPlan(next, false, all)));
+      if (!inBreak(today)) out.push(reviewScoreCard(all, today), testsCard(today), wordsToday(all, today), midtermPrep(all, today));
       var thisMonday = mondayOf(today);
       var wk = all.filter(function (x) { return mondayOf(x.d.date) === thisMonday; });
       /* The whole week stays one tap away, folded so Today stays calm. */
       if (wk.length) out.push(h('details', { class: 'card fold-week' }, h('summary', null, '🗓️ ' + L('This week', '本周') + ' (' + wk.length + ')'), h('div', { class: 'list' }, wk.map(dayRow))));
-      if (LESSON_FIRST) out.push(extras, h('h2', { class: 'sec' }, E('Games and extra practice', '游戏和额外练习')),
+      out.push(extras, h('h2', { class: 'sec' }, E('Games and extra practice', '游戏和额外练习')),
         h('a', { class: 'step-link', href: '#/practice' }, '🎯 ', E('Pick a game or practice activity', '选择游戏或练习')));
       clear(holder); add(holder, out);
     }).catch(function () { clear(holder); holder.appendChild(h('p', null, T('loadError'))); });
@@ -1532,7 +1624,7 @@
         grid.appendChild(h('div', { class: 'cal-cell' + (iso === today ? ' today' : '') + (items.length ? ' has' : '') },
           h('div', { class: 'cal-num' }, String(day)),
           items.map(function (x) {
-            var hwk = x.d.kind === 'homework', s = x.s, st = !hwk ? 'cl' : s && s.done ? 'done' : (iso < today ? 'late' : 'todo');
+            var hwk = x.d.kind === 'homework', s = x.s, st = !hwk ? 'cl' : s && s.done ? 'done' : (iso < today && activeWork(iso, today) ? 'late' : 'todo');
             return h('a', { class: 'cal-item ' + st, href: '#/w/' + x.w.week + '/day/' + x.d.date, title: x.d.title && x.d.title.en || '' },
               h('span', { class: 'ci-ico' }, hwk ? (s && s.done ? '✅' : '🏠') : '👩‍🏫'), h('span', { class: 'ci-t' }, x.d.title && x.d.title.en || ''));
           })));
@@ -1553,6 +1645,7 @@
   function renderDay(w, date) {
     var d = (w.days || []).filter(function (x) { return x.date === date; })[0];
     if (!d) return renderError();
+    if (inBreak(date)) return show(backLink('#/'), h('div', { class: 'card' }, h('h1', null, E('Holiday: no homework', '假期：没有作业')), unfinishedCard([], date)));
     S.nav = d.kind === 'homework' ? 'homework' : 'class'; setNav(S.nav);
     if (d.kind !== 'homework') refreshRemote();
     var x = { w: w, d: d, s: dayStatus(w, d) };
@@ -1752,7 +1845,16 @@
   function addRefs(items, w, a) {
     return loadBook().then(function (b) {
       var codes = chapterCodes(b, w, a);
-      items.forEach(function (it) { if (!it.ref) it.ref = bestRef(b, codes, it.q); });
+      items.forEach(function (it) {
+        if (it.ref) return;
+        var src = it.q && it.q.source;
+        if (src && src.chapter && Number.isInteger(src.page)) {
+          var ch = (b.chapters || []).filter(function (c) { return c.code === src.chapter; })[0];
+          var sl = ch && ch.slides && ch.slides[src.page - 1];
+          if (sl) { it.ref = { ch: ch, i: src.page - 1, sl: sl }; return; }
+        }
+        it.ref = bestRef(b, codes, it.q);
+      });
       return items;
     }).catch(function () { return items; });
   }
@@ -1829,9 +1931,10 @@
           var start = m[1].replace(/\.\.\.$/, '').trim().slice(0, 30);
           var q = a.questions.filter(function (y) { return String(y.q).indexOf(start) === 0; })[0]; if (q && items.every(function (it) { return it.q !== q; })) items.push({ q: q, pick: undefined });
         });
-        var allQ = +r.total === a.questions.length;
-        if (allQ) items = a.questions.map(function (q) { var m = items.filter(function (it) { return it.q === q; })[0]; return m || { q: q, pick: q.answer }; });
-        return addRefs(items, w, a).then(function () { show(h('div', { class: 'noprint' }, backLink('#/results')), head('Quiz review', '小测讲评', tx(a.title), r.time, r.score, r.total, r.secs),
+        var attemptBank = a.priorQuestionCount ? questionsForAttempt(a, { total: r.total }) : a.questions;
+        var allQ = +r.total === attemptBank.length;
+        if (allQ) items = attemptBank.map(function (q) { var m = items.filter(function (it) { return it.q === q; })[0]; return m || { q: q, pick: q.answer }; });
+        return addRefs(items, w, a).then(function () { show(h('div', { class: 'noprint' }, backLink('#/results')), head('Quiz review', '小测讲评', a.dayQuiz ? dayQuizName(a) : tx(a.title), r.time, r.score, r.total, r.secs),
           h('div', { class: 'box hint' }, allQ ? E('Every question from this try: the ones you got right (well done!) and the ones to fix, each with why. (The website started saving every answer on 7 December at 7 pm, so for wrong ones your own choice was not saved.)',
             '这次的每一道题：做对的（真棒！）和要改的，每题都有原因。（网站从 12 月 7 日晚上 7 点开始保存每个答案，所以做错的题没有保存你选的答案。）')
             : E('These are the ' + items.length + ' questions you got wrong, with the right answer and why. (The website started saving every answer on 7 December at 7 pm, so the questions you got right in this try were not saved.)',
@@ -1844,7 +1947,7 @@
         if (!a || !a.questions) return renderError();
         var items = Object.keys(c.ans).sort(function (x, y) { return x - y; }).map(function (k) { return { q: a.questions[+k], pick: c.ans[k], secs: c.time[k], n: +k + 1 }; }).filter(function (it) { return it.q; });
         var nWrong = items.filter(function (it) { return it.pick !== it.q.answer; }).length;
-        return addRefs(items, w, a).then(function () { show(h('div', { class: 'noprint' }, backLink('#/results')), head('Quiz review', '小测讲评', tx(a.title), r.time, r.score, r.total, r.secs),
+        return addRefs(items, w, a).then(function () { show(h('div', { class: 'noprint' }, backLink('#/results')), head('Quiz review', '小测讲评', a.dayQuiz ? dayQuizName(a) : tx(a.title), r.time, r.score, r.total, r.secs),
           h('div', { class: 'box hint' }, E('Every question from this try, the right ones and the wrong ones. Each one has the explanation, a picture and an example.' + (nWrong ? ' Start with the red ones.' : ''),
             '这次的每一道题，做对的和做错的都在这里。每题都有讲解、图和例子。' + (nWrong ? '先看红色的题。' : ''))),
           answerCards(items),
@@ -2009,9 +2112,19 @@
 
   function renderWeek(w) { show(backLink(), weekBlock(w)); }
 
+  function dayQuizName(a) {
+    var daily = /^Day quiz/.test((a.title && a.title.en) || '');
+    return L(daily ? 'Day quiz' : 'Class quiz', daily ? '今日小测' : '课堂小测');
+  }
+  function dayQuizIntro(a, count) {
+    var n = Math.max(0, (a.newQs || 0) - ((a.questions || []).length - count));
+    return { en: 'Questions from the modules you studied today' + (n ? ', plus ' + n + ' new question' + (n === 1 ? '' : 's') : '') + '. Answer on your own first. The ones you get wrong come back at the end.',
+      zh: '今天学过的单元的题目' + (n ? '，再加 ' + n + ' 道新题' : '') + '。先自己作答。做错的题最后会再出现。' };
+  }
   function activityHeader(a, backHref, fromMidterm) {
-    return [fromMidterm ? h('a', { class: 'back', href: backHref }, E('← Back to Today', '返回今天')) : backLink(backHref), h('h1', null, (a.icon || ICONS[a.type] || '') + ' ' + tx(a.title)),
-      a.intro ? h('div', { class: 'box teach' }, bi(a.intro)) : null];
+    var label = a.dayQuiz ? dayQuizName(a) : tx(a.title);
+    return [fromMidterm ? h('a', { class: 'back', href: backHref }, E('← Back to Today', '返回今天')) : backLink(backHref), h('h1', null, (a.icon || ICONS[a.type] || '') + ' ' + label),
+      a.intro && !a.dayQuiz ? h('div', { class: 'box teach' }, bi(a.intro)) : null];
   }
   function renderActivity(w, id, fromMidterm) {
     var a = (w.activities || []).filter(function (x) { return x.id === id; })[0];
@@ -2855,7 +2968,7 @@
       clear(area);
       var steps = h('div');
       var hint = h('div');
-      var nextBtn = h('button', { class: 'btn blue', onclick: more }, T('step1'));
+      var nextBtn = h('button', { class: 'btn blue', onclick: more }, it.steps.length ? T('step1') : L('Show answer', '显示答案'));
       var hintBtn = h('button', { class: 'btn yellow', onclick: function () {
         if (hint.firstChild) return;
         add(hint, h('div', { class: 'box hint pop' }, h('b', null, T('hint') + ': '), bi(it.hint, true)));
@@ -2880,7 +2993,7 @@
             s.bar ? barModel(s.bar) : null,
             maths.map(function (m) { return h('div', { class: 'math' }, rich(m)); })));
           shown++;
-          nextBtn.textContent = T('nextStep');
+          nextBtn.textContent = shown < it.steps.length ? T('nextStep') : L('Show answer', '显示答案');
         } else {
           finished = true; nextBtn.disabled = true;
           add(steps, h('div', { class: 'box ans step' },
@@ -2927,7 +3040,7 @@
     var started = tries.some(function (t) { return t.length > 0; }) || hw.some(function (a) { return !!lsGet(hwKeys(w.week, a.id).draft, null); });
     var r = dayReview(w, d), reviewed = !!(r && selfScore(r));
     var right = 0, total = 0;
-    hw.forEach(function (a, n) { var last = tries[n][tries[n].length - 1]; total += a.questions.length; if (last) right += last.right; });
+    hw.forEach(function (a, n) { var last = tries[n][tries[n].length - 1]; total += last ? last.total : a.questions.length; if (last) right += last.right; });
     return { quiz: quiz, started: started, reviewed: reviewed, done: quiz, review: r, hw: hw, right: right, total: total, tries: tries };
   }
   function statusText(s) {
@@ -2942,12 +3055,12 @@
     var box = h('div', { class: 'card today' }, h('p', { class: 'muted' }, '…'));
     Promise.all(weekIds().map(function (id) { return loadWeek(id).catch(function () { return null; }); })).then(function (weeks) {
       var all = [];
-      weeks.forEach(function (w) { if (w) (w.days || []).forEach(function (d) { all.push({ w: w, d: d, s: dayStatus(w, d) }); }); });
+      weeks.forEach(function (w) { if (w) (w.days || []).forEach(function (d) { if (!inBreak(d.date)) all.push({ w: w, d: d, s: dayStatus(w, d) }); }); });
       all.sort(function (a, b) { return a.d.date > b.d.date ? 1 : -1; });
       var today = todayISO();
-      var late = all.filter(function (x) { return x.d.date < today && x.d.date >= (S.student.lateFrom || '') && x.s && !x.s.done; });
+      var late = all.filter(function (x) { return x.d.date < today && x.d.date >= (S.student.lateFrom || '') && x.s && !x.s.done && activeWork(x.d.date, today); });
       var now = all.filter(function (x) { return x.d.date === today; })[0];
-      var next = all.filter(function (x) { return x.d.date > today; })[0];
+      var next = all.filter(function (x) { return x.d.date > today && !inBreak(x.d.date); })[0];
       function row(x, lead) {
         var href = '#/w/' + x.w.week + '/day/' + x.d.date, go = x.s && x.s.started ? '▶️ ' + L('Continue', '继续') : '▶️ ' + L('Start', '开始');
         return h('div', { class: 'today-row' },
@@ -3169,7 +3282,7 @@
   /* =========== HOMEWORK QUIZ: as many tries as she likes, every try timed and saved for Homework Review =========== */
   ACT.hwquiz = function (a, ctx, area) {
     var K = hwKeys(ctx.week, a.id), tries = hwTries(ctx.week, a);
-    var st = lsGet(K.draft, null), qs = a.questions, tStart = 0, tick = null;
+    var st = lsGet(K.draft, null), qs = questionsForAttempt(a, st), tStart = 0, tick = null;
     var pos = keep('hw');   /* which question is on screen (kept when the language changes) */
     /* 25 Dec 2026 (Lawrence: tests are shuffled and timed, like Moodle and Canvas quizzes): every new try mixes the
        question order and the order of the choices. Answers are still saved by each question's own number and choice,
@@ -3179,6 +3292,8 @@
     var LIMIT = Math.round((a.minutes || Math.max(3, qs.length)) * 60);
     var fixedOpts = /\b(all|none|both|neither) of (the )?(above|these)\b|\b[A-D] and [A-D]\b/i;
     function orders(t) {
+      t.questionCount = qs.length;
+      t.ans = t.ans || {}; t.time = t.time || {}; t.backs = t.backs || 0;
       if (!t.qord || t.qord.length !== qs.length) t.qord = a.shuffle === false ? qs.map(function (_, n) { return n; }) : shuffle(qs.map(function (_, n) { return n; }));
       t.oord = t.oord || {};
       qs.forEach(function (q, n) {
@@ -3193,7 +3308,7 @@
     function stopClock() { if (tStart && st && pos) { var qn = st.qord ? st.qord[pos.i] : pos.i; st.time[qn] = Math.round((st.time[qn] || 0) + (Date.now() - tStart) / 1000); tStart = 0; save(); } clearInterval(tick); }
     function go(n) { stopClock(); if (n < pos.i) { st.backs++; save(); } pos.i = n; ask(); window.scrollTo(0, 0); }
     function begin() {
-      if (!st) { st = { ans: {}, time: {}, backs: 0, typed: {}, shown: {}, started: localTime() }; orders(st); save(); }
+      if (!st) { qs = a.questions; LIMIT = Math.round((a.minutes || Math.max(3, qs.length)) * 60); st = { ans: {}, time: {}, backs: 0, typed: {}, shown: {}, started: localTime(), questionCount: qs.length }; orders(st); save(); }
       pos = keep('hw', function () { return { i: 0 }; }, true); ask();
     }
     S.cleanup = stopClock;
@@ -3204,7 +3319,7 @@
       clear(area);
       var last = tries[tries.length - 1];
       add(area, h('div', { class: 'card center' },
-        a.classQuiz ? h('div', { class: 'box teach', style: 'text-align:left' }, bi(a.dayQuiz && a.intro ? a.intro : { en: 'Class quiz. Answer every question on your own first, then press Submit. The ones you get wrong come back at the end, and then we look at every answer together.', zh: '课堂小测。先自己答完每一题，再按“提交”。做错的题最后会再出现，然后我们一起看每道题。' })) :
+        a.classQuiz ? h('div', { class: 'box teach', style: 'text-align:left' }, bi(a.dayQuiz ? dayQuizIntro(a, qs.length) : { en: 'Class quiz. Answer every question on your own first, then press Submit. The ones you get wrong come back at the end, and then we look at every answer together.', zh: '课堂小测。先自己答完每一题，再按“提交”。做错的题最后会再出现，然后我们一起看每道题。' })) :
         h('div', { class: 'box teach', style: 'text-align:left' }, bi({ en: 'You can do this homework as many times as you like. Every try is timed. When you press Submit, the try is saved in 📋 Homework Review with every question, your answer and the right answer.',
           zh: '这份作业可以做很多次。每次都会计时。按“提交”后，这一次会保存在“📋 作业讲评”里，有每道题、你的答案和正确答案。' })),
         h('p', { class: 'muted', style: 'font-weight:700' }, '⏳ ' + L(qs.length + ' questions in ' + Math.round(LIMIT / 60) + ' minutes. The questions and choices are mixed up every try. Tap a number on the right to go back and change an answer before you press Submit.', qs.length + ' 题，' + Math.round(LIMIT / 60) + ' 分钟。每次题目和选项的顺序都会打乱。按右边的题号可以回去改答案，再按“提交”。')),
@@ -3239,10 +3354,10 @@
         flagBtn.textContent = st.flag[qi] ? '🚩 ' + L('Flagged to check', '已标记') : '🏳️ ' + L('Flag to check later', '标记，稍后再看');
         var cell = strip && strip.querySelectorAll('.num')[i]; if (cell) cell.classList.toggle('flag', !!st.flag[qi]);
       } }, st.flag[qi] ? '🚩 ' + L('Flagged to check', '已标记') : '🏳️ ' + L('Flag to check later', '标记，稍后再看'));
-      /* 25 Dec 2026 (Lawrence's test rule): in a day quiz the child types the answer first (forgiving marking, the
+      /* 25 Dec 2026 (Lawrence's test rule): in a homework or module quiz the child types the answer first (forgiving marking, the
          shared AnswerCheck from the class sites). "Show choices" brings back the buttons. A question that was
          answered with a button, or that cannot be typed, shows the buttons. */
-      var typing = a.dayQuiz && canType(q) && !st.shown[qi] && !(st.ans[qi] != null && st.ans[qi] >= 0 && st.typed[qi] == null);
+      var typing = canType(q) && !st.shown[qi] && !(st.ans[qi] != null && st.ans[qi] >= 0 && st.typed[qi] == null);
       var answerArea = typing ? typeBox(q, qi, function () { count.textContent = '✏️ ' + Object.keys(st.ans).length + ' ' + L('answered', '已答');
         var cell = strip && strip.querySelectorAll('.num')[i]; if (cell) cell.classList.toggle('done', st.ans[qi] != null); }) : h('div', { class: 'answers' }, btns);
       var side = strip ? h('div', { class: 'hw-side' }, h('div', { class: 'hw-side-t' }, '🔢 ' + L('Questions', '题号')), strip,
@@ -3271,7 +3386,12 @@
     function typedPick(q, text) {
       var ops = q.options.map(String);
       function others(j) { return ops.filter(function (o, n) { return n !== j; }); }
-      if (AnswerCheck.match(text, ops[q.answer], { wrongs: others(q.answer) })) return q.answer;
+      var variants = q.answerVariants || [];
+      /* Reviewed exact variants, including the translated correct choice, are safe; never match a distractor. */
+      var normalize = function (t) { return String(t).trim().toLowerCase().replace(/\s+/g, ' '); };
+      var typed = normalize(text), wrongVariants = others(q.answer).reduce(function (out, o) { return out.concat([o, q.ozh && q.ozh[o] || o]); }, []);
+      if (variants.some(function (v) { return normalize(v) === typed; }) && !wrongVariants.some(function (v) { return normalize(v) === typed; })) return q.answer;
+      if (AnswerCheck.match(text, ops[q.answer], { wrongs: others(q.answer), alts: variants })) return q.answer;
       for (var j = 0; j < ops.length; j++) if (j !== q.answer && AnswerCheck.match(text, ops[j], { wrongs: others(j) })) return j;
       return -1;
     }
@@ -3374,7 +3494,12 @@
     return el;
   }
   var anims = [];
-  function every(ms, fn) { var t = setInterval(fn, ms); anims.push(t); return t; }
+  function every(ms, fn) {
+    /* Educational motion remains, but weak devices render at most 10 updates per second. */
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { fn(); return null; }
+    var t = setInterval(function () { if (!document.hidden) fn(); }, Math.max(100, ms));
+    anims.push(t); return t;
+  }
   function stopAnims() { anims.forEach(clearInterval); anims = []; }
   function arrowDefs(color) {
     var id = 'ah' + (++svgUid);
@@ -3681,6 +3806,7 @@
     var info = h('div', { class: 'explorer-info' });
     function word(val, lo, hi, a, b, c) { return val < lo ? a : val > hi ? c : b; }
     function paint() {
+      p.setAttribute('d', wavePath(amp, cyc, ph, 20, 620, 110));
       info.textContent = '';
       add(info, [h('div', null, '🔊 ' + L('Loudness: ', '响度：') + word(amp, 35, 70, L('quiet', '小'), L('medium', '中'), L('loud', '大'))),
         h('div', null, '🎵 ' + L('Pitch: ', '音调：') + word(cyc, 3, 5, L('low', '低'), L('medium', '中'), L('high', '高')))]);
@@ -3923,6 +4049,14 @@
   }
   ACT.lesson = function (a, ctx, area) {
     var slides = a.slides || [];
+    var pageOffset = ctx.pageOffset || 0;
+    function checkNumber(k) { return slides.slice(0, k + 1).filter(function (p) { return p.isCheck; }).length; }
+    function indexLabel(k) { return slides[k].check ? '✓' : slides[k].isCheck ? 'Q' + checkNumber(k) : String(pageOffset + k + 1); }
+    function pageLabel(k) {
+      if (slides[k].check) return L('Done', '完成');
+      if (slides[k].isCheck) return L('Check ' + checkNumber(k), '检查 ' + checkNumber(k));
+      return L('Page ' + (pageOffset + k + 1), '第 ' + (pageOffset + k + 1) + ' 页');
+    }
     // Remember only the page number, separately for each book chapter or assigned range.
     var pageKey = ctx.resume ? key('lessonPage_' + ctx.resume) : null;
     var st = keep('lesson', function () {
@@ -3940,7 +4074,7 @@
       stopAnims();
       clear(area);
       var i = st.i, s = slides[i];
-      var dots = h('div', { class: 'dots' }, slides.map(function (_, k) { return h('button', { class: 'dot' + (k === i ? ' on' : k < i ? ' done' : ''), 'aria-label': 'Page ' + (k + 1), onclick: function () { go(k); } }); }));
+      var dots = h('div', { class: 'dots' }, slides.map(function (_, k) { return h('button', { class: 'dot' + (k === i ? ' on' : k < i ? ' done' : ''), 'aria-label': pageLabel(k), onclick: function () { go(k); } }); }));
       var vis = s.visual && VIS[s.visual.type] ? h('div', { class: 'vis' }, VIS[s.visual.type](s.visual)) : null;
       var pad = s.draw ? drawPad(key('draw_' + (ctx.en || ctx.week) + '_' + i), s.draw, vis, (ctx.en ? ctx.en.replace(/^Main Book /, '') + ': ' : '') + tx(s.title), s.draw && s.draw.steps || s.points) : null;
       if (pad) vis = null;
@@ -3951,7 +4085,7 @@
           h('button', { class: 'pp-close', 'aria-label': 'Close', onclick: function () { setPages(false); toggle.focus(); } }, '✕')),
         h('ol', { class: 'pp-list' }, slides.map(function (p, k) {
           return h('li', null, h('button', { class: 'pp-item' + (k === i ? ' on' : k < i ? ' done' : ''), onclick: function () { go(k); } },
-            h('span', { class: 'pp-n' }, String(k + 1)), h('span', { class: 'pp-t' }, (p.icon ? p.icon + ' ' : ''), bi(p.title))));
+            h('span', { class: 'pp-n' }, indexLabel(k)), h('span', { class: 'pp-t' }, (p.icon ? p.icon + ' ' : ''), bi(p.title))));
         })),
         ctx.panelExtra ? ctx.panelExtra() : null);
       var toggle = h('button', { class: 'pp-toggle', 'aria-controls': 'lesson-pages', 'aria-expanded': open ? 'true' : 'false',
@@ -3965,15 +4099,18 @@
         open = visible; panel.classList.toggle('open', open); toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       }
       var checkPage = s.check ? h('div', null, understandBox(a.code, slides), a.words ? wordsNote(a.code) : null) : null;
+      var mathLesson = /^M/.test(a.code || '') || a.part === 'M' || a.subject === 'maths';
+      var pointList = !s.draw && s.points && s.points.length ? h('ul', { class: 'slide-points' + (a.code === 'MF5' ? ' fraction-working' : '') }, s.points.map(function (p) { return h('li', null, bi(p, true), lessonMathLines(p)); })) : null;
       var card = h('div', { class: 'card slide pop' },
         dots,
-        h('div', { class: 'slide-head' }, h('span', { class: 'slide-num' }, (i + 1) + ' / ' + slides.length),
+        h('div', { class: 'slide-head' }, h('span', { class: 'slide-num' }, pageLabel(i) + ' · ' + (i + 1) + ' / ' + slides.length),
           h('button', { class: 'btn ghost lesson-read', 'aria-label': L('Read lesson aloud', '朗读课程'), onclick: function () { say(sayText); } }, '🔊 ', E('Listen', '听一听'))),
         h('h2', { class: 'slide-title' }, s.icon ? s.icon + ' ' : '', bi(s.title)),
         checkPage,
+        mathLesson ? pointList : null,
         vis,
-        slideImg(s.img, s.example && s.example.img),
-        !s.draw && s.points && s.points.length ? h('ul', { class: 'slide-points' + (a.code === 'MF5' ? ' fraction-working' : '') }, s.points.map(function (p) { return h('li', null, bi(p, true), lessonMathLines(p)); })) : null,
+        s.draw && s.img && s.img.src === s.draw.sample ? null : slideImg(s.img, s.example && s.example.img),
+        mathLesson ? null : pointList,
         s.remember ? h('div', { class: 'box hint' }, h('b', null, '⭐ ' + L('Remember: ', '记住：')), bi(s.remember, true)) : null,
         slideExample(s.example, !!(s.img && s.img.src)),
         slideFun(s.fun, s.teach),
@@ -4035,8 +4172,10 @@
   function chPages(c) { return pagesLabel(c.slides.length, (c.check || []).length + 1); }
   function minsText(n) { return '⏱ ' + L('about ' + n + ' min', '约 ' + n + ' 分钟'); }
   function renderBook(code, range) {
+    var requestedHash = location.hash;
     show(backLink(), h('p', { class: 'muted' }, '…'));
     loadBook().then(function (b) {
+      if (location.hash !== requestedHash) return;
       CODE_PART = CODE_PART || {}; b.chapters.forEach(function (c) { CODE_PART[c.code] = c.part; });
       var bs = splitBooks(), sbk = bs && code ? bs.filter(function (x) { return x.id === code; })[0] : null;
       if (sbk) {
@@ -4072,6 +4211,13 @@
           h('h1', null, (mine ? (mine.icon || '📖') + ' ' + tx(mine.book) + ' · ' : '📖 ') + ch.code + ' ' + tx(ch.title)),
           h('div', { class: 'row noprint' }, h('button', { class: 'btn ghost', onclick: function () { shareLink(location.href, 'Main Book ' + ch.code); } }, '🔗 ' + L('Share', '分享'))), area);
         if (mine) setNav('book-' + mine.id);
+        var partInfo = b.parts.filter(function (pt) { return pt.id === ch.part; })[0];
+        courseMenu(mine ? 'book-' + mine.id : 'book', partInfo ? partInfo.title : { en: 'Main Book', zh: '主课本' }, [{
+          title: { en: 'Learn in book order', zh: '按课本顺序学习' }, open: true,
+          rows: b.chapters.filter(function (c) { return c.part === ch.part && c.slides && c.slides.length; }).map(function (c) {
+            return { href: '#/book/' + c.code, title: { en: c.code + ' ' + c.title.en, zh: c.title.zh }, current: c.code === ch.code, icon: 'learn' };
+          })
+        }]);
         var ready = b.chapters.filter(function (c) { return c.slides && c.slides.length && (!mine || subjParts(mine).indexOf(c.part) >= 0); }), at = ready.indexOf(ch);
         var pv = ready[at - 1], nx = ready[at + 1];
         var rg = /^(\d+)-(\d+)$/.exec(range || ''), from = rg ? +rg[1] : 1, to = rg ? Math.min(+rg[2], ch.slides.length) : ch.slides.length;
@@ -4085,7 +4231,7 @@
         var chk = (endOfCh && !mq ? ch.check || [] : []).map(function (q, k, all) { return { icon: '📝', isCheck: true, title: { en: 'Check quiz: question ' + (k + 1) + ' of ' + all.length, zh: '检查小测：第 ' + (k + 1) + ' 题，共 ' + all.length + ' 题' }, quick: q }; });
         var endSlides = endOfCh ? [{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }] : [];
         var bk = function (it) { var m2 = /^(\w+):(\d+-\d+)$/.exec(it); return '#/book/' + (m2 ? m2[1] + '/' + m2[2] : it); };
-        return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh ? ch.canNow : null, code: ch.code, words: ch.words && ch.words.length ? 1 : 0 }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code, resume: here,
+        return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh ? ch.canNow : null, code: ch.code, words: ch.words && ch.words.length ? 1 : 0 }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code, resume: here, pageOffset: from - 1,
           doneText: mq ? (nextIn ? { en: 'Done! Next in this module: ' + nextIn.replace(':', ' pages '), zh: '完成！本单元下一部分：' + nextIn.replace(':', ' 第 ') } : { en: 'Are you ready for the quiz? Start the ' + mq.n + '-question quiz', zh: '准备好做小测了吗？开始 ' + mq.n + ' 道题的小测' }) : ret ? { en: 'Done! Back to ' + ret.label, zh: '完成！回到 ' + ret.label } : nx ? { en: 'Done! Next chapter: ' + nx.code, zh: '完成！下一章：' + nx.code } : mine ? { en: 'Done! Back to the ' + mine.book.en, zh: '完成！回到' + mine.book.zh } : { en: 'Done! Back to the Main Book', zh: '完成！回到主课本' },
           panelExtra: function () {
             return h('div', { class: 'pp-chapters' },
@@ -4735,7 +4881,7 @@
   /* =========== HOMEWORK TRIES (25 Nov 2026): no limit on tries; every finished try is kept with its time =========== */
   function hwKeys(week, id) { return { old: key('hw_' + week + '_' + id), draft: key('hwd_' + week + '_' + id), tries: key('hwt_' + week + '_' + id) }; }
   function makeTry(a, st, when) {
-    var qs = a.questions || [], ans = {}, time = {}, typed = {};
+    var qs = questionsForAttempt(a, st), ans = {}, time = {}, typed = {};
     Object.keys(st.ans || {}).forEach(function (n) { ans[n] = st.ans[n]; });
     Object.keys(st.typed || {}).forEach(function (n) { if (ans[n] != null) typed[n] = st.typed[n]; });
     Object.keys(st.time || {}).forEach(function (n) { time[n] = st.time[n]; });
@@ -4907,7 +5053,7 @@
       if (!t) return renderError();
       var d = (w.days || []).filter(function (x) { return (x.activities || []).indexOf(aid) >= 0 && x.kind === 'homework'; })[0];
       var wrong = t.total - t.right;
-      var items = (a.questions || []).map(function (q, i) { return { q: q, pick: t.ans[i] == null ? null : t.ans[i], typed: t.typed && t.typed[i], secs: t.time[i] }; });
+      var items = questionsForAttempt(a, t).map(function (q, i) { return { q: q, pick: t.ans[i] == null ? null : t.ans[i], typed: t.typed && t.typed[i], secs: t.time[i] }; });
       return addRefs(items, w, a).then(function () {
       var nav = function () { return h('div', { class: 'row noprint' },
         n > 1 ? h('a', { class: 'btn ghost', href: tryHref(week, aid, n - 1) }, '‹ ' + L('Try ', '第 ') + (n - 1) + L('', ' 次')) : null,
@@ -4917,7 +5063,7 @@
       show(h('div', { class: 'noprint' }, backLink('#/results')),
         h('div', { class: 'card rv-head' },
           h('div', { class: 'plan-kind' }, E('Homework Review', '作业讲评')),
-          h('h1', null, tx(a.title)),
+          h('h1', null, a.dayQuiz ? dayQuizName(a) : tx(a.title)),
           h('div', { class: 'rv-facts' },
             d ? h('span', null, '📅 ' + L('Homework for ', '作业日期：') + dayLabel(d.date)) : null,
             h('span', null, '🕒 ' + L('Finished: ', '完成时间：') + niceWhen(t.when)),
@@ -4973,7 +5119,7 @@
       if (!subs.length) return add(body, h('div', { class: 'card' }, L('No subjects yet.', '还没有科目。')));
       add(body, h('div', { class: 'subj-grid' }, subs.map(function (sb) {
         var ps = subjParts(sb), mine = all.filter(function (x) { return dayParts(x.w, x.d).some(function (p) { return ps.indexOf(p) >= 0; }); });
-        var todo = mine.filter(function (x) { return x.d.kind === 'homework' && x.s && !x.s.done; });
+        var todo = mine.filter(function (x) { return x.d.kind === 'homework' && x.s && !x.s.done && activeWork(x.d.date, today); });
         var late = todo.filter(function (x) { return x.d.date < today; }).length;
         var nextUp = mine.filter(function (x) { return x.d.date >= today; })[0];
         var chs = res[0].book ? res[0].book.chapters.filter(function (c) { return ps.indexOf(c.part) >= 0; }).length : 0;
@@ -5009,7 +5155,7 @@
           var a = actById(o.x.w, o.m.quiz), t = a ? hwTries(o.x.w.week, a) : [], last = t[t.length - 1], d = o.x.d.date;
           var name = { en: String((o.m.subject || {}).en || '').replace(/^[^:]+:\s*/, ''), zh: String((o.m.subject || {}).zh || '').replace(/^[^：]+：\s*/, '') };
           var st = last ? chip('✅ ' + last.right + ' / ' + last.total, 'done')
-            : d < today ? (inBreak(d) ? chip(L('Holiday', '假期'), 'todo') : chip(L('Unfinished', '没做完'), 'late'))
+            : d < today ? (!activeWork(d, today) ? chip(L('Past plan', '过往计划'), 'todo') : chip(L('Unfinished', '没做完'), 'late'))
             : d === today ? chip(L('Today', '今天'), 'started') : chip(L('Coming', '将要做'), 'todo');
           return h('a', { class: 'day-row', href: '#/w/' + o.x.w.week + '/day/' + d },
             dateBadge(d),
@@ -5024,11 +5170,13 @@
     ['class', '👩‍🏫', 'Classes', '课程'], ['book', '📖', 'Main Book', '主课本'], ['school', '🏫', 'School homework', '学校作业'],
     ['practice', '🎯', 'Practice', '练习'], ['files', '📚', 'Files', '资料']];
   function renderSubject(id, tab) {
+    var requestedHash = location.hash;
     S.nav = 'subjects'; setNav('subjects');
     show(backLink('#/subject'), h('p', { class: 'muted' }, '…'));
     Promise.all([getSubjects(), allDays(),
       S.student.schoolHomework ? loadSchool().catch(function () { return null; }) : null,
       getJSON(DATA + 'library.json').catch(function () { return { files: [] }; })]).then(function (res) {
+      if (location.hash !== requestedHash) return;
       var sb = res[0].list.filter(function (x) { return x.id === id; })[0];
       if (!sb) return renderError();
       var ps = subjParts(sb), inP = function (p) { return ps.indexOf(p) >= 0; }, book = res[0].book, today = todayISO();
@@ -5044,7 +5192,15 @@
         if (actParts(x.w, a).some(inP)) { seen[x.w.week + aid] = 1; practice.push({ w: x.w, a: a }); }
       }); });
       var counts = { homework: hwDays.length, review: tries.length, 'class': classDays.length, book: chs.length, school: sheets.length, practice: practice.length, files: files.length + chs.length };
-      var tabs = h('div', { class: 'subj-tabs' }, SUBJ_TABS.filter(function (t) { return t[0] === 'overview' || counts[t[0]]; }).map(function (t) {
+      function subRows(ids) { return SUBJ_TABS.filter(function (t) { return ids.indexOf(t[0]) >= 0 && (t[0] === 'overview' || counts[t[0]]); }).map(function (t) {
+        return { href: '#/subject/' + id + '/' + t[0], title: { en: t[2], zh: t[3] }, current: tab === t[0], icon: t[0] === 'practice' ? 'practice' : t[0] === 'book' || t[0] === 'overview' ? 'learn' : 'homework' };
+      }); }
+      courseMenu('subjects', sb.title, [
+        { title: { en: 'Learn', zh: '学习' }, rows: subRows(['overview', 'book', 'class', 'files']), open: true },
+        { title: { en: 'Exercises', zh: '练习' }, rows: subRows(['homework', 'review', 'school']) },
+        { title: { en: 'Practise and play', zh: '练习和游戏' }, rows: subRows(['practice']) }
+      ]);
+      var tabs = h('div', { class: 'subj-tabs subject-page-tabs' }, SUBJ_TABS.filter(function (t) { return t[0] === 'overview' || counts[t[0]]; }).map(function (t) {
         return h('a', { class: 'chip' + (tab === t[0] ? ' on' : ''), href: '#/subject/' + id + '/' + t[0] }, t[1] + ' ' + L(t[2], t[3]) + (t[0] !== 'overview' ? ' (' + counts[t[0]] + ')' : ''));
       }));
       function listOrEmpty(arr, fn) { return arr.length ? h('div', { class: 'card list' }, arr.map(fn)) : h('div', { class: 'card empty' }, L('Nothing here yet.', '这里还没有内容。')); }
@@ -5057,17 +5213,17 @@
       }
       var out = [];
       if (tab === 'overview') {
-        var todo = hwDays.filter(function (x) { return x.s && !x.s.done; });
+        var todo = hwDays.filter(function (x) { return x.s && !x.s.done && activeWork(x.d.date, today); });
         var nextClass = classDays.filter(function (x) { return x.d.date >= today; })[0];
         out.push(h('h2', { class: 'sec' }, E('To do', '待做')),
-          todo.length ? h('div', { class: 'card list' }, todo.slice(0, 5).map(dayRow)) : h('div', { class: 'card empty-today' }, E('All homework for this subject is done. 🎉', '这个科目的作业都做完了。🎉')));
+          todo.length ? h('div', { class: 'card list' }, todo.slice(0, 5).map(dayRow)) : h('div', { class: 'card empty-today' }, E('No current homework for this subject. 🎉', '这个科目现在没有作业。🎉')));
         if (nextClass) out.push(h('h2', { class: 'sec' }, E('Next class', '下一节课')), h('div', { class: 'card list' }, dayRow(nextClass)));
         if (tries.length) out.push(h('h2', { class: 'sec' }, E('Latest homework review', '最新的作业讲评')), h('div', { class: 'card list' }, tryGroups(tries).slice(0, 3)));
         var mu = moduleUnits(ps, res[1], book);
         if (mu) out.push(h('h2', { class: 'sec' }, E('Modules by unit', '按单元排列的模块')), mu);
-        out.push(h('h2', { class: 'sec' }, E('Everything for this subject', '这个科目的全部内容')), h('div', { class: 'tiles' }, SUBJ_TABS.slice(1).filter(function (t) { return counts[t[0]]; }).map(function (t) {
+        out.push(h('details', { class: 'card fold-week' }, h('summary', null, E('More for this subject', '这个科目的更多内容')), h('div', { class: 'tiles' }, SUBJ_TABS.slice(1).filter(function (t) { return counts[t[0]]; }).map(function (t) {
           return h('a', { class: 'tile', href: '#/subject/' + id + '/' + t[0] }, h('span', { class: 'ico' }, t[1]), h('span', null, L(t[2], t[3])), h('span', { class: 'sub' }, String(counts[t[0]])));
-        })));
+        }))));
       } else if (tab === 'homework') out.push(dayListByWeek(hwDays));
       else if (tab === 'class') out.push(dayListByWeek(classDays));
       else if (tab === 'review') out.push(tries.length ? h('div', { class: 'card list' }, tryGroups(tries)) : listOrEmpty(tries, tryRow));

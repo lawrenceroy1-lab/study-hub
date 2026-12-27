@@ -161,3 +161,18 @@ html.t-daisy.gold { --gcat-4: url("img/theme/gold/cat-04.webp?v=1"); --gcat-8: n
   html.t-daisy.gold .side::after { display: block; content: ""; height: 110px; margin: 14px 10px 0; background: url("img/theme/gold/cat-08.webp?v=1") center / contain no-repeat; }
 }
 html.t-daisy.gold .plan-head::after { top: auto; bottom: 0; right: 0; width: 60px; height: 60px; }
+
+/* Lesson text and diagrams always win over ornaments. No cats over page counts or working steps. */
+html.t-daisy.gold .lesson-wrap::before,
+html.t-daisy.gold .plan-head::after,
+html.t-daisy.gold .ask-sec::after { display: none; }
+@media (min-width: 900px) {
+  html.t-daisy.gold .page-head { padding-right: 240px; }
+  html.t-daisy.gold .page-head::after { width: 220px; height: 170px; background: var(--hero) right bottom / contain no-repeat; }
+}
+@media (min-width: 900px) and (max-width: 1119px) {
+  html.t-daisy.gold .page-head { padding-right: 152px; }
+  html.t-daisy.gold .page-head::after { width: 140px; height: 128px; }
+}
+
+html.t-daisy.gold .side::after { display: none; }

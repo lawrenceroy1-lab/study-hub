@@ -6,11 +6,13 @@ Rules, from START onward, for every day that has modules:
     Short quizzes are topped up from the chapter's own new questions ("more"), then its check quiz, then its page checks.
  3. Every day (class AND homework days) ends with a day quiz: 5 questions from each module quiz + 5 NEW questions that
     were not in any module quiz (3 modules = 20 questions). Questions come from the pages actually read first. Wrong ones come back at the end (classQuiz).
+Future dates only: today and all earlier dates stay untouched so existing score indexes cannot be rewritten.
 Rerunnable: questions added by this script carry "auto": true and are rebuilt each run. Day quizzes are rebuilt each run.
  4. (25 Dec 2026) Last step: the options of every module quiz and day quiz on days from SPREAD_FROM onward are re-ordered
     with spread() from tools/spread_answers.py, so the right answers sit in A, B, C and D, not always A. It is stable
     (same order every run), and a day quiz copy of a module question gets a different order from the module quiz."""
 import json, glob, os, sys, math, re, copy
+from datetime import datetime, timezone, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from spread_answers import spread, module_orders, FROM as SPREAD_FROM
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site', 'data')
@@ -19,6 +21,8 @@ SKIP = {('daisy', '2026-12-17')}          # tonight's party class: left exactly 
 WPM = {'lyra': 80, 'daisy': 70, 'issie': 70}
 PREFIX = {'lyra': 'l', 'daisy': 'd', 'issie': 'i'}
 DRY = '--dry' in sys.argv
+# The score sheet stores question and answer indexes; never rebuild a quiz pupils could already have attempted.
+TODAY = datetime.now(timezone(timedelta(hours=7))).date().isoformat()
 
 def en_words(o):
     n = 0
@@ -80,7 +84,8 @@ def run(st):
         w = json.load(open(f)); changed = False
         acts = {a['id']: a for a in w.get('activities', [])}
         for d in w.get('days', []):
-            if d['date'] < START[st] or not d.get('modules') or (st, d['date']) in SKIP: continue
+            if any(acts.get(i, {}).get('priorQuestionCount') for i in d.get('activities', [])): continue
+            if d['date'] <= TODAY or d['date'] < START[st] or not d.get('modules') or (st, d['date']) in SKIP: continue
             used = set(); day_qs = []; mins = 0
             # module quizzes
             for m in d['modules']:

@@ -40,8 +40,8 @@
     }
    ],
    "message": {
-    "en": "⏱ About 19 minutes. 1) Science: Absorption: Villi and the Blood: read the pages (about 10 min), then the 10-question quiz. 2) Day quiz: 5 questions, 5 from each module.",
-    "zh": "⏱ 大约 19 分钟。1）科学：吸收：绒毛和血液：读页面（大约 10 分钟），然后做 10 道题的小测。2）今日小测：5 道题，每个单元 5 道。"
+    "en": "⏱ About 22 minutes. 1) Science: Absorption: Villi and the Blood: read the pages (about 10 min), then the 10-question quiz. 2) Day quiz: 10 questions total, covering all modules and including 5 new ones.",
+    "zh": "⏱ 大约 22 分钟。1）科学：吸收：绒毛和血液：读页面（大约 10 分钟），然后做 10 道题的小测。2）今日小测：共 10 道题，涵盖所有单元，包括 5 道新题。"
    }
   },
   {
@@ -2432,18 +2432,18 @@
    "icon": "🏁",
    "classQuiz": true,
    "dayQuiz": true,
-   "newQs": 0,
+   "newQs": 5,
    "title": {
     "en": "Day quiz: 5 from each module",
     "zh": "今日小测：每个单元 5 道"
    },
    "subtitle": {
-    "en": "5 questions. The ones you get wrong come back at the end.",
-    "zh": "5 道题。做错的题最后会再出现。"
+    "en": "10 questions. The ones you get wrong come back at the end.",
+    "zh": "10 道题。做错的题最后会再出现。"
    },
    "intro": {
-    "en": "5 questions from each module you studied today. Answer on your own first. The ones you get wrong come back at the end.",
-    "zh": "今天学过的每个单元各 5 道题。先自己作答。做错的题最后会再出现。"
+    "en": "Questions from every module you studied today, plus 5 new questions. Answer on your own first. The ones you get wrong come back at the end.",
+    "zh": "今天学过的每个单元的题目，再加 5 道新题。先自己作答。做错的题最后会再出现。"
    },
    "canNow": {
     "en": "I can now answer questions on everything I studied today.",
@@ -2594,8 +2594,234 @@
       "it makes bile": "它制造胆汁",
       "it helps food keep moving along": "它帮助食物向前移动"
      }
+    },
+    {
+     "id": "lyra-20270111-microvilli",
+     "source": {
+      "chapter": "C5",
+      "page": 2
+     },
+     "q": "What do the even smaller folds called microvilli add to a villus?",
+     "qzh": "叫作微绒毛的更小突起给小肠绒毛增加了什么？",
+     "options": [
+      "a thick wall",
+      "stomach acid",
+      "undigested fibre",
+      "surface area"
+     ],
+     "ozh": {
+      "a thick wall": "厚壁",
+      "stomach acid": "胃酸",
+      "undigested fibre": "未消化的膳食纤维",
+      "surface area": "表面积"
+     },
+     "answer": 3,
+     "why": {
+      "en": "Microvilli add more surface area to the villus, allowing more molecules to be absorbed.",
+      "zh": "微绒毛增加绒毛的表面积，使更多分子能够被吸收。"
+     },
+     "wrong": {
+      "a thick wall": {
+       "en": "Villi have a thin wall to allow absorption.",
+       "zh": "绒毛的壁很薄，有利于吸收。"
+      },
+      "stomach acid": {
+       "en": "Microvilli are structures on cells of the small intestine, not stomach acid.",
+       "zh": "微绒毛是小肠细胞上的结构，不是胃酸。"
+      },
+      "undigested fibre": {
+       "en": "Fibre remains inside the gut; it is not added to the structure of the villus.",
+       "zh": "膳食纤维留在肠道内，并不加入绒毛的结构。"
+      }
+     },
+     "answerVariants": [
+      "表面积",
+      "more surface area",
+      "a larger surface area",
+      "increased surface area"
+     ]
+    },
+    {
+     "id": "lyra-20270111-blood-flow-gradient",
+     "source": {
+      "chapter": "C5",
+      "page": 3
+     },
+     "q": "Why does blood flowing away from a villus help glucose continue to diffuse into the blood?",
+     "qzh": "为什么血液流出小肠绒毛能帮助葡萄糖继续扩散到血液中？",
+     "options": [
+      "it keeps the glucose concentration in the blood lower",
+      "it removes glucose from the gut before diffusion",
+      "it makes the villus wall thicker",
+      "it stops all concentration differences"
+     ],
+     "ozh": {
+      "it keeps the glucose concentration in the blood lower": "它让血液侧的葡萄糖浓度保持较低",
+      "it removes glucose from the gut before diffusion": "它在扩散前把葡萄糖从肠腔带走",
+      "it makes the villus wall thicker": "它使绒毛壁变厚",
+      "it stops all concentration differences": "它消除所有浓度差"
+     },
+     "answer": 0,
+     "why": {
+      "en": "Flowing blood carries absorbed glucose away, so there is still a difference in concentration between the gut and blood.",
+      "zh": "流动的血液把已吸收的葡萄糖带走，使肠腔和血液之间仍有浓度差。"
+     },
+     "wrong": {
+      "it removes glucose from the gut before diffusion": {
+       "en": "Absorption must move glucose from the gut into the blood first.",
+       "zh": "葡萄糖必须先从肠腔被吸收到血液里。"
+      },
+      "it makes the villus wall thicker": {
+       "en": "A thicker wall would lengthen the path molecules must travel.",
+       "zh": "绒毛壁变厚会让分子移动的距离变长。"
+      },
+      "it stops all concentration differences": {
+       "en": "Diffusion needs a concentration difference; blood flow helps maintain it.",
+       "zh": "扩散需要浓度差，血液流动有助于维持浓度差。"
+      }
+     },
+     "answerVariants": [
+      "它让血液侧的葡萄糖浓度保持较低",
+      "keeps blood glucose concentration low",
+      "maintains the concentration gradient by carrying glucose away"
+     ]
+    },
+    {
+     "id": "lyra-20270111-active-transport",
+     "source": {
+      "chapter": "C5",
+      "page": 3
+     },
+     "q": "What is the name for movement across the intestine wall that uses energy to pump molecules in?",
+     "qzh": "利用能量把分子运过小肠壁的运输方式叫什么？",
+     "options": [
+      "diffusion",
+      "active transport",
+      "egestion",
+      "mechanical digestion"
+     ],
+     "ozh": {
+      "diffusion": "扩散",
+      "active transport": "主动运输",
+      "egestion": "排遗",
+      "mechanical digestion": "机械消化"
+     },
+     "answer": 1,
+     "why": {
+      "en": "Active transport uses energy to move molecules. It differs from diffusion.",
+      "zh": "主动运输利用能量移动分子，和扩散不同。"
+     },
+     "wrong": {
+      "diffusion": {
+       "en": "Diffusion is movement from high to low concentration.",
+       "zh": "扩散是分子从高浓度向低浓度移动。"
+      },
+      "egestion": {
+       "en": "Egestion is waste leaving the body.",
+       "zh": "排遗是废物离开身体。"
+      },
+      "mechanical digestion": {
+       "en": "Mechanical digestion breaks food into smaller pieces, rather than pumping molecules across a wall.",
+       "zh": "机械消化把食物变成小块，而不是把分子运过肠壁。"
+      }
+     },
+     "answerVariants": [
+      "主动运输"
+     ]
+    },
+    {
+     "id": "lyra-20270111-glycogen",
+     "source": {
+      "chapter": "C5",
+      "page": 4
+     },
+     "q": "In which form does the liver store extra glucose?",
+     "qzh": "肝脏把多余的葡萄糖以什么形式储存？",
+     "options": [
+      "amino acids",
+      "fibre",
+      "glycogen",
+      "bile"
+     ],
+     "ozh": {
+      "amino acids": "氨基酸",
+      "fibre": "膳食纤维",
+      "glycogen": "糖原",
+      "bile": "胆汁"
+     },
+     "answer": 2,
+     "why": {
+      "en": "The liver stores extra glucose as glycogen.",
+      "zh": "肝脏把多余的葡萄糖储存为糖原。"
+     },
+     "wrong": {
+      "amino acids": {
+       "en": "Amino acids are used to build proteins.",
+       "zh": "氨基酸用来合成蛋白质。"
+      },
+      "fibre": {
+       "en": "Fibre cannot be digested; it is not stored glucose.",
+       "zh": "膳食纤维不能被消化，不是储存的葡萄糖。"
+      },
+      "bile": {
+       "en": "Bile helps digestion of fats, rather than storing extra glucose.",
+       "zh": "胆汁帮助消化脂肪，不用来储存多余的葡萄糖。"
+      }
+     },
+     "answerVariants": [
+      "糖原",
+      "liver glycogen"
+     ]
+    },
+    {
+     "id": "lyra-20270111-water-balance",
+     "source": {
+      "chapter": "C5",
+      "page": 5
+     },
+     "q": "What can happen if the large intestine absorbs too little water?",
+     "qzh": "如果大肠吸收的水分太少，可能发生什么？",
+     "options": [
+      "hard faeces (constipation)",
+      "more villi grow in the large intestine",
+      "fatty acids turn into glucose",
+      "runny faeces (diarrhoea)"
+     ],
+     "ozh": {
+      "hard faeces (constipation)": "硬便（便秘）",
+      "more villi grow in the large intestine": "大肠长出更多绒毛",
+      "fatty acids turn into glucose": "脂肪酸变成葡萄糖",
+      "runny faeces (diarrhoea)": "稀便（腹泻）"
+     },
+     "answer": 3,
+     "why": {
+      "en": "When too little water is absorbed, more water remains in the waste, so faeces can be runny.",
+      "zh": "吸收的水分太少时，废物里会留下较多水分，因此粪便可能变稀。"
+     },
+     "wrong": {
+      "hard faeces (constipation)": {
+       "en": "Hard faeces can occur when too much water is absorbed.",
+       "zh": "水分吸收过多时可能出现硬便。"
+      },
+      "more villi grow in the large intestine": {
+       "en": "This is not the effect of too little water absorption described in the lesson.",
+       "zh": "这不是课文所讲的水分吸收过少造成的结果。"
+      },
+      "fatty acids turn into glucose": {
+       "en": "Water absorption affects the amount of water left in waste, not that conversion.",
+       "zh": "水分吸收影响废物中剩下的水量，不会产生题目所说的转化。"
+      }
+     },
+     "answerVariants": [
+      "稀便（腹泻）",
+      "diarrhoea",
+      "diarrhea",
+      "loose stool",
+      "watery faeces"
+     ]
     }
-   ]
+   ],
+   "priorQuestionCount": 5
   },
   {
    "id": "l-20270112-day",
