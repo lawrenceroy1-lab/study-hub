@@ -56,3 +56,26 @@
 @keyframes pg-in { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .pg-slide { animation: none; } .pg-tile { transition: none; } }
 @media print { .pg-strip, .pg-count { display: none !important; } .pg-stage { border: 0; height: auto; } }
+
+/* Generated comparison images carry meaningful bilingual captions. Keep the
+   illustration full-width and let the card expand, rather than squeezing the
+   picture into the remaining fixed-height space under a long caption. */
+.pg:has(.pg-stage img[src*="-gpt.webp"]) .pg-stage {
+  height: auto; min-height: var(--pg-h); align-items: flex-start;
+}
+.pg:has(.pg-stage img[src*="-gpt.webp"]) .pg-slide:not([hidden]) {
+  display: block; height: auto;
+}
+.pg:has(.pg-stage img[src*="-gpt.webp"]) .pg-slide figure {
+  height: auto; width: 100%; max-height: none;
+}
+.pg:has(.pg-stage img[src*="-gpt.webp"]) .pg-slide figure > a {
+  flex: 0 0 auto; min-height: 0;
+}
+.pg:has(.pg-stage img[src*="-gpt.webp"]) .pg-slide figure > a > img {
+  width: 100% !important; height: auto !important;
+  max-height: 440px !important; object-fit: contain;
+}
+.pg:has(.pg-stage img[src*="-gpt.webp"]) .pg-slide figcaption {
+  width: 100%; white-space: normal; overflow-wrap: anywhere; padding: 5px 0 0;
+}
