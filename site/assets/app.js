@@ -1272,6 +1272,10 @@
           h('div', { class: 'step-t' }, LESSON_FIRST ? moduleArt(m) : (m.icon || '📘') + ' ', E((m.bonus ? 'Bonus, if there is time: ' : '') + (d.modules.length > 1 ? 'Module ' + (k + 1) + ': ' : '') + (m.subject ? m.subject.en : ''), (m.bonus ? '加分题（有时间再做）：' : '') + (d.modules.length > 1 ? '第 ' + (k + 1) + ' 单元：' : '') + (m.subject ? m.subject.zh : '')),
             m.min ? h('span', { class: 'chip' }, minsText(m.min)) : null, m.read ? h('span', { class: 'chip' }, '📖 ' + L(m.read + ' min reading', '阅读 ' + m.read + ' 分钟')) : null),
           h('div', { class: 'small muted' }, E('Read the pages. At the end, tap "Are you ready for the quiz?"' + (n ? ' (' + n + ' questions).' : '.'), '读完这些页面，最后点“准备好做小测了吗？”' + (n ? '（' + n + ' 道题）。' : '。'))),
+          m.studyPractice ? h('details', { class: 'active-study', style: 'margin:8px 0;' },
+            h('summary', { class: 'small', style: 'cursor:pointer;font-weight:600;padding:7px 0' }, E('Optional hands-on practice · ' + m.studyPractice.minutes + ' min', '可选动手练习 · ' + m.studyPractice.minutes + ' 分钟')),
+            h('p', { class: 'small', style: 'line-height:1.6;margin:8px 0' }, bi(m.studyPractice.task)),
+            h('details', { style: 'padding:4px 0' }, h('summary', { class: 'small muted', style: 'cursor:pointer' }, E('Check your work after trying', '试做后再核对')), h('p', { class: 'small', style: 'line-height:1.6;margin:8px 0' }, bi(m.studyPractice.check)))) : null,
           h('div', { class: 'step-links' }, reads.concat(qa ? quizBtns(qa) : [], LESSON_FIRST ? [] : gameLinks))));
       });
       quizzes.filter(function (a) { return !used[a.id]; }).forEach(function (a) {
