@@ -656,7 +656,14 @@
      Light protection only: it stops a student logging in as the teacher by mistake. */
   function teacherPinOk(v) { v = String(v || '').replace(/\s/g, ''); return v === '7777'; }
   function renderWho() {
-    var pickWho = function (w) { S.who = w; lsSet(WHO_KEY, w); paintFrame(); location.hash = '#/'; route(); };
+    var pickWho = function (w) {
+      // Keep an incoming deep link through the local identity prompt.
+      // Only normalise an empty address to Today; no new login or scoring behaviour.
+      var requested = location.hash || '#/';
+      S.who = w; lsSet(WHO_KEY, w); paintFrame();
+      if (location.hash !== requested) history.replaceState(history.state, '', requested);
+      route();
+    };
     var askPin = function () {
       clear(sugg); tbtn.style.display = 'none';
       var pin = h('input', { type: 'password', inputmode: 'numeric', class: 'who-input', autocomplete: 'off', placeholder: L('Teacher password', '老师密码'), 'aria-label': 'Teacher password' });
@@ -4273,6 +4280,7 @@
       stopAnims();
       clear(area);
       var i = st.i, s = slides[i];
+      if (ctx.onPage) ctx.onPage(s.check || s.isCheck ? null : pageOffset + i + 1);
       var dots = h('div', { class: 'dots' }, slides.map(function (_, k) { return h('button', { class: 'dot' + (k === i ? ' on' : k < i ? ' done' : ''), 'aria-label': pageLabel(k), onclick: function () { go(k); } }); }));
       var vis = s.visual && VIS[s.visual.type] ? h('div', { class: 'vis' }, VIS[s.visual.type](s.visual)) : null;
       var pad = s.draw ? drawPad(key('draw_' + (ctx.en || ctx.week) + '_' + i), s.draw, vis, (ctx.en ? ctx.en.replace(/^Main Book /, '') + ': ' : '') + tx(s.title), s.draw && s.draw.steps || s.points) : null;
@@ -4400,7 +4408,7 @@
       if (code) {
         var ch = b.chapters.filter(function (c) { return c.code === code; })[0];
         if (!ch) return renderError();
-        var area = h('div');
+        var area = h('div'), shareHash = requestedHash;
         var ret = S.returnTo, pv0 = prevPage();
         if (pv0 && /\/day\//.test(pv0) && (!ret || ret.hash !== pv0)) ret = { hash: pv0, label: L('that day', '那一天') };
         var mine = bookFor(ch.code), home = mine ? '#/book/' + mine.id : '#/book';
@@ -4408,7 +4416,7 @@
           h('a', { class: 'btn ghost lesson-back', href: pv0 || (ret && ret.hash) || home }, backName(pv0 || (ret && ret.hash) || home)),
           h('a', { class: 'btn ghost lesson-all-units', href: home }, E('All units', '全部单元'))),
           h('h1', null, (mine ? (mine.icon || '📖') + ' ' + tx(mine.book) + ' · ' : '📖 ') + ch.code + ' ' + tx(ch.title)),
-          h('div', { class: 'row noprint' }, h('button', { class: 'btn ghost', onclick: function () { shareLink(location.href, 'Main Book ' + ch.code); } }, '🔗 ' + L('Share', '分享'))), area);
+          h('div', { class: 'row noprint' }, h('button', { class: 'btn ghost', onclick: function () { shareLink(new URL(shareHash || '#/book/' + ch.code, location.href).href, 'Main Book ' + ch.code); } }, '🔗 ' + L('Share', '分享'))), area);
         if (mine) setNav('book-' + mine.id);
         var partInfo = b.parts.filter(function (pt) { return pt.id === ch.part; })[0];
         courseMenu(mine ? 'book-' + mine.id : 'book', partInfo ? partInfo.title : { en: 'Main Book', zh: '主课本' }, [{
@@ -4432,6 +4440,7 @@
         var endSlides = endOfCh && !rev ? [{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }] : [];
         var bk = function (it) { var m2 = /^(\w+):(\d+-\d+)$/.exec(it); return '#/book/' + (m2 ? m2[1] + '/' + m2[2] : it); };
         return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh && !rev ? ch.canNow : null, code: ch.code, words: ch.words && ch.words.length ? 1 : 0 }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code, resume: here, pageOffset: from - 1, revision: !!rev,
+          onPage: function (page) { shareHash = page ? '#/book/' + ch.code + '/' + page + '-' + page : requestedHash; },
           doneText: mq ? (nextIn ? { en: 'Done! Next in this module: ' + nextIn.replace(':', ' pages '), zh: '完成！本单元下一部分：' + nextIn.replace(':', ' 第 ') } : { en: 'Are you ready for the quiz? Start the ' + mq.n + '-question quiz', zh: '准备好做小测了吗？开始 ' + mq.n + ' 道题的小测' }) : ret ? { en: 'Done! Back to ' + ret.label, zh: '完成！回到 ' + ret.label } : nx ? { en: 'Done! Next chapter: ' + nx.code, zh: '完成！下一章：' + nx.code } : mine ? { en: 'Done! Back to the ' + mine.book.en, zh: '完成！回到' + mine.book.zh } : { en: 'Done! Back to the Main Book', zh: '完成！回到主课本' },
           panelExtra: function () {
             return h('div', { class: 'pp-chapters' },
