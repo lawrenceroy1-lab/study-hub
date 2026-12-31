@@ -726,11 +726,11 @@
       q.img ? picFig(q.img) : null);
   }
   /* 7 Dec 2026: a clue picture shown WITH the question (e.g. a map to read coordinates from) */
-  function clueFig(src) { var u = '../assets/img/' + src + '?v=' + IMGV, particle = src === 'lyra/quiz-particles-two-types-no-labels.svg', im = learningImage(src, particle ? L('Particle diagram', '粒子示意图') : ''); if (particle) { im.style.width = '100%'; im.style.maxWidth = '480px'; im.style.height = 'auto'; im.style.margin = '0 auto'; var align = function () { if (!im.isConnected) return; var r = im.getBoundingClientRect(), bottom = window.innerHeight; if (r.bottom > bottom - 10) window.scrollBy({ top: r.bottom - bottom + 10, behavior: 'instant' }); }; requestAnimationFrame(function () { requestAnimationFrame(align); }); im.addEventListener('load', align, { once: true }); setTimeout(align, 120); } return h('figure', { class: 'slide-img pic-map clue-fig' }, h('div', { class: 'clue-head' }, particle ? L('Particle diagram: use it to answer', '粒子示意图：用它来答题') : '🗺️ ' + L('Clue map: use it to answer', '线索地图：用它来答题')), h('a', { href: u, target: '_blank', rel: 'noopener' }, im), h('div', { class: 'muted small' }, '🔍 ' + (particle ? L('Tap the picture to open it big.', '点图片可以放大。') : L('Tap the map to open it big.', '点地图可以放大。')))); }
-  /* Only these two source-backed new question clues need first-view fit.
+  function clueFig(src) { var u = '../assets/img/' + src + '?v=' + IMGV, particle = src === 'lyra/quiz-particles-two-types-no-labels.svg', im = learningImage(src, particle ? L('Particle diagram', '粒子示意图') : ''); if (particle) { im.style.width = '100%'; im.style.maxWidth = '480px'; im.style.height = 'auto'; im.style.margin = '0 auto'; } return h('figure', { class: 'slide-img pic-map clue-fig' }, h('div', { class: 'clue-head' }, particle ? L('Particle diagram: use it to answer', '粒子示意图：用它来答题') : '🗺️ ' + L('Clue map: use it to answer', '线索地图：用它来答题')), h('a', { href: u, target: '_blank', rel: 'noopener' }, im), h('div', { class: 'muted small' }, '🔍 ' + (particle ? L('Tap the picture to open it big.', '点图片可以放大。') : L('Tap the map to open it big.', '点地图可以放大。')))); }
+  /* Only these three source-backed new question clues need first-view fit.
      Respect pupil scrolling immediately and never alter question/score state. */
   function fitNewQuestionClue(area, src) {
-    if (src !== 'daisy/map-r17-forest-trail-exact.svg' && src !== 'daisy/sci-21-seasons-studyguide-exact.svg') return;
+    if (src !== 'daisy/map-r17-forest-trail-exact.svg' && src !== 'daisy/sci-21-seasons-studyguide-exact.svg' && src !== 'lyra/quiz-particles-two-types-no-labels.svg') return;
     if (innerHeight > 820) return;
     var pic = area.querySelector('img[data-learning-image][src*="' + src + '"]');
     if (!pic) return;
