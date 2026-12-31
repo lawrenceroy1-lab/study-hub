@@ -4385,7 +4385,6 @@
         function fitInitialPicture() {
           fitFrame = 0;
           if (!fitActive || !card.isConnected) { stopInitialFit(); return; }
-          if (window.innerHeight > 820) return;
           var pic = currentPicture(); if (!pic) return;
           var r = pic.getBoundingClientRect(), side = document.querySelector('.side'), sticky = 14;
           if (side && innerWidth < 1120) sticky = Math.max(sticky, side.getBoundingClientRect().bottom + 12);

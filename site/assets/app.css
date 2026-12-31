@@ -1079,3 +1079,9 @@ input[type=text]:focus, input[type=number]:focus, textarea:focus, .who-input:foc
 }
 
 @media (max-width: 480px) { .slide-head .lesson-read { flex: 0 0 auto; white-space: nowrap; } }
+
+/* Tall source figures also fit the first viewport on portrait tablets. */
+@media (min-width: 601px) and (max-width: 899px) and (min-height: 821px) {
+  .slide > .slide-img img[data-learning-image], .slide > .vis .slide-img img[data-learning-image] { max-height: min(48vh, 520px); max-width: 100%; width: auto; }
+  .slide > .pg .pg-stage img[data-learning-image] { max-height: min(48vh, 520px) !important; }
+}
