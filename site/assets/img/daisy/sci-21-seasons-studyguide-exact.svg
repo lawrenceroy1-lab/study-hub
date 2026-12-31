@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" font-family="Arial,sans-serif">
+<title>Earth at the four positions shown in the Chapter 2 Lesson 1 Study Guide, question 6</title>
+<defs>
+<radialGradient id="sun"><stop stop-color="#fff3a2"/><stop offset=".65" stop-color="#ffcb4c"/><stop offset="1" stop-color="#f3922f"/></radialGradient>
+<radialGradient id="earth"><stop stop-color="#8bd8e8"/><stop offset=".82" stop-color="#3289ac"/><stop offset="1" stop-color="#1c628d"/></radialGradient>
+<clipPath id="globe"><circle r="64"/></clipPath>
+<g id="planet"><circle r="65" fill="url(#earth)" stroke="#123c63" stroke-width="3"/><g clip-path="url(#globe)" fill="#8ebe88"><path d="M-50 -31 -18 -54 4 -50 17 -30 7 -15 -17 -13 -18 3 -37 16 -52 -3Z"/><path d="M-9 4 16 9 33 27 23 42 14 66 -1 57 -4 34 -18 20Z"/><path d="M28 -47 60 -34 69 -7 41 -15 26 -2 20 -20Z"/><path d="M35 40 57 30 64 47 46 57 34 49Z"/></g><ellipse rx="64" ry="13" transform="rotate(23.5)" fill="none" stroke="#e4f4fb" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M-40 92 40 -92" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M-40 92 40 -92" stroke="#163b55" stroke-width="4" stroke-linecap="round"/><text x="47" y="-91" font-size="22" font-weight="700" fill="#173b55">N</text></g>
+</defs>
+<rect width="1200" height="800" rx="28" fill="#f7fafc"/><text x="600" y="64" text-anchor="middle" font-size="38" font-weight="700" fill="#233f57">Earth around the Sun / 地球绕太阳运行</text>
+<text x="600" y="104" text-anchor="middle" font-size="24" fill="#526779">Study guide positions A, B, C, D / 图中 A、B、C、D 四个位置</text>
+<ellipse cx="600" cy="405" rx="425" ry="190" fill="none" stroke="#889fba" stroke-width="4" stroke-dasharray="10 10"/>
+<g transform="translate(600 405)"><g fill="#ffd77a" stroke="#f6b957" stroke-width="4"><path d="M-106 0-76-14-76 14Z M106 0 76-14 76 14Z M0-106-14-76 14-76Z M0 106-14 76 14 76Z M-75-75-37-65-65-37Z M75-75 37-65 65-37Z M75 75 37 65 65 37Z M-75 75-37 65-65 37Z"/></g><circle r="73" fill="url(#sun)" stroke="#f29a31" stroke-width="3"/><text y="7" text-anchor="middle" font-size="29" font-weight="700" fill="#8d4f19">Sun</text><text y="37" text-anchor="middle" font-size="23" fill="#8d4f19">太阳</text></g>
+<use href="#planet" transform="translate(175 405)"/><use href="#planet" transform="translate(600 595)"/><use href="#planet" transform="translate(1025 405)"/><use href="#planet" transform="translate(600 215)"/>
+<g fill="#193e64" font-weight="700" font-size="33"><text x="265" y="415">POINT A</text><text x="490" y="525" text-anchor="middle">POINT B</text><text x="934" y="415" text-anchor="end">POINT C</text><text x="700" y="265">POINT D</text></g>
+<text x="600" y="777" text-anchor="middle" font-size="22" fill="#526779">Axes stay parallel • not to scale / 地轴保持平行 • 非按比例绘制</text>
+</svg>
