@@ -1099,7 +1099,7 @@ input[type=text]:focus, input[type=number]:focus, textarea:focus, .who-input:foc
 .map-detail-close { flex-shrink:0; }
 .map-detail-buttons { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0; }
 .map-detail-buttons .btn { min-height:44px; font-size:.95rem; padding:6px 12px; white-space:normal; }
-.map-detail-buttons .btn[aria-pressed="true"] { color:#fff; background:#153e65; border-color:#153e65; }
+.map-detail-dialog .map-detail-buttons .btn[aria-pressed="true"] { color:#fff !important; background:#153e65; border-color:#153e65; }
 .map-detail-status { color:#354d66; margin:6px 0 10px; line-height:1.35; }
 .map-detail-viewport { border:1px solid #d5dfe9; border-radius:8px; overflow:auto; max-height: min(57vh, 720px); max-height:min(57dvh,720px);
   outline-offset:3px; background:#f4f7fa; overscroll-behavior:contain; touch-action:pan-x pan-y; }
