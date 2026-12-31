@@ -620,7 +620,7 @@
     if (parts[0] !== 'book') S.modQuiz = null;
     if (parts[0] === 'book') return renderBook(parts[1], parts[2]);
     if (parts[0] === 'subject') return parts[1] ? renderSubject(parts[1], parts[2] || 'overview') : renderSubjects();
-    if (parts[0] === 'school') return renderSchool(parts[1]);
+    if (parts[0] === 'school') return renderSchool(parts[1], parts[2]);
     if (parts[0] === 'ask') return renderAsk();
     if (parts[0] === 'library') return renderLibrary();
     if (parts[0] === 'drawings') return S.who === 'roy' && window.TutDraw ? window.TutDraw.renderTeacher() : renderDrawings();
@@ -4610,9 +4610,11 @@
     return key('sch_' + id + (x && x.again ? '_' + x.again : ''));
   }
   function sheetDone(id) { return lsGet(schKey(id), null); }
-  function renderSchool(id) {
+  function renderSchool(id, question) {
+    var requestedHash = location.hash;
     show(backLink(), h('p', { class: 'muted' }, '…'));
     loadSchool().then(function (b) {
+      if (location.hash !== requestedHash) return;
       if (!id) {
         var done = b.sheets.filter(function (x) { return sheetDone(x.id); }).length;
         return show(backLink(), h('h1', null, '🏫 ' + L('School Homework', '学校作业')),
@@ -4621,7 +4623,13 @@
       }
       var sh = b.sheets.filter(function (x) { return x.id === id; })[0];
       if (!sh) return renderError();
-      var i = 0, area = h('div'), doneBox = h('div');
+      var qn = /^\d+$/.test(question || '') ? Number(question) : 1;
+      var i = Number.isInteger(qn) && qn >= 1 && qn <= sh.items.length ? qn - 1 : 0, area = h('div'), doneBox = h('div');
+      function goQuestion(k) {
+        i = Math.max(0, Math.min(sh.items.length - 1, k));
+        history.replaceState(history.state, '', '#/school/' + id + '/' + (i + 1));
+        one(); window.scrollTo(0, 0);
+      }
       function paintDone() {
         clear(doneBox);
         var d = sheetDone(sh.id);
@@ -4664,8 +4672,8 @@
             } }, '✍️ ' + L('Answer to copy', '要抄的答案'))),
           steps, ans,
           h('div', { class: 'row', style: 'justify-content:space-between;margin-top:16px' },
-            h('button', { class: 'btn ghost', disabled: i === 0, onclick: function () { i--; one(); window.scrollTo(0, 0); } }, T('prev')),
-            i + 1 < sh.items.length ? h('button', { class: 'btn ghost', onclick: function () { i++; one(); window.scrollTo(0, 0); } }, T('next'))
+            h('button', { class: 'btn ghost', disabled: i === 0, onclick: function () { goQuestion(i - 1); } }, T('prev')),
+            i + 1 < sh.items.length ? h('button', { class: 'btn ghost', onclick: function () { goQuestion(i + 1); } }, T('next'))
               : h('span', { class: 'praise' }, '🏁 ' + L('Last question!', '最后一题！')))));
         fitNewQuestionClue(area, it.clue);
       }
