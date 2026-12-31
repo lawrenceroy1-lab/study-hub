@@ -11,7 +11,7 @@ const Gallery = (() => {
       const t = document.createElement('template'); t.innerHTML = markup;
       const img = t.content.querySelector('img');
       if (!img) return '';
-      const tile = img.cloneNode(false); tile.alt = ''; tile.removeAttribute('id'); tile.removeAttribute('title');
+      const tile = img.cloneNode(false); tile.alt = ''; tile.removeAttribute('id'); tile.removeAttribute('title'); tile.removeAttribute('data-learning-image'); tile.removeAttribute('data-image-url'); tile.loading = 'lazy'; tile.fetchPriority = 'low';
       return tile.outerHTML;
     };
     return `<div class="pg" data-pg><div class="pg-wrap">` +
@@ -24,7 +24,11 @@ const Gallery = (() => {
   function show(g, k) {
     const slides = g.querySelectorAll(".pg-slide"), tiles = g.querySelectorAll(".pg-tile");
     const n = slides.length; k = (k + n) % n;
-    slides.forEach((s, j) => { s.hidden = j !== k; });
+    slides.forEach((s, j) => {
+      s.hidden = j !== k;
+      const pic = s.querySelector('img[data-learning-image]');
+      if (pic) { pic.loading = j === k ? 'eager' : 'lazy'; pic.fetchPriority = j === k ? 'high' : 'low'; }
+    });
     tiles.forEach((t, j) => { t.classList.toggle("on", j === k); t.setAttribute("aria-pressed", j === k ? "true" : "false"); });
     const c = g.querySelector(".pg-count"); if (c) c.textContent = `${k + 1} of ${n}`;
     const t = tiles[k]; if (t && t.scrollIntoView) t.scrollIntoView({ block: "nearest", inline: "nearest" });

@@ -1047,3 +1047,25 @@ input[type=text]:focus, input[type=number]:focus, textarea:focus, .who-input:foc
 
 /* Revision cards: readable at phone and projection widths. */
 .revision-card{min-width:0;overflow-wrap:anywhere;}.revision-card .btn,.revision-card .ansbtn{min-height:44px;max-width:100%;white-space:normal}.revision-card .ansbtn{display:flex;width:100%;margin:.55rem 0;text-align:left}.revision-card .btn{margin:.3rem .35rem .3rem 0}.revision-card summary{cursor:pointer;padding:.4rem 0;font-weight:700}.revision-card [role=status]{min-width:0}.revision-card img{max-width:100%;height:auto}@media(max-width:380px){.revision-card .btn{display:flex;width:100%;justify-content:center}}
+
+/* Current lesson visual is above its reading copy. Reserve the source aspect
+   ratio before the image arrives; show the entire diagram, never crop it. */
+.slide-img img[data-learning-image] { object-fit: contain; display: block; margin: 0 auto; }
+.slide-img:has(img[data-learning-image]) { position: relative; }
+.slide-img .image-retry { display: block; margin: 8px auto; color: var(--ink, #26334a); background: #fff; border: 2px solid #a16207; }
+.slide-img.image-load-failed img { background: #f7f0df; }
+@media (min-width: 900px) {
+  .slide > .slide-img img[data-learning-image], .slide > .vis .slide-img img[data-learning-image] { max-height: min(44vh, 390px); width: auto; max-width: 100%; }
+}
+
+.book-header-nav { margin-block: 6px; gap: 7px; flex-wrap: wrap; }
+.book-header-nav .btn, .book-header-share .btn { min-height: 38px; padding: 6px 12px; }
+.book-header-title { margin-block: 6px !important; line-height: 1.18; }
+.book-header-share { margin-block: 6px !important; }
+.book-header-meta { margin-block: 6px !important; padding-block: 6px !important; }
+@media (max-width: 899px) {
+  .book-header-title { font-size: clamp(20px,5.8vw,28px); }
+  .book-header-nav .btn, .book-header-share .btn { font-size: .86em; }
+  .book-header-nav .btn .zh-sub { display: inline; margin-inline-start: 4px; }
+  .book-header-nav .btn { white-space: normal; }
+}
