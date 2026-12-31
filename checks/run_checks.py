@@ -322,6 +322,15 @@ for student_dir in sorted(p for p in DATA.iterdir() if p.is_dir()):
                 for qq in t.get("bank", []):
                     for s_ in [qq["q"]] + qq["options"]: text_rules(f"{w0} [{qq['id']}]", s_)
             continue
+        if f.name == "words.json":   # Word Rain, the falling-word game (31 Dec 2026): [English, Chinese, optional group]
+            for pk in d.get("packs", []):
+                w0 = f"{f.parent.name}/words.json {pk.get('id')}"
+                if not pk.get("en") or not pk.get("zh"): bad(w0, "needs en and zh")
+                ws = pk.get("words", [])
+                if len(ws) < 8: bad(w0, "fewer than 8 words")
+                for k in (0, 1):
+                    if len({w[k].lower() for w in ws}) != len(ws): bad(w0, "a word is there twice")
+            continue
         if f.name == "games.json":
             units = d.get("units", [])
             ids = set()
