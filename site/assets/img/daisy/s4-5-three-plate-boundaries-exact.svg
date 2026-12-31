@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Three plate boundaries: divergent, convergent, transform">
+<defs>
+ <linearGradient id="mantle" x2="0" y2="1"><stop stop-color="#efc19c"/><stop offset="1" stop-color="#e19769"/></linearGradient>
+ <linearGradient id="land" x2=".4" y2="1"><stop stop-color="#caa576"/><stop offset="1" stop-color="#896347"/></linearGradient>
+ <linearGradient id="ocean" x2="0" y2="1"><stop stop-color="#9cd7e7"/><stop offset="1" stop-color="#5199b8"/></linearGradient>
+ <linearGradient id="crust" x2="0" y2="1"><stop stop-color="#779cae"/><stop offset="1" stop-color="#496e84"/></linearGradient>
+ <marker id="arr" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L18 9L0 18Z" fill="#173b57"/></marker>
+ <marker id="rise" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#be4e2f"/></marker>
+ <filter id="s"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#24364b" flood-opacity=".10"/></filter>
+</defs>
+<rect width="1200" height="800" fill="#fbf7ef"/>
+<g font-family="Arial,'Noto Sans CJK SC',sans-serif" fill="#18334e" text-anchor="middle">
+ <text x="600" y="60" font-size="39" font-weight="800">Three kinds of plate boundary</text>
+ <text x="600" y="98" font-size="23" font-weight="600" fill="#576d79">三种板块边界 · Arrows show the movement of plates</text>
+ <g fill="#fffdfa" stroke="#e0d5c4" stroke-width="2" filter="url(#s)">
+  <rect x="28" y="128" width="370" height="615" rx="22"/><rect x="415" y="128" width="370" height="615" rx="22"/><rect x="802" y="128" width="370" height="615" rx="22"/>
+ </g>
+ <!-- Divergent, oceanic cross-section -->
+ <g transform="translate(43,160)">
+  <text x="170" y="27" font-size="30" font-weight="800">Divergent</text><text x="170" y="58" font-size="22" font-weight="700" fill="#487180">分离型：远离</text>
+  <text x="170" y="98" font-size="19" font-weight="700">Plates move apart</text>
+  <path d="M150 127H52" stroke="#173b57" stroke-width="6" marker-end="url(#arr)" fill="none"/><path d="M190 127H288" stroke="#173b57" stroke-width="6" marker-end="url(#arr)" fill="none"/>
+  <rect x="12" y="154" width="316" height="268" rx="10" fill="url(#mantle)" stroke="#c28b65" stroke-width="1"/>
+  <path d="M12 154H328V236L220 227L170 205L120 227L12 236Z" fill="url(#ocean)" stroke="#5995ad"/>
+  <path d="M12 236L120 229L157 210L149 247L102 268L12 274Z" fill="url(#crust)" stroke="#36566b" stroke-width="2"/>
+  <path d="M328 236L220 229L183 210L191 247L238 268L328 274Z" fill="url(#crust)" stroke="#36566b" stroke-width="2"/>
+  <path d="M12 274L102 268L149 247L157 210L163 218L159 260L114 286L12 294Z" fill="#ab825f" stroke="#886447" stroke-width="1.4"/>
+  <path d="M328 274L238 268L191 247L183 210L177 218L181 260L226 286L328 294Z" fill="#ab825f" stroke="#886447" stroke-width="1.4"/>
+  <path d="M147 410C142 357 156 305 171 273C181 309 201 365 193 410Z" fill="#e77242" opacity=".8"/><path d="M170 382V240" stroke="#be4e2f" stroke-width="5" marker-end="url(#rise)" fill="none"/>
+  <path d="M158 211L170 203L182 211L177 222L163 222Z" fill="#d47d44" stroke="#9b5b34" stroke-width="2"/>
+  <path d="M170 211L232 179" stroke="#173b57" stroke-width="1.8" fill="none"/><text x="250" y="172" font-size="14" font-weight="800">New crust</text><text x="250" y="190" font-size="13" fill="#536d7b">新地壳</text>
+  <text x="170" y="452" font-size="19" font-weight="750" fill="#145e6d">Magma rises; new crust forms</text><text x="170" y="478" font-size="17" fill="#536d7b">岩浆上升，形成新地壳</text>
+  <text x="170" y="527" font-size="18" font-weight="700">Mid-Atlantic Ridge</text><text x="170" y="552" font-size="17" fill="#536d7b">大西洋中脊</text>
+ </g>
+ <!-- Convergent, oceanic plate below continent -->
+ <g transform="translate(430,160)">
+  <text x="170" y="27" font-size="30" font-weight="800">Convergent</text><text x="170" y="58" font-size="22" font-weight="700" fill="#487180">汇聚型：靠近</text><text x="170" y="98" font-size="19" font-weight="700">Plates move together</text>
+  <path d="M42 127H141" stroke="#173b57" stroke-width="6" marker-end="url(#arr)" fill="none"/><path d="M298 127H199" stroke="#173b57" stroke-width="6" marker-end="url(#arr)" fill="none"/>
+  <rect x="12" y="154" width="316" height="268" rx="10" fill="url(#mantle)" stroke="#c28b65" stroke-width="1"/>
+  <path d="M12 154H155V235H12Z" fill="url(#ocean)"/>
+  <path d="M155 237L186 197L225 180L248 150L269 181L328 185V266H235L186 248Z" fill="url(#land)" stroke="#886447" stroke-width="2"/>
+  <path d="M12 235H132Q153 234 170 251L302 383L279 405L153 284Q139 267 124 265H12Z" fill="url(#crust)" stroke="#36566b" stroke-width="2.5"/>
+  <path d="M35 249H122" stroke="#173b57" stroke-width="4" marker-end="url(#arr)" fill="none"/><path d="M166 270L261 369" stroke="#173b57" stroke-width="5" marker-end="url(#arr)" fill="none"/>
+  <path d="M222 308Q209 286 233 277Q257 268 266 292Q275 314 249 318Z" fill="#ef9a54" stroke="#b95836" stroke-width="2"/>
+  <path d="M249 299Q251 248 248 167" stroke="#be4e2f" stroke-width="5" marker-end="url(#rise)" fill="none"/>
+  <text x="85" y="340" font-size="16" font-weight="700">Sinking plate</text><text x="84" y="362" font-size="15" fill="#536d7b">下沉板块</text><path d="M136 331L174 294" stroke="#173b57" stroke-width="1.8" fill="none"/>
+  <text x="170" y="452" font-size="19" font-weight="750" fill="#145e6d">One plate may sink</text><text x="170" y="478" font-size="17" fill="#536d7b">一个板块可能俯冲下去</text>
+  <text x="170" y="527" font-size="17" font-weight="700">Subduction or collision</text><text x="170" y="552" font-size="17" fill="#536d7b">俯冲或碰撞</text>
+ </g>
+ <!-- Transform, plan view and side faces -->
+ <g transform="translate(817,160)">
+  <text x="170" y="27" font-size="30" font-weight="800">Transform</text><text x="170" y="58" font-size="22" font-weight="700" fill="#487180">转换型：错动</text><text x="170" y="98" font-size="19" font-weight="700">Plates slide past each other</text>
+  <path d="M28 210L169 150L169 347L28 407Z" fill="#d9bc87" stroke="#8b6b49" stroke-width="2.5"/>
+  <path d="M169 150L314 215V412L169 347Z" fill="#a8bd8a" stroke="#73865d" stroke-width="2.5"/>
+  <path d="M28 407L169 347L314 412V429L169 366L28 426Z" fill="url(#land)" stroke="#886447" stroke-width="2"/>
+  <path d="M169 150V347" stroke="#89544b" stroke-width="6" stroke-dasharray="13 6"/>
+  <!-- parallel motion arrows on both sides, not across the fault -->
+  <path d="M139 310L139 196" stroke="#173b57" stroke-width="7" marker-end="url(#arr)" fill="none"/><path d="M197 188L197 305" stroke="#173b57" stroke-width="7" marker-end="url(#arr)" fill="none"/>
+  <path d="M41 286L96 263L110 269L150 252" stroke="#7899a3" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M185 282L225 304L261 286L305 305" stroke="#7899a3" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <path d="M170 247L180 234L174 257L191 250L170 269" stroke="#bd583b" fill="none" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="170" y="452" font-size="19" font-weight="750" fill="#145e6d">Motion along a fault</text><text x="170" y="478" font-size="17" fill="#536d7b">沿着断层错动</text>
+  <text x="170" y="527" font-size="17" font-weight="700">San Andreas Fault</text><text x="170" y="552" font-size="17" fill="#536d7b">圣安德烈亚斯断层</text>
+ </g>
+ <text x="600" y="779" font-size="18" fill="#637981">Simplified cross-sections and fault view · not to scale / 示意图非按比例</text>
+</g></svg>
