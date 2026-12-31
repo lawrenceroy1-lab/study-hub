@@ -4362,25 +4362,62 @@
           h('button', { class: 'btn ghost small lesson-start-over', onclick: function () { go(0); } }, E('Start over', '从头阅读'))) : null,
         i === slides.length - 1 ? canNow(a) : null);
       add(area, h('div', { class: 'lesson-wrap' }, h('div', { class: 'lesson-index-bar noprint' }, toggle), panel, h('div', { class: 'lesson-main' }, card)));
-      /* Short phone/laptop displays: align the actual new lesson to the visible
-         area, not the chapter's tall header. Keep navigation and page index intact. */
-      function fitInitialPicture() {
-        if (window.innerHeight > 820 || !card.isConnected) return;
-        var pic = Array.from(card.querySelectorAll('img[data-learning-image]')).find(function (m) {
-          return !m.closest('.pg-slide[hidden], .hidden') && m.getBoundingClientRect().width > 0;
-        });
-        if (!pic) return;
-        var r = pic.getBoundingClientRect(), side = document.querySelector('.side'), sticky = 14;
-        if (side && innerWidth < 1120) sticky = Math.max(sticky, side.getBoundingClientRect().bottom + 12);
-        if (r.bottom > innerHeight - 16 && r.top > sticky) {
-          var distance = Math.min(Math.max(r.bottom - innerHeight + 36, card.getBoundingClientRect().top - sticky), r.top - sticky);
-          if (distance > 0) window.scrollBy({ top: Math.ceil(distance), behavior: 'instant' });
+      /* Short viewports: reserve main picture space, then reconcile late layout
+         and scroll restoration. Never override a reader who has started interacting. */
+      if (window.innerHeight <= 820) {
+        var fitActive = true, fitFrame = 0, fitObserver = null, fitTimer = null;
+        var stopEvents = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+        function stopInitialFit() {
+          if (!fitActive) return;
+          fitActive = false;
+          if (fitFrame) cancelAnimationFrame(fitFrame);
+          if (fitTimer) clearTimeout(fitTimer);
+          if (fitObserver) fitObserver.disconnect();
+          stopEvents.forEach(function (event) { window.removeEventListener(event, stopInitialFit, true); });
+          window.removeEventListener('scroll', queueInitialFit, true);
+          window.removeEventListener('resize', queueInitialFit);
         }
+        function currentPicture() {
+          return Array.from(card.querySelectorAll('img[data-learning-image]')).find(function (m) {
+            return !m.closest('.pg-slide[hidden], .hidden, .pg-tile') && m.getBoundingClientRect().width > 0;
+          });
+        }
+        function fitInitialPicture() {
+          fitFrame = 0;
+          if (!fitActive || !card.isConnected) { stopInitialFit(); return; }
+          if (window.innerHeight > 820) return;
+          var pic = currentPicture(); if (!pic) return;
+          var r = pic.getBoundingClientRect(), side = document.querySelector('.side'), sticky = 14;
+          if (side && innerWidth < 1120) sticky = Math.max(sticky, side.getBoundingClientRect().bottom + 12);
+          if (r.bottom > innerHeight - 16 && r.top > sticky) {
+            var distance = Math.min(Math.max(r.bottom - innerHeight + 36, card.getBoundingClientRect().top - sticky), r.top - sticky);
+            if (distance > 0) window.scrollBy({ top: Math.ceil(distance), behavior: 'instant' });
+          }
+        }
+        function queueInitialFit() {
+          if (!fitActive || fitFrame) return;
+          fitFrame = requestAnimationFrame(fitInitialPicture);
+        }
+        stopEvents.forEach(function (event) { window.addEventListener(event, stopInitialFit, { capture: true, passive: true }); });
+        window.addEventListener('scroll', queueInitialFit, { capture: true, passive: true });
+        window.addEventListener('resize', queueInitialFit, { passive: true });
+        if (typeof ResizeObserver !== 'undefined') {
+          fitObserver = new ResizeObserver(queueInitialFit);
+          fitObserver.observe(card);
+          var wrapper = card.closest('.lesson-wrap');
+          if (wrapper) fitObserver.observe(wrapper);
+          document.querySelectorAll('.book-header-nav, .book-header-title, .book-header-share, .book-header-meta, .lesson-index-bar').forEach(function (el) { fitObserver.observe(el); });
+        }
+        var primaryPicture = currentPicture();
+        if (primaryPicture) {
+          primaryPicture.addEventListener('load', queueInitialFit, { once: true });
+          if (primaryPicture.decode) primaryPicture.decode().then(queueInitialFit, queueInitialFit);
+        }
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(queueInitialFit);
+        fitInitialPicture(); queueInitialFit();
+        /* Bound the initial alignment window; after this, normal reading scroll is untouched. */
+        fitTimer = setTimeout(stopInitialFit, 5000);
       }
-      fitInitialPicture();
-      requestAnimationFrame(fitInitialPicture);
-      // Bilingual font and image layout may complete after first paint. One bounded second alignment.
-      setTimeout(fitInitialPicture, 350);
 
     }
     show1();
