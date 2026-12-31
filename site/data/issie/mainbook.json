@@ -3403,18 +3403,12 @@
       "zh": "月球和潮汐"
      },
      "points": [
-      {
-       "en": "The Moon's gravity pulls on Earth's oceans. This makes the sea rise and fall twice a day. These are tides.",
-       "zh": "月球的引力拉动地球上的海洋，使海水每天涨落两次，这就是潮汐。"
-      },
+      {"en":"The Moon's gravity is the main cause of tides, the regular rise and fall of sea level. Most coasts have about two high tides and two low tides a day; some have one of each.","zh":"月球引力是潮汐的主要原因，潮汐就是海平面的周期性涨落。大多数海岸每天约有两次涨潮和两次退潮，有些海岸每天各一次。"},
       {
        "en": "High tide: the sea comes far up the beach. Low tide: the sea goes far out.",
        "zh": "涨潮：海水漫上沙滩。退潮：海水退得很远。"
       },
-      {
-       "en": "At new moon and full moon the tides are biggest, because the Sun and Moon pull in a line.",
-       "zh": "新月和满月时潮汐最大，因为太阳和月球在一条线上一起拉。"
-      }
+      {"en":"At new moon and full moon, the Sun, Earth and Moon are nearly aligned, so the difference between high and low water is larger.","zh":"新月和满月时，太阳、地球和月球大致在一条直线上，因此高潮和低潮之间的水位差更大。"}
      ],
      "example": {
       "explain": {
@@ -3614,35 +3608,7 @@
       "boats": "船"
      }
     },
-    {
-     "q": "How many high tides are there in about a day?",
-     "options": [
-      "1",
-      "12",
-      "2"
-     ],
-     "answer": 2,
-     "why": {
-      "en": "The sea rises and falls twice a day.",
-      "zh": "海水每天涨落两次。"
-     },
-     "wrong": {
-      "1": {
-       "en": "There are two high tides and two low tides.",
-       "zh": "有两次涨潮和两次退潮。"
-      },
-      "12": {
-       "en": "That is far too many.",
-       "zh": "太多了。"
-      }
-     },
-     "qzh": "大约一天有几次涨潮？",
-     "ozh": {
-      "1": "1",
-      "2": "2",
-      "12": "12"
-     }
-    },
+    {"q":"At most coastal locations, about how many high tides occur in a day?","options":["1","12","2"],"answer":2,"why":{"en":"Most coasts have about two high tides and two low tides a day. Some coasts have only one of each.","zh":"大多数海岸每天约有两次涨潮和两次退潮。有些海岸每天各只有一次。"},"wrong":{"1":{"en":"Some coasts do have one high tide a day, but most have about two.","zh":"有些海岸每天确实只有一次涨潮，但大多数约有两次。"},"12":{"en":"That is far too many.","zh":"太多了。"}},"qzh":"在大多数海岸，大约一天有几次涨潮？","ozh":{"1":"1","2":"2","12":"12"}},
     {
      "q": "In a lunar eclipse, what is in the middle?",
      "options": [
@@ -10329,10 +10295,7 @@
       }
      },
      "example": {
-      "explain": {
-       "en": "Check: 8 × 6 = 48 cm². ✓",
-       "zh": "检查：8 × 6 = 48 cm²。✓"
-      },
+      "explain": {"en":"Check the worked example: 9 in × 6 in = 54 in². ✓","zh":"检查上面的例题：9 英寸 × 6 英寸 = 54 平方英寸。✓"},
       "more": [
        {
         "en": "A = 35, h = 5 → b = 7",
@@ -12270,10 +12233,7 @@
        "en": "Pool ages: 0-9: 6, 10-19: 9, 20-29: 4, 30-39: 2.",
        "zh": "游泳池年龄：0-9 岁：6 人，10-19 岁：9 人，20-29 岁：4 人，30-39 岁：2 人。"
       },
-      {
-       "en": "Tallest bar: 10-19, so most people were teenagers or ten-to-nineteen.",
-       "zh": "最高的柱子：10-19，所以大多数人在 10 到 19 岁之间。"
-      },
+      {"en":"The tallest bar is 10-19, with 9 people. It is the largest age group, but 9 out of 21 is not more than half.","zh":"最高的柱子是 10-19 岁，共 9 人。这是人数最多的年龄组，但 21 人中有 9 人，并未超过一半。"},
       {
        "en": "Total people = 6 + 9 + 4 + 2 = 21.",
        "zh": "总人数 = 6 + 9 + 4 + 2 = 21。"
