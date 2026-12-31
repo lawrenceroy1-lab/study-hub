@@ -4528,7 +4528,14 @@
         var endSlides = endOfCh && !rev ? [{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }] : [];
         var bk = function (it) { var m2 = /^(\w+):(\d+-\d+)$/.exec(it); return '#/book/' + (m2 ? m2[1] + '/' + m2[2] : it); };
         return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh && !rev ? ch.canNow : null, code: ch.code, words: ch.words && ch.words.length ? 1 : 0 }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code, resume: here, pageOffset: from - 1, revision: !!rev,
-          onPage: function (page) { shareHash = page ? '#/book/' + ch.code + '/' + page + '-' + page : requestedHash; },
+          onPage: function (page) {
+            shareHash = page ? '#/book/' + ch.code + '/' + page + '-' + page : requestedHash;
+            // Preserve the assigned-module and revision range; regular book navigation exposes exactly the selected teaching page.
+            // replaceState updates the address without rerunning the lesson or changing its progress/score identity.
+            if (page && !mq && !rev && (location.hash === requestedHash || location.hash.indexOf('#/book/' + ch.code + '/') === 0)) {
+              history.replaceState(history.state, '', shareHash);
+            }
+          },
           doneText: mq ? (nextIn ? { en: 'Done! Next in this module: ' + nextIn.replace(':', ' pages '), zh: '完成！本单元下一部分：' + nextIn.replace(':', ' 第 ') } : { en: 'Are you ready for the quiz? Start the ' + mq.n + '-question quiz', zh: '准备好做小测了吗？开始 ' + mq.n + ' 道题的小测' }) : ret ? { en: 'Done! Back to ' + ret.label, zh: '完成！回到 ' + ret.label } : nx ? { en: 'Done! Next chapter: ' + nx.code, zh: '完成！下一章：' + nx.code } : mine ? { en: 'Done! Back to the ' + mine.book.en, zh: '完成！回到' + mine.book.zh } : { en: 'Done! Back to the Main Book', zh: '完成！回到主课本' },
           panelExtra: function () {
             return h('div', { class: 'pp-chapters' },
