@@ -1103,13 +1103,14 @@ input[type=text]:focus, input[type=number]:focus, textarea:focus, .who-input:foc
 .map-detail-status { color:#354d66; margin:6px 0 10px; line-height:1.35; }
 .map-detail-viewport { border:1px solid #d5dfe9; border-radius:8px; overflow:auto; max-height: min(57vh, 720px); max-height:min(57dvh,720px);
   outline-offset:3px; background:#f4f7fa; overscroll-behavior:contain; touch-action:pan-x pan-y; }
-.map-detail-viewport img { display:block; width:100%; height:auto; max-width:100%; }
-.map-detail-viewport.is-large img { width:1200px; min-width:1200px; max-width:none; height:800px; }
+.map-detail-viewport img { display:block; width:auto; height:auto; max-width:100%; max-height:calc(min(57vh,720px) - 2px); max-height:calc(min(57dvh,720px) - 2px); margin:0 auto; }
+.map-detail-viewport.is-large img { width:1200px; min-width:1200px; max-width:none; height:800px; max-height:none; margin:0; }
 .map-detail-caption { font-size:1rem; line-height:1.45; margin-top:10px; overflow-wrap:anywhere; }
 .map-detail-error { color:#9b3415; font-size:.95rem; }
 @media(max-width:480px) {
   .map-detail-dialog { padding:10px; }
   .map-detail-viewport { max-height: 49vh; max-height:49dvh; }
+  .map-detail-viewport:not(.is-large) img { max-height:calc(49vh - 2px); max-height:calc(49dvh - 2px); }
   .map-detail-header h2 { font-size:18px; }
   .map-detail-buttons { gap:6px; }
   .map-detail-buttons .btn { flex:1 1 120px; }
