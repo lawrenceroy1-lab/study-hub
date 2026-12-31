@@ -1085,3 +1085,32 @@ input[type=text]:focus, input[type=number]:focus, textarea:focus, .who-input:foc
   .slide > .slide-img img[data-learning-image], .slide > .vis .slide-img img[data-learning-image] { max-height: min(48vh, 520px); max-width: 100%; width: auto; }
   .slide > .pg .pg-stage img[data-learning-image] { max-height: min(48vh, 520px) !important; }
 }
+
+/* #223 map detail, explicitly scoped to seven source maps. The main teaching
+   visual still fits the viewport; only the opt-in reader can be scrolled. */
+.map-detail-toolbar { display:flex; justify-content:center; margin:0 0 7px; }
+.map-detail-trigger { min-height:44px; padding:6px 14px; max-width:100%; white-space:normal; }
+.map-detail-dialog { margin:auto; padding:14px; border:1px solid #c7d2df; border-radius:14px; color:#192f48; background:#fff;
+  width:min(1250px, calc(100vw - 20px)); max-width:calc(100vw - 20px); max-height:calc(100vh - 20px); max-height:calc(100dvh - 20px);
+  overflow:auto; box-sizing:border-box; box-shadow:0 14px 50px #0005; }
+.map-detail-dialog::backdrop { background:#10233dcc; }
+.map-detail-header { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+.map-detail-header h2 { margin:0; font-size:clamp(18px,4vw,26px); }
+.map-detail-close { flex-shrink:0; }
+.map-detail-buttons { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0; }
+.map-detail-buttons .btn { min-height:44px; font-size:.95rem; padding:6px 12px; white-space:normal; }
+.map-detail-buttons .btn[aria-pressed="true"] { color:#fff; background:#153e65; border-color:#153e65; }
+.map-detail-status { color:#354d66; margin:6px 0 10px; line-height:1.35; }
+.map-detail-viewport { border:1px solid #d5dfe9; border-radius:8px; overflow:auto; max-height: min(57vh, 720px); max-height:min(57dvh,720px);
+  outline-offset:3px; background:#f4f7fa; overscroll-behavior:contain; touch-action:pan-x pan-y; }
+.map-detail-viewport img { display:block; width:100%; height:auto; max-width:100%; }
+.map-detail-viewport.is-large img { width:1200px; min-width:1200px; max-width:none; height:800px; }
+.map-detail-caption { font-size:1rem; line-height:1.45; margin-top:10px; overflow-wrap:anywhere; }
+.map-detail-error { color:#9b3415; font-size:.95rem; }
+@media(max-width:480px) {
+  .map-detail-dialog { padding:10px; }
+  .map-detail-viewport { max-height: 49vh; max-height:49dvh; }
+  .map-detail-header h2 { font-size:18px; }
+  .map-detail-buttons { gap:6px; }
+  .map-detail-buttons .btn { flex:1 1 120px; }
+}

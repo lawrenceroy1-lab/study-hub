@@ -4294,10 +4294,67 @@
     }
     return oneSlideImg(im);
   }
+  /* #223: seven source-map layouts have deliberately retained accurate geography.
+     The lesson keeps the whole map visible; this in-place reader exposes labels at
+     their native 1200px artwork width instead of shrinking them to a phone frame. */
+  var READABLE_MAPS = new Set([
+    'daisy/map-ss1-2-thailand-coordinate-map-readable.svg',
+    'daisy/map-ss5-1-mesopotamia-map-headwaters-readable.svg',
+    'issie/map-w6-3-weather-map-winds-verified-readable.svg',
+    'issie/map-ss5-1-southeast-asia-mainland-islands-readable.svg',
+    'issie/map-ss5-2-mekong-river-source-map-readable.svg',
+    'lyra/map-ge7-3-samsung-vietnam-locations-readable.svg',
+    'lyra/map-ge12-1-tropical-rainforest-locations-readable.svg'
+  ]);
+  function openMapDetail(im, trigger) {
+    if (document.querySelector('.map-detail-dialog[open]')) return;
+    var url = '../assets/img/' + im.src + '?v=' + IMGV;
+    var reader = h('dialog', {'class': 'map-detail-dialog', 'aria-labelledby': 'map-detail-title'});
+    var mapImage = h('img', {src: url, alt: tx(im.alt || im.caption || ''), width: 1200, height: 800, loading: 'eager', decoding: 'async'});
+    var stage = h('div', {'class': 'map-detail-viewport', tabindex: '0', role: 'region',
+      'aria-label': L('Scrollable enlarged map', '可滚动的放大地图')}, mapImage);
+    var status = h('p', {'class': 'map-detail-status small', role: 'status'});
+    var fit = h('button', {type: 'button', 'class': 'btn ghost map-detail-fit', 'aria-pressed': 'false', onclick: function () { setMapScale(false); }}, L('Fit full map', '显示完整地图'));
+    var large = h('button', {type: 'button', 'class': 'btn ghost map-detail-large', 'aria-pressed': 'true', onclick: function () { setMapScale(true); }}, L('Large labels', '大字标签'));
+    var close = h('button', {type: 'button', 'class': 'btn ghost map-detail-close', onclick: function () { reader.close(); }}, L('Close', '关闭'));
+    function setMapScale(expanded) {
+      stage.classList.toggle('is-large', expanded);
+      fit.setAttribute('aria-pressed', expanded ? 'false' : 'true');
+      large.setAttribute('aria-pressed', expanded ? 'true' : 'false');
+      status.textContent = expanded
+        ? L('Swipe or scroll the map to read every label. Arrow keys work when the map is focused.', '滑动或滚动地图阅读所有标签。地图获得焦点时，也可使用方向键。')
+        : L('Full map view. Choose Large labels to read details.', '完整地图视图。选择大字标签阅读细节。');
+      stage.scrollLeft = 0; stage.scrollTop = 0;
+    }
+    var failed = h('p', {'class': 'map-detail-error', hidden: true},
+      L('Map could not load. ', '地图未能加载。 '),
+      h('a', {href: url, target: '_blank', rel: 'noopener noreferrer'}, L('Open the original map', '打开原始地图')));
+    mapImage.addEventListener('error', function () { failed.hidden = false; });
+    mapImage.addEventListener('load', function () { failed.hidden = true; });
+    add(reader, h('header', {'class': 'map-detail-header'}, h('h2', {id: 'map-detail-title'}, L('Read the map labels', '阅读地图标签')), close),
+      h('div', {'class': 'map-detail-buttons'}, fit, large), status, failed, stage,
+      im.caption ? h('div', {'class': 'map-detail-caption'}, bi(im.caption)) : null);
+    function routeClosed() { if (reader.open) reader.close(); }
+    reader.addEventListener('close', function () {
+      window.removeEventListener('hashchange', routeClosed);
+      reader.remove(); if (trigger.isConnected) trigger.focus({preventScroll: true});
+    }, {once:true});
+    document.body.appendChild(reader);
+    if (typeof reader.showModal !== 'function') { reader.remove(); window.open(url, '_blank', 'noopener'); return; }
+    reader.showModal(); setMapScale(true); close.focus({preventScroll:true});
+    window.addEventListener('hashchange', routeClosed);
+  }
+  function mapDetailButton(im) {
+    return h('div', {'class': 'map-detail-toolbar noprint'},
+      h('button', {type:'button', 'class':'btn ghost map-detail-trigger', 'aria-haspopup':'dialog',
+        onclick:function () { openMapDetail(im, this); }},
+      L('Read map labels', '阅读地图标签') + '  ＋'));
+  }
   function oneSlideImg(im, extra) {
     return h('figure', { class: 'slide-img' },
+      READABLE_MAPS.has(im.src) ? mapDetailButton(im) : null,
       h('a', { href: '../assets/img/' + im.src + '?v=' + (im.src === 'daisy/ss15-3-bce-timeline-exact.svg' ? '27-section5-timeline' : IMGV), target: '_blank', rel: 'noopener noreferrer', title: L('Tap to open big', '点一下放大') }, learningImage(im.src, tx(im.alt || im.caption || ''), extra)),
-      /\/map-/.test(im.src) ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null,
+      !READABLE_MAPS.has(im.src) && /\/map-/.test(im.src) ? h('div', { class: 'muted small' }, '🔍 ' + L('Tap the map to open it big.', '点地图可以放大。')) : null,
       im.caption ? h('figcaption', null, bi(im.caption)) : null);
   }
   var IMGV = '26-eager-images';
