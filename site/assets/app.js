@@ -4307,7 +4307,7 @@
     function go(k) {
       st.i = Math.max(0, Math.min(slides.length - 1, k));
       if (pageKey) lsSet(pageKey, st.i);
-      open = false; show1(); window.scrollTo(0, 0);
+      open = false; window.scrollTo(0, 0); show1();
     }
     function show1() {
       stopAnims();
@@ -4362,6 +4362,26 @@
           h('button', { class: 'btn ghost small lesson-start-over', onclick: function () { go(0); } }, E('Start over', '从头阅读'))) : null,
         i === slides.length - 1 ? canNow(a) : null);
       add(area, h('div', { class: 'lesson-wrap' }, h('div', { class: 'lesson-index-bar noprint' }, toggle), panel, h('div', { class: 'lesson-main' }, card)));
+      /* Short phone/laptop displays: align the actual new lesson to the visible
+         area, not the chapter's tall header. Keep navigation and page index intact. */
+      function fitInitialPicture() {
+        if (window.innerHeight > 820 || !card.isConnected) return;
+        var pic = Array.from(card.querySelectorAll('img[data-learning-image]')).find(function (m) {
+          return !m.closest('.pg-slide[hidden], .hidden') && m.getBoundingClientRect().width > 0;
+        });
+        if (!pic) return;
+        var r = pic.getBoundingClientRect(), side = document.querySelector('.side'), sticky = 14;
+        if (side && innerWidth < 1120) sticky = Math.max(sticky, side.getBoundingClientRect().bottom + 12);
+        if (r.bottom > innerHeight - 16 && r.top > sticky) {
+          var distance = Math.min(Math.max(r.bottom - innerHeight + 36, card.getBoundingClientRect().top - sticky), r.top - sticky);
+          if (distance > 0) window.scrollBy({ top: Math.ceil(distance), behavior: 'instant' });
+        }
+      }
+      fitInitialPicture();
+      requestAnimationFrame(fitInitialPicture);
+      // Bilingual font and image layout may complete after first paint. One bounded second alignment.
+      setTimeout(fitInitialPicture, 350);
+
     }
     show1();
   };

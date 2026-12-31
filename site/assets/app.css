@@ -1069,3 +1069,13 @@ input[type=text]:focus, input[type=number]:focus, textarea:focus, .who-input:foc
   .book-header-nav .btn .zh-sub { display: inline; margin-inline-start: 4px; }
   .book-header-nav .btn { white-space: normal; }
 }
+
+@media (max-height: 820px) {
+  .slide.pop { animation: none; }
+  .slide > .slide-img img[data-learning-image], .slide > .vis .slide-img img[data-learning-image] {
+    max-height: min(43vh, 330px); max-width: 100%; width: auto;
+  }
+  .slide > .pg .pg-stage img[data-learning-image] { max-height: min(43vh, 330px) !important; }
+}
+
+@media (max-width: 480px) { .slide-head .lesson-read { flex: 0 0 auto; white-space: nowrap; } }
