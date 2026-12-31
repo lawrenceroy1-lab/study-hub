@@ -13345,16 +13345,16 @@
      },
      "points": [
       {
-       "en": "Data in order: 1, 3, 4, 6, 7, 9, 12. Minimum = 1. Maximum = 12.",
-       "zh": "排好顺序的数据：1、3、4、6、7、9、12。最小值 = 1，最大值 = 12。"
+       "en": "Data in order: 2, 4, 5, 8, 10, 13, 15. Minimum = 2. Maximum = 15.",
+       "zh": "排好顺序的数据：2、4、5、8、10、13、15。最小值 = 2，最大值 = 15。"
       },
       {
-       "en": "Median = the middle (4th) number = 6.",
-       "zh": "中位数 = 中间（第 4 个）数 = 6。"
+       "en": "Median = the middle (4th) number = 8.",
+       "zh": "中位数 = 中间（第 4 个）数 = 8。"
       },
       {
-       "en": "Lower half: 1, 3, 4, so the lower quartile = 3. Upper half: 7, 9, 12, so the upper quartile = 9.",
-       "zh": "下半部分：1、3、4，所以下四分位数 = 3。上半部分：7、9、12，所以上四分位数 = 9。"
+       "en": "Lower half: 2, 4, 5, so the lower quartile = 4. Upper half: 10, 13, 15, so the upper quartile = 13.",
+       "zh": "下半部分：2、4、5，所以下四分位数 = 4。上半部分：10、13、15，所以上四分位数 = 13。"
       }
      ],
      "remember": {
@@ -13391,23 +13391,23 @@
       },
       "more": [
        {
-        "en": "1, 3, 4 | 6 | 7, 9, 12",
-        "zh": "1、3、4 | 6 | 7、9、12"
+        "en": "2, 4, 5 | 8 | 10, 13, 15",
+        "zh": "2、4、5 | 8 | 10、13、15"
        }
       ]
      },
      "visual": {
       "type": "formula",
       "main": {
-       "en": "Q1 = 3, median = 6, Q3 = 9",
-       "zh": "Q1 = 3, median = 6, Q3 = 9"
+       "en": "Q1 = 4, median = 8, Q3 = 13",
+       "zh": "Q1 = 4，中位数 = 8，Q3 = 13"
       },
       "example": {
-       "en": "min 1, max 12",
-       "zh": "最小值 1，最大值 12"
+       "en": "min 2, max 15",
+       "zh": "最小值 2，最大值 15"
       }
      },
-      "img": {"src":"issie/m18-2-seven-fish-quartiles.webp","alt":{"en":"Seven ordered values: 1, 3, 4, 6, 7, 9, 12. Minimum 1, Q1 3, median 6, Q3 9, maximum 12.","zh":"7个有序数据：1、3、4、6、7、9、12。最小值1，下四分位数3，中位数6，上四分位数9，最大值12。"},"caption":{"en":"Seven ordered values: 1, 3, 4, 6, 7, 9, 12. Minimum 1, Q1 3, median 6, Q3 9, maximum 12.","zh":"7个有序数据：1、3、4、6、7、9、12。最小值1，下四分位数3，中位数6，上四分位数9，最大值12。"}}
+      "img": {"src":"issie/m18-2-seven-fish-quartiles-example.svg","alt":{"en":"Seven ordered values: 2, 4, 5, 8, 10, 13, 15. Minimum 2, Q1 4, median 8, Q3 13, maximum 15.","zh":"7 个有序数据：2、4、5、8、10、13、15。最小值 2，下四分位数 4，中位数 8，上四分位数 13，最大值 15。"},"caption":{"en":"Seven ordered values: 2, 4, 5, 8, 10, 13, 15. Minimum 2, Q1 4, median 8, Q3 13, maximum 15.","zh":"7 个有序数据：2、4、5、8、10、13、15。最小值 2，下四分位数 4，中位数 8，上四分位数 13，最大值 15。"}}
     },
     {
      "title": {
@@ -15555,12 +15555,12 @@
        "zh": "湿度 = 空气里有多少水蒸气。"
       },
       {
-       "en": "Relative humidity = how FULL the air is of water vapour, as a percent (%). Like how full a sponge is.",
-       "zh": "相对湿度 = 空气装了多满的水蒸气，用百分比表示。就像海绵吸了多满的水。"
+       "en": "Relative humidity compares water vapour in the air with the amount needed for saturation at the same temperature. It is given as a percent (%).",
+       "zh": "相对湿度比较空气中的水蒸气量与同温度下饱和所需的水蒸气量，用百分比表示。"
       },
       {
-       "en": "100% = completely full, so water starts to come out: rain or dew.",
-       "zh": "100% = 完全满了，水就开始出来：下雨或结露。"
+       "en": "At 100% relative humidity, the air is saturated at that temperature. Dew or fog can form if it cools; rain needs droplets in clouds to grow large enough to fall.",
+       "zh": "相对湿度为 100% 时，空气在该温度下达到饱和。如果继续冷却，可能形成露或雾；云中的水滴必须长到足够大才会落下形成雨。"
       }
      ],
      "visual": {
@@ -15571,8 +15571,8 @@
         "zh": "干空气：干海绵"
        },
        {
-        "en": "full: water comes out",
-        "zh": "满了：水出来"
+        "en": "saturated: no automatic rain",
+        "zh": "饱和：不一定下雨"
        }
       ]
      },
@@ -15584,8 +15584,8 @@
       ],
       "answer": 1,
       "why": {
-       "en": "Relative humidity tells how full the air is of water vapour, as a percent of the most it can hold. 100% = completely full, so water starts to condense (dew, fog, rain).",
-       "zh": "相对湿度表示空气里的水蒸气有多满，是它最多能装的百分之几。100% = 全满，水就开始凝结（露、雾、雨）。"
+       "en": "100% means the air is saturated at that temperature. Rain does not necessarily follow.",
+       "zh": "100% 表示空气在该温度达到饱和，不一定下雨。"
       },
       "wrong": {
        "completely dry": {
@@ -15601,8 +15601,8 @@
      },
      "example": {
       "explain": {
-       "en": "A sponge half full of water is like 50% relative humidity. A dripping-full sponge is 100%: the air cannot hold any more, so rain or dew may form.",
-       "zh": "半湿的海绵像 50% 相对湿度，滴水的海绵是 100%：空气装不下了，可能下雨或结露。"
+       "en": "Imagine a half-full sponge as 50% and a full sponge as 100%. Unlike a sponge, saturated air need not drip or rain.",
+       "zh": "可把半满的海绵比作 50%，全满的海绵比作 100%。但和海绵不同，饱和空气不一定滴水或下雨。"
       },
       "more": [
        {
@@ -15621,8 +15621,8 @@
      },
      "teach": {
       "say": {
-       "en": "Humidity is how much water vapour is in the air. Relative humidity compares it to the most the air could hold. 100% means the air is full and cannot take any more.",
-       "zh": "湿度是空气中有多少水蒸气。相对湿度是和空气最多能装多少相比。100% 就是装满了，再也装不下。"
+       "en": "Relative humidity compares the amount of water vapour in air with the amount needed for saturation at the same temperature. 100% means saturated, not necessarily raining.",
+       "zh": "相对湿度比较空气中的水蒸气量与同温度下饱和所需的水蒸气量。100% 表示饱和，但不一定下雨。"
       },
       "show": {
        "en": "Hang a wet towel up on a humid day and on a dry day. On the humid day it dries slowly because the air is already nearly full.",
@@ -20849,8 +20849,8 @@
        "zh": "著名地方：吴哥窟（柬埔寨）、下龙湾（越南）、仰光大金寺（缅甸）、鱼尾狮（新加坡）、凯旋门（老挝）、婆罗浮屠（印尼）。"
       },
       {
-       "en": "Food: Pho (Vietnam), Pad Thai (Thailand), Halo-halo (the Philippines), Mohinga (Myanmar), Nasi Goreng (fried rice).",
-       "zh": "食物：河粉（越南）、泰式炒河粉（泰国）、哈罗哈罗（菲律宾）、鱼汤米粉（缅甸）、Nasi Goreng（炒饭）。"
+       "en": "Food: Pho (Vietnam), Pad Thai (Thailand), Halo-halo (the Philippines), Mohinga (Myanmar), Nasi Goreng (Indonesian fried rice).",
+       "zh": "食物：河粉（越南）、泰式炒河粉（泰国）、哈罗哈罗（菲律宾）、鱼汤米粉（缅甸）、Nasi Goreng（印度尼西亚炒饭）。"
       },
       {
        "en": "New Year festivals: Songkran (Thailand), Thingyan (Myanmar), Pi Mai (Laos), Khmer New Year (Cambodia).",
@@ -20996,24 +20996,7 @@
       "en": "Who leads the country?",
       "zh": "谁领导国家？"
      },
-     "points": [
-      {
-       "en": "King + prime minister (constitutional monarchy): Thailand, Cambodia, Malaysia.",
-       "zh": "国王 + 总理（君主立宪制）：泰国、柬埔寨、马来西亚。"
-      },
-      {
-       "en": "Sultan only (absolute monarchy): Brunei.",
-       "zh": "只有苏丹（绝对君主制）：文莱。"
-      },
-      {
-       "en": "President + prime minister: Vietnam and Laos (socialism), Singapore (parliamentary republic).",
-       "zh": "总统 + 总理：越南和老挝（社会主义）、新加坡（议会共和制）。"
-      },
-      {
-       "en": "President leads both: Indonesia, the Philippines, Myanmar.",
-       "zh": "总统同时是元首和政府首脑：印度尼西亚、菲律宾、缅甸。"
-      }
-     ],
+     "points": [{"en":"King + prime minister (constitutional monarchy): Thailand, Cambodia, Malaysia.","zh":"国王 + 总理（君主立宪制）：泰国、柬埔寨、马来西亚。"},{"en":"Sultan only (absolute monarchy): Brunei.","zh":"只有苏丹（绝对君主制）：文莱。"},{"en":"President + prime minister: Vietnam and Laos (socialism), Singapore (parliamentary republic), and Timor-Leste (president as head of state and prime minister as head of government).","zh":"总统 + 总理：越南和老挝（社会主义）、新加坡（议会共和制），以及东帝汶（总统是国家元首，总理是政府首脑）。"},{"en":"President leads both: Indonesia, the Philippines, Myanmar.","zh":"总统同时是元首和政府首脑：印度尼西亚、菲律宾、缅甸。"},{"en":"ASEAN has 11 members. Timor-Leste joined on 26 October 2025.","zh":"东盟有 11 个成员国。东帝汶于 2025 年 10 月 26 日加入。"}],
      "example": {
       "explain": {
        "en": "Head of STATE = the face of the country (like a team captain). Head of GOVERNMENT = the one who runs things every day (like the coach).",
@@ -21027,14 +21010,14 @@
       ]
      },
      "img": {
-      "src": "issie/ss4-gov.svg",
+      "src": "issie/ss4-gov-11.svg",
       "alt": {
-       "en": "Who leads each country",
-       "zh": "谁领导各国"
+       "en": "Who leads each of ASEAN's 11 member states.",
+       "zh": "东盟 11 个成员国各自的国家元首和政府首脑。"
       },
       "caption": {
-       "en": "Who leads each country",
-       "zh": "谁领导各国"
+       "en": "Who leads each of ASEAN's 11 member states.",
+       "zh": "东盟 11 个成员国各自的国家元首和政府首脑。"
       }
      },
      "quick": {
