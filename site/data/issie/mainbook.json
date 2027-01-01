@@ -2153,36 +2153,15 @@
        "zh": "不整合上面的岩层和下面的岩层是不同种类的岩石。"
       }
      ],
-     "visual": {
-      "type": "layers",
-      "layers": [
-       {
-        "label": {
-         "en": "new layer",
-         "zh": "新岩层"
-        },
-        "color": "#ffe8cc"
-       },
-       {
-        "label": {
-         "en": "old layer",
-         "zh": "老岩层"
-        },
-        "color": "#c9a26b"
-       },
-       {
-        "label": {
-         "en": "older layer",
-         "zh": "更老的岩层"
-        },
-        "color": "#a87c4f",
-        "dark": true
-       }
-      ],
-      "gap": 0,
-      "gapLabel": {
-       "en": "unconformity: layers missing",
-       "zh": "不整合：岩层缺失"
+     "img": {
+      "src": "issie/s5-3-angular-unconformity-real.webp",
+      "alt": {
+       "en": "Younger horizontal sedimentary layers above a wavy erosional boundary truncating older tilted layers.",
+       "zh": "较新的水平沉积岩层位于波状侵蚀面之上，较老的倾斜岩层被截断。"
+      },
+      "caption": {
+       "en": "An angular unconformity is one example of missing rock layers: older tilted layers were eroded before newer layers formed above.",
+       "zh": "角度不整合是岩层缺失的一个例子：较老的倾斜岩层被侵蚀后，上方形成了较新的岩层。"
       }
      },
      "remember": {
@@ -2372,9 +2351,16 @@
        "zh": "大陆隆之后是又深又平的深海平原。"
       }
      ],
-     "visual": {
-      "type": "seafloor",
-      "kind": "passive"
+     "img": {
+      "src": "issie/s6-1-continental-margin-real.webp",
+      "alt": {
+       "en": "Cutaway showing the shallow continental shelf, steep continental slope, gentle continental rise and flat deep abyssal plain.",
+       "zh": "剖面图显示较浅的大陆架、陡峭的大陆坡、平缓的大陆隆和平坦的深海平原。"
+      },
+      "caption": {
+       "en": "The shelf is shallow, the slope is steep, the rise is gentle, and the abyssal plain is deep and flat. Illustration not to scale.",
+       "zh": "大陆架较浅，大陆坡陡峭，大陆隆平缓，深海平原又深又平。示意图不按比例。"
+      }
      },
      "remember": {
       "en": "shelf, slope, rise, then the abyssal plain",
@@ -2547,9 +2533,16 @@
        "zh": "被动大陆边缘的大陆架很宽，向海里延伸 100 千米或更远，才到大陆坡。"
       }
      ],
-     "visual": {
-      "type": "seafloor",
-      "kind": "passive"
+     "img": {
+      "src": "issie/s6-3-passive-margin-real.webp",
+      "alt": {
+       "en": "A wide continental shelf, then slope and deeper ocean floor, with no nearby plate boundary.",
+       "zh": "宽广的大陆架、其后的大陆坡和较深海底，附近没有板块边界。"
+      },
+      "caption": {
+       "en": "A passive margin has no nearby plate boundary. Its shelf can extend 100 km or more before the slope. Illustration not to scale.",
+       "zh": "被动大陆边缘附近没有板块边界。大陆架可以延伸 100 千米或更远，才到大陆坡。示意图不按比例。"
+      }
      },
      "remember": {
       "en": "passive = no plate boundary = wide shelf",
@@ -2624,9 +2617,16 @@
        "zh": "主动大陆边缘附近的陆地上常有火山和地震。"
       }
      ],
-     "visual": {
-      "type": "seafloor",
-      "kind": "active"
+     "img": {
+      "src": "issie/s6-4-active-margin-real.webp",
+      "alt": {
+       "en": "Narrow shelf, deep trench, oceanic plate descending under continental plate, inland volcano and hot mostly solid mantle beneath.",
+       "zh": "狭窄大陆架、深海沟、俯冲到大陆板块下方的大洋板块、内陆火山与下方高温但大部分为固态的地幔。"
+      },
+      "caption": {
+       "en": "At an active margin the denser oceanic plate subducts below the continental plate at a trench. The mantle is hot, mostly solid rock (USGS). Illustration not to scale.",
+       "zh": "主动大陆边缘的较重洋壳在海沟处俯冲到大陆板块之下。地幔是高温但大部分为固态的岩石（美国地质调查局）。示意图不按比例。"
+      }
      },
      "remember": {
       "en": "active = plate boundary = narrow shelf + trench + volcanoes",
