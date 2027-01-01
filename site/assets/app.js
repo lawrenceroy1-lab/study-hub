@@ -731,10 +731,10 @@
   }
   /* 7 Dec 2026: a clue picture shown WITH the question (e.g. a map to read coordinates from) */
   function clueFig(src) { var u = '../assets/img/' + src + '?v=' + IMGV, flag = /^issie\/quiz-flag-[0-9]{2}\.(svg|webp)$/.test(src), particle = src === 'lyra/quiz-particles-two-types-no-labels.svg', barGraph = src === 'daisy/quiz-books-december-bars.svg' || src === 'daisy/quiz-fruit-we-ate-bars.svg', im = learningImage(src, flag ? L('Flag illustration', '国旗示意图') : particle ? L('Particle diagram', '粒子示意图') : barGraph ? L('Bar graph', '条形图') : ''); if (flag) { im.style.width = '100%'; im.style.maxWidth = '420px'; im.style.maxHeight = '220px'; im.style.height = 'auto'; im.style.objectFit = 'contain'; im.style.margin = '0 auto'; } if (particle) { im.style.width = '100%'; im.style.maxWidth = '480px'; im.style.height = 'auto'; im.style.margin = '0 auto'; } return h('figure', { class: 'slide-img pic-map clue-fig' }, h('div', { class: 'clue-head' }, flag ? L('Flag: use it to answer', '国旗线索：用它来答题') : particle ? L('Particle diagram: use it to answer', '粒子示意图：用它来答题') : barGraph ? L('Bar graph: use it to answer', '条形图：用它来答题') : '🗺️ ' + L('Clue map: use it to answer', '线索地图：用它来答题')), h('a', { href: u, target: '_blank', rel: 'noopener' }, im), h('div', { class: 'muted small' }, '🔍 ' + (flag || particle || barGraph ? L('Tap the picture to open it big.', '点图片可以放大。') : L('Tap the map to open it big.', '点地图可以放大。')))); }
-  /* Only these three source-backed new question clues need first-view fit.
+  /* Only source-backed question clues explicitly listed here need first-view fit.
      Respect pupil scrolling immediately and never alter question/score state. */
   function fitNewQuestionClue(area, src) {
-    if (src !== 'daisy/map-r17-forest-trail-exact.svg' && src !== 'daisy/sci-21-seasons-studyguide-exact.svg' && src !== 'lyra/quiz-particles-two-types-no-labels.svg' && src !== 'daisy/quiz-books-december-bars.svg' && src !== 'daisy/quiz-fruit-we-ate-bars.svg') return;
+    if (src !== 'daisy/map-r17-forest-trail-exact.svg' && src !== 'daisy/sci-21-seasons-studyguide-exact.svg' && src !== 'lyra/quiz-particles-two-types-no-labels.svg' && src !== 'daisy/quiz-books-december-bars.svg' && src !== 'daisy/quiz-fruit-we-ate-bars.svg' && src !== 'issie/map-clue-world.svg') return;
     if (innerHeight > 820) return;
     var pic = area.querySelector('img[data-learning-image][src*="' + src + '"]');
     if (!pic) return;
@@ -751,8 +751,13 @@
       frame = 0;
       if (!active || !pic.isConnected) { stop(); return; }
       var rect = pic.getBoundingClientRect(), side = document.querySelector('.side'), sticky = innerWidth < 1120 && side ? side.getBoundingClientRect().bottom + 12 : 14;
-      if (rect.bottom > innerHeight - 16 && rect.top > sticky) {
-        var distance = Math.min(rect.bottom - innerHeight + 24, rect.top - sticky);
+      var bottom = rect.bottom;
+      if (src === 'issie/map-clue-world.svg') {
+        var question = area.querySelector('.box.q');
+        if (question) bottom = Math.max(bottom, question.getBoundingClientRect().bottom);
+      }
+      if (bottom > innerHeight - 16 && rect.top > sticky) {
+        var distance = Math.min(bottom - innerHeight + 24, rect.top - sticky);
         if (distance > 0) window.scrollBy({top: Math.ceil(distance), behavior: 'instant'});
       }
     }
@@ -3042,6 +3047,7 @@
         q.context ? h('div', { class: 'box teach' }, rich(q.context)) : null, q.clue ? clueFig(q.clue) : null,
         h('div', { class: 'box q' }, QT(q)),
         h('div', { class: 'answers' }, btns), fb));
+      if (q.clue === 'issie/map-clue-world.svg' && st.ans[i] == null) fitNewQuestionClue(area, q.clue);
       if (st.ans[i] != null) return result(st.ans[i]);
       st.qStart = Date.now();
       if (timed) {
