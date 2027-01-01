@@ -147,3 +147,28 @@
 .pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/s1-1-earth-cutaway-real.webp"],[src*="daisy/s1-2-lithosphere-cutaway-real.webp"],[src*="daisy/s1-3-asthenosphere-solid-rock-real.webp"],[src*="daisy/s3-4-transform-offset-road-real.webp"])) .pg-slide figure > a { flex: 0 0 auto; min-height: 0; }
 .pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/s1-1-earth-cutaway-real.webp"],[src*="daisy/s1-2-lithosphere-cutaway-real.webp"],[src*="daisy/s1-3-asthenosphere-solid-rock-real.webp"],[src*="daisy/s3-4-transform-offset-road-real.webp"])) .pg-slide:not([hidden]) figure > a > img { width: 100% !important; height: auto !important; max-height: 390px !important; object-fit: contain; aspect-ratio: 3 / 2; }
 .pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/s1-1-earth-cutaway-real.webp"],[src*="daisy/s1-2-lithosphere-cutaway-real.webp"],[src*="daisy/s1-3-asthenosphere-solid-rock-real.webp"],[src*="daisy/s3-4-transform-offset-road-real.webp"])) .pg-slide figcaption { width: 100%; white-space: normal; overflow-wrap: anywhere; padding: 5px 0 0; }
+
+/* Lyra C1 food-group chart and alternate only: preserve each vector's exact aspect,
+   give labels the card width and keep the bilingual caption outside the image. */
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-stage {
+  height: auto; min-height: 0; align-items: flex-start; padding-top: 36px;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-slide:not([hidden]) {
+  display: block; height: auto;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-slide figure {
+  height: auto; width: 100%; max-height: none;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-slide figure > a {
+  flex: 0 0 auto; min-height: 0;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-slide:not([hidden]) figure > a > img {
+  width: 100% !important; height: auto !important; max-height: 390px !important; object-fit: contain;
+  aspect-ratio: 720 / 390;
+}
+.pg:has(.pg-slide:not([hidden]) img[src*="lyra/c1-eatwell.svg"]) .pg-slide:not([hidden]) figure > a > img {
+  aspect-ratio: 760 / 378;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-slide figcaption {
+  width: 100%; white-space: normal; overflow-wrap: anywhere; padding: 5px 0 0;
+}
