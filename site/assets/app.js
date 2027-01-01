@@ -1914,8 +1914,8 @@
           if(todo.length){
             var it=todo[0],q=it.q,feedback=h('div',{role:'status'}),buttons=[],clicked=false;
             var old=t.ans[it.n],oldAnswer=old!=null&&old>=0?q.options[old]:null;
-            var body=h('div',{class:'card revision-card'},h('h3',null,QT(q)),q.img?clueFig(q.img):null,
-              h('details',{class:'box teach',open:!modules.length},h('summary',null,E('Review the explanation','复习讲解')),whyBox(q,oldAnswer),!q.why?h('p',null,E('Correct answer: ','正确答案：'),OT(q,q.options[q.answer])):null));
+            var body=h('div',{class:'card revision-card'},h('h3',null,QT(q)),q.clue?clueFig(q.clue):null,
+              h('details',{class:'box teach',open:!modules.length},h('summary',null,E('Review the explanation','复习讲解')),whyBox(Object.assign({},q,{img:null}),oldAnswer),!q.why?h('p',null,E('Correct answer: ','正确答案：'),OT(q,q.options[q.answer])):null));
             buttons=q.options.map(function(o,j){return h('button',{class:'ansbtn c'+(j%4),onclick:function(){
               if(clicked)return;clicked=true;buttons.forEach(function(b){b.disabled=true;});
               var ok=j===q.answer;clear(feedback);
