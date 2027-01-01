@@ -109,3 +109,33 @@
   width: auto !important; max-width: 100% !important;
   max-height: min(32vh, 280px) !important;
 }
+
+
+/* Daisy exact science alternative only: when the labelled vector is selected,
+   give it full card width using its own viewBox aspect ratio. Do not change
+   the real-image hero, other galleries, source labels or captions. */
+.pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/sci-earth-layers.svg"],[src*="daisy/sci-layers.svg"],[src*="daisy/sci-plates.svg"],[src*="daisy/sci-boundaries.svg"],[src*="daisy/sci-subduction.svg"],[src*="daisy/sci-gps.svg"],[src*="daisy/sci-mantle.svg"])) .pg-stage {
+  height: auto; min-height: 0; align-items: flex-start;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/sci-earth-layers.svg"],[src*="daisy/sci-layers.svg"],[src*="daisy/sci-plates.svg"],[src*="daisy/sci-boundaries.svg"],[src*="daisy/sci-subduction.svg"],[src*="daisy/sci-gps.svg"],[src*="daisy/sci-mantle.svg"])) .pg-slide:not([hidden]) {
+  display: block; height: auto;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/sci-earth-layers.svg"],[src*="daisy/sci-layers.svg"],[src*="daisy/sci-plates.svg"],[src*="daisy/sci-boundaries.svg"],[src*="daisy/sci-subduction.svg"],[src*="daisy/sci-gps.svg"],[src*="daisy/sci-mantle.svg"])) .pg-slide figure {
+  height: auto; width: 100%; max-height: none;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/sci-earth-layers.svg"],[src*="daisy/sci-layers.svg"],[src*="daisy/sci-plates.svg"],[src*="daisy/sci-boundaries.svg"],[src*="daisy/sci-subduction.svg"],[src*="daisy/sci-gps.svg"],[src*="daisy/sci-mantle.svg"])) .pg-slide figure > a {
+  flex: 0 0 auto; min-height: 0;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/sci-earth-layers.svg"],[src*="daisy/sci-layers.svg"],[src*="daisy/sci-plates.svg"],[src*="daisy/sci-boundaries.svg"],[src*="daisy/sci-subduction.svg"],[src*="daisy/sci-gps.svg"],[src*="daisy/sci-mantle.svg"])) .pg-slide:not([hidden]) figure > a > img {
+  width: 100% !important; height: auto !important; max-height: 390px !important; object-fit: contain;
+  aspect-ratio: 2 / 1;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/sci-earth-layers.svg"],[src*="daisy/sci-layers.svg"],[src*="daisy/sci-plates.svg"],[src*="daisy/sci-boundaries.svg"],[src*="daisy/sci-subduction.svg"],[src*="daisy/sci-gps.svg"],[src*="daisy/sci-mantle.svg"])) .pg-slide:not([hidden]) figure > a > img[src*="daisy/sci-layers.svg"] {
+  aspect-ratio: 20 / 11;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/sci-earth-layers.svg"],[src*="daisy/sci-layers.svg"],[src*="daisy/sci-plates.svg"],[src*="daisy/sci-boundaries.svg"],[src*="daisy/sci-subduction.svg"],[src*="daisy/sci-gps.svg"],[src*="daisy/sci-mantle.svg"])) .pg-slide:not([hidden]) figure > a > img[src*="daisy/sci-subduction.svg"] {
+  aspect-ratio: 15 / 8;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/sci-earth-layers.svg"],[src*="daisy/sci-layers.svg"],[src*="daisy/sci-plates.svg"],[src*="daisy/sci-boundaries.svg"],[src*="daisy/sci-subduction.svg"],[src*="daisy/sci-gps.svg"],[src*="daisy/sci-mantle.svg"])) .pg-slide figcaption {
+  width: 100%; white-space: normal; overflow-wrap: anywhere; padding: 5px 0 0;
+}
