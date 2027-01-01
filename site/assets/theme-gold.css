@@ -176,3 +176,9 @@ html.t-daisy.gold .ask-sec::after { display: none; }
 }
 
 html.t-daisy.gold .side::after { display: none; }
+
+/* Six Daisy teaching images with small source labels: retain exact artwork,
+   increase laptop display size only when vertical space allows. */
+@media (min-width: 900px) and (min-height: 700px) {
+  .slide > .slide-img img[data-learning-image]:is([src*="issie/weather-station-tools-precise.webp"],[src*="daisy/ss16-2-numbers-and-time-exact.svg"],[src*="daisy/s4-5-three-plate-boundaries-exact.svg"],[src*="daisy/s6-4-seismometer-vertical-verified.svg"],[src*="daisy/ss4-1-farming-settlement-reconstruction.webp"],[src*="daisy/ss4-2-surplus-city-reconstruction.webp"]) { max-height: min(55vh, 420px); width: auto; max-width: 100%; }
+}
