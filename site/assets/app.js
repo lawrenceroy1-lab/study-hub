@@ -4350,6 +4350,7 @@
       var last = pageKey ? lsGet(pageKey, 0) : 0;
       return { i: Number.isInteger(last) && last >= 0 && last < slides.length ? last : 0 };
     });
+    if (!ctx.revision && Number.isInteger(ctx.relangIndex) && ctx.relangIndex >= 0 && ctx.relangIndex < slides.length) st.i = ctx.relangIndex;
     var open = false;
     S.cleanup = stopAnims;
     function go(k) {
@@ -4361,7 +4362,7 @@
       stopAnims();
       clear(area);
       var i = st.i, s = slides[i];
-      if (ctx.onPage) ctx.onPage(s.check || s.isCheck ? null : pageOffset + i + 1);
+      if (ctx.onPage) ctx.onPage(s.check || s.isCheck ? null : pageOffset + i + 1, i);
       var dots = h('div', { class: 'dots' }, slides.map(function (_, k) { return h('button', { class: 'dot' + (k === i ? ' on' : k < i ? ' done' : ''), 'aria-label': pageLabel(k), onclick: function () { go(k); } }); }));
       var vis = s.visual && VIS[s.visual.type] ? h('div', { class: 'vis' }, VIS[s.visual.type](s.visual)) : null;
       var pad = s.draw ? drawPad(key('draw_' + (ctx.en || ctx.week) + '_' + i), s.draw, vis, (ctx.en ? ctx.en.replace(/^Main Book /, '') + ': ' : '') + tx(s.title), s.draw && s.draw.steps || s.points) : null;
@@ -4515,6 +4516,10 @@
   function minsText(n) { return '⏱ ' + L('about ' + n + ' min', '约 ' + n + ' 分钟'); }
   function renderBook(code, range) {
     var requestedHash = location.hash;
+    // A language repaint of a card reached inside a chapter keeps that open chapter's range.
+    // Fresh incoming hashes still open only the explicitly requested page(s).
+    var resumedView = S.relang === requestedHash && S.bookView && S.bookView.code === code && S.bookView.hash === requestedHash ? S.bookView : null;
+    if (resumedView) range = resumedView.range;
     show(backLink(), h('p', { class: 'muted' }, '…'));
     loadBook().then(function (b) {
       if (location.hash !== requestedHash) return;
@@ -4569,19 +4574,22 @@
         if (mi < 0) mq = null;
         var nextIn = mq && mi < mq.items.length - 1 ? mq.items[mi + 1] : null;
         var rev = S.revLesson && ret && ret.hash===S.revLesson.hash && here===S.revLesson.id.replace('/',':');
+        var bookView = !mq && !rev ? { code: ch.code, range: range, hash: requestedHash, index: resumedView ? resumedView.index : null } : null;
+        S.bookView = bookView;
         add(area, h('div', { class: 'box teach book-header-meta' }, minsText(readMins(part.length)) + ' · ' + pagesLabel(part.length, endOfCh && !rev ? (mq ? 1 : (ch.check || []).length + 1) : 0) + (rg ? ' (p. ' + from + '-' + to + ')' : '') + (rev ? ' · '+L('Revision, no points','复习，不计分') : '')));
         var lessonArea = h('div'); add(area, lessonArea); area = lessonArea;
         var chk = (endOfCh && !mq && !rev ? ch.check || [] : []).map(function (q, k, all) { return { icon: '📝', isCheck: true, title: { en: 'Check quiz: question ' + (k + 1) + ' of ' + all.length, zh: '检查小测：第 ' + (k + 1) + ' 题，共 ' + all.length + ' 题' }, quick: q }; });
         var endSlides = endOfCh && !rev ? [{ icon: '✅', title: { en: 'Did you understand?', zh: '你听懂了吗？' }, check: true }] : [];
         var bk = function (it) { var m2 = /^(\w+):(\d+-\d+)$/.exec(it); return '#/book/' + (m2 ? m2[1] + '/' + m2[2] : it); };
-        return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh && !rev ? ch.canNow : null, code: ch.code, words: ch.words && ch.words.length ? 1 : 0 }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code, resume: here, pageOffset: from - 1, revision: !!rev,
-          onPage: function (page) {
+        return ACT.lesson({ slides: part.concat(chk, endSlides), canNow: endOfCh && !rev ? ch.canNow : null, code: ch.code, words: ch.words && ch.words.length ? 1 : 0 }, { back: mq ? (nextIn ? bk(nextIn) : mq.quiz) : ret ? ret.hash : nx ? '#/book/' + nx.code : home, week: 'book', en: 'Main Book ' + ch.code, resume: here, pageOffset: from - 1, revision: !!rev, relangIndex: resumedView && bookView ? resumedView.index : null,
+          onPage: function (page, index) {
             shareHash = page ? '#/book/' + ch.code + '/' + page + '-' + page : requestedHash;
             // Preserve the assigned-module and revision range; regular book navigation exposes exactly the selected teaching page.
             // replaceState updates the address without rerunning the lesson or changing its progress/score identity.
             if (page && !mq && !rev && (location.hash === requestedHash || location.hash.indexOf('#/book/' + ch.code + '/') === 0)) {
               history.replaceState(history.state, '', shareHash);
             }
+            if (bookView) { bookView.hash = location.hash; bookView.index = index; }
           },
           doneText: mq ? (nextIn ? { en: 'Done! Next in this module: ' + nextIn.replace(':', ' pages '), zh: '完成！本单元下一部分：' + nextIn.replace(':', ' 第 ') } : { en: 'Are you ready for the quiz? Start the ' + mq.n + '-question quiz', zh: '准备好做小测了吗？开始 ' + mq.n + ' 道题的小测' }) : ret ? { en: 'Done! Back to ' + ret.label, zh: '完成！回到 ' + ret.label } : nx ? { en: 'Done! Next chapter: ' + nx.code, zh: '完成！下一章：' + nx.code } : mine ? { en: 'Done! Back to the ' + mine.book.en, zh: '完成！回到' + mine.book.zh } : { en: 'Done! Back to the Main Book', zh: '完成！回到主课本' },
           panelExtra: function () {
@@ -5639,7 +5647,7 @@
     if (window.PRINT_MODE) return renderPrint();
     S.who = lsGet(WHO_KEY, null);
     frame();
-    window.addEventListener('hashchange', function () { S.relang = null; route(); });
+    window.addEventListener('hashchange', function () { S.relang = null; S.bookView = null; route(); });
     route();
     flush();
     refreshRemote(true);
