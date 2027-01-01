@@ -2215,10 +2215,36 @@
     ['reading', '📖', 'Reading stories', '阅读故事', '#fff4e5', '#d97a00'],
     ['grammar', '✍️', 'Grammar', '语法', '#ffeef6', '#d63aa6'],
     ['maths', '🔢', 'Maths', '数学', '#e9f9ef', '#1f9d55'],
-    ['science', '🔭', 'Science and Social Studies', '科学和社会', '#eef1ff', '#4555c9']];
-  function mpCat(a) {
-    var t = (a.title && a.title.en) || '';
+    ['science', '🔭', 'Science', '科学', '#eef1ff', '#4555c9'],
+    ['geography', '🌍', 'Geography', '地理', '#e6f6f4', '#087f78'],
+    ['social', '🏛️', 'Social Studies', '社会研究', '#fff4e5', '#a05a0a'],
+    ['health', '🩺', 'Health', '健康', '#fceef5', '#a43b6a'],
+    ['mixed', '📚', 'Mixed subjects', '综合科目', '#edf2f7', '#475569']];
+  function mpCat(w, a) {
+    // Activity format is not its subject. Resolve the existing subject/part metadata first.
+    var subjectCat = { M: 'maths', maths: 'maths', S: 'science', science: 'science',
+      GE: 'geography', geography: 'geography', SS: 'social', social: 'social', H: 'health', health: 'health',
+      R: 'reading', reading: 'reading' };
+    var subjects = S.student.subjects || [];
+    function subjectForPart(part) {
+      var matches = subjects.filter(function (sb) { return subjParts(sb).indexOf(part) >= 0; });
+      return matches.length === 1 ? matches[0].id : null;
+    }
     if (a.type === 'sentences') return 'typing';
+    var explicit = a.subject || (a.part ? subjectForPart(a.part) : null);
+    if (explicit && subjectCat[explicit]) return subjectCat[explicit];
+    if (!a.subject && !a.part) {
+      // Reviewed older activities without canonical metadata; never infer from a generic title alone.
+      if (STUDENT_ID === 'lyra' && ['fixit', 'reactions', 'wavematch', 'trialquiz', 'deck-partb'].indexOf(a.id) >= 0) return 'science';
+      if (STUDENT_ID === 'issie' && a.id === 'mid-mix') return 'mixed';
+      var parts = actParts(w, a), mapped = parts.map(subjectForPart);
+      var unique = mapped.filter(function (id, i) { return mapped.indexOf(id) === i; });
+      // A lesson day may cover several subjects. Only use unambiguous mapped context.
+      if (mapped.length && mapped.every(Boolean) && unique.length === 1 &&
+          subjectCat[unique[0]] && unique[0] !== 'R' && unique[0] !== 'reading') return subjectCat[unique[0]];
+    }
+    // Preserve the existing reading/English/word/grammar grouping and other legacy activities.
+    var t = (a.title && a.title.en) || '';
     if (a.type === 'reading') return 'reading';
     if (a.type === 'spelling' || a.type === 'wordweek') return 'words';
     if (a.type === 'guided' || /Fraction|Chapter 4|Maths|Mixed|Unit|Multiply|Divide/.test(t)) return 'maths';
@@ -2272,7 +2298,7 @@
         if (!w) return;
         (w.activities || []).forEach(function (a) {
           if (a.type === 'hwquiz' || a.type === 'lesson' || a.type === 'keypoints' || seen[a.id]) return;
-          seen[a.id] = 1; var c = mpCat(a); (groups[c] = groups[c] || []).push([w.week, a]);
+          seen[a.id] = 1; var c = mpCat(w, a); (groups[c] = groups[c] || []).push([w.week, a]);
         });
       });
       var typ = (groups.typing || [])[0]; if (typ) typingLink.setAttribute('href', '#/w/' + typ[0] + '/' + typ[1].id);
@@ -2289,7 +2315,7 @@
             h('span', { class: 'mp-txt' }, h('span', { class: 'mp-cat-name' }, c[2]), h('span', { class: 'mp-zh' }, c[3])),
             h('span', { class: 'mp-count' }, String(list.length))), grid, more);
         cats.appendChild(sec);
-        pills.appendChild(h('button', { class: 'mp-pill', style: '--mp:' + c[5] + ';--mpt:' + c[4], onclick: function () { sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } },
+        pills.appendChild(h('button', { class: 'mp-pill', 'aria-label': c[2] + ' / ' + c[3], style: '--mp:' + c[5] + ';--mpt:' + c[4], onclick: function () { sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } },
           h('span', { 'aria-hidden': 'true' }, c[1]), h('span', null, c[2])));
       });
     });
