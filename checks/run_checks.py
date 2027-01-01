@@ -40,11 +40,15 @@ def text_rules(where, s):
     if "—" in s:
         bad(where, "em dash found. Use a comma, full stop or colon instead.")
     for n in PRIVATE + NON_ENGLISH_NAMES:
-        if re.search(r"\b" + re.escape(n) + r"\b", s):
+        # Viet Nam is the country name, not the standalone example name Nam.
+        pattern = r"\b" + re.escape(n) + r"\b"
+        if n == "Nam":
+            pattern = r"(?<!Viet )" + pattern
+        if re.search(pattern, s):
             bad(where, f'banned name or private word "{n}"')
     if re.search(r"\^\d", s):
         bad(where, "use superscript (2³), not ^")
-    if not re.search(r"\.(svg|png|jpe?g|pdf)$", s) and re.search(r"\b(mm|cm|m|km)[23]\b", s):
+    if not re.search(r"\.(svg|png|jpe?g|webp|pdf)$", s) and re.search(r"\b(mm|cm|m|km)[23]\b", s):
         bad(where, "use cm² / cm³, not cm2 / cm3")
 
 # ---------- maths ----------
