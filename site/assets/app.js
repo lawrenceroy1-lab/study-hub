@@ -4468,7 +4468,11 @@
           if (!fitActive || !card.isConnected) { stopInitialFit(); return; }
           var pic = currentPicture(); if (!pic) return;
           var r = pic.getBoundingClientRect(), side = document.querySelector('.side'), sticky = 14;
-          if (side && innerWidth < 1120) sticky = Math.max(sticky, side.getBoundingClientRect().bottom + 12);
+          if (side) {
+            var sideRect = side.getBoundingClientRect();
+            // Only a horizontal mobile bar masks the top of reading content.
+            if (sideRect.width > innerWidth * .75 && sideRect.height < innerHeight * .5) sticky = Math.max(sticky, sideRect.bottom + 12);
+          }
           if (r.bottom > innerHeight - 16 && r.top > sticky) {
             var distance = Math.min(Math.max(r.bottom - innerHeight + 36, card.getBoundingClientRect().top - sticky), r.top - sticky);
             if (distance > 0) window.scrollBy({ top: Math.ceil(distance), behavior: 'instant' });
