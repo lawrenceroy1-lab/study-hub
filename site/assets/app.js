@@ -380,7 +380,7 @@
 
   /* English with the Chinese in small letters underneath (menus, titles, labels) */
   function E(en, zh) { return dual() && zh ? h('span', { class: 'ez' }, en, h('small', { lang: 'zh' }, zh)) : en; }
-  var NAV = null, NAV_TOGGLE = null;
+  var NAV = null, NAV_TOGGLE = null, NAV_LANG = null;
   /* Shared, lightweight outline icons for the left menu. Content art stays unchanged. */
   var MENU_PATHS = {
     menu: 'M4 6h16M4 12h16M4 18h16',
@@ -416,23 +416,32 @@
   }
   function closeMobileMenu(restoreFocus) {
     if (!NAV || !NAV_TOGGLE || !window.matchMedia('(max-width: 899px)').matches) return;
-    var focusedInMenu = NAV.contains(document.activeElement);
+    var focusedInMenu = NAV.contains(document.activeElement) || (NAV_LANG && NAV_LANG.contains(document.activeElement));
     NAV.classList.remove('mobile-open');
     NAV_TOGGLE.setAttribute('aria-expanded', 'false');
     if (restoreFocus) NAV_TOGGLE.focus();
     else if (focusedInMenu && main) main.focus({ preventScroll: true });
   }
+  function scrollMenuCurrent(current) {
+    if (!NAV || !NAV.clientHeight) return;
+    current = current || NAV.querySelector('.menu-course-context [aria-current="page"]') || NAV.querySelector('[aria-current]');
+    if (!current) return;
+    var box = current.getBoundingClientRect(), rail = NAV.getBoundingClientRect();
+    if (box.bottom > rail.bottom || box.top < rail.top) NAV.scrollTop += box.top - rail.top - 16;
+  }
   function frame() {
     NAV = h('nav', { class: 'nav hub-menu', id: 'study-menu', 'aria-label': 'Study navigation' });
-    NAV_TOGGLE = h('button', { class: 'menu-toggle', type: 'button', 'aria-controls': 'study-menu', 'aria-expanded': 'false', onclick: function () {
+    NAV_LANG = h('div', { class: 'hub-language', id: 'study-language' });
+    NAV_TOGGLE = h('button', { class: 'menu-toggle', type: 'button', 'aria-controls': 'study-menu study-language', 'aria-expanded': 'false', onclick: function () {
       var open = NAV.classList.toggle('mobile-open');
       NAV_TOGGLE.setAttribute('aria-expanded', String(open));
+      if (open) scrollMenuCurrent();
     } }, menuIcon('menu'), h('span', {class: 'menu-toggle-text'}, E('Menu', '菜单')), h('span', {class: 'menu-chevron', 'aria-hidden': 'true'}));
     NAV.addEventListener('click', function (e) { if (e.target.closest('a')) closeMobileMenu(false); });
     var side = h('aside', { class: 'side', onkeydown: function(e) { if (e.key === 'Escape') closeMobileMenu(true); } },
       h('a', { class: 'brand', href: '#/', onclick: function() { closeMobileMenu(false); } }, h('span', { class: 'brand-dot' }, S.student.name.charAt(0)),
         h('span', null, h('b', null, S.student.name), h('small', null, L('My study space', '我的学习空间')))),
-      NAV_TOGGLE, NAV);
+      NAV_TOGGLE, NAV_LANG, NAV);
     main = h('main', { class: 'wrap', id: 'main', tabindex: '-1' });
     document.body.appendChild(h('div', { class: 'app' }, side, main));
     paintFrame();
@@ -444,10 +453,11 @@
     clear(NAV);
     clear(NAV_TOGGLE.querySelector('.menu-toggle-text'));
     add(NAV_TOGGLE.querySelector('.menu-toggle-text'), E('Menu', '菜单'));
-    /* 中文 on/off switch stays first inside the menu. */
+    /* 中文 on/off switch has its own non-scrolling slot, above the menu. */
+    if (NAV_LANG) clear(NAV_LANG);
     if (bilingual() && !window.TEACHER_MODE) {
       var zhOn = S.lang === 'both';
-      NAV.appendChild(h('button', { class: 'zh-switch' + (zhOn ? ' on' : ''), 'aria-pressed': zhOn ? 'true' : 'false', title: zhOn ? 'Turn Chinese off' : 'Turn Chinese on',
+      NAV_LANG.appendChild(h('button', { class: 'zh-switch' + (zhOn ? ' on' : ''), 'aria-pressed': zhOn ? 'true' : 'false', title: zhOn ? 'Turn Chinese off' : 'Turn Chinese on',
         onclick: function () { var l = S.lang === 'both' ? 'en' : 'both'; try { localStorage.setItem(ZH_KEY, l); } catch (e) {} setLang(l); } },
         h('span', { class: 'zh-dot' }), h('span', null, '中文 ' + (zhOn ? 'ON' : 'OFF'))));
     }
@@ -524,15 +534,9 @@
     });
     if (context.querySelector('[aria-current]')) parent.removeAttribute('aria-current');
     parent.after(context);
-    if (window.matchMedia('(min-width: 900px)').matches) {
-      var side = NAV, current = context.querySelector('[aria-current]') || parent;
-      if (side && current) {
-        var box = current.getBoundingClientRect(), rail = side.getBoundingClientRect();
-        if (box.bottom > rail.bottom || box.top < rail.top) side.scrollTop += box.top - rail.top - 60;
-      }
-    }
+    scrollMenuCurrent(context.querySelector('[aria-current]') || parent);
   }
-  function setLang(l) { var restoreFocus = document.activeElement && document.activeElement.classList.contains('zh-switch'); S.lang = l; lsSet(key('lang'), l); paintFrame(); if (restoreFocus && NAV) { var toggle = NAV.querySelector('.zh-switch'); if (toggle) toggle.focus(); } S.relang = location.hash; var y = window.scrollY; route(); setTimeout(function () { window.scrollTo(0, y); }, 300); }
+  function setLang(l) { var restoreFocus = document.activeElement && document.activeElement.classList.contains('zh-switch'); S.lang = l; lsSet(key('lang'), l); paintFrame(); if (restoreFocus && NAV_LANG) { var toggle = NAV_LANG.querySelector('.zh-switch'); if (toggle) toggle.focus({ preventScroll: true }); } S.relang = location.hash; var y = window.scrollY; route(); setTimeout(function () { window.scrollTo(0, y); }, 300); }
   /* Remember where she is (page, question, answers) so changing language does not start again. */
   function keep(name, fresh, force) {
     var pk = location.hash + '|' + name;
