@@ -1,12 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 285" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
-<defs>
- <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0a500"/></marker>
- <marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2a44"/></marker>
- <marker id="arR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d23a5a"/></marker>
- <marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6cdf"/></marker>
- <marker id="arG" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f8a4c"/></marker>
- <marker id="arP" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d23a7a"/></marker>
-</defs>
-<rect x="1" y="1" width="598" height="283" rx="16" fill="#ffffff" stroke="#e3e7f0"/>
-<text x="300" y="36" font-size="18" fill="#1f2a44" text-anchor="middle" font-weight="700">The words of algebra</text><text x="300" y="60" font-size="15" fill="#6b6f85" text-anchor="middle" font-weight="400">代数的词语</text><text x="300" y="165" font-size="64" fill="#1f2a44" text-anchor="middle" font-weight="700">4x + 7</text><line x1="190" y1="190" x2="205" y2="145" stroke="#2d6cdf" stroke-width="2" stroke-linecap="round" marker-end="url(#ak)"/><text x="150" y="215" font-size="13" fill="#2d6cdf" text-anchor="middle" font-weight="700">coefficient 系数</text><line x1="255" y1="100" x2="245" y2="125" stroke="#d23a5a" stroke-width="2" stroke-linecap="round" marker-end="url(#ak)"/><text x="255" y="92" font-size="13" fill="#d23a5a" text-anchor="middle" font-weight="700">variable 变量</text><line x1="410" y1="190" x2="395" y2="150" stroke="#1f8a4c" stroke-width="2" stroke-linecap="round" marker-end="url(#ak)"/><text x="430" y="215" font-size="13" fill="#1f8a4c" text-anchor="middle" font-weight="700">constant 常数</text><text x="300" y="250" font-size="13" fill="#1f2a44" text-anchor="middle" font-weight="700">4x and 7 are TERMS. No = sign, so it is an EXPRESSION.</text><text x="300" y="270" font-size="12" fill="#6b6f85" text-anchor="middle" font-weight="400">4x 和 7 是项。没有等号，所以是代数式。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="285" viewBox="0 0 600 285" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+ <title>The words of algebra: 4 is the coefficient, x the variable and 7 the constant</title>
+ <rect x="1" y="1" width="598" height="283" rx="16" fill="#fff" stroke="#e3e7f0"/>
+ <text x="300" y="36" font-size="18" fill="#1f2a44" text-anchor="middle" font-weight="700">The words of algebra</text>
+ <text x="300" y="60" font-size="15" fill="#6b6f85" text-anchor="middle">代数的词语</text>
+ <g font-size="64" text-anchor="middle" font-weight="700">
+  <text x="221" y="165" fill="#2d6cdf">4</text><text x="260" y="165" fill="#d23a5a">x</text>
+  <text x="328" y="165" fill="#1f2a44">+</text><text x="390" y="165" fill="#1f8a4c">7</text>
+ </g>
+ <g stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M150 193 L221 175 L221 169" stroke="#2d6cdf"/><path d="M215 175 L221 169 L227 175" stroke="#2d6cdf"/>
+  <path d="M260 103 V125" stroke="#d23a5a"/><path d="M254 119 L260 125 L266 119" stroke="#d23a5a"/>
+  <path d="M450 193 L390 175 L390 169" stroke="#1f8a4c"/><path d="M384 175 L390 169 L396 175" stroke="#1f8a4c"/>
+ </g>
+ <g font-size="15" font-weight="700" text-anchor="middle">
+  <text x="150" y="215" fill="#2d6cdf">coefficient 系数</text>
+  <text x="260" y="94" fill="#d23a5a">variable 变量</text>
+  <text x="450" y="215" fill="#1f8a4c">constant 常数</text>
+ </g>
+ <text x="300" y="250" font-size="13" fill="#1f2a44" text-anchor="middle" font-weight="700">4x and 7 are TERMS. No = sign, so it is an EXPRESSION.</text>
+ <text x="300" y="270" font-size="12" fill="#6b6f85" text-anchor="middle">4x 和 7 是项。没有等号，所以是代数式。</text>
 </svg>
