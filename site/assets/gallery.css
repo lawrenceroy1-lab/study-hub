@@ -79,3 +79,33 @@
 .pg:has(.pg-stage img:is([src*="-gpt.webp"],[src*="sci-order-nested.svg"],[src*="weather-station-tools-precise.webp"])) .pg-slide figcaption {
   width: 100%; white-space: normal; overflow-wrap: anywhere; padding: 5px 0 0;
 }
+
+/* Daisy M4 pages 3–5 only: wide exact fraction diagrams should fill the
+   available width rather than the fixed-height square inside a gallery.
+   Keep the existing second illustration and bilingual captions visible. */
+.pg:has(.pg-stage img:is([src*="daisy/m4-times.svg"],[src*="daisy/m4-fit.svg"],[src*="daisy/m4-of.svg"])) .pg-stage {
+  height: auto; min-height: 0; align-items: flex-start;
+}
+.pg:has(.pg-stage img:is([src*="daisy/m4-times.svg"],[src*="daisy/m4-fit.svg"],[src*="daisy/m4-of.svg"])) .pg-slide:not([hidden]) {
+  display: block; height: auto;
+}
+.pg:has(.pg-stage img:is([src*="daisy/m4-times.svg"],[src*="daisy/m4-fit.svg"],[src*="daisy/m4-of.svg"])) .pg-slide figure {
+  height: auto; width: 100%; max-height: none;
+}
+.pg:has(.pg-stage img:is([src*="daisy/m4-times.svg"],[src*="daisy/m4-fit.svg"],[src*="daisy/m4-of.svg"])) .pg-slide figure > a {
+  flex: 0 0 auto; min-height: 0;
+}
+.pg:has(.pg-stage img:is([src*="daisy/m4-times.svg"],[src*="daisy/m4-fit.svg"],[src*="daisy/m4-of.svg"])) .pg-slide figure > a > img {
+  width: 100% !important; height: auto !important; max-height: 390px !important; object-fit: contain;
+}
+.pg:has(.pg-stage img:is([src*="daisy/m4-times.svg"],[src*="daisy/m4-fit.svg"],[src*="daisy/m4-of.svg"])) .pg-slide figure > a > img[src*=".svg"] {
+  aspect-ratio: 2 / 1;
+}
+.pg:has(.pg-stage img:is([src*="daisy/m4-times.svg"],[src*="daisy/m4-fit.svg"],[src*="daisy/m4-of.svg"])) .pg-slide figcaption {
+  width: 100%; white-space: normal; overflow-wrap: anywhere; padding: 5px 0 0;
+}
+/* Alternate photos must also stay within a small laptop's first card view. */
+.pg:has(.pg-stage img:is([src*="daisy/m4-times.svg"],[src*="daisy/m4-fit.svg"],[src*="daisy/m4-of.svg"])) .pg-slide figure > a > img:not([src*=".svg"]) {
+  width: auto !important; max-width: 100% !important;
+  max-height: min(32vh, 280px) !important;
+}
