@@ -192,3 +192,92 @@
     max-height: min(60vh, 460px); max-width: 100%; height: auto; width: auto;
   }
 }
+
+/* Issie: enlarge only the twelve verified revised flashcard image files, on the reverse. */
+.t-issie .flash.back .pic-small:has(img:is([src*="issie/midterm-t8-10-inequality-rays-exact.svg"],
+  [src*="issie/midterm-t8-9-inequality-words-exact.svg"],
+  [src*="issie/quiz-flag-01.webp"],
+  [src*="issie/quiz-flag-02.webp"],
+  [src*="issie/w11-3-anemometer-photo.webp"],
+  [src*="issie/w12-radiation-realistic.webp"],
+  [src*="issie/w13-4-jetstream-plane-real.webp"],
+  [src*="issie/w14-hurricane-real.webp"],
+  [src*="issie/w14-lightning-real.webp"],
+  [src*="issie/w14-tornado-funnel-real.webp"],
+  [src*="issie/w15-longitude-greenwich.webp"],
+  [src*="issie/w9-types-realistic.webp"])) { width: min(100%, 560px); }
+.t-issie .flash.back .pic-small img:is([src*="issie/midterm-t8-10-inequality-rays-exact.svg"],
+  [src*="issie/midterm-t8-9-inequality-words-exact.svg"],
+  [src*="issie/quiz-flag-01.webp"],
+  [src*="issie/quiz-flag-02.webp"],
+  [src*="issie/w11-3-anemometer-photo.webp"],
+  [src*="issie/w12-radiation-realistic.webp"],
+  [src*="issie/w13-4-jetstream-plane-real.webp"],
+  [src*="issie/w14-hurricane-real.webp"],
+  [src*="issie/w14-lightning-real.webp"],
+  [src*="issie/w14-tornado-funnel-real.webp"],
+  [src*="issie/w15-longitude-greenwich.webp"],
+  [src*="issie/w9-types-realistic.webp"]) { width: 100%; max-width: 100%; height: auto; max-height: min(48vh, 380px); object-fit: contain; }
+
+@media (max-width: 480px) { .t-issie .flash.back:has(img:is([src*="issie/midterm-t8-10-inequality-rays-exact.svg"],
+  [src*="issie/midterm-t8-9-inequality-words-exact.svg"],
+  [src*="issie/quiz-flag-01.webp"],
+  [src*="issie/quiz-flag-02.webp"],
+  [src*="issie/w11-3-anemometer-photo.webp"],
+  [src*="issie/w12-radiation-realistic.webp"],
+  [src*="issie/w13-4-jetstream-plane-real.webp"],
+  [src*="issie/w14-hurricane-real.webp"],
+  [src*="issie/w14-lightning-real.webp"],
+  [src*="issie/w14-tornado-funnel-real.webp"],
+  [src*="issie/w15-longitude-greenwich.webp"],
+  [src*="issie/w9-types-realistic.webp"])) { padding: 12px; } }
+/* Keep the existing flashcard number buttons in one scrollable row on a small laptop.
+   No buttons are removed; the selected card remains auto-scrolled into view. */
+@media (min-width: 900px) and (max-height: 820px) {
+  .t-issie .card:has(> .flash) > .numstrip { flex-wrap: nowrap; overflow-x: auto; padding: 4px 2px 8px; }
+  .t-issie .card:has(> .flash) > .numstrip > .num { flex: 0 0 auto; }
+}
+@media (max-width: 480px) {
+  .t-issie .flash.back:has(img:is([src*="issie/midterm-t8-9-inequality-words-exact.svg"],[src*="issie/midterm-t8-10-inequality-rays-exact.svg"])) { padding-block: 6px; }
+}
+
+@media (min-width: 900px) and (max-height: 820px) {
+  .t-issie .flash.back:has(img:is([src*="issie/midterm-t8-10-inequality-rays-exact.svg"],
+  [src*="issie/midterm-t8-9-inequality-words-exact.svg"],
+  [src*="issie/quiz-flag-01.webp"],
+  [src*="issie/quiz-flag-02.webp"],
+  [src*="issie/w11-3-anemometer-photo.webp"],
+  [src*="issie/w12-radiation-realistic.webp"],
+  [src*="issie/w13-4-jetstream-plane-real.webp"],
+  [src*="issie/w14-hurricane-real.webp"],
+  [src*="issie/w14-lightning-real.webp"],
+  [src*="issie/w14-tornado-funnel-real.webp"],
+  [src*="issie/w15-longitude-greenwich.webp"],
+  [src*="issie/w9-types-realistic.webp"])) { padding-block: 16px; }
+  .t-issie .flash.back .pic-small img:is([src*="issie/midterm-t8-10-inequality-rays-exact.svg"],
+  [src*="issie/midterm-t8-9-inequality-words-exact.svg"],
+  [src*="issie/quiz-flag-01.webp"],
+  [src*="issie/quiz-flag-02.webp"],
+  [src*="issie/w11-3-anemometer-photo.webp"],
+  [src*="issie/w12-radiation-realistic.webp"],
+  [src*="issie/w13-4-jetstream-plane-real.webp"],
+  [src*="issie/w14-hurricane-real.webp"],
+  [src*="issie/w14-lightning-real.webp"],
+  [src*="issie/w14-tornado-funnel-real.webp"],
+  [src*="issie/w15-longitude-greenwich.webp"],
+  [src*="issie/w9-types-realistic.webp"]) { max-height: min(46vh, 350px); }
+}
+@media (min-width: 900px) and (max-width: 1100px) and (max-height: 820px) {
+  .t-issie .flash.back .pic-small img:is([src*="issie/midterm-t8-10-inequality-rays-exact.svg"],
+  [src*="issie/midterm-t8-9-inequality-words-exact.svg"],
+  [src*="issie/quiz-flag-01.webp"],
+  [src*="issie/quiz-flag-02.webp"],
+  [src*="issie/w11-3-anemometer-photo.webp"],
+  [src*="issie/w12-radiation-realistic.webp"],
+  [src*="issie/w13-4-jetstream-plane-real.webp"],
+  [src*="issie/w14-hurricane-real.webp"],
+  [src*="issie/w14-lightning-real.webp"],
+  [src*="issie/w14-tornado-funnel-real.webp"],
+  [src*="issie/w15-longitude-greenwich.webp"],
+  [src*="issie/w9-types-realistic.webp"]) { max-height: min(42vh, 320px); }
+}
