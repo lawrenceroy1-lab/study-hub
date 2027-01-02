@@ -147,3 +147,15 @@
 .pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/s1-1-earth-cutaway-real.webp"],[src*="daisy/s1-2-lithosphere-cutaway-real.webp"],[src*="daisy/s1-3-asthenosphere-solid-rock-real.webp"],[src*="daisy/s3-4-transform-offset-road-real.webp"])) .pg-slide figure > a { flex: 0 0 auto; min-height: 0; }
 .pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/s1-1-earth-cutaway-real.webp"],[src*="daisy/s1-2-lithosphere-cutaway-real.webp"],[src*="daisy/s1-3-asthenosphere-solid-rock-real.webp"],[src*="daisy/s3-4-transform-offset-road-real.webp"])) .pg-slide:not([hidden]) figure > a > img { width: 100% !important; height: auto !important; max-height: 390px !important; object-fit: contain; aspect-ratio: 3 / 2; }
 .pg:has(.pg-slide:not([hidden]) img:is([src*="daisy/s1-1-earth-cutaway-real.webp"],[src*="daisy/s1-2-lithosphere-cutaway-real.webp"],[src*="daisy/s1-3-asthenosphere-solid-rock-real.webp"],[src*="daisy/s3-4-transform-offset-road-real.webp"])) .pg-slide figcaption { width: 100%; white-space: normal; overflow-wrap: anywhere; padding: 5px 0 0; }
+
+/* Lyra's exact fraction and symmetry teaching galleries: size the picture
+   to the available card width and keep the bilingual caption outside it. */
+.pg:has(.pg-stage img:is([src*="lyra/mf1-area-stacked.svg"],[src*="lyra/mf2-pizza-stacked.svg"],[src*="lyra/mf3-kcf-stacked.svg"],[src*="lyra/mf4-mixed-stacked.svg"],[src*="lyra/ms1-lines.svg"])) .pg-stage {height:auto; min-height:0; display:block;}
+.pg:has(.pg-stage img:is([src*="lyra/mf1-area-stacked.svg"],[src*="lyra/mf2-pizza-stacked.svg"],[src*="lyra/mf3-kcf-stacked.svg"],[src*="lyra/mf4-mixed-stacked.svg"],[src*="lyra/ms1-lines.svg"])) .pg-slide:not([hidden]) {display:block;height:auto;}
+.pg:has(.pg-stage img:is([src*="lyra/mf1-area-stacked.svg"],[src*="lyra/mf2-pizza-stacked.svg"],[src*="lyra/mf3-kcf-stacked.svg"],[src*="lyra/mf4-mixed-stacked.svg"],[src*="lyra/ms1-lines.svg"])) .pg-slide figure {height:auto;width:100%;max-height:none;}
+.pg:has(.pg-stage img:is([src*="lyra/mf1-area-stacked.svg"],[src*="lyra/mf2-pizza-stacked.svg"],[src*="lyra/mf3-kcf-stacked.svg"],[src*="lyra/mf4-mixed-stacked.svg"],[src*="lyra/ms1-lines.svg"])) .pg-slide figure > a {flex:0 0 auto;min-height:0;}
+.pg:has(.pg-stage img:is([src*="lyra/mf1-area-stacked.svg"],[src*="lyra/mf2-pizza-stacked.svg"],[src*="lyra/mf3-kcf-stacked.svg"],[src*="lyra/mf4-mixed-stacked.svg"],[src*="lyra/ms1-lines.svg"])) .pg-slide figure > a > img {
+ width:100% !important;height:auto !important;max-height: min(42vh,350px) !important;object-fit:contain;
+}
+.pg:has(.pg-stage img:is([src*="lyra/mf1-area-stacked.svg"],[src*="lyra/mf2-pizza-stacked.svg"],[src*="lyra/mf3-kcf-stacked.svg"],[src*="lyra/mf4-mixed-stacked.svg"],[src*="lyra/ms1-lines.svg"])) .pg-slide figcaption {width:100%;white-space:normal;overflow-wrap:anywhere;padding:5px 0 0;}
+.pg:has(.pg-stage img:is([src*="lyra/mf1-area-stacked.svg"],[src*="lyra/mf2-pizza-stacked.svg"],[src*="lyra/mf3-kcf-stacked.svg"],[src*="lyra/mf4-mixed-stacked.svg"],[src*="lyra/ms1-lines.svg"])) .pg-count {position:static;display:table;margin:0 0 5px auto;}
