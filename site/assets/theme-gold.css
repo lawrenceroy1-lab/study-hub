@@ -182,3 +182,8 @@ html.t-daisy.gold .side::after { display: none; }
 @media (min-width: 900px) and (min-height: 700px) {
   .slide > .slide-img img[data-learning-image]:is([src*="issie/weather-station-tools-precise.webp"],[src*="daisy/ss16-2-numbers-and-time-exact.svg"],[src*="daisy/s4-5-three-plate-boundaries-exact.svg"],[src*="daisy/s6-4-seismometer-vertical-verified.svg"],[src*="daisy/ss4-1-farming-settlement-reconstruction.webp"],[src*="daisy/ss4-2-surplus-city-reconstruction.webp"]) { max-height: min(55vh, 420px); width: auto; max-width: 100%; }
 }
+
+/* Exact credited map, satellite and artefact sources: enlarge on laptop without changing artwork. */
+@media (min-width: 900px) and (min-height: 700px) {
+ .slide > .slide-img img[data-learning-image]:is([src*="daisy/s2-1-accurate-plates-landscapes.svg"], [src*="daisy/usgs-plate-boundaries.jpg"], [src*="daisy/s2-3-pacific-plates-real-map.svg"], [src*="daisy/s4-7-gondwana-fossil-evidence.webp"], [src*="daisy/s6-7-earthquake-dot-lines-corrected.svg"], [src*="daisy/s7-2-pacific-ring-of-fire-trenches.webp"], [src*="daisy/ss7-1-nile-from-space.webp"], [src*="daisy/ss7-4-rosetta-three-scripts.svg"]) { max-height: min(60vh, 460px); max-width: 100%; width: auto; height: auto; }
+}
