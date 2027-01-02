@@ -286,3 +286,8 @@
 @media (min-width: 900px) and (min-height: 700px) {
  .t-lyra .slide > .slide-img img[data-learning-image]:is([src*="lyra/ge9-1-five-weather-instruments.svg"],[src*="lyra/ge9-relief.svg"]) { max-height: min(55vh, 420px); max-width:100%; width:auto; height:auto; }
 }
+
+/* Lyra ten source-checked teaching visuals: preserve full image and improve laptop label clarity. */
+@media (min-width: 900px) and (min-height: 700px) {
+  .t-lyra .slide > .slide-img img[data-learning-image]:is([src*="lyra/ge10-boundary-correct.svg"], [src*="lyra/ge6-chain.svg"], [src*="lyra/e5-7-home-electric-safety.webp"], [src*="lyra/e6-6-bell-and-speaker.webp"], [src*="lyra/e8-water-convection-mate.jpg"], [src*="lyra/f1-leaf.svg"], [src*="lyra/f6-3-finch-beak-generations.webp"], [src*="lyra/b3-ear.svg"], [src*="lyra/b4-luminous.svg"], [src*="lyra/b4-absorb.svg"]) { max-height: min(55vh, 420px); max-width: 100%; width: auto; height: auto; }
+}
