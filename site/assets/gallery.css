@@ -159,3 +159,36 @@
 }
 .pg:has(.pg-stage img:is([src*="lyra/mf1-area-stacked.svg"],[src*="lyra/mf2-pizza-stacked.svg"],[src*="lyra/mf3-kcf-stacked.svg"],[src*="lyra/mf4-mixed-stacked.svg"],[src*="lyra/ms1-lines.svg"])) .pg-slide figcaption {width:100%;white-space:normal;overflow-wrap:anywhere;padding:5px 0 0;}
 .pg:has(.pg-stage img:is([src*="lyra/mf1-area-stacked.svg"],[src*="lyra/mf2-pizza-stacked.svg"],[src*="lyra/mf3-kcf-stacked.svg"],[src*="lyra/mf4-mixed-stacked.svg"],[src*="lyra/ms1-lines.svg"])) .pg-count {position:static;display:table;margin:0 0 5px auto;}
+
+/* Lyra C1 food-group chart and alternate only: preserve each vector's exact aspect,
+   give labels the card width and keep the bilingual caption outside the image. */
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-stage {
+  height: auto; min-height: 0; align-items: flex-start; padding: 36px 8px 8px;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-slide:not([hidden]) {
+  display: block; height: auto;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-slide figure {
+  height: auto; width: 100%; max-height: none;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-slide figure > a {
+  flex: 0 0 auto; min-height: 0;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-slide:not([hidden]) figure > a > img {
+  width: 100% !important; height: auto !important; max-height: 390px !important; object-fit: contain;
+  aspect-ratio: 720 / 505;
+}
+.pg:has(.pg-slide:not([hidden]) img[src*="lyra/c1-eatwell.svg"]) .pg-slide:not([hidden]) figure > a > img {
+  aspect-ratio: 760 / 378;
+}
+.pg:has(.pg-slide:not([hidden]) img:is([src*="lyra/c1-food-group-shares.svg"],[src*="lyra/c1-eatwell.svg"])) .pg-slide figcaption {
+  width: 100%; white-space: normal; overflow-wrap: anywhere; padding: 5px 0 0;
+}
+
+/* Lyra C3: the credited anatomy figure needs extra space on a laptop.
+   The full source and its bilingual teaching labels remain uncropped. */
+@media (min-width: 900px) {
+  .t-lyra .slide > .slide-img img[data-learning-image][src*="lyra/c3-digestive-system-nih-uk.svg"] {
+    max-height: min(60vh, 460px); max-width: 100%; height: auto; width: auto;
+  }
+}
